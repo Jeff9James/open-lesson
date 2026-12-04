@@ -1,0 +1,140 @@
+{
+  "id": "BewhVmoydJY",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/grade-5-science-pakistan-national-curriculum/x5132c0690d5e9b7d:light-and-sound/x5132c0690d5e9b7d:sound/v/sound-travel-in-waves",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/BewhVmoydJY.mp4/BewhVmoydJY.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-27T08:34:30.918888+00:00",
+  "audioDuration": 165.21,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 61287,
+      "text": "How Sound Travels in Waves Hello everyone! Have you ever watched a slinky stretch back and forth? Today we will use that as an example to see how sound waves move through materials and reach our ears. Let's look at how sound waves are vibrations. Sound travels as waves made of vibrations. When something makes a sound, like clapping hands, it causes particles around it to vibrate. These vibrations pass from one particle to the next, carrying the sound energy through solids, liquids and gases. So a quick question, what moves in a sound wave? Good job! Vibrations! If you guessed particles, that's also correct. Let's look at this with a slinky. When you push one end of a slinky forward and backward, you can see the coil compress and stretch. This movement is just like how particles in air, water or solids move when carrying sound."
+    },
+    {
+      "startTime": 61287,
+      "endTime": 118561,
+      "text": "Each coil passes the vibration to the next, just like each particle passes the sound along. Now let's see conduction through different materials. The speed of sound depends on how close the particles are. In solids, particles are packed tightly. So vibrations can pass quickly. In liquids, they are a bit further apart. So sound moves slower. In gases, the particles are far apart, so sound travels slowest. The slinky helps us see the transfer visually. Let's take a question. Why does sound move faster in solids? Good job! Close particles. If you guessed packed tightly, that's also correct. Now finally, let's look at how our ears detect sound. When vibrations reach our ears, they make our eardrums vibrate. These vibrations are sent to the brain, which interprets them as sound."
+    },
+    {
+      "startTime": 118561,
+      "endTime": 165210,
+      "text": "So the sound you hear is the result of vibrations moving through the particles all the way to your ear. So a quick question. What part of the ear vibrates with sound? Correct! Eardrum. If you guessed anything similar, that's also correct. Let's do a quick recap. Sound travels as vibration through particles. The slinky helps us see how vibrations pass along. Just like in solids, liquids and gases. Solids carry sound fastest. Gases slowest. These vibrations reach our ears and our brain tells us what we hear. Great job everyone on understanding how the sound waves are conducted today."
+    }
+  ],
+  "manifestSha256": "2b247f857d4c33929d151961726090ea70bfc87ce568eac89e470c898c707210",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "954b6ae27c45737c083e181a7ea77ec0f5be2faf823ca5be614dd97030863436",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "810768a5e460e5e3ab13a0baa3991701a1981dc06b043f26578879eb14504f76",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "eab45c379cede08383853da5887c43ead5e23fb8a2487f4ac1025f8c8cfd23a7",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "18b999db585b551dfb710399d15330dff8b941fa48bad08d5ad4595671d5d959",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "5e45c2009f0d62e34aa70dbeba08b06e65b56a236bcec7501f63c0e59b909f53",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "40d8bdfc88df2f8482d3db8ffbe57f7494f73d65a01355333259b899946f3a4b",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "022721316cd7960b7258fc21e9cdd4cd40e1c871bbae046ba081c90dddfdec22",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "01410b623728a048f62a95e1be19350d26fc6da01027e06601cf6fb671284b66"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "BewhVmoydJY",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/BewhVmoydJY.mp4/BewhVmoydJY.mp4",
+    "sourceVideoSha256": "cadc1c54746f7aca6a282787373527494bceccae465e1f4bff8c9cb99a2db523",
+    "checkedAt": "2026-11-27T08:34:30.916392+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "810768a5e460e5e3ab13a0baa3991701a1981dc06b043f26578879eb14504f76",
+      "medium-chunk-001.json": "18b999db585b551dfb710399d15330dff8b941fa48bad08d5ad4595671d5d959",
+      "medium-chunk-002.json": "40d8bdfc88df2f8482d3db8ffbe57f7494f73d65a01355333259b899946f3a4b"
+    },
+    "retainedTextSha256": "cc3b1968b099ef1af8c28a469a4608d884b68725a674980ddf195b068af0324b",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-001.png",
+        "sha256": "ec9862de49f697f0981906784a72aa21d374e5168a0c67f16c22cf28df1b7e7a"
+      },
+      {
+        "second": 20,
+        "file": "review-020.png",
+        "sha256": "3463105075e0f109e3c8dc4b301a1fdee874898d1919470f8d51b96f837c1da6"
+      },
+      {
+        "second": 40,
+        "file": "review-040.png",
+        "sha256": "93bc2dc8842c1120e95a6e7d5d1cd0a2631569e5302a23c9c504236b9946a3bd"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "c1846ec0bda10d4bea439abe06afe1eff1eff4f5a5076c1bb2d5f87ab3e795eb"
+      },
+      {
+        "second": 80,
+        "file": "review-080.png",
+        "sha256": "ed0646954da9b2247feb9e42688494dfe125ee651c986862ccfd67a42ee83e58"
+      },
+      {
+        "second": 100,
+        "file": "review-100.png",
+        "sha256": "75fcd1fd8049ece7c5c55f9e4c4b4d19fecbdd7feee0d90c15d13504942767cd"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "a27daa71876f8503828741473e26aa154c797896202781db6700561510713935"
+      },
+      {
+        "second": 140,
+        "file": "review-140.png",
+        "sha256": "732f68e32a4ac1cec40d6595f604fcb0278a2240c6f42de5d6183d08de4a5b92"
+      },
+      {
+        "second": 164,
+        "file": "review-164.png",
+        "sha256": "8b877d6761db6b04c21eeeb3d156f9ddbcf90cc0eef1268f01ba3b905c824393"
+      }
+    ],
+    "reason": "Full independent audio000001002 and nine frames including fullsize164 reviewed. Turbo000 retains guessed where medium says guess; medium001002 match. All explanation of vibration transfer, solids/liquids/gases, slinky and eardrum matches source. Raw windows remain complete unchanged; no patches. Source introductory simplification about sound speed retained as source explanation, not independently generalized."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "cc3b1968b099ef1af8c28a469a4608d884b68725a674980ddf195b068af0324b"
+  }
+}

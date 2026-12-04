@@ -1,0 +1,127 @@
+{
+  "id": "2drctdhmJb0",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/up-class-11-physics/x3a9a44f124d01cf7:integration-for-physics-prerequisite/x3a9a44f124d01cf7:definite-integral-as-area/v/properties-of-definite-integrals-2-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/2drctdhmJb0.mp4/2drctdhmJb0.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-23T15:58:18.954062+00:00",
+  "audioDuration": 127.222125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60528,
+      "text": "Do you want to evaluate the definite integral from 3 to 3 of f dx and we're given the graph of y equals f and the area between f and the x-axis over different intervals? Well, when you look at this, you actually don't even have to look at this graph over here because in general, if I have the definite integral of any function f dx from let's say a to the same value from one value to the same value, this is always going to be equal to zero. We're going from 3 to 3. We could be going from negative pi to negative pi. It's always going to be zero. One way to think about it, we're starting and stopping here at 3, so we're not capturing any area. Let's do another one. So here we want to find the definite integral from 7 to 4 of f dx. So we want to go from 7 to 4. So we want to go from 7 to 4. Now you might be tempted to say, okay, well look, the area between f and x is 2. So maybe this thing is 2."
+    },
+    {
+      "startTime": 60528,
+      "endTime": 120078,
+      "text": "But the key realization is, this area only applies when you have the lower value as the lower bound and the higher value as the higher bound. So the integral from 4 to 7 of f dx, this thing, this thing is equal to 2. This thing is depicting that area right over there. So what about this where we've switched it? Instead of going from 4 to 7, we're going from 7 to 4. Well the key realization is, is if you switch the bounds, this is a key definite integral property that's going to give you the negative value. So this is going to be equal to the negative of the integral from 4 to 7 of f dx. And so this is going to be negative and we just figured out the integral from 4 to 7 of f dx. Well now that is this area. f is above the x axis. It's a positive area. So it is going to be, so this thing right over here is going to be evaluated to positive"
+    },
+    {
+      "startTime": 120078,
+      "endTime": 127222,
+      "text": "But we have that negative out front. So, our original expression would evaluate to negative 2."
+    }
+  ],
+  "manifestSha256": "84a3519869c73b52e0f891412c2774e0d1d06c980514dbbccd8624834284cafa",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "d722b28b3f5accb88c1317771c14adca25d62713b35eda3793014fa73fca1024",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "3c1df83e44e94f7af653d825177db761413008240d633a17cb18a91868c64d82",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "a568d6ca25732336f143773564426c34de0bdd89c51cca96f527277b9519015b"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "72c42099be2deb2f42fdd2efa3cd1b0d77b00de44863769e5b3f2e6423f6f072",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "ac4f2492f1597b3a206379eccd9fcb1c1a79871e32b1342498de2fefd8eb6b69"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "de7f7525a06223c86207a8fd8ee15fedce18f547c213a010254c70971b036ad2",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "52dbd005213852a8f9fd496d1ce7d88866bba29617d108b417d058c3dd59300d"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "2drctdhmJb0",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/2drctdhmJb0.mp4/2drctdhmJb0.mp4",
+    "sourceVideoSha256": "8e987f937139c9cb6c58831bf3c3e0b5e249784813e5f04cc059752de1bdcc37",
+    "checkedAt": "2026-11-23T15:58:18.949502+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "3c1df83e44e94f7af653d825177db761413008240d633a17cb18a91868c64d82",
+      "local-chunk-001.json": "72c42099be2deb2f42fdd2efa3cd1b0d77b00de44863769e5b3f2e6423f6f072",
+      "local-chunk-002.json": "de7f7525a06223c86207a8fd8ee15fedce18f547c213a010254c70971b036ad2"
+    },
+    "retainedTextSha256": "dfd649ceb94a15690ee1aa988eae2275b8cdcecd81ab3f9d413e1c0154eaaf1c",
+    "frames": [
+      {
+        "second": 5,
+        "file": "review-5.png",
+        "sha256": "9f231468c9c822f85b5e8670ce1221dd668259dec98a0bbf7886438f479cd39a"
+      },
+      {
+        "second": 35,
+        "file": "review-35.png",
+        "sha256": "289c84fd32b10aeadc4e83ab2d836e68152926faf45646016e214aa5573949d8"
+      },
+      {
+        "second": 65,
+        "file": "review-65.png",
+        "sha256": "2c513e84b6b04d9d85e6fa29b5ad6951c18a62f1438220e05e4e9856cdfe0120"
+      },
+      {
+        "second": 95,
+        "file": "review-95.png",
+        "sha256": "8a2e7add85b5128eab524ae19a85cb27283780aacb62fc188ff5cfdabfa317ec"
+      },
+      {
+        "second": 125,
+        "file": "review-125.png",
+        "sha256": "b16b788ac6a67c7e2b40720177605f9a8fc59b997df210d51e0f680e07d799c1"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 35,
+        "text": "The first source board displays \u222b from 3 to 3 of f(x) dx = 0 and the general equal-bound statement \u222b from a to a of f(x) dx = 0. These are written expressions from the board, separate from the raw generated notation."
+      },
+      {
+        "second": 125,
+        "text": "The final source board displays \u222b from 7 to 4 of f(x) dx = \u2212\u222b from 4 to 7 of f(x) dx = \u22122. The separate expression at the right is \u222b from 4 to 7 of f(x) dx = 2. The shaded region between 4 and 7 is labelled 2. This check preserves the written bounds and signs without repairing the raw boundary break after positive."
+      }
+    ],
+    "reason": "Read all three complete selected English window outputs and inspected five spread source frames plus enlarged35and125second frames. Preserve every output word, repeated phrases and boundary breaks unchanged. Separate board checks give equal-bound zero and reversed-bound negative2 notation only."
+  },
+  "boardCorrections": [
+    {
+      "second": 35,
+      "text": "The first source board displays \u222b from 3 to 3 of f(x) dx = 0 and the general equal-bound statement \u222b from a to a of f(x) dx = 0. These are written expressions from the board, separate from the raw generated notation."
+    },
+    {
+      "second": 125,
+      "text": "The final source board displays \u222b from 7 to 4 of f(x) dx = \u2212\u222b from 4 to 7 of f(x) dx = \u22122. The separate expression at the right is \u222b from 4 to 7 of f(x) dx = 2. The shaded region between 4 and 7 is labelled 2. This check preserves the written bounds and signs without repairing the raw boundary break after positive."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "dfd649ceb94a15690ee1aa988eae2275b8cdcecd81ab3f9d413e1c0154eaaf1c"
+  }
+}

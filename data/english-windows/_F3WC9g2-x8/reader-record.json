@@ -1,0 +1,201 @@
+{
+  "id": "_F3WC9g2-x8",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/mh-grade-8-science/x0f256b8de9c7cf34:force-and-pressure/x0f256b8de9c7cf34:force/v/force-has-direction-and-magnitude",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/_F3WC9g2-x8.mp4/_F3WC9g2-x8.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-29T17:08:35.685939+00:00",
+  "audioDuration": 74.7093125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 50000,
+      "text": "I have this container of water and I will push this container to the left. That means I will apply a force on it to the left as a result of which it will move. And it does. Now I will pull this container to the right and the container starts moving to the right. That means I am applying a force in the right direction. Now can the container be moved to the right if I apply a force to the left. Think about it. No, right? That's not possible. So this shows that in order to move an object in a certain direction, it is necessary. It is important to apply a force on it in that direction. So this shows that force has a direction. Now look at this empty bucket, let's say you are holding this."
+    },
+    {
+      "startTime": 50000,
+      "endTime": 74709,
+      "text": "empty bucket so you're applying some force and now let's say you are holding a bucket full of water again you have to apply some force right in which case will more force be required I'm sure you will say that more force is required to lift a bucket full of water than an empty bucket now this shows that force also has a magnitude"
+    }
+  ],
+  "manifestSha256": "0ef7dc583175f7aeed78a9d24255b598fa65c89fb8c3322227572ceb4124b947",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "34f8c34612e3ff5093953ee07847d5dffd509821e0635800ece4142a163dc6a6",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "e85dc6ee39dc508e9ac658aaf6391a7f7ad21fd2519507a39f7bf26453596f53",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "ecbec32169371a231bd779022f58900b18247f5d804709e33532b259525e3b35",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "7c928595f534aa2ece0dabe52d2975a439ea3d1937dccac35e6b04a6928d6187",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "ab0472e13593d9a1e9c81c3fb407505fa72e288c2de7792930a2b41d028c61fd",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "_F3WC9g2-x8",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/_F3WC9g2-x8.mp4/_F3WC9g2-x8.mp4",
+    "sourceVideoSha256": "fd23ffbeab182654b99e6aa3733e26c54df75363ed42a0e5fb6bb4349b15acda",
+    "checkedAt": "2026-11-29T17:08:35.685939+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "e85dc6ee39dc508e9ac658aaf6391a7f7ad21fd2519507a39f7bf26453596f53",
+      "turbo-chunk-001.json": "7c928595f534aa2ece0dabe52d2975a439ea3d1937dccac35e6b04a6928d6187"
+    },
+    "retainedTextSha256": "ef2a37e715c18081caa5e59134a66370e76f289e0a963f745301b71e3f8fcb41",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "dd3878298978ca95c4bc7900fe5c64b7f33ae3fe0657673293c179ea14a72336"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "2638f44c12933eb5c82734d4501274ee2b9598df5e891789ce28d07508ae70a7"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "2fa5e7039d7b751a439e7ed5278ea4f3d5d1c62894edfcd790963017610d50d7"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "94bbab16bfeda4c204df2aba101db067b8eaf8d07c1b62447cf2b7159908553d"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "3175b3a834a736da608137084ba582b19020ac05d996afe36893d0ccc927a5ac"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "4623056b0b2bb5b480bab7bfa6fe801e238eb0577f188a0ef540dc9ac7468bad"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "5dbbbb04a707ebb722dd51ac00c2e8bb77b68ad76ffa7727e29640e4f34fe846"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "79c6c9797160cef8ab0b6cc2c0d615624afc95d8e7506fca7a3de3b939090f4f"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "5eb7217926185979807073a9efaf2f46db4373282fb1b94fc2c30dee32a649fb"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "f4bc56aa8a89d307112764022c8bac417819b13b655c6ae1e4b0593f5ceae83a"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "413923dc85d69b11a12d16a5a2ea97d1b39e484acb0dfc1ebb14528e21a28049"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "bac8b31b1f9eea82e0e622e2ea7c43abde5abe115d530109bc0bde6ba3ff5c8e"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "4c0b112202c7182d82429f9343320c4e07a5df2d0524d5b2c76b070897aa8499"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "4c0b112202c7182d82429f9343320c4e07a5df2d0524d5b2c76b070897aa8499"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "4c0b112202c7182d82429f9343320c4e07a5df2d0524d5b2c76b070897aa8499"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "4c0b112202c7182d82429f9343320c4e07a5df2d0524d5b2c76b070897aa8499"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "23971fa084eef6d569e35f48bdbdb336dba67db2f0d81366525b4b0239a978ef"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "91040c642cdfb3a0c839976aad33f96a6e753111111e30b8a2f37be55e088257"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "ad0d7f38e918772651bca2a2d6be292cf1e0eaae960af6590b244b84297845b0"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "193e9102051d785f885c3d18b3ac1ba7b401fdb9121352984e127dd3375f0256"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "28e662f58b6b3acae6ebace186168ac58fcda64a2f8b7f3365a53036a7cce869"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "129d8a1ef47d734fa232f692b4c83acf7e4a3a680f8dd77c18342fb9de636f1a"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "129d8a1ef47d734fa232f692b4c83acf7e4a3a680f8dd77c18342fb9de636f1a"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "9244f032abedd74c95fb1e5eabf29eb76d5e48d250736251d1b7594bb0193993"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "2a73e8c01ac78a0f2147dcff9d9bb19707e2d9ed801bce9199acf57472e3b7f8"
+      }
+    ],
+    "reason": "Both complete unchanged turbo windows independently compared with their corresponding source audio renders. Full instruction, directional terms, container movement, empty/full bucket comparison and concluding magnitude match. Differences only punctuation/case, contractions and numeric notation. All25 source frames at3second intervals0-72 inspected: left/right arrows and bucket comparison match. No patches or source notes."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "ef2a37e715c18081caa5e59134a66370e76f289e0a963f745301b71e3f8fcb41"
+  }
+}

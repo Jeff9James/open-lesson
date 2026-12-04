@@ -1,0 +1,288 @@
+{
+  "captionTracks": [
+    {
+      "kind": "asr",
+      "languageCode": "en",
+      "name": {
+        "simpleText": "English (auto-generated)"
+      }
+    }
+  ],
+  "capturedAt": "2026-11-23T09:55:04.025Z",
+  "duration": "536",
+  "kind": "YouTube auto-generated captions",
+  "panel": "\n  \n  \n  \n  \n    \n      Transcript\n      \n    \n    \n    \n  \n  \n  \n  \n  \n  \n\n\n\n\n\n\n  \n    \n      \n    \n    \n      \n    \n  \n\n  \n    \n      \n    \n    \n      \n    \n  \n\n  \n    \n      \n    \n    \n      \n    \n  \n\n  \n    \n      \n    \n    \n      \n    \n  \n\n\n\n\n\n",
+  "segments": [
+    {
+      "text": "This is a picture of Isaac Newton, super famous British mathematician and physicist. This is a picture of a",
+      "time": "0:00"
+    },
+    {
+      "text": "Gotfrieded Linenets, super famous or maybe not as famous but maybe should be famous German philosopher and",
+      "time": "0:07"
+    },
+    {
+      "text": "mathematician and he was a contemporary of Isaac Newton. These two gentlemen together were really the founding fathers of calculus and they did some of",
+      "time": "0:14"
+    },
+    {
+      "text": "their most of their major work in the late 1600s. And this right over here is Usain Bolt, Jamaican sprinter who's",
+      "time": "0:23"
+    },
+    {
+      "text": "continuing to do some of his best work in 2012. And as of early 2012, he's the fastest human alive. And he's probably the fastest human that has ever lived.",
+      "time": "0:31"
+    },
+    {
+      "text": "And you might have not made the association with these three gentlemen.",
+      "time": "0:41"
+    },
+    {
+      "text": "You might not think that they have a lot in common, but they were all obsessed with the same fundamental question. And this is the same fundamental question that differential calculus addresses.",
+      "time": "0:45"
+    },
+    {
+      "text": "And the question is what is the instantaneous rate of change of something? And in the case of Usain Bolt, how fast is he going right now?",
+      "time": "0:57"
+    },
+    {
+      "text": "Not just what his average speed was for the last second or his average speed over the next 10 seconds. How fast is he going right now? And so this is what differential calculus is all about.",
+      "time": "1:05"
+    },
+    {
+      "text": "Instantaneous rates of change. Differential calculus.",
+      "time": "1:14"
+    },
+    {
+      "text": "Newton's actual original term for differential calculus was the method of fluctions, which actually sounds a little bit fancier, but it's all about",
+      "time": "1:21"
+    },
+    {
+      "text": "what's happening in this instant. And to think about why that is not a super easy problem to",
+      "time": "1:28"
+    },
+    {
+      "text": "address with traditional algebra, let's draw a little graph here.",
+      "time": "1:35"
+    },
+    {
+      "text": "So on this axis, I'll have distance. I'll say y is equal to distance. I could have said d is equal",
+      "time": "1:41"
+    },
+    {
+      "text": "to distance but we'll see is especially later on in calculus d is reserved for something else. We'll say y is equal to",
+      "time": "1:49"
+    },
+    {
+      "text": "distance and in this axis we'll say time and I could say t is equal to time but I'll just say x is equal to time. And so",
+      "time": "1:58"
+    },
+    {
+      "text": "if we were to plot Usain Bolt's distance as a function of time well at time zero he hasn't gone anywhere. He is right over there. And we know that this",
+      "time": "2:05"
+    },
+    {
+      "text": "gentleman is capable of traveling 100 m in 9.58 seconds. So after 9.58 seconds, we'll assume that this is in seconds",
+      "time": "2:13"
+    },
+    {
+      "text": "right over here. He's capable of going 100 m. And uh so using this information, we can actually figure out his average",
+      "time": "2:21"
+    },
+    {
+      "text": "speed. Let me write it this way. His average speed is just going to be his change in distance over his change in time.",
+      "time": "2:29"
+    },
+    {
+      "text": "And using the variables that are over here, we're saying y is distance. So this is the same thing as change in y",
+      "time": "2:45"
+    },
+    {
+      "text": "over change in x from this point to that point. And this might look somewhat familiar to you from basic algebra. This is the slope between these two points.",
+      "time": "2:52"
+    },
+    {
+      "text": "If I have a line that connects these two points, this is the slope of that line.",
+      "time": "3:02"
+    },
+    {
+      "text": "The change in distance is this right over here. change in y is equal to 100 m",
+      "time": "3:06"
+    },
+    {
+      "text": "and our change in time is this right over here. So our change in time is equal to 9.58 seconds.",
+      "time": "3:14"
+    },
+    {
+      "text": "We started at zero, we go to 9.58 seconds. Another way to think about it, the rise over the run, you might have heard in your algebra class, it's going",
+      "time": "3:22"
+    },
+    {
+      "text": "to be 100 m over 9.58 seconds. So this is 100 m over 9.58 seconds. And the slope is essentially just rate of",
+      "time": "3:31"
+    },
+    {
+      "text": "change. Or you could view it as the average rate of change between these two points. And you'll see if you even just follow the units, it gives you units of",
+      "time": "3:40"
+    },
+    {
+      "text": "speed here. It would be velocity if we also specified the direction. And we can figure out what that is. Let me get the calculator out. So let me get the calculator on the screen.",
+      "time": "3:48"
+    },
+    {
+      "text": "So we're going 100 m in the 9.58 seconds.",
+      "time": "4:01"
+    },
+    {
+      "text": "So it's 10.4. I'll just write 10.4. I'll round to 10.4. So it's approximately 10.4. And then the units are meters/s.",
+      "time": "4:07"
+    },
+    {
+      "text": "And that is his average speed. And what we're going to see in a second is how average speed is different than instantaneous speed. How it's different",
+      "time": "4:17"
+    },
+    {
+      "text": "than what the speed he might be going at any given moment. And just to have a concept of how fast this is, let me get the calculator back. This is in",
+      "time": "4:25"
+    },
+    {
+      "text": "meters/s. If you wanted to know how many meters he's going in an hour, well, there's 3,600 seconds in an hour. So,",
+      "time": "4:32"
+    },
+    {
+      "text": "he'll be able to go this many mters, 3,600 times. So, that's how many meters he can, if he were able to somehow keep",
+      "time": "4:40"
+    },
+    {
+      "text": "up that speed in an hour. This is how fast he's going, mh,",
+      "time": "4:47"
+    },
+    {
+      "text": "there's roughly 1,600, and I don't know the exact number, but roughly 1,600 m per mile.",
+      "time": "4:55"
+    },
+    {
+      "text": "So let's divide it by 1,600.",
+      "time": "5:02"
+    },
+    {
+      "text": "And uh so you see that this is roughly a little over 23 about 23 and 12 mph. So this is approximately and I'll write it",
+      "time": "5:06"
+    },
+    {
+      "text": "this way. This is approximately 23.5 mph",
+      "time": "5:14"
+    },
+    {
+      "text": "and relative to a car not so fast but relative to me extremely fast. Now, to see how this is different than instantaneous velocity, let's think",
+      "time": "5:22"
+    },
+    {
+      "text": "about a potential plot of his distance relative to time. He's not going to just go this speed immediately. You know, he's not just going to go as soon as the",
+      "time": "5:32"
+    },
+    {
+      "text": "gun fires. He's not just going to go 23 and 1/2 mph all the way. He's going to accelerate. So, at first, he's going to start off going a little bit slower. So,",
+      "time": "5:39"
+    },
+    {
+      "text": "the slope is going to be a little bit lot lower than the average slope. He's going to go a little bit slower, then he's going to start accelerating. And so",
+      "time": "5:48"
+    },
+    {
+      "text": "his speed and you'll see the slope here is getting steeper and steeper and steeper. And then maybe near the end he",
+      "time": "5:56"
+    },
+    {
+      "text": "starts tiring off a little bit. And so his distance plotted against time might be a curve that looks something like this. And what we calculated here is",
+      "time": "6:03"
+    },
+    {
+      "text": "just the average slope across this change in time. What we could see at any given moment the slope is actually different. In the beginning he has a slower rate of change of distance. Then over here then he accelerates over here.",
+      "time": "6:11"
+    },
+    {
+      "text": "It seems like his rate of change of distance which would be roughly or you could you could view it as the slope of the tangent line at that point it looks higher than his average and then he",
+      "time": "6:22"
+    },
+    {
+      "text": "starts to slow down again. When you average it out it gets to 23 and 1/2 mph and I looked it up. Usain Bolt's instantaneous velocity his peak",
+      "time": "6:30"
+    },
+    {
+      "text": "instantaneous velocity is actually closer to 30 mph. So the slope over here might be 23 whatever miles hour but the",
+      "time": "6:38"
+    },
+    {
+      "text": "instantaneous his fastest point in this 9.58 seconds is closer to 30 mph. But you see it's not a trivial thing to do.",
+      "time": "6:47"
+    },
+    {
+      "text": "You could say okay let me try to approximate the slope right over here.",
+      "time": "6:55"
+    },
+    {
+      "text": "And you could do that by saying okay well what is the change in y over the change of x right around this. So you could say well let me take some change",
+      "time": "6:59"
+    },
+    {
+      "text": "of x and figure out what the change of y is around it or as we go past that. So you get that but that would just be an approximation because you you see that",
+      "time": "7:06"
+    },
+    {
+      "text": "the slope of this curve is constantly changing. So what you want to do is see what happens as your change of x gets smaller and smaller and smaller. As your",
+      "time": "7:13"
+    },
+    {
+      "text": "change of x gets smaller and smaller and smaller. You're going to get a better and better approximation. Your change of y is going to get smaller and smaller and smaller. So what you want to do, and",
+      "time": "7:22"
+    },
+    {
+      "text": "we're going to go into depth into all of this and study it more rigorously, is you want to take the limit as delta x",
+      "time": "7:30"
+    },
+    {
+      "text": "approaches zero of your change in y over your change in x.",
+      "time": "7:37"
+    },
+    {
+      "text": "And when you do that, you're going to approach that instantaneous rate of change. You could view it as the instantaneous slope at that point in the",
+      "time": "7:45"
+    },
+    {
+      "text": "curve or the slope of the tangent line at that point in the curve. Or if we use calculus terminology, we would view that",
+      "time": "7:52"
+    },
+    {
+      "text": "as the derivative. So the instantaneous slope is the derivative. And the notation we use for the derivative is a dy over dx.",
+      "time": "8:00"
+    },
+    {
+      "text": "And that's why I reserve the letter y.",
+      "time": "8:11"
+    },
+    {
+      "text": "And then you say, well, how does this relate to the word differential? Well, the word differential is relating. This d is a differential. Dx is a differential. And one way to",
+      "time": "8:13"
+    },
+    {
+      "text": "conceptualize it, this is an infinitely small change in y over an infinitely small change in x. And by getting super",
+      "time": "8:21"
+    },
+    {
+      "text": "super small changes in y over change in x, you're able to get your instantaneous slope. Or in the case of this example,",
+      "time": "8:29"
+    },
+    {
+      "text": "the instantaneous speed of Usain Bolt right at that moment. And notice, you can't just put a zero here. If you just",
+      "time": "8:36"
+    },
+    {
+      "text": "put change in x is zero, you're going to get something that's undefined. You can't divide by 0. So we take the limit as it approaches zero.",
+      "time": "8:44"
+    }
+  ],
+  "sourceUrl": "https://www.youtube.com/watch?v=RYWCZNasP2w",
+  "title": "Newton, Leibniz, and Usain Bolt | Grade 11 | Physics | NCERT | Khan Academy (IN accent)",
+  "videoId": "RYWCZNasP2w"
+}

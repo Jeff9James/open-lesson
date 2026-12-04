@@ -1,0 +1,131 @@
+{
+  "id": "3__8ZUc3R2E",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/tg-math-class-12-board-exam-revision-with-pyqs/xc31c139d76ecd0b3:integral-calculus/xc31c139d76ecd0b3:definite-integrals/v/area-between-curve-and-y-axis-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/3__8ZUc3R2E.mp4/3__8ZUc3R2E.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-23T18:59:24.201239+00:00",
+  "audioDuration": 207.7866875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 58841,
+      "text": "So right over here, I have the graph of the function y is equal to 15 over x, or at least I see the part of it for positive values of x. And what I'm curious about in this video is I want to find the area not between this curve and the positive x-axis, I want to find the area between the curve and the y-axis, bounded not by two x values, but bounded by two y values. So with the bottom bound of the horizontal line y is equal to e, and an upper bound with y is equal to e to the third power. So pause this video and see if you can work through it. So one way to think about it, this is just like definite integrals we've done, where we're looking between the curve and the x-axis. But now it looks like things are swapped around. We now care about the y-axis. So let's just rewrite our function here, and let's rewrite it in terms of x. So if y is equal to 15 over x,"
+    },
+    {
+      "startTime": 58841,
+      "endTime": 119987,
+      "text": "That means if we multiply both sides by x, xy is equal to 15. And if we divide both sides by y, we get x is equal to 15 over y. These right over here are all going to be equivalent. Now, how does this right over help you? Well, think about the area. Think about estimating the area as a bunch of little rectangles here. So that's one rectangle and then another rectangle right over there and then another rectangle right over there. So what's the area of each of those rectangles? So the width here, that is going to be x, but we can express x as a function of y. So that's the width right over there. And we know that that's going to be 15 over y. And then what's the height going to be? Well, that's going to be a very small change in y. The height is going to be dy. So the area of one of those little rectangles right over there, say the area of that one right over there, you could view as, let me do it over here, as 15 over y dy. And then we want to sum all of these little rectangles from y is equal to e, all the way to y is equal to e to the third power."
+    },
+    {
+      "startTime": 119987,
+      "endTime": 180176,
+      "text": "So that's what our definite integral does. We go from y is equal to e to y is equal to e to the third power. So all we did, we're used to seeing things like this, where this would be 15 over x dx. All we're doing here is this is 15 over y dy. So let's evaluate this. So we take the antiderivative of 15 over y and then evaluate at these two points. So this is going to be equal to antiderivative of 1 over y is going to be the natural log of the absolute value of y. So it's 15 times the natural log of the absolute value of y. And then we're going to evaluate that at our endpoints. So we're going to evaluate it at e to the third and at e. So let's first evaluate at e to the third. So that's 15 times the natural log, the absolute value of the natural log of the absolute value of e to the third power minus 15 times the natural log of the absolute value of e."
+    },
+    {
+      "startTime": 180176,
+      "endTime": 207787,
+      "text": "So what does this simplify to? The natural log of e to the third power, what power do I have to raise e to to get to e to the third? Well, that's just going to be 3. And then the natural log of e, what power do I have to raise e to to get e? Well, that's just 1. So this is 15 times 3 minus 15. So that is all going to get us to 30. And we are done. 45 minus 15."
+    }
+  ],
+  "manifestSha256": "345b1b970afdff69f59f64c77e05c6cf02bd7c408b2e3a970e84c2cba16dbd19",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "3765cfd04afdd9a99f5278c4d239921f2caa22d97465b0b0f7266ab2bcc85de0",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "d4584cae2f21bc696a11c5b6dfb3f93a92a627fc70fde86f69d2e67dbf944365",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "bd7a09fb067efffa7095997871e8ff49fabedc5b011af39296969d1b55c9d999"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "0d7f4a3865a9d44010b1ff2a113b56399798c3072b77c85f7782e947ee2b7c63",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "b155c6dee18a95ffe5656ee3255b64cea70ce38283d2acc0a43566f53de208a1"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "2b4ec11617a3e376a4e52e40113ac467844745a89af05aa3c03f5e261ed68f0d",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "d0ef1b2a6ed28390dfc480906a829de0fa3653d22c4b60540a833923041ad0e4"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "69e4467143fbd642adb6fbd237a5b6883e51da2acbad6b45235a8bf8d7926ba9",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "f7fa2fc66635d4a8b1a0b1de5ee9e327c8c73966a382006a0584c0a9ca20564d"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "3__8ZUc3R2E",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/3__8ZUc3R2E.mp4/3__8ZUc3R2E.mp4",
+    "sourceVideoSha256": "0a5812c2cb11da08304269d30077d1b88e36ff79fe6a35368e5af87feec80a92",
+    "checkedAt": "2026-11-23T18:59:24.194047+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "d4584cae2f21bc696a11c5b6dfb3f93a92a627fc70fde86f69d2e67dbf944365",
+      "local-chunk-001.json": "0d7f4a3865a9d44010b1ff2a113b56399798c3072b77c85f7782e947ee2b7c63",
+      "local-chunk-002.json": "2b4ec11617a3e376a4e52e40113ac467844745a89af05aa3c03f5e261ed68f0d",
+      "local-chunk-003.json": "69e4467143fbd642adb6fbd237a5b6883e51da2acbad6b45235a8bf8d7926ba9"
+    },
+    "retainedTextSha256": "f826f8d3798cdd4275ea5afba05d89293993ad30d5392794acd045436213f434",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "f67a3cdc0e0feeca31627af5d058e3a29a9ce1379443e8188ae7c94a3eca5d2b"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "f6e2b1314dc8fcefee2737a0f5d09b8cea9c1d66fe4c5c1e3a5cc44f564e1e97"
+      },
+      {
+        "second": 100,
+        "file": "review-100.png",
+        "sha256": "bc2a074c1f967267f612603c0101150d1957d582b891d91f6dd6accefe8d003b"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "bdc9debc6f5242d5b0ebcbbb62259a5671b54b7ce46924c9100226db84db8593"
+      },
+      {
+        "second": 205,
+        "file": "review-205.png",
+        "sha256": "983585dd8d22da57d526d824f7d44545968b34431fecbd7b1b48a5b9123a3ef6"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 205,
+        "text": "The source board displays y = 15/x, xy = 15 and x = 15/y. The shaded region is bounded by the curve, the y-axis and the horizontal lines y = e and y = e\u00b3. Horizontal rectangles are labelled with width x(y) = 15/y and height dy. The displayed integral is \u222b from e to e\u00b3 (15/y) dy = [15 ln|y|] from e to e\u00b3, followed by 15 ln|e\u00b3| \u2212 15 ln|e| = 30. This note records the visible notation only; the raw generated wording remains unchanged."
+      }
+    ],
+    "reason": "Read all four complete English outputs covering207.7866875seconds and inspected five spread source frames plus enlarged205second final board. Preserve every raw word and boundary, including repeated natural-log wording. Separate board note records only the displayed bounds, rectangle labels, equations and result."
+  },
+  "boardCorrections": [
+    {
+      "second": 205,
+      "text": "The source board displays y = 15/x, xy = 15 and x = 15/y. The shaded region is bounded by the curve, the y-axis and the horizontal lines y = e and y = e\u00b3. Horizontal rectangles are labelled with width x(y) = 15/y and height dy. The displayed integral is \u222b from e to e\u00b3 (15/y) dy = [15 ln|y|] from e to e\u00b3, followed by 15 ln|e\u00b3| \u2212 15 ln|e| = 30. This note records the visible notation only; the raw generated wording remains unchanged."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "f826f8d3798cdd4275ea5afba05d89293993ad30d5392794acd045436213f434"
+  }
+}

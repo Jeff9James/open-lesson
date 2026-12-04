@@ -1,0 +1,127 @@
+{
+  "id": "FFImmoC3EYs",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/up-class-9-bridge/x27a9f6658c8b5c27:factorisation/x27a9f6658c8b5c27:untitled-17/v/which-monomial-factorization-is-correct-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/FFImmoC3EYs.mp4/FFImmoC3EYs.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T01:42:22.143806+00:00",
+  "audioDuration": 121.811875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60101,
+      "text": "Theodore and Claire were each asked to factor the term 24x to the fifth as the product of two monomials. Their responses are shown below. So, Theodore factored 24x to the fifth as being equal to 8x third times 3x squared and Claire factored 24x to the fifth as being equal to 4x times 6x to the fourth. And then they ask us which of the students factored 24x to the fifth correctly. So, I encourage you pause the video and see if you can figure this out. Which of them factored it correctly? Alright, now let's first look at Theodore. So, he factored it into these two monomials, 8x to the third and 3x squared. Well, let's just see if we were to multiply these two things, do we get 24x to the fifth? So, if you multiply 8 times 3, you do indeed get 24. And then all you have to do is multiply the x terms or the powers of x. You have x to the third times x squared."
+    },
+    {
+      "startTime": 60101,
+      "endTime": 121812,
+      "text": "That indeed does equal x to the fifth. So, Theodore did factor it correctly. This is one factorization, I guess you would say, of 24x to the fifth. Now, let's look at Claire. So Claire, if we were taking just the coefficient, 4 times 6 is indeed equal to 24. And then if we were to look at the powers of x, we have x to the first power here, times x to the fourth power, which is going to be x to the fifth power. So Claire also factored it correctly. And this just goes to show you that there's more than one possible factorization of a monomial like 24x to the fifth. I could come up with another one. I could write something like 24x to the fifth. I could say that that is 12x to the third, times what would have to be left. 12 times 2 is 24. So 2x squared. That's another possible factorization. So clearly there's more than one way to factor this monomial into two other monomials."
+    }
+  ],
+  "manifestSha256": "b0d1446cc1dc3b09b6e6bb6129c3a49dda1bfbb340d331daf99502a98296c870",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "aaeea2c5e9fcfad3b78e636964ba144e8d96048b2838291cfb9293909de27822",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "a0dea645ec306464d6a33238c9a5309684940023d9c2235bf5e0996fc88381d7",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "8186d342fccddff488087b8f89ae2d2bf1bebb220f3adc7d98b706e1fecb2201",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "9896885be6391e7fcea514b396b1d3d28c66fa8ec3cec31e72e72b3d3c018bb8",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "0259e14d84a14f24c314dc4fc18a816db896783dbf6392362e8b985c0a3c5541",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "dabe4563f2af24bc0054e2f11494de03410671da94cb95b56a7852cb90d43930",
+        "reason": "Omitted audible So before he factored; retained unchanged, not used"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "FFImmoC3EYs",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/FFImmoC3EYs.mp4/FFImmoC3EYs.mp4",
+    "sourceVideoSha256": "a604e0fe562e22ad6f2448798878b39cff493c57d022d4c6f43911ce5865ebc8",
+    "checkedAt": "2026-11-28T01:42:22.143806+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "a0dea645ec306464d6a33238c9a5309684940023d9c2235bf5e0996fc88381d7",
+      "medium-chunk-001.json": "9896885be6391e7fcea514b396b1d3d28c66fa8ec3cec31e72e72b3d3c018bb8"
+    },
+    "retainedTextSha256": "0e2456b297f464ff9915cf163990b3be2a4fc0e97d20ef9de351c94f8d55d094",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-001.png",
+        "sha256": "64f1c98345ad8a8d112f079cff70fc41308eff8f9f85613e142e2130a36758ca"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "5b212f7f7c7bf6d7e057be87ca363d14474f62b3f00b8fd34594e2480efb05ef"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "afe0bc9faf0e9ebba0af72fa668e575daeb9a0bb63f60d0b5f76a64e228a36c9"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "95a259d285dfff152cd9e7d0ddd534d6993d7968d4d11c9e204436d0463bdb37"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "fd35e4c47f930e1d1fefbadee8463453b6800a4aa3cdd1dd39d49be959332591"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "e3112c4ed7f617289c7050ee65632f0573722284c003b28dc34271e5ae500327"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "107ab53e4405e95fb73e8c48047690c8f4d59fc54998aec968cfcde8db9e86e6"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "a3115a512df071f96a98e8cab9749f4d082a1a724ac16380633b3d2b41905cfd"
+      },
+      {
+        "second": 121,
+        "file": "review-121.png",
+        "sha256": "3181e5721aa5337afd560e19065b16ac0b52c68f9bb33d1f15b7855bce3ed438"
+      }
+    ],
+    "reason": "Full source audio in both windows and nine overview frames reviewed. Complete unchanged turbo000 and medium001 preserve the full explanation, all exponents, coefficients and all three factorizations. Source opening says eight x third as retained. Medium000 omitted the audible So before he factored; retained unused. No word patches. Both boundaries detected silence."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "0e2456b297f464ff9915cf163990b3be2a4fc0e97d20ef9de351c94f8d55d094"
+  }
+}

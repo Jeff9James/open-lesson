@@ -1,0 +1,297 @@
+{
+  "id": "EK_G87MGkaQ",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:vector-algebra-ncert-new/x6f66cbee9a2f805b:addition-of-vectors/v/adding-and-subtracting-vectors-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/EK_G87MGkaQ.mp4/EK_G87MGkaQ.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T21:18:14.224093+00:00",
+  "audioDuration": 414.9333125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 30609,
+      "text": "So let's get some practice and hopefully a little bit of intuition for adding and subtracting two-dimensional vectors. So let's say that I have vector a and let's say that its x component is, I don't know, 3 and its y component is negative 1. And let's say we also have a vector b. Vector b. And let's say that its x component is 2 and let's say its y component is 3. Now, let's first think about what would a+b =?"
+    },
+    {
+      "startTime": 30609,
+      "endTime": 59746,
+      "text": "A+B is equal to what? And I encourage you to pause the video and think about what this would be. Well, the convention is, is if we're taking the sum of two vectors, we can just add up their x, their x components to get our new x component and up their y components to get the new y component. So the x component of vector A+vector B is going to be 3+2. That's going to be the x component which we know is 5."
+    },
+    {
+      "startTime": 59746,
+      "endTime": 90072,
+      "text": "And the y component is going to be negative 1. Negative 1 plus 3. Negative 1 plus 3. And so the resulting vector is going to have an x component of 5 and a y component of negative 1 plus 3 is equal to 2. Alright? That was pretty straightforward. Now instead of adding them, let's think about what would happen if we subtract them. So let's think about what vector a minus vector b would be. And I suspect that you might be able to"
+    },
+    {
+      "startTime": 90072,
+      "endTime": 120278,
+      "text": "guess or at least think about what would happen if you subtract vector b instead of adding vector b. Well, as you might have guessed, instead of adding the corresponding components, we subtract it. So our x component is going to be the x component of a minus the x component of b. Because it's vector a minus vector b. So our x component is going to be 3 minus 2. 3 minus 2. And our y component is going to be the Y component of"
+    },
+    {
+      "startTime": 120278,
+      "endTime": 149983,
+      "text": "a, negative 1, minus the y component of b. So minus 3, minus 3, and so the resulting vector is going to be, is going to be the vector 3 minus 2. The x component is going to be 1, and then the y component of negative 1 minus 3 is negative 4. Now what I just showed you, this is the convention for adding and subtracting two-dimensional vectors like vectors a and b. Let's think a little bit about how we can visually depict"
+    },
+    {
+      "startTime": 149983,
+      "endTime": 180521,
+      "text": "what is going on. So let's first visually depict adding vector a and vector b. So let me draw some axis. And so my so this could be there's my y axis. Let's see. Let's see. The highest y value I get to is the highest y value I get to is three. And the lowest is negative four. And then so let me draw the x axis someplace. Whoops, didn't mean to do that. I did the zoom by accident. Alright, so the x-axis, put it right over there."
+    },
+    {
+      "startTime": 180521,
+      "endTime": 210149,
+      "text": "There's my x-axis and let's see the highest x value is 5, the lowest is 3. Actually I could just focus on the, I could just focus on the, let me just focus on the right hand side. So that's y and then let me do x looking like that. X axis and now let's see vector a is 3, negative 1. So 1, 2, 3 and negative 1. If we want to just visualize it in standard form, we could put its initial point at the origin."
+    },
+    {
+      "startTime": 210149,
+      "endTime": 238025,
+      "text": "and its terminal point at the point 3, negative 1. And so we could draw it like that. We could also shift it around as long as it has the same magnitude and direction, we could shift it around. So that right there is our vector A. Now vector B, 2, 3. We could have its initial point at the origin and just, we could draw it like this. So the x-coordinate is 2. Y-coordinate 1, 2, 3."
+    },
+    {
+      "startTime": 238025,
+      "endTime": 269223,
+      "text": "So its terminal point could be there. So we could just draw it like this for vector B. But if we're going to add vector B to vector A, like we have right over there, what we want to do is shift vector B over so that it's, I guess you could say, tail starts at A's head or its initial point starts at A's terminal point. So let's do that. So if we start right over here, we're going to go two in the X direction. So we're going to go two more in the X direction and we're going to go three in the Y direction. So one, two, three. So we're going to end up right over there. So notice"
+    },
+    {
+      "startTime": 269223,
+      "endTime": 300034,
+      "text": "this is the same vector, vector b, I've just shifted it over, has the same magnitude and same direction as what I had drawn before, as that vector right over there. I have just shifted it down into the right. And now we do this. So this is vector a, I'm adding vector b, I put the initial point of vector b at the terminal point of vector a, I've shifted it over right over there. So now I can figure out the resulting vector a plus b, the resulting vector a plus b,"
+    },
+    {
+      "startTime": 300034,
+      "endTime": 330751,
+      "text": "by going from the initial point of A to the terminal point of B. So it's going to start here and then go over there and notice this vector I'm going 5 in the x direction and 2 in the y direction. This is the vector 5, 2 right over there. That is vector A plus vector B. But also think about what happens when we do A minus B. Well, we could still have vector A just like we drew it. But now, instead of putting..."
+    },
+    {
+      "startTime": 330751,
+      "endTime": 358966,
+      "text": "vector b's tail or initial point at the terminal point of vector a, we would want to put negative b. So negative b would just be have the same magnitude, but it will be in the opposite direction. So instead of going 2 to the right and 3 up, we would go 2 to the left, 3 down. So just 2 to the left and 1, 2, 3 down. And we would end up right about there. And so if you subtract a minus b, that's the same thing as a plus negative b."
+    },
+    {
+      "startTime": 358966,
+      "endTime": 392803,
+      "text": "So negative B is going to look something like this. It's going to be the exact opposite direction. It's going to look like that. And so there, if you start at the initial point of A and get to the terminal point of the negative B now, this is all hand-drawn, so it could be a little bit more precise. Notice, we get to the point 1, negative 4. 1, negative 4. So this vector right over here, let me do that in a different color. This brown, whoops, that's not what I wanted to do. This brown vector right over here, that is the vector A minus vector B. And then this white one, actually let me do this in another color as well, this magenta vector right here."
+    },
+    {
+      "startTime": 392803,
+      "endTime": 414933,
+      "text": "That is A plus vector B. So hopefully that makes sense. And if you, given the components, you're just, if you're adding the vectors, add the corresponding components. If you're subtracting the vectors, well, if you're subtracting B from A, subtract B's components. Corresponding components from the corresponding components of A."
+    }
+  ],
+  "manifestSha256": "b365e163c90bbf0d0bb7fa9d00e0465b782e7242aaa31dc25e22c5c10286e342",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "ce92de417a6cc9e2e8082c6842eac1638b5ec42e1a07035d6adba3026c80bdec",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "db77e708263c11a04b2524b2efd753c064e66f3ae812e21ffef28df90d33a9ed",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "9b30409e4dd1fde6e5ed8d45f5f374cfc978764e324146c151c423a39bee9578"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "43cd16d69fbc8abeb9ad6ea66658d075fa09c3c5cc64f1e850cd9006b5a71b15",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "52bc04ed84ca76ffc1696189a04b5ecfd563ed15dfab553cbe524e1695de5e5d"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "205b3606446d337775f515f2a538d92d7e10f3167df64b54d52b6611b2c2d837",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "61581ef7bd9e83ea9a9f0b58cbd576da1ebcd8f0c4b5e8f695b62c344209d56a"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "cf3cda0a3cd7f92424d8cb40d9cc1b18b91fa05b0b6f0dc41dd3611f86f18c3f",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "0b9d7e07ffad882c2bea39628b362353cfb176809597971b815d5d504db06866"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "47364f37970d37733d81558dc1a767a233362b70a763dca5b8e8ca690fc13da5",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "f1382a92acc605e6ed16a4a8cc60f3e12309818a01aa1c54e2bf05e02969eff8"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "f705088d6307e8cb7c3bab30669e83b341fb176e4b6be4088546e237a65fbc10",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "8bb63ffbb9490c69782e6264a8a156bf692e22c5f389b0d128968252b0088219"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "bb4405e75dfca1fe010b61f72fe0db3c984265497e4e2234e3cacf43a3299d23",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "499996a6a68a6fa3c1e26f98532fda4ff4b47cf3d894373c91221b5b05ae5afd"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "aadccd1ed4573a32ffad56501aabdd1ded446ff3c0db4f019bbed1f9d0a40beb",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "6bd57ab66346b2c7dde4d5f496d50941c3d305a4835791421a95942535b453d9"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "70e0e742c3c1df2046e6ea97c36156b170731f83a19ee26569efee7b2700f6d6",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "40d5bcbcc4e3ef392b1a09d4f99c02a889959f82a6920f87cb69a7c51c000363"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "50f40b6a9a912388c0d78bf206277d5ffa6eee7a1cdad94f03a284b09c9c0896",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "db587e3f012704aae3cc66f1dc5726ab34248e03d53e1b7f95d5bf7aabe24046"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "076af7bdc1d7c1c697d78dcb9223b7369773b59dcfe6dd245fd4b7b275abca25",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "07dd7d32b49e879eb039e185099cc2f7cd983a8de505e016774cba45d4db0668"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "fe058a8ca2a56d4128983b1fab720c822c1543edf78b7391b50e337ecbdb5e97",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "73a7ed2fd39967f93037f863be99c501ef839127115597d9250b128cb3e185dd"
+      },
+      {
+        "rawFile": "local-chunk-012.json",
+        "rawSha256": "0479ef3a45b263fc2c63db6c7382fe12cd20a06a012c1780fa00e83635b5276c",
+        "audioFile": "chunk-012.wav",
+        "audioSha256": "11763f63c92b6f86a7214be10299ab16306bdf5b5676740d3204ca660f3414d9"
+      },
+      {
+        "rawFile": "local-chunk-013.json",
+        "rawSha256": "fd06c44da8a71738758393727d0dcc1be7e949480ffdc8f04737640bcc02f851",
+        "audioFile": "chunk-013.wav",
+        "audioSha256": "59012c16680649e088c45fd88ac8d39fe1d5fe43104864bc2b4ddbcb36895bbd"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "EK_G87MGkaQ",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/EK_G87MGkaQ.mp4/EK_G87MGkaQ.mp4",
+    "sourceVideoSha256": "c5dd3dba5ebcb209e6ea9002c3afa03065fc879cb3f01acbbf5333f2386bb841",
+    "checkedAt": "2026-11-24T21:18:14.210794+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "db77e708263c11a04b2524b2efd753c064e66f3ae812e21ffef28df90d33a9ed",
+      "local-chunk-001.json": "43cd16d69fbc8abeb9ad6ea66658d075fa09c3c5cc64f1e850cd9006b5a71b15",
+      "local-chunk-002.json": "205b3606446d337775f515f2a538d92d7e10f3167df64b54d52b6611b2c2d837",
+      "local-chunk-003.json": "cf3cda0a3cd7f92424d8cb40d9cc1b18b91fa05b0b6f0dc41dd3611f86f18c3f",
+      "local-chunk-004.json": "47364f37970d37733d81558dc1a767a233362b70a763dca5b8e8ca690fc13da5",
+      "local-chunk-005.json": "f705088d6307e8cb7c3bab30669e83b341fb176e4b6be4088546e237a65fbc10",
+      "local-chunk-006.json": "bb4405e75dfca1fe010b61f72fe0db3c984265497e4e2234e3cacf43a3299d23",
+      "local-chunk-007.json": "aadccd1ed4573a32ffad56501aabdd1ded446ff3c0db4f019bbed1f9d0a40beb",
+      "local-chunk-008.json": "70e0e742c3c1df2046e6ea97c36156b170731f83a19ee26569efee7b2700f6d6",
+      "local-chunk-009.json": "50f40b6a9a912388c0d78bf206277d5ffa6eee7a1cdad94f03a284b09c9c0896",
+      "local-chunk-010.json": "076af7bdc1d7c1c697d78dcb9223b7369773b59dcfe6dd245fd4b7b275abca25",
+      "local-chunk-011.json": "fe058a8ca2a56d4128983b1fab720c822c1543edf78b7391b50e337ecbdb5e97",
+      "local-chunk-012.json": "0479ef3a45b263fc2c63db6c7382fe12cd20a06a012c1780fa00e83635b5276c",
+      "local-chunk-013.json": "fd06c44da8a71738758393727d0dcc1be7e949480ffdc8f04737640bcc02f851"
+    },
+    "retainedTextSha256": "992f2459b74b4d8102e857521f7e9e0a0bed669ade52a6f49b7d1add98cf1707",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "4a6122c649dfb5d6a0e2f6e09c8a485f6243e7df3ac12093f74bbd14237c579d"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "c6513f08e2f63e4228579a0d09878303eca1c9022ef64320e21da890f85d37c8"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "3d833e90c176cb523ebd08cab703beba27ffd97d1d6726545966beccf081ac37"
+      },
+      {
+        "second": 155,
+        "file": "review-155.png",
+        "sha256": "90648d58b3c62f10c4b217d651a9e95ae157c4d0ed2ea04e5e1015a37d219afa"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "b67b6a244a9d8806b57295c64b8e958dcbb2d7d5f350ff6d723d01a7d4bf6b08"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "634d5773e602399a3bb8e8388dee20a53b03dbe8697c59b3e95f6f9d304d44b7"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "cf546fc308a3354a7f9b3ac868556215d705359c76849014738a2abc0bd44b2a"
+      },
+      {
+        "second": 325,
+        "file": "review-325.png",
+        "sha256": "4f233524d288006bb7691ed15703071d0943a3c900d6d600891346328ea675a1"
+      },
+      {
+        "second": 360,
+        "file": "review-360.png",
+        "sha256": "4bb9db9da63756a217c5cc1067aa8734e6eb4010068bff6dbe7c1afc1845fad3"
+      },
+      {
+        "second": 414,
+        "file": "review-414.png",
+        "sha256": "1954d6d89d81aeabb964d9f85e7739b1cc4b3d989485ba3c7a6ca9d61555f1db"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 155,
+        "text": "The board uses ordered component pairs: a=(3,\u22121) and b=(2,3). It shows a+b=(3+2,\u22121+3)=(5,2) and a\u2212b=(3\u22122,\u22121\u22123)=(1,\u22124). The comma separates x and y components; the minus signs in \u22121 and \u22124 belong to the y components. These are vector component pairs, not scalar totals."
+      },
+      {
+        "second": 325,
+        "text": "For the addition picture, the yellow arrow is a=(3,\u22121). The solid teal copy of b starts at the head of a and goes two units right and three up. The white resultant goes from the original starting point to the head of that shifted b, matching the underlined (5,2). The dashed teal arrow shows the original placement of b at the origin, not another vector to add."
+      },
+      {
+        "second": 414,
+        "text": "In the final picture, the magenta arrow is a+b=(5,2). Subtraction uses a+(\u2212b): from the head of a, the opposite of b goes two units left and three down. The brown resultant from the origin is a\u2212b=(1,\u22124). The source calls the drawing hand-drawn and approximate. The displayed component equations, rather than the apparent arrow lengths or pixel spacing, give the stated coordinates."
+      }
+    ],
+    "reason": "Read all fourteen complete unchanged English windows covering414.9333125seconds. Independently checked opening source audio as English. Inspected spread frames and full155/325/414 boards. Separate board notes preserve ordered pairs, component signs, head-to-tail placement and the final color-labelled resultants, with approximate drawing caveat. Raw unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 155,
+      "text": "The board uses ordered component pairs: a=(3,\u22121) and b=(2,3). It shows a+b=(3+2,\u22121+3)=(5,2) and a\u2212b=(3\u22122,\u22121\u22123)=(1,\u22124). The comma separates x and y components; the minus signs in \u22121 and \u22124 belong to the y components. These are vector component pairs, not scalar totals."
+    },
+    {
+      "second": 325,
+      "text": "For the addition picture, the yellow arrow is a=(3,\u22121). The solid teal copy of b starts at the head of a and goes two units right and three up. The white resultant goes from the original starting point to the head of that shifted b, matching the underlined (5,2). The dashed teal arrow shows the original placement of b at the origin, not another vector to add."
+    },
+    {
+      "second": 414,
+      "text": "In the final picture, the magenta arrow is a+b=(5,2). Subtraction uses a+(\u2212b): from the head of a, the opposite of b goes two units left and three down. The brown resultant from the origin is a\u2212b=(1,\u22124). The source calls the drawing hand-drawn and approximate. The displayed component equations, rather than the apparent arrow lengths or pixel spacing, give the stated coordinates."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "992f2459b74b4d8102e857521f7e9e0a0bed669ade52a6f49b7d1add98cf1707"
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "id": "mIru2cyCrKA",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/up-class-11-physics/x3a9a44f124d01cf7:differentiation-for-physics-prerequisite/x3a9a44f124d01cf7:chain-rule/v/quotient-rule-from-product-rule-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/mIru2cyCrKA.mp4/mIru2cyCrKA.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T02:04:25.418627+00:00",
+  "audioDuration": 284.672,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 30172,
+      "text": "we already know that the product rule tells us that if we have the product of two functions, so let's say f of x and g of x, and we want to take the derivative of this business, that this is just going to be equal to the derivative of the first function, f prime of x times the second function times g of x plus the first function. So not even taking its derivative. So plus f of x times the derivative of the second function. So two terms,"
+    },
+    {
+      "startTime": 30172,
+      "endTime": 62074,
+      "text": "In each term, we take the derivative of one of the functions and not the other, and then we switch. So over here is the derivative of f not of g. Here it's the derivative of g not of f. This is hopefully a little bit of review. This is the product rule. Now what we're essentially going to do is reapply the product rule to do what many of your calculus books might call the quotient rule. I have mixed feelings about the quotient rule. If you know it, it might make some operations a little bit faster."
+    },
+    {
+      "startTime": 62074,
+      "endTime": 90045,
+      "text": "but it really comes straight out of the product rule. And I frankly always forget the quotient rule. And I just re-derive it from the product rule. So let's see what we're talking about. So let's imagine if we had an expression that could be written as f of x divided by g of x. And we want to take the derivative of this business, the derivative of f of x over g of x. The key realization is to just recognize that"
+    },
+    {
+      "startTime": 90045,
+      "endTime": 120536,
+      "text": "This is the same thing as the derivative of, instead of writing f of x over g of x, we could write this as f of x times g of x to the negative 1 power. And now we can use the product rule with a little bit of the chain rule. What is this going to be equal to? Well, we just use the product rule. It's the derivative of the first function right over here. So it's going to be f prime of x times just the second function, which is just g of x to the negative 1 power."
+    },
+    {
+      "startTime": 120536,
+      "endTime": 151186,
+      "text": "plus the first function, which is just f of x times the derivative of the second function. And here we're going to have to use a little bit of the chain rule. The derivative of the outside, which we could kind of view as something to the negative one power with respect to that something is going to be negative one times that something, which in this case is g of x to the negative two power. And then we have to take the derivative of the inside function with respect to x, which is just..."
+    },
+    {
+      "startTime": 151186,
+      "endTime": 179017,
+      "text": "g prime of x and there you have it. We have found the derivative of this using the product rule and the chain rule. Now this is not the form that you might see when people are talking about the quotient rule in your math book. So let's see if we can simplify this a little bit. All of this is going to be equal to, we can write this term right over here as a prime of x over g of x and we could write all of this as"
+    },
+    {
+      "startTime": 179017,
+      "endTime": 208126,
+      "text": "we could put this negative sign out front. We have negative f of x times g prime of x. And then all of that over g of x squared. Let me write this a little bit neater. All of that over g of x squared. And it still isn't in the form that you typically see in your calculus book. To do that, we just have to add these two fractions. So let's multiply the numerator and the denominator here by g ."
+    },
+    {
+      "startTime": 208126,
+      "endTime": 241618,
+      "text": "So that we have everything in the form of g of x squared in the denominator. So if we multiply the numerator by g of x, we'll get g of x right over here. And then the denominator will be g of x squared. And now we're ready to add. And so we get the derivative of f of x over g of x is equal to the derivative of f of x times g of x minus. Not plus anymore. f of x times g prime of x, all of that over g of x squared."
+    },
+    {
+      "startTime": 241618,
+      "endTime": 270995,
+      "text": "So once again, you can always derive this from the product rule and the chain rule. Sometimes this might be convenient to remember in order to work through some problems of this form a little bit faster. And if you wanted to kind of see the pattern between the product rule and the quotient rule, the derivative of one function just times the other function. And instead of adding the derivative of the second function times the first function, we now subtract it. And all that is over the second function squared."
+    },
+    {
+      "startTime": 270995,
+      "endTime": 284672,
+      "text": "whatever was in the denominator, it's all of that squared. So when we're taking the derivative of the function in the denominator up here, there's a subtraction and then we are also putting everything over the second function squared."
+    }
+  ],
+  "manifestSha256": "3c169d2d4d713c85b832564344f484d327dd3ebfdc129d97d023f99952a23f43",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "7e5d4a57cc6c48abfc02a58b234c4eddfbf1cb9a9fd75978b9a96e5fd578a7fb",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "d30bb3dc51f04c48523e1e0e7178d3e70dff3e7a9684dec71027db34fc5f6315",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "ea04b1a1d98724e8adb083db9e1ce35a035ac93316a2c3a3b25f2450b78734f3"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "f5ec6f4e5c4b198ae90da8561c72f420818b01e114490b5de3c4173886c3de6f",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "d06a0d3d91a187ca912fc7a8c1f75a7cf1478be66a389e503da65160fe8d982a"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "b603c77cee914eae8cf79da02d7b2c3eecaa5aab6367b220fcf5b5756f624eba",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "e90dea754fe85e65287cca09a5134873da971f5a3b59c6dab694d7413ba18ef6"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "bbe72551d3b6609b7ee5561a465e2a86e7ece1082979ee2bda8da9f72167aa08",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "310ecb3a5b52a2e7575e7c19ffca426959cf4e4c707e3cb48fe3466f6700eee8"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "0c724f57e4d4aab1ec46f7cf38440aacdf65228139b4408d01991d7784ad6a66",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "7524b81e730131a9e44853bb1cef305a381657b052b14ddc1cc7bf638d58c72a"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "a6915824d28cb4df427ee5ea8ed0dfaba4742fae914eba720d5629f31fb7241d",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "f40fe7724fefcbe635faf5518c0e172651cc89e0e57371700f0655587281ce49"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "7124d9ccda7560cb5cae3e14cdeabda6e4d2f0692c6efd4cee359affa3a85cba",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "914715b79bc2f0d2211adc2281cab2183a8a0356f3bb3bb333b0f12e91bb53e3"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "a5e6ce2fc41efd268e80b26b4490b6595b894f83a812ad81df3714ad0809e241",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "c1c5137f63c499bf37bbd7df7e3c56a84d148e3046fa6bac0f8a63762b51c1b1"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "53ed23883f153dc68b78313945c44bdc37ab3cce2c9dfda7a57619e186881e26",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "91e47cb68d05094076b352c0ab7e229c93af0f4590bc4278b1d89d65df93d115"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "7166cea5e9d34c59a6ac3f6c49caea833db48668795d33f142a734ed1256b870",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "ed16dc85160eb58fae7273fdcc7211a49eb4196c5efe29d9e3b896ce0e7636d5"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "mIru2cyCrKA",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/mIru2cyCrKA.mp4/mIru2cyCrKA.mp4",
+    "sourceVideoSha256": "7a4646c307f619dca2cc496185bca096195d97c89a29e0d0c5c24f5cbe658844",
+    "checkedAt": "2026-11-24T02:04:25.405972+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "d30bb3dc51f04c48523e1e0e7178d3e70dff3e7a9684dec71027db34fc5f6315",
+      "local-chunk-001.json": "f5ec6f4e5c4b198ae90da8561c72f420818b01e114490b5de3c4173886c3de6f",
+      "local-chunk-002.json": "b603c77cee914eae8cf79da02d7b2c3eecaa5aab6367b220fcf5b5756f624eba",
+      "local-chunk-003.json": "bbe72551d3b6609b7ee5561a465e2a86e7ece1082979ee2bda8da9f72167aa08",
+      "local-chunk-004.json": "0c724f57e4d4aab1ec46f7cf38440aacdf65228139b4408d01991d7784ad6a66",
+      "local-chunk-005.json": "a6915824d28cb4df427ee5ea8ed0dfaba4742fae914eba720d5629f31fb7241d",
+      "local-chunk-006.json": "7124d9ccda7560cb5cae3e14cdeabda6e4d2f0692c6efd4cee359affa3a85cba",
+      "local-chunk-007.json": "a5e6ce2fc41efd268e80b26b4490b6595b894f83a812ad81df3714ad0809e241",
+      "local-chunk-008.json": "53ed23883f153dc68b78313945c44bdc37ab3cce2c9dfda7a57619e186881e26",
+      "local-chunk-009.json": "7166cea5e9d34c59a6ac3f6c49caea833db48668795d33f142a734ed1256b870"
+    },
+    "retainedTextSha256": "373944a5fcea2f1b725d2f87a50ea889aa185a8d18cfca4dae32151a621f3714",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "762dff90d3f4959c14ea8e4cbf63a85bdfd5fd613013ca5fb61a2782f00936c1"
+      },
+      {
+        "second": 55,
+        "file": "review-55.png",
+        "sha256": "8ab1e43e1f89bc620ae36676e959d8720fcf75549fe15d7e31e0ae60407e3e44"
+      },
+      {
+        "second": 115,
+        "file": "review-115.png",
+        "sha256": "6e3cd201f143e1b73eaaf95eb8b195d514a5f86c0ea24d2c8a09a4cc313c43b1"
+      },
+      {
+        "second": 175,
+        "file": "review-175.png",
+        "sha256": "6223597a14a4c00d475dd6b02e493ed2af73cc6d078e2306d8e60fad222fe2f8"
+      },
+      {
+        "second": 235,
+        "file": "review-235.png",
+        "sha256": "5fa08b1692770e564ae3f7b8b34579fd8408a2049bb4300c0e1d0f832113051c"
+      },
+      {
+        "second": 282,
+        "file": "review-282.png",
+        "sha256": "2e70ff49d708b33849835fab3384eb362cd7de6015a046f5a7d407cb44f713ab"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 282,
+        "text": "The source board writes d[f(x)g(x)]/dx = f\u2032(x)g(x) + f(x)g\u2032(x). For the quotient it displays d[f(x)/g(x)]/dx = d[f(x)(g(x))^(\u22121)]/dx, followed by f\u2032(x)(g(x))^(\u22121) + f(x)(\u22121)(g(x))^(\u22122)g\u2032(x). The final fraction has numerator f\u2032(x)g(x) \u2212 f(x)g\u2032(x) and denominator (g(x))\u00b2. This note records only the visible primes, signs, powers and fraction grouping, separate from the unchanged generated text."
+      }
+    ],
+    "reason": "Read all ten complete English outputs covering284.672seconds. Full opening audio independently confirmed English. Inspected six spread source frames and enlarged282second final board. Distinct note records the visible product and quotient rule formulas and grouping. Raw recognition wording including a prime in place of f prime remains unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 282,
+      "text": "The source board writes d[f(x)g(x)]/dx = f\u2032(x)g(x) + f(x)g\u2032(x). For the quotient it displays d[f(x)/g(x)]/dx = d[f(x)(g(x))^(\u22121)]/dx, followed by f\u2032(x)(g(x))^(\u22121) + f(x)(\u22121)(g(x))^(\u22122)g\u2032(x). The final fraction has numerator f\u2032(x)g(x) \u2212 f(x)g\u2032(x) and denominator (g(x))\u00b2. This note records only the visible primes, signs, powers and fraction grouping, separate from the unchanged generated text."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "373944a5fcea2f1b725d2f87a50ea889aa185a8d18cfca4dae32151a621f3714"
+  }
+}

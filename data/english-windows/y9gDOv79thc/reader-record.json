@@ -1,0 +1,197 @@
+{
+  "id": "y9gDOv79thc",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ap-statistics/xfb5d8e68:probability-random-variables-and-probability-distributions/xfb5d8e68:summary-statistics-for-two-categorical-variables/v/conditional-relative-frequency",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/y9gDOv79thc.mp4/y9gDOv79thc.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-29T15:16:58.909053+00:00",
+  "audioDuration": 75.5626875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 75563,
+      "text": "\"An animal shelter recorded for each animal \"it took in last year, whether the animal was a dog or a cat \"and whether it was adopted within one week. \"Among the cats, what is the conditional relative frequency \"of those adopted within one week?\" What do you think? Pause the video. All right. So they're saying among the cats. So we're only going to focus on this row right over here, the cat row. And the reason why they're saying conditional relative frequency is we're conditioning it on cats. We're saying among the cats. So what we want to say is, okay, how many of those are adopted within one week relative to the total of that condition, relative to the total number of cats that were adopted? So it's going to be 27 over 27 plus 18, which is 27 over, let's see, that's going to be 27 over 45. Did I do that right? Yeah, seven plus eight is 15. Okay, over 45. And let's see, this is going to be the same thing. If I divide the numerator and the denominator by, if I divide it by nine, I would get 3/5, which is the same thing as 0.60. And we're done."
+    }
+  ],
+  "manifestSha256": "34c39830cac1eeea7bd165b3d2890dfd9f0ad180b053fdbda51693ba4a08f37c",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "9246a2d80038fa7c6da8b18bb84a38bbbcdabbb303a8aa603713b83706a09438",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "1d99adc2cec1e384403c05dc4dcc9c5fde7e1a8d0f83ba51966421b6dee80116",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "9246a2d80038fa7c6da8b18bb84a38bbbcdabbb303a8aa603713b83706a09438",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": false,
+    "unusedAttempts": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "9963c177e4b02282d94a129c96d000ad2da93ca3bdc50c04d30ffafd3c2e21b9"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "y9gDOv79thc",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/y9gDOv79thc.mp4/y9gDOv79thc.mp4",
+    "sourceVideoSha256": "f04ad192a728204be09e8bc7dcf9430c7687538949c6e127861750495a04b6f6",
+    "checkedAt": "2026-11-29T15:16:58.909053+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "1d99adc2cec1e384403c05dc4dcc9c5fde7e1a8d0f83ba51966421b6dee80116"
+    },
+    "retainedTextSha256": "938e7b84748ba2d0f8b195158acda43aaecc783dfc9e67fa296fae513496aa16",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "a9741538c589ad80eec7c65eda8015d46c8ef5ab4e53e8f33c2fe94632e6091c"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "836af3414d8877d148e1b1b55ff789f70e56708fb6e2dcdd2fe2ff4d96ef5e76"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "8a2fe018a7492e1e85207a4a88fbca691aa418b3100cadc0b557fef1fd26968f"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "50a33a050302187de2f1be14117e6a04498cceaa3a25c2ff1336a2a6b45da43b"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "e1deba3ef287998ab77479b2fd94c4ef3b937a3b8576785099ef3a3601cd3497"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "681989192f1438f75dfd3adae0cfdd50b7625c924543d40225e723282e414b24"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "2a918fe79bcb77e95db8a418c699dce27f97ba4a47135cf61bb9b77246d27e4c"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "40f8884b836c1dc078a6faf90619bd8af8a64562f88f092dfe165fc8ec54a564"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "3f4a520cb6559fa4baaba866ef52de1884300c0807de5331aa3d9da0672dbbd1"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "65318c36dd4a7a4235ed56f5db54021720b00c11fc31a33a6c29ec2b0f7e0220"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "982b3e91e93239881ca4b76e6a341c49ff98133ad13fdbb65eeb3c6f275de60a"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "57c3a0e0f64f83bbfbb15c7716961a366703870a750cdb39eee68fa565d579bd"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "1fe566543e19fd3302f7d301576dfbce11669e14710ae8ff5a34a701fbbf6a24"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "f7ce1a0d38a190cba82a3c6da04c563741e4eda1bd5a6ece9c05493c88e0d0f6"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "3b35e40590b6eebee017c92caf1668c57c0e8b3d2c402ee771c1b588cd8cc835"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "ebb4f20530a69000a6032a2e4df9f89385f4414ef41b423aab745d012ddda874"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "b8561774df67f48ee12b5ee84e0b715f7a198d2343459f3f2faaea2e5174450c"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "58ab4e26c8ce3e5aab21acd1ec78d36c21f9252a1a6e7126e2cc7768cde39cf8"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "2371baffc7f627ded57e6ba5028fd6468b027432c1e884fc03271190a1ace21e"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "034df5039620b9a674eb91dfb3f8bc378220898f49287ea585308336d9f682a3"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "0b013272bb471d5c4ec7fe287ab1d21d1e0d39e1fe4c84b9f5d3d0951e68784f"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "be66409572d3591e65be8ea1e014b7d11069943bd9175cfc7705efe03e73e998"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "a54247e91101a9a6609a1e58531cb2df51ae38cd7099fcf2bfd2a83879649d6c"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "dd92a12e4d37efe5e9e22c96cbcd9a90185bb59c455b53ddf28c34110d9a327f"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "9125e00d24daa2aa918a516044933d720131db5744deb55db7982815d4d00d12"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "5b498e3392ffd11e722996c62b24dfa2153d3282286d81c8823d35b7266ad370"
+      }
+    ],
+    "reason": "Complete75.5626875-second source independently rendered and compared. Medium entire unchanged window matches all instructional wording, conditional relative frequency, cat-row restriction,27/(27+18),27/45,division by9,3/5and0.60. Independent12second48-60excerpt confirms Yeah after arithmetic self-check. Full render initially gave Yes, resolved by excerpt. Turbo retained unused due saying/seeing and Okay/Yeah mismatch.26frames every3seconds confirm table counts and all written arithmetic. No patches or source notes."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "938e7b84748ba2d0f8b195158acda43aaecc783dfc9e67fa296fae513496aa16"
+  }
+}

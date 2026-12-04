@@ -1,0 +1,203 @@
+{
+  "id": "-J5KzZJLZJ4",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-6-tg/x47164056520f4c0a:knowing-our-numbers/x47164056520f4c0a:estimation-and-rounding-off-numbers/v/examples-rounding-to-the-nearest-10-and-100-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-J5KzZJLZJ4.mp4/-J5KzZJLZJ4.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T19:41:46.285630+00:00",
+  "audioDuration": 340.16,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60429,
+      "text": "We've got four numbers here. What I want to do is try to round each of these to the nearest 10 and to the nearest 100. So I encourage you to pause the video and try that right now. So let's make two columns. Let's make one first for the nearest 10 and then make another column for the nearest 100. And let's start with 154. So 154, what is the multiple of 10 above 154? Well, it's 160. And the multiple of 10 below 154 is 150. So we're going to round up to 160 or down to 150. Well, when we're rounding to the nearest 10, we need to look at the ones place, one place to the right of the place that we're rounding. So we look at this four in the ones place. Since four is less than five, we round down to 150. Now, let's think about that same number. Rounding to the nearest 100. So 154 to the nearest 100."
+    },
+    {
+      "startTime": 60429,
+      "endTime": 119365,
+      "text": "So now we need to think about if we were to round up, what's the multiple of 100 above 154? 160 isn't the multiple of 100. The multiple of 100 above 154 is 200. What's the multiple of 100 below 154? Well, that's going to be 100. So if we're going to round to the nearest 100, so we look at the 100's place, we'll look one place to the right of that, which is the 10's place. If that place is 5 or greater, we round up. If it's less than 5, we round down. Well, this is clearly 5 or greater, so we round up. So this is interesting. When we rounded to the nearest 10, since we had a 4 in the 1's place, we rounded down. But when rounded to the nearest 100, since we had a 5 in the 10's place, we rounded up to 200. Let's do some more of these. This is fun. So 4,674. The multiple of 10 above that is 4,680. The multiple of 10 below that, 4,670."
+    },
+    {
+      "startTime": 119365,
+      "endTime": 179892,
+      "text": "Remember, we're concerned only with the multiple of 10. So do we round up or down? Well, we're thinking about rounding the tens place. So that's why it's either going to be an 8 if we round up or a 7 if we round down. To figure that out, we look at the ones place. If the ones place is 5 or greater, we round up. If it's less than 5, we round down. It's once again less than 5, so we round down to 4670. Now let's round the same number to the nearest 100. What's the multiple of 100 below this? Well, the multiple of 100 below this is 4600. The multiple of 100 above this is 4700. If we're trying to think about rounding to the nearest 100, we want to look at the tens place. The tens place is 5 or greater, so we round up to 4700. Now let's tackle 9,995. And once again, always try to pause these."
+    },
+    {
+      "startTime": 179892,
+      "endTime": 239668,
+      "text": "if you haven't done so already, to try to do this on your own. So 9,995. What is the multiple of 10 below this? Well, the multiple of 10 below this is 9,990. And what's the multiple of 10 above this? Well, if you increase this by 10, you actually get to 10,000. So you might say, hey, well, isn't this a multiple of 100? And actually, this is a multiple of 1000. It's also a multiple of 10,000. It's all of those. But the multiple of 10 right above 9,995 is 10,000. You just have to add a little bit to this to get to 10,000. Or the multiple of 10 below it is clearly 9,990. 10 more than that gets you to 10,000. So how do we round this? Well, once again, if we're rounding to the nearest 10, we want to look at the one's place. The one's place is 5 or greater. So we round up to 10,000. Now let's round to the nearest hundreds. You should be getting used to this now. To the nearest hundreds, what is the hundreds below this?"
+    },
+    {
+      "startTime": 239668,
+      "endTime": 297914,
+      "text": "Well, it's 9,900. What is 100 above this? The next multiple of 100 above this? Well, if you add 100 to 9,900, you once again get 10,000. So, how do we decide whether to round up or down? Well, we don't look at the one's place anymore. We're now rounding to the nearest 100. So, we want to round to the nearest 100. To do that, we look one place to the right, which is the 10th place. If this is 5 or greater, we round up. If it's less than 5, we round down. It is 5 or greater. So, once again, we round up to 10,000. Now, we have one more, 8,346. The multiple of 10 below it is 8,340. Multiple of 10 above that is 8,350. If we're going to round to the nearest 10, we need to look at the one's place. The one's place is 5 or greater. So, we round up. Now, let's round to the nearest 100, 8,346."
+    },
+    {
+      "startTime": 297914,
+      "endTime": 340160,
+      "text": "The multiple of 100 above this is 8,400. The multiple of 100 below this is 8,300. Notice we're rounding to the nearest hundreds. If we were to round up, the hundreds place becomes a 4. If we round down, the hundreds place stays at 3, but it's followed by zeros. If we want to round to the nearest hundreds, we need to look at the tens place. The tens place here is less than 5, so we round down to 8,300. Notice again, when we round to the nearest tens, we rounded up to 8,350. When we round to the nearest hundreds, we rounded down to 8,300."
+    }
+  ],
+  "manifestSha256": "467b296a7fe346a5b52e5aa87feef130a569f919e75ae81362f77c050c483ad5",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "6c1e59b8f2c028c559f813995540542be3a8fa4e543c124717d28c4fc2c64926",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "15fb24b6855d4de7c61449fd7ee47193819cd7a23a5a1cf09239f7006d15d0a7",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "0dda7b51f9578dde4221d4a7e2b8ca8f6bdeccabe95c6335a43698b2e4e2fa40"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "dbf0ec26ff14e115309197ad096957bcc965144f110b3705b4b064bb27d2b523",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "cab3801873a5e4a4ab8dff906a1ac458153a641a0314abe28f00a0d3176d6d38"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "c11dcec15ff04cd1609b5820c200a9b75d9c9b2dcc3d705cba8f93d02aeb94e6",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "b64e2c126343c77c70ca564933e4eab21fb21ffc55c38eddc65858d16c34b946"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "8d8b6c373c7690163d9c767ab2bd681d6ed3e49649fe5319045fd25e3bea5f6d",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "9fd0813a1597e423f95a4b93963c0f29fc6e8a2d3ccef49fb0221000b4f3382f"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "dff58c34ee12d3cbb18ad9ecfbcc5cf3c05a6de56c78b9f3fc4d5665ba43b7f4",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "fcf02e21d1badc83c76d3584847aa3aeb88b7d155893e11b1f75e165abbccbfe"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "8c771cab389d3ed22de252b12980318a8e64343c25e2d21fc47c8f6a55722e32",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "bfb4d5be2d7209c0f7cc6844397b5d2f90064718f2fe4797dafae1135480834d"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-J5KzZJLZJ4",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-J5KzZJLZJ4.mp4/-J5KzZJLZJ4.mp4",
+    "sourceVideoSha256": "62ecfbfce5fb275bb6db7bfd016eb83ac8d9dbcd1b6c29913c6bda1cd5f67a7e",
+    "checkedAt": "2026-11-25T19:41:46.274114+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "15fb24b6855d4de7c61449fd7ee47193819cd7a23a5a1cf09239f7006d15d0a7",
+      "local-chunk-001.json": "dbf0ec26ff14e115309197ad096957bcc965144f110b3705b4b064bb27d2b523",
+      "local-chunk-002.json": "c11dcec15ff04cd1609b5820c200a9b75d9c9b2dcc3d705cba8f93d02aeb94e6",
+      "local-chunk-003.json": "8d8b6c373c7690163d9c767ab2bd681d6ed3e49649fe5319045fd25e3bea5f6d",
+      "local-chunk-004.json": "dff58c34ee12d3cbb18ad9ecfbcc5cf3c05a6de56c78b9f3fc4d5665ba43b7f4",
+      "local-chunk-005.json": "8c771cab389d3ed22de252b12980318a8e64343c25e2d21fc47c8f6a55722e32"
+    },
+    "retainedTextSha256": "394e1cec5073def3f35279bba5932c116f77549aee96a8e08c3249a51764ac6b",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "dd909f9dafa647a618e7860e2b39352e39deac1ed7a77ad8c46bc12de9c4ff0b"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "e4c75247680a1faded94ece7d162f13046799c1fe36dfe9b646e84d1ae9ce135"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "df19a653b07330afadc86826123e69312498d9db807a068435d8ee9c5137c1d3"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "0713f6ec33b81c43d74c898dbcecd89d9a34af07860e2d0c42f4f35049167376"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "590b765f0e9bc81d37bcdd2d4a7d930430f2ed66dd75ba2065e0645a5ec90c1a"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "7af8af170c23646c76b9158bd9991bf5f3540680198c54147cd45aa96e1f6ceb"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "248b7f779593f13813c3ea5f2ac21c765af91f1eb2bce6ffe69ad236c5ed38fc"
+      },
+      {
+        "second": 210,
+        "file": "review-210.png",
+        "sha256": "35f204dd04126e942a5ed589c035d089a462e0358a3505815ae1e5e18b93d857"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "b92e7ec5ebbd2f099dc785d81ebc2bc69f00f490270b47fd35579801748df9e1"
+      },
+      {
+        "second": 270,
+        "file": "review-270.png",
+        "sha256": "b49a64988e42548af1e476fa5d8090e8d54cb89a2d7930301930a0312b4a0617"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "e7ae4cca910e53fa2e687e46d16e20f9b2a7e0dc2a8e0a16b581db003808fd32"
+      },
+      {
+        "second": 330,
+        "file": "review-330.png",
+        "sha256": "393ef6533577ca8290aadafa43caf4b0030a54d64980affafde9e04adde16648"
+      },
+      {
+        "second": 339,
+        "file": "review-339.png",
+        "sha256": "cd34af80eac3b3adab420337b059267e56e50280cf0270c9ad2201b4bfb90578"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 180,
+        "text": "The source board shows 154 rounded to 150 in the nearest-10 column and 200 in the nearest-100 column. For 4,674, the marked results are 4,670 and 4,700, respectively. These are separately checked board values; the raw audio text below is unchanged."
+      },
+      {
+        "second": 330,
+        "text": "The completed source board shows 9,995 rounded to 10,000 in both columns. For 8,346, it shows 8,350 to the nearest 10 and 8,300 to the nearest 100. The deciding digit for the nearest-100 examples is in the tens place, not the tenths place. This separate board note clarifies the automatic transcript wording without editing it."
+      }
+    ],
+    "reason": "All6complete unchanged turbo windows read. IndependentEnglish p0.999870.13spreadframes inspected with fullsize90,180,240,330. All5internalcuts source-silence. Separate sourceboard numbers and tens-place notation only;rawunchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 180,
+      "text": "The source board shows 154 rounded to 150 in the nearest-10 column and 200 in the nearest-100 column. For 4,674, the marked results are 4,670 and 4,700, respectively. These are separately checked board values; the raw audio text below is unchanged."
+    },
+    {
+      "second": 330,
+      "text": "The completed source board shows 9,995 rounded to 10,000 in both columns. For 8,346, it shows 8,350 to the nearest 10 and 8,300 to the nearest 100. The deciding digit for the nearest-100 examples is in the tens place, not the tenths place. This separate board note clarifies the automatic transcript wording without editing it."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "394e1cec5073def3f35279bba5932c116f77549aee96a8e08c3249a51764ac6b"
+  }
+}

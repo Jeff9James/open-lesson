@@ -1,0 +1,231 @@
+{
+  "id": "S7pwkV1SWEE",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/bmc-grade-7-science/x2dc8db125f483583:static-electricity/x2dc8db125f483583:attracting-neutral-objects/v/activity-foil-leaf-electroscope-static-electricity-middle-school-science-khan-academy",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/S7pwkV1SWEE.mp4/S7pwkV1SWEE.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-29T22:32:52.273709+00:00",
+  "audioDuration": 89.07175,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 46000,
+      "text": "In this video we'll look at a simple demonstration of an aluminium foil electroscope. We take two pieces of aluminium foil and string them into a copper wire. That copper wire is run through the lid of a glass jar and then we set things in place. If you notice carefully, part of the copper wire is sticking out of the lid. Right? Okay. Now, if I took a plastic plate and rubbed it against the fur of an animal, electrons from the fur get transferred to the plate. That leaves the plate with an excess negative charge and it leaves the fur with an excess positive charge. If you look carefully, you'll notice that these two pieces of aluminium foil move away"
+    },
+    {
+      "startTime": 46000,
+      "endTime": 89072,
+      "text": "from each other the moment the plate is brought close to the top end of the copper wire. Why does that happen? Well, when you bring this negatively charged plate near the top end of the copper wire, the electrons at the top end experience repulsion due to the negatively charged plate and they move towards the aluminium foil. That leaves an excess positive charge at the top end of the copper wire. Now because there's an excess negative charge at the aluminium foil, both the pieces of aluminium foil get repelled because both of them have negative charge and we know that like charges repel. So that's the logic of how this entire setup works."
+    }
+  ],
+  "manifestSha256": "884a282acc86c8c8513e8d4c7dfdc5f6f23ab3bfdb07bf3f396b3d66ab1bbc99",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "d9816631f735d58431524255b67fe86af30ee8212155921a38a1c094a57d7091",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "78d4014074d1a792c40fd0d18cf65129241259914d8a03b6987019d80aa200f7",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "1f65773c1a6609513ea8a318a58ec50b75db120394661b64020775e543a6a4e3",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "d9e94748064c43a1bb0f381084841aae1f7467c101240cd21c55013fee262d2f",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "5fda0bd862e6240b0e6dc0863cccae1e7df627f9de86d4342fc6481f412202bb",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": false,
+    "unusedAttempts": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "69ba533aa2a45859af49f78dd3abef454d62c654fd3c0592726c8e83aa090e95"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "S7pwkV1SWEE",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/S7pwkV1SWEE.mp4/S7pwkV1SWEE.mp4",
+    "sourceVideoSha256": "1f6dd4e816015779dec4c5191f51f22034e91195a8065692c56a430c7f93e7bf",
+    "checkedAt": "2026-11-29T22:32:52.273709+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "78d4014074d1a792c40fd0d18cf65129241259914d8a03b6987019d80aa200f7",
+      "medium-chunk-001.json": "d9e94748064c43a1bb0f381084841aae1f7467c101240cd21c55013fee262d2f"
+    },
+    "retainedTextSha256": "c79de990a1fb57308dd4179483dcde03eff1f381433505e9b7d154cf2713d973",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "9eadc37a46dfb0b192d137fa83580968be4d5be3f549c4d368dab58cbafda784"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "0288dfd9538196d43b6dd502a3bc497a993dfc8d3e69b783957de5869c95929f"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "4969aa6ec53bf6d7831bebe4de6eb599dc2f56fd00c869b936d11f74b2370824"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "66258f2c60757a0af862c2cf2b45bdadeda232e30d24c7a8f46004ff947787da"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "e5dd3d9e039528a910a0ee3214ee9557953a5818cf17f23e74e6b714b52189c6"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "eb6c9cb3540fc355b7ee002fb75d41465861d075438b013cb4798f9fc1a2c2c6"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "8d5455db1ef55bb5c41fa350b20c279246ba3552c557cf795a7f31f8774187f4"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "c1336110c925111519ff72ea23f317071ba22ad90ef14eb056c58fb73ace4351"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "1f7cdfb27ecb57ac47cdaaeadb7cb747f45ee6507b8bdebab7b45cfdc1e4fbd2"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "250b513ec073a16993068595af86738272ac1db52201a4ce8565b294ceb5dd24"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "a59a70e10fdab7b29be2ec5e0cd7554f0e27224414b8e7d6e4decce4bfbeded5"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "ee0684cac9b7a84f693fed3eba40e23f56ef3e98693f53d0bcee5db90c542c65"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "e6dabcc78a1bea412234e62eb3ca347b4fc9c4b2d399e9b93255a61df06a9e1e"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "c902afc523930acb39f51c49b7e93043b1943cb489a56f57cb4daf247a8d21e3"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "ed81eee6ea8220b91e3e3a8181ad5ac9f1bf17f45ba050f988617246080c43b4"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "ad249d72d20147c77783390517f503281efce278e313c898dcd682e1b177be74"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "69564f006c0b1bd724c46e00c4f4445a26feda159e8299bfb4ee53eb095659a5"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "2b3bce74ae9af36e561f497b74b4395b8314c01c46ac7b33f57d741f31424a3b"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "73ebe4844f0094ed38358bd140d34856656d0443bba6f3f53e33a5cd546acf10"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "66e16b28b4241b076c13be1570a061f19c3d1e4131a7a41aabbdd8f2c11fe442"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "781107ca28a7ce142474ba58799b28e190c77a6ba2ebcf00156f77cadb807ab9"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "5c7112c232b3faebed9a99e327a9fd58dfd63a389237d565af95109cf179eb33"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "dd846cb1ca48cfd6a4194469e7290c51875a207c982f15c7050846599aaecb3d"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "8bc823634cfff2b7be627c1aac664b966c80276a0f7eb6669e29893760881cbc"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "7544b8b09df6586ea57adc17ef9cab92e758e03e49957b2793bea667898fe831"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "f19585b6e66c639419cdd2bb1dcb93e17259e124a58b63f557d6eef7a5e0f7ac"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "a3bba3ba77b9603c67d699da97c01703a996415a096949d7211ba28104b0bd3c"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "e590d3120e1d84698967bdfe4ea47aa0b5aad6c8dec205893231815c4b602e0b"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "eedb3163ef4d10ac59252cc5d464dc29a1f181cc67ff45b4af813178fb767809"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "ba6bad7e8807ef6b833513e16af4a3576518d6cf54ddeaf031d995c88b0c9455"
+      }
+    ],
+    "reason": "Complete89.07175second source audio independently read and all30frames0-87 visually inspected. Whole unchanged turbo first46second window restores opening we will contraction and avoids medium hallucinated lid of copper wire at boundary. Whole unchanged medium final43.07175second window continues from each other exactly, with no missing or repeated clauses. All electron transfer, charge signs and repulsion explanation match. Aluminium/aluminum spelling difference only. No text patches. Both first window alternatives retained."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "c79de990a1fb57308dd4179483dcde03eff1f381433505e9b7d154cf2713d973"
+  }
+}

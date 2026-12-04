@@ -1,0 +1,158 @@
+{
+  "id": "nZj4CO0MGzo",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/mh-grade-7-science/xdd6af5ad326262c4:measurement-of-physical-quanities/xdd6af5ad326262c4:basics-of-measurement/v/units-ind",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/nZj4CO0MGzo.mp4/nZj4CO0MGzo.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-27T22:11:21.625058+00:00",
+  "audioDuration": 191.10025,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59448,
+      "text": "Did you know that communication is actually one of the most important things in science? As we discover cool things, we need to be able to share them with others. And when we're talking about data and measurements with other scientists, we need to make sure we're on the same page. So how do we do that? Well, one of the most fundamental ways is to use units. We use units whenever we talk about things like position, where an object's located, or how long something is. Its mass, how much matter it's made up of. Or its motion, which refers to how the object is moving. Well, you probably hear units every single day. For example, you've grown, let's say, an inch and a half in the past year. Or that tree, which is standing tall in the distance, has a height measuring approximately 25 feet. And maybe you went swimming in a 25 meter pool. And we're just going to pretend that the pool is a rectangle because"
+    },
+    {
+      "startTime": 59448,
+      "endTime": 120138,
+      "text": "As you can tell from my tree, my artistic skills are not that great. Anyway, this brings up a super important point about why we use units. I just used three examples of length measurements with three different units. And these units are inches, feet and meters. Imagine if I didn't attach a unit to any of these measurements. You grew one and a half. Wait, one and a half what? Meters. Um, one and a half hands? Hmm, but whose hands are we talking about? Yours or mine? That could make a big difference. Well, let's just imagine their hands for now. It helps us get a clearer idea of the amount or size we are talking about by providing a reference point for measurement. So a meter is always used to measure length and we know exactly how long a meter is. That way, whenever we try to say that something is two meters long, no one has to guess how big that is. Any measurement or data point always needs to have a unit"
+    },
+    {
+      "startTime": 120138,
+      "endTime": 179900,
+      "text": "or else it's just a meaningless number. To avoid any confusion, in science we use what are called SI units. SI units are the international system. Could there be any more letters in this word? System used by scientists all over the world? Well, use meters to describe position or length, kilograms for mass, and if we're talking about the motion of something, meters per second. So these are the units that we use to describe position, mass, and motion. And while this is the agreed upon scientific unit system, you should be aware that other systems do exist which means things can very easily get very confusing if you forget your units. And you might be thinking, oh come on, who actually gets confused and mixes up different units of measurement? Well, it actually happens more often than you think. Even rocket scientists have done it. I mean, a Mars orbiter actually ended up crashing entirely because of a simple mix-up."
+    },
+    {
+      "startTime": 179900,
+      "endTime": 191100,
+      "text": "in units which led to a major miscalculation in its trajectory. So, remember to use your units and have a good day."
+    }
+  ],
+  "manifestSha256": "4da4f482e4b28039cce0b1860c060f289297694c85f1bc0f049377c01564adc3",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "5530ec2849363592f1d22a8313b7d34bb5c4073d18ca79b82a418ce8f0fa7a10",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "96bd3f5cbd7586aba6cebfbd40afd3bf497e20fa83ac347bc168e53991f58c05",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "b9d6e601ed634fcf33c9e7de9feadcf91149266b6245f925a8fa7c9afd848cff",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "aefc5ad8fb77ad856ec85a29562b0e0be17c018c7d2e00cdc067d4a308c12c93",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "3a476ed5d39726be4f7f9de56db8e7f575544dc25a364294303ca46a5deb5f76",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "84d62d30d488bdaaa763d01f5fd4ea2689f23c7e77d66a546142f4e519dd1185",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "963f5cb399bcdefb1059744a88de6988a3ba1bc52bdf36814201c54cdfa9c18a",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-003.json",
+        "rawSha256": "e7cd6d2fc0154f2806b81131e54074e37ca25d711cd9d0254e15a2e1c06a09c0",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "282b2df30be78c3506550a61ea815a2326df3a9b86d8ce172c0195c69ddd10a3",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "2111deeb09782419313fbdb0c651905490b007e945e63aa1cfef6b3bcf5322ac"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "47f241cc3c3591594c0c876b2f5d70055cb9551902368a9ff2122aa2241da512"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "nZj4CO0MGzo",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/nZj4CO0MGzo.mp4/nZj4CO0MGzo.mp4",
+    "sourceVideoSha256": "8a2af7a8071e9cff64f6d2caa7e14b91fca1580bef6f666e9b271b5702068345",
+    "checkedAt": "2026-11-27T22:11:21.623332+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "96bd3f5cbd7586aba6cebfbd40afd3bf497e20fa83ac347bc168e53991f58c05",
+      "turbo-chunk-001.json": "aefc5ad8fb77ad856ec85a29562b0e0be17c018c7d2e00cdc067d4a308c12c93",
+      "medium-chunk-002.json": "84d62d30d488bdaaa763d01f5fd4ea2689f23c7e77d66a546142f4e519dd1185",
+      "medium-chunk-003.json": "e7cd6d2fc0154f2806b81131e54074e37ca25d711cd9d0254e15a2e1c06a09c0"
+    },
+    "retainedTextSha256": "963229bef0300bc9105baf09743e25e29202f421182d720a348ac19d1f146089",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-001.png",
+        "sha256": "910f8612d2d89c2ec9aa3cff8a3460e5ef14ef0639609d61857e348080e5bbcd"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "8a6992df365098f90cc494f2642012e09a73b0a52e2b9f58e827a09bd0d18d28"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "75e26cd15d70246668e5889c43d671459a5460de32f6d440ff525f0d448bdcac"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "61649ac845b456e1e8bdd264a6b797ce9046f41c1bb0958654a316b270636fa0"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "b1595e3dc8f3aa62afb7f3b9ea4a080c68ba2087de7305a563d3db694d1da4e1"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "4e7b76236866c72cb1d8ec741b3a9f60d1dc1596f04e3a0619036176efd03f6d"
+      },
+      {
+        "second": 143,
+        "file": "review-143.png",
+        "sha256": "4acff963604fc1b110674f8ef5452b8dab34badd8e591cabb9e85ce742fdbe96"
+      },
+      {
+        "second": 167,
+        "file": "review-167.png",
+        "sha256": "e6ebcdad86345ed83c866e1355a1438c75aea5f2ca1639d1983a6ed256d53c88"
+      },
+      {
+        "second": 190,
+        "file": "review-190.png",
+        "sha256": "d75b7d57525cbc9d1aaa53cede6d8ae0f5fd24066bf184fc8cd10edc4b27bc5c"
+      }
+    ],
+    "reason": "All four full source audio windows, nine overview frames and fullsize167 reviewed. Turbo000001 and medium002003 preserve the complete explanation, unit examples, aside while writing system and Mars-orbiter example. Source grammar retained. Unused medium000 has way instead of ways; medium001 invents final of the same size and omits hmm. All alternatives retained. All cuts detected silence. No text patches."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "963229bef0300bc9105baf09743e25e29202f421182d720a348ac19d1f146089"
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "id": "Icjec-HRspE",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-1-ncf/x2d5c3431f095f37d:fun-with-numbers/x2d5c3431f095f37d:numbers-21-to-30/v/using-ginladi-to-count-numbers",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/Icjec-HRspE.mp4/Icjec-HRspE.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-27T08:49:48.860102+00:00",
+  "audioDuration": 177.7255625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59954,
+      "text": "Hello, have you seen something like this before? It's called a Ginladi. It's a string with beads or clips on it. Look closely, the beads are in different colors. Red, blue, red, blue. Why? Because after every 10 beads, the color changes. This helps us see how many 10s we have without counting all the beads one by one. Isn't that interesting? The beads on a Ginladi can help us count numbers quickly. Each bead means one number. And because they are grouped in 10s, we don't need to count every bead from the start. Let's start with the number 11. We know that."
+    },
+    {
+      "startTime": 59954,
+      "endTime": 120103,
+      "text": "11 is made of one 10 and one 1. So first we look for one full group of 10 that is one color set. From there we count one more bead. So 10 and 1 makes 11. So let's clip the number right here. Now we want to find the number 27. Let's see. So how many 10s and 1s are there in 27? 2 full 10s and 7 1s. So we have to find first group of 10 and then second color group of 10 and then count 1, 2, 3, 4, 5, 6, 7 beads. that's where the"
+    },
+    {
+      "startTime": 120103,
+      "endTime": 177726,
+      "text": "27 goes. Let's try one more number 44. So, how many tens and ones in 44? 4 tens and 4 ones. So, we find 4 full colored groups that's 40 and we count 4 beads more. 1, 2, 3, 4. That's where 44 goes. So, for any number, start by thinking how many tens and how many ones are there. Then count along the Ginladi. So, here is the trick we used. First we count in tens and then we add the ones. This way you will never get confused and you can find the number quickly. Bye-bye."
+    }
+  ],
+  "manifestSha256": "8e0163e9c72a2a888d3df8e863a0d87433f448b2dc14bd36ba5cabc9b763efeb",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "8a88ccc51048143e0385d1da31aca5d31ea8bb0b752ee51c1e15ccecd9a111dc",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "310942d568f8c98e82bf4f90684b24952ab18dc5720e8ed33c6eb0ad95e57748",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "63809aa0f7dab63ee17c7f575859466851e4147087d092e2a7c523501ba14e42",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "354f5ca43289931ed30ba4d2f18491d0e09972eb04e336071e33a33365804382",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "d7ad1d9f59e52944cb11e3b0c57256dfaf3e566c5596bd1e0931a631dd33b341",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-002.json",
+        "rawSha256": "82592f35f5f699b69bec0b3bc1f002ade5944b77185db5cb01c7b35ec3c687ee",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "6f279cca6724c215be624453ac1ac3d3ddadac5c11565880df808ddafb1dd52a",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "b2825a80dfff9bb950cc0704fa2bd2cc6fc9da9a1b99c55008c689b0047a119e"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "ea20022d9753b41b90e5d0ad7741a5cc741de0bfc1152af03726a1464f44025a"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "Icjec-HRspE",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/Icjec-HRspE.mp4/Icjec-HRspE.mp4",
+    "sourceVideoSha256": "6f8f90ef40848399aefcf09485a9e89efd603010712fce022151e184bd7667d9",
+    "checkedAt": "2026-11-27T08:49:48.725446+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "310942d568f8c98e82bf4f90684b24952ab18dc5720e8ed33c6eb0ad95e57748",
+      "turbo-chunk-001.json": "354f5ca43289931ed30ba4d2f18491d0e09972eb04e336071e33a33365804382",
+      "turbo-chunk-002.json": "82592f35f5f699b69bec0b3bc1f002ade5944b77185db5cb01c7b35ec3c687ee"
+    },
+    "retainedTextSha256": "417ae83efbb65fe65b90ec5a35e7dafabac13e66ee7e4e1fedcc7964b979476b",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-001.png",
+        "sha256": "f73b33ec01250d7b93a0f2911f1fc87747cd5411396b2a13a40d1cd9a19363ae"
+      },
+      {
+        "second": 22,
+        "file": "review-022.png",
+        "sha256": "27dc4d9e82be99c7b70eb305b41ce43519a2b4198f6f51b0e63f18931871376e"
+      },
+      {
+        "second": 44,
+        "file": "review-044.png",
+        "sha256": "79b53ff038c11acac252fa6524bb662eafa2304474d96e63423919bc28172bcd"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "2123abe073d030923f26e34280e1bcc667f60deda9582f56af5d24a8a46bbd95"
+      },
+      {
+        "second": 88,
+        "file": "review-088.png",
+        "sha256": "131f5716f39104a26feb96eb30e06b2fd1ed5235e5bb74ca57e3414580df4565"
+      },
+      {
+        "second": 110,
+        "file": "review-110.png",
+        "sha256": "206c50496e3a0c81df07d367c3d2ccd8d320ab4e7759497d43fd97c7264757c5"
+      },
+      {
+        "second": 132,
+        "file": "review-132.png",
+        "sha256": "88340d63f9ac3d9a01d2d1ff80246c1518994648cbac1e2617fb666562f2a86f"
+      },
+      {
+        "second": 154,
+        "file": "review-154.png",
+        "sha256": "3acc5e8e49b0c82c422239cbc7c9ed833f3b1f27da26e6f6b47e2c0d1c930079"
+      },
+      {
+        "second": 176,
+        "file": "review-176.png",
+        "sha256": "d38880f3e078a9946b110a33cf725d7af59ba24c5b6f12febdf039582cc4b0ed"
+      }
+    ],
+    "reason": "Full independent audio000001002 and nine source frames including fullsize176 reviewed. Medium000 and turbo001002 match complete source teaching. Turbo001 preserves that is where medium001 substitutes an abbreviation; turbo002 preserves Ginladi where medium002 splits the term. Place-value expressions one 10 and one 1 mean one ten and one one, confirmed by audio and explicit source board. Count values, group colors and 11/27/44 examples match. Whole raw windows unchanged; alternatives retained; no text patches."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "417ae83efbb65fe65b90ec5a35e7dafabac13e66ee7e4e1fedcc7964b979476b"
+  }
+}

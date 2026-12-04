@@ -1,0 +1,187 @@
+{
+  "id": "MnOExQyAKzk",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/revision-term-1-tg-math-lass-6/x0ef789b44aba665e:week-3/x0ef789b44aba665e:measures-of-lines-and-angles/v/measuring-segments-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/MnOExQyAKzk.mp4/MnOExQyAKzk.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-29T14:23:12.881499+00:00",
+  "audioDuration": 72.96,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 72960,
+      "text": "what is BD? So when they're just saying BD, they're saying literally the length of segment BD. So they're saying the length from B, point B to point D. And B is sitting here at negative 2, D here is at 5. So you're looking at really the distance between negative 2 and 5. So you literally could just say, well, that's going to be 5. That's kind of our endpoint. Minus negative 2. So 5 minus negative 2 is the same thing as 5 plus 2 or 7. Another way, you could literally just count it out, count out the distance, you go 1, 2 to get to 0, 3, 4, 5, 6, 7 to get all the way to 5. Or you could say, look, I got to get, I got to go 2 to the right just to get, I got to go 2 to the right just to get to 0. And I got to go 5 more to the right to get to D. So that's going to be 7. Let's do a couple more. What is BD again? Well, here we're going from 1 to 4. The distance between 1 and 4 is 3. And then let's do one more. What is AD? So A is a negative 5. D is all the way at 4. So we're going from negative 5 to 0, which is 5. And then we're going to go 4 more. 5 plus 4 is 9. Hey, look, we start at negative 5. We end up at 4. 4 minus negative 5 is the same thing as 4 plus 5, which is 9."
+    }
+  ],
+  "manifestSha256": "e5ae46fca0ffcdc3ad32986dea9c7893e876cc2568613dd4dd71193bfdf51cab",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "204d4bc45b45187f15d2b891a725e6f34b8459da2e2296458f7ae365c551716a",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "060187058043e1f26a31476b7f7a5d9cce7bf9d90002c12ac5cd3d7d6902fe36",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "204d4bc45b45187f15d2b891a725e6f34b8459da2e2296458f7ae365c551716a",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "MnOExQyAKzk",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/MnOExQyAKzk.mp4/MnOExQyAKzk.mp4",
+    "sourceVideoSha256": "748969690bc8605b988f95ef612bb8df971d40935a07cae609366fc8790bfd04",
+    "checkedAt": "2026-11-29T14:23:12.881499+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "060187058043e1f26a31476b7f7a5d9cce7bf9d90002c12ac5cd3d7d6902fe36"
+    },
+    "retainedTextSha256": "74efce4af1edf65d5336e445fc2bf13b8fead39d488877d3e5acabdcbf3c0b7a",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "dc102e4a19107c02dad7fa25bd91a5411764d42680e52344e6268cdc1ef88fa2"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "455b86d6452e90fbb68474268c9cecb1c8484e77ec22f2f676a601d91c814aea"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "89207b9811d1bed1919d45967e1105d2f67e8ff9a16dfe61049bc1dc926e7d68"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "94ba9c4a807bb1c8b33981ebb8998569d4bdd33e1aa67c2b20cea9149e310018"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "368046327c6850ff2d7f8c0cc90d958ed749931c3028fe98f2aa778255c799d7"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "5e98a0bf46bc620037fbbc9c9980eb5d69ffd46cf079950dac1d23aa96854e19"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "a935979289f595f6b94f2166253daa389d0d38a337653aa6aef961482db15453"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "ec8a32fa6d9c262136db92ba3e6f79018aa6a111d45379ed6409d759e71f18dc"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "6f43efd9f3b66fde445b2ee853375a57a42d7ebde15fe67d66eabf16bef4d4cb"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "a49db3c499988a9135189116ee3a483a39b2ca64b1652cad2a3d542ef138015c"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "e06d07b0d09cd6a9d340e009e882cad506d3a5c284b1596649566adc7c24b690"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "4f399352542ea35c1b6534ebef4282ec9c410f6e005381578d8ec2ea356adc8f"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "410774443438db746a04aae26acf0e603bb0e7b3a0916cc21202b667770e0f83"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "fce0686f2d43414a0235b4944907b96981d192e1a715bc743d535fc3300cbad2"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "53728505eede0b73ada8c9a7870e1f567b334bb0640fd4ee34da264e08e30f3b"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "ba6b815d4b38ce0cb8e4b6b339f690c4d5a5205fcae01553985aa95e07cba7f5"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "4ee538de50b9d839dc6bc4e2d8b132cff774c88cca2ababf168898a099e84767"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "5c8063b425e4f339e588cd00c58f7edff2ddc770eb8602882b55d37fb231d5ac"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "3436ad129e0be16c4cc9678f10dd31ad96cec86aefa8e26a12f8021c95a51a15"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "da9db6efcaf7021df13ba1ca8cae79de9ce0bd5b296f0a23e92fbd569840d6f5"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "712dcd4191cd70cbfb80fd7e6ad5aa311c8a3047f205291f5dafd59893a70b94"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "2879ca95441e1f396233f15598e989359cc4225d9b015d41e70dc8bfed605590"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "487bd3b9e996052da5747f81f75877e5ee98864d5acdd519a27baf88cab486db"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "0dc5fc38b4d758e41f8019d0141208cf8e85c9a19fd72f0972285043c1ce7300"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "aff16f2fbeece8df67519d2104898ac92bf75bb3dca892dd3900cf70aa8612ad"
+      }
+    ],
+    "reason": "Full 72.96-second source and complete turbo window independently rendered and compared, plus separate 50-62-second excerpt. Full segment-distance explanation and false starts retained unchanged beyond punctuation/case and equivalent numeric notation. Twenty-five source frames at three-second intervals through 72 inspected: B=-2 D=5 gives7; B=1 D=4 gives3; A=-5 D=4 gives9. All instructional terms, signed arithmetic and repeated phrases match. No text patches or source notes."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "74efce4af1edf65d5336e445fc2bf13b8fead39d488877d3e5acabdcbf3c0b7a"
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "id": "1brSuMAhdBc",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/mh-math-class-4-new/x0aa85301e8a9ef71:patterns/x0aa85301e8a9ef71:geometric-patterns/v/patterns-in-nature",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/1brSuMAhdBc.mp4/1brSuMAhdBc.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-29T15:07:35.151873+00:00",
+  "audioDuration": 108.414,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 56000,
+      "text": "Hello little explorer. Today we are going outside to find patterns in nature. Meet Zuzu the squirrel. Zuzu loves going on walks in the forest. One day, Zuzu saw something very interesting. Look at this flower. It has petals going round and round. All the same size. That's a pattern. Then Zuzu saw a butterfly resting on a leaf. Look at its wings. Both sides look the same. Just like a mirror pattern. If there is a heart on the left, there is one on the right as well. Now Zuzu looked at the leaves. 1, 2, 3, 4, 5. All in a row."
+    },
+    {
+      "startTime": 56000,
+      "endTime": 108414,
+      "text": "same shape again and again. That's a leaf pattern. Look a zebra. Its body has black and white stripes. Black, white, black, white. It's a color pattern. Now Zuzu saw a tiny red bug. A ladybug. It has little black dots on its back. Same on both sides. That's a pattern too. Patterns are all around us. On the flowers, animals, even your clothes, plates or bed sheets at home. Now it's your turn. You can also find some interesting patterns on your own. Keep exploring. Bye-bye."
+    }
+  ],
+  "manifestSha256": "4ccfc478863407f170c459b3a717dd759c145d841c2b4643725566f045bee801",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "e3fc2f5c6e73e719e725be04a454045cf9f45403a721b52204020db5971ee96e",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "dd35aaed8215e83230653294c7878702382b061ccb5812033a3a792ec4fc9af3",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "260367d25bce97d3c4f97b0eb11a0b054d7d99af8067d7d7386ace02671eb281",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "81306d3832e45100bab169ac5de572e74710703f2d12887aee2c4139e4c04dbd",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "5413212927b4c39778e95f431eff5e9f82779f3e490962af53b372857f708bce",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "1brSuMAhdBc",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/1brSuMAhdBc.mp4/1brSuMAhdBc.mp4",
+    "sourceVideoSha256": "6385ef4f31fc3c8f11522fd8190c721d205a8dac3952ac8171f011433c693c78",
+    "checkedAt": "2026-11-29T15:07:35.151873+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "dd35aaed8215e83230653294c7878702382b061ccb5812033a3a792ec4fc9af3",
+      "turbo-chunk-001.json": "81306d3832e45100bab169ac5de572e74710703f2d12887aee2c4139e4c04dbd"
+    },
+    "retainedTextSha256": "63e43b6c0e8438dc353f6afc979e2b322ac16da551f6e70bd2ddeaa5c651028b",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "f44a3199f744c22f028457d7eef8fa5b123c649e96f64bf49e31136a74bc6582"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "5ab6c3a812b29876d16aff2eb8824791ad60a8bf64bd3b5d76e66a42c87019a1"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "0f6f35f56953cc5285496868ea6721996c6c09da610ca24a30e9db5077249ee2"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "3396fcb29f5b731feb9bb542269028cc09e2ad07dd080319d2b7efb7c2b4e4f4"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "c8fdbf2b0cd1846ab2692be779b365587d601648ff16b55179e61eced54611d6"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "ff1ea72a9318f8e34ff5f5d00181b25694e9f5a1c01dca35060de635b18823f6"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "b1053e2422110ca115218ba47f756b5268038abe7a83b2a6615fb4a0bba3d1d7"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "4605a81b1aa7fde947b17d9e278d11142cbf42dd9cf8f7ac8bd6dbe2de3c1c0b"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "3843e4aa53d593b4fea83f2aca9465a54f647644f9444d407c8b682eb5e91d24"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "964442c01bacf5aba99fec0a557482f5f5480cf4da947b898fd7a461b5002fae"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "c419e37a38fdb435b6006b97a08e45d455589f2a3c02f983abd0f3c1e69ba2b2"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "2517903d3d4c97023d2b38c25d35ba9caa85311c8acea9b258fa2e3dffbc7aa3"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "37d06413af6f10a53821e8ef85a01fa3e619c12917f03c65de40f9d1d5f55ad9"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "d4420fd8ca3ba4d513a5e1ca6542bd2cb952c53d290defcbbf1f9563a72112f5"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "ccc273a2cfceb4b5524034394dbd02d36c3a18b5598b0a2617c6395e54d706b9"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "ccc273a2cfceb4b5524034394dbd02d36c3a18b5598b0a2617c6395e54d706b9"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "e2b48e3fb863039b6316ed77f6c53c1ed37e0dc50dceae1e1b18361e0cea8fb4"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "4f3c02ffb585b6af7299ae33128028293ac6d989f0c99f7e09d169cae889803a"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "b1f229b87096262efa3e15b80ba5fd2e54fb75b7e19d8cfbf2370ca7103a1f9e"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "fff853fad66d7b99e6ee31179ee1901f4537678212f9a78e4ee0b5b528080fea"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "f689137660dbd06d3aa43c28d4f6e0ab6f7644eb511354123bd5d3b7d530d53c"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "9524890bb4cc3f8d091960640530628625a48825b7948fbedc8926a85ad7de19"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "9aba1504bc849490125e64f925ca64a37c76ce736d123661f5aa3b756795f2ef"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "05d088af5c1bcb30e49191b39efc096a360fc9d6b86dcaa55b74fff2dc6fa1a7"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "32fee80fadab925d8873cddcfd38e648f438336aadbae81448280891363f8653"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "e845949e6da84ee34f9a5fbdc1273dbf81e9bd977c634d9c8a9af03374d531c5"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "b1276407b6f79368a56d80534df026837cd6acebd44662c0f260ae4d83533482"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "14ded4a654bfae17cf69c9dd825d58450db6df8c1a246fbdb1b6f4fda2d3c53f"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "2f4655c2cbddb11c4d871f1f117276d5e28bfcaa2d0f4c9c89bca418b7dccc5d"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "2f4655c2cbddb11c4d871f1f117276d5e28bfcaa2d0f4c9c89bca418b7dccc5d"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "be62ed6a5ca67546b0e4a5939b468067f2f1c65cac15c081dd930852c35dbd08"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "a55ae55f7d1ab4af36c2610aa2adb4e48e792cd7e22a2b81567693d9cd9d6770"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "7c346e127680af098462dc9a3e3292325624ea70f3a7ef6786bb86cbcdd1b90e"
+      },
+      {
+        "second": 99,
+        "file": "review-099.png",
+        "sha256": "2d4e549721828a9f74c5f79e9fd85ace275be239602fe7273794653b5ba39278"
+      },
+      {
+        "second": 102,
+        "file": "review-102.png",
+        "sha256": "8827b897679fbb221d6e7ed30acc7d67bb2815f0ee48a8be631dbe4d8a1ec42f"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "08ff9d0f1a074a5c126af0f42abc5b3e0970f4409bd48eed64b7c96b4ca82a43"
+      },
+      {
+        "second": 108,
+        "file": "review-108.png",
+        "sha256": "86e58d957d7dd2aa1f000bf4b64f84ecbd4c6830206b2990c7a1d5f4b9e716bd"
+      }
+    ],
+    "reason": "Complete108.414-second source and both turbo windows independently rendered and compared. All flower, mirror-pattern butterfly, counted leaves, zebra stripes, ladybug dots, home examples and closing match unchanged beyond punctuation/case/numeric notation. Thirty-seven frames every3seconds through108 inspected, confirming Zuzu name on source board and all pattern examples. No text patches or separate source notes required."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "63e43b6c0e8438dc353f6afc979e2b322ac16da551f6e70bd2ddeaa5c651028b"
+  }
+}

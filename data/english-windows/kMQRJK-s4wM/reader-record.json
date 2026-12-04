@@ -1,0 +1,119 @@
+{
+  "id": "kMQRJK-s4wM",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/revision-term-1-ncert-math-class-12/x6a634f0b79812b7f:week-1/x6a634f0b79812b7f:relations-and-functions/v/new-function-from-composition-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/kMQRJK-s4wM.mp4/kMQRJK-s4wM.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-23T16:28:57.202864+00:00",
+  "audioDuration": 157.1526875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 58879,
+      "text": "When we first got introduced to function composition, we looked at actually evaluating functions at a point or compositions of functions at a point. What I want to do in this video is come up with expressions that define a function composition. So for example, I want to figure out what is f of g of x, f of g of x. And I encourage you to pause the video and try to think about it on your own. Well, g of x in this case is the input to f of x. So wherever we see the x in this definition, that's the input. So we're going to replace the input with g of x. We're going to replace the x with g of x. So f of g of x is going to be equal to the square root of, well instead of an x, we would write g of x, g of x, g of x squared, g of x squared minus 1. Now what is g of x equal to?"
+    },
+    {
+      "startTime": 58879,
+      "endTime": 119182,
+      "text": "Well, g of x is this thing right over here. So this is going to be equal to the square root of g of x is x over 1 plus x. We're going to square that. We're going to square that. Minus 1. So f of g of x is also a function of x. And we could write this as x squared over 1 plus x squared. But we could just leave it like this. It's equal to the square root of the, this whole thing, x over 1 plus x squared minus 1. Now let's go the other way around. What is g of f of x? What is g of f of x? And once again, I encourage you to pause the video and try to think about it on your own. Well, f of x is now the input into g of x. So everywhere we see the x here, we'll replace it with f of x. So this is going to be equal to, this is going to be equal to f of x over, let me do it in the same color so you can appreciate it better. f of x over f of x."
+    },
+    {
+      "startTime": 119182,
+      "endTime": 157153,
+      "text": "1+f . And what's that equal to? Well, f is equal to the square root of x^2-1. x^2-1. So it's going to be that over 1 plus the square root. 1+ the square root of x^2-1. So this is a composition f , you get this thing. This is g where you get this thing. And to be clear, these are very different expressions. So typically you want the composition one way. This isn't going to be the same as the composition the other way, unless the functions are designed in a fairly special way."
+    }
+  ],
+  "manifestSha256": "3af571f8ae17693bbccb666b4111ba51c65e3745f8c040958e7bb253a134bf8e",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "2ad8a427296c288b30bf1b827719a82aa540fa330545c9e214d7aea1ac99158d",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "4b693daa8298c9e634b8b27230fd8a5db2cc141fbdbc489b1ff7efd6f455445b",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "bffd33a08ae840cf4d12104a11cfce44c6848f888ebbf9d5ff62a8f0a0f9351e"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "214c36ef4056bd6c2d10f3e532f31e6e74d7a98d322d52ddc46b043791f8b920",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "f313f850593fbaf84ca04a1273fcf7b05c1f848e301d0683ebb1875af771c9f6"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "96bd77366735fe97eb4c723f82873e032a3e2ff7949d8815c504f5b85820d676",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "508c5057615e5d15e1caeec700d347e14178743415d81db2e0f15bc9d05afad8"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "kMQRJK-s4wM",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/kMQRJK-s4wM.mp4/kMQRJK-s4wM.mp4",
+    "sourceVideoSha256": "e78af1a168260edbaeb1c214faf13885278a24ca6f2fa9d4a5eb14c46402c91b",
+    "checkedAt": "2026-11-23T16:28:57.196723+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "4b693daa8298c9e634b8b27230fd8a5db2cc141fbdbc489b1ff7efd6f455445b",
+      "local-chunk-001.json": "214c36ef4056bd6c2d10f3e532f31e6e74d7a98d322d52ddc46b043791f8b920",
+      "local-chunk-002.json": "96bd77366735fe97eb4c723f82873e032a3e2ff7949d8815c504f5b85820d676"
+    },
+    "retainedTextSha256": "9b51cb261b808bd63979079d02e61577758ed847508c2d93a0266241bbcc4c35",
+    "frames": [
+      {
+        "second": 5,
+        "file": "review-5.png",
+        "sha256": "183c3afc366c65c922e26f3a5fbd45e7d5f7f98977a1673fff6cbf2ddc51e388"
+      },
+      {
+        "second": 45,
+        "file": "review-45.png",
+        "sha256": "484f9fa8b8242c5636532785b2e95cd52be94df3ae3869428b9ed9c3c6dc5e87"
+      },
+      {
+        "second": 80,
+        "file": "review-80.png",
+        "sha256": "c976f8c21e98c8821fe53be58c7d88156f80ef0f1957151fb4a1dddeced2108e"
+      },
+      {
+        "second": 115,
+        "file": "review-115.png",
+        "sha256": "af936492cc484f1d796659e72a8e380d57af695d366b2b7c6d496535385e095d"
+      },
+      {
+        "second": 153,
+        "file": "review-153.png",
+        "sha256": "243acd654b9ba2db2bdf358da7e996d96c98e0fcf8bf772099cd21e56f8579db"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 153,
+        "text": "The source board defines f(x) = \u221a(x\u00b2 \u2212 1) and g(x) = x/(1 + x). It shows f(g(x)) = \u221a((g(x))\u00b2 \u2212 1) = \u221a((x/(1 + x))\u00b2 \u2212 1). The parentheses matter: the whole fraction x/(1 + x) is squared. It also shows g(f(x)) = f(x)/(1 + f(x)) = \u221a(x\u00b2 \u2212 1)/(1 + \u221a(x\u00b2 \u2212 1)). The denominator includes 1 plus f(x), which is unclear at the break between the second and third raw windows. These are source-board notation checks, not verbatim audio or an added domain analysis."
+      }
+    ],
+    "reason": "Read all three complete English window outputs and inspected five spread source frames plus the enlarged153second frame. Every raw word and boundary break remains unchanged. The separate source-board note clarifies fraction parentheses and the denominator across a window break without adding a domain analysis."
+  },
+  "boardCorrections": [
+    {
+      "second": 153,
+      "text": "The source board defines f(x) = \u221a(x\u00b2 \u2212 1) and g(x) = x/(1 + x). It shows f(g(x)) = \u221a((g(x))\u00b2 \u2212 1) = \u221a((x/(1 + x))\u00b2 \u2212 1). The parentheses matter: the whole fraction x/(1 + x) is squared. It also shows g(f(x)) = f(x)/(1 + f(x)) = \u221a(x\u00b2 \u2212 1)/(1 + \u221a(x\u00b2 \u2212 1)). The denominator includes 1 plus f(x), which is unclear at the break between the second and third raw windows. These are source-board notation checks, not verbatim audio or an added domain analysis."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "9b51cb261b808bd63979079d02e61577758ed847508c2d93a0266241bbcc4c35"
+  }
+}

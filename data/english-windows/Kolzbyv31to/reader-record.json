@@ -1,0 +1,95 @@
+{
+  "id": "Kolzbyv31to",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/class-7-science/x0c8b40bd4b242f0b:air/x0c8b40bd4b242f0b:composition-of-air-other-components-of-air-and-its-uses/v/air-has-water-vapor",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/Kolzbyv31to.mp4/Kolzbyv31to.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T15:44:23.864867+00:00",
+  "audioDuration": 61.03275,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 61033,
+      "text": "What do you think will happen if I keep this glass which has some ice in it, some ice cubes in it, if I let it be for some time outside in the open? Will we see anything outside on the glass? Take a guess. All right, let's see. So what do we see here? We see some droplets. Some water droplets have been formed on the outside of the glass. Where did they come from? Well, it turns out that air, air has water vapour. So when that water vapour comes in contact with a cold surface like the glass wall because of the ice cubes in it, it comes into contact with a cool surface. It condenses and forms water droplets. And you must have seen this whenever you're drinking something cold. You must have seen water forming on the outside of the glass. That is all the water vapour that is present in the air coming into contact with the cool surface cold surface of the glass and condensing back to water."
+    }
+  ],
+  "manifestSha256": "705668cadc31503cb699fbedc7fb7134344de44aaddc85ef3cd097bf5c36c285",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "7a8a813e3fa78b61b780d2776846f58eb936807d637d99665289da07892127e1",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "2997ebda098e5642622254c3f804ce3cfde113ca621b19aa6366d139d7db664a",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "7a8a813e3fa78b61b780d2776846f58eb936807d637d99665289da07892127e1"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "Kolzbyv31to",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/Kolzbyv31to.mp4/Kolzbyv31to.mp4",
+    "sourceVideoSha256": "c17e457f5a92056ee690b754a0a9771c994bf3e405b973f1528a9b1c558537ad",
+    "checkedAt": "2026-11-26T15:44:23.860657+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "2997ebda098e5642622254c3f804ce3cfde113ca621b19aa6366d139d7db664a"
+    },
+    "retainedTextSha256": "bbb1d9f8451ed4e33e6dbbedbed691846ca308068f0209b3dd8a67942bf209bb",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "b177471cded820e7df263a0e4202dacd75c4205018c5fe6f8fa5be5bd2c36d82"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "0f699d05e47b5d47627cac6ffbeab6e66b440e6614d705bcf6dd2f7a07d38a46"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "5067f74d5ddd98e46c869288fb640ad127fdbe66abdbc31fe8b6b0c57f366297"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "08a0f6593cb652f2cd09216adc63ac8ca77f639dde613b34be957f548850a683"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "0ddfd039a901368d59c92aa1c59c5d15824de80cfd47b0e0820ef7378da7083b"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "33b105501ccafbf6f75764cfdb5cced9427b750b0d74fc8f35692d0a2aee7383"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "4b97f4f746453cd24665842980a9e4c3b3679f45a4cb820524170d2894fa9edf"
+      }
+    ],
+    "reason": "One whole first-choice medium.en output read in full. Fresh English/source license/no captions checked. Independent overlapping opening and ending audio covers the full recording. All seven spreadframes and full50 beverage photo inspected. No separate credit visible. Plain prose, no replacement explanation or source-error claim."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "bbb1d9f8451ed4e33e6dbbedbed691846ca308068f0209b3dd8a67942bf209bb"
+  }
+}

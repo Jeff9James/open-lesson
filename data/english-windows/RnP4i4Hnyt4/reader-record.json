@@ -1,0 +1,261 @@
+{
+  "id": "RnP4i4Hnyt4",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/revision-up-science-class-6-full-term/x00110b31861f2508:week-2/x00110b31861f2508:exploring-magnets/v/magnetic-effect-on-non-magnetic-materials",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/RnP4i4Hnyt4.mp4/RnP4i4Hnyt4.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-29T20:46:06.789520+00:00",
+  "audioDuration": 107.06725,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60000,
+      "text": "In this video, we have a compass and a magnet. We're going to place materials of different types between the magnet and the compass and see what happens. We'll begin with a few non-magnetic materials like a matchbox. So when you place a matchbox, you see no deflection in the compass, right? Okay, what if I placed a small box of petroleum jelly? That's vaseline. Let me place it, yep. Again, no deflection, right? Okay, what if I placed a larger cardboard box in between the compass and the magnet? Again, no deflection, right? What if I changed the direction in which I placed it? Again, no deflection in the compass, right? But what if I now bring a magnetic material, like a metallic material that gets attracted to a magnet and place it in between the compass and the magnet? Let me bring a metallic bottle cap."
+    },
+    {
+      "startTime": 60000,
+      "endTime": 107067,
+      "text": "now there's a deflection, right? What if I remove the bottle cap now? That would also cause a deflection, right? Beautiful. So that shows that with non-magnetic materials, there's no effect, there's no deflection, but with magnetic materials like metallic materials, there is a deflection in the compass. Okay, great. What if I remove the magnet from its position? What happens? Can you predict? Well, the moment I remove the magnet from its position, the compass will go back to its original north-south position. The compass was being held in that position by the magnet. That's it for this video. Thank you."
+    }
+  ],
+  "manifestSha256": "59a1667c7a0ac46c73b8f079f8ab69f5b39d196092ae62f0444d1a889db8e003",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "b3817e7e1c34f5bd3f4ff00a46511d0abe5a184daa99c62d0bece7de2084fffd",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "30b3713c4d4b42c31a0b3fef2e9ef38daea702ff36aa06f461c2cc7a9157354a",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "64d4a04c6d9d3be74e453da612ce965992fdc15d223bebf481c8672da6ce21c8",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "2ce5711d1d368060682d6c61503b59449059595e2fa23d54f2071b2a96ffc0ed",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "0a939fc4fec1a899f419cd7c79d713ad808218b2df6fd46e7cab2f271412d98a",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": false,
+    "unusedAttempts": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "0ed1cff762dc94b14e0f3dbf51bc3c058407d1ff4c1e5934c88c28beed2d8d80"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "RnP4i4Hnyt4",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/RnP4i4Hnyt4.mp4/RnP4i4Hnyt4.mp4",
+    "sourceVideoSha256": "d587c61e25af2367925dfcb91f25731384bd55201dc2edfcf24f479a5339e8f4",
+    "checkedAt": "2026-11-29T20:46:06.789520+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "30b3713c4d4b42c31a0b3fef2e9ef38daea702ff36aa06f461c2cc7a9157354a",
+      "turbo-chunk-001.json": "2ce5711d1d368060682d6c61503b59449059595e2fa23d54f2071b2a96ffc0ed"
+    },
+    "retainedTextSha256": "603ab47a9678f980f3566bb223cd449b55f0618b111fd9cf9fe7d1a7070ef041",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "7d6e124b655ad4fc481e20f48465b8124206136b0dd502dc5514d7671445cfba"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "6c85899f2f0cef3ec7f79f7329cafbed1a92f9b2782acd2e3b08f7cbd64c28de"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "0e235fda12e2b12d436b511480eb08cc47e53e12befea6b3328460531d613565"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "0b2346d2ad798e2922755b172d2594da9e5c4cc72c031177caf59e907f72b2a6"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "36a0131cae97fbc047864de0411e4c4e9ba301d4d61076de5b847e798f2a2309"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "2ba497b177c8565a50a7b6ae5c602f1cecb79dcc431736c52cab41640f739126"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "eb64426fb56f01516a25d805da3dbfe5a14b539bfca7f9d9e6f804bcca07399c"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "1fae6ee296a28c304fd5e5477517bcb89519306111581ee05d17166783280272"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "c544242ce13236ae7c5649ee77295b5af97c34d5474556aca37a7179f667d422"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "34b0b97371661815b4b9a0c33ec0abaab0d8746665f3c2c4542664d837c6cff1"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "4baa31cc4bf9ddd34ba16fbbe9a127ab383dfa36a3eebfb2123f9672f226ba1a"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "3c63968128eeb7d989abd555e677318883c3c1702c675a0974791569fbb05de3"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "544dc4f5b78bdc3cffb902dfc27a54c4cf43999840b589b992bbb5834bb471f9"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "1de02e65d49794a76d9337fae614363a262b4f3d86e43d409ac8624a38301903"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "c75d1e90ed4c0ecdac6ae5774a66dae0e108bbe6c2807ee484d795c03ff1fc7e"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "910d7a90945cae2bafce63745a823b57e2337cfedd8d85e3286a672f050d1308"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "3a441e3ed2788a387727d12737b0030e756d1d6625b421dca5d16d22b0b19421"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "ed2f888ee532c10c32d18f030b49db553639b8d0d617e4af943d0a7586bc131d"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "2fd52a8a2393e4d6bde858a3512c9000977964412d2ba125f05e17b1ced65d4b"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "28a3a72106548223a2609e179aa80a69bc1ccf995488069b1de4a9f840899c87"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "faf3cf0cf962707ad0c06d78a4d3f222006ddb8e04e070a7858bc397091bece7"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "65082b1dd078f4419b7a6b15807197f160bc9c286e20a040852969d38c35de83"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "d0e0083401ea101f87e12d38b89b4c56861b62e360ed7d0a917157fd5e889dca"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "6023ec3844f78da4e8e3ea190aef8618e5a32b7075675ef15beecc9f335d2726"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "ab2d353424f42dcef0fce105a12a0d97ba88cfefb294c8deb48aa2c5fc178077"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "fdc57f213cd3871a8ae78f8c5467448f6df87dc351516e6acd484379906de3a9"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "e7d77b666acf4cb95926dfa5e5ad75bee276939c155c804d6724d3a96aa54553"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "377b2159c8bb0365c3528d2a9cf8848843d2f1193f65cf2ae9e9515d6a9a1fc7"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "8763623378726d26c40fedae74e082a9dc80517f5ba4f195037ace9d30a47428"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "404ef33486c33b60b52ec316961d6533e0d16dd289582b871838dfc91c7c25b2"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "7a4d562a97bcec067b10adf8e034374654daa7857ecd2db99127a483a35f9922"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "7aa24e9d0a94ec374b20751a520f06f186d133d43187c6cef44230f917770174"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "7c396fb3e470453d6826b99fe5f232e1cd9a909c71236ee0632aadcbdae67038"
+      },
+      {
+        "second": 99,
+        "file": "review-099.png",
+        "sha256": "e9cc335641f89069ef73e2fcb9d1c575a9628aed672714e8871a961d1229e3c0"
+      },
+      {
+        "second": 102,
+        "file": "review-102.png",
+        "sha256": "1435bac20d63061691160b6326b8efc91365ab85e2283747b885a336a8aeeb4e"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "0b4ccb7b6c9aa7de0ea9522c30667742af5d33a46127aa1491a712c13e35e914"
+      }
+    ],
+    "reason": "Full107.06725secondaudio independently read and compared with complete unchanged medium first60second and turbo final47.06725second windows. Medium resolves earlier firstwindow changed/change and yep/yeah differences; all instruction, material names, compass deflection, bottlecap comparison and north-south return match. All36frames at3second intervals0-105 inspected. Original turbo and alternate medium retained with model/hash provenance. No text patches or invented explanation. Source demonstrates selected magnetically attracted metal, not a claim all metals attract."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "603ab47a9678f980f3566bb223cd449b55f0618b111fd9cf9fe7d1a7070ef041"
+  }
+}

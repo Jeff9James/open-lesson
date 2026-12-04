@@ -1,0 +1,121 @@
+{
+  "id": "3L37gRl9GMY",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/ka-physics-grade-11/xa734b09f69dab76c:in-in-class11th-physics-vectors-prerequisite/xa734b09f69dab76c:in-in-class11th-physics-vectors-prerequisite-vector-addition-subtraction/v/subtracting-vectors-exercise-example-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/3L37gRl9GMY.mp4/3L37gRl9GMY.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T02:55:22.515797+00:00",
+  "audioDuration": 93.1413125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59914,
+      "text": "These are vectors A and B. All right? That's vector A, that's vector B. Which of the following describes a valid way of obtaining vector A minus vector B? So let's look at our choices right over here. Here they just depicted vector B just like it's depicted here. It's maybe shifted over a little bit. And then over here they depicted vector A, the negative of vector A, and it looks like they're taking the negative of vector A and to that they're adding vector B. And then they're claiming that this magenta vector is A minus B. If we ignore what they wrote over here, what they've done is they've added negative A to B. So this is the negative of vector A plus vector B, or we could think of it as vector B minus vector A. So this one right over here is not right. If we swap the signs, if this was a negative, if we put negative A plus B, then we'd say, okay, this is accurate, but they want us to figure out valid ways of obtaining A minus B. and this isn't that. This is b minus a."
+    },
+    {
+      "startTime": 59914,
+      "endTime": 93141,
+      "text": "Let's look at the other choice. You have vector A. Let's start at the tail of vector A, get to the head of vector A. Over here we have the tail of the negative of vector B, so they essentially flipped it over when you take the negative of it. And so we're adding negative B to A, if we take the tail of where we started to the head of where we ended. Yes! This would be vector A plus negative vector B, which is the same thing as vector A minus vector B. So that one is right! That's a valid way of obtaining Vector A minus Vector B."
+    }
+  ],
+  "manifestSha256": "e545ca901700d0a4eccb7c6df038c19b1eea38bacdaba00dd0b5c5d5a19999d8",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "bee021b4f4713b1a004b940d4cee0a1e0b67d6ad639b484a4b710949e4900960",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "f1775e22d8bb0344c18776654b0e00c1748579da621baa3fc32892c5c8b1461f",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "fd6faa576f3c980aeb09b9a74891b1d04b842e2505e88dfd35df61f5759edcfe",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "bca61aa615f90b629c48c108200b39de9d1ea35a430cd4d932608f478e2acacf",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "b894a21d85a5f596274f53d1c1173f97b81bfd23903dc4ca09309f60e30fa3a3",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "3L37gRl9GMY",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/3L37gRl9GMY.mp4/3L37gRl9GMY.mp4",
+    "sourceVideoSha256": "0667bd2f5dc9ef5bb450de9aca22811d71e8e80c8678f88e1f0bf41896f81b58",
+    "checkedAt": "2026-11-28T02:55:22.515797+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "f1775e22d8bb0344c18776654b0e00c1748579da621baa3fc32892c5c8b1461f",
+      "medium-chunk-001.json": "bca61aa615f90b629c48c108200b39de9d1ea35a430cd4d932608f478e2acacf"
+    },
+    "retainedTextSha256": "c1205af64ce726cccdcf8e0daea867b5bbdbe5d723bd1856f35e700528dd9f3e",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "65d1ee0b9ef201ca64edaec27373df8546a4ca81aa7ad0c87a336fb5b4493c7c"
+      },
+      {
+        "second": 11,
+        "file": "review-011.png",
+        "sha256": "ac6f18cb333a488aa7f040c51957ef310e8e0c40e45a0525d099774b48ac9b00"
+      },
+      {
+        "second": 22,
+        "file": "review-022.png",
+        "sha256": "315cf68bafe34e07779ef5df20f13c10add4b76f3cd14b1d033ac21fcd3d0da2"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "f986ace899cbaea34a24b673d99a030656ccdb285bd2497c53b970e447b58cb9"
+      },
+      {
+        "second": 44,
+        "file": "review-044.png",
+        "sha256": "1201f4eb2b56141e829e09fbb4b476a02c5054ac82c7a285952c4056ad4feefa"
+      },
+      {
+        "second": 55,
+        "file": "review-055.png",
+        "sha256": "1ca3b6245de0dc97599aa054efe6352edcc17bc280190695afaeb58cf1868647"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "8ed7b83561a9d4813c009c4b40d0ca783885735d4623ae00541595a0fd418b9b"
+      },
+      {
+        "second": 77,
+        "file": "review-077.png",
+        "sha256": "1a72579b77cbeca5807c0ef3ebb24f8ff8dca83178882fdcea3a16cc2a255070"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "e467fcd0026ec98621f7fa0856b9d22860b8413870805eeeb24f20a041c1cbcb"
+      }
+    ],
+    "reason": "Full000001 source audio and nine overview frames reviewed. Complete unchanged medium windows preserve all vector signs and tail-to-head construction. First diagram is negative A plus B, not A minus B; second diagram adds negative B to A and is valid. Source speaker self-corrections retained. No alternatives or patches; interval boundary at complete sentence."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "c1205af64ce726cccdcf8e0daea867b5bbdbe5d723bd1856f35e700528dd9f3e"
+  }
+}

@@ -1,0 +1,345 @@
+{
+  "id": "3TTPR_vtcX0",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/grade-4-science-pakistan-national-curriculum/xd6642c7f392cd435:forms-of-energy-and-energy-transfer/xd6642c7f392cd435:electrical-energy-and-its-transformation-into-other-forms-of-energy/v/transformation-of-electrical-energy-into-other-forms-of-energy-introductory",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/3TTPR_vtcX0.mp4/3TTPR_vtcX0.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-29T04:15:49.021793+00:00",
+  "audioDuration": 146.7036875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 50000,
+      "text": "HOW ELECTRICAL ENERGY CHANGES INTO OTHER FORMS OF ENERGY Hello everyone. When you switch on a bulb, a fan or a speaker, something interesting happens. Electricity changes into another form of energy. Today we'll learn how electrical energy is transformed inside a circuit. Let's look at electrical energy in a circuit. A circuit is a path that electric current flows through. When electricity moves in a circuit, it can change into other forms of energy such as light, heat and sound. So quick question. What devices in your home change electricity into light, heat or sound? Correct!"
+    },
+    {
+      "startTime": 50000,
+      "endTime": 100000,
+      "text": "Bulbs, heaters, fans, speakers. Any of these are correct. If you guessed anything similar, that's also correct. Let's look at the transformation of the electrical energy into light energy. When electricity passes through a bulb, it produces light energy. This helps us see in dark places. examples, lamps, flashlights, tube lights. Now let's look at the transformation of electrical energy into heat energy. Some devices use electricity to create heat. examples, electric heaters, irons, toasters. The wires inside these devices get hot when electricity flows through them. So another question, why do you think a toaster heats up when electricity passes through it?"
+    },
+    {
+      "startTime": 100000,
+      "endTime": 146704,
+      "text": "correct because electrical energy is changed into heat energy if you guessed anything similar that's also correct let's look at the transformation of the electrical energy into sound energy electrical energy can also turn into sound energy examples speakers doorbells alarms electricity makes parts inside these devices vibrate creating sound let's recap electrical energy can be transformed into light bulbs can transform electrical energy into light energy heaters can transform it into heat energy and speakers can transform it into sound energy this is why electricity is so useful in our daily lives"
+    }
+  ],
+  "manifestSha256": "0d87bb7296da62ea16f79be31e979a77e809de3cff1ca56dcce4ef4fa7709450",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "5ba8a02f4b1101d5c0df920cb0a4665886d6d765c4d99d6b6514316c30ff9a20",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "bf747f4f0f9dd3c4388156a99fba7dd12cb277b890ff3cb303d686de0d3c82be",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "2361e0243b97eeedbf6c92c13dacf8fd6efff7f27524b58c68586d2f68c41154",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "9a66fc7d322e25426ea180e12621d6739020ca2de1ddaedaa35346e75060f68f",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "af615b96a75475b7eaf4219d26a7b92e290c21c5b28c1b4a2de4b26055533152",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-002.json",
+        "rawSha256": "dd0e62b00655079e0cd9f83e7996d33b01e0ed48b49eb1b61ead7e9ad65b5c3b",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "1d3214b2584f1066ecd5d5fe22c400e45d4d2e3e584ccd1c95d848648277843a",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "3TTPR_vtcX0",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/3TTPR_vtcX0.mp4/3TTPR_vtcX0.mp4",
+    "sourceVideoSha256": "c6cbb70b93efac741632c848e87ec3abd3ba90347194c33542bd031ca8217609",
+    "checkedAt": "2026-11-29T04:15:49.021793+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "bf747f4f0f9dd3c4388156a99fba7dd12cb277b890ff3cb303d686de0d3c82be",
+      "turbo-chunk-001.json": "9a66fc7d322e25426ea180e12621d6739020ca2de1ddaedaa35346e75060f68f",
+      "turbo-chunk-002.json": "dd0e62b00655079e0cd9f83e7996d33b01e0ed48b49eb1b61ead7e9ad65b5c3b"
+    },
+    "retainedTextSha256": "aea7e20935f49c0fb8ac5997b2f383dfac5d057403e6c290841f8455b7e397c4",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "7a4c8c0e03c7c45631734130734da7f5d3cceaf6c856752f973a3f7168f47fc8"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "e7b2e34d196a7b74ca093b84705f0ac625bcc25618703d4cd3335fd97f90686b"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "c1d26652cdd25e364e8c1aa191821e4b39d2d2f0b646bfabf0161c31d99baefd"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "d3ff9e2a8180a3f56189104cd6c3cb46002d13f639af3b9155a43fdcd4a2ee53"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "7c9b0e87571b971be52207e23e227451d89e10dbb72d269d1e63c4c61fbc197e"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "1a09ba6deb7839ddd1584771e7f052196c28a233722daf77e6d07bae54ed6ba9"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "1f2283b46e4fdd9af34bb96bf02cf53faa4a457b42fa3bb38970749e137e291c"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "a113ab66ac25c5725ba88e46a0a6f403f2928d5f63cf56f8cc78fafc282768e7"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "9387ab247601af4f60250fd3e9d1c874900adf364f0a079d7f1b41868d978e7a"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "47c16ceb10db6b5f613fc9c6d0577daee0a5edf297656dde228f06e3d5a5b75d"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "3aae3e1ee7ab1e44dba6796d84c2c9ed21e3918e45840b3ad8f832682bcbc2c4"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "944ae4a96ff289ce61d889cbde57d8bb00d18b94dbaad503e3e36784d9058ba3"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "0402befc69c272543cb17fcef61df305ddf371cd64b7b85290d2d4528badd8d7"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "1ae3d342e1d24914c0d0ff3add4973e50673658802527a7711a95c78ec9c8701"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "ff9152ec85da66cb013e625ac5e7000a6b9af3deb118506a1ebccedce6b36629"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "19f5e1409b130bda2c19063eba28836cdc0d350b7ff9028ade563ecaf7f42c86"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "6848a6e2eaf12f64edc3811786468c7e0c736b157ccb573399571a9129004b3c"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "e54d0ab6e33d9ea01acec8f47820e4098d2f493b1b95a4c0e2b47cf1154aafe3"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "e54d0ab6e33d9ea01acec8f47820e4098d2f493b1b95a4c0e2b47cf1154aafe3"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "697bb74052f396845a9d2cd48830e040d904d2b46e1f483909e87e863fb7ad8c"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "36e6cedced1808f980569fbaf1216318ac2a42780b313e684eb489cef9041346"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "41432045bf3b2c1d1195bc74830c77759d5cb23fdb8eae0e6421b4d9440d2c98"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "1bafeb23ca0c20163773975251487122629b55bd2b5ca883cf04020d37d6379a"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "57532e24ed1b170ea00ef0f0d5642c507b123d755dcb2476d6cf35fb4b300f57"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "52b8a97eb28cb8951ec7c07b2eba7ef0a716acf1a99b6f051ad76541acc0599d"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "a47897830de8354fa4e8f76253bc8187dc9e5c9367cc10ba21302a4d874d3c3b"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "8420a88e1be4c904c01423b93322cebf28a1084ef6e90f30414bf47cb7aa81d5"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "5f45ff9d5fc4ea34a2c8a9bf5550343694e98a19dd1e7e16f0e6537478bfa53b"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "06006ccbd941a538547eb1fe2645ad3c0c0bb26ec53e8216bcbaa7add627d8c5"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "1f6fc0c60d71d2efe54745fc6f00e1e244f4784766ac62a9323e665d5cf983b6"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "444eb88e5c56c98620c2f0b71429f56133140f77f3f24f959b598c3204296a84"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "b2446673f89ad35d6032437333d21d5420e50dff842cf946ff59b31d80caaecf"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "420e9ec44a023127d7f3495b72928b48a2e67425648d77601613722145226933"
+      },
+      {
+        "second": 99,
+        "file": "review-099.png",
+        "sha256": "fb884cef59699548568c8f7ae10a99a7f7534939fc33bf1bfa5fffe26cb90f12"
+      },
+      {
+        "second": 102,
+        "file": "review-102.png",
+        "sha256": "b5b2658fb9003815067b02018829c84e2f4faf3f9003c65f93c25cae6b44be78"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "7006411607e74254bfe2a537617ffd09e4af16e4fa216278fcdf2c875da8f62c"
+      },
+      {
+        "second": 108,
+        "file": "review-108.png",
+        "sha256": "c53db4730f24f3a8d94078e8d5f5084d685c850e1dd0bf8e1fe21aa4bfe597d9"
+      },
+      {
+        "second": 111,
+        "file": "review-111.png",
+        "sha256": "53d49bf98109bb8eb2d61224bf0bce888128448689c90eeb31db217ea9c0e94d"
+      },
+      {
+        "second": 114,
+        "file": "review-114.png",
+        "sha256": "78c7d9be3bfe2a5f2328c48bc8e71da49847bba1e93e445866524c03c0957ad6"
+      },
+      {
+        "second": 117,
+        "file": "review-117.png",
+        "sha256": "07b89847faf6f50158d2fe432791b4d8e20e39689c83484bb5077bd4fc337729"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "54c4de8447300874da557f2cfc5e2475afa79649454c7bdf263fc61baf21ccbb"
+      },
+      {
+        "second": 123,
+        "file": "review-123.png",
+        "sha256": "5348a2bb9cc572f61629b30f4fa081453d95ac6386051fa5ef2bcce3461568ca"
+      },
+      {
+        "second": 126,
+        "file": "review-126.png",
+        "sha256": "f54f74aa64c77ac9e58f79a360cc432be49edee940523f4d48951e48028079d6"
+      },
+      {
+        "second": 129,
+        "file": "review-129.png",
+        "sha256": "706845a170d9f731ea79c0a19163cb83d8a16613c79e6d4cf2f8dbc05cee35fd"
+      },
+      {
+        "second": 132,
+        "file": "review-132.png",
+        "sha256": "de57568839d38a083613bf8c0a4df1451e485fe0a79e91082105a0ff5b2fac66"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "62a8948b9e44a54f430324ea13dd1f4485c1d4fff35bd666c6d8aea8169ff650"
+      },
+      {
+        "second": 138,
+        "file": "review-138.png",
+        "sha256": "aac71375232febf702f76b227e308568d2b414a3e8967eee7d8644c2d7d126c6"
+      },
+      {
+        "second": 141,
+        "file": "review-141.png",
+        "sha256": "cda899acf31e842f8d7e377a6cb1aaef063ff1f6c13a173aadd98f0a903b6898"
+      },
+      {
+        "second": 144,
+        "file": "review-144.png",
+        "sha256": "62dea82665d1bf7b860e820ebcc7a52fe5de553860e6556358384ca8fe352b50"
+      }
+    ],
+    "reason": "Full 146.7036875-second source audio independently rendered and compared with all three complete unchanged turbo windows. All words, technical terms, circuit definition, light/heat/sound conversion examples, questions and recap match beyond case and punctuation. No text patches or alternatives. Forty-nine source frames at three-second intervals inspected. Attribution-only note identifies a source visual mismatch in the sound section, preserving both audio and source frame."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "aea7e20935f49c0fb8ac5997b2f383dfac5d057403e6c290841f8455b7e397c4"
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "summary": "The sound-energy section lists speakers, doorbells and alarms in the audio. One source picture instead shows sparks. The transcript and picture are retained as they appear in the recording, rather than treating that picture as an illustration of all the spoken examples.",
+    "statements": [
+      {
+        "second": 126,
+        "text": "Under the Electrical Energy to Sound Energy heading, the source displays a sparks picture with the caption Makes Sparks. The audio in this section describes parts vibrating to create sound."
+      }
+    ]
+  }
+}

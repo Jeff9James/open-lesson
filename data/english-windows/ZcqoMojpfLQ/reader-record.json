@@ -1,0 +1,208 @@
+{
+  "id": "ZcqoMojpfLQ",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-12-tg/x6469e28db15923ec:probability/x6469e28db15923ec:independent-and-dependent-events-conditional-probability-multiplication-theorem-and-baye-s-theorem-part-1/v/conditional-probability-two-children-problem",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/ZcqoMojpfLQ.mp4/ZcqoMojpfLQ.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T03:16:16.531344+00:00",
+  "audioDuration": 295.5900625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 28731,
+      "text": "Assume that each child born is equally likely to be a boy or a girl. This means that the 50% chance of the child is a boy and there's a 50% chance of the child is a girl. If a family has two children, what is the conditional probability that both are girls? So we want to figure out the conditional probability that both children of this family are girls. We're given that in the first scenario, we're given that the youngest is a girl and in the second scenario, we're given that at least one is a girl. So pause the video."
+    },
+    {
+      "startTime": 28731,
+      "endTime": 59800,
+      "text": "Try to find the conditional probability that both are girls given these two scenarios. Okay. Let's, let's do this together. Let's first write down our sample space. So the first child could be a boy or a girl and the second child could be a boy or a girl. This means we have two options for the first child and two options for the second child. Two times two is four. This means we have four sample points. We can have girl, girl. We can have girl, boy. We can have boy, girl, or we can have boy, boy. In the first scenario, both are girls. In the second scenario,"
+    },
+    {
+      "startTime": 59800,
+      "endTime": 90251,
+      "text": "The elder is a girl and the younger is a boy in the third scenario. The elder is the boy and the younger is a girl. And the fourth scenario we have both boys. Now we have to figure out the probability that both are girls. So let E be the event that both are girls. We want to figure out the probability of E given this first scenario, the youngest is a girl, but first let's see what does he have when both are girls. We have only one sample point girl, girl. So what's the probability? The probability of a girl is."
+    },
+    {
+      "startTime": 90251,
+      "endTime": 119892,
+      "text": "half the probability of a girl girl is going to be half times half. That's going to be one by four. All four sample points are equally likely. The probability for each of them is going to be one fourth. So probability of E is one by four. Now let's have F the event that the youngest is a girl. Now, what does F look like? If you look at the sample space, which events have youngest as a girl, we have the first one when both are girls and we have this third one when the elder is a boy and the younger is a girl."
+    },
+    {
+      "startTime": 119892,
+      "endTime": 150036,
+      "text": "So girl, girl, and boy, girl, we have two sample points. The probability for F is going to be two by four. That's one by two. All right. Now let's figure out E intersection F. The event E intersection F is going to be when both are girls and the youngest is a girl, which means both are girls. So E intersection F is going to be girl, girl. The probability for E intersection F that's going to be one by four. Now let's use the formula for conditional probability. We want to figure out the probability of E given F."
+    },
+    {
+      "startTime": 150036,
+      "endTime": 180553,
+      "text": "That's probability of intersection F divided by probability of F. So that's going to be one by four divided by one by two. That's two by four or half. So given that the youngest is a girl, there's a 50% chance that both are girls. And that makes sense. The youngest is a girl. The elder could be a boy or a girl. So there's a 50% chance that we get both girls. And there's a 50% chance that we get the elder as a boy and the younger is a girl. Let's look at the next scenario. At least one is a girl."
+    },
+    {
+      "startTime": 180553,
+      "endTime": 211280,
+      "text": "Now let H be the event that at least one is a girl. How does F look like? Now at least one is a girl means we can't have both boys. So we have the other three scenarios, girl, girl, girl, boy, and boy, girl. What's the probability for H? That's going to be 3 by 4. 3 out of 4. Now what's E intersection H? E is both are girls and H is at least one is a girl. So if we take the intersection, we'll get both as girls. So we have girl girl as the scenario for E intersection H and"
+    },
+    {
+      "startTime": 211280,
+      "endTime": 238990,
+      "text": "What's the probability for E intersection H that's one by four. So let's apply the formula for conditional probability probability of E given H probability that both are girls given that at least one is a girl. That's going to be probability of E intersection H divided by probability of H that's going to be one by four by three by four. That's going to be one by three. So in this scenario, we have a 33.33% chance that we get both as girls. Now let's visualize both of these."
+    },
+    {
+      "startTime": 238990,
+      "endTime": 268897,
+      "text": "We have these four scenarios. We have the first one where you're a boy and a girl. And then we have a girl and a boy, then girl, girl, and then boy, boy. So this is our sample space. We are saying in the first scenario that the youngest is a girl, which means we're talking about this first scenario or this third scenario. So given that one of these two has happened, what is the probability that we're getting both as girls? So off these two, we have this scenario where both are girls. So the probability."
+    },
+    {
+      "startTime": 268897,
+      "endTime": 295590,
+      "text": "that we have both as girls is going to be one by two, one scenario for both girls and two scenarios where the youngest is a girl. Let's take the next one. At least one is a girl. Now of these four, the first three have at least one as a girl. So given that one of these three has been picked, what is the probability that we've picked this one? The probability is going to be one by three. And that's exactly what we're seeing here."
+    }
+  ],
+  "manifestSha256": "e86a0ee5321295372e954d887e3562d21fafd6791efaee131b283e29ea9f45f1",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "a1f3720639f9e4140cdd7eead993f31ac6df065e160ef841a989b63a973c2aed",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "e7aaefa66c203ea2406a8c5006fe9f4f3f3f69d115d00a87cbfd971dbaa733c4",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "d3875f272a769c8d5119cbf29b699c4097bcb18c98ca1c89f6adc1ab4f8704ba"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "4b6652b7388fb323baf3872185a72059291449ea4efa5033fc464a130df17b84",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "068aecfa0439292ec36372704e1d3a579bd35d95c278a1764a829ff907e3b5ee"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "9f8721e77338b56bf2dc4ba83a558c85efa8efa7c63004b088c6745ac8892dbc",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "7db8ae0b2ab0fca3c8d4935cddc4b92c37faff4ba67a1eaeba31ac4f62b00466"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "b82258c943a45bb446a47c87d438f7cf9f077138e7545636f7917d4acb220ff6",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "ea08cabe7e202d916b4fd0bcfdec1651996e55acd1d8b536736a468d54a26d7a"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "523035753b6d55f353c93bfba99bb0833df0d1c5f499f6149d6968574be11c83",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "1053a1089e18e52c82a3b78b27181260dce7873c1f743d7cd5c8d708eec99bfa"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "3bb156975011c11d4b4485e4a5457a5193503155c8629bce2c637ddc61297c62",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "0113b32bc9efef9dc13fa28e639fb473075ed0ee394214dd563d0580bc4075f6"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "034f72700379b2fad8d2f557a6a771c6a808f45499c61b20795952b26bdcfc40",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "1cf9777aa93813fd940f3aca04ba5ec362661a22a554152f48ac5cdd2db4696c"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "29adf7cb820f3ccc27b58448e9d12c20b77964678bf0afb4b9af4f6fbbc47461",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "9fbba2f9da75c3db13d013212fc51e0196bada062bb4dbc551a6b7b97e464248"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "f273f0ada27e12eec1f3ae05f11d438c188b0b9058fd4a22deb2b5c5b4dec0a5",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "02873703eb330699cbac02e2bedd7535f86e0d39b8cfa77935c0058a2fb6a672"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "fc993365aa44659d208da57392a811afc2e5f55ccabb43f328dbcd9712227831",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "3321eed002840cea7ea430c0e9da8b60269d65792ca2af6a31c54e432fae71f4"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "ZcqoMojpfLQ",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/ZcqoMojpfLQ.mp4/ZcqoMojpfLQ.mp4",
+    "sourceVideoSha256": "ea07a736520e355c6ec12d7fbd7ebf190eec59dce0a8db6daeaf1cdc98269709",
+    "checkedAt": "2026-11-24T03:16:16.517871+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "e7aaefa66c203ea2406a8c5006fe9f4f3f3f69d115d00a87cbfd971dbaa733c4",
+      "local-chunk-001.json": "4b6652b7388fb323baf3872185a72059291449ea4efa5033fc464a130df17b84",
+      "local-chunk-002.json": "9f8721e77338b56bf2dc4ba83a558c85efa8efa7c63004b088c6745ac8892dbc",
+      "local-chunk-003.json": "b82258c943a45bb446a47c87d438f7cf9f077138e7545636f7917d4acb220ff6",
+      "local-chunk-004.json": "523035753b6d55f353c93bfba99bb0833df0d1c5f499f6149d6968574be11c83",
+      "local-chunk-005.json": "3bb156975011c11d4b4485e4a5457a5193503155c8629bce2c637ddc61297c62",
+      "local-chunk-006.json": "034f72700379b2fad8d2f557a6a771c6a808f45499c61b20795952b26bdcfc40",
+      "local-chunk-007.json": "29adf7cb820f3ccc27b58448e9d12c20b77964678bf0afb4b9af4f6fbbc47461",
+      "local-chunk-008.json": "f273f0ada27e12eec1f3ae05f11d438c188b0b9058fd4a22deb2b5c5b4dec0a5",
+      "local-chunk-009.json": "fc993365aa44659d208da57392a811afc2e5f55ccabb43f328dbcd9712227831"
+    },
+    "retainedTextSha256": "b3d6ba4d352fff55837deab21e8715ef7f2c341bbcc5906cc4a39b1fb03fdb7d",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "e01e67ed7bc63b8e4561da7edc55d8cfdd0580d11fd523ff61c7a9fe06ebd2f3"
+      },
+      {
+        "second": 55,
+        "file": "review-55.png",
+        "sha256": "a6b1c9caf8d5bc868a97c82664a0fe00a57d2a2d17414143b0b7894b332a655c"
+      },
+      {
+        "second": 115,
+        "file": "review-115.png",
+        "sha256": "86fead396b74fd9dcd4c27324039d3125b149baf104ae78f009f9c6d0ae242fd"
+      },
+      {
+        "second": 175,
+        "file": "review-175.png",
+        "sha256": "b0699ab82eefcf0c9aedae2f90c9d533ae52df87fdd8399e72d7cb7322fe480f"
+      },
+      {
+        "second": 235,
+        "file": "review-235.png",
+        "sha256": "9e5624e28af3c5d3739a8bcb9496d887591422a88fc687354e62199683a9711c"
+      },
+      {
+        "second": 293,
+        "file": "review-293.png",
+        "sha256": "48585371d0f855aebafd4e98c929cdca385d90464f91e694053eb2b7f0af7b11"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 293,
+        "text": "The board lists S = {GG, GB, BG, BB}, E = {GG} for both girls, F = {GG, BG} for the youngest is a girl, and H = {GG, GB, BG} for at least one is a girl. It writes P(E | F) = P(E \u2229 F) / P(F) = (1/4) / (1/2) = 1/2, and P(E | H) = P(E \u2229 H) / P(H) = (1/4) / (3/4) = 1/3. This note records the visible event letters, sets, intersection symbols and conditional fraction grouping, separate from the unchanged generated words."
+      }
+    ],
+    "reason": "Read all ten complete English outputs covering295.5900625seconds. Full opening independently confirmed English. Inspected six spread source frames and enlarged293second final board. Separate293sec note records visible event letters, sets and conditional fraction notation. Raw wording and omissions remain unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 293,
+      "text": "The board lists S = {GG, GB, BG, BB}, E = {GG} for both girls, F = {GG, BG} for the youngest is a girl, and H = {GG, GB, BG} for at least one is a girl. It writes P(E | F) = P(E \u2229 F) / P(F) = (1/4) / (1/2) = 1/2, and P(E | H) = P(E \u2229 H) / P(H) = (1/4) / (3/4) = 1/3. This note records the visible event letters, sets, intersection symbols and conditional fraction grouping, separate from the unchanged generated words."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "b3d6ba4d352fff55837deab21e8715ef7f2c341bbcc5906cc4a39b1fb03fdb7d"
+  }
+}

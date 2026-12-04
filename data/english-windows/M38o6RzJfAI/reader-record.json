@@ -1,0 +1,208 @@
+{
+  "id": "M38o6RzJfAI",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/tg-math-class-12-board-exam-revision-with-pyqs/xc31c139d76ecd0b3:integral-calculus/xc31c139d76ecd0b3:integration/v/using-trig-identity-to-use-u-substitution-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/M38o6RzJfAI.mp4/M38o6RzJfAI.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T03:32:32.926144+00:00",
+  "audioDuration": 297.3013125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 29397,
+      "text": "Let's see if we can take the indefinite integral of cosine of x to the third power. I encourage you to pause the video and see if you can figure this out on your own. You have given it a go and you might have gotten stuck. Some of you all might have been able to figure it out. But some of you all might have gotten stuck. You're like, okay, cosine to the third power. Well, if I only had a derivative of cosine here, if I had a negative sine of x or a sine of x here, maybe I could have used u substitution."
+    },
+    {
+      "startTime": 29397,
+      "endTime": 59323,
+      "text": "But how do I take the antiderivative of cosine of x to the third power? The key here is, is to use some basic trigonometric identities. What do I mean by that? We know that sine squared x plus cosine squared x is equal to 1. Or if we subtract sine squared from both sides, we know that cosine squared x is equal to 1. Write it this way, is equal to 1 minus sine squared x. What would happen if cosine to the third power? That's"
+    },
+    {
+      "startTime": 59323,
+      "endTime": 90045,
+      "text": "cosine squared times cosine. What happens if we were to take that cosine squared? Let me just rewrite it. This is the same thing as cosine of x times cosine squared of x dx. What if we were to take this thing right over here? Let me do that magenta color. What if we were to take this right over here and replace it with this? I know what you're thinking. What's that going to do for me? This feels like I'm making this integral even more convoluted. What I would tell you, I would say This might seem like it's getting more complicated."
+    },
+    {
+      "startTime": 90045,
+      "endTime": 116962,
+      "text": "But as you explore and you play with it, you will see that this actually makes the integral more solvable. Let's try it out. If we do that, this is going to be equal to the indefinite integral cosine of x times 1 minus sign squared x dx. What is this going to be equal to? This is going to be equal to, let me do this in that green color. This is going to be equal to the indefinite integral of cosine x. I'm just going to distribute the cosine of x."
+    },
+    {
+      "startTime": 116962,
+      "endTime": 149911,
+      "text": "cosine of x minus minus cosine of x cosine of x sine squared of x sine squared sine squared x and then I can close the parentheses dx. This of course is going to be equal to the integral of cosine of x dx and we know what that's going to be minus the integral. I'll switch to one color now of cosine of x sine squared x sine squared x dx. Now this is where it gets interesting. This part right over here is pretty straightforward. The anti-derivative of cosine of x is just sine of x."
+    },
+    {
+      "startTime": 149911,
+      "endTime": 179375,
+      "text": "This right over here is going to be sine of x. I'll worry about the plus c at the end because both of these are going to have a plus c. So might as well just put one big plus c at the end. That's sine of x. And then what do we have going on over here? Well, you might recognize I have a function of sine of x. I'm taking sine of x and I'm squaring it. And then I have sine of x's derivative right over here."
+    },
+    {
+      "startTime": 179375,
+      "endTime": 209297,
+      "text": "this fits the, I have some derivative of a function and then I have another and then I have a, I guess you could say a function of that function, g of f of x. That's a sign that maybe u substitution is in order or we've seen the pattern, we've seen this show multiple times already that you could just say, okay, if I have a function of a function and I have that function's derivative, then essentially I can just take the anti-derivative with respect to this function."
+    },
+    {
+      "startTime": 209297,
+      "endTime": 239938,
+      "text": "This would be equal to say capital G is the anti-derivative of lowercase g. Capital G of f of x plus c. Now, if what I said didn't make sense, then we could do u substitution and go through it a little bit more. Step by step. Let's just do that because we want things to make sense. That's the whole point of these videos. We could say u is equal to sine of x and then du is going to be equal to cosine of x dx. This part and that part is going to be du and then this is going to be u squared."
+    },
+    {
+      "startTime": 239938,
+      "endTime": 269582,
+      "text": "this is going to be minus. We have the integral of u squared. du, what is this going to be? This is going to be, we're going to have negative u to the third power over 3. Then we know what u is. The u is equal to sine of x. We have our sine of x here for the first part of the integral, for the first integral. We have the sine of x, and then this is going to be minus. Let me just write it this way. Minus one third, minus one third. Instead of u to the third,"
+    },
+    {
+      "startTime": 269582,
+      "endTime": 297301,
+      "text": "we know u is sin of x, sin of x to the third power. Then now we can throw that plus c there. We're done. We've just evaluated that indefinite integral. The key to it is to just play around a little bit with trigonometric identities so that you can get the integral to a point that you can use the reverse chain rule or you can use u substitution, which is just really another way of expressing the reverse chain rule."
+    }
+  ],
+  "manifestSha256": "25f7dec3c4e518f8ca5fcdf8a3e3fa379a731277fab2007621d2e64bf3a489ba",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "223525af9c7a5e7eb0fb42db94466ded8ab84bf4e11a15911abc66f350bf7041",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "e3ee83f611e18b7924027882c888e3d32aede9a0c8c0af50de54878baea0c0af",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "c01c7a0c38e711def347584cb4a18a98ed4a9a4ec1cb44018b411bf71b251e62"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "c04d63b1914f62da61d1ca4c6471d8c89b4fce2ac17deae9105f92d2e1a28eda",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "b877a42ee9773fc1a3af74428455578729a55250aa69bb4273b599f754f2642f"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "d9e04461e815b720a804692637b971f24ec5484e18537b1b78d5f4f4747b192d",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "060b1d3b3d21a1e2643b5353a5fe6c7123a774b79cd54b26f1a0c3303f66ca81"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "7951c4e05fbfdb48ad30d5fd39b7b24c706e9f76a78773110f563cdc11deb242",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "929deb62d2ec9dab251a59670365d6ac0ebbf8c529eaeda5cdcdce5d05e49960"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "f792d9b97c005dc67b12d1664512748a6892a9117f6511d02346dd54b66e77cd",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "6b2b3ab381a6176820787c72ec513a8ec42a5d1561dad1f330305ef03c63f99f"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "25c20d9fca22448a7b2f246b74faacc17f6045ca6197c9b39a067ab99166a9f9",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "8b15d4dbaa99ed14bd101c907cbc9158bee351fc635f5800b374b58100e9907b"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "fee74a83546939ec9e9afc445f5ef3a9aada3cf30dc8174f38339f2f9acc6801",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "5ffa4be125a983c7114dd6073e56df084db5128863324d82d478a235d471dd14"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "48946df70219ce80cdcafc40a9fc5ee7a84c974fb57084f38b9d196684e95e4a",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "b1f983862ea6d8a761ee3244e0c315ec1da203ca571bcfe78fab72a255a7a612"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "77a584934655670baa167fa79a79587f0d9c96314f5cfa3d313c918a317e3bad",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "a0d4473d9fd63141da30753079f67d65db56b7a39cfe0a855410f2c10589453f"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "5bf6d6511be28f962ac2a3b3c6318a4b62770860c26abe1d7bea56eb78cb7471",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "40836aef6f46dfcf98ac94e6429cf1cae263e8cda4ba58750436001950bc89ae"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "M38o6RzJfAI",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/M38o6RzJfAI.mp4/M38o6RzJfAI.mp4",
+    "sourceVideoSha256": "6e171ee47b02321b300c5788490670183eb9797b40be391cb4e1130f05c7d86b",
+    "checkedAt": "2026-11-24T03:32:32.911929+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "e3ee83f611e18b7924027882c888e3d32aede9a0c8c0af50de54878baea0c0af",
+      "local-chunk-001.json": "c04d63b1914f62da61d1ca4c6471d8c89b4fce2ac17deae9105f92d2e1a28eda",
+      "local-chunk-002.json": "d9e04461e815b720a804692637b971f24ec5484e18537b1b78d5f4f4747b192d",
+      "local-chunk-003.json": "7951c4e05fbfdb48ad30d5fd39b7b24c706e9f76a78773110f563cdc11deb242",
+      "local-chunk-004.json": "f792d9b97c005dc67b12d1664512748a6892a9117f6511d02346dd54b66e77cd",
+      "local-chunk-005.json": "25c20d9fca22448a7b2f246b74faacc17f6045ca6197c9b39a067ab99166a9f9",
+      "local-chunk-006.json": "fee74a83546939ec9e9afc445f5ef3a9aada3cf30dc8174f38339f2f9acc6801",
+      "local-chunk-007.json": "48946df70219ce80cdcafc40a9fc5ee7a84c974fb57084f38b9d196684e95e4a",
+      "local-chunk-008.json": "77a584934655670baa167fa79a79587f0d9c96314f5cfa3d313c918a317e3bad",
+      "local-chunk-009.json": "5bf6d6511be28f962ac2a3b3c6318a4b62770860c26abe1d7bea56eb78cb7471"
+    },
+    "retainedTextSha256": "9dd3bd6ee663d76a112266cd6f6c759cb648bbe5f1422196d6550ad730d749c5",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "19ee08fd1769f2e949bcc924be8788dd26acbf203a23d5dfbe97d7f98ca26c3b"
+      },
+      {
+        "second": 55,
+        "file": "review-55.png",
+        "sha256": "8ea87e1da9a6522443fe8b980f0829eb43a0a1d73c1a0fccd56f50b079a09dfc"
+      },
+      {
+        "second": 115,
+        "file": "review-115.png",
+        "sha256": "0fefa8b361a262a57c0ccb9ed1f97371aece702f2baa1ddcb6d5957fb457648e"
+      },
+      {
+        "second": 175,
+        "file": "review-175.png",
+        "sha256": "7951a71aa58916a2b715afa9d3db03c245714cbd67ea257144be7ee268a4dd30"
+      },
+      {
+        "second": 235,
+        "file": "review-235.png",
+        "sha256": "833b71bf089dabc02861b819c18532f4188286d0302f96544c8df5e005c23b6f"
+      },
+      {
+        "second": 295,
+        "file": "review-295.png",
+        "sha256": "8f82134b4726813136d23c87909fb46b1858df603802a84da2a83e0dc16d9d21"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 295,
+        "text": "The visible board writes cos\u00b2x = 1 \u2212 sin\u00b2x and rewrites \u222bcos\u00b3x dx as \u222b(cos x)(1 \u2212 sin\u00b2x) dx = \u222bcos x dx \u2212 \u222bcos x sin\u00b2x dx. It labels u = sin x and du = cos x dx, then shows \u2212\u222bu\u00b2 du and \u2212u\u00b3/3. This note records the visible exponents, subtraction signs and grouping. The bottom boxed line extends outside this source frame and is not transcribed in this note. The generated words below remain unchanged."
+      }
+    ],
+    "reason": "Read all ten complete English outputs covering297.3013125seconds. Full opening independently confirmed English. Inspected six spread source frames and enlarged295second board. Separate295sec note records only visible exponents, grouping, subtraction signs and substitution. Bottom boxed source line is cropped and not reconstructed. Raw repetitions and recognition errors remain unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 295,
+      "text": "The visible board writes cos\u00b2x = 1 \u2212 sin\u00b2x and rewrites \u222bcos\u00b3x dx as \u222b(cos x)(1 \u2212 sin\u00b2x) dx = \u222bcos x dx \u2212 \u222bcos x sin\u00b2x dx. It labels u = sin x and du = cos x dx, then shows \u2212\u222bu\u00b2 du and \u2212u\u00b3/3. This note records the visible exponents, subtraction signs and grouping. The bottom boxed line extends outside this source frame and is not transcribed in this note. The generated words below remain unchanged."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "9dd3bd6ee663d76a112266cd6f6c759cb648bbe5f1422196d6550ad730d749c5"
+  }
+}

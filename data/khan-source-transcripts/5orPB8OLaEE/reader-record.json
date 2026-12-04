@@ -1,0 +1,516 @@
+{
+  "id": "5orPB8OLaEE",
+  "sourceMode": "khan-augmented-transcript",
+  "status": "ready",
+  "sourceUrl": "https://www.khanacademy.org/humanities/constitution-101/x7a03a96a83aa80ff:separation-of-powers-and-federalism/x7a03a96a83aa80ff:introduction-to-the-separation-of-powers/v/what-role-did-the-separation-of-powers-play-in-the-founders-vision-of-democracy",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/5orPB8OLaEE.mp4/5orPB8OLaEE.mp4",
+  "text": "The founders were not favorable to the idea of democracy, and they repudiated the term. Had you asked the American founders, \"Hey, shouldn't we have a democracy?\" they would say, \"Absolutely not! Too dangerous. That's mob rule.\" But they still wanted the participation of the people in their own government, which sounds to us like democracy, right? How do we make sense of all this?\n\nWell, they wanted the participation of people in their own government but not in a direct and unmediated way. At any given moment, a majority of people could, boom, like that, make law, and now we've got the new law. They were concerned that in moments of passion—to which human beings are prone by nature, and sometimes passion is good, but often passion is bad—but in a moment of passion where we're no longer thinking rationally, but we're in the grip of emotions, anger, hatred, annoyance, you know, it could be anything, people will do something that will undermine their own rights and interests or violate the rights of other people. So we need checks on power, even on democratic power. Just because a majority of people want something doesn't mean it's right. The founders never went in for that idea that, \"Oh, well, if the majority wants it, that makes it by definition right.\" They knew majorities could do wrong; a democracy could do wrong.\n\nSo, what are we going to do about that to minimize the risk? You can't completely eliminate it, but what can we do to minimize the risk? Well, we can put checks on power. Now, how do we do that? Well, here's what we'll do: we won't concentrate all power in a single individual or body, like a Parliament with a Prime Minister. Instead, we will have distinct centers of power exercising power in different domains. So we'll have not a Parliament with a Prime Minister, but we'll have a Congress consisting of a House of Representatives and a Senate, the legislative branch exercising the legislative power, which is separate from the executive, a president executing the laws, carrying out the laws made by the Congress, but a president who's independent and elected independently of the Congress. Notice the difference between our system and the parliamentary system. In the parliamentary system, the Parliament and the Prime Minister are part of the same body; the Prime Minister is elected by the Parliament. We don't do it that way.\n\nWe're going to separate the executive power and the legislative power, and we will enable them to check each other. So Congress can enact a law, but it needs the President's signature to become law. The President can veto it, but then if the President vetoes it, a supermajority in the Congress can override the veto. So we've separated executive and legislative power, and not just that, it's another really important idea: we're going to have an independent Judiciary. It's not going to be part of the executive branch; it's not going to be part of one thing; it's not going to be monolithic. We're going to have, just as we have an executive branch exercising executive power, carrying out or executing the laws, and we have a Congress exercising legislative power, making the laws, we're going to have a separate judicial branch that doesn't make the laws and doesn't execute the laws, but resolves disputes about what the law means or what the law does by interpreting the law and applying them to the facts in the disputed case. The judges don't work for the President, and they don't work for the Congress; they are independent.\n\nSo we have separate branches of government with their own powers, able to limit the power of others. And in this way, no branch and no officers, no human beings, are exercising unchecked power. Article One establishes Congress, invests all legislative power in Congress. Article Two of the Constitution establishes the presidency and vests executive authority in the President. Article Three establishes the Judicial Branch: one Supreme Court and such inferior courts as Congress shall from time to time ordain and establish, and vests the judicial power of the United States in that Judiciary. We have independent branches of government limiting and checking each other, so it's not a pure democracy.",
+  "sourceResponseSha256": "82fc66f4e0ea366ff620bf6fb5df0e13f61f64851393f104b53e0e840e50897b",
+  "videoSha256": "ac30ecf0f27e43394956a74755dc4d16d916f2594a10360149df9c7dbc299ee5",
+  "audioSha256": "a7da037657477ffc27469ab79e3ba4595c2c9615fb56b57d875e1c03c4c90dd7",
+  "audioDuration": 295.82225,
+  "createdAt": "2026-11-29T19:15:51.243237+00:00",
+  "review": {
+    "fullAudioCompared": true,
+    "framesInspected": true,
+    "sourceTextIsEditedNotVerbatim": true,
+    "reason": "Full 295.82225 second audio independently compared with unchanged source and99 three-second frames0-294 inspected. Source edits connective and article without changing instruction. Complete discussion of democracy, majority passions, checks on power, parliamentary contrast, Congress and independently elected president, veto and supermajority override, independent judiciary and Articles One Two Three retained. Source includes original speaker simplifications and unusual applying them grammar unchanged. No paragraph timing invented."
+  },
+  "frames": [
+    {
+      "second": 0,
+      "file": "review-000.png",
+      "sha256": "558063e495dc3393739c5378d183db6d96dcf34f53b28d87c4e787de90045ccb"
+    },
+    {
+      "second": 3,
+      "file": "review-003.png",
+      "sha256": "0d103b648b83b56ebd3a3a7abf413ecf5beea9af87e40788dd0b4af7e9957317"
+    },
+    {
+      "second": 6,
+      "file": "review-006.png",
+      "sha256": "2549cab348651c4e4f61be8541e0c6d28e5f5ae45a48a279c85fc6b9729b962b"
+    },
+    {
+      "second": 9,
+      "file": "review-009.png",
+      "sha256": "a0e9da2c228fdb6aabd5c141fd8a7c351f82510d0c43997ebcf7ef439c0c832c"
+    },
+    {
+      "second": 12,
+      "file": "review-012.png",
+      "sha256": "5dcc50079019b07ef8782e6b2764ec1e2ea83675cefcde1cbba0590d9f98068c"
+    },
+    {
+      "second": 15,
+      "file": "review-015.png",
+      "sha256": "e590280358bf3fe1afeaf5a80403682bc33d07b316f9b74758364421f420f492"
+    },
+    {
+      "second": 18,
+      "file": "review-018.png",
+      "sha256": "732b5d7f2832cb5bda7d10004ba6ec5ac47cdd10d7c902672456b6a451452a12"
+    },
+    {
+      "second": 21,
+      "file": "review-021.png",
+      "sha256": "686966eb73d5493d9f0df2a386088951559e1d92b1b2616eb272018565ac2afc"
+    },
+    {
+      "second": 24,
+      "file": "review-024.png",
+      "sha256": "8ac599de78a9cd424232a1364d83a12e2e694aaf6d22857d9bee09ff1c66d1cd"
+    },
+    {
+      "second": 27,
+      "file": "review-027.png",
+      "sha256": "2aa098f789080fadd3a79fe7a9a844d4e8754de6c0d8245803aa3f8b0567f81d"
+    },
+    {
+      "second": 30,
+      "file": "review-030.png",
+      "sha256": "ee22c09daec298cccff4ecd379d295e7d3f9996d9da463fb3ff1e19c1d848a70"
+    },
+    {
+      "second": 33,
+      "file": "review-033.png",
+      "sha256": "3e0b9601c45bf3633db2a1c71f3c356029dabcadf4e7a6057488c1632f0e7702"
+    },
+    {
+      "second": 36,
+      "file": "review-036.png",
+      "sha256": "f27943438241d9373cdbe49802390f5dc2f1be877127eed22c71010990b98cdb"
+    },
+    {
+      "second": 39,
+      "file": "review-039.png",
+      "sha256": "7c76f974d68d2f09b33cf2ccf62e34d9a1d3e688ed5148f2177e3dea9be226b5"
+    },
+    {
+      "second": 42,
+      "file": "review-042.png",
+      "sha256": "964761f99ad19724221a251a92ca0d70b3b1789f63621de4f332dbc93b8dd07f"
+    },
+    {
+      "second": 45,
+      "file": "review-045.png",
+      "sha256": "1781eee07445a8d823920a0688b230a922c3b3fdcf019272b6a27a2e5d0a6135"
+    },
+    {
+      "second": 48,
+      "file": "review-048.png",
+      "sha256": "dfb99a334b43ba34dfd6085fccef53c20748c0d979610581874105f4e09f7ca2"
+    },
+    {
+      "second": 51,
+      "file": "review-051.png",
+      "sha256": "0f3125c58da4fd08d45da3bcaaa121df0dc1af1ea97d646ee5764fed82afe105"
+    },
+    {
+      "second": 54,
+      "file": "review-054.png",
+      "sha256": "18b816a1230d5ff8f70683858143234feff005fea29baba29f96b1bc9a3045aa"
+    },
+    {
+      "second": 57,
+      "file": "review-057.png",
+      "sha256": "a2231dcb33d942542def87e6a5e100f4202d5b42da001ee81595eebb04d86344"
+    },
+    {
+      "second": 60,
+      "file": "review-060.png",
+      "sha256": "1521595599ef1329697e161dff36d968a66cf616f519914ec8ef911bce1d8da2"
+    },
+    {
+      "second": 63,
+      "file": "review-063.png",
+      "sha256": "6d342d3fbf007972850317c04f58de084d8cbd8f32d5426fbdf022afe92b5845"
+    },
+    {
+      "second": 66,
+      "file": "review-066.png",
+      "sha256": "78a01d0008367a20638c77bab1472a7254dfbaad51cdc03a8cced74935ea381a"
+    },
+    {
+      "second": 69,
+      "file": "review-069.png",
+      "sha256": "5d92817c0241f760811409f0fa384f0ed310ee7b3a0c40a1b4d26e7621df9349"
+    },
+    {
+      "second": 72,
+      "file": "review-072.png",
+      "sha256": "3ada93f1118fe13fd3570a10ec59d5ee5bac3eac70990497f49aec47dff6c6c5"
+    },
+    {
+      "second": 75,
+      "file": "review-075.png",
+      "sha256": "b701f58343ead7ca085ec79d3dbeb32cbd415b06fd1041fed62409a678e9ab65"
+    },
+    {
+      "second": 78,
+      "file": "review-078.png",
+      "sha256": "fac9c095f0866df2f3ac1901728f771219ea538cacaed128ebb51e8992dbdb31"
+    },
+    {
+      "second": 81,
+      "file": "review-081.png",
+      "sha256": "a91b10848a2f3bb42f4c73314f3da58718f8820148974621c1b61fcdb147ca68"
+    },
+    {
+      "second": 84,
+      "file": "review-084.png",
+      "sha256": "4930cffcc07cb597d34c0798f717e8f31b6c79a4e469066457241b1f1f4086c1"
+    },
+    {
+      "second": 87,
+      "file": "review-087.png",
+      "sha256": "6489092653d28f73ebabf705cadfae5ca12c41a2e68c5102c47811df0cd0e4c2"
+    },
+    {
+      "second": 90,
+      "file": "review-090.png",
+      "sha256": "34a9f566c15b7a87b50040bdf841f12950540daf40331822745e53eb68e58cd2"
+    },
+    {
+      "second": 93,
+      "file": "review-093.png",
+      "sha256": "e8b5283ffef0f0ec59a8e905b80690816a039e727d0ba0a5e122e2f5af767406"
+    },
+    {
+      "second": 96,
+      "file": "review-096.png",
+      "sha256": "e0bfb92b01ac35ca5f561cef111f6e672f846888eb115032200e6da2fde1a7e4"
+    },
+    {
+      "second": 99,
+      "file": "review-099.png",
+      "sha256": "06a0923e24ec4cfa1037e40bef25d65ce6c01af1b83da49b2ae323227cc5a458"
+    },
+    {
+      "second": 102,
+      "file": "review-102.png",
+      "sha256": "1835df45dc8461c617f74878cfb84184410eacab8013dab561005a7e541d2450"
+    },
+    {
+      "second": 105,
+      "file": "review-105.png",
+      "sha256": "f22a93e6870fa714da3c2be94e43d8a9a2b1c003656ccf2b70eb9b68419c55af"
+    },
+    {
+      "second": 108,
+      "file": "review-108.png",
+      "sha256": "cb8d5874e6014613a2bff5b53b8eca535781a8eb436b1690975edc8619e972b0"
+    },
+    {
+      "second": 111,
+      "file": "review-111.png",
+      "sha256": "e1a0b6020aa408129df0cb1dc6f7f66dc2f4597842f93defba77474206132f23"
+    },
+    {
+      "second": 114,
+      "file": "review-114.png",
+      "sha256": "28ffb0c27022c92663fbc90b468f9b9f72a28b4212c065bee4313954c783b13e"
+    },
+    {
+      "second": 117,
+      "file": "review-117.png",
+      "sha256": "c8352bb60b2825c499383abdf6be6a46a6715c2b22a884776cb6dabb3087fdfb"
+    },
+    {
+      "second": 120,
+      "file": "review-120.png",
+      "sha256": "e6e0b84ce52cdb9c95af64fc3adaef47f19d9975d5b97a13118d6332c519d3ec"
+    },
+    {
+      "second": 123,
+      "file": "review-123.png",
+      "sha256": "9ec7a994a452cf662b1b4389b601028275396c1c1b8a3951647accc9636ebf05"
+    },
+    {
+      "second": 126,
+      "file": "review-126.png",
+      "sha256": "cb08a915d498087e6d9afd6edb2ef7d5d86baef2e52d1cdaacce0c608cbda42d"
+    },
+    {
+      "second": 129,
+      "file": "review-129.png",
+      "sha256": "2fd02b8a14b4521654849efcb227f255fc5a85c26efb5a69804dd0c08ecf8e5e"
+    },
+    {
+      "second": 132,
+      "file": "review-132.png",
+      "sha256": "0de276965e66670fc3dacb58ea6fa6e4841d85705ee8dd63fc1537abb4e2cc1b"
+    },
+    {
+      "second": 135,
+      "file": "review-135.png",
+      "sha256": "35b94533bdc43f16ad627f44d9fe45282b3010273d276d2d94e3318e14a24f35"
+    },
+    {
+      "second": 138,
+      "file": "review-138.png",
+      "sha256": "37da249380470ae19f746ad7ad2fb8d65ca1e3aad28e8cf204600d6cf5bbc38b"
+    },
+    {
+      "second": 141,
+      "file": "review-141.png",
+      "sha256": "042bf6f4728f09351e7d1eee425101424fd3ee3713db66068a0eb6e20de568e6"
+    },
+    {
+      "second": 144,
+      "file": "review-144.png",
+      "sha256": "609605ea0c0fc25ed29836d94f817496eddb0c0c72ca6bfc19ef6a9ab08d06a4"
+    },
+    {
+      "second": 147,
+      "file": "review-147.png",
+      "sha256": "73b184a956f80eebcbe98a57668f394f38b0c86dcfa1b4fc235a84d2d4b734dc"
+    },
+    {
+      "second": 150,
+      "file": "review-150.png",
+      "sha256": "c664b90c2914034fc0350e551cad712dee0bc4a37a97d27725fc04d76c4593bb"
+    },
+    {
+      "second": 153,
+      "file": "review-153.png",
+      "sha256": "62649abc592a74cd76511fa43ed246f39a699c9f6b1a179a253def4e6fca6ca0"
+    },
+    {
+      "second": 156,
+      "file": "review-156.png",
+      "sha256": "c91c09599361c0204e7227e1d73e485c09ee0d1611dc5c333c35308960e7705a"
+    },
+    {
+      "second": 159,
+      "file": "review-159.png",
+      "sha256": "4aa5c1970ecba5f993b5c9ed82f1a0cdd7444401154d7ae4e7d29e68b605016c"
+    },
+    {
+      "second": 162,
+      "file": "review-162.png",
+      "sha256": "7e20c278722513962fd13dd4bde5ce554b9ae50c623d41fd455a357f7f8c3700"
+    },
+    {
+      "second": 165,
+      "file": "review-165.png",
+      "sha256": "aaed1576643db152c0ef7de13db17444a86e0a3c4679fec4e24ebf4bd040592e"
+    },
+    {
+      "second": 168,
+      "file": "review-168.png",
+      "sha256": "0121570714f8528477100aed06430bc93ac76e1d4432d37fe30c2513fc9e89d2"
+    },
+    {
+      "second": 171,
+      "file": "review-171.png",
+      "sha256": "ee9a77e1c8142d7ce66277f46e59e6f618dec956a989c0faf7f3c81f5b285fb9"
+    },
+    {
+      "second": 174,
+      "file": "review-174.png",
+      "sha256": "d0f1aae4f80d751ef5213cff002bc5c33723406ac58fa9e08d1003ab16b44ece"
+    },
+    {
+      "second": 177,
+      "file": "review-177.png",
+      "sha256": "13b55d937c93315160ef9acb3fc1ad93383392baca7233e465b308069ee33552"
+    },
+    {
+      "second": 180,
+      "file": "review-180.png",
+      "sha256": "9938d926f0f1d2c1168bbff9b3743fc13140fb06f855b23671e145c67ce66415"
+    },
+    {
+      "second": 183,
+      "file": "review-183.png",
+      "sha256": "f5169017cba197bcb1d8b0ca902d6a725f6190051f878147927114ae709f7fec"
+    },
+    {
+      "second": 186,
+      "file": "review-186.png",
+      "sha256": "5449ccd8229f621b174d2cd5e5ef7cea277f2f8d9d73822c7fda899820014013"
+    },
+    {
+      "second": 189,
+      "file": "review-189.png",
+      "sha256": "72f7bf97e100265fe076585db912d0ab2bc1018a279f37f30e8160f1e5ed9a9e"
+    },
+    {
+      "second": 192,
+      "file": "review-192.png",
+      "sha256": "a55675cd1cbdf2bee54f239b0f7bd1e65e0348756419e69bbac1e438f28490ad"
+    },
+    {
+      "second": 195,
+      "file": "review-195.png",
+      "sha256": "4105dabaa786218b496495571002d3b56c5dcb7ea444ef479db490ed27b136c8"
+    },
+    {
+      "second": 198,
+      "file": "review-198.png",
+      "sha256": "e2269b2dfb05ed90794c90b33f01163bf633cac39968f3f6868de05f1128499c"
+    },
+    {
+      "second": 201,
+      "file": "review-201.png",
+      "sha256": "2e1cc1a1f83d171e52266d5241fc88f1c8e1c486109bb2e304545c0233c4632c"
+    },
+    {
+      "second": 204,
+      "file": "review-204.png",
+      "sha256": "75d3023b6efa4129114d3889eceac5de98c03a6484ca7c935edfa54f55bb84a8"
+    },
+    {
+      "second": 207,
+      "file": "review-207.png",
+      "sha256": "bf06ae3e44c9be06fc28e3b15009cccfa9803bcd9b010f0cc0712815b10021ed"
+    },
+    {
+      "second": 210,
+      "file": "review-210.png",
+      "sha256": "c225b7a6081438c26e911c5f8af2d16472f4415a4a6d69b27b8474f60fcb40f7"
+    },
+    {
+      "second": 213,
+      "file": "review-213.png",
+      "sha256": "860751ba41a9ccbebcfc1b7bf9decde726031bb3b94bff441237da029eace67f"
+    },
+    {
+      "second": 216,
+      "file": "review-216.png",
+      "sha256": "5187a26b552bfd5e205fd64b20285e648dc3c86e006074bf2a9eb7b4b5c07267"
+    },
+    {
+      "second": 219,
+      "file": "review-219.png",
+      "sha256": "88be1d53addbc582c78e4bb8b2e2896fc1ecbac29e9fd445222292837ca094c4"
+    },
+    {
+      "second": 222,
+      "file": "review-222.png",
+      "sha256": "a4f72c1c640c2b73fd309732a165aa4ae636df18a30e8d7e4223c4d5e4d70da4"
+    },
+    {
+      "second": 225,
+      "file": "review-225.png",
+      "sha256": "a7debfd5b0a15c3c233c607276504a435c4f06305d0348661597f3e3c273ef21"
+    },
+    {
+      "second": 228,
+      "file": "review-228.png",
+      "sha256": "7adf8c0a502654ede3bd39db80536e800dbe88f7391fbadd58a7df50ffaefb3d"
+    },
+    {
+      "second": 231,
+      "file": "review-231.png",
+      "sha256": "2d6b3e1d33dd59ae15b69f1f73b638f56658b6e2c5335a45dd7c1453b849e1ac"
+    },
+    {
+      "second": 234,
+      "file": "review-234.png",
+      "sha256": "b1db92a9b89435f7f0b66b251b0e90311972c9949720c8835a0134e076ebdf4a"
+    },
+    {
+      "second": 237,
+      "file": "review-237.png",
+      "sha256": "bba34dc1d834057718f098c100161f48ad43650837db52b8692470582542789e"
+    },
+    {
+      "second": 240,
+      "file": "review-240.png",
+      "sha256": "ac11f32b294f6a6c8d136c66982bfd8030b558c21b21f3134f1ffaf72463e2ec"
+    },
+    {
+      "second": 243,
+      "file": "review-243.png",
+      "sha256": "2c4b4d45c355028a3f115cd35ba29a130fe68eb9aca96e009892ee5371682cc6"
+    },
+    {
+      "second": 246,
+      "file": "review-246.png",
+      "sha256": "80f4a68a938d7d454714d61db069903e30c0cc77eddd7f87326ed5bbd02ad191"
+    },
+    {
+      "second": 249,
+      "file": "review-249.png",
+      "sha256": "a67834a34c55394722bfe541941d390bf5d30528acab1b5c9b7908fc5478a1ca"
+    },
+    {
+      "second": 252,
+      "file": "review-252.png",
+      "sha256": "0ca5707911cd126a7b6a266ab7dcec9567d86713a73d34a65365666d8ab45639"
+    },
+    {
+      "second": 255,
+      "file": "review-255.png",
+      "sha256": "33722e95cf9ef940f793c924cb3924d85ed16688bc0e3d34ad1cee540c8afa65"
+    },
+    {
+      "second": 258,
+      "file": "review-258.png",
+      "sha256": "4753b99cc95c95c4d7b12ea80fd772d059230457987971daf9727655223b505e"
+    },
+    {
+      "second": 261,
+      "file": "review-261.png",
+      "sha256": "506b591c217b1da428ceae894af5cd528c3dcfc34d7c13e02c8bee9ae9f38919"
+    },
+    {
+      "second": 264,
+      "file": "review-264.png",
+      "sha256": "238286a4502232e656be413c068f4c0dd91875f86ed3db4b3c44567a2deb757b"
+    },
+    {
+      "second": 267,
+      "file": "review-267.png",
+      "sha256": "de1c42908d89b39d8874fe9324b600b314dcbb39ff9d0a6a7769dd701e3f1c22"
+    },
+    {
+      "second": 270,
+      "file": "review-270.png",
+      "sha256": "6f2474816e035d73763ae35ffb92831007bc664ca2d6bf71de43eaa8380b0b29"
+    },
+    {
+      "second": 273,
+      "file": "review-273.png",
+      "sha256": "0376266d16e3324d9aa955d6974874b839be7df77d1c2c75f7ea311166d61bc3"
+    },
+    {
+      "second": 276,
+      "file": "review-276.png",
+      "sha256": "d04b7d8b90aac77a7b0f61a987ea7390c042f5b8b0794a33dc6a511f1ce3245a"
+    },
+    {
+      "second": 279,
+      "file": "review-279.png",
+      "sha256": "7e6266d7bfbf14a5c4ac5b2c25c6fe090e6542b519c143f68b3c48d44e01b873"
+    },
+    {
+      "second": 282,
+      "file": "review-282.png",
+      "sha256": "360285f759c62a769eabf72888c7eb9170912686fe93e7c250b2ea0c39e0fd64"
+    },
+    {
+      "second": 285,
+      "file": "review-285.png",
+      "sha256": "f318abda2c47b5c10282af474d46a25e332ba303f43c7087bd3c8eb5cdc4d82a"
+    },
+    {
+      "second": 288,
+      "file": "review-288.png",
+      "sha256": "785cf26f39ebe66d11859b832b438f06eb79087d53d07515374178a0dd858454"
+    },
+    {
+      "second": 291,
+      "file": "review-291.png",
+      "sha256": "013cb5dd4bc1f42f843f74881e9ae5902c0540632041ac0211ee61425e158a1a"
+    },
+    {
+      "second": 294,
+      "file": "review-294.png",
+      "sha256": "105ea49e56ef75d7e17c3aea414cfd8275ff30a1507be93c41bb91f9b66d9f74"
+    }
+  ]
+}

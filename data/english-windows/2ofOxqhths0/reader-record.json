@@ -1,0 +1,202 @@
+{
+  "id": "2ofOxqhths0",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/accent-change-videos/xa9f131e32360a53f:science/xa9f131e32360a53f:science-accent-change-videos/v/speed-and-precision-of-dna-replication-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/2ofOxqhths0.mp4/2ofOxqhths0.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T08:46:45.003464+00:00",
+  "audioDuration": 216.2133125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 62016,
+      "text": "In the earlier video on DNA replication, we go into some detail about leading strands and lagging strands and all of the different actors, all of these different enzymatic actors. But I left out what is probably the most mind-boggling aspect of all of this. And that's the speed and the precision with which this is actually happening. As we talked about in that video, it feels pretty complex. You have this topoisomerase that's unwinding things, the helicase is unzipping it. Then you have the polymerase that can only go from the 5' to 3' direction and needs a little primer to get started. But then it starts adding the nucleotides. On the lagging strand, you have to have the R. You get the RNA primer, but then it's going from once again from 5' to 3'. So you have these Okazaki fragments and all of this craziness that's happening. And remember, these things don't have brains. These aren't computers. They don't know exactly where to go. It's all because of the chemistry."
+    },
+    {
+      "startTime": 62016,
+      "endTime": 120000,
+      "text": "they're all bumping into each other and reacting in just the right way to make this incredible thing happen. Now what I'm about to tell you is really going to boggle your mind because this is happening incredibly fast. DNA polymerase has been clocked, at least in E. coli, has clocked at approaching 1000 base pairs per second. I think the number that I saw was 700 something base pairs per second. So polymerase, let me write this down. This is worth writing down because it's mind-boggling. Gives you a sense of just how amazing what the machinery in your cells are. So it's been as high as, and it can change. It can speed up and slow down and that's actually been observed. But polymerase is as fast as 700 plus base pairs per second. So if this, on this diagram, it man, it's just zipping. It's just zipping along, at least from our perceptual frame of reference. A second seems like a very short amount of time to us, but on a molecular scale,"
+    },
+    {
+      "startTime": 120000,
+      "endTime": 179499,
+      "text": "scale. These things are just bouncing around and just getting this stuff done. Now, the second thing that you might be wondering, okay, this is happening fast, but surely it has a lot of errors. Well, the first thing you might say, well, if it had a lot of errors, that would really not be good for biology because you always have, you have DNA replicating all throughout our lives. And at some point, you just have so many errors that the cells wouldn't function anymore. And so lucky for us that this is actually a fairly precise process. Even in the first pass of the polymerase, you have one mistake. You have one mistake. Let me write this down because it's amazing. One mistake for every, for every approximately 10 to the seventh. So this is 10 million, 10 million in nucleotides, nucleotides. And that might seem pretty accurate, but you have to remember we have billions of nucleotides in our DNA. So this would still introduce a lot of errors, but then there's proofreading that goes back and make sure that those errors don't stick around. And so once all the proofreading,"
+    },
+    {
+      "startTime": 179499,
+      "endTime": 216213,
+      "text": "takes place, it actually becomes one mistake, one mistake for every approximately 10 to the ninth nucleotides. So approximately you can, it would do this at an incredibly fast pace, as fast as 700 plus approaching 1000 base pairs per second. And you have one error every billion nucleotides, especially after you go through these proofreading steps. And so it's incredibly fast and it's incredibly precise. So hopefully that gives you a better appreciation for just the magic that's literally I would look at your hand or just think about this is happening in all of the cells or most of the cells of your body as we speak."
+    }
+  ],
+  "manifestSha256": "41eb4a1eaa5d8f3c412ef36c79f1d1a668ce32af857a4000f66a679b936ec360",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "66c18351d1ed4b69b45468f1273d34ca21228b3c70de07f7e4361c3530e41aa3",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "8d5701c19f3dc2af127b1d239fe34ae8965878e2c7ae14c4c3d5e329d1a8103a",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "b2394031b65b4e76a48bbd52a2edb4ac87b2f058a0337094dea685047b44cc74"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "4f2ecc4e64d438fdcd56e676eaaa5a67e444b4bfb999fdc3230f0141355cf43b",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "5886c056c2664e31277e62156f30384c6ef0a1c103d863e3b3302395f8500b42"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "e520203943d4c331d17c22794cc1168ce1fa18f7b912cb62bbcfdb6f6af3f27b",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "84398f893fa26e96243f8c8828ebcd97ad250b8610ca905180fba09bfeabdde6"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "71f810662fe2bc73ff4086fbe545bfffd95379c431d02da78e7dd8d03c6d3a6f",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "9ae38e924a7096ec8d5554c1d0940043f06db87104e70dd94b95a796a8b62434"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "2ofOxqhths0",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/2ofOxqhths0.mp4/2ofOxqhths0.mp4",
+    "sourceVideoSha256": "a29d6373ea5a73d71940c18792e5ac69f00dc6b382a717a33f4ec124d0ddccd9",
+    "checkedAt": "2026-11-26T08:46:44.998043+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "8d5701c19f3dc2af127b1d239fe34ae8965878e2c7ae14c4c3d5e329d1a8103a",
+      "local-chunk-001.json": "4f2ecc4e64d438fdcd56e676eaaa5a67e444b4bfb999fdc3230f0141355cf43b",
+      "local-chunk-002.json": "e520203943d4c331d17c22794cc1168ce1fa18f7b912cb62bbcfdb6f6af3f27b",
+      "local-chunk-003.json": "71f810662fe2bc73ff4086fbe545bfffd95379c431d02da78e7dd8d03c6d3a6f"
+    },
+    "retainedTextSha256": "2b5ce2184947f32607823e591c21e1d056f719389c1f7b5771095aff29371900",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "d56562c21eb75007e2ed1eb70ab3470cdb49f039ab58a3c3020fd089f4b96003"
+      },
+      {
+        "second": 15,
+        "file": "review-15.png",
+        "sha256": "589bceae46b9dd99be23e3273f0a5179d5fe441f9f7dbfd2841cd058cc926e53"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "e6aa70b6d29f93d81e9706c2cff134b15fca037cc5e872ffa2f8ba807f9cb767"
+      },
+      {
+        "second": 45,
+        "file": "review-45.png",
+        "sha256": "d996a1a0b69c1ec7151ef034f88a36788042986b4f1be86cbf36b4e5ff91795c"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "6fea63758ef899827b1890168ff8da7ff21972d884fe31c94b1a5be9674a4355"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "ae360bda8df4d2e8ec8553ea551e9e05f5bf07106f6d9eae6dcb33d08f62dce2"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "33bf13fb38e08f8d5a3e064593c49e898de074294422a93da882e9c0c7dbed43"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "7e67f80c4402b1a2987749ada23bb6b2e9d993be8a2130a9bf5f31b7275706aa"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "4082f6df93304d893d8b5a504f190f16d8e8579e962ab8e001caad474064f470"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "d71ff5f70bc347f22cd2556aa93cec539fd44831124a71803c75e83ffc91f551"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "b1c4658518aed6f32662cd6f4de12da6f1dbe4ad0ea25a170f5c4706f9925bbb"
+      },
+      {
+        "second": 165,
+        "file": "review-165.png",
+        "sha256": "1a03cbfdf81b77b25d94b95f54495a474146c13243f5174ea4ccdb05c310687d"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "4887a4bf2efdfe00c629de6836e7ecc5bb4020b7d26c96dafed27319871c94b8"
+      },
+      {
+        "second": 195,
+        "file": "review-195.png",
+        "sha256": "9a432ba4b79329f2e84625c5896bebb541cd44c8a522b7f8f762a7922fa23e34"
+      },
+      {
+        "second": 210,
+        "file": "review-210.png",
+        "sha256": "e71c194a83166caa67dc1a933c247068d62be616d149ed1531cd874e9029dad3"
+      },
+      {
+        "second": 216,
+        "file": "review-216.png",
+        "sha256": "52e1d0f1ea37eb5420d305fab129bfa6fe808004aee7be059c7dff071a276e6c"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 1,
+        "text": "The source diagram labels the upper branch lagging strand and the lower branch leading strand. It marks 5\u2032 and 3\u2032 ends and labels DNA polymerase, DNA ligase, RNA primer, DNA primase, helicase, topoisomerase and an Okazaki fragment. These are the labels on this recording's board."
+      },
+      {
+        "second": 120,
+        "text": "The yellow source-board note states that polymerase can be as fast as 700+ bp per second. The narration introduces the speed example in E. coli and describes approaching 1,000 base pairs per second."
+      },
+      {
+        "second": 216,
+        "text": "The white source-board note displays one mistake for every approximately 10\u2077 nucleotides, followed by an arrow and approximately 10\u2079. The narration presents the second rate after proofreading. The exponent notation is reproduced here separately from raw audio text."
+      }
+    ],
+    "reason": "All four complete unchanged English outputs read. Independent opening confirms English and DNA replication topic. Two cuts detected silence;120sec nonsilence cut checked with110\u2013132sec audio, with duplicated scale retained across complete outputs and no lost phrase. Sixteen spread source frames and full-size1120216 inspected. Frame-cited notes retain source diagram labels and numerical notation separately from unchanged raw text, without source-error claims."
+  },
+  "boardCorrections": [
+    {
+      "second": 1,
+      "text": "The source diagram labels the upper branch lagging strand and the lower branch leading strand. It marks 5\u2032 and 3\u2032 ends and labels DNA polymerase, DNA ligase, RNA primer, DNA primase, helicase, topoisomerase and an Okazaki fragment. These are the labels on this recording's board."
+    },
+    {
+      "second": 120,
+      "text": "The yellow source-board note states that polymerase can be as fast as 700+ bp per second. The narration introduces the speed example in E. coli and describes approaching 1,000 base pairs per second."
+    },
+    {
+      "second": 216,
+      "text": "The white source-board note displays one mistake for every approximately 10\u2077 nucleotides, followed by an arrow and approximately 10\u2079. The narration presents the second rate after proofreading. The exponent notation is reproduced here separately from raw audio text."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "2b5ce2184947f32607823e591c21e1d056f719389c1f7b5771095aff29371900"
+  }
+}

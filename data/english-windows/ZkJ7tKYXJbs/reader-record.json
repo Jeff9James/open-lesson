@@ -1,0 +1,256 @@
+{
+  "id": "ZkJ7tKYXJbs",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:probability-ncert-new/x6f66cbee9a2f805b:properties-of-conditional-probability/v/elementary-events-equally-likely",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/ZkJ7tKYXJbs.mp4/ZkJ7tKYXJbs.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T08:56:09.786543+00:00",
+  "audioDuration": 326.8905625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 29809,
+      "text": "A die is thrown three times. Events A and B are defined as below. A is 4 on the third throw, and B is 6 on the first and 5 on the second throw. Find probability of A given B. Which means we need to find the probability that we get a 4 on the third throw given that we have a 6 on the first and 5 on the second throw. Pause the video. Give this a try. Okay. Let's write down A first. We have 4 on the third throw. This means we can have 1 to 6 on the first and second throw."
+    },
+    {
+      "startTime": 29809,
+      "endTime": 59501,
+      "text": "So, 6 options for the first throw, 6 options for the second throw, and only one option for the third throw. This means A has 36 possible sample points. What about B? B says 6 on the first and 5 on the second throw. This means you can have 1 to 6 on the third throw, but 6 and 5 are fixed. So this means B has 6 sample points. Now let's talk about A intersection B. A intersection B means 6 on the first, 5 on the second, and 4 on the third throw."
+    },
+    {
+      "startTime": 59501,
+      "endTime": 90141,
+      "text": "There's only one possible outcome here. 6, 5, 4. Now to find the probability of A given B, we need probability of A intersection B and probability of B. So what's the probability of B? That's 6 divided by 216. 6 cube is 216. Probability of A intersection B is 1 by 216. This means probability of A given B is probability of A intersection B by probability of B. That's 1 by 216 by 6 by 216. This is 1 by 6. We can also solve this problem."
+    },
+    {
+      "startTime": 90141,
+      "endTime": 118762,
+      "text": "by just looking at B first. So let's forget about A and only focus on B. B has appeared first. This means six on the first and five on the second throw is there. There are six possible options for the third throw. Of these six options, there's only one that's favorable for us. A says we want four on the third throw. We don't want one, two, three, five or six. We only want four. This means the probability is one divided by all of these. This is six. So the probability"
+    },
+    {
+      "startTime": 118762,
+      "endTime": 149909,
+      "text": "that we get 4 on the third throw given that we have a 6 and 5 on the first and second throw is 1 by 6. Let's solve another one. A die is thrown twice and the sum of the numbers appearing is observed to be 6. What is the conditional probability that the number of 4 has appeared at least once? Pause the video, give this a try. Okay, let's solve this together. A die is thrown twice. This is the sample space. From 1 1 to 6 6, we have 36 possible sample points. Let's first write down E."
+    },
+    {
+      "startTime": 149909,
+      "endTime": 180710,
+      "text": "which says we have four appearing at least once. So we can have four on the first row or four on the second row. There's one sample point where we have four in the first and second row. We have a total of six plus five, 11 sample points here. Let's have F where we have the sum six. This can happen when we have one plus five or two plus four or three plus three or four plus two or five plus one. There are five sample points here. Let's write down the probabilities. Probability of E is 11 by 36."
+    },
+    {
+      "startTime": 180710,
+      "endTime": 210528,
+      "text": "And probability of F is 5 by 36. What about their intersection? E intersection F. This means we have the sum as 6 and one of them is 4. So for this we have 2, 4 and 4, 2. Probability of E intersection F is 2 by 36. Now the required probability is probability of E intersection F divided by probability of F. This is 2 by 36 divided by 5 by 36. This is 2 by 5. Here's another way to think about it."
+    },
+    {
+      "startTime": 210528,
+      "endTime": 239387,
+      "text": "The sum is observed to be 6, which means one of these 5 events has occurred. 1 5, 2 4, 3 3, 4 2 and 5 1. Of these, there are these 2 events 2 4 and 4 2 where 4 has appeared at least once. It's exactly once, but these are the events that we need. So the probability is 2/5. That's 2/5. Let's solve one more. Given that the two numbers appearing on the throwing of two dice are different."
+    },
+    {
+      "startTime": 239387,
+      "endTime": 270280,
+      "text": "Find the probability of the event the sum of numbers on the dice is 4. Pause the video. Try this out. Okay. Two dice are thrown. Let's write the sample space. We have these 36 outcomes from 11 to 66. E is the event where the sum of the numbers on the dice is 4. That's 1322 and 31. And F is when both the dice show different numbers. So we take away 1122334455 and 66. We left with these 30 possible outcomes."
+    },
+    {
+      "startTime": 270280,
+      "endTime": 300776,
+      "text": "What's E intersection F? E intersection F is 1 3 and 3 1. We don't take 2 2. So we only take these two. Let's write down the probabilities. Probability of E is 3 by 36. That's 1 by 12. Probability of F is 30 by 36. That's 5 by 6. And probability of E intersection F that's 2 by 36. That's 1 by 18. So probability E given F that's going to be probability of E intersection F by probability of f. This is 1/18/5/6."
+    },
+    {
+      "startTime": 300776,
+      "endTime": 326891,
+      "text": "That's going to be 1/15. Now here's another way to think about it. Given that the two dice thrown show us different numbers, we know that one of these 30 has occurred. And of these 30, these two work for us. For these two, the sum of the numbers on the dice is 4. Now given that one of these 30 has occurred, the probability that one of these two has occurred is 2/30, that's 1/15."
+    }
+  ],
+  "manifestSha256": "7b452e6803133e8d165b3205b8523834b04a65ceb49f4f2403e42b986468c4f8",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "7f03fe290c8c100db30d5ffb24ed75bad3721c5675f55e9d62d652121f8e4385",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "b9cb53d63bf286a68144dfbd97fb67c182194f47c5c4ef12398534935159008d",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "3038ed72da6b13166ee58bc3853a384ca89b4652f62f3d271fc5081a6dd82fa5"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "52ef254e7a02542c26bc09e1393469fa5d31e275b8788782407d97248db421c2",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "5e483a06b14afad8040ebf47d935bb6fbec011959e90446e4a5f3f2e7f6aa0ad"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "50a2098a1d167afa199245dab345d8489b53ddde6db9f1b76f1f94ffdabf1ec4",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "f5d2e1d0b198b26dbaeec950ffcf0feff7e4fb53be35270304a616db6e55178d"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "1250a77c6c65077e5b421e8b24cf96408c92c0499b634eb5a00a4ffb2766cd4d",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "fca79658ab266122bfab00723ae23c50b8e96d48a4acb72407bbf909c6af8a1f"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "880a94bf27b0f9721f8a413313f0d6c445e37f4506b377fc1ad0563635bcd21c",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "f62a79df77f66b4a9554033105f9ead6d879765813e5d2d780ed5a97df889965"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "f21ba91dd6ad27a82af829e248add20e42ba2b71d3076dc0543a364c0afeed56",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "12daf1b96f0d16277a0433085874473c00594d47423d6ed84b4f86297add0263"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "7965adb78b597ca3ca22f8c6ccbf3b5435700836ad6b5650800a37722a3933c0",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "ae7b8617562d83802348b78bf94958a9bf64efdafa79de88dc127beb9cc936d0"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "2c4958af457745197e46ba8d2426d0b0161bd0474e60bd2c9b37fa5a23f578e6",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "2402761e96ad9bd10345de78dcb3a83461a90a4e5e8a8e276ba58e924cc9a611"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "3dc6ef77e98e4eb06059bc364619e1148c4f2ec76cacdf44f3ae574d1d23f35c",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "eeddc9e61d8508c856d3299af30c5340ae4415fc3ecd22ac85f3217430231943"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "085be2359ba35100ce5567ca1f9c0c7aa5bfac0433a13614560f91a2b1a681e5",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "0a0881aa7d6c580bca29da0a1645e6cf4c9af81e7bb44f54c8d082fc35e04f41"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "54a72788540843c7414c0e20e1051370929ea68a7a46adc13ed183d9b3bec7c7",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "dc703625a0096ff1ea5da0f9c57daadd8d10ad4ace9494ac19821b29df9cbe4b"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "ZkJ7tKYXJbs",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/ZkJ7tKYXJbs.mp4/ZkJ7tKYXJbs.mp4",
+    "sourceVideoSha256": "b09add0ade0873e7666806ae7d6c50cc1a5c712a0f31378bd3cbd235affa158a",
+    "checkedAt": "2026-11-24T08:56:09.775181+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "b9cb53d63bf286a68144dfbd97fb67c182194f47c5c4ef12398534935159008d",
+      "local-chunk-001.json": "52ef254e7a02542c26bc09e1393469fa5d31e275b8788782407d97248db421c2",
+      "local-chunk-002.json": "50a2098a1d167afa199245dab345d8489b53ddde6db9f1b76f1f94ffdabf1ec4",
+      "local-chunk-003.json": "1250a77c6c65077e5b421e8b24cf96408c92c0499b634eb5a00a4ffb2766cd4d",
+      "local-chunk-004.json": "880a94bf27b0f9721f8a413313f0d6c445e37f4506b377fc1ad0563635bcd21c",
+      "local-chunk-005.json": "f21ba91dd6ad27a82af829e248add20e42ba2b71d3076dc0543a364c0afeed56",
+      "local-chunk-006.json": "7965adb78b597ca3ca22f8c6ccbf3b5435700836ad6b5650800a37722a3933c0",
+      "local-chunk-007.json": "2c4958af457745197e46ba8d2426d0b0161bd0474e60bd2c9b37fa5a23f578e6",
+      "local-chunk-008.json": "3dc6ef77e98e4eb06059bc364619e1148c4f2ec76cacdf44f3ae574d1d23f35c",
+      "local-chunk-009.json": "085be2359ba35100ce5567ca1f9c0c7aa5bfac0433a13614560f91a2b1a681e5",
+      "local-chunk-010.json": "54a72788540843c7414c0e20e1051370929ea68a7a46adc13ed183d9b3bec7c7"
+    },
+    "retainedTextSha256": "3a2cc26870fe76b0e5251ee3b2d37ac1fb64d2bfe7d4cc85e71515c90bcd14f0",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "11c3b12355636a809275c4eacdc17c64be03f66858b0e1f68bdabfb5d08683f4"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "669c6ee46405369360f103def1c4735c7150350536e12167b39ef597489521a7"
+      },
+      {
+        "second": 85,
+        "file": "review-85.png",
+        "sha256": "9a17c125ca56acb78349608e242fda09df11eb5e4bd3a3a6d8af189cdca1ca9a"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "59c08f9630c571b13b972c476269dfc6adbbebb11670b911a2050509eb6796c4"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "d4c416aeb60f67d0b6256599b0a9fe15574de70415e25d70a552b78db86c4f33"
+      },
+      {
+        "second": 205,
+        "file": "review-205.png",
+        "sha256": "f4d3d05264c2b256e9dab305baa70ebd6826217f2e695c584bd55ce4704e770f"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "136d6fb98b7601607333ba45659967f938f069731f38b6b0940d4563e09fbc50"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "52685b6cc43e1e8069779b385db6cadf0787e9043d3d7362b974c32a15d6c476"
+      },
+      {
+        "second": 326,
+        "file": "review-326.png",
+        "sha256": "438e9c5b2003c1a919bdafd20c729b20d56bea3a012251297657b27d9cc503c8"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 85,
+        "text": "The board writes B = {(6,5,1), (6,5,2), (6,5,3), (6,5,4), (6,5,5), (6,5,6)} and A \u2229 B = {(6,5,4)}. Its probability line is P(A | B) = P(A \u2229 B)/P(B) = (1/216)/(6/216). Parentheses here preserve the two fraction levels separately from the unchanged raw words."
+      },
+      {
+        "second": 205,
+        "text": "For the sum-six example the board lists F = {(1,5), (2,4), (3,3), (4,2), (5,1)} and E \u2229 F = {(2,4), (4,2)}. It writes P(E) = 11/36, P(F) = 5/36, P(E \u2229 F) = 2/36 and P(E | F) = (2/36)/(5/36). This separate note retains the ordered-pair punctuation, intersection symbol and fraction grouping."
+      },
+      {
+        "second": 326,
+        "text": "For different dice numbers, the board writes E = {(1,3), (2,2), (3,1)} and E \u2229 F = {(1,3), (3,1)}. It shows P(E) = 3/36 = 1/12, P(F) = 30/36 = 5/6, P(E \u2229 F) = 2/36 = 1/18 and P(E | F) = (1/18)/(5/6) = 1/15. These visible pairs and nested fractions are kept separate from raw recognition."
+      }
+    ],
+    "reason": "Read all eleven complete English outputs covering326.8905625seconds. Full opening independently checked as English. Inspected seven spread frames and full85/205/326sec boards. Separate notes preserve ordered pairs, intersection notation and nested conditional fractions. Raw recognition unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 85,
+      "text": "The board writes B = {(6,5,1), (6,5,2), (6,5,3), (6,5,4), (6,5,5), (6,5,6)} and A \u2229 B = {(6,5,4)}. Its probability line is P(A | B) = P(A \u2229 B)/P(B) = (1/216)/(6/216). Parentheses here preserve the two fraction levels separately from the unchanged raw words."
+    },
+    {
+      "second": 205,
+      "text": "For the sum-six example the board lists F = {(1,5), (2,4), (3,3), (4,2), (5,1)} and E \u2229 F = {(2,4), (4,2)}. It writes P(E) = 11/36, P(F) = 5/36, P(E \u2229 F) = 2/36 and P(E | F) = (2/36)/(5/36). This separate note retains the ordered-pair punctuation, intersection symbol and fraction grouping."
+    },
+    {
+      "second": 326,
+      "text": "For different dice numbers, the board writes E = {(1,3), (2,2), (3,1)} and E \u2229 F = {(1,3), (3,1)}. It shows P(E) = 3/36 = 1/12, P(F) = 30/36 = 5/6, P(E \u2229 F) = 2/36 = 1/18 and P(E | F) = (1/18)/(5/6) = 1/15. These visible pairs and nested fractions are kept separate from raw recognition."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "3a2cc26870fe76b0e5251ee3b2d37ac1fb64d2bfe7d4cc85e71515c90bcd14f0"
+  }
+}

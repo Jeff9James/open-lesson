@@ -1,0 +1,256 @@
+{
+  "id": "N-9zSGi6ZZI",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-1-ncf/x2d5c3431f095f37d:how-do-i-spend-my-day/x2d5c3431f095f37d:identifying-times-of-the-day/v/what-are-seasons",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/N-9zSGi6ZZI.mp4/N-9zSGi6ZZI.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T16:37:18.481926+00:00",
+  "audioDuration": 107.508375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59831,
+      "text": "Hello, do you know that weather changes all through the year? Sometimes it's hot, sometimes it rains and sometimes it's very cold. These changes are called seasons. Let's get to know them. First comes summer. The sun is super hot. We wear cotton clothes, eat juicy mangoes and maybe eat ice creams. After the heat comes the rain. It's monsoon. We carry umbrellas and wear raincoats. The plants look happy. Everything turns green. Next comes winter. It's cold. We wear warm clothes and sip hot soup."
+    },
+    {
+      "startTime": 59831,
+      "endTime": 107508,
+      "text": "And then comes spring. The flowers bloom, butterflies dance and the weather feels just right. Not too hot, not too cold, just perfect. Seasons go round and round like a big wheel. After summer comes monsoon, then comes winter and then spring. And guess what? After spring, summer comes again. Each season brings its own fun. Ice cream, puddles, fog, flowers. So, what's the season right now where you are? Look outside and see what clues nature is giving you."
+    }
+  ],
+  "manifestSha256": "7e74541a9cf98c542078bc638ab29d5eb29e6a7721f2359af838865e37f83748",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "3cfc55b335fd5456ab1741e9a3727235ed156585cd1cb2b00ae5b677f7d570a5",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "82e73e932cfdf298a07ad2341b68612722331fcadec330917564d08aabc93a74",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "2389b8677ecd5dde46496b9747d612c711fd1d3f626698e726b35ebb2297568c",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "e9f2ec203af29edd8bb31fb11e318f5bb3f5b4ee663fd8d0857a2f1aacc29efa",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "7d6e804f2a71657c4030719bb1d88e6e8bae513984328285681a7622d12f02ea",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "N-9zSGi6ZZI",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/N-9zSGi6ZZI.mp4/N-9zSGi6ZZI.mp4",
+    "sourceVideoSha256": "cbbdf4e84e13f2220546dc79cac1357f1bf465635d5a41cfc5b8a7c8c90127f0",
+    "checkedAt": "2026-11-28T16:37:18.481926+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "82e73e932cfdf298a07ad2341b68612722331fcadec330917564d08aabc93a74",
+      "turbo-chunk-001.json": "e9f2ec203af29edd8bb31fb11e318f5bb3f5b4ee663fd8d0857a2f1aacc29efa"
+    },
+    "retainedTextSha256": "cc575fdb50038ae50174a0056e09c7dd1056156c5b91fae0223bfdab4f04327e",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "86f791314d9c6eade8c693c87d291bbcbe76d9669986520c5189e1cb57f514d1"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "2a91eaf61b33be95d1c27e50f3b7fd42fb1ccb6f27dbfc45aa501399cefeda51"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "5b24795650c52ae87dfbc55d07e1086901704607af38bac3711fa4839b24f90c"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "2f27ea7a8e42c4e7e61a636100d7ae4b8c94d2442f03af48c9a589f71ac5ed5f"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "4c967fd6991a5f3159ce34576903e5bdf92c246fad5dcefa926183aafa774143"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "2d17f22ea4e14d76d862564075726bb096d814f75b282cc7bd6d02c1a5d5db57"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "c8e1c4345638d7610df753e923f318992560444e35a218a4a71fada7be3d1421"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "a03cec1346d875f1881b32028ecca74cdaa73d53756ed46655b77e7b644557bc"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "016447370818d87a3613dac3ca87f93628526cef4d7a7d98896ec8eaa9ce20a3"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "3d0c2338ba803e6ccac2720e40ca01f7dc98d1f3a3d28a02b1abbb610055fe73"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "f322a41f1c60429efa54f732eeb50346b40c69d00c0167760eadf5ab781172fb"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "f0535e51f69183c072ca5495afc2a487ea4073323c0e7daee4e64cd63e840140"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "40d5a52225611ec4ea65e067107fb2cce6d46f7dfec7cfc0e9e096ec475c538a"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "6002fd993875063210a02fc8e373c35a1a4e3855adf9de2c49e116b858fb1670"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "52877742cd7b67ff097588c0493d3b5521cfdd94ba6852f819bc46d967730884"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "d730f2ad8201b931892d21655ab6a6192e73068e5a0ac159020a6d74135424a7"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "c4d492e5ba81a9d8ad03c731a91caf03557d48d4c0b90d80e5eafe6364194134"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "fa75f5766836e2028dc8b48e6f661fe963d93e74ebec7672bc244d606f2ef1d2"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "2c2eb2381e7e0db3c9ad07ce7c11d444d739d05c8b6685d400f6bca57ec93ed1"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "11e913c35bd27fd8256235c0d4e30982c13ba72a44b89ae9141a1f9bb34e14f3"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "d1b8d2bed5b081521f869b46ab7cd9de13f60a7f1c884a58c1dc621acc3e94f5"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "e87d810a9d433291bef4dff9e6cb958f6768757a8e6255c8870f2583b4ef0e81"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "56934600d1243c7293fe25e10956f23792ae32d7b134c667b68241c6159c68f1"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "d412cbf845b0dcaec1c1500f36882b53c70cf184d4923c1db745d6929d65609f"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "290b17dd749995735bc8c216589b52de7f1aad2af817862bbbbc95632f831e5f"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "a964fb32d75611306a5a22284e3a16b83e27e1c240672a602943b1e0d90a703f"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "c818880384c2800365a74e75f4dcccd88f27ae50f771baad9f339963ea40574a"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "87ac837d7905b82cf74a64f7ce6c57e5f84a7a9b266622afc6c4f95a068ce775"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "fd68ceade6e91a14d7674087a5f7f40153d0c7c4ea0f6aed43e167147a20b9c0"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "13f5863fe84551f17265639ec2922448ff80a45f53931fe8c3c0de1f4e609313"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "6466f6dcaa334c60f07c2b5fbdf62a9c02ec96cfc53a6526cc86fd3e03ea3ff0"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "47bccfe57b540ede6fac449a76f69f804f319c5a137841ea8c38b48b4420a93a"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "0eddfa92968ddc3eb1de9ae0b77dcaf46de145d8a564e7791d782f735d623dad"
+      },
+      {
+        "second": 99,
+        "file": "review-099.png",
+        "sha256": "a63639fd3f3ba476222e6ee824e022aba3f06640210b19003d7163be033c6b39"
+      },
+      {
+        "second": 102,
+        "file": "review-102.png",
+        "sha256": "a0187bb7e1bc40a3cb6acfeeb765198024dc95dff7b97bee8c1126e7d72e9d07"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "354f7665d9760de20bf3912e4a6f3dc411120a3bf052b7ccba8dfda8681e5a29"
+      }
+    ],
+    "reason": "Full 107.508-second source audio independently rendered and compared with both complete unchanged turbo windows. Every spoken explanation and term matches. Thirty-six source frames inspected showing summer, monsoon, winter, spring, weather and clothing examples, the seasonal cycle and closing question. The elementary seasonal sequence is retained as the source presents it, not generalized to all locations. No mathematical calculation or text patches. First-choice decoder, no alternatives needed."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "cc575fdb50038ae50174a0056e09c7dd1056156c5b91fae0223bfdab4f04327e"
+  }
+}

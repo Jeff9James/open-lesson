@@ -1,0 +1,300 @@
+{
+  "id": "whDQYkB2X_I",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/grade-4-science-pakistan-national-curriculum/xd6642c7f392cd435:technology-in-everyday-life/xd6642c7f392cd435:using-technology/v/using-a-plumb-line-to-install-a-flagpole",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/whDQYkB2X_I.mp4/whDQYkB2X_I.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-29T01:29:47.600133+00:00",
+  "audioDuration": 125.7825,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 45000,
+      "text": "using a plumb line how to check vertical position hello everyone have you noticed how a flagpole stands straight up to make sure it's perfectly vertical we use a simple tool called a plumb line today we'll learn how it helps us let's first look at what is a plumb line a plumb line is a string with a small weight at the end because of gravity it always hangs straight down it helps us check whether something is vertical so a question why does the plumb line hang straight correct because of gravity let's look at why we need a plumb line"
+    },
+    {
+      "startTime": 45000,
+      "endTime": 90000,
+      "text": "line. When installing a flagpole, it must stand straight. If it is tilted, it may fall or look uneven. A plumb line helps us align the pole correctly. Now let's look at how to use a plumb line. First, tie the plumb line to the top of the flagpole. Let the weight hang freely. If the pole is vertical, the line will run straight along the pole. If the line moves away, adjust the pole until it lines up. Finally, let's look at everyday uses. Plumb lines are also used in construction. Builders use them for walls, doors and tall structures. It helps makes building strong and straight."
+    },
+    {
+      "startTime": 90000,
+      "endTime": 125782,
+      "text": "So another question. What happens if a pole is not vertical? Correct. It may be unsafe. If you guessed, it can fall, that's also correct. Let's quickly recap. A plumb line is a simple tool that uses gravity to show a straight vertical line. It helps us install flagpoles and buildings correctly by making sure they stand straight. Simple tools can do important jobs. Good job everyone on using a plumb line and how to check the vertical position."
+    }
+  ],
+  "manifestSha256": "0dacc97df936c28d9ff031d83bfd0f3b313699d70c12ec4794988eb471ddd95e",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "90b89c9ca96ec428e06b997791b7bb617b8e4159bc70c45c0ca9760b7cb5ba14",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "9580ff4b1092b08a36ea66b64bf79a4095505fe0379e5f8535a01c29befa53da",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "90106964492b21b8c875832f00467444c9bc03e6dc28aaf21f2c0c1d83345e97",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "edc97730bffb03c45080a096fbeafc37b9300452c00aaec5c772e876a7d65f44",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "1e26156191f809e6d37ad532f94aa4ccf5e15745c8a03d5749f36a5b2a5bfef9",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-002.json",
+        "rawSha256": "8687c39b87cc7f9e9215f0660a8803789ac658ced49d7684698e0f97b11cf557",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "5e93237e03e9f7485f565d7e11c6ffa7952367949be803490ac104a013dd18cb",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "whDQYkB2X_I",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/whDQYkB2X_I.mp4/whDQYkB2X_I.mp4",
+    "sourceVideoSha256": "6ec656586868dd37a440f89e7385b56902aac0804ea36d04753b651539b62c71",
+    "checkedAt": "2026-11-29T01:29:47.600133+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "9580ff4b1092b08a36ea66b64bf79a4095505fe0379e5f8535a01c29befa53da",
+      "turbo-chunk-001.json": "edc97730bffb03c45080a096fbeafc37b9300452c00aaec5c772e876a7d65f44",
+      "turbo-chunk-002.json": "8687c39b87cc7f9e9215f0660a8803789ac658ced49d7684698e0f97b11cf557"
+    },
+    "retainedTextSha256": "1cc5252686d516171dd18c66993a9e09d150229eafb989bf6b2282d9ac2d2593",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "7a4c8c0e03c7c45631734130734da7f5d3cceaf6c856752f973a3f7168f47fc8"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "40b4fad2c5f665091423373b1a821ec0c83b3740462918cd00366ad4a7742505"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "c11954974a96439503f9d6d6c15b937f1c77333866318cef2ab1a6466b1b2ece"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "49d4a26723fa2c335f0545f3c86ccefb0bb3cdb7e3eaa2ed30dadeb53c47aa5c"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "251dcba6cb1a50df0b929d0c449c0e2095f5cba4921cdebc12cb326adaedaa79"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "1a1abd734a8e1596cd06952362ad50095b3bbe69ad741b184154cd5c6ab4f69b"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "8fa1ba3f844a6d398f5895b6fd24a07bcd89500c85ce21a0b85d953167eaf8d8"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "98ed5e5008c03ef7144c3db559415a6efffb6209a81d2db3cd5497625d02f142"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "efdf815f772d574f2571ceda4f876b232de85a893a46c171804e8c62289c1c3a"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "cae566a39474c444ac8c2970c92d2748c4cec9873415bc482c1af688f57b121c"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "2fb67d836a3e5cab9ef957aa2f66dd7ba69d18cd3c5136eaf1521fd48cfc2c3e"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "6cd938ee13d8b72bd4d35baa35caf953405f7ef010b63d366d91d1c3d818c35d"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "4ced31267ae5d1f7ba30a2def38a180c6f45481918e8beb9fc84e6f5b1811ae0"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "875505528bbec53f1711178022ed3247b282abdc4c5da6a503f04f27c92f5f87"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "543c76f90d29140d5656aea4c323eef5457491a3f03d4ad3ce615e6a7ddd1292"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "35c1f16af305051154fc383472057151b214999cea08ad7e8d35e3be947e929a"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "29f7e90df7a773b385ff9da04647c9bf7278ed7bd0132038364327c54e319eb5"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "5721dffbbf73d8815a13863f889c4cbaee76c8b910a10138ea7c8b1560163806"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "87adea063f61c1d83896372dbc8ba248a70d13852d1b06845763d54a42d9061a"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "0eb62a73299640dc1b29a8ea1c84e7e63e20ea873fd74e30f427c8a98c78924d"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "c8f626cbf317926e1836f82f929c899e1e351835cbf524c1f9f666e196457d31"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "35437bd1be87b21584dd851113c92e028060addc35c52536e52bff114eb5bbf2"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "a03c2a9c5110691f289186138f8ec4655a9b43a1cd99b6b7bc0a1c5918602067"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "7cd625c9994778aed665410136f94984e89f196ce6d4a376af6e4f0543f09c0e"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "0f894693ee31195f7f730aa640c8434fb29548930dc2d4e044fb2e161fe365cc"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "dbe4bdc3f3ed5a4d7cb7337ab80007a1d446fb219b434fb71b1f1b2bf66469c8"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "a03477e4de326aa801103c1995c532029082b0d66df05bfd21b82ca23fe2657f"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "ef94f9c2f0b86fb7837cbb49d24eff6f03e0e245c2e34dfe52a7e30d0b4e5998"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "4d6ccab0e86e7f9bc6df30089133f1db02a1a57c1c9e144ace7ecad58ea1ccd9"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "5edeea1f84bae61f7f398eef51b9e51dd36de158f4804d498eaaf676bb285c0d"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "fd4102f938c2cf9c3fc49809a2550330344c9a26ba9fed6a5b88d036f4558d78"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "6411951626ef313c697e8b9cf787748d3b09e53ea621101757b207bf65d3a44f"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "89038b091c2d15708c84acbd8c1767ca44561512410509a6efc6cb198996907d"
+      },
+      {
+        "second": 99,
+        "file": "review-099.png",
+        "sha256": "bc8213d30a01e6f3b7d03605b5e452ac8dcb0930a334af40dcf083e45c35a1a5"
+      },
+      {
+        "second": 102,
+        "file": "review-102.png",
+        "sha256": "16aaf1cd967db051df1474491efc73c2e41c770dbec225f7d90ab3c7e5acd20f"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "51111e910b06b59919d7c44b68717b02a4e867247458b74b3a3ccd9e11dcd151"
+      },
+      {
+        "second": 108,
+        "file": "review-108.png",
+        "sha256": "a0656a475c144e5a3cf35508bbe1908d38cab4c307593b4f2d1262fbf5398545"
+      },
+      {
+        "second": 111,
+        "file": "review-111.png",
+        "sha256": "946071a40d51e9fae64309ee485f9cad36bca4b7960266d4b0b2b9f217d3512b"
+      },
+      {
+        "second": 114,
+        "file": "review-114.png",
+        "sha256": "97712d8aa5d934cc1051cc26fb64d7fbe35f8ebf4d72a3ac9c942431deb75ec0"
+      },
+      {
+        "second": 117,
+        "file": "review-117.png",
+        "sha256": "a91a45cc092325428d02557383241d823c6c1cd5b4e6552f0509def0bbcfee5e"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "f9c01758ab98f4dc47d24c7d37f22d475d3e970d7997d1533c627f52109642bc"
+      },
+      {
+        "second": 123,
+        "file": "review-123.png",
+        "sha256": "fa6d13109ae8e82cffc90ee3e1e685ea95a85d6b44ce2f3b30b7d0702ea828f2"
+      }
+    ],
+    "reason": "Full 125.7825-second source audio independently rendered and compared with all three complete unchanged turbo windows. Entire explanation and technical term plumb line, gravity, vertical alignment, installation steps, uses and recap match. Narrow approved caveat: second window repeats line at the boundary after preceding plumb line. No instructional clause or term changes. Forty-two source frames at three-second intervals inspected, including weighted string, alignment diagrams, construction examples and question cards. No text patches, no alternatives attempted."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "1cc5252686d516171dd18c66993a9e09d150229eafb989bf6b2282d9ac2d2593"
+  }
+}

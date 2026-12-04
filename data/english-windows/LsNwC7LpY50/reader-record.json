@@ -1,0 +1,133 @@
+{
+  "id": "LsNwC7LpY50",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/partner-content/exploratorium-ddp/exploratorium-chemistry/indicating-electrolysis/v/electrolysis-intro-hd-720p",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/LsNwC7LpY50.mp4/LsNwC7LpY50.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T10:42:54.405267+00:00",
+  "audioDuration": 36.91975,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 36920,
+      "text": "They say that breaking up is hard to do. In the case of water, it's actually really easy, and it turns out that it looks pretty beautiful too. My name's Julie Yu. I'm a scientist with the Exploratorium Teacher Institute, and today I'm going to show you how to break up molecules of water literally through a process called electrolysis. Stick around and I'll show you how it works."
+    }
+  ],
+  "manifestSha256": "b21c957b71586b7cfee6607baf228126bf4af3b2bdde247781cae66ed5e774db",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "c38413c6c556c90963f32cbd2df289868a5cdbb9950f5aa3108522c6d720c305",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "adefae0ae8c1739408363abe50467ba6fb3a3f22b5bdee1a2ffd322132a4a66b",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "c38413c6c556c90963f32cbd2df289868a5cdbb9950f5aa3108522c6d720c305",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "d096c3c3f81650fdca9d698bfb26ba5751ba6773ac83e83555c3d28f27d36281",
+        "reason": "Complete unchanged alternative retained; expands the spoken contraction name's to name is."
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "LsNwC7LpY50",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/LsNwC7LpY50.mp4/LsNwC7LpY50.mp4",
+    "sourceVideoSha256": "c4c684ae582583f7212219eac1c3ba75ca008981ddcaecccd746e18679c65b57",
+    "checkedAt": "2026-11-28T10:42:54.405267+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "adefae0ae8c1739408363abe50467ba6fb3a3f22b5bdee1a2ffd322132a4a66b"
+    },
+    "retainedTextSha256": "eeb80a7995f39ee5f0914a0357bd30d3a0ffd59c66be35588a92da964704adfe",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "e0f8fb918f4b63232c008a7614f8ed0fa98e67cc2a52edc89c49cd38385ceb79"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "ffa782daa09bc1fbbdf4f132561962b66bcf0ca0b17888a506d91e68cab1d2b9"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "6724ec8c8a3af5aa3c431518d16a9a755a8a14abbbd97bc20f384186bbcd92b2"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "3a0f5f7093b8a177eb61e65af8545176a20fbb305c3b751dbbee11d6a018144c"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "e97d4e4ea31c17219f29ddd64c5cb266bea9549bb92683c37239e3ccb68b4575"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "dd34bc1881f724b9a83ae78c9c082cf5c75533b3c460729fd3f00922be7b4fae"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "75c6038235875e9109b4ec44f55b41f41f1571bbb7720df167448535d66aa362"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "138bb81b6db284de097f3c9b15d4b088ba919db71aeb6a0a695f78b479c9dc9e"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "6e080d21a43af7b636a0c5a8f06b18330950ed88407f84406052661007aee58f"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "4926addd5b353d09e52a7009bb42d1e86642f0c1305fff426acc551b87bc0c18"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "6557674e8d95d3e345fbb23e289499844e23ef84aee623434dda6de67603632f"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "1476bd9e84a186cc9f283d13b516d8a2048626f6532298a245af52895d9e0046"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "7966f832f5aee1d3f9f6f5cd25c6ef4638a1c5153f262123e29c75140c5c55ce"
+      }
+    ],
+    "reason": "Full 36.920-second source audio independently rendered and compared against complete unchanged medium window. Every spoken word matches, including the introduction to breaking water molecules through electrolysis and the spoken contraction in the presenter introduction. Thirteen source frames inspected showing low-voltage battery electrolysis and the presenter, with Exploratorium montage between. No procedural experiment instructions, math or text repairs. Complete turbo alternative retained unchanged."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "eeb80a7995f39ee5f0914a0357bd30d3a0ffd59c66be35588a92da964704adfe"
+  }
+}

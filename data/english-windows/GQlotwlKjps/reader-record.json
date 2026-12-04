@@ -1,0 +1,221 @@
+{
+  "id": "GQlotwlKjps",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/grade-7-science-cambridge-curriculum/x754b285620daf71e:chemical-reactions/x754b285620daf71e:reactions-of-metals/v/reaction-of-magnesium-with-warm-water-pk",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/GQlotwlKjps.mp4/GQlotwlKjps.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-29T17:35:29.864089+00:00",
+  "audioDuration": 84.729625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 84730,
+      "text": "I have some warm water in this beaker and a magnesium ribbon. I'll place this magnesium ribbon inside the water and I want to see what happens. Okay, let's look closely. So, do we see a reaction happening? How can we say? Well, if we look closely on the magnesium ribbon, we can see some bubbles being formed on the ribbon itself, right? And if you look closer, you will also see some bubbles rising up. So, we do see some reaction happening. And what do these bubbles indicate? Well, they show that there is a gas which is forming. Turns out when magnesium reacts with hot or warm water, there is a reaction, there is a chemical reaction which happens. The gas that is released is hydrogen gas and also magnesium hydroxide forms. So, this shows that metals can react with water and some metals react with hot water. Some can even react with normal water like sodium or lithium. And some can react with steam like iron. But there are also some metals which do not react with water at all i.e. copper and gold."
+    }
+  ],
+  "manifestSha256": "07a68260926f1b5478a124274c0642f571581834eb87814c8d390e18918c0e8c",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "9669fba59e1d901194eac4e2e2f9ed6a383e19f22f43a2cc0a0f200c0a9e77ce",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "57deaf4cc95f0bbe62d459b9fa768a767b78661a64372c0b2f26420eeea0e8b2",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "9669fba59e1d901194eac4e2e2f9ed6a383e19f22f43a2cc0a0f200c0a9e77ce",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "GQlotwlKjps",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/GQlotwlKjps.mp4/GQlotwlKjps.mp4",
+    "sourceVideoSha256": "199d0e2684443e88150ec2588936624e1af5cd7adb3b362bfe2133ea526dd0f4",
+    "checkedAt": "2026-11-29T17:35:29.864089+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "57deaf4cc95f0bbe62d459b9fa768a767b78661a64372c0b2f26420eeea0e8b2"
+    },
+    "retainedTextSha256": "ca4b83feef1c9335ebcc5bd2d4a94fbddeca1468f7462a7608f4b6b3babd659c",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "ff01028e26785100c2cf02ed173579ea91fa01448c17b4780928c46085e2093e"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "2b62a1245c057e39e93829335da18f71cf7d9a0efadd07aa58974244bbefbcea"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "382b75cab3e09135eb89d7e9b5bc5acf05246e0a34e9a0ceb7c7de72d172b63a"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "4d2b8d9bebbf06a899a7a9f2bf7bdd5bfe98af991158b5fc28d5491c218c072f"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "fe6eae1db47d24bb9a2a1ea8fcc55c15a6f28d25d243f04d41ce80670d9f9696"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "d995d1da357d34e8ff357fe7559c157fcef6d12e566227fadda66bf1cf9ad802"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "5fd8398349fd518431507eab6a2b90de23340fb9c085ed428977d4b669e3b140"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "a1c7838cb7143a3e491404192f6d6ccbb092cf9fcc7fe62a33c2365087c7b54f"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "28f829ef2967aa6edea7afd72807d924763c707cd7c1d34db6c6851f2968e15f"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "bd6b79a5e2927f7b90ea3b4c38ae8946208ce60a46322f5f608ae5fd99326f0e"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "ec9fbae6e7572448f5831877155107a7216135abefce4b3b0f89db179fa7bc1d"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "799af21548205207a79da962615845abe982261aa1261f6339b2fdc1577215ad"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "ddb77f34556a9a311aa6928f329d9c045ffda8d92773f176099c2359ad53a988"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "4275ba08dadf26b4ceadf97c4369eef350a7b8e1657f5b3bd82cd885b3dc1ec1"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "454e250d91794a522cc2283c75e60c6a967d32e0beb6099f339a9246bc1e0578"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "7cc91e832f6149a69f593b476c6e053e731f3f1d759b01052718029e050006df"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "501d147a92b7090033c2b85d921e48aad76c215266882c585b9a55d2a82da33e"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "ec22618407d4a845dfa9c56c2a63a91bf59f5df1f1a39df7d4eb135d5e2085e0"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "7874a2cae8d61a49eb4c6b080748ae5d058011da33a5e9ba5a0c2e8838296904"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "29f43ddf8ef76560af20104e69d960290af6a895c0f3f8a350723ef58ba1b291"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "8fdb0238b40ae96ce9b8339de0770fd6d756efc0999444c36e98f1e0602e8c62"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "95c3f2c558be2ba11010a6b8f7d02cbf471d3789664601f8268b0e8f3b2c3bea"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "9242395fae7db4fccac07bc9a5da9a0ded316ccef3d13882f50987eb6ee9839e"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "4e5b9e418ad57d382acce88f789960b50fd9ba435545077b60f6e94659a94f0b"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "f9c425c6132768ce89739db65c786927532f79a64e745e16e538a75aebae67f8"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "a148c1679b084ee7ad2036bcaf98b87c3922726cf6452ffa6b174763a93b68b3"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "da00dde28bc56137de57fc63353ebbc436cae77dc66195eb7d5b16584677f5a5"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "280efbe697fca4f803a009bc35436f6188dde85d5bd5968c1d01009af6401eb4"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "859a6cc22b28833c52b9412150ed559afdc61246108d252250599da30d24d334"
+      }
+    ],
+    "reason": "Complete84.729625second unchanged turbo window independently compared with full source audio render. All explanation, materials, observations, chemical names, water conditions and ending match. Exact caveat: raw output omits the opening repeated I will contraction and the repeated how can we false start. Both are non-instructional repetitions under the narrow approved gate; no instructional content lost. Ending i.e. represents spoken that is.29 source frames every3seconds0-84 inspected: magnesium ribbon submerged, visible bubbles and word equation match. Raw window retained without patches."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "ca4b83feef1c9335ebcc5bd2d4a94fbddeca1468f7462a7608f4b6b3babd659c"
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "summary": "The unchanged generated transcript omits two non-instructional repetitions in the recording. No explanation or technical terms have been rewritten.",
+    "statements": [
+      {
+        "second": 3,
+        "text": "The recording repeats the opening contraction before placing the magnesium ribbon in water. The unchanged generated output says it once."
+      },
+      {
+        "second": 21,
+        "text": "The recording repeats the start of the question about how to identify a reaction. The unchanged generated output says it once."
+      }
+    ]
+  }
+}

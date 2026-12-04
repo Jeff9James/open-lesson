@@ -1,0 +1,206 @@
+{
+  "id": "--Vy1Qll1f8",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/humanities/constitution-101/x7a03a96a83aa80ff:slavery-the-emancipation-and-the-civil-war-and-reconstruction/x7a03a96a83aa80ff:reconstruction-an-overview/v/the-black-codes-a-clip-from-fourteen",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/--Vy1Qll1f8.mp4/--Vy1Qll1f8.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T12:43:18.804804+00:00",
+  "audioDuration": 266.727625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 56725,
+      "text": "(dramatic music) - Georgia, every Negro is required to be in the regular service of some white person or former owner who shall be held responsible for the conduct of said Negro. Mississippi, if any freed man, free Negro or mulatto, convicted of any of the misdemeanors provided against in this act, shall fail or refuse to pay the fine imposed, such person will be hired out to any white person who will pay said fine. - Florida, when a person of color working on a farm or a plantation,"
+    },
+    {
+      "startTime": 56725,
+      "endTime": 120000,
+      "text": "Deliberately disobeys orders, is imputed or disrespectful to his employer, refuses to do the work assigned, or leaves the premises, he can be arrested. North Carolina. No person of color can testify against a white person in court unless the white person agrees to it. Texas. Only white men can serve on juries, hold office and vote in any state, county or municipal election. Virginia. Alabama. Arkansas. Louisiana. South Carolina."
+    },
+    {
+      "startTime": 120000,
+      "endTime": 181165,
+      "text": "address of the colored state convention to the people of the state of South Carolina Saturday November 24th 1865 fellow citizens we have assembled as delegates representing the colored people of the state of South Carolina and the capacity of state convention to confer together to deliberate upon our intellectual moral industrial civil and political condition as affected by the great changes which have taken place in this state and throughout this whole country we are Americans by birth and we assure you that we are Americans is stealing and in spite of all wrongs which we have longed"
+    },
+    {
+      "startTime": 181165,
+      "endTime": 240000,
+      "text": "and silently endured in this country, we would still exclaim with a full heart, \"Oh, America, with all thy faults, we love thee still.\" We ask for no special privileges or peculiar favors. We ask only for even-handed justice. We are by the present laws not only denied the right of citizenship, the inestimable right of voting for those who rule over us in the land of our birth, but by the so-called Black Code, we are deprived the rights of the meanest profligate in this country. We simply desire that the same laws which govern white men shall direct Black men. We do sincerely hope that you will grant your petitioners' desires. (upbeat music) [MUSIC PLAYING]"
+    },
+    {
+      "startTime": 240000,
+      "endTime": 266728,
+      "text": "(upbeat music)"
+    }
+  ],
+  "manifestSha256": "12c8de05149d05f28fd025cd19f889ac85f16867378aed6f70801d60d8272691",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "e2506e60a761112244bfa5cf3bc4f61822d49d1a5a87fd88d6654bead5e9d6c2",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "a2b0183e963da7a760102a4eb539d927c6911852a817e0ebf9abbb181bd2cded",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "630c02f31fa2f929c105942893abdc07b5d1640a23c18ee35f99b6779132f25c"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "42915ec5fb12352a7bfdbc041b692dfc4ae112df7f50516efebce7ea864c2703",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "062ae7614c76a76bd8cdaff5df5f548b97f09954b0fe42cfea861703a9909d76"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "808f9bbd8c95699f4acb8253a09fab81c125d7ce349ef11b54dfe230e0f04b8b",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "11f3a6a5131a44421a241980a933c36079a13750cfe7b2ee3310593080bb48c6"
+      },
+      {
+        "rawFile": "medium-chunk-003.json",
+        "rawSha256": "bc6a34969af456d8ae1adb835c7ca731468b52424616e79c830dc3f34a958b4c",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "536a01bea8a0154bb0cbefcda2de2c454651e35ce9ad3adb800ad32d8d0c00dd"
+      },
+      {
+        "rawFile": "medium-chunk-004.json",
+        "rawSha256": "5da32b147f70c29f88c84e4a3b1f3dc6c3cbc63691f675541f1c116e1f87865f",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "3c886bc35047aa7cf66d142cee834c15b4862bfdab042d432d414b5f831f6dda"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "8fdb23073acca1287c28cbd5a282c2066c0fe329224116d892c512f2ec5a98cc"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "bec159f5a9fcc04edc2716605b9ce2621114f7f2a3f482af81c80ac92ebfadb9"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "44dbef5165cb4893dc80b3fb0df7fd05a94a04d6b7f9e7ef3d67ee9f6eb09a9c"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "62deeaa738b254e034c3b22dc89df827fca39598b75eaf3c7168f4c92e49f58c"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "0b452d09b4c7dc088b6ca2e54af3df7619bb8a43a3cf763ac56aae7e8fc74796"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "--Vy1Qll1f8",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/--Vy1Qll1f8.mp4/--Vy1Qll1f8.mp4",
+    "sourceVideoSha256": "b1dbedc69a3b7f2ad82c8bd2adf6cee76f9723a410d43306be54e02bac7bb4e3",
+    "checkedAt": "2026-11-25T12:43:18.793362+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "a2b0183e963da7a760102a4eb539d927c6911852a817e0ebf9abbb181bd2cded",
+      "medium-chunk-001.json": "42915ec5fb12352a7bfdbc041b692dfc4ae112df7f50516efebce7ea864c2703",
+      "medium-chunk-002.json": "808f9bbd8c95699f4acb8253a09fab81c125d7ce349ef11b54dfe230e0f04b8b",
+      "medium-chunk-003.json": "bc6a34969af456d8ae1adb835c7ca731468b52424616e79c830dc3f34a958b4c",
+      "medium-chunk-004.json": "5da32b147f70c29f88c84e4a3b1f3dc6c3cbc63691f675541f1c116e1f87865f"
+    },
+    "retainedTextSha256": "784217c3a05862f5a0ddb179ba728b9ce4d3d61258790f4da614b9b72cae0c95",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "19ee2841669fa9764054db11e5006bd9fcc84479c7fac3b53edadbd48bdf98a3"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "0c30559df71e164c68fc50c4fdd9ee223fa884a1dfbc0442ebd0f9b9303202ce"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "23e8af7fad99fe5ed8dc3b0d65e20e0e8d5b4d1750021f317e6c5df741b22c5a"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "47cef382f0e6e83450308daed4f712491b3e2e3e4da6dbca2e0b0ae44cd313ef"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "2acfbb78251360b5fc2a760e053828193fc5f7bdb4ec63329f57833d4826fc28"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "c7524f8acc9d526f3f97d67ba7ce21729c2f314a0ab8fe66e472feb48296b799"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "d2d0007b765b5ed5749f5e38bbd9059b509a317b67ec7af8afc9985e294cc910"
+      },
+      {
+        "second": 210,
+        "file": "review-210.png",
+        "sha256": "f6f57cd773fdc7755a9aea7c1445d0a1b3a22bdcf1725f54e7c7fe4eed6e79f3"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "7cbd9cb86c91de00d43b34073b749af95da87bf31f2100c4e5a8771c22c55743"
+      },
+      {
+        "second": 265,
+        "file": "review-265.png",
+        "sha256": "b2233dee44432b451b61b48be4d0c1155b4823adf6e8ec1630b7622c0d2a1888"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 30,
+        "text": "The opening performers are quoting historical Black Codes, including racist terms and discriminatory restrictions. These are attributed historical statements, not current rules or advice."
+      },
+      {
+        "second": 150,
+        "text": "The later performer is reading an 1865 address by the Colored State Convention of South Carolina calling for equal rights. The words are attributed to that historical address."
+      },
+      {
+        "second": 240,
+        "text": "The source closing card states that the 39th Congress created the Joint Committee on Reconstruction in December 1865. It then describes Congress passing the Civil Rights Act in 1866 as a direct challenge to the Black Codes and calls it the first civil rights law in the nation. This note records the source card separately from the unchanged audio text."
+      }
+    ],
+    "reason": "All5complete medium.en windows read unchanged. Original5turbo outputs retained unused due unsupported final-window speech. Mediumfinalwindow contains music marker only. Independent speech language enp0.999853.10spreadsourceframes inspected and fullsize150240. Internal120240cuts lack detected silence and remain explicitly warned. Parent18:05approved two historical attribution notes and ordinary closing source-text note;rawunchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 30,
+      "text": "The opening performers are quoting historical Black Codes, including racist terms and discriminatory restrictions. These are attributed historical statements, not current rules or advice."
+    },
+    {
+      "second": 150,
+      "text": "The later performer is reading an 1865 address by the Colored State Convention of South Carolina calling for equal rights. The words are attributed to that historical address."
+    },
+    {
+      "second": 240,
+      "text": "The source closing card states that the 39th Congress created the Joint Committee on Reconstruction in December 1865. It then describes Congress passing the Civil Rights Act in 1866 as a direct challenge to the Black Codes and calls it the first civil rights law in the nation. This note records the source card separately from the unchanged audio text."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "784217c3a05862f5a0ddb179ba728b9ce4d3d61258790f4da614b9b72cae0c95"
+  }
+}

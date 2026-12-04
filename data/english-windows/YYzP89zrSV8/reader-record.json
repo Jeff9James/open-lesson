@@ -1,0 +1,119 @@
+{
+  "id": "YYzP89zrSV8",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/5th-grade-math-eureka-squared-aligned/xaf06646de8e27a4f:place-value-concepts-for-multiplication-and-division-with-whole-numbers/xaf06646de8e27a4f:solve-multi-step-word-problems-involving-the-four-operations/v/constructing-numerical-expressions_indian_accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/YYzP89zrSV8.mp4/YYzP89zrSV8.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T16:13:04.968832+00:00",
+  "audioDuration": 70.9834375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59714,
+      "text": "Alan found 4 marbles to add to his 5 marbles currently in his pocket. He then had a competition with his friends and tripled his marbles, write a numerical expression to model the situation without performing any operations. So let's think about what's going on. So he already had 5 marbles in his pocket. And then he found 4 more marbles to add to that. So we can add the 4 marbles to the 5 marbles. So 4 marbles plus the 5 marbles. So that's what happens after the first sentence. He found 4 marbles to add to his 5 marbles currently in his pocket. He then had a competition with his friends and tripled his marbles. So this is how many marbles he had before tripling. And now he's tripling his marbles. So we want to multiply 3 times the total number of marbles he has now times 4 plus 5. So this right over here is the numerical expression that models the situation without performing any operations. We, of course, could then actually calculate this."
+    },
+    {
+      "startTime": 59714,
+      "endTime": 70983,
+      "text": "He has nine marbles before tripling and then you multiply it by three and he has 27. But this is what they're asking for. They want us to write this expression."
+    }
+  ],
+  "manifestSha256": "e17bd969bf9e87f1e7788d183fe100f6e9c4d03e0cd786ecc78ef3d79bed4d5d",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "f997e768569ebd6cbb4b72ab9b6b41204552bd76c28f791d06cdfb6f8e66621e",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "63a2f4fe2ebb9cefcac7aecc0c5dcd108a1e2ea0512d5163f0aba9c6d117643f",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "859e35db12795ba5d58b11d8b64da5ef3615a2dcdc0e2f55271fd6c706c336d2"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "d8e165ba2fa35a5de84ce5b8a716f1a6049dc5071eb5c4423292366d127fbaff",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "77f95105f45e84c5f7c114af3c00ca4374dcd75e9f537f1aa05595402074a2f4"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "1a510552a653cff75f5949dc5bca2515352e1452b1c9ab3f87b0eb698064c5e8"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "083153a5872ed814cbc6c5e62362de95ef42f481c173efc546ab704b07680e91"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "YYzP89zrSV8",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/YYzP89zrSV8.mp4/YYzP89zrSV8.mp4",
+    "sourceVideoSha256": "e05f52c65d82f193a7d46e786af8ab658abe7d8a977f138b4a3d56c268966692",
+    "checkedAt": "2026-11-26T16:13:04.964026+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "63a2f4fe2ebb9cefcac7aecc0c5dcd108a1e2ea0512d5163f0aba9c6d117643f",
+      "local-chunk-001.json": "d8e165ba2fa35a5de84ce5b8a716f1a6049dc5071eb5c4423292366d127fbaff"
+    },
+    "retainedTextSha256": "b49c3d3fdec5aca62be9ed9994d28f12ce44c1fd885a71514ae81104c447b7dd",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "38ce80d4f639323150a43ecdb299a4c98cb4fc6458fd1c356f9010895946982e"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "880ea889e5e79127eacdc843656ce364209f6939217664c452eb809bf3d6c2e9"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "34be2309a8712a0023367d46b9e207e0ff4c417ee69191f13d5f90533b5f4d6e"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "5aef5206fa4d7a1af82311fbbb367107b8b0754bc2bd979019992b89daee12b7"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "e93efee9191cb6b486adcd7c5ecb4541cf004fc1bc8d9d4b7882a26d53ca6a5e"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "11b8434fccb2caa7bfe665bb2493bd2255b030e8b55dc248b86705e38aaf8c27"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "21c891909c8fbe6d31f3ab04cd66016c349287624539373b8c7aa91fb54d94e1"
+      },
+      {
+        "second": 69,
+        "file": "review-69.png",
+        "sha256": "c01c426f5b8a3ed6bb9b06247ce517246a7b591b0462b27bc9a4408848917fbf"
+      }
+    ],
+    "reason": "Both complete turbo outputs read, replacing medium attempt that omitted Write from prompt. Retained both unused medium attempts. Independent opening37sec and ending35\u201371sec cover source including silence boundary59.714. Eight spreadframes inspected. Expression3(4+5) visible and spoken as three times four plus five. No replacement explanation or correction added."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "b49c3d3fdec5aca62be9ed9994d28f12ce44c1fd885a71514ae81104c447b7dd"
+  }
+}

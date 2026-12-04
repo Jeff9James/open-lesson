@@ -1,0 +1,152 @@
+{
+  "id": "1SSnre68lXc",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/in-in-class11th-physics/in-in-class11th-physics-motion-in-a-plane/in-in-class11-two-dimensional-projectile-motion/v/correction-to-total-final-velocity-for-projectile-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/1SSnre68lXc.mp4/1SSnre68lXc.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T07:00:04.624601+00:00",
+  "audioDuration": 132.672,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60208,
+      "text": "In the last video, I realized that I made a mistake near the end, but it's not a good one because I copied down the wrong number. And then that led to the rest of the problem not having the right values. We figured out that the vertical component of our velocity earlier in the video is negative 26.03 meters per second. But then something happened in my brain and it became negative 29.03. So this is not negative 29.03. This is negative 26.03 meters per second. So the total velocity, we should have 26.03 squared over here. And then if we evaluate that, and I just did it on my calculator, 26.03 squared plus 5.61. Actually, I did it wrong again. So it's 5.21. Let me redo it. So 26.03 squared plus 5.21 squared under the radical gives us 26.55. So this right over here should be 26.55 meters per second."
+    },
+    {
+      "startTime": 60208,
+      "endTime": 121888,
+      "text": "So that is the magnitude of our final velocity. So that is the magnitude of our total final velocity. And the angle, since this is not 29.03, this is 26.03. We can say that the tangent of this angle, theta, this is this value right over here, is equal to the length of this vector right over here, which is the opposite side. 26.03 over the length of this vector here, which is 5.21. Or we could say, if we take the inverse tangent of both sides of this, that the angle is equal to the inverse tangent or the arctangent of 26.03 over 5.21. We have the inverse tangent of 26.03 divided by 5.21 gives us roughly 78.7 degrees. So the angle here is 78.7 degrees and it's below the horizontal. So we can say that the vector, the final velocity vector has a magnitude of 26.55 meters per second"
+    },
+    {
+      "startTime": 121888,
+      "endTime": 132672,
+      "text": "At a direction of 78.7 degrees below the horizontal. So I hope I didn't confuse you too much with that mistake at the end of that video."
+    }
+  ],
+  "manifestSha256": "8212536b9493d0b5c691c5b16b75af08f4046406aa7524fcc438777402b2a8db",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "d977cf57575fa1d19ef6a6dcfabb9f1de6d915f7eb90529bd8f30f1029513eb5",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "f3cf74b0bdcd7c66ec1d94cf10e974bbb7ea751e6d0b200570d5a07009f740e8",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "c352e20683570d8871d99b59d0d4bd19f906f4cd39257462b2c1e8d05519b37a"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "4a358d83f00d6131c3f2d5d33c29d16679c6c94d350101834bedf1375bf6028f",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "caa0897d37cfa19e88dbdd782fdc513ce8a6459f93b43753e49d0032d7b61a53"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "17e4a39ec260c90f1f2433c30a0859971e31aac8b9b6ef26dfe7993e7dec0d4d",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "0e1faf66d0764444190590355fc357acdd54a1eb59087a762abad7e4ff3a1244"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "1SSnre68lXc",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/1SSnre68lXc.mp4/1SSnre68lXc.mp4",
+    "sourceVideoSha256": "2c62e7372148e7ffbe682ce7754f375e85f7f73b9682a84c510b579a0b9181ab",
+    "checkedAt": "2026-11-26T07:00:04.622723+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "f3cf74b0bdcd7c66ec1d94cf10e974bbb7ea751e6d0b200570d5a07009f740e8",
+      "local-chunk-001.json": "4a358d83f00d6131c3f2d5d33c29d16679c6c94d350101834bedf1375bf6028f",
+      "local-chunk-002.json": "17e4a39ec260c90f1f2433c30a0859971e31aac8b9b6ef26dfe7993e7dec0d4d"
+    },
+    "retainedTextSha256": "eabe88610b707215b5483526d58a69f948494e284fa39cf42415a2f93fa673b5",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "2425f320ebd884e160e83c2a77e40c25b84051813010c84296b9d9ab9e86e113"
+      },
+      {
+        "second": 15,
+        "file": "review-15.png",
+        "sha256": "9fb283248ba657dae3119ee002a82004d79d34c1e42912ba10012fea808e126b"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "2f4799d3985cf41487a88f97f18f6ec32c0276f660a7d268e654e04e4f4d400e"
+      },
+      {
+        "second": 45,
+        "file": "review-45.png",
+        "sha256": "860f994f5a6ce7f8b0968209a19c7079a04a81da62b44fb4f636fb70ac884032"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "9be8f3c24b70e25439ee81c83bb61834c469cd399a1dfc45d1f1b17a5b91e311"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "455bf0368e5f2ba0eb07d3ff310029caecbe94668fec515a33f694f624da7f8a"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "8adb485e84fe43eb9568ad6905ec4cec7ec3bf83176fd6bc65eed4bdd992c0fe"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "aebface1ab654aa0230cb6ddb4447d37f1faa06ec3ebf3b516ccf45aa5973d58"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "a0a5ac01c250ec859d754ad4cb18d19185a51bde41b945a9654f9dc4f88d4626"
+      },
+      {
+        "second": 132,
+        "file": "review-132.png",
+        "sha256": "d5bb5182c8109a9aaf49d7cd231d67be24a2fa173b5bd5702cabe5098f0f0219"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 60,
+        "text": "This recording is the source presenter revisiting a previous projectile example. On the board, the vertical component is boxed as \u221226.03 m/s. The magnitude calculation uses the horizontal component 5.21 and vertical-component magnitude 26.03, with 26.55 m/s written beneath the crossed-out earlier result. These replacements are shown by the presenter in this source, rather than added to the narration by this library."
+      },
+      {
+        "second": 120,
+        "text": "The final source board displays tan \u03b8 = 26.03/5.21 and \u03b8 = tan\u207b\u00b9(26.03/5.21), with \u03b8 = 78.7\u00b0 beside the diagram. The downward-right arrow is the final velocity direction; the narration describes the angle as below the horizontal. The final magnitude is displayed as 26.55 m/s."
+      }
+    ],
+    "reason": "All three complete unchanged English outputs read. Independent opening audio transcript confirms English and that the presenter is revisiting previous work. Both cuts detected silence. Ten spread source frames and full-size60120 inspected. Frame-cited notes attribute on-screen replacements to this source presentation and preserve components, units and angle notation without new source-error claims."
+  },
+  "boardCorrections": [
+    {
+      "second": 60,
+      "text": "This recording is the source presenter revisiting a previous projectile example. On the board, the vertical component is boxed as \u221226.03 m/s. The magnitude calculation uses the horizontal component 5.21 and vertical-component magnitude 26.03, with 26.55 m/s written beneath the crossed-out earlier result. These replacements are shown by the presenter in this source, rather than added to the narration by this library."
+    },
+    {
+      "second": 120,
+      "text": "The final source board displays tan \u03b8 = 26.03/5.21 and \u03b8 = tan\u207b\u00b9(26.03/5.21), with \u03b8 = 78.7\u00b0 beside the diagram. The downward-right arrow is the final velocity direction; the narration describes the angle as below the horizontal. The final magnitude is displayed as 26.55 m/s."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "eabe88610b707215b5483526d58a69f948494e284fa39cf42415a2f93fa673b5"
+  }
+}

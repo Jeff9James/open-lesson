@@ -1,0 +1,117 @@
+{
+  "id": "9YC6oW_T9-E",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-7-ncf/x063f95a40c290960:finding-the-unknown/x063f95a40c290960:solving-an-equation/v/one-step-addition-equation-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/9YC6oW_T9-E.mp4/9YC6oW_T9-E.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T21:49:25.713476+00:00",
+  "audioDuration": 124.1803125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59645,
+      "text": "Solve for A and check your solution and we have A+5=54. Now all this is saying is that we have some number, some variable A and if I add 5 to it, I will get 54. And you might be able to do this in your head, but we're going to do it a little bit more systematically because that will be helpful for you when we do more complicated problems. So in general, whenever you have an equation like this, we want to have the variable. We want this A all by itself on one side of the equation. We want to isolate it. It's already on the left hand side, so let's try to get rid of everything else on the left hand side. Well, the only other thing on the left hand side is this positive 5. Well, the best way to get rid of a plus 5 or a positive 5 is to subtract 5. So let's subtract 5, but remember this says A+5=54. if we want the equality to still hold."
+    },
+    {
+      "startTime": 59645,
+      "endTime": 124180,
+      "text": "Anything we do to the left hand side of this equation we have to do to the right side of the equation, so We also have to subtract 5 from the right so we have a plus 5 minus 5 Well, that's just going to be a plus zero because if you add 5 and you subtract 5 they cancel out so a plus 0 is just a and And then 54 minus 5 that is 49 and we're done we have solved for a, a is equal to 49 and we can check it by just Substituting 49 back for a in our original equation So instead of writing a plus 5 is equal to 54. Let's see if 49 plus 5 is equal to 54 So we're just substituting it back in 49 49 plus let me do that in that same shade of green 49 plus 5 is equal to 54. We're trying to check this 49 plus 5 is 54 And that indeed is equal to 54 so it all checks out"
+    }
+  ],
+  "manifestSha256": "281793e2136b557fd2af3ce902fad79d9a4644017532b4e818a7c93d365de671",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "9453d87c7b466cf62060f1a91a4d4e335c314a32e165a1223608d8a18cf448db",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "b01334e1fe69d74bd210a6f7e934ffd10aba548a27e67556b599fe6f678af0bd",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "9da30865d652fd45c017bb1a54211306c1b8a1faf1a515fcd49a21413ba1d80f"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "7471427f23f90de3ddebb3cdc377894402245181cedea4fa93e992df64f48121",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "9d2d8ffe4d8632953d85d449c7674ad4a87e826d195e110f9d6ad7d0a6b83e48"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "9YC6oW_T9-E",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/9YC6oW_T9-E.mp4/9YC6oW_T9-E.mp4",
+    "sourceVideoSha256": "96f20328dbd84f55416402aa96611a9aeec8abe71d1a1767cd4295fdd7c28b29",
+    "checkedAt": "2026-11-26T21:49:25.713096+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "b01334e1fe69d74bd210a6f7e934ffd10aba548a27e67556b599fe6f678af0bd",
+      "medium-chunk-001.json": "7471427f23f90de3ddebb3cdc377894402245181cedea4fa93e992df64f48121"
+    },
+    "retainedTextSha256": "885975e4d626afad90cee2721ac9378fb54d2dc3225aeaa0bf3928882cf450c7",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "d94fcb3e97f2137b092dbef5726e7c53cba1102ddfd3468574915ffe8e4d8440"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "8ddbb33ea5d45c1b03419f22ec0a06c563b6c8419eaee8d34bb62cacea6cd862"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "a86081b7cb59f394c065c4973589b802fb3751b873651c68c8f903c53e23c538"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "af81e638b8bcb9ca580183edd206eb548491d590dfda32381d088938428bd5fe"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "e22488991f25d07231e523a2e908572eabe5263ec2927d3098af304be4bdeef4"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "11516d66be70c59255ebd828e86859e053e57e5253ff9445587b23137d1d2153"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "e480472766b5f758002b155b226cb376dd4e50ac1668040f6f08c56114336936"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "96485bfdea65f0f7e621b1b5198473c0a75d4edcd34f5a656ac4b91162a18dbb"
+      },
+      {
+        "second": 123,
+        "file": "review-123.png",
+        "sha256": "3f6ba40219154483699ae7d7a5fa45b752f055a1603f264deb6ab6e8314905ad"
+      }
+    ],
+    "reason": "Both whole firstchoice medium windows match full independent overlapping0to63 and59to124.181 audio and nine sourceframes plus finalfull123. a+5=54,isolatea,subtract5frombothsides,a=49,substitute49+5=54,and54=54 check all correct. Raw repeatedand and49,colorchangefalse start retained. A/a case is formatting of same spoken variable,not changedvalue. No missing clause,wrongterm,patch or replacementexplanation."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "885975e4d626afad90cee2721ac9378fb54d2dc3225aeaa0bf3928882cf450c7"
+  }
+}

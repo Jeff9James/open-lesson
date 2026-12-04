@@ -1,0 +1,144 @@
+{
+  "id": "9px_lHognr0",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/grade-6-science-snc-aligned/x19bc096754f0b9af:mixtures/x19bc096754f0b9af:air-as-a-mixture/v/activity-air-is-a-mixture-of-gases-ur",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/9px_lHognr0.mp4/9px_lHognr0.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-27T14:56:57.571506+00:00",
+  "audioDuration": 185.016625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60000,
+      "text": "Alright, here I have a bowl of water, I have a beaker, I have this thin piece of rubber, you can also use a thermocol for this and I have this camphor, a small tablet of camphor. Finally, I have a lighter. Now before I get into this, you can try this activity only in the presence of an adult because here we are dealing with fire and everything. So you need to be very careful and you should do it only and only in the presence of an adult. Okay so now to start with, what I do is I invert this empty beaker into this bowl of water and the water in the beaker has risen to a certain height. Let's see what that height is. So we can see that it has settled somewhere between the 30 and 40 mark, right? Somewhere between the 30 and 40 mark. Let's look at it more closely."
+    },
+    {
+      "startTime": 60000,
+      "endTime": 120000,
+      "text": "So it's somewhat between 30 and 40. Okay now what I'll do is I will take this beaker out and I will place this thin piece of rubber on the water over here. It will start floating. There you go it's floating like this. You can see that. Now I will light up this camphor and I will place the burning camphor on top of this thin piece of rubber. And on top of that I will place this beaker. There is one more piece of equipment that you would need in this activity that is a pair of tongs. That is because then only you can lift up the burning camphor. So let's light up the camphor now. Okay it has lit up and I will pick this up and place it on the top of this floating rubber."
+    },
+    {
+      "startTime": 120000,
+      "endTime": 185017,
+      "text": "Alright, and on top of this, now I will place the beaker. So we saw what happened. Immediately the camphor went off. It stopped burning. And now the water is again risen to a certain level. At this point, I want you to predict has the level of the water risen to the same height or it has risen to a greater height or a smaller height. Why don't you predict that take about 5 seconds and think about it. Alright, let's see. So when we bring this closer, now let's see the level of the water. Oh well, so we see that the water has actually risen up. Initially it was between 30 and 40 right? Now it is above 30. It has gone beyond the 30 mark and it has risen up by a certain amount. Now why did that happen? How is that possible? We did not add any more water. We used the same beaker, the same bowl. Then how did the water rise up?"
+    }
+  ],
+  "manifestSha256": "e16bc37140ac1fd16a58a8587cc1d88d3550d21733eae1f04ecc115453cb84da",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "8664a00af95009d8fe83d29f6c6140db0d94166e07ae08919bcbec32e0510565",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "e2cd374539af8b318b131ee3b22dd6a0ec1f1ed2a66293d5835ed091e3dc7aa8",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "81c979626562a1ecbcab37897c462ec48cc1b8463b669a2cfb7ba919b8d75263",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "4cda98c781e4947533876d1a1ff0cf481e51920cfd4c7bde05b60629621d5a3c",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "921e2bd026312278491c2e54f52d8c80af5af89cd8315c1dd0b1a101be00fca0",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-002.json",
+        "rawSha256": "b5b3838f83ae1f53b468858443b568f6f56a4afc95bc618caca016c7bce0daa4",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "1eecb6e71382669bcc09f2a31e8557406298935db0a6c490e7c34f604991c699",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "e178bef1f4d24b1d9fa5b243333f32f517aa933ea28e8dad2009a0276fa24480"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "dc0c884ea2624d7c51f24b8ed9c4731b1b7087211345d81de06336f9e9b39012"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "9px_lHognr0",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/9px_lHognr0.mp4/9px_lHognr0.mp4",
+    "sourceVideoSha256": "17c671a8a752faa4837924a6f22cf5a4ef108c7ebe56d18e6c1c121d3c573aaf",
+    "checkedAt": "2026-11-27T14:56:57.563466+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "e2cd374539af8b318b131ee3b22dd6a0ec1f1ed2a66293d5835ed091e3dc7aa8",
+      "turbo-chunk-001.json": "4cda98c781e4947533876d1a1ff0cf481e51920cfd4c7bde05b60629621d5a3c",
+      "turbo-chunk-002.json": "b5b3838f83ae1f53b468858443b568f6f56a4afc95bc618caca016c7bce0daa4"
+    },
+    "retainedTextSha256": "900307f96f46d152ce2fd3a48dd5cd98ea93f528ad40cb7d7766972c49ef85eb",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-001.png",
+        "sha256": "ad9ad7a1555226df7ecb0bddb8c2a094efec11a516e492b8385a2d4794869bcc"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "96e9a1b4916b3af4a9c82fd0f0b61dfe440c6c6c837a538ff6cea171c9c76865"
+      },
+      {
+        "second": 47,
+        "file": "review-047.png",
+        "sha256": "b228db6f54dd0fd7a9f31b702945782ee349de87bd4f68874146aec1ce140cee"
+      },
+      {
+        "second": 70,
+        "file": "review-070.png",
+        "sha256": "c864f2ad3599a97e4aabe5364a40e10e2d94c1ea531d44a0835bed17b175e459"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "02854162bee56d30b0bc9197f674e5c07b2750aaacf71c0eeaa33c4226188cde"
+      },
+      {
+        "second": 116,
+        "file": "review-116.png",
+        "sha256": "5be01a7126c74566859ab5adafa0196fd6b62333b474e16f0850a92c9dd45b53"
+      },
+      {
+        "second": 139,
+        "file": "review-139.png",
+        "sha256": "d9e719e1e3aa16794c8bc4e0b6f1996bc74d89a417b676518129664703a46e02"
+      },
+      {
+        "second": 162,
+        "file": "review-162.png",
+        "sha256": "544314022dab3a11ce504eff5d6149cc092b199180e7ba101064879c008cc6f5"
+      },
+      {
+        "second": 184,
+        "file": "review-184.png",
+        "sha256": "0cdb502b7d869416b7c5b9ba4da89d39c41802d3908bb85cafb803b471265fc7"
+      }
+    ],
+    "reason": "All three full audio windows, nine source frames and fullsize184 reviewed. Medium000 retains complete explanation and adult-supervision/fire safety warning; omits only one repeated lets see, inside approved repetition gate. Turbo001002 retain complete instruction, terms and numbers including camphor; medium001002 misrecognize camphor and remain as unused attempts. Window boundaries60and120lack detected silence; retained windows independently checked end-to-end. Whole raw outputs unchanged, no text patches."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "900307f96f46d152ce2fd3a48dd5cd98ea93f528ad40cb7d7766972c49ef85eb"
+  }
+}

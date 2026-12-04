@@ -1,0 +1,107 @@
+{
+  "id": "7O2rbLlj6io",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:matrices-ncert-new/x6f66cbee9a2f805b:multiplying-by-a-scalar/v/scalar-multiplication-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/7O2rbLlj6io.mp4/7O2rbLlj6io.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-23T15:44:24.680983+00:00",
+  "audioDuration": 125.0859375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 61064,
+      "text": "Now that we know what a matrix is, let's see if we can start to define some operations on matrices. So let's say I have the 2 by 3 matrix. So 2 rows and 3 columns, and the entries are 7, 5, negative 10, 3, 8, and 0. And I want to define what happens when I multiply 3 times this whole thing. So first of all, let's get a little terminology out of the way. The number 3, in just the everyday world, if you weren't dealing with matrices or vectors, and if you don't know what vectors are, don't worry about them just now. You would just call that a number. You would call this a real number. It's just a regular number sitting out there. But now in the world where we have these new structured things, these matrices, these arrays of numbers, we will refer to these just plain old real numbers that aren't part of some type of an array here, we call these scalars. So essentially what we're defining here, we don't know, I haven't said what this is actually going to turn out to be. But whatever this turns out to be, will be a product of scalar multiplication."
+    },
+    {
+      "startTime": 61064,
+      "endTime": 125086,
+      "text": "where we are multiplying a scalar times a matrix. And so how would you define this? What do you think this should be? Three times this stuff right over here. Well, the world could have defined scalar multiplication however it saw fit. But one way that we find perhaps the most obvious and the most useful is to multiply this scalar quantity times each of the entries. So this is going to be equal to 3 times 7 in the top left, 3 times 5, 3 times negative 10, 3 times 3, 3 times 8 and 3 times 0, which will give us, it didn't change the dimensions of the matrix. It didn't change, I guess you could say the structure of the matrix. It just multiplied each of the entries times 3. So the top left entry is now going to be 21. The entry in the middle row, top column is going to be 15, negative 39, 24 and 0. So when you multiply a matrix times a scalar, you just multiply each of those entries times that scalar quantity."
+    }
+  ],
+  "manifestSha256": "8d479211a3bb5fdbdbeb0229e75360c409ff2bbf1311bc114577cfac272edadb",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "41e23579dc423ddba55a9acf72da65308ea2be3d92f5e9904f8010a874faac9c",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "12db3a4b7a66c47d7d1e058ab06a7db9fd64dc52c125baec5b35e5ad2cba1e5a",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "96211d1784ffb2d8a9e5f81a277ad552532cee37c7d872c956d7efa6f9511a16"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "19f8a90638126645409d4811f7be4504efa1089dbf5522d0da937d8b7f4100de",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "63e6e1e144548efced3cf32c651653eafde2be92045e5d11174ab0455d2424f9"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "7O2rbLlj6io",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/7O2rbLlj6io.mp4/7O2rbLlj6io.mp4",
+    "sourceVideoSha256": "a3a84e39002406b53bc3395f143fee6edad93434a610eaf29d484600ad2a00f2",
+    "checkedAt": "2026-11-23T15:44:24.676219+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "12db3a4b7a66c47d7d1e058ab06a7db9fd64dc52c125baec5b35e5ad2cba1e5a",
+      "local-chunk-001.json": "19f8a90638126645409d4811f7be4504efa1089dbf5522d0da937d8b7f4100de"
+    },
+    "retainedTextSha256": "1f1e219e462633d8eb96fb6ddd9c3fb6e2aae5363c355c061fd95dbdfee52c35",
+    "frames": [
+      {
+        "second": 5,
+        "file": "review-5.png",
+        "sha256": "d7d08305bcd9aa09cb339506e1342ff70b25b40b82796541b603455678b1af26"
+      },
+      {
+        "second": 35,
+        "file": "review-35.png",
+        "sha256": "10d4f861d00f171166b0a7ae9676097731e0c21901dfe3887e0d3741436b51f7"
+      },
+      {
+        "second": 65,
+        "file": "review-65.png",
+        "sha256": "a4be041bb471e05de51425c2b9bf7c14901c3757b5a1a9c2d19b46df8a22a401"
+      },
+      {
+        "second": 95,
+        "file": "review-95.png",
+        "sha256": "a9292adb236e91be58eb44881972ab340a616beafa7762015aac4c7168eda21b"
+      },
+      {
+        "second": 123,
+        "file": "review-123.png",
+        "sha256": "eed9aef98e8c0be89dd09f733fec61043dcee0d1a8541afbb650b2d6cf339e14"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 123,
+        "text": "The final source board shows 3 \u00d7 [[7, 5, \u221210], [3, 8, 0]] = [[21, 15, \u221230], [9, 24, 0]]. The top row contains three separate entries 21, 15, \u221230; the bottom row contains 9, 24, 0. The displayed matrix has two rows and three columns throughout. These board entries clarify the raw recognition that ran \u221230 and 9 together and reversed the row/column words; the raw text below is unchanged."
+      }
+    ],
+    "reason": "Read both complete selected English decoder outputs. Inspected five spread source frames and enlarged final123second frame. The scalar definition and entry-by-entry operation are retained, including the boundary break. Source-board check separately records the displayed matrices and distinguishes adjacent negative30 and9 values without rewriting raw text."
+  },
+  "boardCorrections": [
+    {
+      "second": 123,
+      "text": "The final source board shows 3 \u00d7 [[7, 5, \u221210], [3, 8, 0]] = [[21, 15, \u221230], [9, 24, 0]]. The top row contains three separate entries 21, 15, \u221230; the bottom row contains 9, 24, 0. The displayed matrix has two rows and three columns throughout. These board entries clarify the raw recognition that ran \u221230 and 9 together and reversed the row/column words; the raw text below is unchanged."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "1f1e219e462633d8eb96fb6ddd9c3fb6e2aae5363c355c061fd95dbdfee52c35"
+  }
+}

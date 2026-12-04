@@ -1,0 +1,227 @@
+{
+  "id": "07-cIb_J3MM",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/grade-5-science-pakistan-national-curriculum/x5132c0690d5e9b7d:structure-and-function-human-body-systems/x5132c0690d5e9b7d:human-circulatory-system/v/human-circulatory-system-introductory",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/07-cIb_J3MM.mp4/07-cIb_J3MM.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T04:40:14.865113+00:00",
+  "audioDuration": 165.674375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 30949,
+      "text": "Human circulatory system. Have you ever wondered how your blood moves around your body carrying oxygen and nutrients to keep you alive and active? Today we'll explore the human circulatory system and see how other animals like cats horses frogs and goats have similar systems. So let's look at the main parts of the circulatory system. The circulatory system has three main parts. The heart, blood"
+    },
+    {
+      "startTime": 30949,
+      "endTime": 59809,
+      "text": "and blood vessels. The heart is a strong pump that pushes the blood through the vessels. Blood carries oxygen, nutrients and even waste products to and from different parts of your body. Blood vessels act like highways, guiding blood where it needs to go. So question, can you name one main part of the circulatory system? Good job!"
+    },
+    {
+      "startTime": 59809,
+      "endTime": 90221,
+      "text": "Heart - If you guessed blood or blood vessels, those are also correct. Now let's see how the heart works. The heart pumps blood continuously. Imagine it like a water pump pushing water through pipes. Oxygen rich blood leaves the heart and travels through arteries to your body and then returns through veins. Other animals like cats, horses and goats have hearts that work the same way. Cats have a slightly different heart but still pump blood to the body efficiently."
+    },
+    {
+      "startTime": 90221,
+      "endTime": 120264,
+      "text": "Blood and blood vessels. Blood delivers oxygen and nutrients to cells and removes waste like carbon dioxide. Arteries carry blood away from the heart. Veins bring it back and tiny capillaries connect arteries and veins. All vertebrates including cats, horses, frogs and goats use this system to stay alive and active. So a quick question, what is the main role of blood? Write again!"
+    },
+    {
+      "startTime": 120264,
+      "endTime": 149246,
+      "text": "transport. If you guessed carry oxygen or deliver nutrients those are also correct. Let's do a quick recap. The circulatory system includes the heart, blood and blood vessels. The heart pumps blood, blood carries the oxygen and nutrients and vessels guide it around the body. Many animals like cats, horses, frogs and goats have similar systems that help them survive and stay active. So before we end this lesson."
+    },
+    {
+      "startTime": 149246,
+      "endTime": 165674,
+      "text": "I have a quick question. What does the heart do for you and for your body? Good job! Pumps blood. If you guessed moves blood and circulates blood, those are also correct."
+    }
+  ],
+  "manifestSha256": "d58a694156430b72867797c2ccef2c0974a5b7e8b60adcfd333b56caefc2bac8",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "a2a418181691e8041d1c34f520a3599c736cc4e77cc8432df1e27bab2055edbd",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "3959bb8540c8a230eb3415b1bee28cc6a882ade4acad448b62cc03a5ca2dd4eb",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "1601d05b05cf8ac27362295841ca5b9750d32ebf78119e0e8bdbc7aeb38ef900"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "26176aa1ad94c53bdb9f4ee3af14c3b2fd07684b07668f5ccfcf962f7e20437c",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "1df1debc337d8bff1bbdd77b4ae3fa500b18b24e833e0ad8cbf53e2dc8c98d44"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "47b4895cdbef3d9bd1d0cc76269c9a35b893a817d63efc6848bd1703c033bdcc",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "e056f1c26d169dfd8bd06a378c1edbec03bed4127e9e55c903513800b11790af"
+      },
+      {
+        "rawFile": "medium-chunk-003.json",
+        "rawSha256": "7c9a0c7b0c1001bc8082170e6948c1ab519d69e1f64610c05f04d5aed678523d",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "719655b281909128a4a03aee551243d069747f56438b5c952061634387781c63"
+      },
+      {
+        "rawFile": "medium-chunk-004.json",
+        "rawSha256": "9d1025b5813e539df60bba7a963aad8f20487812d9a07f6da02eb9f407eab582",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "5582433e5532a9fbfc036c2476d7c690af1d1824c32051794698fba15033cb77"
+      },
+      {
+        "rawFile": "medium-chunk-005.json",
+        "rawSha256": "26ee9c7213a1cb97533d38f1f97dba62e5f358710717b8a05c7edfc70424325c",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "52f668e10358a4189329cddb799a37b6f485a341e10677971a8a1fba8d68b9eb"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "attempt-a-chunk-002.json",
+        "rawSha256": "3b4656ccc1fa409aa2bd2e5b5730cdd6ac90c799726ab68ae53a08a950ecbde2",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      },
+      {
+        "rawFile": "experiment-small-en-002.json",
+        "rawSha256": "3a4e7f35afbcc91c4389677d6ec2a610cce7d4f8bc2fbf55344ea779826231af",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      },
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "31ad174e679c3f0dc7147654100280573d11e2efee5b239549d6bda3ec57bb10",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "3e3038be000e093f399d6982144ae975f0bfd32d404088a52bd459629745b78c",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "3b4656ccc1fa409aa2bd2e5b5730cdd6ac90c799726ab68ae53a08a950ecbde2",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "87f45d1821cef517e3651e081c0b8f65516dfc05922c7ffefd3979f3f8fb74c4",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "4cad9a8238bf592466a770979f7ee85bb9e154fad3e542c7bfd9f64d17fe3aac",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "184e1425cd4a3c6be242ad0401d2baa64e0619dc3ceebb22511f9a06b19c4b14",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      },
+      {
+        "rawFile": "retry-chunk-002.json",
+        "rawSha256": "f1131d05444f5513cb7d49cf834e6e9311d1f0f453a33662f6ae9f3843bb1f95",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "07-cIb_J3MM",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/07-cIb_J3MM.mp4/07-cIb_J3MM.mp4",
+    "sourceVideoSha256": "d299e6211490d86c9c91bca936e0042cf4ffc570806aec912f11e998802d1abd",
+    "checkedAt": "2026-11-25T04:40:14.863127+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "3959bb8540c8a230eb3415b1bee28cc6a882ade4acad448b62cc03a5ca2dd4eb",
+      "medium-chunk-001.json": "26176aa1ad94c53bdb9f4ee3af14c3b2fd07684b07668f5ccfcf962f7e20437c",
+      "medium-chunk-002.json": "47b4895cdbef3d9bd1d0cc76269c9a35b893a817d63efc6848bd1703c033bdcc",
+      "medium-chunk-003.json": "7c9a0c7b0c1001bc8082170e6948c1ab519d69e1f64610c05f04d5aed678523d",
+      "medium-chunk-004.json": "9d1025b5813e539df60bba7a963aad8f20487812d9a07f6da02eb9f407eab582",
+      "medium-chunk-005.json": "26ee9c7213a1cb97533d38f1f97dba62e5f358710717b8a05c7edfc70424325c"
+    },
+    "retainedTextSha256": "61beb1b0c22a69449e4e378fd2f23f31b1fd3f3d9a01dbb3982f96f4fbf82a2a",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "e2f6a8b74f12b40b20c191d5e61cff1aa59de09a9839025186786ec65ca5c880"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "7f4675d3213d5bff83afe66694fbf33d2a381449f273655730a5f89757345518"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "0111b4039e292d2e7c1ec7e7af98a3adc3d2ee8afd66f424577800e0c98c2758"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "24beecb259d44f5aec06d51eb0de57f225fc03229a3915646146d68d90b81d4e"
+      },
+      {
+        "second": 85,
+        "file": "review-85.png",
+        "sha256": "f61646f4b97a32f54d13305ceb8dc0ceaf11a2e446ea3444025e315bb485c947"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "c09bf5a38abf81508fd5e2dc8ddcf2d0cb9f53b59319814d083f0d909b98aca0"
+      },
+      {
+        "second": 110,
+        "file": "review-110.png",
+        "sha256": "677681d9b9aa0df5203168021a87b93d9eaac2a92391ffd3d2b82d4de1284a8b"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "99cd3d4d6cbb43393bdd79238c343cfd763a5bfe149ac64bcdb1fe69817f2566"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "046672f031ef4074b7d1db2e04baf69eb18b7dc78c3fdff38dc7d8fd16de7a60"
+      },
+      {
+        "second": 165,
+        "file": "review-165.png",
+        "sha256": "16045419bd8f0d8323910cda41dab7b8227d3181ee67da33cd8bafc8b6d0c6f6"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 85,
+        "text": "The source frame shows a frog while discussing an animal with a different heart. The unchanged raw recognition says cats at this point; the source visual is a frog. The raw text has not been rewritten."
+      }
+    ],
+    "reason": "All six unchanged medium.en outputs read. Independent opening confirmed English earlier. Ten spread source frames inspected, covering circulation parts, pump explanation, frog illustration, animal comparison, questions and recap. Earlier decoder outputs retained unused, not edited or spliced. Separate existing source-board layer clarifies frog visual versus cats recognition. No independent scientific certification of the source lecture."
+  },
+  "boardCorrections": [
+    {
+      "second": 85,
+      "text": "The source frame shows a frog while discussing an animal with a different heart. The unchanged raw recognition says cats at this point; the source visual is a frog. The raw text has not been rewritten."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "61beb1b0c22a69449e4e378fd2f23f31b1fd3f3d9a01dbb3982f96f4fbf82a2a"
+  }
+}

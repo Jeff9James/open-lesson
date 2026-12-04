@@ -1,0 +1,117 @@
+{
+  "id": "OYz5bRygE3o",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-7/x26f4f4b84655c15c:integers-ncert-new-indian-accent/x26f4f4b84655c15c:properties-of-multiplication-of-integers-indian-accent/v/commutative-law-of-multiplication-india",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/OYz5bRygE3o.mp4/OYz5bRygE3o.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T17:52:25.210100+00:00",
+  "audioDuration": 91.858125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59477,
+      "text": "Use the commutative law of multiplication to write 2 times 34 in a different way. Simplify both expressions to show that they have identical results. So once again, this commutative law just means that order doesn't matter. It sounds very fancy. Commutative law of multiplication. But all that says is that it doesn't matter whether we do 2 times 34 or whether we do 34 times 2. The order does not matter. We can commute the two terms. Both of these are going to get you the same exact answer. So let's try it out. What is 2 times 34? And we could write it like this, literally. You'll almost never see it written like this. But it is literally 2 times 34. Almost always people write the larger digit on top. Or the digit with more digits. Or the number with more digits on top. But let's do it this way. 4 times 2 is 8. And then we'll put a 0. 3 times 2 is 6. Or you can view it as 30 times 2 is 60. Add them together. [BLANK_AUDIO]"
+    },
+    {
+      "startTime": 59477,
+      "endTime": 91858,
+      "text": "8 plus 0 is 8, 6 bring it down, it's not being added to anything. You get 68. So 2 times 34 is 68. Now if you do 34 times 2, 2 times 4 is 8, 2 times 3 is 6. That's why it's always nicer to write the number with more digits on top. It also is equal to 68. So it doesn't matter whether you have 2 groups of 34 or 34 groups of 2, in either case you you're going to have 68."
+    }
+  ],
+  "manifestSha256": "aae002747e17e672034543c9b4d06c2f6786c9b4e220de44904b11ee32344bd4",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "84d347a1a904e9587df9c1e00ec65159325dd9fed6f818cd2d2a61cd904fe630",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "98f42b7d18c3977403a541dd970a987173c8debb173e44a1394baad09cd040a0",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "3c35cee9c4ecf9465118c94e6e044dd6c55a856744c5eaf4873d07317670ca87"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "12a714480bae6cec919ebdc8a3a00614cd6c6f6814a2b164392c900a0c3ac428",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "538e99657a92b918da9660d9a5861ff3b4e93523c96a5cc33c0aca8fb4442bbd"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "OYz5bRygE3o",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/OYz5bRygE3o.mp4/OYz5bRygE3o.mp4",
+    "sourceVideoSha256": "23d174f2b546c3fd6b19bbb9ebd4623601f65f5111e48a489ad93d596db53269",
+    "checkedAt": "2026-11-26T17:52:25.208170+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "98f42b7d18c3977403a541dd970a987173c8debb173e44a1394baad09cd040a0",
+      "medium-chunk-001.json": "12a714480bae6cec919ebdc8a3a00614cd6c6f6814a2b164392c900a0c3ac428"
+    },
+    "retainedTextSha256": "2a84b27c1c11d40c85ab249042fcdaa086f80b89d7de49f8367b9dce2f8a2438",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "8ef674f30d6a42840754934d3e03e0b708fc8f8f7cef98b98ddf959c452c4c59"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "e2906d220b12e07132f137d11c646882f2896e77a44343e7d5ae675cc03934e7"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "f53d91fb12d4c1745c754f51ed97a2eed4146e97ad87ec694af642a571c507db"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "d532ca5d334928aea24f90775d134ff3fb084e05172b67f9063dd0cb7acbd7b8"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "0c92aa5c6fee6d01047d0b31eefe8f404aa908347c53ddfcb7743edb152b7172"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "f53e2810a47db82e1efbffae34559bb49e5139db5481357da774768edbe3d810"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "2cd7cf583f03715943ec3763869686e29190e03a59428bccde6e7e027e8e0839"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "a7cc161238651a184b2c915a1890ca9186357f2db21c855c5a6a5ad85ab1ce8f"
+      },
+      {
+        "second": 91,
+        "file": "review-91.png",
+        "sha256": "8fd8954d190e0827c4a87c2c6e10277c9fb072d1657d3964322c96934d4cfce4"
+      }
+    ],
+    "reason": "Both complete first-choice medium.en outputs read. Independent overlapping0\u201348 and46\u201391.858 audio covers full recording and59.477silence boundary. Nine spreadframes and full91 inspected.2times34and34times2both68,partial products8and60 and regrouping agree with board. Natural repeatedyou and terminal BLANK_AUDIO decoder marker retained literally. No replacement explanation or source-error claim."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "2a84b27c1c11d40c85ab249042fcdaa086f80b89d7de49f8367b9dce2f8a2438"
+  }
+}

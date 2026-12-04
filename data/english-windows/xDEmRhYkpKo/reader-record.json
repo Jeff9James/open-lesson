@@ -1,0 +1,285 @@
+{
+  "id": "xDEmRhYkpKo",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:inverse-trigonometric-functions-ncert-new/x6f66cbee9a2f805b:properties-of-inverse-trigonometric-functions/v/expressing-inverse-in-simplest-form",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/xDEmRhYkpKo.mp4/xDEmRhYkpKo.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T16:00:19.473814+00:00",
+  "audioDuration": 372.3551875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 29107,
+      "text": "In this video, we'll learn how to express inverse functions in their simplest form. Let's learn this using an example. tan inverse root of /x. This is the constraint for x, x can't be 0. So we need to simplify this expression. Now pause the video, figure out how we can simplify this. Okay, let's do this together. Now what substitution should we use for x so that we get a simpler version of this? Let's look at it."
+    },
+    {
+      "startTime": 29107,
+      "endTime": 60117,
+      "text": "We have 1 + x^2 inside the square root. We can replace x with tan . Think about it. If x is tan , 1 + tan^2 becomes sec^2 theta. And this is a perfect square and we can get rid of this square root sign. Root of 1 + x^2 that becomes sec^2. Now we have root of 1 + x^2 - 1 in the numerator. This becomes sec^2 = 1/cos^2. 1/cos\u03b8-1 that's 1-cos\u03b8/cos\u03b8."
+    },
+    {
+      "startTime": 60117,
+      "endTime": 91800,
+      "text": "The denominator is x, so this becomes this divided by x is tan theta, that's sin theta by cos theta. So we can cancel cos theta. This becomes 1 minus cos theta by sin theta. Now we have to take tan inverse of this, so we want to represent this in terms of tan. How should we do this? This is 1 minus cos theta. We can use an identity, we can say that this is equal to 2 sin squared theta by 2. And similarly we can say that the denominator is 2 sin\u03b8/2 cos\u03b8/2."
+    },
+    {
+      "startTime": 91800,
+      "endTime": 119584,
+      "text": "We can cancel 2 here and one sin theta by 2 cancels out. This becomes sin theta by 2 divided by cos theta by 2 which is tan theta by 2. And this is what we need. We need a tan of an angle so that we can cancel tan inverse. So tan inverse of this becomes tan inverse of tan of theta by 2 which means it becomes theta by 2. And what's theta? Theta is tan inverse of x. So this becomes half of tan inverse x."
+    },
+    {
+      "startTime": 119584,
+      "endTime": 150356,
+      "text": "So, we have simplified this expression. This is same as half of tan inverse x. Let's try one more. tan inverse root of 1-cosx by 1+cosx. Pause the video. Figure out what identity can we use here. Okay, let's do this together. 1-cosx by 1+cosx. We want this to be a perfect square. This can be written as 2sin^2x/2 by 2cos^2x/2. 2 can cancel out. This becomes tan square x by 2."
+    },
+    {
+      "startTime": 150356,
+      "endTime": 179841,
+      "text": "So, the root cancels out and we get it which works for us. Root of this is equal to tan of x by 2, which means tan inverse of this is equal to just x by 2. So all of this is equal to x by 2, provided x is within this constraint, 0 to pi. Let's solve one more. Tan inverse cos x minus sin x by cos x plus sin x. Simplify this. And the range for x is this. Pause the video. Okay."
+    },
+    {
+      "startTime": 179841,
+      "endTime": 210210,
+      "text": "So, let's do this together. cos x minus sin x by cos x plus sin x. We want this in terms of tan so that tan inverse and tan can talk to each other. How can we write this in terms of tan? Let's divide both numerator and denominator by cos. This is 1 minus tan x by 1 plus tan x. Now, this can be written as tan pi by 4 minus tan x by 1 plus tan pi by 4 into tan x. That's tan pi by 4 minus x. Tan of difference of these two. Now we can apply tan inverse."
+    },
+    {
+      "startTime": 210210,
+      "endTime": 239627,
+      "text": "tan inverse of this is equal to tan inverse of tan of this that's pi/4 minus x so this thing is actually equal to pi/4 minus x let's simplify a few more expressions tan inverse x by root of a square minus x square here mod x is less than a pause the video figure out what substitution works here okay so if you look at the denominator we have root of a square minus x square if x is a sine theta"
+    },
+    {
+      "startTime": 239627,
+      "endTime": 270813,
+      "text": "This becomes, we can take a^2 common 1-sin^2\u03b8, that's cos^2\u03b8 and root of that becomes cos \u03b8. Numerator has sin, denominator has cos. Conveniently we can get tan. So x is asin\u03b8, this becomes asin\u03b8/\u221aa^2-a^2sin^2\u03b8. a^2 common, this is asin\u03b8/acos\u03b8. 1-sin^2 is cos^2, taking the root gives us cos\u03b8. So, putting A out, this becomes"
+    },
+    {
+      "startTime": 270813,
+      "endTime": 300050,
+      "text": "tan of theta. So this is equal to tan inverse of this is equal to tan inverse of tan theta. That's just theta. And what's theta here? X by A is sin theta. So theta is equal to sin inverse x by A. So this can be simplified to sin inverse x by A. Last problem, tan inverse 3a square x minus x cube divided by a cube minus 3ax square. The range for x is this. So what substitution works here?"
+    },
+    {
+      "startTime": 300050,
+      "endTime": 329928,
+      "text": "Pause the video, think about it. Alright. So, this is the triple angle identity for tan. 3x - x^3 / 1 - 3x^2. If x is tan theta, this becomes tan 3 theta. But we also have a in the picture. So let's assume that x is equal to a tan theta. So this becomes 3a^2 x - x^3 / a^3 - 3a^2. This is equal to 3a^2 * a tan theta - a tan theta^3 / a^3 - a^3"
+    },
+    {
+      "startTime": 329928,
+      "endTime": 359892,
+      "text": "3a times a tan theta squared. In the numerator we have a cube a cube. Denominator also has a cube and a cube. So let's take a cube common from both numerator and denominator. This becomes a cube by a cube. What's left? 3 tan theta minus tan cube theta divided by 1 minus 3 tan squared theta. And this thing, this thing is tan of 3 theta. a cube and a cube cancel out. This becomes tan 3 theta. Now we can take tan inverse."
+    },
+    {
+      "startTime": 359892,
+      "endTime": 372355,
+      "text": "this becomes 3 theta. And what's 3 theta? Tan theta is x by a, so theta is tan inverse x by a. So this becomes 3 times tan inverse x by a."
+    }
+  ],
+  "manifestSha256": "e89106868f410299e9802f5a14ddbb3296c5887fbcfc47d80e67de6d16a71fa9",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "cba8a174d7aa2614635fa51570bafa11a75d26c7b970f86aff2a348039e48134",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "22d038dd27fc457c050598f0eb106d4b3c21163f57ccfcbb7f5b760a415bd1e6",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "0ef3dce96fcaeba88700df288c660876e7b05d09a3af6781c9ec52bd51033947"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "eb314597a57f63c513d2bafcf4f6e645b6ca51b626ad01d08c84c27d7632192f",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "bd0f6508cd4af94ab11ed2a888499ee35236a21c7f29911df0a22f4b6c0f9acc"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "5982be59e5f5bb875db748482026520efd52fd1c7329ab9891c46618c9e2c1da",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "d2f4197e318fcc44b8b5ad23118b5b3a3c793531ab6a3d18c06ca288c839558a"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "21db818486cf3aee369d434082ea7296dd8b78754347720d8c527c7bfca896c6",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "e75bb3f0588469d1dbfbb435d21557a4f5838a364cb04179fdbad9122726ae32"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "6faf8087ee706458ce997a8e4a5725a745076c7ca8ce495db2c7c191444ee4cb",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "d23a2c76bf1e397145370d59b26b530e7d85b97ac0931adbc38cb330537a5cfc"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "cbde4b3f70ea45fdcdf7104ff8d52d309fe1cb568af9dd3c324154ad59b534b6",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "19225410abc2a022cf1202dc5a0f3d0620c8077435fb79c1eb504740b5b6b56e"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "6a8f16983c22dd43b0254dc4027ce6ddeada331b1416bc7b414ca069b7871d08",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "aa58947f83c56f729674e87a16ee1ab984c52f3712400635e7ecc3fdca1ccf36"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "0febdb1847af4a34e5007bd04a6f05f16f69aea29aae2539015548446ce816ef",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "421f1934418730ca2544354895f5b2b8abc50773cefc8783fed251ee0a3d5db4"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "d9db3eea36819a1379be1c58d19fff48c3c2f8e4ac58b7d95fb83415c3e9720c",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "d7cb8165a2803607f4160a4043d7c249e6d55b9dd1b1cb22fce97151b10fe547"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "1163db28a872b53fec62048cb064fc12cccd63ebb524d8565a7a6542ef2de597",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "9c871a988b9b523c7e5b58f8afb406d23815649b697cac99dbf987144c5321b9"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "ae381f2b57008cadfe17e4cc3987c82ab7a3718f90eed8dc3c428dfd4b4b891d",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "2930cb2f9228787dcd248f1bbe4118eed3fc3f7802b4a7a8d435ced8d3de7970"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "2b5672a9aecffa78c5c6c72c7997cc9225ea42c7865a7bad59b2da86686376fe",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "b5cd6cfd6450ae175002fb685c7eeb7ccc1952c999e3a90e5cce037d9e604461"
+      },
+      {
+        "rawFile": "local-chunk-012.json",
+        "rawSha256": "e442fc902c14474a6dc657f85fc7f52140d3f83c3dfa8dd0ca5b52fe93e99c42",
+        "audioFile": "chunk-012.wav",
+        "audioSha256": "d8d1e551f41b3e6af5a0c991e432625f3d1203c8a7a8c5494d570b2da77ecdb9"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "xDEmRhYkpKo",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/xDEmRhYkpKo.mp4/xDEmRhYkpKo.mp4",
+    "sourceVideoSha256": "3da8a2ede40aacfdf9f1fee2663d35e1540b99e38a8fe43604e943a12cda2ebe",
+    "checkedAt": "2026-11-24T16:00:19.461229+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "22d038dd27fc457c050598f0eb106d4b3c21163f57ccfcbb7f5b760a415bd1e6",
+      "local-chunk-001.json": "eb314597a57f63c513d2bafcf4f6e645b6ca51b626ad01d08c84c27d7632192f",
+      "local-chunk-002.json": "5982be59e5f5bb875db748482026520efd52fd1c7329ab9891c46618c9e2c1da",
+      "local-chunk-003.json": "21db818486cf3aee369d434082ea7296dd8b78754347720d8c527c7bfca896c6",
+      "local-chunk-004.json": "6faf8087ee706458ce997a8e4a5725a745076c7ca8ce495db2c7c191444ee4cb",
+      "local-chunk-005.json": "cbde4b3f70ea45fdcdf7104ff8d52d309fe1cb568af9dd3c324154ad59b534b6",
+      "local-chunk-006.json": "6a8f16983c22dd43b0254dc4027ce6ddeada331b1416bc7b414ca069b7871d08",
+      "local-chunk-007.json": "0febdb1847af4a34e5007bd04a6f05f16f69aea29aae2539015548446ce816ef",
+      "local-chunk-008.json": "d9db3eea36819a1379be1c58d19fff48c3c2f8e4ac58b7d95fb83415c3e9720c",
+      "local-chunk-009.json": "1163db28a872b53fec62048cb064fc12cccd63ebb524d8565a7a6542ef2de597",
+      "local-chunk-010.json": "ae381f2b57008cadfe17e4cc3987c82ab7a3718f90eed8dc3c428dfd4b4b891d",
+      "local-chunk-011.json": "2b5672a9aecffa78c5c6c72c7997cc9225ea42c7865a7bad59b2da86686376fe",
+      "local-chunk-012.json": "e442fc902c14474a6dc657f85fc7f52140d3f83c3dfa8dd0ca5b52fe93e99c42"
+    },
+    "retainedTextSha256": "b31ccff22f1c9fbe44d62335656c82df0e9252b46f16c2839440f8278a7f2b4f",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "ddcfc71efde8c2c2e21c0f5b270515d10b409b2ee07aceb611fcd68ba7759a20"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "f2712801608212a941611a72ed3f25cba4ea1934781fc3edef5ba3cd8538dd94"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "6d0089fcad699b57b80b3e96ee9a74f27fb829bb94028f9762ffccb6dd637a84"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "bb63adaa791f059eebe49b7b0125ff2af0c6101505c11b3f95a41898ecdca151"
+      },
+      {
+        "second": 220,
+        "file": "review-220.png",
+        "sha256": "ab6a945473820192e14abcbef9658f632a6831453a08d4fa0717de6ce3b2c323"
+      },
+      {
+        "second": 230,
+        "file": "review-230.png",
+        "sha256": "c01b761ee5efb7db5359c89a188d5358d8d92d87475d91dde0dd1f5404077eab"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "4145256d888930b7e1925dbeaff800998af775fa904eae6943fc48d45a2f6731"
+      },
+      {
+        "second": 290,
+        "file": "review-290.png",
+        "sha256": "56c387661c560f0ed79b7864489675d59aeb37c5db9c407e7ca8163f7cc3875d"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "83ae8825e732516d571261102cae00987212a7324ef704f0f2e9f72167d2e496"
+      },
+      {
+        "second": 371,
+        "file": "review-371.png",
+        "sha256": "564893c93bbdba0f554c8783e208069ed774e9af93bf7303e280048104a5afb7"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 120,
+        "text": "The first expression on the board is arctan((\u221a(1+x\u00b2)\u22121)/x), with x\u22600. Only 1+x\u00b2 is under the square root; the subtraction of 1 is outside it. With x=tan(\u03b8), the board rewrites the ratio as (1\u2212cos(\u03b8))/sin(\u03b8)=tan(\u03b8/2), and concludes arctan((\u221a(1+x\u00b2)\u22121)/x)=(1/2)arctan(x). This separate reading restores the full expression omitted by the raw recognition."
+      },
+      {
+        "second": 220,
+        "text": "The upper-right example shows arctan(\u221a((1\u2212cos(x))/(1+cos(x))))=x/2 for 0<x<\u03c0. The square root covers the entire ratio, which the board first rewrites as tan\u00b2(x/2). The lower-right example shows arctan((cos(x)\u2212sin(x))/(cos(x)+sin(x)))=\u03c0/4\u2212x, with \u2212\u03c0/4<x<3\u03c0/4. The numerator is a difference and the denominator is a sum. These are the displayed bounds and results, kept separate from the raw audio text."
+      },
+      {
+        "second": 371,
+        "text": "The left example shows arctan(x/\u221a(a\u00b2\u2212x\u00b2))=arcsin(x/a) with |x|<a, using x=a\u00b7sin(\u03b8). The right example shows arctan((3a\u00b2x\u2212x\u00b3)/(a\u00b3\u22123ax\u00b2))=3\u00b7arctan(x/a), with \u2212a/\u221a3<x<a/\u221a3, using x=a\u00b7tan(\u03b8). Its middle fraction is (3tan(\u03b8)\u2212tan\u00b3(\u03b8))/(1\u22123tan\u00b2(\u03b8))=tan(3\u03b8) after cancelling a\u00b3/a\u00b3. This note preserves powers, denominator grouping and the stated restrictions; it does not add a new derivation."
+      }
+    ],
+    "reason": "Read all thirteen complete English window outputs covering 372.3551875 seconds. Independently checked opening source audio as English. Inspected spread source frames and full120/220/371 second boards. Separate notes preserve all five example expressions, root coverage, powers, grouping and source restrictions. Raw recognition unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 120,
+      "text": "The first expression on the board is arctan((\u221a(1+x\u00b2)\u22121)/x), with x\u22600. Only 1+x\u00b2 is under the square root; the subtraction of 1 is outside it. With x=tan(\u03b8), the board rewrites the ratio as (1\u2212cos(\u03b8))/sin(\u03b8)=tan(\u03b8/2), and concludes arctan((\u221a(1+x\u00b2)\u22121)/x)=(1/2)arctan(x). This separate reading restores the full expression omitted by the raw recognition."
+    },
+    {
+      "second": 220,
+      "text": "The upper-right example shows arctan(\u221a((1\u2212cos(x))/(1+cos(x))))=x/2 for 0<x<\u03c0. The square root covers the entire ratio, which the board first rewrites as tan\u00b2(x/2). The lower-right example shows arctan((cos(x)\u2212sin(x))/(cos(x)+sin(x)))=\u03c0/4\u2212x, with \u2212\u03c0/4<x<3\u03c0/4. The numerator is a difference and the denominator is a sum. These are the displayed bounds and results, kept separate from the raw audio text."
+    },
+    {
+      "second": 371,
+      "text": "The left example shows arctan(x/\u221a(a\u00b2\u2212x\u00b2))=arcsin(x/a) with |x|<a, using x=a\u00b7sin(\u03b8). The right example shows arctan((3a\u00b2x\u2212x\u00b3)/(a\u00b3\u22123ax\u00b2))=3\u00b7arctan(x/a), with \u2212a/\u221a3<x<a/\u221a3, using x=a\u00b7tan(\u03b8). Its middle fraction is (3tan(\u03b8)\u2212tan\u00b3(\u03b8))/(1\u22123tan\u00b2(\u03b8))=tan(3\u03b8) after cancelling a\u00b3/a\u00b3. This note preserves powers, denominator grouping and the stated restrictions; it does not add a new derivation."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "b31ccff22f1c9fbe44d62335656c82df0e9252b46f16c2839440f8278a7f2b4f"
+  }
+}

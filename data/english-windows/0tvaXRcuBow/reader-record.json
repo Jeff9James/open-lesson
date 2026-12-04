@@ -1,0 +1,150 @@
+{
+  "id": "0tvaXRcuBow",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/up-science-grade-6-revision-course-full-term/x017c12e57b64cfa8:week-4/x017c12e57b64cfa8:untitled-257/v/explanation-air-occupies-space",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/0tvaXRcuBow.mp4/0tvaXRcuBow.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T07:08:38.563506+00:00",
+  "audioDuration": 70.878,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 29386,
+      "text": "So we saw that it was very easy to crush a plastic bottle that had no cap on it and that is because when we crushed it all the air that was inside the plastic bottle escaped from the opening escaped from the top of the bottle but when we tried to crush the plastic bottle that had a cap on it it was far more difficult that is because there is no opening there is no way for the air to escape."
+    },
+    {
+      "startTime": 29386,
+      "endTime": 59494,
+      "text": "So when we tried to crush it, it was way more difficult. It's almost as if there is something inside the bottle that is not letting me crush it very easily when there is a cap. So this shows that the air inside the bottle, it needs some space of its own. It needs some space. It occupies some space. And therefore, it is very difficult to crush this bottle that has a plastic cap on it because the air inside of it is not letting me crush"
+    },
+    {
+      "startTime": 59494,
+      "endTime": 70878,
+      "text": "the bottle that easily compared to the one that had no cap because when i crushed this all the air escaped and i could crush it far more easily"
+    }
+  ],
+  "manifestSha256": "a9f996f5b2f162788e0d00d82b9d0a672fa60d56b12dfc655044865cf5cd72d9",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "08368646c667638c190893dcf5ca0dce6b819a06b3c4745f36b77e434e17b6a3",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "2c9a80a9fd5ef299183e231f67f465c75c4ce25af163139b0e105fc73f9047b5",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "7314ae0602110149679e8b236c1fe4a2aa2bcc8b4203a594e85af95830f30902"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "5be3561ee83e825ffaa9f9a9143f516f43955316d630a60c472f921e1374d057",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "5905d4bb3b5acf60870ff9119a58bc8e5326c066fbd72dea6417971402d4e855"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "8f59dc0ac9d99d20804e8ae0b8818da0151362f4825bc816f2b74998d0ff7f12",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "7ed5f4ce420f66fdc315aa72c1715f5ec073ee3bf0e4c4dcad26d69c0b69dbb3"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "0tvaXRcuBow",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/0tvaXRcuBow.mp4/0tvaXRcuBow.mp4",
+    "sourceVideoSha256": "245dd59588f550f518573846b13596ec36364fe29671e5dc7e283b6bc3db842c",
+    "checkedAt": "2026-11-25T07:08:38.561433+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "2c9a80a9fd5ef299183e231f67f465c75c4ce25af163139b0e105fc73f9047b5",
+      "local-chunk-001.json": "5be3561ee83e825ffaa9f9a9143f516f43955316d630a60c472f921e1374d057",
+      "local-chunk-002.json": "8f59dc0ac9d99d20804e8ae0b8818da0151362f4825bc816f2b74998d0ff7f12"
+    },
+    "retainedTextSha256": "0fb0d716b1316199967e53f73b6e977c033cef40113623650e1b51457f814828",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "90ab0f7f9f22e507bd23e65df5f7d903175900f60529caf838495a95317f1479"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "05aac0afc249f249dff20ff50fe08897e06b63bdbf95d27f6c79f56fb3f1517e"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "08e869b6c687c6bbec3a35fe207df1c0e5784a6ca5885f91f7f620f14dd94c52"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "8cd40b7a383129845eeb6582a395cc60a480b66f01b45c37c96594216b08c428"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "66b85e8c8ca55ba8ed36f0108bdecf1531e9d5b4613dc67d7cf76f4e02743bbc"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "3fd944a7e46633e2fa0f386bb2cd8efc11ac9baff3c3dde0408090ee5f0ef13f"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "ceb0318ee4effba07d15f13bdfce4d14436c305d7572c674d9b05edeca05b416"
+      },
+      {
+        "second": 70,
+        "file": "review-70.png",
+        "sha256": "098374a8a40eaa0393a5e36e54e4c75fe67f8722a6ab1f420c978bac6f2f12b8"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 10,
+        "text": "The demonstrator lifts and squeezes the bottle without its cap while explaining that air escapes through the open top."
+      },
+      {
+        "second": 40,
+        "text": "The demonstrator squeezes the capped bottle while comparing its resistance with the uncapped bottle. The narration uses this comparison to explain that air occupies space."
+      },
+      {
+        "second": 70,
+        "text": "Both bottles are shown again at the end as the narrator returns to the uncapped-bottle comparison."
+      }
+    ],
+    "reason": "All three unchanged complete English decoder windows read. Independent opening confirms English. Eight spread source frames inspected showing uncapped and capped bottle comparison. Boundaries29.386and59.494both fall within detected source silences. Frame-cited notes describe actions visible in the source without editing raw text."
+  },
+  "boardCorrections": [
+    {
+      "second": 10,
+      "text": "The demonstrator lifts and squeezes the bottle without its cap while explaining that air escapes through the open top."
+    },
+    {
+      "second": 40,
+      "text": "The demonstrator squeezes the capped bottle while comparing its resistance with the uncapped bottle. The narration uses this comparison to explain that air occupies space."
+    },
+    {
+      "second": 70,
+      "text": "Both bottles are shown again at the end as the narrator returns to the uncapped-bottle comparison."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "0fb0d716b1316199967e53f73b6e977c033cef40113623650e1b51457f814828"
+  }
+}

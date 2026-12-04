@@ -1,0 +1,196 @@
+{
+  "id": "-LFQAh8Vrec",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/up-class-11-physics/x3a9a44f124d01cf7:integration-for-physics-prerequisite/x3a9a44f124d01cf7:u-substitution/v/u-substitution-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-LFQAh8Vrec.mp4/-LFQAh8Vrec.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T00:59:04.295071+00:00",
+  "audioDuration": 274.2186875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 29172,
+      "text": "Let's say that we have the indefinite integral and the function is 3x^2+2x times e^x^3+x^2 dx. So how would we go about solving this? So first, when you look at it, it seems like a really complicated integral. We have this polynomial right over here being multiplied by this exponential expression and over here in the exponent, we essentially have another polynomial. It seems kind of crazy."
+    },
+    {
+      "startTime": 29172,
+      "endTime": 61008,
+      "text": "And the key intuition here, the key insight is that you might want to use a technique here called U-substitution. And I'll tell you in a second how I would recognize that we have to use U-substitution. And then over time, you might even be able to do this type of thing in your head. U-substitution is essentially unwinding the chain rule. And the chain rule, I'll go in more depth in another video where I really talk about that intuition. But the way I would think about it is, well, I have this crazy exponent right over here."
+    },
+    {
+      "startTime": 61008,
+      "endTime": 91116,
+      "text": "I have the x^3 + x^2 And this thing right over here happens to be the derivative of x^3 + x^2 The derivative of x^3 is 3x^2 Derivative of x^2 is 2x Which is a huge clue to me that I could use u substitution So what I do here is this thing or this little expression here where I also see its derivative being multiplied I can set that equal to u So I can say u = x"
+    },
+    {
+      "startTime": 91116,
+      "endTime": 120227,
+      "text": "to the third plus x squared. Now what is going to be the derivative of u with respect to x? d u d x. Well, we've done this multiple times, it's going to be 3x squared plus 2x. And now we can write this in differential form and d u d x. This isn't really a fraction of the differential of du divided by differential of dx."
+    },
+    {
+      "startTime": 120227,
+      "endTime": 148671,
+      "text": "It really is a form of notation, but it is often useful to kind of pretend that it is a fraction. And you could kind of view this if you wanted to just get a du, if you just wanted to get a differential form over here. How much does u change for a given change in x? You could multiply both sides times a dx. So both sides times a dx. And so if we were to pretend that they were fractions and it will give you the correct differential form"
+    },
+    {
+      "startTime": 148671,
+      "endTime": 178678,
+      "text": "you're going to be left with du is equal to 3x squared plus 2x dx. Now why is this over here? Why did I go to the trouble of doing that? Well, we see we have a 3x squared plus 2x, and then it's being multiplied by a dx right over here. I could rewrite this original integral. I could rewrite this as the integral of, and let me do it in that color, of 3x squared plus 2x times dx times e to the x."
+    },
+    {
+      "startTime": 178678,
+      "endTime": 209921,
+      "text": "to the third plus x squared. Now what's interesting about this? Well the stuff that I have in magenta here is exactly equal to du. This is exactly equal to du and then this stuff I have up here x to the third plus x squared. That is what I set you equal to. That is going to be equal to u. So I can rewrite my entire integral and now you might recognize why this is going to simplify things a good bit. It's going to be equal to and what I'm going to do is I'm going to change the order"
+    },
+    {
+      "startTime": 209921,
+      "endTime": 240383,
+      "text": "I'm going to put the du, this entire du, I'm going to stick it on the other side here. So it looks like more of the standard form that we're used to seeing our indefinite integrals in. So we're going to have our du times e to the u. And so what would the anti-derivative of this be in terms of u? Well, the derivative of e to the u is e to the u. The anti-derivative of e to the u is e to the u. So it's going to be equal to e to the u. Now, there is a possibility that there was some type of a constant factor here. So let me write that."
+    },
+    {
+      "startTime": 240383,
+      "endTime": 274219,
+      "text": "So, plus c. And now, to get it in terms of x, we just have to unsubstitute the u. We know what u is equal to, so we could say that this is going to be equal to e. Instead of writing u, we could say u is x to the third plus x squared. And then we have our plus c. And we are done. We have found the antiderivative. And I encourage you to take the derivative of this, and I think you will find yourself using the chain rule and getting right back to what we had over here."
+    }
+  ],
+  "manifestSha256": "bf8a687e66b62cd2569dafc88d02de5c0f649dc1d6f43b84cd4168ba0e4c2064",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "99f10b16b8cbfc419262da4638810cb7255767697bba5bdc1ff7217cc235f572",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "8b275283e03394f8956247c8c1e0c775995b89535cfc19f6b15800f17886dd50",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "e788c33158ed22eb175ad041e8306c9c25c1ec0edc48204fa777c2e3ee85fbc3"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "997e3b781960ea986ed81a499736ef7207848166c613f06559f04dff657ed873",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "f28129956b43167679d94f0f56861cc930eea6524a569a94fe858ca5271d1701"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "88d5bf46be80b3238e9d62072e0d555603c46b24b611a07a5e00f469ffaf9aa7",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "7a2dde937a8436727eb704b7b6cd162249cf1861c97ea72f1778f9a04b1f0f7a"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "1b3a5ed0cedafd0cab71cecd8359da920d01b3e7030d82faf218a9f0a6fe4a40",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "2a2c521850efaa237dafb8d23b2ed2e34c20f30cf625e7fbdb56e4bf8c34ddd5"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "f89fb2ce652097726af0e7a17fe10075cb75a617eddf4cec367fece387bf878b",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "9891aa68f0c9a907030c61baca70e09cc4121c7f6893160babb3e5d4599035ad"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "9f7389088460ebc5d7af4e25bbc10635bb720f74173eb85546c13e45915c8232",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "381c9aefeb364c4fa5e8dba456e1f5e012591a372458c882abb25f3703739674"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "8b544b399dad94be28c8aa0346496bac8ec7a97f42fd5970ef1221b2881759b5",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "34bebc9da3e30e0c06936d318a5c8602d8df00b1eba074ad10f502bd6847ff58"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "ffb0f3595ac3eb91044d6b242f0486096e98dc931075fec28085cd789832e5d7",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "e3c6692280f94cfecb1181b37281a2b420438fd4e7e80981854303971c295400"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "de8721c33b0bf197c37c99a99ba41206ad5f6be3d21d9231ec76bb0bf83c0222",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "fb27d3ef0219716ea731fb459bc0497013931c1a978e8c7db0d614acf41769a4"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-LFQAh8Vrec",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-LFQAh8Vrec.mp4/-LFQAh8Vrec.mp4",
+    "sourceVideoSha256": "2dc92e91e8c06ef1f005fdb0d04c6d9a2e837d94a503ff297f6a3f42ea250ca5",
+    "checkedAt": "2026-11-24T00:59:04.285854+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "8b275283e03394f8956247c8c1e0c775995b89535cfc19f6b15800f17886dd50",
+      "local-chunk-001.json": "997e3b781960ea986ed81a499736ef7207848166c613f06559f04dff657ed873",
+      "local-chunk-002.json": "88d5bf46be80b3238e9d62072e0d555603c46b24b611a07a5e00f469ffaf9aa7",
+      "local-chunk-003.json": "1b3a5ed0cedafd0cab71cecd8359da920d01b3e7030d82faf218a9f0a6fe4a40",
+      "local-chunk-004.json": "f89fb2ce652097726af0e7a17fe10075cb75a617eddf4cec367fece387bf878b",
+      "local-chunk-005.json": "9f7389088460ebc5d7af4e25bbc10635bb720f74173eb85546c13e45915c8232",
+      "local-chunk-006.json": "8b544b399dad94be28c8aa0346496bac8ec7a97f42fd5970ef1221b2881759b5",
+      "local-chunk-007.json": "ffb0f3595ac3eb91044d6b242f0486096e98dc931075fec28085cd789832e5d7",
+      "local-chunk-008.json": "de8721c33b0bf197c37c99a99ba41206ad5f6be3d21d9231ec76bb0bf83c0222"
+    },
+    "retainedTextSha256": "a3e70e57ba6039a07ee8518572ca6f32728ecdec247ba068d43ac9d51a26ada0",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "42dbc4da99bc0caa0c61c2ed420469aa52a187fe09c7467575d25c99ec2f3380"
+      },
+      {
+        "second": 55,
+        "file": "review-55.png",
+        "sha256": "c7d6579b4c02d5300b927869d09ec8572631479db622d016c1fb46ac1839de7f"
+      },
+      {
+        "second": 115,
+        "file": "review-115.png",
+        "sha256": "15932b79f0321358e6f0db501b72623eddb41f10d62194e7e1b56b53fddd31a4"
+      },
+      {
+        "second": 175,
+        "file": "review-175.png",
+        "sha256": "040d86ad2b1838ac3f6ebf061296fefd3922ba223a78918a5ce0a42657e17132"
+      },
+      {
+        "second": 235,
+        "file": "review-235.png",
+        "sha256": "a9ce6fff15e91761d1f9104a774d07e1161a31a260a120a2d2e8dea4db078f0f"
+      },
+      {
+        "second": 272,
+        "file": "review-272.png",
+        "sha256": "bb3be6aa99778a7619a0e544a7dba7419ef58e7b3e2084161d538e33854d4a59"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 272,
+        "text": "The board writes the integral as \u222b (3x\u00b2 + 2x)e^(x\u00b3 + x\u00b2) dx. The substitution is u = x\u00b3 + x\u00b2, with du = (3x\u00b2 + 2x) dx. The displayed transformed integral is \u222b e^u du = e^u + C, and the boxed result is e^(x\u00b3 + x\u00b2) + C. Parentheses in this note preserve the full exponent and polynomial grouping visible on the source board. This is a separate notation check, not a replacement for the generated words."
+      }
+    ],
+    "reason": "Read all nine complete English outputs covering274.2186875seconds. Inspected six spread source frames and enlarged272second final board. Distinct frame-cited note records visible exponent and polynomial grouping, substitution and boxed result. Raw repetitions, recognition wording and independent interval boundaries remain unchanged. The source itself discusses treating derivative notation as fractions informally; no repaired proof added."
+  },
+  "boardCorrections": [
+    {
+      "second": 272,
+      "text": "The board writes the integral as \u222b (3x\u00b2 + 2x)e^(x\u00b3 + x\u00b2) dx. The substitution is u = x\u00b3 + x\u00b2, with du = (3x\u00b2 + 2x) dx. The displayed transformed integral is \u222b e^u du = e^u + C, and the boxed result is e^(x\u00b3 + x\u00b2) + C. Parentheses in this note preserve the full exponent and polynomial grouping visible on the source board. This is a separate notation check, not a replacement for the generated words."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "a3e70e57ba6039a07ee8518572ca6f32728ecdec247ba068d43ac9d51a26ada0"
+  }
+}

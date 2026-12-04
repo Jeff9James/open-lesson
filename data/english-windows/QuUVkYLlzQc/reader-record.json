@@ -1,0 +1,196 @@
+{
+  "id": "QuUVkYLlzQc",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/cambridge-o-level-physics-cie/x0e04e0cb682fb793:magnetism/x0e04e0cb682fb793:magnetic-fiels/v/magnetic-non-magnetic-substances",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/QuUVkYLlzQc.mp4/QuUVkYLlzQc.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T22:16:11.091057+00:00",
+  "audioDuration": 71.0530625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 71053,
+      "text": "I have a bar magnet with me and I have some other stuff, for example you can see in front of you there is a wooden fork, there is candle, pair of nails, steel wire, a pen, a bottle cap and a metal screw and I will check if these materials are attracted to the magnet. Well for starters the wooden fork is not getting attracted at all, even the candle is not getting attracted to the bar magnet, even the pen is not really getting attracted and the bottle cap as well and even the steel wire, all of these materials weren't attracted to the magnet. So these materials or substances which are not attracted to a bar magnet are called non-magnetic substances. Now let's check for the iron nails and for the metal screw. Well we do see some attraction, look at the nails hanging from one of the ends of the bar magnet and even the metal screw is attracted to the magnet and this screw is really made up of many metals together, it could be made up of some iron, some steel, some cobalt. So these substances which are attracted to a magnet are called magnetic substances."
+    }
+  ],
+  "manifestSha256": "32cd56172a041c7c6f07477da907f277b66b743008bcb80b4712893426727d55",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "3487567488cabce0a55fa82db973718d00da55b6c5e9b2d94578db4d513daf81",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "df63d2f272f1069844908ec3c6a84f0666bc6b56e0671e7858357f1668ec1d13",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "3487567488cabce0a55fa82db973718d00da55b6c5e9b2d94578db4d513daf81",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "QuUVkYLlzQc",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/QuUVkYLlzQc.mp4/QuUVkYLlzQc.mp4",
+    "sourceVideoSha256": "ced8de3b67d669f863ea67a9e87474cf5ef4099503e0bc0ccb818d1e767cc2cd",
+    "checkedAt": "2026-11-28T22:16:11.091057+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "df63d2f272f1069844908ec3c6a84f0666bc6b56e0671e7858357f1668ec1d13"
+    },
+    "retainedTextSha256": "467fd19814aa558b82a8b00fbb26845958677bc261dee49805e9a79c5ced0c35",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "609bf496b01943f4f11c7ecb1dfb25ac6ac63c56ae0c0329b9cdbdab8aca679a"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "a6963ac59f93e76ccd7c2d61b7b569dc9bf7a54df974746edb662b2400a238f8"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "d83a74197f9ce0820bda9257ff1168183351a1947702e97c1dcd0c96c3d59577"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "d8d2a506c71114fc86697d5192d13d0a9ae897b2f2a9b0b55dfc392da265f7e4"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "fd008e675e2c0536c5c04b9346848b9b6be750da8b4ff7fb6f436e4f3af41b70"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "3805e5be7cfc22de3658fac9cc6cfaa6909a174b78395028d10a3edf917a4e1a"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "6709c791688201dc77d66bd3e567b7d743b38d755ffa03d12cc9e1799f06779d"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "a96a3365ab20b12eeab75c0f7c3f1dbd35fad34d34b6bf7bd05930e20eefbde5"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "288fde7cd8bf0fff5984af7b4ab8582e986717ba90d6b491b81ebc623926b12f"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "b7e4c45efd6867e4640cc1c7670d3cbc38b99fd2ec7c07389ba082852b6a3095"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "38f328bb87e824fc35e447dab7f0129dd28cb8cf28c3c57b5c75c5e3cb349b41"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "7eb3f36208c18fce2eedd4b76ac2635f79faf4d931cfc7640435ec536f7f6bee"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "57bc82542d34331101b12648f3b60dec1d392d96f53c44dcdb2c36cfadd8ef5d"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "69dc71990ce9d5ffa3c9c62ddb478e60cfa1e307d27102c079a6fc50c695f1ec"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "35af233382c4612aa338546ce171041df2fea8c9b2709840d8f07c4c329a7892"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "4e20ac53a3f66d5635cb8229bede979cbf36e3b759622ec6a4cbe11762e52b26"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "15fdd5ee84012a01db5a1e9702f1520eeb5c795db4664358299ef91322b0332d"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "56c308d603eb21f789a8193aadaea12c35cdf1217b6c014c15a35a6d6feb4469"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "6105848022e518838a8766ac03fdbb28e21b71dec647a0b13deb5bc6516a7018"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "a7b94d6adb2420f1a0c177b86dd4706be4b3d497d89560ade571b30986383d25"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "17ce16aeefac0b9304a25a66bdbfd2929882b32cf3ab9369281e7e335efbae95"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "f0aeba6620991d6c5f831c8674fe23d7be3a537fb2c979e73580a4db7029c5c1"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "02b16feb2f3f92058da162e307b4fdc7608aaaf528d0b2efdd62447922f74dd1"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "bf44566e851fef372a36f6f685647eb4d7ba1a7b4cbaa6db13470be635a39c92"
+      }
+    ],
+    "reason": "Full 71.053-second source audio independently rendered and compared with the complete unchanged turbo window. All speech and terminology match, including the source steel-wire observation and speculative screw-composition claim. Twenty-four source frames inspected at three-second intervals, showing the magnet tests and material examples. No patches, repairs or omissions. Separate attribution-only note records the source observations without validating material composition."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "467fd19814aa558b82a8b00fbb26845958677bc261dee49805e9a79c5ced0c35"
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "summary": "The following statements describe this recording, not independently verified material composition. The lecturer reports that the wire shown was not attracted and speculates about the screw materials. These observations do not establish how every steel object behaves. The raw transcript is unchanged.",
+    "statements": [
+      {
+        "second": 33,
+        "text": "The lecturer calls this object steel wire and reports that it was not attracted to the magnet in this demonstration. Its composition has not been independently identified."
+      },
+      {
+        "second": 63,
+        "text": "The lecturer says the attracted screw could contain iron, steel or cobalt. This is speculation in the recording, not a measured composition."
+      }
+    ]
+  }
+}

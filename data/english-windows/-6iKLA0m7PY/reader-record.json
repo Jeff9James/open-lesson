@@ -1,0 +1,198 @@
+{
+  "id": "-6iKLA0m7PY",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/kn-math-class-9-bridge/x14595f36277e97c8:triangles/x14595f36277e97c8:triangles-part-2/v/finding-angles-in-isosceles-triangles-example-2-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-6iKLA0m7PY.mp4/-6iKLA0m7PY.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T01:37:14.104076+00:00",
+  "audioDuration": 196.208625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 32989,
+      "text": "So what do we have here? We have a triangle and we know that the length of AC is equal to the length of CB. So this is an isosceles triangle. We have two of its legs are equal to each other. And then they also tell us that this line up here, they didn't put another label there. Let me put another label there just for fun. Let's call this, you could even call this a ray because it's starting at C. That line or ACD is parallel to the segment AB over here. And that's interesting. Then they give us these two angles right over here. These adjacent angles. They give it to us in terms of X."
+    },
+    {
+      "startTime": 32989,
+      "endTime": 59946,
+      "text": "And what I want to do in this video is try to figure out what x is and so given that they told us that this line and this line are parallel and we can turn this into line cd so it's not just a ray anymore so it just keeps going on and on in both directions. The fact that they've given us a parallel line tells us that maybe we can use some of what we know about transversals and parallel lines to figure out some of the angles here and you might recognize that this right over here this line"
+    },
+    {
+      "startTime": 59946,
+      "endTime": 89569,
+      "text": "let me do that in a better color. You might recognize that line CB is a transversal for those two parallel lines. Let's let me draw both of the parallel lines a little bit more so that you can recognize that as a transversal and then a few things might jump out. You have this x plus 10 right over here and its corresponding angle is right down here. This would also be x plus 10 and if this is x plus 10 then you have a vertical angle right over here that would also be x plus 10."
+    },
+    {
+      "startTime": 89569,
+      "endTime": 120357,
+      "text": "or you could say that you have alternate interior angles that would also be congruent. Either way, this base angle is going to be x plus 10. Well, it's an isosceles triangle. So your two base angles are going to be congruent. So if this is x plus 10, then this is going to be x plus 10 as well. And now we have the three angles of a triangle expressed as functions of expressed in terms of x. So when we take their sum, they need to be equal to 180. And then we can actually solve for x. We get 2 x plus"
+    },
+    {
+      "startTime": 120357,
+      "endTime": 148868,
+      "text": "plus x plus 10 plus x plus 10 is going to be equal to 180 degrees. And then we can add up the x's. So we have a 2x there, plus an x plus another x, that gives us 4x. 4x's. And then we have a plus 10 and another plus 10, so that gives us a plus 20 is equal to 180."
+    },
+    {
+      "startTime": 148868,
+      "endTime": 180000,
+      "text": "and we can subtract 20 from both sides of that. And we get 4x is equal to 160. Divide both sides by 4, and we get x is equal to 40. And we're done. We figured out what x is, and then we could actually figure out what these angles are. If this is x plus 10, then you have 40 plus 10. This right over here is going to be a 50 degree angle. This is 2x. So 2 times 40. This is an 80 degree angle. It doesn't look at it the way I've drawn it and that's why you should never assume anything"
+    },
+    {
+      "startTime": 180000,
+      "endTime": 196209,
+      "text": "based on how a diagram is drawn. So this right over here is going to be an 80 degree angle. And then these two base angles right over here are also going to be 50 degrees. So you have 50 degrees, 50 degrees and 80, they add up to 180 degrees."
+    }
+  ],
+  "manifestSha256": "f94414f2bf9e5019b22beacae2c82dd0611cbcb26c2fb083f3eecb50e01071f3",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "966db6377e9fbc1e9256e6ef06aa20a66f2f0a977c19a2d6c9b10e39a8bc043e",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "c0b004aa9fa23677393002ec4095fe1cf5c89440ff01d11928f71ae1f37d5cc0",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "842fc3eef9089cf0b122efd6b00b84c0a5a36145b4e7e723a65fc288df9db542"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "98219a289598c55be79e7ffab853d954c3206778f1bf6275cf4c0906ceafb633",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "ac129874dea6e37e7282058fd00598349a0f92c462d9a17a6869f55505ef5ab3"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "092e53924424599e9c978d8a5e05c8f3dd0a646d33871c58375c1faf8eb26949",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "4c6617c3a5c17ff0da8b951f1823a64c9b4a7442677961e4bdfb0fa87bccd3cc"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "bfb932ea0aa68c3a4813d269e8bcc1ef6f915a79e7a6217a5308cd80f96f9a7d",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "82cf07d4f0c58eb8db5cae2ba6bcd8493592ffa72624f769e54da05ad8b8834f"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "7ef5d5f5fdf186e69c9559aa62e28faa10de3c923fce9db330344ce8d9c51b1a",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "0729d42d384859356bbe0e87a61a2594e3196c5af7fe9885fc5d089a34abc785"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "2286a425b63f223c2a2d2419f2ca7ea133596cf20a7dfcd3f2f0024406099842",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "ce7af22f2a66934e5cb7e92e65d17895c1f7ad5d6cda9db16b0bd97a35d26eec"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "41162a1567462653a24138a20abd55daab1c8470fde277b1d9f63330af371fc7",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "9570bcc62be4e4bf6f3e8b7c9a94cf66e23022a024bbd886acb14ea225f7b1b3"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-6iKLA0m7PY",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-6iKLA0m7PY.mp4/-6iKLA0m7PY.mp4",
+    "sourceVideoSha256": "389765256cee2a3babdb349985b7a9f9babb70e40776f8fa3da416e3a6091ec3",
+    "checkedAt": "2026-11-25T01:37:14.102740+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "c0b004aa9fa23677393002ec4095fe1cf5c89440ff01d11928f71ae1f37d5cc0",
+      "local-chunk-001.json": "98219a289598c55be79e7ffab853d954c3206778f1bf6275cf4c0906ceafb633",
+      "local-chunk-002.json": "092e53924424599e9c978d8a5e05c8f3dd0a646d33871c58375c1faf8eb26949",
+      "local-chunk-003.json": "bfb932ea0aa68c3a4813d269e8bcc1ef6f915a79e7a6217a5308cd80f96f9a7d",
+      "local-chunk-004.json": "7ef5d5f5fdf186e69c9559aa62e28faa10de3c923fce9db330344ce8d9c51b1a",
+      "local-chunk-005.json": "2286a425b63f223c2a2d2419f2ca7ea133596cf20a7dfcd3f2f0024406099842",
+      "local-chunk-006.json": "41162a1567462653a24138a20abd55daab1c8470fde277b1d9f63330af371fc7"
+    },
+    "retainedTextSha256": "505f419e05b44eb26201284f5cafebd4b51b2141914c3f5143b21087f25eb4b6",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "84328d418b6f6700598aab2d6663489c41349abd1560fd5b4c3c03dfcc4bbfb3"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "8e6432ee5ba7ee725e088c8169bcbdea38b48c6c1c23d6e8de6cbf7d383ffdac"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "d20d19714a39d30073ac2ac2c9fed5c60d5079b2a8f0799706a89cbcad288ce6"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "f63a668360d9e1e9e171c6835fde001c37d17f7d86c839dc75d97eea9865fdba"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "911cb3cd29eeac155a4ff89ef957d94d7dc5e6b71761ef60e63b3da86b2cb597"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "33a0e42134bc9822d9763185062bb8ab8f3aaef77ef03329c91b0feb1719198b"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "a8ef4926b7dff34bf9be75e76a12d0f3a907fc56c891e893c7e6721749d354b2"
+      },
+      {
+        "second": 196,
+        "file": "review-196.png",
+        "sha256": "90b4f4beceb4ddfe7952ca440192805a24c73261a0efeb48503ab01fd4350df9"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 120,
+        "text": "The given equal sides are AC=CB, and the line through C and D is parallel to AB. The triangle has vertex angle 2x at C. The angle between CD and CB is x+10 degrees. With CB as a transversal, corresponding and vertically opposite angles, or alternate interior angles, make the interior angle at B equal to x+10 degrees. Since AC=CB, the base angle at A is also x+10 degrees. The initial raw transcript misrecognizes the line or ray CD as ACD; the source board labels the points C and D."
+      },
+      {
+        "second": 150,
+        "text": "The source adds the three interior angles: 2x+(x+10)+(x+10)=180. Combining the x terms and constants gives 4x+20=180. The two +10 terms belong to the two equal base angles; the vertex angle is 2x."
+      },
+      {
+        "second": 196,
+        "text": "Subtracting 20 gives 4x=160, so x=40. The vertex angle is 2x=80 degrees and each base angle is x+10=50 degrees. The source warns that the sketch is not to scale; use the given relationships rather than how large the angles look. The three interior angles 50, 50 and 80 sum to 180 degrees."
+      }
+    ],
+    "reason": "All seven unchanged decoder windows read. Independent opening transcription verified English. Inspected spread and full 120,150,196 boards. Separate notes preserve line CD, equal sides, parallel-line angles, angle sum and solved values. Last boundary at 180 seconds lacks detected silence and remains explicitly approximate. No proof repair or source conflict."
+  },
+  "boardCorrections": [
+    {
+      "second": 120,
+      "text": "The given equal sides are AC=CB, and the line through C and D is parallel to AB. The triangle has vertex angle 2x at C. The angle between CD and CB is x+10 degrees. With CB as a transversal, corresponding and vertically opposite angles, or alternate interior angles, make the interior angle at B equal to x+10 degrees. Since AC=CB, the base angle at A is also x+10 degrees. The initial raw transcript misrecognizes the line or ray CD as ACD; the source board labels the points C and D."
+    },
+    {
+      "second": 150,
+      "text": "The source adds the three interior angles: 2x+(x+10)+(x+10)=180. Combining the x terms and constants gives 4x+20=180. The two +10 terms belong to the two equal base angles; the vertex angle is 2x."
+    },
+    {
+      "second": 196,
+      "text": "Subtracting 20 gives 4x=160, so x=40. The vertex angle is 2x=80 degrees and each base angle is x+10=50 degrees. The source warns that the sketch is not to scale; use the given relationships rather than how large the angles look. The three interior angles 50, 50 and 80 sum to 180 degrees."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "505f419e05b44eb26201284f5cafebd4b51b2141914c3f5143b21087f25eb4b6"
+  }
+}

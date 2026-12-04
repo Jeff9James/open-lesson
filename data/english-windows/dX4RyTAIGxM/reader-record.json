@@ -1,0 +1,250 @@
+{
+  "id": "dX4RyTAIGxM",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/tg-math-class-12-board-exam-revision-with-pyqs/xc31c139d76ecd0b3:statistics-and-probability/xc31c139d76ecd0b3:probability/v/finding-probability-using-binomial-theorem",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/dX4RyTAIGxM.mp4/dX4RyTAIGxM.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T12:33:26.737128+00:00",
+  "audioDuration": 353.0594375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 28556,
+      "text": "Suppose that 90% of people are right-handed. What is the probability that at most 6 of a random sample of 10 people are right-handed? Pause the video. Try this out. Okay, let's do this together. We're given that 90% of the people are right-handed. So let P be the probability that a randomly selected person is right-handed. That's 90% or 9/10. Let's also let Q be the probability that that person is left-handed."
+    },
+    {
+      "startTime": 28556,
+      "endTime": 59684,
+      "text": "So that's 1 minus 9 by 10 or 1 by 10. So the probability that you're left-handed is 0.1. The probability that you're right-handed is 0.9. Now we'll apply binomial theorem here. Here's the formula. The probability that exactly R people out of a given set of N people are right-handed, that's going to be equal to probability X equals to R. That's NCR, P to the power R, Q to the power N minus R. Now here n is equal to 10 because we're talking about the set of 10 people."
+    },
+    {
+      "startTime": 59684,
+      "endTime": 90827,
+      "text": "So that's 10CR, P to the power R, Q to the power 10 minus R. Now a quick refresher of where this formula comes from. So a quick intuition of where this formula comes from. If you have to select R people out of 10 to make them right-handed, we can do that in 10CR ways. So that's 10CR. Then the probability that all of these R people are right-handed, that's going to be P times P times P times P times P R times. So that's P to the power R. and the probability that the rest of them"
+    },
+    {
+      "startTime": 90827,
+      "endTime": 119921,
+      "text": "That's n minus r or in this case 10 minus r are left-handed. That's q to the power n minus r or 10 minus r. So this is where this formula comes from. So let's apply this in this scenario. We want to find the probability that at most 6 are right-handed, which means the maximum number of people that are right-handed is 6. So the probability that more than 6 people are right-handed, the other probability that's going to be summation r equals to 7 to 10."
+    },
+    {
+      "startTime": 119921,
+      "endTime": 149702,
+      "text": "Because more than 6 means 7, 8, 9 or 10. So, summation r = 7 to 10, 10 CR, P to the power r, Q to the power 10 minus r. So, that's equal to summation r = 7 to 10, 10 CR, 9/10 to the power r, and 1/10 to the power 10 minus r. So, we have 4 of these, 7, 8, 9, and 10. So, 4 of these to add. Once we add that, we can subtract it from 1 to get the probability that at most 6 people are right-handed. So, either."
+    },
+    {
+      "startTime": 149702,
+      "endTime": 180601,
+      "text": "More than 6 are right-handed or at most. So the probability of this happening is 1 minus the probability that more than 6 people are right-handed. So that's 1 minus this thing. So if we can figure this out and subtract it from 1, we'll get the answer. So let's do that. Summation R equals to 7 to 10, 10CR, P to the power R, Q to the power 10 minus R. So that's four terms. The first term is 10C7, P to the power 7, Q, Q. Then 10 C 8 P to the power 8 Q square."
+    },
+    {
+      "startTime": 180601,
+      "endTime": 210001,
+      "text": "Then 10C9, P to the power 9, Q to the power 1. Then 10C10, P to the power 10, Q to the power 0. Now let's simplify this. Let's first take whatever we can take common. The lowest power of P is 7. So let's take P to the power 7 common. 10C7, that's 10C3, Q cube plus 10C8 is 10C2, P, Q square plus 10C9 is 10C1, P square Q plus 10C10 is 10C0."
+    },
+    {
+      "startTime": 210001,
+      "endTime": 240403,
+      "text": "times p cube. Let's first take care of the coefficients. P to the power 7 times 10c3, that's 10 times 9 times 8 divided by 3 times 2 times 1 or 3 factorial times q cube plus 10c2, that's 10 times 9 by 2 times 1 p cube square plus 10c1 is 10 p square cube plus 10c0 is 1 times p cube. So let's simplify these. This is P to the power 7 times we can cancel 3. So that's 3 divided by 2."
+    },
+    {
+      "startTime": 240403,
+      "endTime": 268257,
+      "text": "2 cancels out with 8. So we have 4. 3 times 4 is 12. So this is 120 Q cube plus this is 45 PQ square plus 10 P square Q plus P cube. All of this multiplied by P to the power 7. Now it's time to plug in the values of P and Q. P is 0.9 and Q is 0.1. So this is what we have. Let's simplify these four terms. The first one is 120 times 0.1 cube. So that's 120 by 1000."
+    },
+    {
+      "startTime": 268257,
+      "endTime": 300947,
+      "text": "That's going to be 0.120 or just 0.12. Then we have 45 times 9 divided by 1000. So that's 405 by 1000 or 0.405. 0.9 square is 0.81 and 10 times 0.1. That's just 1. So this is 0.81. Then we have 0.9 cube. That's going to be 729 by 1000. So that's 0.729. If we add all four of them within the brackets, we'll get 2.064 times 0.9 to the power 7. Now till this step, we didn't need a calculator, but here I would recommend"
+    },
+    {
+      "startTime": 300947,
+      "endTime": 329542,
+      "text": "multiply 0.97 times or just raise 0.9 to the power 7. This is what you'll get. 0.4782969 times 2.064. If you multiply these two, you'll get 0.987 something, which means the probability is approximately 98.7%. So this is the probability that more than six people are right-handed, which makes sense because probability that a randomly selected person is right-handed is 90%. There's a high chance that"
+    },
+    {
+      "startTime": 329542,
+      "endTime": 353059,
+      "text": "more than six people will turn out to be right-handed. That probability is 98.7%, but we want the probability that at most six are right-handed. So that's 100% minus 98.7%. That's going to be approximately 1.3%. So the probability that a randomly selected group of 10 people will have at most six people who are right-handed is just 1.3%."
+    }
+  ],
+  "manifestSha256": "5086a6784504e5c5997caffde2f33ff927b3280467f0f0e529d2364f91065898",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "d5b00a0d1e5b496ab510434c2ac9bc4a58666b2badb6f60f0a1c34b152d44df6",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "05afa00c2b2d3723edbf5e9e5f94f81ca29039d69c1775f64f6d8c0f4889208b",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "66ea1304efeab06026dc92284480aa2448f535e7aea1f685eebf9d6ec44d2de8"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "9a87a5077531647be039253a352647c3c43453956f719fd1869317d0b8494f41",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "8a4489b658548c6ea0b2e21b234edf890d6928511a6524338f8128461a1dc00e"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "64f55d09bc11462b0a3d5eb2e1f1a542d73030fd8c653331b5aeadc68e88eb60",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "e82c14f98ccbf3a945b5a8824c200ebf8f86eb2aa6e588f93f79868d9ef5a689"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "f0cb01de6f48aa762a56e76bb3fd3364df79d29b50bdf07bd4495665226b8254",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "0099c8a811dfdee287c92a5d3740607d82fb566dd00615aeb7216ef96e1d0f58"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "e3ac53d29e2d3d4ea89be36f6ee1186c80ff73d871271718f67aa5eed7d67e0c",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "061ed87c5fb1491f1a03ac2e675e32fcc8fbb1904558ea50212276eb97a21554"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "8e351fc28ee6ab1404ba8f45105a0592174883bc1acd52d768944c974d729a45",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "235f659fdb930a814f22f46d33d2f4cb29a519eb11d351a6da48d7cb24cdc055"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "8e5f7ff20856f503cd57e67b3320dc26340a6f7d7cc47c018686ba70de74e69e",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "f922a419706fb25bdf4303204cb7f1382c23acd9642e2b0ffdc18f7ebe1a80c4"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "2c3236512305872a3459309ba7df966670680e741384b61555e0410921160b42",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "04cb66adfec9354a752bebcca551b0aa850ccb59c71160ab0928d23c6707d875"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "689a84bf91db6f3d21e3cf1fbb5f8483d03e5d74e4f4cc292171db37b44d545b",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "95ea6d478b40016c39efc6380310bd5141eabdd7f8c3b68377625d4f3a4bc844"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "1cfec9ec35e23ceebf5c64f0629b6e88b4c5c75dd57959e0c87085140d3ee322",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "aaa35abf3d7691f73abbaf4ff6f486265a7c6150d6e490d5c2c5d31aa0a32cbe"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "6550d547751eef2a376664cd906091d8373b286743373e3fa05fd86f6003903c",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "46b7954b82e795653e6bc4c6dbf0b1a26ade9ca410ff096bc14cc34308f0bf32"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "35255bf5c70c7ca6ef2aeb9d2237325a08c0de3a1988f6ee463cf282396f8223",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "5a78728f4699eaac5675178525e5fff7f8ec0c1aff9cfca1b2d166b283a715e8"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "dX4RyTAIGxM",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/dX4RyTAIGxM.mp4/dX4RyTAIGxM.mp4",
+    "sourceVideoSha256": "41e022e43cbb1605318d79f1104ababc7fc6a4d7cd5f50381a8499205bca007f",
+    "checkedAt": "2026-11-24T12:33:26.724072+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "05afa00c2b2d3723edbf5e9e5f94f81ca29039d69c1775f64f6d8c0f4889208b",
+      "local-chunk-001.json": "9a87a5077531647be039253a352647c3c43453956f719fd1869317d0b8494f41",
+      "local-chunk-002.json": "64f55d09bc11462b0a3d5eb2e1f1a542d73030fd8c653331b5aeadc68e88eb60",
+      "local-chunk-003.json": "f0cb01de6f48aa762a56e76bb3fd3364df79d29b50bdf07bd4495665226b8254",
+      "local-chunk-004.json": "e3ac53d29e2d3d4ea89be36f6ee1186c80ff73d871271718f67aa5eed7d67e0c",
+      "local-chunk-005.json": "8e351fc28ee6ab1404ba8f45105a0592174883bc1acd52d768944c974d729a45",
+      "local-chunk-006.json": "8e5f7ff20856f503cd57e67b3320dc26340a6f7d7cc47c018686ba70de74e69e",
+      "local-chunk-007.json": "2c3236512305872a3459309ba7df966670680e741384b61555e0410921160b42",
+      "local-chunk-008.json": "689a84bf91db6f3d21e3cf1fbb5f8483d03e5d74e4f4cc292171db37b44d545b",
+      "local-chunk-009.json": "1cfec9ec35e23ceebf5c64f0629b6e88b4c5c75dd57959e0c87085140d3ee322",
+      "local-chunk-010.json": "6550d547751eef2a376664cd906091d8373b286743373e3fa05fd86f6003903c",
+      "local-chunk-011.json": "35255bf5c70c7ca6ef2aeb9d2237325a08c0de3a1988f6ee463cf282396f8223"
+    },
+    "retainedTextSha256": "04036f9a6549fc12d000e686e6d9f60cabce9f1e5383377aaf3d3738ac0ab27e",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "708024080d8a1afe7dfa48613a6538ebff7d2ae1d28880090e469d6b5962b245"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "7d1ec4f1370d71abc3d5d287800f2500ed71c1df8a52090ce521a45be1a28b9a"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "61ddd71ef2d2bbcd7b16164be788d75439e07102daf7fc31e4bf2d6491267727"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "98f4a4b9ebf3e39db430b47b40b0fc06159ec6fc65bd4cf9f4fd97b7f4e95758"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "65684a651cb6bc4e81a07ec21ecbb0ea2f1ca84f694ed23f21054818a837b111"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "7d0f9051b978d2ea8c64d0ae30ed0c92da4d2ed5636f697fe496d8afe7d90454"
+      },
+      {
+        "second": 352,
+        "file": "review-352.png",
+        "sha256": "bb61837295fe70e2decd24844a5678d2c0d440debeb697d3548a7ffe901926e2"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 180,
+        "text": "The board gives p = 9/10 and q = 1/10 for the stated sample of 10 people. It uses the binomial term C(10,r)p\u02b3q\u207d\u207f\u207b\u02b3\u207e, with n = 10 in this example. The pink sum for more than six runs from r = 7 through 10; the blue line for at most six is 1 minus that sum. The expanded four terms are C(10,7)p\u2077q\u00b3 + C(10,8)p\u2078q\u00b2 + C(10,9)p\u2079q + C(10,10)p\u00b9\u2070. This separate board note preserves the summation bounds, binomial coefficients and q powers that raw recognition sometimes renders ambiguously."
+      },
+      {
+        "second": 352,
+        "text": "The final board factors the more-than-six sum as p\u2077[C(10,3)q\u00b3 + C(10,2)pq\u00b2 + C(10,1)p\u00b2q + C(10,0)p\u00b3] = p\u2077(120q\u00b3 + 45pq\u00b2 + 10p\u00b2q + p\u00b3). After substitution it displays 0.9\u2077(0.12 + 0.405 + 0.81 + 0.729) = 0.9\u2077(2.064) = 0.4782969(2.064) = 0.9872048016, approximately 98.7%. The separate blue conclusion for at most six is approximately 1.3%, not 98.7%. This note preserves the event distinction and the displayed powers, coefficients and decimals. The raw text remains unchanged."
+      }
+    ],
+    "reason": "Read all twelve complete English outputs covering 353.0594375 seconds. Full opening independently checked as English. Inspected seven spread source frames and full 180/352 second boards. Separate board notes preserve the binomial sum, exponents, coefficients and distinction between the complementary events. Raw recognition unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 180,
+      "text": "The board gives p = 9/10 and q = 1/10 for the stated sample of 10 people. It uses the binomial term C(10,r)p\u02b3q\u207d\u207f\u207b\u02b3\u207e, with n = 10 in this example. The pink sum for more than six runs from r = 7 through 10; the blue line for at most six is 1 minus that sum. The expanded four terms are C(10,7)p\u2077q\u00b3 + C(10,8)p\u2078q\u00b2 + C(10,9)p\u2079q + C(10,10)p\u00b9\u2070. This separate board note preserves the summation bounds, binomial coefficients and q powers that raw recognition sometimes renders ambiguously."
+    },
+    {
+      "second": 352,
+      "text": "The final board factors the more-than-six sum as p\u2077[C(10,3)q\u00b3 + C(10,2)pq\u00b2 + C(10,1)p\u00b2q + C(10,0)p\u00b3] = p\u2077(120q\u00b3 + 45pq\u00b2 + 10p\u00b2q + p\u00b3). After substitution it displays 0.9\u2077(0.12 + 0.405 + 0.81 + 0.729) = 0.9\u2077(2.064) = 0.4782969(2.064) = 0.9872048016, approximately 98.7%. The separate blue conclusion for at most six is approximately 1.3%, not 98.7%. This note preserves the event distinction and the displayed powers, coefficients and decimals. The raw text remains unchanged."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "04036f9a6549fc12d000e686e6d9f60cabce9f1e5383377aaf3d3738ac0ab27e"
+  }
+}

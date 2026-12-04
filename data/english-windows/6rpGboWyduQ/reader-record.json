@@ -1,0 +1,127 @@
+{
+  "id": "6rpGboWyduQ",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/humanities/constitution-101/x7a03a96a83aa80ff:separation-of-powers-and-federalism/x7a03a96a83aa80ff:federalism/v/how-does-federalism-check-those-in-power",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/6rpGboWyduQ.mp4/6rpGboWyduQ.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T04:27:14.430202+00:00",
+  "audioDuration": 99.404625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60504,
+      "text": "it's important to remember that federalism even though it's one of those words that end up getting discussed and debated a lot in u.s politics actually is not a word that appears itself in the constitution the constitution has various provisions having to do with the powers of the central government and the powers of the states and how they affect one another and it's really kind of hard to summarize them in a simple word or phrase but to take a make an effort at this i would say the federalist system that we have is one that tries to ensure accountability for the different levels and layers of government by among other things putting the state governments in competition with one another so if you find the state laws that you're under too burdensome you can go somewhere else"
+    },
+    {
+      "startTime": 60504,
+      "endTime": 99405,
+      "text": "where the laws are looser and freer, and everybody knows that, and so the states have an incentive not to go overboard. It's a system in which the federal government has some defined responsibilities, and if those aren't being taken care of, you're supposed to know, \"Well, your problem's not with Harrisburg. Your problem's not with Trenton. Your problem's with the central government,\" which eventually, of course, ends up being in Washington, D.C."
+    }
+  ],
+  "manifestSha256": "dcddaa6134c194a89f9ef88f6ee14e40d569dfaf8f11a5a667cf683fe5872fe9",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "6ee62808b1dca4ff87518fc8b7146863ba48771a73c20998c94723ee627c0c22",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "c47892322fb0529718c6976c53f264ddcfb6f340ff785a52dd67f0c344afc77d",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "a932670653b38b9b44d05ff08b31d84b27f6e13a780aea36b85592a0b04154ea",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "1479daaed9ca73f590174e7138c38bdae1c611ca2d6a9d4bb5f77edefc87250c",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "41e38b53f510506f4b8df988c7da609b9d49318692eb13c41ccd34d9fe830166",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "6e247cf3ffee1202b7c0503afb89301284a639dcc4c033f3e3142f33db29f120",
+        "reason": "Medium omits take a false start and changes federalist system to federal system; selected turbo preserves both."
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "6rpGboWyduQ",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/6rpGboWyduQ.mp4/6rpGboWyduQ.mp4",
+    "sourceVideoSha256": "fbeed33077d007efab2c105ebbdfb4d5098aecc855dcc9a7e4cdc9a54e344dde",
+    "checkedAt": "2026-11-28T04:27:14.430202+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "c47892322fb0529718c6976c53f264ddcfb6f340ff785a52dd67f0c344afc77d",
+      "medium-chunk-001.json": "1479daaed9ca73f590174e7138c38bdae1c611ca2d6a9d4bb5f77edefc87250c"
+    },
+    "retainedTextSha256": "e3cd70e1f4d961a4e660c68d082db1f7913860b890dbce8cd741ab18d2faee2f",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "da918c73140e8197cb354f5be974560c4011b61a0e9dd1b618ea84608e25c0b2"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "f03f2a446346d282737ac06f9a91cea076fe3799e079395bc519e4d3b81a6eeb"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "caf6158d9bf098a9522587133d33cd87d4471449e3b0f3c04145100d674f2fda"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "de83ddf2d77f2a12541d9b14b053eaa5a59c20e3aa38843a0c2080c1f3ef935c"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "48d56031180ad3487d549b39f3293457f473657002a42b95c94a6af8076f149f"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "816938af8d715ce41c66d4dae4e900e05d8cadb45612ce5c16dfd9b4c78e7ba4"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "47d9d275b5cca53f28a1cb418a71d8c0f8f60ff418bcb91b36eb5560adbe57f8"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "f815e4eb0971072f71c9211ea9a7bd2483ca177f79a92ff599ee3b0c9ffa6bd9"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "fa03203ec4fc46b36878af23a521e246d8d729a55373beb0871104bbf020e59b"
+      }
+    ],
+    "reason": "Both full source-audio windows and nine frames reviewed. Turbo000 preserves the audible take a make false start and federalist system term that medium000 changes. Medium001 retains state competition, federal responsibility, Harrisburg, Trenton and Washington DC, but omits a non-instructional uh before second problem clause. This filled-pause omission is within the Nov27 parent gate; no words patched. Full instruction and terms match; all raw windows and alternative medium000 retained unchanged."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "e3cd70e1f4d961a4e660c68d082db1f7913860b890dbce8cd741ab18d2faee2f"
+  }
+}

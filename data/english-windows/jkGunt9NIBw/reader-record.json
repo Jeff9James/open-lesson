@@ -1,0 +1,142 @@
+{
+  "id": "jkGunt9NIBw",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-1-ncf/x2d5c3431f095f37d:lina-s-family/x2d5c3431f095f37d:measuring-by-span-or-blocks/v/what-is-a-footspan",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/jkGunt9NIBw.mp4/jkGunt9NIBw.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T22:34:24.024397+00:00",
+  "audioDuration": 127.825875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60545,
+      "text": "Hello, meet Meera and her puppy, Timmy. Meera has learnt about foot spans at school. Foot span is nothing but the length of your foot from heel to toe. Foot spans can be used to measure things when there is no ruler or scale around. Meera wanted to measure the length of her bed. She started by placing her one foot right at the edge of the bed. That's very important. Always start at the very beginning. She carefully placed the other foot right in front of the previous one. She made sure that there are no gaps in between. She counted each step slowly. One, two, three, four, five, six, seven, eight, nine."
+    },
+    {
+      "startTime": 60545,
+      "endTime": 119555,
+      "text": "Meera's bed is 9 foot spans long now Timmy also wanted to try but Timmy's paws were much smaller than Meera's feet when Timmy counted the bed's length was 18 foot spans or we can say 18 paw steps long then Meera remembered another important thing that her teacher told her that different people get different numbers because their feet are of different sizes so remember while measuring using foot span always start right at the edge there shouldn't be any space between the feet while measuring and different people can get different numbers because their feet are of different sizes now it's your turn you can measure the length of your bed"
+    },
+    {
+      "startTime": 119555,
+      "endTime": 127826,
+      "text": "your wall or even your whole room, just like Meera and Timmy did. Bye-bye."
+    }
+  ],
+  "manifestSha256": "c3771fbf8159c570e7ef50e6eecd4e1726a939d60ce26b3ec29195306b119456",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "bd62ddd57d484c6cdd2b57732e56c21c49d418f0040d5cdedcc1cac4e377de1d",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "37d7b69c7567def3eb7b625a719d252bf77fc5b49c403ec35fd6afd6e4aa11ba",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "a1a9a3f275809ce87fc11a9074850246267a82d0282483690702294972b18561"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "e64b3a2f0db07603ca7a8a87614048b12d650cd8b6bffd0e7c65275f44e21c54",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "82266428248ac600dccb5f1bb0c43db3763ca1e3b92aed4c5d4bcbd89e887497"
+      },
+      {
+        "rawFile": "turbo-chunk-002.json",
+        "rawSha256": "747308fc0bf5ad1c1d8687d0c2f2af0213814653bbf3349631f323717e9e8361",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "8c880be92f16d1d4d9f487e829781b3fa4d7ca3f64d3d70a47b411eeb6b22ba0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "320a08eb468ecf18692b12933ae171ff063af65748681e04701e2b560049bfc0"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "6a9febc6a577a492ee1bc76556d8f28ced5797873c901f8e087213fd9891106c"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "d2003b708a1cc97e193145b70a2f308590a5f55899535c9322287b04c6d8e8d5"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "jkGunt9NIBw",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/jkGunt9NIBw.mp4/jkGunt9NIBw.mp4",
+    "sourceVideoSha256": "377b0f79e053989b01f90e8cd5e5c5e34c7e694e4c2745d3a355128f17060390",
+    "checkedAt": "2026-11-26T22:34:24.021134+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "37d7b69c7567def3eb7b625a719d252bf77fc5b49c403ec35fd6afd6e4aa11ba",
+      "turbo-chunk-001.json": "e64b3a2f0db07603ca7a8a87614048b12d650cd8b6bffd0e7c65275f44e21c54",
+      "turbo-chunk-002.json": "747308fc0bf5ad1c1d8687d0c2f2af0213814653bbf3349631f323717e9e8361"
+    },
+    "retainedTextSha256": "88a3404c11290fbc47276582ad93296e0a5070295d09ea0007b93061e1d286a0",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "0561481e6f9e3b333a66f5b97898cb30555bf61d95b619c739285bae1bfbf39e"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "8b56bfa72ad091dcd978b6c008a487bc31c3a20dfbcaf7f1878451119a8e9466"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "721bfcc6c2dde4a75842f2b0e0ebf2fa8fc258f9b212d412f4e3fff13b2445ec"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "aa0c302883a71ec74b92f41533db1bd7d8e5c939046a449f5bb8d96d120565e4"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "5b5332320f0b65c81007cbbaf10f4355b44805488ff9cf83716b13f800b58e18"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "b6ebf4a9757919ca8101d6d985d121d46eec051c37f694b598ddbfcadaf4b45d"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "c7c68d7fbd3d2f6c22a7669ab7fbff89e7520b8cf1a593a3204c41e5c8efe973"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "5d4190a08626e1f03ecb10133bc25e2191bc2f4f113553a251ecb3d5c7af2fb0"
+      },
+      {
+        "second": 126,
+        "file": "review-126.png",
+        "sha256": "9f6bf408d2ae7a9cb1504a411e7d23762986be6eb194df34fae3b76c9d7ffef1"
+      }
+    ],
+    "reason": "All three complete turbo windows match full independent overlapping0to63 and58to127.826 audio and nine sourceframes plus finalfull126. Footspan heel to toe,start at edge,no gaps,nine humanfootspans,eighteen pawsteps and different size feet yield different counts all retained. Meera spelling matches sourceboard. Medium spells Mira and drops one final farewell repetition,retained unused. No patches or missing explanation."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "88a3404c11290fbc47276582ad93296e0a5070295d09ea0007b93061e1d286a0"
+  }
+}

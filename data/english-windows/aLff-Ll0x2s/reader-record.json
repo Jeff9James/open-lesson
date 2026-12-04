@@ -1,0 +1,251 @@
+{
+  "id": "aLff-Ll0x2s",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/partner-content/yuva-ai-for-all/x11a06d2ab0cc5322:yuva-ai/x11a06d2ab0cc5322:module-6/v/course-recap",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/aLff-Ll0x2s.mp4/aLff-Ll0x2s.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T13:31:04.179138+00:00",
+  "audioDuration": 102.2606875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59965,
+      "text": "let's quickly recap the journey we have taken together through this course in the first module remember we discovered that AI is already everywhere around us from Arun the auto driver using Google Maps to farmers in Gujarat checking crop diseases with their smartphones in module 2 we learned how AI actually works that it learns by studying millions of examples just like a child learns to recognize animals by looking at pictures in module 3 we mastered the craft method for talking to AI effectively turning vague requests into clear specific prompts that get us exactly what we need in module 4 we saw how AI can become our thinking partner"
+    },
+    {
+      "startTime": 59965,
+      "endTime": 102261,
+      "text": "helping us brainstorm ideas, create plans, and solve problems while always keeping human judgment at the center. In Module 5, we explored the responsible use of AI, understanding both its incredible potential and the ethical challenges we need to address. And now, finally, in Module 6, we are ready to look ahead and understand where this technology is taking us. As we end, I want to congratulate you on completing this journey. Now go out there and build the future for India and the world."
+    }
+  ],
+  "manifestSha256": "9f12afa17b332aafbc46951fd9f26d6c8cac49468a9be584d60a3fd15cd1a652",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "443ba75fb3eac9e5a2791edb04fbc17a3842c7612c5e33cfc1a13b45945b810b",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "fcdcfdaaee2c3ab1b2eb3f383e0c59c25dafd706e675c8eaa2232ce023e4c9cc",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "a92dab27a2526c37766a09aec0587aa72b5cf51ae0dbb6b619108b767b9d8fc6",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "dbe51d8ae795694f19b058b4cf5bc75f913a6d3abb9a1af5431760f1aa8c1a91",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "ff6148ea028fbab0a796350714d063afdd0bbc9ae6ef812592d75bbf51918848",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "aLff-Ll0x2s",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/aLff-Ll0x2s.mp4/aLff-Ll0x2s.mp4",
+    "sourceVideoSha256": "94869d13293ff9d6b25cc1edefe60efebfcb206316b8a74531ba3a5a02e38c4e",
+    "checkedAt": "2026-11-28T13:31:04.179138+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "fcdcfdaaee2c3ab1b2eb3f383e0c59c25dafd706e675c8eaa2232ce023e4c9cc",
+      "turbo-chunk-001.json": "dbe51d8ae795694f19b058b4cf5bc75f913a6d3abb9a1af5431760f1aa8c1a91"
+    },
+    "retainedTextSha256": "f22743499bcecb6dec876880c89b39ed2799ba433774b80a6f5a8790e23d3f73",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "6ba1505662d2418746f647f3774a5dacb913d4a766cf2b5afad123f426752b04"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "9396b1f909405281bc9c26d3c65b825ae9f0210efaefb39b888a301527caa1e4"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "797080291bbbc0aed5ad2e7efc33c55a7d2fbcd1e41d495a38f148aaee68eb3b"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "fae565f32bab43b30c9b8200ad99c67b45ba78ceb590b56859cae11a9425753d"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "4fb2acd920103e64ea7276ff0328b1dd00a7b0b69d2db2836a765eac1133beac"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "43b77fd2335515c802155e57da432af35e422260f285224fb5844d56dbb7a60e"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "1721d7aeac544a30e56efca6c79771a7d7561d12532fb2d207a4d63448c8c2bc"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "aaf02fd13c81620fd242f96424a72bc04dfeb0159a6d69c06f0b353c004198db"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "f7df32d9b33e9c86a7f5b124a27c707ef6a05b416935d6cdb3e7e147b49cd22f"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "2363fab0302e85d1e7f3b910a94baf2e26bd301bf9208736b8cc36fefc7bbd43"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "4a0270e68d422fa33bca1400b0cc866d2aca2a48fe15a652a81a7825e66d391b"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "9c2d74ee276543b08a4dce6bf6c157c95124c5fd0a2dd6b40812369de1a3a85c"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "e86c6dc4338b3d0b50b00aedd24318ed6ed050cf379147718bf492e9e51ef3fd"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "f26ecc29a4e53c362fbcc2327563c5f037bd1931c4944302c700e233b619a5ba"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "902b7e38d9b45251b2a1d98e69a33b6e66db8d7ef38fa5307bdb525ea5463321"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "e7d038deba286746f02739cf2ea84588ddfbe00cb4a598ad296023020134dec6"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "95c6bcc8270f7b491df6e5fac78356127538a4ee168415f556e9db3cc735347b"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "0f29fbbc7371c73a1560e541ad21392d4c35b6726e19dd924551668e3a49a380"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "67ee3b459935a416683dac7ca5627bf68ffbba4c027fa3ebee599940bbaff19a"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "ad37e94c2a3c417a3d12d89bc377305e1d648da43625887a062295a7ef7f4f15"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "1f032b06f8d83cdcb2351ce0600965406e1253b9e13a6e45dcf816f4c6737992"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "48a21075a6da03c5a3a04f716570763b421171a562679737e98f6ee7abdf01cd"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "ca8fb6d2073bec8c50b547623f5df255834f900802fa58cc13e439d849de065f"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "bbeecd80ce414aafce8c360625d7763db695774746ee530964bd8fd3262901da"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "b555c579ee51db96ae0f4846a805af65930b92753058201317b492a3d91d9641"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "c6f2697ab57bb98f97a9b1b4be8ee99f029ef00a18609a21b652d3bd6177829c"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "cddeea410934b75748524dcb93ca5cdf136e28a66e97be6e64511315081ff3f4"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "60ee54adfb9966a78f2ef428e548086ec4ec02dbe02c945b15c36db36db65e6b"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "e1f332f6d5d8d391a39dbe2af7d57377e4fe532f1f02e88cc00338df38783ab8"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "279a22643534c256fd907cacdf02844a51bdff5333a7c03704a583da3131730c"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "d254e0818cba891d80c3911d0e7470e224d8c628243b60f47833e4a76de5eb39"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "99a91489d7ade495a8e2d515ae8dc1734e9ed6457e6a35423fe8286902dfd65f"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "887dbbfd71b519a25b8ab543e2637759773fb0a067de2798c9e61f2dd024494a"
+      },
+      {
+        "second": 99,
+        "file": "review-099.png",
+        "sha256": "79d90492a472a27bfb196545ddfcbd91d735c1cc884aa7aa0cfdd24113484a7a"
+      },
+      {
+        "second": 102,
+        "file": "review-102.png",
+        "sha256": "e91c998670a8ea76d3ca66c1bda231d3f5b09f7e977d1a078e13869e7c75442e"
+      }
+    ],
+    "reason": "Full 102.261-second source audio independently rendered and compared against both complete unchanged turbo windows. Every spoken explanation and technical term matches, with conventional contractions expanded. CRAFT acronym appears as lowercase craft in raw text and is retained unchanged. No patches. Thirty-five source frames inspected showing the instructor, module recap subtitles and course credits. Source statements about AI and course achievements are attributed to this recording, not independent performance claims. No math or safety instruction. First-choice decoder, no alternative needed."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "f22743499bcecb6dec876880c89b39ed2799ba433774b80a6f5a8790e23d3f73"
+  }
+}

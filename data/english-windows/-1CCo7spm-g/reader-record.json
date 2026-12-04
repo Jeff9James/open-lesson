@@ -1,0 +1,325 @@
+{
+  "id": "-1CCo7spm-g",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/grade-8-math-cambridge/xe0bfd77fbeddfff9:algebra/xe0bfd77fbeddfff9:untitled-32/v/deriving-and-using-formulae",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-1CCo7spm-g.mp4/-1CCo7spm-g.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T13:14:28.851852+00:00",
+  "audioDuration": 809.6,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60336,
+      "text": "Hello and welcome back. A formula is that one rule which is the most useful tool in all the mathematics. A single rule that lets us calculate one quantity from the other. So in this video you will learn these three skills. Number one, how to write a formula from a real-life situation. Number two, how to substitute numbers into it and find an answer. And then three, how to rearrange it to find any quantity that you like. So let's begin. Before we start let's look at what is a formula. So a formula is a rule that links variables together. They can be multiple variables, multiple quantities that are unknown at the moment. And a formula is something that links them all together for example"
+    },
+    {
+      "startTime": 60336,
+      "endTime": 122524,
+      "text": "Here, C equals to 500 plus 350 H. This is a formula that links C, which is the total charge, the total cost, to the H, where H is the number of hours being taught. We will explain this in more detail in a bit. But first of all, let's look at this entire thing is a formula. And in a formula, a variable that sits alone on one side of it, that is sitting alone on one side, is called a subject. So the subject of this formula now, at this moment, is C. But we can also rearrange it to find the number of hours if we are given the total charge or the total cost. For that, we can rearrange it in such a way that the H or the other variable sits alone on the one side of it and we call that H."
+    },
+    {
+      "startTime": 122524,
+      "endTime": 180430,
+      "text": "changing the subject. So whenever you are rearranging a formula to make some other variable sit alone on one side of it, for example instead of C, if you want to keep H alone on one side and everything else on the other side of the equality, then that means we will say that we are now changing the subject of the formula. Now with all these in mind, let's create our first formula from a real-life situation. So as per the situation, let's say Bilal is a tutor that tutors students. This is the information he tutors students. He charges a fixed rupees 500 that is the booking fee and then rupees 350 for every hour he teachers. If we want to find the total charge of"
+    },
+    {
+      "startTime": 180430,
+      "endTime": 242403,
+      "text": "that bilal will against any number of hours so we have to create the formula so there are two variables in this situation one is the total charge and the other one is the number of hours so if you want to find a total charge the total charge will be equals to it will be equal to booking fee that is fixed for everyone plus the rate that he charges for one hour multiplied by the number of hours he teaches so this is very important factor for example he charges rupees 350 per hour and if he's teaching like 10 hours or 10 into 350 if he's teaching one hour one into 350 and that total with 500 rupees initial booking fee so the formula is c is equal to 500 that's a booking fee plus 350 times h we multiply 350 with h and the formula becomes c equals to 500 plus 350 h"
+    },
+    {
+      "startTime": 242403,
+      "endTime": 297793,
+      "text": "this formula in this situation in this case C is our subject and we can find that now we have the formula so let's calculate the actual cost and let's find the variables involved suppose a student hires Bilal for three hours so we want to know that how much does Bilal charge for three hours we already had the formula and the formula is C is equal to 500 plus 350 H is the number of hours that he teaches now in this situation we know that the number of hours is three so what we'll do is we will substitute the number of hours in that formula and find the total cost"
+    },
+    {
+      "startTime": 297793,
+      "endTime": 360000,
+      "text": "So, C equals to 500 plus 350H, our original formula, put H equals to 3 in this. That's the substitution. So, if we'll put H equals to 3, it will become C is equal to 500 plus 350 times 3. Number of hours are 3 now. Multiplying 350 by 3 gives us 1050 and adding into 500 gives us C is equal to rupees 1550. That means the total charge Bilal will that student for 3 hours of the teaching is 1550 rupees. Here, rupees is the units. So, whenever you're finding the final answer, do not forget to mention the units with that. For example, the rupees or hours or kilograms and so on. Whatever quantity you're looking for, that must have some units. And when you find your final answer, you should mention those units alongside. Now, a very important point to remember."
+    },
+    {
+      "startTime": 360000,
+      "endTime": 420909,
+      "text": "is that formulas do not only come from words. We can also read them straight from a pattern. If you see a pattern, we can convert it to a formula. Look carefully at these squares made from the matchsticks. One square need four sticks. Two squares in a row need seven. Three in a row need ten sticks. Each time we add a square, the number of sticks rise by three. For example, we went from square one to two. The matchsticks from four to seven. It was plus three. Then we went from two to three. It went from seven to ten. Again, plus three. That means whenever we add one other square in the row, we have to add three more matchsticks."
+    },
+    {
+      "startTime": 420909,
+      "endTime": 478700,
+      "text": "so we can convert it into a formula like that s equals to 3 n + 1 here s is the number of sticks n is the number of squares and plus 1 indicates that the first matter because the first square needed four and then every other one needed one with three more that means it will be 3 n + 1 we can check it for any of these for example let's check it for three if we want to make three squares we put our values or substitute our values in this so n equals to 3 that means s equals to put n equals to 3 so 3 times 3 is 9 plus 1 and that is 10 and hence we know that it works so this formula that we developed from this situation or this pattern is something that we can also do."
+    },
+    {
+      "startTime": 478700,
+      "endTime": 539897,
+      "text": "Now that you know how to create a formula from words and from patterns, this is the time for the most powerful skill. Rearranging a formula, or in other words, we say that changing the subject of a formula. Simply remember that whenever we changing the subject, it undoes each step involved in the process. For example, in our original formula, C equals to 500 plus 350H. That was the formula for the total charge linked to the number of hours. And we initially used it to find a total charge for 3 hours. Now, what if we know the total cost and we want to find the number of hours being taught? For that, we'll have to rearrange it and change our subject. To rearrange that, what we will do is initially 500 was being added. Now it will be subtracted."
+    },
+    {
+      "startTime": 539897,
+      "endTime": 599606,
+      "text": "So, we will subtract 500 from both sides and then we will divide both sides by 350 to isolate H. And we can isolate H by dividing 350 on both sides. So, H equals to C minus 500 over 350. In this case, our subject is H, which is the number of hours now. We have the formula for that. We can use it like, for example, if a parent paid Rs. 2,250, how many hours of tutoring would they get? We can simply use that formula, H equals to C minus 500 over 350. And now we know that the total charge they paid was Rs. 2,250. We simply substitute that in this formula, H will be equal to C is Rs. 2,250 minus 500 over 350."
+    },
+    {
+      "startTime": 599606,
+      "endTime": 659073,
+      "text": "2250 minus 500 gives us 1750 over 350 and that is five hours that means they will get five hours of tutoring now to check that is our rearranging correct or not we simply put five hours back into our original formula and see if the total cost actually comes 2250 rupees so we put five hours back in our original formula which is c is equal to 500 plus 350 h 500 plus 350 times five five hours that means 500 plus 1750 and the answer is 2250 rupees it matches that means the reverse process also works that's why we know that the rearranging for this formula was correct or the change of subject that worked correctly rearranging always uses the same idea"
+    },
+    {
+      "startTime": 659073,
+      "endTime": 720617,
+      "text": "every operation is undone by its opposite. For example, if you were adding, in the rearranging, we will be subtracting that. If you were multiplying, we will be dividing now. And if you were squaring, we will be taking square roots now. For example, the area of the rectangle is length times width. So in this formula, our subject is area A and we get that by multiplying length by width. We could easily rearrange and change the subject. So to separate W on one side of it, that means we want to separate W and we want to get rid of L. So what we will do is we will divide both sides by L. So A divided by L equals to L times W, length times width divided by L. That means here,"
+    },
+    {
+      "startTime": 720617,
+      "endTime": 777815,
+      "text": "l will get cancelled with l and we will get w equals to a any area a means area divided by length of the rectangle this is how we change the subject similarly we can look at the area of the rectangle similarly we can look at the area of the square and the square is one shape with the equal length all the sides that means area of the square is s square to make s as a subject what we will do is it is being squared the opposite to square is taking the square root that means s will be equal to square root of a square root undoes the squaring just as division undoes the multiplication so this was all about the formula"
+    },
+    {
+      "startTime": 777815,
+      "endTime": 809600,
+      "text": "we just learned that how do we write a formula not only from the words but also from a pattern we also learned that how to substitute a value or the value of a variable to find the value of another one in a formula and we also looked at how can we find any variable we can make any variable the subject just by rearranging that so that was all about it today see you in the next video"
+    }
+  ],
+  "manifestSha256": "00022f4af5ae30d6fc7d2d26dad4046d6cad3782749fa022aec464252c79968f",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "c7d05ecd3f5cf67654f80f2093bcd49e288cc9469e2bab6224ececa9c038e004",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "b62f80d09e59bb6d56ca1e97d8f71f91388b03644f201df01fbf89e13bd33aa0",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "742878d8a262558f55cf2aca045c1a47f8e7fe45bcef7d1ac0fe01ad5a7bb064"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "892c6c22c51e8f06ac05f03576ad9449de2b6f3681ceea58673a130637493244",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "9f378304aa1eb7a8b31bc38655fb0c2b69eeb828e1de22894327402fa56c4e97"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "8e8f76e0a4e5af769cadfe2bd79949c6ba0f23f0363a920ce31ce69595cccb12",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "8e4e0f37c493a6491b9020a0499eebb2bc8a0027972464ab249d49c8c6b584f3"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "4f56af605c8268f2a20d106ae0890463f01d2e78249c59703ec2c9b5943e72a8",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "a5329503b54d53161ef78223c15854de94707078362154fac157ab3630e38b60"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "60e31f0ac14a9a9cf6ff99e5ac25ccac0bde575f253726e10d80152a52ceb38e",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "89f6e2b135fe7f64ba4023fe403771a6f1677254c085db4e72419a1dba3e663a"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "3f690c2eafd8f3881408e5df7cee0fd18da629256f070ebfc9270f50baa776b2",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "8ad6b2ef8070d8e0a8d854c7fe887719ec2970509f67f9f7174033bbc19a14d2"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "18cbcb9a63ac278f9779e34d8936fecb2f09bc61b3a1b554da76ae69e4e03211",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "24c81923e602f786cf5a3913ad97c40f30e5f9647afb89fc436184e7f3886958"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "5798b135fcfd858de0e5bf817f5d6353c2a08c34cf0f7b85708310d68a0b5ccd",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "c5eb3e30c8edaaff9a810754e7290431e64a28230ff58c45921df40e05cdcb24"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "736c22d5de2850186d9486b7df9a01c5431f59b74e2ee6dd95a88635fcda95f8",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "5ac9f719a751e00c5240fd00b584ff5aa779894ede39c19e8037da2ac4ccba42"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "aa77ff17f7618655cd01319a91e58d44c9e074b9bbe1991d726d4c34c5797381",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "003adb47c050cdb5e6c50b85f2a17aac1f0546b814273baf811cca5bac9fb9f1"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "0370d3ae13c8635ff050cb20fb72d6b58425ae70b265cb99f6cba4644587c770",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "e4bb776bf39549b3e32b57049a8f4e8694c2e30a825d3f71d23d7cb1619edd7c"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "bfc6c15dbcce0ad2531f79765f98834fb9d90c176995144149fbe687e3f8a1da",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "05f1670ecd11204b2c9d5706864fec79c7eaae8671f956461d52ec4e836cb101"
+      },
+      {
+        "rawFile": "local-chunk-012.json",
+        "rawSha256": "5de3b81e76fc41842c1e224df2d9a968f56b578ac5d1fb9f8764cf79cd8d3e6b",
+        "audioFile": "chunk-012.wav",
+        "audioSha256": "4d02043788ec38b650852c83dc546b22d37220548db0c8fb77c3eabc3f55feba"
+      },
+      {
+        "rawFile": "local-chunk-013.json",
+        "rawSha256": "db888deb396d6d4fd7784991260872110b14a4c73aa7ebf3889bad8b3a6f8734",
+        "audioFile": "chunk-013.wav",
+        "audioSha256": "07a8451687670805892a3a2aa72b898fe33440e13981c11ff5c57e7800d59e9b"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-1CCo7spm-g",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-1CCo7spm-g.mp4/-1CCo7spm-g.mp4",
+    "sourceVideoSha256": "7bd81c10f4801d877c85ffc8e3a81b83ef61afbeb54522c01f8643be61c1abf6",
+    "checkedAt": "2026-11-25T13:14:28.849053+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "b62f80d09e59bb6d56ca1e97d8f71f91388b03644f201df01fbf89e13bd33aa0",
+      "local-chunk-001.json": "892c6c22c51e8f06ac05f03576ad9449de2b6f3681ceea58673a130637493244",
+      "local-chunk-002.json": "8e8f76e0a4e5af769cadfe2bd79949c6ba0f23f0363a920ce31ce69595cccb12",
+      "local-chunk-003.json": "4f56af605c8268f2a20d106ae0890463f01d2e78249c59703ec2c9b5943e72a8",
+      "local-chunk-004.json": "60e31f0ac14a9a9cf6ff99e5ac25ccac0bde575f253726e10d80152a52ceb38e",
+      "local-chunk-005.json": "3f690c2eafd8f3881408e5df7cee0fd18da629256f070ebfc9270f50baa776b2",
+      "local-chunk-006.json": "18cbcb9a63ac278f9779e34d8936fecb2f09bc61b3a1b554da76ae69e4e03211",
+      "local-chunk-007.json": "5798b135fcfd858de0e5bf817f5d6353c2a08c34cf0f7b85708310d68a0b5ccd",
+      "local-chunk-008.json": "736c22d5de2850186d9486b7df9a01c5431f59b74e2ee6dd95a88635fcda95f8",
+      "local-chunk-009.json": "aa77ff17f7618655cd01319a91e58d44c9e074b9bbe1991d726d4c34c5797381",
+      "local-chunk-010.json": "0370d3ae13c8635ff050cb20fb72d6b58425ae70b265cb99f6cba4644587c770",
+      "local-chunk-011.json": "bfc6c15dbcce0ad2531f79765f98834fb9d90c176995144149fbe687e3f8a1da",
+      "local-chunk-012.json": "5de3b81e76fc41842c1e224df2d9a968f56b578ac5d1fb9f8764cf79cd8d3e6b",
+      "local-chunk-013.json": "db888deb396d6d4fd7784991260872110b14a4c73aa7ebf3889bad8b3a6f8734"
+    },
+    "retainedTextSha256": "79c6eeb56e4d02f88d91e3373c5273a202fd2e8fef190fe4109912b53d1789f7",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "4874ec65b2dda72362b9719f5a84829b6b7eb462506fdf60c82b7918f084414b"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "5acc92faa4c91aff1b3847f088340b4a38a3f4cd9fde4458e856ffc2f0bd4200"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "7ec53f0200dd0bf522d6fc0c3eee5e25ca46923912aa6b52b0897981d5b2da7d"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "4199fd70a02330963a12620ee0b82195143a442452d66dc71c6ea899a0ff02dc"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "98c375e5dda82e6209df00b93d182afd0900cb7c761fc61c544e3510f0960880"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "fa38b997de1d35cc25cf489358dc59d5ce6fb220e591468168ba4ae6c4847caa"
+      },
+      {
+        "second": 360,
+        "file": "review-360.png",
+        "sha256": "86b3a0419438f8f9cdf9f8d9f94e27f1f9981ab4e492b3a598b4bbf9ef9cae20"
+      },
+      {
+        "second": 420,
+        "file": "review-420.png",
+        "sha256": "753939b8bcd8e7ccf00cb420ab637b7077d33466258afa03c463a77a58f0e34a"
+      },
+      {
+        "second": 480,
+        "file": "review-480.png",
+        "sha256": "4d65995b1d73960bb23b4ea1854136ce1e91c372d3e138ae3145102a72425aa2"
+      },
+      {
+        "second": 540,
+        "file": "review-540.png",
+        "sha256": "dfdd3796209dbebb60ac8e9e20fb1dd939ed76978b875601a802b9b8993c0ec4"
+      },
+      {
+        "second": 600,
+        "file": "review-600.png",
+        "sha256": "7782c86439dbeb155d82ddaac4fbad57be806eb300b1d24f74e139146fef3b6b"
+      },
+      {
+        "second": 660,
+        "file": "review-660.png",
+        "sha256": "7113f2e379c91f287b047dd9f9454e087b3b5fe0f4edeeab4e141ed574505a51"
+      },
+      {
+        "second": 720,
+        "file": "review-720.png",
+        "sha256": "17ae9809c4c3f015690835bff3d853de0fd0f802d28d73e6e1eaf76d8252500a"
+      },
+      {
+        "second": 780,
+        "file": "review-780.png",
+        "sha256": "a67e3f7858c6077f2b357da2808918a2fee1dcdc3605330a2ec7f33ea61ee665"
+      },
+      {
+        "second": 808,
+        "file": "review-808.png",
+        "sha256": "97b1ffc76e4cbdb514111da75db58e3ea71b3977ed74723afa46e45e39716d69"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 240,
+        "text": "The source writes total charge = booking fee + rate times hours, then C = 500 + 350h, where C is the charge in rupees and h is the number of hours."
+      },
+      {
+        "second": 480,
+        "text": "For the row of joined squares, the source shows n = 1, 2, 3 squares using 4, 7, 10 sticks, adding 3 each time. It writes s = 3n + 1 and checks n = 3: 3 times 3 + 1 = 10."
+      },
+      {
+        "second": 600,
+        "text": "The source fraction is h = (C - 500)/350, with the whole C - 500 expression in the numerator. For C = 2250 it writes h = (2250 - 500)/350 = 1750/350 = 5 hours."
+      },
+      {
+        "second": 808,
+        "text": "The source rectangle formulas are A = l times w and w = A/l. Its square formulas are A = s squared and s = square root of A. These notes preserve the displayed letter identities and fraction grouping separately from the raw words."
+      }
+    ],
+    "reason": "All14complete unchanged English windows read. Independent language enp0.999862.15spreadsourceframes inspected and fullsize240480600808. Internal360cut lacks detected silence and remains explicitly warned. Ordinary source-equation and fraction-notation notes only;rawunchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 240,
+      "text": "The source writes total charge = booking fee + rate times hours, then C = 500 + 350h, where C is the charge in rupees and h is the number of hours."
+    },
+    {
+      "second": 480,
+      "text": "For the row of joined squares, the source shows n = 1, 2, 3 squares using 4, 7, 10 sticks, adding 3 each time. It writes s = 3n + 1 and checks n = 3: 3 times 3 + 1 = 10."
+    },
+    {
+      "second": 600,
+      "text": "The source fraction is h = (C - 500)/350, with the whole C - 500 expression in the numerator. For C = 2250 it writes h = (2250 - 500)/350 = 1750/350 = 5 hours."
+    },
+    {
+      "second": 808,
+      "text": "The source rectangle formulas are A = l times w and w = A/l. Its square formulas are A = s squared and s = square root of A. These notes preserve the displayed letter identities and fraction grouping separately from the raw words."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "79c6eeb56e4d02f88d91e3373c5273a202fd2e8fef190fe4109912b53d1789f7"
+  }
+}

@@ -1,0 +1,348 @@
+{
+  "id": "-SVC2dMJwYo",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/cambridge-o-level-physics-cie/x0e04e0cb682fb793:sound-waves/x0e04e0cb682fb793:ultraosund-and-infrasound/v/echolocation-and-s-o-n-a-r",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-SVC2dMJwYo.mp4/-SVC2dMJwYo.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T00:14:16.675873+00:00",
+  "audioDuration": 540.2355,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59797,
+      "text": "In around 1800s, scientists were very curious to find that bats could fly and avoid obstacles in complete darkness. Do they have super sensitive eyes? No, because they found that even the ones which were completely blind could also do this, suggesting that they were not relying on their eyes. However, surprisingly, when they put a plug in their ears, temporarily making them deaf, they failed miserably. So, does this mean that bats see with their ears? Well, kind of. After a lot of research, people found that bats continuously emit pulses of sound of"
+    },
+    {
+      "startTime": 59797,
+      "endTime": 119423,
+      "text": "ultrasonic frequency. And ultrasonic means a frequency higher than 20,000 Hz. And because humans can hear up to a max of 20,000 Hz, you and I cannot hear this sound. Thank God for that. Otherwise, can you imagine how noisy it would be around bats? But how does this help? Well, when this sound goes and hits some obstacle, it reflects back and the bats can hear this reflected sound. In other words, they can hear an echo of their own voice. Now depending on how long it takes for these bats to hear their own echoes, they can estimate how far that obstacle is. For example, if it takes a long time for them to hear their echoes, it means the obstacle is far away. So no worries, they can chill."
+    },
+    {
+      "startTime": 119423,
+      "endTime": 179942,
+      "text": "On the other hand, if it takes a very short time for them to hear their echoes, that means the obstacle is very close to them. So since they're using echoes to locate how far something is, we call this technique as, no surprise, echolocation. And bats are so good at echolocation, they can even tell whether these echoes came from a large tree or from a tiny moth, their favorite insect to feed on. And a fun fact about moths, since they're hunted by bats using this technique, using these high frequency sounds, their ears have evolved to be able to listen to these high frequency sounds. And so whenever bats are in pursuit of them, they immediately get to know and they try to evade them. And bats aren't the only ones that use echolocation. Turns out"
+    },
+    {
+      "startTime": 179942,
+      "endTime": 240499,
+      "text": "certain sea creatures like dolphins or whales also use them. The thing is, underwater, you can't see very far away. You may have noticed this if you've looked at some underwater footages. You can see things which are close to the camera, but things which are far away, you just can't see. And that's because light gets very easily absorbed by water. So light can only travel a small distance before getting completely absorbed. However, sound can travel a lot farther before getting absorbed. And that's why these animals have evolved to use sound and their ears, rather than their eyes, to navigate underwater. And for this very same reason, even the ships and submarines have stolen this technique to navigate underwater. They're equipped with devices that can generate high-frequency ultrasounds,"
+    },
+    {
+      "startTime": 240499,
+      "endTime": 298491,
+      "text": "and which can also receive these reflected echoes. And just like with the bats, by calculating how long it takes to receive that echo, they can calculate how far that object is. And these devices are called sonar. It's an acronym for sound, navigation, and ranging, which basically means we're using sound to navigate or to move and avoid obstacles. And ranging, meaning to figure out how far something is. So while bats and dolphins have naturally evolved to use sonar, we use science to do the same thing. In fact, in this technique, just by using the formula of speed, we can calculate exactly how far something is. So let's take an example."
+    },
+    {
+      "startTime": 298491,
+      "endTime": 360163,
+      "text": "So, let's imagine we are inside this ship, and we want to calculate how far the floor of this ocean is from our ship. To do that, we will send an ultrasound, and let's say we receive it after a time of four seconds. The speed of sound in water is something that people already know. It turns out to be roughly 1,500 meters. And so, using this information, we want to calculate how far the ocean bed is from the ship. Let's call that distance as d. So, how do we do this? Well, we know the formula to calculate speed. Speed equals distance by time. So, using this formula, let's see if we can calculate what d is. In fact, can you try and do this yourself first?"
+    },
+    {
+      "startTime": 360163,
+      "endTime": 420767,
+      "text": "pause the video and see if you can substitute in this formula and calculate what this distance is. Alright, since it's the sound that is traveling, the speed over here will be the speed of sound. So if you substitute for speed, we will get 1500 meters per second. That equals distance. Now distance traveled by the sound is not d. Because notice the sound goes down and then comes back up again. So the total distance it travels is two times this value. 2d. So it travels a distance of 2d. And we know the time it takes to travel that distance, that is four seconds. Now from this, all we need to do is do some algebra and we can calculate what d is. Again, if you have not done this before,"
+    },
+    {
+      "startTime": 420767,
+      "endTime": 479966,
+      "text": "Great idea to pause the video and see from here if you can calculate what D is. All right, let's do this. So if you simplify, two goes one times, two goes two times. So let me erase the two from here. Two goes two times over here. Two seconds. Now since I want to calculate D, I want to get rid of this two seconds. I will multiply by two seconds on both sides of the equation. So I'll multiply by two seconds here. I will also multiply by two seconds over here. And so the two seconds will get divided. Over here, notice the seconds cancel out. What I'm left out on the left-hand side is 1,500 times two. 15 times two is 30. So this will be 30. And then two more zeros, 3,000 meters"
+    },
+    {
+      "startTime": 479966,
+      "endTime": 540236,
+      "text": "So the floor of the ocean is 3000 meter below the ship. And this is how we can use sonars and the formula of speed to calculate how far something is. So what did we learn in this video? We saw that echolocation is a technique used by bats, and whales, and ships to calculate how far something is. This is also called a sonar. And how does it work? We send out a high frequency sound and calculate how long it takes to receive the echo. Then we can use the formula of speed and figure out how far the object is. And guess what? Turns out that there are some blind people who have learned how to make sounds from their mouth and echolocate. That's pretty cool, isn't it? Thank you."
+    }
+  ],
+  "manifestSha256": "4902654cda3431324cc4f476095a6821de067ba8f20d253a4b49a80b73128460",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "debc5f8e7e173307746a78e1ffe712dccd5bfd716354193e488fd4667bdc8774",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "cc4d9d5a66bd1b8a3828a4ebf298850ba99ab524c8cbb24c4725674cd68fc4aa",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "3b4b5c0c8058729089852dfc660e379be918024089818d31b076a39ca6643987"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "75e766802d54f761624cd55e428e72fa6d679ed4237cbda1d58cf3ef6a120358",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "1bfd6db8a7f869bd35136cb22b0f6a6a3a12fe51afba770b55b1601ac70931d6"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "b6847e8fd7ac2bbd10076033342344b0e083af8c8e09dd54059330dc87b5eabd",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "3df2f2285007d3bb86758e83e496f9b59342b835dae2ac0b6b571f6040d40927"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "f69deb35df893ecc6ea54480d6e5ffad4c836ce911c317d4e91c502de30b969c",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "5132fb465388d33bc064eb4a80c44229d08333fbbde409383f0c706dbadb3a65"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "45858aecf138958cfcf90b5981ccbcd0a91c96182a655ef5684069fe2746b7b9",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "2ef984f8ee71ce04542276ed3d4629582a0dea3fde33ecb2336fdac76d4e9ae8"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "29074feedca6749be8ca457b4e38f27253ca5d25e8e8031bf955189ae8470158",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "14c290202a121c413e337117ef6cd338d5f764d7213d41e7d5bb9d1ebcb43ef3"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "57de77a8a541057ec79a98234bca0390827d52d16375fe8d26fd316263f72a9d",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "6e8f9a578c7504d1a7f819197ab4d2100c98de96cf20103b1efbd8990c6dbb05"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "bb047c09b258b683cb023d2dad99440751da0a527d64f2660759c95b09072b93",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "8cbc40950d5e4eb0f8114d269c7acdf8b819c9d9f8b0ae159fc0e8ca4924f8b7"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "6ffd4ba6c4a9100ec903cf3672e4c4f16801c8e7c94e65e7d57b671ca494d8bc",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "7365b612eb79c518125adfa842ff35d2b361df0bf641e9cf024981465c7623e9"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-SVC2dMJwYo",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-SVC2dMJwYo.mp4/-SVC2dMJwYo.mp4",
+    "sourceVideoSha256": "b88e51ad38f8d456477de4c4c89f49d9336cf51db65bcdeff6de2c44891e5f84",
+    "checkedAt": "2026-11-26T00:14:16.648903+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "cc4d9d5a66bd1b8a3828a4ebf298850ba99ab524c8cbb24c4725674cd68fc4aa",
+      "local-chunk-001.json": "75e766802d54f761624cd55e428e72fa6d679ed4237cbda1d58cf3ef6a120358",
+      "local-chunk-002.json": "b6847e8fd7ac2bbd10076033342344b0e083af8c8e09dd54059330dc87b5eabd",
+      "local-chunk-003.json": "f69deb35df893ecc6ea54480d6e5ffad4c836ce911c317d4e91c502de30b969c",
+      "local-chunk-004.json": "45858aecf138958cfcf90b5981ccbcd0a91c96182a655ef5684069fe2746b7b9",
+      "local-chunk-005.json": "29074feedca6749be8ca457b4e38f27253ca5d25e8e8031bf955189ae8470158",
+      "local-chunk-006.json": "57de77a8a541057ec79a98234bca0390827d52d16375fe8d26fd316263f72a9d",
+      "local-chunk-007.json": "bb047c09b258b683cb023d2dad99440751da0a527d64f2660759c95b09072b93",
+      "local-chunk-008.json": "6ffd4ba6c4a9100ec903cf3672e4c4f16801c8e7c94e65e7d57b671ca494d8bc"
+    },
+    "retainedTextSha256": "1aec53dbb0963715ad9fc780eda6816a607da8bfb134bb56c8a8e2ee12487015",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "0458d3aabfa6c8c4bdc5c66125da2892b9f0d201422fede67dc5c65d56688636"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "5e9ad99c5a7b7b73ee8ebf91ba2081c50889a72fffa98bc7db06f1c03f75fe55"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "4ca99705df9f018e455a332154f735fe65368033786819e40acf01d786e7d8fb"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "48b28aa65cdf6fbcb850d28e38c2e9b202e117d7948bf80eee90991da8bd31db"
+      },
+      {
+        "second": 80,
+        "file": "review-80.png",
+        "sha256": "87750e4539147b54588a1a0005150e05360bccf6ab8a0490b3ecd21f8829a93f"
+      },
+      {
+        "second": 100,
+        "file": "review-100.png",
+        "sha256": "8f4fe8aadbbf4af88abe7da8a7bed4ff4c5a19a9c68ad5f6461d803bc01ae5c5"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "16202001794797cbdacea3b38e45403c45d7cf9c0a02406723cfea0fa4b68387"
+      },
+      {
+        "second": 140,
+        "file": "review-140.png",
+        "sha256": "5665bd1204827668fbaec3d858001c4dfa4fc6bd22b75d5c53ceec1e2969398a"
+      },
+      {
+        "second": 160,
+        "file": "review-160.png",
+        "sha256": "6bf74ad91f3a84f8b98ad0098fe8696186f0ac28d96ee34e4afb54e737df53e0"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "67a4e72a37cd76b2d4e580441571663bb9ba5fdcc4d8e53dfc0ab6038d17bd65"
+      },
+      {
+        "second": 200,
+        "file": "review-200.png",
+        "sha256": "f36f8e53872894aab248c0866378835624f85e4a370f2065fe7942df75ff8e9c"
+      },
+      {
+        "second": 220,
+        "file": "review-220.png",
+        "sha256": "c75ce62dd8b39e382280df04915206e3a319aa0f4c180366c11c05c671c751d7"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "5c4d221141879a10c75578513ba0d285990378d37f5e128ef8db050964d2d542"
+      },
+      {
+        "second": 260,
+        "file": "review-260.png",
+        "sha256": "159aa22a71a9723c50d61e5465f9195b9ce56e1ea0c570f1580e11e80e278ce7"
+      },
+      {
+        "second": 280,
+        "file": "review-280.png",
+        "sha256": "82c942f6939286f88cd765daefe0c29b74bd41da725d268df84a435f700f733a"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "1751117f2c7a79db854e4e06d75dd99abb3801fa6347d5e70edeeabb2a29ab50"
+      },
+      {
+        "second": 320,
+        "file": "review-320.png",
+        "sha256": "e074ff2ace5fa133b3d22bdcf61a4245ac31cbd3a1f6f791d6c8a27dcc632787"
+      },
+      {
+        "second": 340,
+        "file": "review-340.png",
+        "sha256": "fc0a4e0d066da468cb3ba0f2aed305b8059f8c110a829a0c5981ee2f7ae874c3"
+      },
+      {
+        "second": 360,
+        "file": "review-360.png",
+        "sha256": "6a7c90df2648687de4770753beac9f0ec11952e8ef0d6ff7c7452b1491b5814a"
+      },
+      {
+        "second": 380,
+        "file": "review-380.png",
+        "sha256": "87f057b55699f759893b16f9c88a607c62414648f1d450f59e39f6ae16bcf4c4"
+      },
+      {
+        "second": 400,
+        "file": "review-400.png",
+        "sha256": "30ce17d435e668512ba6939d22efa17fb206cab885af7947ca4958e001eb8490"
+      },
+      {
+        "second": 420,
+        "file": "review-420.png",
+        "sha256": "dcb78c10382fb7636e41f1881edf354bfe6e601b131becb210b01b68c9cc41ee"
+      },
+      {
+        "second": 440,
+        "file": "review-440.png",
+        "sha256": "a35cb05987a07cff1d0b7231e1027bee19be01dc926ce57b3ea401ca6dd6cb18"
+      },
+      {
+        "second": 460,
+        "file": "review-460.png",
+        "sha256": "77be4444ff31bd39fd0a6446a8dc33acbdc968131ad003e09b50b03ebb50274c"
+      },
+      {
+        "second": 480,
+        "file": "review-480.png",
+        "sha256": "c8a404e0e78d05baf0b011cf51f28ce56bc9933e139195e07f6e8c3bea41ce35"
+      },
+      {
+        "second": 500,
+        "file": "review-500.png",
+        "sha256": "417a36bbe3ef50946b0c48c12c51c11f6e54b279079bc574909688da1b3c4223"
+      },
+      {
+        "second": 520,
+        "file": "review-520.png",
+        "sha256": "ee06dcb3b7a58b460c87972da6f211f5ebc1619800de73e9a2a80f614c3e088d"
+      },
+      {
+        "second": 540,
+        "file": "review-540.png",
+        "sha256": "c61139d6f010d7a977d2fef53b65c281c99ae1be7f42badd03522dd10ed605c3"
+      }
+    ],
+    "sourceConflictNote": {
+      "attributionOnly": true,
+      "noChoiceMade": true,
+      "summary": "These notes preserve the recording's terms, diagrams and worked example separately from the unchanged generated audio text. They are not an independent validation of its historical, biological or physical claims.",
+      "statements": [
+        {
+          "second": 80,
+          "text": "The recording describes ultrasonic sound as having frequency above 20,000 Hz and uses the returning echo to explain how a bat locates an obstacle. Its historical opening and accounts of bats, moths and sea animals remain claims attributed to the recording."
+        },
+        {
+          "second": 260,
+          "text": "The source expands S.O.N.A.R as SOund Navigation And Ranging and connects its ship example with the earlier echolocation animation. These words and the analogy belong to the recording."
+        },
+        {
+          "second": 340,
+          "text": "The example board labels the echo time t = 4 sec, speed of sound = 1500 m/s, and the one-way depth d. In the earlier generated paragraph, the speed sentence ends at meters; this note preserves the complete unit visible on the board rather than changing that raw paragraph."
+        },
+        {
+          "second": 420,
+          "text": "The source writes speed = distance / t and substitutes 1500 m/s = 2d / 4 s. Its explanation counts both the downward and returning sound paths, so the drawn distance d is not the total path distance 2d."
+        },
+        {
+          "second": 480,
+          "text": "The displayed algebra cancels 2 from 2d / 4 s to give d / 2 s, then multiplies both sides by 2 s. The board writes 3000 m and the closing narration states the floor is 3000 meters below the ship. These are the recording's example values and operations."
+        }
+      ]
+    },
+    "reason": "All9complete unchanged turbooutputsread. IndependentEnglishp0.999867.28spreadframes/full340420480inspected.8internalcutssourcesilence. Attributiononlynotes preserve sourcewording, shownunits, roundtripdistance and examplealgebra withoutindependentvalidation or rawrepair."
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "noChoiceMade": true,
+    "summary": "These notes preserve the recording's terms, diagrams and worked example separately from the unchanged generated audio text. They are not an independent validation of its historical, biological or physical claims.",
+    "statements": [
+      {
+        "second": 80,
+        "text": "The recording describes ultrasonic sound as having frequency above 20,000 Hz and uses the returning echo to explain how a bat locates an obstacle. Its historical opening and accounts of bats, moths and sea animals remain claims attributed to the recording."
+      },
+      {
+        "second": 260,
+        "text": "The source expands S.O.N.A.R as SOund Navigation And Ranging and connects its ship example with the earlier echolocation animation. These words and the analogy belong to the recording."
+      },
+      {
+        "second": 340,
+        "text": "The example board labels the echo time t = 4 sec, speed of sound = 1500 m/s, and the one-way depth d. In the earlier generated paragraph, the speed sentence ends at meters; this note preserves the complete unit visible on the board rather than changing that raw paragraph."
+      },
+      {
+        "second": 420,
+        "text": "The source writes speed = distance / t and substitutes 1500 m/s = 2d / 4 s. Its explanation counts both the downward and returning sound paths, so the drawn distance d is not the total path distance 2d."
+      },
+      {
+        "second": 480,
+        "text": "The displayed algebra cancels 2 from 2d / 4 s to give d / 2 s, then multiplies both sides by 2 s. The board writes 3000 m and the closing narration states the floor is 3000 meters below the ship. These are the recording's example values and operations."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "1aec53dbb0963715ad9fc780eda6816a607da8bfb134bb56c8a8e2ee12487015"
+  }
+}

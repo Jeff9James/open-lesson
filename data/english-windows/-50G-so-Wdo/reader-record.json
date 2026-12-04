@@ -1,0 +1,181 @@
+{
+  "id": "-50G-so-Wdo",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/cambridge-o-level-mathematics-4024/x3f4c73d082a798eb:statistics/x3f4c73d082a798eb:estimated-mean/v/assumed-mean-deviation-method-pk",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-50G-so-Wdo.mp4/-50G-so-Wdo.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T12:20:22.207850+00:00",
+  "audioDuration": 289.134875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59672,
+      "text": "In this video we are going to learn about finding mean by assumed mean method and we have and we have some data of age of people in society. The class interval shows the ages here and the frequency shows the number of people in that age range. So the frequency for 10 to 20 years is 3, 20 to 30 years is 6, that means there are 3 people aged between 10 to 20, 6 people aged between 20 to 30 and so on. Now our objective here is to find the mean age in the society given to us. We know different methods exist to find the mean. We can simply find the class mark for each. Class mark is the midpoint of the class intervals. So let's just quickly write it. One of the methods is that we can multiply the class mark with the frequency. So here the class mark is 15. In order to find the class mark, what we do is we add the lower and upper limits."
+    },
+    {
+      "startTime": 59672,
+      "endTime": 120424,
+      "text": "and divided by 2. So we get 15. Similarly for the second one, 20 plus 30, 50 divided by 2 is 25 and so on. So we can complete writing the class marks. So if I write mean as x bar, one of the methods is to sum up fi xi divided by summation fi. That means multiplying each frequency and the respective class mark and then summing that up and then dividing it by the total number of frequency. Sometimes the procedure becomes complicated when the multiplication becomes complicated. And in such instances, what we do is we first assume some mean. And once we assume that mean, we find a deviation for each class mark from that mean. So the first step is to assume some mean. Now this assumed mean is somewhere in the middle when we arrange the class marks from in ascending order like this. So x1, x2, x3, and so on. And we choose some middle value, whatever to be the class mark."
+    },
+    {
+      "startTime": 120424,
+      "endTime": 180035,
+      "text": "So here the class marks are 15, 25, 35, 45, and 55. We can choose our assumed mean to be 35 here. So let's just write that. So here we are assuming that our assumed mean is 35. Now we are interested in finding the deviation or DI for each class interval. So for class mark 15, this 35 is nothing but A. So the deviation will be that class mark minus the assumed mean. So in this case, it will be 15 minus 35, which is minus 20. Similarly, if we keep on doing the same process, 25 minus 35, this is going to give me minus 10. Then 35 minus 35 is simply zero or 45 minus 35, we get 10 and for 55 minus 35, we get 20. Now we are interested in finding FIDI. That means the multiplication of the frequency and the respective deviations."
+    },
+    {
+      "startTime": 180035,
+      "endTime": 240528,
+      "text": "So, for the first row, we get minus 20 times 3, which is minus 60, and we can complete rest of the rows as follows, we get minus 10 times 6, which is minus 60 again, then 0 times 8, which is 0, then 10 times 4, which is 40, and then 20 times 5, which is 100. So in the next step, what we do is then we sum up the values in the last column, FIDI. So here, the summation is minus 60, minus 60, so let me just quickly write it here. Summation FIDI is equal to minus 60, minus 60, plus 0, plus 40, plus 100, and that gives me 20. Let me also sum up all the frequencies. The summation of all the frequencies is 9 plus 8, 17 plus 4, 21, and 21 plus 5 as 26. Now I am ready to find the mean from AssumedMean method."
+    },
+    {
+      "startTime": 240528,
+      "endTime": 289135,
+      "text": "So, the mean is found as A which is the assumed mean plus summation fi di divided by summation fi. So basically, we are adding some deviation term in the assumed mean from the data that we have. And we have already found summation fi di which is 20 and summation fi which is 26. So, we can find the mean as A which is 35 here plus summation fi di that is 20 divided by 26 and this gives me 35.77. Let me just box it real nice like this and this is how we can find the mean by assumed mean method."
+    }
+  ],
+  "manifestSha256": "fd95e8a46959a830c03bcf28459cfe50dce4bf86915965373c8dc9808819191a",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "4543249dea304d625522f7656e65b391b5f9089aeaaea1a41a95cdd575df8e8d",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "42b1288f5c66a229a27faa7db0504a658d0ff93d7a7f00edbe0615bff1ec6dbf",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "50e1acdaf8ba39e3ef957fe0e69e6287af53dc02fc3b5845ae42c08b8d489c08"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "8554e65949b93ecab0c83393f10ab77a0a7aa9ed7fe995549e17e773790a0999",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "147ac0cf2a83a12d6170307febd6d7c4f18872a5a87b1ee41320f848c540d7b6"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "d441c7dfb8a48b3110edf6e7c45074a84d5f9012cd793ce3b81f1b31a9c04320",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "e500d8d52ab9e2a4d0c9778db6757dcf36e52706e6c042b6afe8e58fd7df1a0d"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "7301af2df5c143979b763b4c5b6895f8795588be6b793176377511b30d38d915",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "de2066cf9bd171ae1f531b95985b61f045740232eaa4c1cfba0bb2033e5e6ad0"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "bbffa4650b9fc124ac77504ac1d6831c682ea9fc6fdc7d1e711dc09a916a6697",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "4c185b10bbe35226b0f52abe3101104b14d02524dc11fd639b0585797aa7d66c"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-50G-so-Wdo",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-50G-so-Wdo.mp4/-50G-so-Wdo.mp4",
+    "sourceVideoSha256": "2d578108f2f0958dd42e296471ebd7c8c0f55c3d38f2f1dd48f8a64143560b44",
+    "checkedAt": "2026-11-25T12:20:22.199700+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "42b1288f5c66a229a27faa7db0504a658d0ff93d7a7f00edbe0615bff1ec6dbf",
+      "local-chunk-001.json": "8554e65949b93ecab0c83393f10ab77a0a7aa9ed7fe995549e17e773790a0999",
+      "local-chunk-002.json": "d441c7dfb8a48b3110edf6e7c45074a84d5f9012cd793ce3b81f1b31a9c04320",
+      "local-chunk-003.json": "7301af2df5c143979b763b4c5b6895f8795588be6b793176377511b30d38d915",
+      "local-chunk-004.json": "bbffa4650b9fc124ac77504ac1d6831c682ea9fc6fdc7d1e711dc09a916a6697"
+    },
+    "retainedTextSha256": "d0863967d615b78566f524e921ce43000953e8fce5afdae3e9a62c7d0ce3f802",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "9d05bc1ce6fdbee8e5ba19f29079631b2c5d0de98d92473e6aa72c983f4723a9"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "0b6f64820eb606527aef2cff279b22744c9bc16eeb9b5c7a24b859371e20cff0"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "003f3938114896c11fb70f79d52567f2ac40a366594ac3268bc3a71d1a44f4e2"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "6760a0ec52475c29db1ced22c0d0e3c24bc0bb00a17270088278d2a073d8361a"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "4f8baaee8f17718a50bccda4eaf93c452536c1fa07144caeebcbaa20911e7e7a"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "922f4fed364ea05c9c4f24f9b09818ee85f362c0b92359372cdcb6f409279d40"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "8821c26a4f54495da99f6f3f7b1e74ccce9908737305af518ada45cfc90e7bf0"
+      },
+      {
+        "second": 210,
+        "file": "review-210.png",
+        "sha256": "27f4c03c3e31280ec9c69957d86afd0501523b6b9226376b48d7f4b6d81f48f5"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "bf0ffea63094417cb560b4b4b95cb7f25baf3b6bb58badadf2130e3a2399ec13"
+      },
+      {
+        "second": 270,
+        "file": "review-270.png",
+        "sha256": "86a82141646a2d0c94b027c801156d6ebbb9ac8acbad2fcb187a874b93319383"
+      },
+      {
+        "second": 288,
+        "file": "review-288.png",
+        "sha256": "a76afba6fd9c062826e48a753a5311173e6e337a1cc7f51dbc703b9bb2b24d05"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 180,
+        "text": "The source table has class intervals 10-20, 20-30, 30-40, 40-50 and 50-60, with frequencies 3, 6, 8, 4 and 5. Their class marks are 15, 25, 35, 45 and 55. The assumed mean is a = 35, and the source writes d_i = x_i - a."
+      },
+      {
+        "second": 288,
+        "text": "The source final column contains f_i d_i = -60, -60, 0, 40 and 100. It records sum f_i = 26 and sum f_i d_i = 20, then writes mean = a + (sum f_i d_i)/(sum f_i) = 35 + 20/26 = 35.77. These notes transcribe the source table and fraction grouping without changing the raw words."
+      }
+    ],
+    "reason": "All5complete unchanged English windows read. Independent language enp0.999884.11spreadsourceframes inspected and fullsize180288. All4internal boundaries detected source silence. Ordinary source-table and fraction-notation notes only;rawunchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 180,
+      "text": "The source table has class intervals 10-20, 20-30, 30-40, 40-50 and 50-60, with frequencies 3, 6, 8, 4 and 5. Their class marks are 15, 25, 35, 45 and 55. The assumed mean is a = 35, and the source writes d_i = x_i - a."
+    },
+    {
+      "second": 288,
+      "text": "The source final column contains f_i d_i = -60, -60, 0, 40 and 100. It records sum f_i = 26 and sum f_i d_i = 20, then writes mean = a + (sum f_i d_i)/(sum f_i) = 35 + 20/26 = 35.77. These notes transcribe the source table and fraction grouping without changing the raw words."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "d0863967d615b78566f524e921ce43000953e8fce5afdae3e9a62c7d0ce3f802"
+  }
+}

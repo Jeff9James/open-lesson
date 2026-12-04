@@ -1,0 +1,321 @@
+{
+  "id": "-cnLvevFyDo",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/cambridge-o-level-physics-cie/x0e04e0cb682fb793:nuclear-physics/x0e04e0cb682fb793:fission-and-fusion/v/nuclear-reactors-usefulness-and-safety",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-cnLvevFyDo.mp4/-cnLvevFyDo.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T23:53:36.312894+00:00",
+  "audioDuration": 464.074,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60424,
+      "text": "what do you think is the largest source of electricity around the world turns out that burning coal contributes to 35% of our electricity needs a distant second is natural gas at 22% basically burning coal and natural gas contributes to 57% of our electricity needs now if you want to imagine that imagine you have a bulb or a fan running for 10 hours okay and six of those hours were powered by burning coal or natural gas that's a lot isn't it now what is the problem with depending on coal and natural gas well burning these things causes a lot of pollution and that's really not good for the environment right okay the other issue is that both of these are non-renewable sources of energy what does that mean that means these will get over pretty soon how soon"
+    },
+    {
+      "startTime": 60424,
+      "endTime": 119618,
+      "text": "Well, as of now we still have some time. We have a few hundred years left, but considering the fact that our electricity needs are increasing, our energy needs are increasing, we can never say this may get over a little quicker than what we thought it would last, right? And so what we've been looking for for the past hundred years is alternate sources of energy. And one of the promising alternate sources of energy has been nuclear energy. Let me show you something interesting about nuclear energy. Let's say I have one ton of coal. The amount of energy that one ton of coal can produce is equal to the amount of energy that a tiny piece of uranium can produce. Yes. Now this may kind of make you think that uranium is always the better option, right? But it's not as simple as that. Let's stack them up together and compare them for a few factors. So"
+    },
+    {
+      "startTime": 119618,
+      "endTime": 180785,
+      "text": "when it comes to less pollution, uranium is the no-brainer, right? Because uranium is not burnt and it doesn't produce any harmful smoke or gases, whereas coal needs to be burnt and that burning produces a lot of harmful gases. When it comes to compactness of the fuel, uranium is compact, whereas coal is bulky. But when it comes to the cost of production of one unit of energy, coal is the winner here. Why? Coal is way, way, way cheaper and it takes much less amount of money to set up a coal power plant as compared to a nuclear power plant. And so coal costs less to produce the amount of energy. Now to the last point, risk. Both of these sources of energy have their own risk factors, but coal in some ways, when it comes to the production of energy part, coal is a lower risk option. Let me explain why."
+    },
+    {
+      "startTime": 180785,
+      "endTime": 239969,
+      "text": "Well, you see this picture of this person holding this piece of uranium in their hand? This is not a real picture. This is an AI-generated picture. Okay, it would be stupidity to hold uranium in your hand. Why is that? Well, uranium produces radiations that are harmful for us. Wait a minute, let me take a step back and explain what radiation actually is. Radiation is, you can think of it like an x-ray. Okay, so it's like an x-ray. Where certain rays are being produced, but these rays are not really visible. Okay, the only difference between an x-ray's radiation and the radiation from a uranium block or radioactive waste from nuclear reactors is that the radiation from nuclear reactors is a billion times more energetic. And so it can cause a lot of damage to tissues. Even x-rays, by the way, cause damage. If you"
+    },
+    {
+      "startTime": 239969,
+      "endTime": 300221,
+      "text": "went through say a hundred x-rays, you could have some amount of your muscles or tissues being damaged. Right? Whereas if you experienced radiation from say a nuclear power plant, even a minute or two or even 10 minutes of exposure can cause death. In fact, even less than 10 minutes can cause death. And it's not just death, radiation exposure can cause mutations in genes, which can cause future generations to be born with birth defects. It can cause a host of other diseases like cancer. It's something you don't want. Right? And so, because radiation is so harmful, we've got to be a little careful when we construct nuclear reactors. Now, in general, nuclear reactors work fine. Life goes on. But sometimes we have problems. And let me give you a few examples in history when we've had problems. So, in Fukushima, this is in Japan, this is the name of a place,"
+    },
+    {
+      "startTime": 300221,
+      "endTime": 360566,
+      "text": "There was an earthquake in 2011 and there was a nuclear reactor in Fukushima and this was what happened to the Fukushima reactor. The earthquake and the tsunami that was generated by the earthquake caused a lot of damage to the Fukushima reactor. Similarly, back in the 80s in a place called Chernobyl, this was in 1986, there was a technical failure at the Chernobyl nuclear reactor and this is a picture of the Chernobyl nuclear reactor a few days after the technical failure. Imagine, even a few days after the technical failure, smoke continued to rise from the reactor. It was that bad. So a small technical failure or an earthquake or a flood or a tsunami, things like these can cause issues in nuclear reactors and expose people to radiations. And that's why we've got to be careful. And obviously, we don't run a nuclear reactor without taking precautions, so I'll run you through some of those precautions that we take."
+    },
+    {
+      "startTime": 360566,
+      "endTime": 419470,
+      "text": "so this is a picture of the nuclear reactor this portion specifically is the reactor and within this reactor is the uranium which is our fuel this is actually the uranium now what happens is if there's a technical failure or if there's some kind of explosion that may happen we have something called an emergency cooling system which can immediately pour in water and cool the system down in the fraction of a second and and usually we use cold water or other coolants for this purpose the next system we have in place is called a containment building outside all of this we have a large concrete structure that protects this entire nuclear reactor so that even if there is some accident explosion or leak of radiation within the reactor The containment building will keep"
+    },
+    {
+      "startTime": 419470,
+      "endTime": 464074,
+      "text": "all this radiation inside will contain the radiation inside and this is how the containment building looks from the outside yeah we also have certain sensors which are very sensitive to any minor changes in the nuclear reaction even if there's a tiny change in the temperature or the time a tiny change in the rate of the reaction these sensors immediately go off and they stop the entire nuclear reaction within a fraction of a second all these systems work together to ensure that our nuclear reactors are safe and we can continue to produce electricity from them that's it for this video thanks for watching"
+    }
+  ],
+  "manifestSha256": "848cf64ec9fe6034b30308c0619928aee719b53bfa2d62b634b0e6756e88a843",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "facc72feb0d48228d6d5f37244fffb8e47674da8f7ef4de9c3ad697edb338bee",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "c65818ff97ca5193fac3086cb0eaba90eae3b8a967fefdc3733f75c4f8ab4c3d",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "5bd75a83ea9df3d29a28154908d0235dc7f1430f42c5f38754e1e665920afd49"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "2c42dbb432095793b87bdc17d322ad1672f13b305d3bcd2ef93d0e8556dff793",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "dfd5d62f97b3494c960389807c5b7201b568092f67641522ab4c60aa5e38bb75"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "0aab492972dd67137049d98e9144bb97ded6638dd1504fe4fe33b3c041996b48",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "0922f8749b6a71685ac7594faec0804ffbaf93065af3c5267d4b1d85a01b87d6"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "e3b157e949cb7ac86b31e39a4f4a339184019ca5ad9f8a687b4fa4c2b0186021",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "28d86dc9f758901bb6edb63926fa23ab097d04fcfaac568ed3dea29ca36d1828"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "a36de36c75d97eae19fa03019014e34d2effb1a0d3744681d8c69c3bfed495b0",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "be05ea4b82f160d644b7bf22532115239334d99f0154006db2deda03ed871ac0"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "f894ed653fe163a2b57c8e574cd4340c19ef2aabf1ad279669814b202bed868c",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "1d8c38df401ccf5198bed09c148cfdb3451f42b0810343d35b127af1a03f5d00"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "799e54bbb967fc1574d1e1b89f2bf7bd9b579b3f8cb4c8fd9587f51c30fba686",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "8d293a89bb0b167f31fea08a8ea601a6c82ed3e14efd612233537fe235fb9d2f"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "a5dbae6957e3637c46335b162e6c2faa1fc303e262e3db04361ee8bd4fb0ec39",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "de3775b0d8493bb2a7965cf452ed3186a98d331c9910d6cacecb395448809f68"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-cnLvevFyDo",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-cnLvevFyDo.mp4/-cnLvevFyDo.mp4",
+    "sourceVideoSha256": "51f575a4e5069f8f4bc23741350abdff539bc844c99589f0ab43f0d0d970419c",
+    "checkedAt": "2026-11-25T23:53:36.291040+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "c65818ff97ca5193fac3086cb0eaba90eae3b8a967fefdc3733f75c4f8ab4c3d",
+      "local-chunk-001.json": "2c42dbb432095793b87bdc17d322ad1672f13b305d3bcd2ef93d0e8556dff793",
+      "local-chunk-002.json": "0aab492972dd67137049d98e9144bb97ded6638dd1504fe4fe33b3c041996b48",
+      "local-chunk-003.json": "e3b157e949cb7ac86b31e39a4f4a339184019ca5ad9f8a687b4fa4c2b0186021",
+      "local-chunk-004.json": "a36de36c75d97eae19fa03019014e34d2effb1a0d3744681d8c69c3bfed495b0",
+      "local-chunk-005.json": "f894ed653fe163a2b57c8e574cd4340c19ef2aabf1ad279669814b202bed868c",
+      "local-chunk-006.json": "799e54bbb967fc1574d1e1b89f2bf7bd9b579b3f8cb4c8fd9587f51c30fba686",
+      "local-chunk-007.json": "a5dbae6957e3637c46335b162e6c2faa1fc303e262e3db04361ee8bd4fb0ec39"
+    },
+    "retainedTextSha256": "e69c0f984ad182f786b10f0b3df07c567ca35ab7d3d82659cf2a02a6f90ef53b",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "42be8112319c333b0cd15d0ba78a54388bffcf7fa65a8332abf84a46236ebe1a"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "3b32493da9a893812f9c585f85c760216923b79ebb6b97ee8829c8eaaeeec042"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "7f9fa9488601a596eed17a8527294dcdb3297541b843cd07628dfdf284e98536"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "a08c0b7b620e6920e9def8343efea6a6fdeec90eafc781104b9cd76d6d85979b"
+      },
+      {
+        "second": 80,
+        "file": "review-80.png",
+        "sha256": "437c328ac62d6cc3d133d8a07fcad552a28cb60a108d567ea75488061ada9663"
+      },
+      {
+        "second": 100,
+        "file": "review-100.png",
+        "sha256": "80184524d77315ed27acf3b3b6277a69142a7b1ea0440c9368fa7cf230dae334"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "85a39bf64082853cb264be8c1c3af6dde6f621e4cb5e8ad467331aafe31f3004"
+      },
+      {
+        "second": 140,
+        "file": "review-140.png",
+        "sha256": "d8017d98393958820f1dd53a134d4ea44df0d0c35b056559c51605a2212f67cb"
+      },
+      {
+        "second": 160,
+        "file": "review-160.png",
+        "sha256": "d539e02876b714f1972746a5dba4878d17f551085ce5798a60225ac8c52755b0"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "3eb7dc9df1a2c1d0573c0142a763ff9db03ba4767126ab086f11b86ff41c6cac"
+      },
+      {
+        "second": 200,
+        "file": "review-200.png",
+        "sha256": "efbd5c1b7c18948833c8f3b9328796ba133ac617ae4d64020990ad2dcd08b089"
+      },
+      {
+        "second": 220,
+        "file": "review-220.png",
+        "sha256": "0ed0e7f58a3667f9d5a6a11c6bedff86f3e60426cd08af4cd839e5b51f75e20e"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "757c3fb0a1bc6d320eb31d8b5ef52335a0fe87d28b779cfdf0f37cd4fe7bc721"
+      },
+      {
+        "second": 260,
+        "file": "review-260.png",
+        "sha256": "8b129fcc69f5fb7f54d560b5f020d60ab2bccaaad5f067876d98d0edd27051e5"
+      },
+      {
+        "second": 280,
+        "file": "review-280.png",
+        "sha256": "3cfd48a922955f57bd4c3ec46575deda1191b4719c5c99723c45553dd8223e5d"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "d7bf234959cde01e0ccd176c3b02e1768e999a4f100ef049dd59c6225403c6d5"
+      },
+      {
+        "second": 320,
+        "file": "review-320.png",
+        "sha256": "bd30e499f73c3c361ffcbe417e0f2f3ceadab08dc912ac6a0019a16558f64fb6"
+      },
+      {
+        "second": 340,
+        "file": "review-340.png",
+        "sha256": "bd350ace98804d4172a59950c29b92c7626cd52b237622c8ababccfd8d0b0333"
+      },
+      {
+        "second": 360,
+        "file": "review-360.png",
+        "sha256": "5324c207e1f85bc4654cff6cbe35c61b635ccdf79e5b78e3173ca10c0fba1a5a"
+      },
+      {
+        "second": 380,
+        "file": "review-380.png",
+        "sha256": "f4a42eddee7cea0dd7e55208d7554a5c7e560b29d63965187e147b6f2b6fe8d2"
+      },
+      {
+        "second": 400,
+        "file": "review-400.png",
+        "sha256": "a50fae7aed19238969ae05b1e8e21975a479b4caab9a17b46f58a95a2fdb590a"
+      },
+      {
+        "second": 420,
+        "file": "review-420.png",
+        "sha256": "28b6981409fb5fbe318c90c9e8738fec9a1525d24389222cc59e5505edddc751"
+      },
+      {
+        "second": 440,
+        "file": "review-440.png",
+        "sha256": "9aa0be1bc115c990c56b59d4ea931bd03be35303464577d39ecdb6637c170e12"
+      },
+      {
+        "second": 460,
+        "file": "review-460.png",
+        "sha256": "d5df7e9591b425d06504520edde90d348e99c876f067751d112dc4ea08a44f3f"
+      },
+      {
+        "second": 463,
+        "file": "review-463.png",
+        "sha256": "084b7c42340d01a7b83f202e750233a6acf2a293b43438741bcc26d61516d800"
+      }
+    ],
+    "sourceConflictNote": {
+      "attributionOnly": true,
+      "noChoiceMade": true,
+      "summary": "This is a transcript of a recording, not radiation-safety guidance. The radiation, health, reactor-safety, historical and energy-comparison statements below are the recording's claims and are not independently validated here. Do not use this page to assess an exposure or operate a reactor. The raw generated audio text remains unchanged, with no replacement physics or medical claims.",
+      "statements": [
+        {
+          "second": 80,
+          "text": "The recording gives coal 35 percent and natural gas 22 percent of electricity, combining them as 57 percent, and discusses resource availability. These figures and its time-dependent energy account belong to the recording; this page does not present them as current energy statistics."
+        },
+        {
+          "second": 180,
+          "text": "The source compares a pictured uranium piece with a tonne of coal, then compares pollution, compactness, cost and risk. Those comparisons and the fuel-image scale are the recording's presentation, not an independently validated energy or cost assessment. The narration identifies the hand-held uranium image as AI-generated."
+        },
+        {
+          "second": 260,
+          "text": "The recording compares uranium or reactor-waste radiation with X-rays using a billion-fold energy claim, and makes tissue-damage, short-exposure mortality and later health claims. Those are the recording's claims, not radiation-safety guidance or an independently validated health account. No safe exposure threshold, dose assessment or medical conclusion is supplied by this page."
+        },
+        {
+          "second": 340,
+          "text": "The source labels Fukushima with an earthquake in 2011 and Chernobyl with a technical failure in 1986, using them in its account of reactor incidents. This page preserves that account without independently validating the historical explanation."
+        },
+        {
+          "second": 440,
+          "text": "The final source sequence names emergency cooling systems, a containment building and sensor-driven automatic cutoff. The narration makes rapid-cooling, containment and shutdown assurances. These are attributed to the recording, not instructions for operating a reactor or an independently validated description of any facility's safety systems."
+        }
+      ]
+    },
+    "reason": "All8complete unchanged turbooutputsread. IndependentEnglishp0.999871.25spreadframes/full260400inspected.7internalcutssourcesilence. Independent213..263audio substantiates sourcehealthwording. Parenteditorialapproval20261126T052314+0530 prominentattributiononlynotradiationsafetyguidance/notindependentlyvalidated/rawunchanged/noreplacementphysicsmedical/noerrorclaims."
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "noChoiceMade": true,
+    "summary": "This is a transcript of a recording, not radiation-safety guidance. The radiation, health, reactor-safety, historical and energy-comparison statements below are the recording's claims and are not independently validated here. Do not use this page to assess an exposure or operate a reactor. The raw generated audio text remains unchanged, with no replacement physics or medical claims.",
+    "statements": [
+      {
+        "second": 80,
+        "text": "The recording gives coal 35 percent and natural gas 22 percent of electricity, combining them as 57 percent, and discusses resource availability. These figures and its time-dependent energy account belong to the recording; this page does not present them as current energy statistics."
+      },
+      {
+        "second": 180,
+        "text": "The source compares a pictured uranium piece with a tonne of coal, then compares pollution, compactness, cost and risk. Those comparisons and the fuel-image scale are the recording's presentation, not an independently validated energy or cost assessment. The narration identifies the hand-held uranium image as AI-generated."
+      },
+      {
+        "second": 260,
+        "text": "The recording compares uranium or reactor-waste radiation with X-rays using a billion-fold energy claim, and makes tissue-damage, short-exposure mortality and later health claims. Those are the recording's claims, not radiation-safety guidance or an independently validated health account. No safe exposure threshold, dose assessment or medical conclusion is supplied by this page."
+      },
+      {
+        "second": 340,
+        "text": "The source labels Fukushima with an earthquake in 2011 and Chernobyl with a technical failure in 1986, using them in its account of reactor incidents. This page preserves that account without independently validating the historical explanation."
+      },
+      {
+        "second": 440,
+        "text": "The final source sequence names emergency cooling systems, a containment building and sensor-driven automatic cutoff. The narration makes rapid-cooling, containment and shutdown assurances. These are attributed to the recording, not instructions for operating a reactor or an independently validated description of any facility's safety systems."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "e69c0f984ad182f786b10f0b3df07c567ca35ab7d3d82659cf2a02a6f90ef53b"
+  }
+}

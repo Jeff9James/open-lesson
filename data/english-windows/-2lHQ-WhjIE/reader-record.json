@@ -1,0 +1,257 @@
+{
+  "id": "-2lHQ-WhjIE",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/telangana-class-11-chemistry/x9b7e8a51d6b415bc:atomic-structure/x9b7e8a51d6b415bc:quantum-mechanical-model-of-atom/v/shapes-of-atomic-orbitals-p-and-d-orbital",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-2lHQ-WhjIE.mp4/-2lHQ-WhjIE.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T13:39:32.649450+00:00",
+  "audioDuration": 559.717,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 58421,
+      "text": "The p orbitals have a peculiar shape. It has a dumbbell shape. The l value is 1 and the ml values minus 1, 0 and 1. That means there are three possible orientations. Now let us look at the three orientations. The first one is the px. The dumbbell shape is present along the x as. The lobes are present along the x-axis. And the second one is the py in which the dumbbell shaped lobes are present along the y-axis. And the third one is the pz in which the dumbbell shaped lobes are present along the z-axis. So these are the three orientations of the p orbitals. Let us calculate the nodes in the p orbitals. You know what are nodes, strike."
+    },
+    {
+      "startTime": 58421,
+      "endTime": 119516,
+      "text": "Nodes are regions or planes where there is no probability of finding an electron. So the first type of node radial node for the 3p orbital can be calculated as N minus L minus 1. That is 3 minus 1 minus 1. N value is 3 for the 3p orbital. L value is 1. Hence it is only 1. Radial node is only 1. Another formula is N minus 2. So 3 minus 2 is 1. Again you got the number of radial nodes as 1. The next type is the angular node or the nodal planes which is given by the L value. L value is 1. Hence the number of angular nodes or nodal planes also will be equal to 1. Now let's look at the nodal planes for the px. So it is the yz plane."
+    },
+    {
+      "startTime": 119516,
+      "endTime": 180157,
+      "text": "and the psi square density along this plane is 0. For the py orbital it is the xz plane so that is the nodal plane where the psi square density is 0 and for the pz orbital it is the xy plane which is the nodal plane. Now let us see the radial nodes. Radial nodes so you can see this radial node is actually a radial distance at a radial distance from the nucleus you can see psi square density is 0. This is the region where the psi square density is 0. So such radial nodes also exist in the case of py and also pz."
+    },
+    {
+      "startTime": 180157,
+      "endTime": 239209,
+      "text": "we have a cross section of the p orbital here you can see the two lobes and there is this circle dotted circle it merely represents a radial distance and these regions you can see the faded regions it marks the regions where the size square is zero that is the probability density is approaching zero it means you cannot see electron here okay so this is what is known as radial node the orbitals the orbitals have l value equal to 2 therefore the possible orientations can be found out using ml values minus 2 minus 1 0 1 and 2 that means five orientations are possible let's look at orientations the first four"
+    },
+    {
+      "startTime": 239209,
+      "endTime": 298833,
+      "text": "have a double double shape. So these are the double double shaped orbitals. The first one is the dxy. The fourth lobes are present in between the x-axis and y-axis. In the case of dxz, the lobes are present in between the x-axis and z-axis. In the case of dyz, the lobes are present in between the y-axis and z-axis. So in the first three, dxy, dxz, and dyz, the lobes are present in between the axis. And in the fourth one, dx squared minus y squared, the lobes are present along the x-axis and y-axis. So it is present along the x-axis and y-axis. Now the fifth one is a slightly different."
+    },
+    {
+      "startTime": 298833,
+      "endTime": 359930,
+      "text": "There are two lobes and a ring at the center. So the two lobes lie along the z-axis. So these are the five orientations of the d orbitals. Nodes in the d orbitals. Let us calculate the radial and angular nodes for the 3d orbital. Radial node n minus l minus 1 is 3 minus 2 minus 1. Since the n value is 3 and the l value is 2. So no radial nodes. The angular node is given by the l value. l value is 2. So there are two angular nodes or two nodal planes will be there. For the d x y orbital you can see the x z and y z plane. x z. This is the x z plane and the y z plane. Y, Z plane are the nodal planes."
+    },
+    {
+      "startTime": 359930,
+      "endTime": 420151,
+      "text": "For the dxz, it is the xy and yz plane. And for the dyz, it is the xy and xz plane. But in the case of dx square minus y square, the loops are present along the x-axis and y-axis. So the planes are, the nodal planes are actually diagonal planes. Diagonal planes and they pass along the x-axis and y-axis. And for the fifth one, you can see cone-shaped, isn't it? Cone-shapes, these cone-shapes are nodal cones. So in this cone-shaped region, the size square is 0 or the probability of finding the electron is 0. So two nodal cones along the z-axis and xy plane. So these are the"
+    },
+    {
+      "startTime": 420151,
+      "endTime": 480408,
+      "text": "various angular nodes for each of these orientations we have learned how quantum numbers decides the size shape and orientation of the various atomic orbitals now we have a new word here degenerate degenerate orbitals these are orbitals having same energy same n and L values except for hydrogen in the case of hydrogen 2s and 2p despite having different L value have the same energy this is because hydrogen has only a single electron in its atom therefore there is no electron electron repulsion and there is no shielding effect as well but for all other atoms multi-electron systems it is not so okay for such atoms you can say that the orbitals like 2px 2py 2pz They are the different orientations of the p orbitals."
+    },
+    {
+      "startTime": 480408,
+      "endTime": 539175,
+      "text": "but belongs to the same energy level same principal quantum number 2 these are degenerate likewise the five orientations of the d orbitals belonging to the third energy level they all have the same principal quantum number as well as the azimuthal quantum number these are degenerate but if you take 2s and 3s they have the same n value but the n value is different 2s belongs to the second energy level and 3s belong to the third energy level they are not degenerate so these are the degenerate orbitals orbitals having same energy in today's class we learned about the shapes of p orbitals and d orbitals P-orbitals, P-orbitals is dumbbell shaped."
+    },
+    {
+      "startTime": 539175,
+      "endTime": 559717,
+      "text": "d orbital is double dumbbell shaped. We also learned to calculate the number of radial nodes and angular nodes and p and d orbitals and we also learned about degenerate orbitals that means orbitals having same energy."
+    }
+  ],
+  "manifestSha256": "3159559f799877dcfd1e32347606811bb41bbb38b71270940e3e6b7a6ebb311b",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "d8720d4eb75e17b16fffe6ab07d60e891f58cef85548972998a77d3380b730b5",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "2bde3da6da85366a4cddfee9a0742fa3daffdcd6e3c32731f6922a6bc6ad6bac",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "1eeb1e19bafb5a992633e47b063bb78886247ba17c65c3155745ca615f9dbdc0"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "f3322d83ef8f38e30d57df6185a68b6ddcd1971bc51820308b4983be06355db3",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "f3aab2cd65abeeb7626578915905295cffd6e46ae877661f44e9b65c9664f23b"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "e871a670d11ba789cd640e3e53989cddf06664dcfa9c69a9d76f666a233fe9a1",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "ba8c227c73537341fdc461d57ea6909f8b37f85123159cf3b6c0da70dbe27874"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "5849ae3184609489f3b7abfb60a95503ab05e13d5ef34aad3113684052d0c92e",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "bac38a76f62f8f5ee7481839e55912fed36da7acb8e871c1fbea2d0fcfcbbf7b"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "edb5e61d8871c227deedad89b9fb292053ebdb8be1a07cc306e26b0d54751d4c",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "a25a318411d3fc6f0ee2ccb34615a147955488e691c8719309843fe82e1a5788"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "318f7f06149002e2390dc8962736e922687d202e03d7e6e07bfecf3fa6414f55",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "30e83cf7d5e907845fd949f67719163f2bbb5e67c63fd675eb87b76db6860d8a"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "9e376135c109db76f30cfc75adc042c0a097a19a446c5ef929bcd6b4f402afee",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "2762e937431a15100d574abb2d09c49f6d24fb7e3d37965a8c4ac574e0e6589b"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "fdad2f79f2fc2f9c868abade06afb58d1f5d053bfbbca7fce2334ec0c7669149",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "cf9f308a8b06efadf7ce3cd722727b31996504b109f98a35036c9a64c2c15d7d"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "2463c3a2e919db14f8158154ad8f1ae30c187778c24cbfd2db73353439dd0ff4",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "25440bd40c2690fd23d9b3aae90d75440a49a23defde6505ba2694add83a9495"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "3017628d63bb4797d0e1f7423bd615da2cb4b50f8f84c69949c0e79a348b9d18",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "094b48bbcec70a246c814116fd1920887696c2955c1a135372987dec4ee63444"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-2lHQ-WhjIE",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-2lHQ-WhjIE.mp4/-2lHQ-WhjIE.mp4",
+    "sourceVideoSha256": "18f8514868ff58380095770b223a1fa35f9d84d72f5c0477f224fe8432159097",
+    "checkedAt": "2026-11-25T13:39:32.642716+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "2bde3da6da85366a4cddfee9a0742fa3daffdcd6e3c32731f6922a6bc6ad6bac",
+      "local-chunk-001.json": "f3322d83ef8f38e30d57df6185a68b6ddcd1971bc51820308b4983be06355db3",
+      "local-chunk-002.json": "e871a670d11ba789cd640e3e53989cddf06664dcfa9c69a9d76f666a233fe9a1",
+      "local-chunk-003.json": "5849ae3184609489f3b7abfb60a95503ab05e13d5ef34aad3113684052d0c92e",
+      "local-chunk-004.json": "edb5e61d8871c227deedad89b9fb292053ebdb8be1a07cc306e26b0d54751d4c",
+      "local-chunk-005.json": "318f7f06149002e2390dc8962736e922687d202e03d7e6e07bfecf3fa6414f55",
+      "local-chunk-006.json": "9e376135c109db76f30cfc75adc042c0a097a19a446c5ef929bcd6b4f402afee",
+      "local-chunk-007.json": "fdad2f79f2fc2f9c868abade06afb58d1f5d053bfbbca7fce2334ec0c7669149",
+      "local-chunk-008.json": "2463c3a2e919db14f8158154ad8f1ae30c187778c24cbfd2db73353439dd0ff4",
+      "local-chunk-009.json": "3017628d63bb4797d0e1f7423bd615da2cb4b50f8f84c69949c0e79a348b9d18"
+    },
+    "retainedTextSha256": "75ff8c6c1e97d819945e1a7e714e7e0def35664fa199f8060018f29ec1a63429",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "dc2ae3a9e8cf38dda78a3ee626b24ed7ddc97cf0ca4a036597149a91dcae5e1c"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "7203fb050a994b8b23f0a3086baeb911e6d12e4fcc9430a023bb2cb30cd252e3"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "0916b40912723782301af5bd3b696c1f7704dda19acf93992e41ba80d537c08e"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "045e3efc9eb4ad61df6d955642a9c543d7cf80adb6c983ecf07c7c4afd4e3e0f"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "93d9c323eac94f691918af1d6f0622808f0650ed788058e7abfa65a914f87aec"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "1e5c9808c8df5be8ad6b9a32b9a9ba5c9d61be5bfa102d3bcf02f505cb360cde"
+      },
+      {
+        "second": 360,
+        "file": "review-360.png",
+        "sha256": "eef75723e79c72972183fd512793018ca767f762c04f2a334cfde88e35b0c9ac"
+      },
+      {
+        "second": 420,
+        "file": "review-420.png",
+        "sha256": "2315606c59fa7478c22525e42c774e9d3a1bb9ff790b08c022858f07626c9ea4"
+      },
+      {
+        "second": 480,
+        "file": "review-480.png",
+        "sha256": "d2132f25bfa29d3f130efa24c562f2870f1deb2a2a6d23f18916a74b20fc6e33"
+      },
+      {
+        "second": 540,
+        "file": "review-540.png",
+        "sha256": "7b39aa5b4cf18b5d2352d8e9414685ef0978892b3b3ff2dbaf0f010d86f8f161"
+      },
+      {
+        "second": 558,
+        "file": "review-558.png",
+        "sha256": "25afec06f2926d6b64cb701e43043c4660bf6a1422586c37cb997ab187d0b4a4"
+      }
+    ],
+    "sourceConflictNote": {
+      "noChoiceMade": true,
+      "summary": "Two source passages have mismatched labels or ambiguous geometry wording. The notes attribute them to the source without choosing a repair. Raw audio recognition remains unchanged.",
+      "statements": [
+        {
+          "second": 180,
+          "text": "The slide calculates radial nodes for 3p as n - l - 1 = 3 - 1 - 1 = 1, while the pictured orbitals are labelled 2p_x, 2p_y and 2p_z. These are distinct source labels, not silently reconciled here. The displayed p-orbital nodal planes are YZ, XZ and XY respectively."
+        },
+        {
+          "second": 420,
+          "text": "The source calls the d_(x squared - y squared) nodal planes diagonal but also describes them as along X and Y axes. It labels d_(z squared) with two nodal cones and adds along Z axis and XY plane. This note attributes those descriptions to the source and flags the axis wording as ambiguous, not a precise geometric definition. No replacement geometry is supplied."
+        },
+        {
+          "second": 480,
+          "text": "The source heading is Degenerate orbitals, with orbitals having same energy. It lists 2s and 2p for hydrogen and separately lists 2p_x, 2p_y and 2p_z. These source labels clarify the notation only."
+        }
+      ]
+    },
+    "reason": "All10complete unchanged English windows read. Independent language enp0.999919.11spreadsourceframes inspected and fullsize180420480. All9internal boundaries detected source silence. Parent19:06approved two source-conflict notes at180420 without replacementphysics;rawunchanged.480ordinarysource-labelnote."
+  },
+  "sourceConflictNote": {
+    "noChoiceMade": true,
+    "summary": "Two source passages have mismatched labels or ambiguous geometry wording. The notes attribute them to the source without choosing a repair. Raw audio recognition remains unchanged.",
+    "statements": [
+      {
+        "second": 180,
+        "text": "The slide calculates radial nodes for 3p as n - l - 1 = 3 - 1 - 1 = 1, while the pictured orbitals are labelled 2p_x, 2p_y and 2p_z. These are distinct source labels, not silently reconciled here. The displayed p-orbital nodal planes are YZ, XZ and XY respectively."
+      },
+      {
+        "second": 420,
+        "text": "The source calls the d_(x squared - y squared) nodal planes diagonal but also describes them as along X and Y axes. It labels d_(z squared) with two nodal cones and adds along Z axis and XY plane. This note attributes those descriptions to the source and flags the axis wording as ambiguous, not a precise geometric definition. No replacement geometry is supplied."
+      },
+      {
+        "second": 480,
+        "text": "The source heading is Degenerate orbitals, with orbitals having same energy. It lists 2s and 2p for hydrogen and separately lists 2p_x, 2p_y and 2p_z. These source labels clarify the notation only."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "75ff8c6c1e97d819945e1a7e714e7e0def35664fa199f8060018f29ec1a63429"
+  }
+}

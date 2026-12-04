@@ -1,0 +1,140 @@
+{
+  "id": "7eNajSZwtxA",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/br-math-class-10/x17b5da332e0084e4:areas-related-to-circle-ncert-new/x17b5da332e0084e4:areas-of-sector-and-segment-of-a-circle/v/partial-circle-area-and-arc-length-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/7eNajSZwtxA.mp4/7eNajSZwtxA.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-27T10:51:48.503816+00:00",
+  "audioDuration": 179.0490625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 61427,
+      "text": "Find the area of the semicircle. So pause this video and see if you can figure it out. So let's see we know that the area of a circle is equal to pi times our radius squared. So if we think about the entire circle, what is the area going to be? Well, they tell us what our radius is. Our radius is equal to 2. So the area if we are talking about the whole circle it would be equal to pi times 2 squared pi times 2 squared 2 squared is of course 2 times 2 which is equal to 4. So our area is going to be equal to 4 times pi. Now I wouldn't put 4 pi here because that would be the entire circle. They want the area of just the semicircle of just this region right over here. Well, the semicircle is half of the circle. So I want the area of the semicircle. This is going to be half this. So instead of 4 pi it is going to be 2 pi square units."
+    },
+    {
+      "startTime": 61427,
+      "endTime": 120841,
+      "text": "That's the area of the semicircle. Let's do another example. So here, instead of area, we are asked to find the arc length of the partial circle. And that we have here in this bluish color right over here. Find this arc length. And you can see this is going 3/4 of the way around the circle. So this arc length is going to be 3/4 of the circumference. So, what is the circumference? Well, we know the circumference is equal to 2 pi times the radius. So, they tell us what the radius is. It's equal to 4. So our circumference is equal to 2 pi times 4. Let's see. We can just change the order in which we multiply. So it's 2 times 4 times pi. This is going to be equal to 8 pi. This is going to be equal to 8 pi. Now that is the circumference of the entire circle."
+    },
+    {
+      "startTime": 120841,
+      "endTime": 179049,
+      "text": "If we care about this arc length, it's going to be the 3/4 times the circumference of the entire circle. So 3/4 times 8 pi. What is that going to be? Well, what's 3/4 times 8? Well, 3 times 8 is 24 divided by 4 is 6. So this is going to be equal to 6 pi. 6 pi. Another way to think about it, 1/4 of 8 is 2, so 3/4 is going to be 6. Or another way to think about it is 1/4 of 8 pi is 2 pi. And so 3 of those is going to be equal to 6 pi. So the arc length of the partial circle is 6 pi. And once again, we knew that because it was 3/4 of the way around. The way that I knew it was 3/4 is that this is a 90 degree angle. This is 90 degree angle which is 1/4 of the way around the circle. So the arc length that we care about is 3/4 of our circumference."
+    }
+  ],
+  "manifestSha256": "afaf64639945e580c548110e413775bb35dd95ab7ee40c23bf085a928a610575",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "0089f2d1204717ed1998c8be8a8fa7a1213011eef3d21ffb0814bd3baaf1fdae",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "29160117e3c5d84c3bac61d4c94c4eed6cad26e0f1cf504c403ee17037c03902",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "36c026205a1c9fe13f70c903813d0e856df73c782ce3ecb929c331278e8aaecd",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "81725c3aef09401f2e093cefdacc4c807e457fad10f2b38346ba499bc7fa0206",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "0c83ee6bde61db67bce63af6c0315f27e1b71ae72f4f23817f582d38cabf6768",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "5019c2ec0d9f114614ed98092420906e9b5788d74c6045795203e33384d7f2e9",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "3dddbe10aef53028d3efb304c2314d3daaeab92324e0c772ba6d608adc5db65c",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "turbo-chunk-002.json",
+        "rawSha256": "bf278e439b81877ed5eddad29cba4c489b5d54b891a534de759222923c259b49"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "7eNajSZwtxA",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/7eNajSZwtxA.mp4/7eNajSZwtxA.mp4",
+    "sourceVideoSha256": "46af764ab73c0763b0ce0de05d76a9e4932a7cbf4873973b15e865e3eaabcb03",
+    "checkedAt": "2026-11-27T10:51:48.501611+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "29160117e3c5d84c3bac61d4c94c4eed6cad26e0f1cf504c403ee17037c03902",
+      "medium-chunk-001.json": "81725c3aef09401f2e093cefdacc4c807e457fad10f2b38346ba499bc7fa0206",
+      "medium-chunk-002.json": "5019c2ec0d9f114614ed98092420906e9b5788d74c6045795203e33384d7f2e9"
+    },
+    "retainedTextSha256": "d0abbdf89a20ccdd20e93cea33af09b4fb7b7bac7bf0458b3765373a866b74af",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-001.png",
+        "sha256": "e1fe7e212f376ee8566d70e3d2e76328ad200ee08a9b778fecda53e5e0c54258"
+      },
+      {
+        "second": 22,
+        "file": "review-022.png",
+        "sha256": "992d8f3a7b832a57b7c94c5b5e730613cd58da16f8e26a995805f1e444be5592"
+      },
+      {
+        "second": 44,
+        "file": "review-044.png",
+        "sha256": "6cac3ab8a8523ede46f2f2905bca4fd1ec62e20d59da33e836ea7442632692bc"
+      },
+      {
+        "second": 67,
+        "file": "review-067.png",
+        "sha256": "8190bc53834614f06bc85ebabde2290a3d6a888aba768986610eb10c67476020"
+      },
+      {
+        "second": 89,
+        "file": "review-089.png",
+        "sha256": "8efdac675a143561ddbc60b04c09df4e6f4c8b349ad086ecd9626f6f390a8e7d"
+      },
+      {
+        "second": 111,
+        "file": "review-111.png",
+        "sha256": "d95679c89974cec07c9cfa0d48d1239b6a7e04acaf66047d78a36da844cdb00a"
+      },
+      {
+        "second": 134,
+        "file": "review-134.png",
+        "sha256": "b34790a29df22ac60b1615769483c14afdc667164b79bf75439a0ab45c691a5a"
+      },
+      {
+        "second": 156,
+        "file": "review-156.png",
+        "sha256": "16ffef7c4f6fd847ef41a4a753af0eb95af21ce9e06d80a6ecec411c57bea344"
+      },
+      {
+        "second": 178,
+        "file": "review-178.png",
+        "sha256": "7a5654d3e58903b9224420a46d13598db6c66dfdc4344f1e10f29fdffde1d20e"
+      }
+    ],
+    "reason": "Full independent audio000001002 and nine source frames including fullsize178 reviewed. All three medium windows match the complete instructional explanation and math. Semicircle with radius2 has area2pi; three quarters of circumference for radius4 is6pi. Final angle and fraction explanation matches source, with focused002 audio recheck. Whole raw windows unchanged, turbo002 retained, no patches."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "d0abbdf89a20ccdd20e93cea33af09b4fb7b7bac7bf0458b3765373a866b74af"
+  }
+}

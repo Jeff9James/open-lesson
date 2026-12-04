@@ -1,0 +1,155 @@
+{
+  "id": "-aLZFqq0Pbk",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/internal-courses/staging-content-lifeboat/kls-math-playground/sq-roots-b/v/squaring-numbers-intro",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-aLZFqq0Pbk.mp4/-aLZFqq0Pbk.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T05:47:28.878227+00:00",
+  "audioDuration": 68.8471875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 29032,
+      "text": "- If someone were to ask you to square a number, what they want you to do is take that number and multiply it by itself. So for example, imagine someone asked you to square the number three. What they want you to do is take three and multiply it by itself. That's what it means to square a number. So squaring three, we get three times three, which equals nine."
+    },
+    {
+      "startTime": 29032,
+      "endTime": 61269,
+      "text": "The way we write 3 squared is a little bit different than just 3 times 3. Well, actually it's quite a bit different. Here's how you do it. Another way to write 3 times 3, or 3 squared, is 3 with a little 2 above it. 3 with a little 2 above it, we read that as 3 squared, and it's the exact same thing as 3 times 3. So let's try another one. Let's try 4 squared. 4 squared would be written like this: 4 with a little 2 above it."
+    },
+    {
+      "startTime": 61269,
+      "endTime": 68847,
+      "text": "And all that means is 4 times 4, which equals 16."
+    }
+  ],
+  "manifestSha256": "ecc10c7da460d59a146b62cbcef3ba454499ad0a20cdc959ae483be3262925c9",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "b38783ea21e9c9108ddcb4675e45586c5c73403713a776a8665d5dd43275f34e",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "3b4d24b3db2ee6ef75fb10777250fed4ac9fcfa0a0fb714234f340cecc4c4bb1",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "7ea135542a14476e252645b6347c6617a45897a8ce05c38e8b2a4dbca0a6d462"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "8691519d3542c64cf4baab19b9f0a0a76bf148cd6a74b5a8d79c88a610cad6e0",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "adf3990a9f730abdb0eb5489caabd1d27bccd2e9ac7aef8b1384a3db9dae439a"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "a3e34b1289870ff23f2f7fe70c7c4fb9d9bda5e7e50fda9210d43425ddd3b29b",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "4709144eb043bb79b310c262a4ac8117b50fc6986b76b6007816ba6e56c0b13f"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-aLZFqq0Pbk",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-aLZFqq0Pbk.mp4/-aLZFqq0Pbk.mp4",
+    "sourceVideoSha256": "c5cde4e808cd6202df43e5fbc9df7dc51e3b284e32e27d4beeabdbdc854edbac",
+    "checkedAt": "2026-11-25T05:47:28.877599+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "3b4d24b3db2ee6ef75fb10777250fed4ac9fcfa0a0fb714234f340cecc4c4bb1",
+      "local-chunk-001.json": "8691519d3542c64cf4baab19b9f0a0a76bf148cd6a74b5a8d79c88a610cad6e0",
+      "local-chunk-002.json": "a3e34b1289870ff23f2f7fe70c7c4fb9d9bda5e7e50fda9210d43425ddd3b29b"
+    },
+    "retainedTextSha256": "827ed3f8be52a3ff7976ab8d9bd1412b560f749847ae2ceaf04ca686957777e0",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "0b13527d1e408a3d87fd22475cc2e140f2e8b0ca351428e97cb470cf52551b22"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "14c2aa40e1388fa5def55eb2df9ca66bd7e801d931bd77a0cb8304d3b0af6871"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "8716f7ae9c324f178ed2e5e06aa7982c452407cdb8f6aaadbdab71fec5a354d5"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "fe08261183b1305f503f5a6aa026c7022555680fb0e937c0921c9ea36757f1f3"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "2011eb6b3c60bed943e722ce69c8378f4cf880abbbc3ffd5933006615ffd31d6"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "8bae39700635accf22ef2afdcab69d174432a03a859fad44e966270c2d849c26"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "ddbc2c7589b0fbf86d695fed77a8532b76421ab6154b07d87df39f121cec6c30"
+      },
+      {
+        "second": 68,
+        "file": "review-68.png",
+        "sha256": "b0e51457e241b1babd278d4115a76de6145a31f785d74fe900e7c1134e05fe14"
+      },
+      {
+        "second": 68.7,
+        "file": "review-68.7.png",
+        "sha256": "ed3d9b993d3fc5ca72e5c04671635eca60e362a5093836e8ac3227d5c25175be"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 30,
+        "text": "The source board shows 3 \u00d7 3 = 9. Squaring three means multiplying three by itself."
+      },
+      {
+        "second": 60,
+        "text": "The source board writes 3\u00b2 = 3 \u00d7 3. The small raised 2 is the exponent read aloud as squared."
+      },
+      {
+        "second": 68.7,
+        "text": "The final source image shows 4\u00b2 = 4 \u00d7 4 followed by an equals sign, while the narration gives the result sixteen. The written answer is not completed before this source recording ends."
+      }
+    ],
+    "reason": "All three complete unchanged English decoder windows read. Independent opening confirms English. Nine spread source frames inspected,including multiplication,superscript notation and the final incomplete written equality. Existing source-board notes clarify notation and distinguish spoken sixteen from the unfinished board without changing raw text."
+  },
+  "boardCorrections": [
+    {
+      "second": 30,
+      "text": "The source board shows 3 \u00d7 3 = 9. Squaring three means multiplying three by itself."
+    },
+    {
+      "second": 60,
+      "text": "The source board writes 3\u00b2 = 3 \u00d7 3. The small raised 2 is the exponent read aloud as squared."
+    },
+    {
+      "second": 68.7,
+      "text": "The final source image shows 4\u00b2 = 4 \u00d7 4 followed by an equals sign, while the narration gives the result sixteen. The written answer is not completed before this source recording ends."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "827ed3f8be52a3ff7976ab8d9bd1412b560f749847ae2ceaf04ca686957777e0"
+  }
+}

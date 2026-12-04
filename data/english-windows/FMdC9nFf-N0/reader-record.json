@@ -1,0 +1,238 @@
+{
+  "id": "FMdC9nFf-N0",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:vector-algebra-ncert-new/x6f66cbee9a2f805b:cross-product-of-vectors-1/v/cross-product-in-component-form",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/FMdC9nFf-N0.mp4/FMdC9nFf-N0.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T06:37:33.762363+00:00",
+  "audioDuration": 314.653625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 29919,
+      "text": "Let's move to vectors which are not unit vectors. We have these two vectors, A vector and B vector. This is 2i cap plus 3j cap plus 4k cap. And B vector is I cap plus 2j cap plus 3k cap. Now let's find the cross product, A vector cross B vector. And I'm going to show you what the cross product is. And then we'll see together where that comes from. So A vector cross B vector, that's equal to the determinant of I cap, j cap, k cap, 2, 3, 4,"
+    },
+    {
+      "startTime": 29919,
+      "endTime": 60019,
+      "text": "that's 2 3 4 and then 1 2 and 3 this is 1 2 and 3 so i cap j cap k cap the components of a vector and the components of b vector the resultant of this determinant is going to give us a vector cross b vector so let's find it so let's open it from the first row i cap times 9 minus 8 minus j cap times 6 minus 4 plus k cap times 4 minus 3."
+    },
+    {
+      "startTime": 60019,
+      "endTime": 90389,
+      "text": "So, this is I cap - 2j cap + k cap. So this is the cross product of A and B. This vector is going to be perpendicular to both A and B. Now where did this come from? Let's understand. Similar to dot product, we use distributivity and multiplying with a scalar. Distributivity says A vector cross B vector + C vector that's equal to A vector cross B vector + A vector cross C vector. This works the same as what we see in real numbers."
+    },
+    {
+      "startTime": 90389,
+      "endTime": 119561,
+      "text": "a times b plus c is equal to a times b plus a times c and multiplying with the scalar means that the constant this real number can come out a vector cross lambda b vector that's equal to lambda times a vector cross b vector so the lambda can come out using these two and whatever we know about the unit vectors we can now evaluate a vector cross b vector so let's do that a vector cross b vector so let's take this term by term"
+    },
+    {
+      "startTime": 119561,
+      "endTime": 149327,
+      "text": "The first is 2i cap cross i cap. So that's 2 times i cap cross i cap. Then we have 2i cap cross 2j cap. That's 2 times 2, 4i cap cross j cap. Then we have 2 times 3, 6i cap cross k cap. Then we have 3j cap cross i cap. 6j cap cross j cap. 9j cap cross k cap. 3 more. 4k cap cross i cap. 8j cap cross j cap."
+    },
+    {
+      "startTime": 149327,
+      "endTime": 178332,
+      "text": "k cap cross j cap and 12 k cap cross k cap now some of these are 0 some of these are easy to evaluate pause the video take this forward ok so the first one i cap cross i cap that's 0 this is also 0 and this is also 0 these are collinear vectors but the rest of them will get some value so this is 0 i cap cross j cap that's k cap so this is 4 k cap"
+    },
+    {
+      "startTime": 178332,
+      "endTime": 210398,
+      "text": "i cross k that's - j so this is -6 j cap j cross i that's -k so that's -3k cap this is 0 j cross k is i so that's 9i cap k cross i is j that's 4j cap k cross j is -i so that's -8i cap and this again is 0 so if you sum all of them you'll get 9-8i cap 9-8i cap -6-4jcap"
+    },
+    {
+      "startTime": 210398,
+      "endTime": 239993,
+      "text": "-6-4j cap +4-3k cap +4-3k cap So you got the exact same result. Now we can write this in determinant form and this is how we prove that this works. In general if you have two vectors a vector and b vector and they are a1i cap + a2j cap + a3k cap and b1i cap + b2j cap + b3k cap, their cross product can be written as this. Determinant of ij k a1a2a3 b1b2."
+    },
+    {
+      "startTime": 239993,
+      "endTime": 269210,
+      "text": "Now before we wrap up, let's quickly look at why the distributivity works for cross products. So we have to prove that the distributive property of cross product over addition works. A cross B+C = A cross B + A cross C. Let's take some generic vectors. A vector is A1 i cap + A2 j cap + A3 k cap. B vector has B1, B2, B3 and C vector has C1, C2 and C3. Now let's take B+C first. So B+C."
+    },
+    {
+      "startTime": 269210,
+      "endTime": 299726,
+      "text": "is b1 + c1 i cap + b2 + c2 j cap + b3 + c3 k cap. Now let's take the cross product of A with b + c. So A x b + c that's going to be the determinant of ijk a1a2a3 b1 + c1 b2 + c2 b3 + c3. And here we can split this determinant at row 3. We have ijk a1a2a3 b1 b2 b3 + ijk a1a2a3 c1 c2 c3."
+    },
+    {
+      "startTime": 299726,
+      "endTime": 314654,
+      "text": "So, this determinant is the sum of these two and look at this. This is the cross part of A and B and this is the cross part of A and C. So this is how we can prove that A x B + C = A x B + A x C."
+    }
+  ],
+  "manifestSha256": "38e612feefc28f24157ae6274bc58f19711c5b22b34b75f4eb23b54e78830d6a",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "becd639b3e67a7f79a41f3922bc072799f2823551966d10ff815f23d9f34fe7a",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "b5f715e8983f3c6b4ab37588bcb082c5b8046a73f77d104b3a2eabbb41a5ccd5",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "32bd0ace1e757cad2da341352a8445a9af0b6304a98cd2ac449e2aade2745e69"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "4b734d704e7ef45f848efc96a42ed846416cc7676a109a6705671209b14c3b3c",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "7cdc63f7ae9d965e214e2ef20d63514979a0b1858d4c3fab71983cce94122ae0"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "9368fd3494d252ac54e64a3dae26ce1918873628412d5f1a9934175b0a6b88ba",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "8ceecf10aa94effcf38ddddd2d09ea9c06f8735e41b34e7d17f72e98f933a146"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "11a0362d69c43f5d5a7ff45de3e3aaceba0b3b8eab6b5b2ab6d0b702f8ad5b65",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "0b2d00e71ce211342ebbad6853de3998e199f209fa505f35ea656a2f2e3fb8cd"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "12944ff239083cc32940158b17d36397358287c78ea99a9f65832efd9cb4c59c",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "6c0dc8740674c15223e61a75c1b8307bb3cd7567044b95c9dd7507618e0921c4"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "c97aabb70fc9e0aebdf28ea3c034c03a5847b0f50090270a4f6387690b49043f",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "bc860d0aa5be00049d7c15c09ed46e870ed25cb4999b1ebe001da273e8b85025"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "622084f4519e7fce3367dc3bd24b60a58d4b0b8b3acd9f8470ce0cfd7ff24873",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "9d21d2869c5809300fcdcb21e1c9e91d4b3653c8747f5eb2e66b11047594bf93"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "7fc894b9892ab999fd119efdec1da03d2a60788bbfc177b1529d7de30fc257ea",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "64bbb914f94b279175ca44b0b627d18b1b3aeda012a2ac5d317a3de641882008"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "92ffbe6b05fa74f99d220476c119044d4f0a61b1e33139bca73c6d8cfad62197",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "afd9f4843629d849e1690861468f06f035d6c5f9da5b034b138b0f0af2e1f802"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "b3e670b21c7c37093089b7421bade358918105bb2c7d7cb258afcddd3642e839",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "be9ffa598fa47816a0aada1eaafee6d7c2f5079274e0fae85feda890f2b4e8d7"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "efead76a55de7015ca1d315d71d2e85ff794a21af38c93eab75a9056b66995fe",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "99ade050cff53b9635e23b3bdccc532ceb296eab759fa6b5e37d669d9f108af0"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "FMdC9nFf-N0",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/FMdC9nFf-N0.mp4/FMdC9nFf-N0.mp4",
+    "sourceVideoSha256": "4bc7d006c568fec8e6b8bf81b1d8560aaf3015884f02973ee4cd212c1e210c1a",
+    "checkedAt": "2026-11-24T06:37:33.751627+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "b5f715e8983f3c6b4ab37588bcb082c5b8046a73f77d104b3a2eabbb41a5ccd5",
+      "local-chunk-001.json": "4b734d704e7ef45f848efc96a42ed846416cc7676a109a6705671209b14c3b3c",
+      "local-chunk-002.json": "9368fd3494d252ac54e64a3dae26ce1918873628412d5f1a9934175b0a6b88ba",
+      "local-chunk-003.json": "11a0362d69c43f5d5a7ff45de3e3aaceba0b3b8eab6b5b2ab6d0b702f8ad5b65",
+      "local-chunk-004.json": "12944ff239083cc32940158b17d36397358287c78ea99a9f65832efd9cb4c59c",
+      "local-chunk-005.json": "c97aabb70fc9e0aebdf28ea3c034c03a5847b0f50090270a4f6387690b49043f",
+      "local-chunk-006.json": "622084f4519e7fce3367dc3bd24b60a58d4b0b8b3acd9f8470ce0cfd7ff24873",
+      "local-chunk-007.json": "7fc894b9892ab999fd119efdec1da03d2a60788bbfc177b1529d7de30fc257ea",
+      "local-chunk-008.json": "92ffbe6b05fa74f99d220476c119044d4f0a61b1e33139bca73c6d8cfad62197",
+      "local-chunk-009.json": "b3e670b21c7c37093089b7421bade358918105bb2c7d7cb258afcddd3642e839",
+      "local-chunk-010.json": "efead76a55de7015ca1d315d71d2e85ff794a21af38c93eab75a9056b66995fe"
+    },
+    "retainedTextSha256": "56309c009b20ce2698852cd088cae772c5ddebdf9d60d5eae52a5349c7614615",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "703d8fb8e71ff1a248f8c0410d366fe51cd98f289956b1a92029906dd9874a85"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "a4e492467d00b0245ce3a1cd34d3e344f6db3c3384264931a89090e1be518c41"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "ea6c43307a9de0a92504cda05b9fce25d91418bb30c5be6feec7bb02eca82569"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "de81d0c67efc84560b14aa4bcf0ab3853982074a9fb614e9e553925e9b8cf24d"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "4b79e907ca9c67a408733dd47669e41bfefd6f95e59bbee979e9872ee021bfbf"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "653c161996f82d93e89d8f06d4f712fdff35685e5c0eec20d3124f447fe8210b"
+      },
+      {
+        "second": 313,
+        "file": "review-313.png",
+        "sha256": "0f8eaf3cbad693051a6ba15b98ca8e2b76151d47ab145d46efbb793792ca86c6"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 240,
+        "text": "The board writes a = 2\u00ee + 3\u0135 + 4k\u0302 and b = \u00ee + 2\u0135 + 3k\u0302. Its determinant rows are (\u00ee, \u0135, k\u0302), (2, 3, 4), and (1, 2, 3), giving (9 \u2212 8)\u00ee \u2212 (6 \u2212 4)\u0135 + (4 \u2212 3)k\u0302 = \u00ee \u2212 2\u0135 + k\u0302. In the term-by-term expansion, the coefficient-8 term is 8(k\u0302 \u00d7 \u0135), not a repeated \u0135 \u00d7 \u0135. The scalar products give 0 + 4k\u0302 \u2212 6\u0135 \u2212 3k\u0302 + 0 + 9\u00ee + 4\u0135 \u2212 8\u00ee + 0. This separate note records visible grouping and unit-vector labels; the raw recognition stays unchanged."
+      },
+      {
+        "second": 313,
+        "text": "The final board states a \u00d7 (b + c) = a \u00d7 b + a \u00d7 c. Parentheses enclose the full sum b + c. The determinant on the left has rows (\u00ee, \u0135, k\u0302), (a\u2081, a\u2082, a\u2083), and (b\u2081 + c\u2081, b\u2082 + c\u2082, b\u2083 + c\u2083). It is split into two determinants whose last rows are respectively (b\u2081, b\u2082, b\u2083) and (c\u2081, c\u2082, c\u2083). This is a source-board notation note, not a change to the generated transcript."
+      }
+    ],
+    "reason": "Read all eleven complete English outputs covering314.653625seconds. Full opening independently checked as English. Inspected seven spread frames and full240/313sec boards. Separate notes record unit-vector labels, signs and grouping. Raw recognition remains unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 240,
+      "text": "The board writes a = 2\u00ee + 3\u0135 + 4k\u0302 and b = \u00ee + 2\u0135 + 3k\u0302. Its determinant rows are (\u00ee, \u0135, k\u0302), (2, 3, 4), and (1, 2, 3), giving (9 \u2212 8)\u00ee \u2212 (6 \u2212 4)\u0135 + (4 \u2212 3)k\u0302 = \u00ee \u2212 2\u0135 + k\u0302. In the term-by-term expansion, the coefficient-8 term is 8(k\u0302 \u00d7 \u0135), not a repeated \u0135 \u00d7 \u0135. The scalar products give 0 + 4k\u0302 \u2212 6\u0135 \u2212 3k\u0302 + 0 + 9\u00ee + 4\u0135 \u2212 8\u00ee + 0. This separate note records visible grouping and unit-vector labels; the raw recognition stays unchanged."
+    },
+    {
+      "second": 313,
+      "text": "The final board states a \u00d7 (b + c) = a \u00d7 b + a \u00d7 c. Parentheses enclose the full sum b + c. The determinant on the left has rows (\u00ee, \u0135, k\u0302), (a\u2081, a\u2082, a\u2083), and (b\u2081 + c\u2081, b\u2082 + c\u2082, b\u2083 + c\u2083). It is split into two determinants whose last rows are respectively (b\u2081, b\u2082, b\u2083) and (c\u2081, c\u2082, c\u2083). This is a source-board notation note, not a change to the generated transcript."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "56309c009b20ce2698852cd088cae772c5ddebdf9d60d5eae52a5349c7614615"
+  }
+}

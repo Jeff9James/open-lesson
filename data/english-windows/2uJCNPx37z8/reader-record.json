@@ -1,0 +1,217 @@
+{
+  "id": "2uJCNPx37z8",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/cambridge-o-level-chemistry-cie/x8bc8fb44369617ed:acids-bases-and-salts/x8bc8fb44369617ed:oxides/v/non-metallic-oxides-metals-non-metals",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/2uJCNPx37z8.mp4/2uJCNPx37z8.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T12:33:08.177792+00:00",
+  "audioDuration": 231.0153125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59803,
+      "text": "Have you ever wondered why the dazzling white Taj Mahal has slowly turned yellowish in colour? Turns out that air pollution is to blame for this discolouration. But what is it about the smoke from factories or vehicles that is causing this discolouration? Let's find out. The smoke from factories and vehicles contains the oxides of non-metals. These oxides are formed when non-metals are burnt in the presence of oxygen. When you burn carbon in the presence of oxygen, you get carbon dioxide. When you burn sulphur in the presence of oxygen, you get the oxides of sulphur. Let me just balance this second equation here. There you go. When you burn nitrogen in the presence of oxygen, you get the oxides of nitrogen. Now, I've written down a few non-metallic oxides. Turns out all of these non-metallic oxides are acidic. Not all the non-metallic oxides in the world are acidic, but the ones I've written here, they are acidic. And these are the indirect cause for this discoloration."
+    },
+    {
+      "startTime": 59803,
+      "endTime": 117391,
+      "text": "Let me explain how. Non-metallic oxides, which are acidic, when they react with water, you get acid and that's what's happening here. All these non-metallic oxides react with water and they produce acids. CO2 reacts with H2O to give carbonic acid. Let me just write it down. H2CO3 carbonic acid. SO2 reacts with water to give sulfurous acid and SO3 reacts with water to give sulfuric acid. NO2 reacts with water to give two acids: nitric acid and nitrous acid. Okay, so what's the deal with the discoloration of the Taj Mahal? When the smoke produced by factories and vehicles goes up into the atmosphere it reacts with water vapor in the atmosphere to form an acid and that acid forms clouds and that when it comes down as rain is what we call as acid rain."
+    },
+    {
+      "startTime": 117391,
+      "endTime": 178542,
+      "text": "This acid rain is the cause of corrosion of the Taj Mahal, and when the Taj Mahal gets corroded, it slowly gets discolored. Okay, so that's the entire process by which air pollution causes the discoloration of the Taj Mahal. Okay, now that we've gotten an idea about non-metallic oxides, I want to discuss a little bit more about non-metallic oxides and their chemical properties. Okay, let me bring you back to one familiar reaction that you know about, and that is the concept of acids and bases reacting to give salt and water, right? I'm sure you know about this. Now, let me take an example. Let's say I take an acid H2CO3, carbonic acid, and a base NaOH, sodium hydroxide. Which salt do you think would be formed here? Yes, we would get Na2CO3, right? Great. Now, what if instead of an acid, we used a non-metallic oxide that's acidic, right? Would it react with a base?"
+    },
+    {
+      "startTime": 178542,
+      "endTime": 231015,
+      "text": "And if it would react with a base, what would the products be? Very interesting to know that the products would be salt and water in this case as well. Let's try with an example. So let's say we take CO2 and we get it to react with NaOH, we would get Na2CO3 + H2O. Exactly the same products. The only difference would be when we balance it, it would look a little bit different, right? I've balanced both the equations. Interesting, isn't it? So instead of the acid, we could use an acidic oxide to end up with the same salt. Okay, so in this video we went through the entire process of how the Taj Mahal is losing its color. We also saw that, you know, just like acids and bases give salt and water, metallic oxides, which are acidic, react with bases to give salt and water. That's it for this video. Thanks for watching."
+    }
+  ],
+  "manifestSha256": "d13cd40f3a9f6a52f2557f0b55cd1e5789554f825526789d876e03459a6c1319",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "c798baac89e29dcac973b8d396300ec8736a5d7e209b03525f336147380cb6c4",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "b2791b95524c28af7bf36e20f1ee2974a31b8a4ef63285a2423808fe89843e4b",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "9dc83ffcc138014161dc0f56c1d5cb1fab21f4267404b0e852bd99eeaefa5172"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "d5c13f6b95dcf2a0dcb7aec5bb868c57ddf9089c779655a3caebd4968a0903b1",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "14cfc8d04facdf9b47c471f5c7be69698983d068a4df692e5d66ae78d42098ba"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "20aa45409f421fd7e0d62f0935c5a1e5aee9ff6268314ad01aa93812cfba19a2",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "e354f11edbd6a0701a107ba3f0dce17e0962035ef736286472f89a5a399a8087"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "1d6c5843de517c45a65ff6569d8b0b0e508b1962b75ddb8ef1c1e90b6d776975",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "0ab40a3c0dd9e40d80bbb44ba34a68c42fee5ef56660f953486ee1997dcd0412"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "2uJCNPx37z8",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/2uJCNPx37z8.mp4/2uJCNPx37z8.mp4",
+    "sourceVideoSha256": "548aebfc38758c3b1c7324b9460b76493965ca9bb53554ed4f9ba91a3e6db232",
+    "checkedAt": "2026-11-26T12:33:08.162806+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "b2791b95524c28af7bf36e20f1ee2974a31b8a4ef63285a2423808fe89843e4b",
+      "local-chunk-001.json": "d5c13f6b95dcf2a0dcb7aec5bb868c57ddf9089c779655a3caebd4968a0903b1",
+      "local-chunk-002.json": "20aa45409f421fd7e0d62f0935c5a1e5aee9ff6268314ad01aa93812cfba19a2",
+      "local-chunk-003.json": "1d6c5843de517c45a65ff6569d8b0b0e508b1962b75ddb8ef1c1e90b6d776975"
+    },
+    "retainedTextSha256": "5840e8e7447ce5642efb3b789f19ffc999a9d103451d4ef0a43c285a6e8191b9",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "3734bbc4a8e6049f83698a8132eb113b1b9db7b4953706e90058c6bd5dbea2c6"
+      },
+      {
+        "second": 15,
+        "file": "review-15.png",
+        "sha256": "49e5236ad6d0c52fc1815f4cedc3b64187b543ad968f8f5b1b8e362392457b21"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "924d185a3a14d9c0ba322dc33e06ca5bf6fd112326a946320516bcabb8cc29fe"
+      },
+      {
+        "second": 45,
+        "file": "review-45.png",
+        "sha256": "fa14f15b02cff3ea64ca658b88e568f4e639c616d8d5d307e3ef3d8091166439"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "4711788e9a34a9133050767f926403d9cc3a182fa863de305bcbc10cd24467b3"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "8ca931ae9bb5f7c3e3842667815305d2c1fc869e08c6eb323c5bba4e549f536a"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "eb9ab981fdcce46e1b90beb2437091490777d3336930904e89068238ac8fce05"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "6f703f526f35b631a9634715d13ce903c16debd3cef90755b6510bfcf20d0779"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "b17e0752146ff0de32e78615c3d1faf6cec307d6a7782268e49f7829c124301a"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "63d4e58b4abffb34fb9142f785e2f6c6eb1beebe4d174fc850298be221690b91"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "a9e513e420a95554ea89a8dd5c8c854510196888c71090edfced9de0ce79c15d"
+      },
+      {
+        "second": 165,
+        "file": "review-165.png",
+        "sha256": "4fc54680900ac1804e6beac2c10db3318589b3f3a82cf4711c31772bccdb9d33"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "9aac611fd1b9007a1dd67690dc3ee1e4c957b3fafc55325d063905d9a14047da"
+      },
+      {
+        "second": 195,
+        "file": "review-195.png",
+        "sha256": "44074110acd26b5d4d67b1bea609f1805f417fe61ce575cf0d611888400429a8"
+      },
+      {
+        "second": 210,
+        "file": "review-210.png",
+        "sha256": "1cf21d1676226c7fba3ae2b06a64705df391d888c98f1d3d3a0bc64991db4da8"
+      },
+      {
+        "second": 225,
+        "file": "review-225.png",
+        "sha256": "554863ef96c828d4f4bfe7660e4ae7167d598eaed6e4ad23a07557b5d9948953"
+      },
+      {
+        "second": 230,
+        "file": "review-230.png",
+        "sha256": "0f6513dc75024cae687c705620cf4573a333c0668381857a9d732ea1792b57ed"
+      }
+    ],
+    "sourceConflictNote": {
+      "attributionOnly": true,
+      "noChoiceMade": true,
+      "summary": "These notes describe the source displays and attribute the explanation to the recording. They do not independently validate the chemistry or silently repair the source. Raw automatic audio text remains unchanged.",
+      "statements": [
+        {
+          "second": 90,
+          "text": "The source slide labels H\u2082CO\u2083 Carbonic Acid, H\u2082SO\u2083 Sulphurous Acid, H\u2082SO\u2084 Sulphuric Acid, and HNO\u2083 + HNO\u2082 on the nitrogen-oxide row. It presents non-metal, oxygen, non-metallic oxide and water as a sequence leading to acid. These are the source display labels and formulas, not an independently validated set of balanced reaction equations; the sulfur-oxide row changes its coefficients between the earlier display and this slide."
+        },
+        {
+          "second": 210,
+          "text": "The source displays H\u2082CO\u2083 + 2NaOH \u2192 Na\u2082CO\u2083 + 2H\u2082O and CO\u2082 + 2NaOH \u2192 Na\u2082CO\u2083 + H\u2082O. It labels the products salt and water, and labels CO\u2082 as an acidic non-metallic oxide. These formulas preserve the displayed coefficients and subscripts separately from the unchanged spoken text."
+        },
+        {
+          "second": 230,
+          "text": "The final board labels the topic Non-Metallic Oxide and shows reaction paths to salt and water. The recorded final recap says metallic oxides. Both the recorded wording and this different displayed label are retained without choosing a replacement or giving an error verdict. The Taj Mahal discoloration and acid-rain account is the recording's explanation, not an independently validated account in these notes."
+        }
+      ]
+    },
+    "reason": "All four complete unchanged English outputs read. Independent opening confirms English. All three cuts detected silence. Seventeen spread frames and full90210 inspected. Independent65\u2013100sec confirms acidnames;106\u2013133sec confirms117boundary;final66sec confirms178boundary and source metallic recap. Parent18:02IST approved attribution-only notes,no error verdict,no replacement chemistry,raw unchanged."
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "noChoiceMade": true,
+    "summary": "These notes describe the source displays and attribute the explanation to the recording. They do not independently validate the chemistry or silently repair the source. Raw automatic audio text remains unchanged.",
+    "statements": [
+      {
+        "second": 90,
+        "text": "The source slide labels H\u2082CO\u2083 Carbonic Acid, H\u2082SO\u2083 Sulphurous Acid, H\u2082SO\u2084 Sulphuric Acid, and HNO\u2083 + HNO\u2082 on the nitrogen-oxide row. It presents non-metal, oxygen, non-metallic oxide and water as a sequence leading to acid. These are the source display labels and formulas, not an independently validated set of balanced reaction equations; the sulfur-oxide row changes its coefficients between the earlier display and this slide."
+      },
+      {
+        "second": 210,
+        "text": "The source displays H\u2082CO\u2083 + 2NaOH \u2192 Na\u2082CO\u2083 + 2H\u2082O and CO\u2082 + 2NaOH \u2192 Na\u2082CO\u2083 + H\u2082O. It labels the products salt and water, and labels CO\u2082 as an acidic non-metallic oxide. These formulas preserve the displayed coefficients and subscripts separately from the unchanged spoken text."
+      },
+      {
+        "second": 230,
+        "text": "The final board labels the topic Non-Metallic Oxide and shows reaction paths to salt and water. The recorded final recap says metallic oxides. Both the recorded wording and this different displayed label are retained without choosing a replacement or giving an error verdict. The Taj Mahal discoloration and acid-rain account is the recording's explanation, not an independently validated account in these notes."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "5840e8e7447ce5642efb3b789f19ffc999a9d103451d4ef0a43c285a6e8191b9"
+  }
+}

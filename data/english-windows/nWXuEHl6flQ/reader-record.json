@@ -1,0 +1,279 @@
+{
+  "id": "nWXuEHl6flQ",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:matrices-ncert-new/x6f66cbee9a2f805b:multiplication-by-a-matrix/v/commutative-property-matrix-multiplication-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/nWXuEHl6flQ.mp4/nWXuEHl6flQ.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T19:25:08.299865+00:00",
+  "audioDuration": 397.2005625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 28930,
+      "text": "We know that the multiplication of scalar quantities is commutative. For example, 5 times 7 is the same thing as 7 times 5 and that's obviously just a particular example. I could give many, many more. 3 times negative 11 is the same thing as negative 11 times 3 and the whole point of commutativity, I could never say it, is that it doesn't matter what order that I'm multiplying in, this is the same thing as negative 11 times 3."
+    },
+    {
+      "startTime": 28930,
+      "endTime": 59526,
+      "text": "Or if we wanted to speak in general terms, if I have the scalar A and I multiply it times the scalar B, that's going to be the same thing as multiplying the scalar B times the scalar A. Now, what I want to do in this video is think about whether this property of commutativity, whether the commutative property of multiplication of scalars, whether there is a similar property for the multiplication of matrices, whether it's the case that if I had two matrices, let's say matrix capital A, and"
+    },
+    {
+      "startTime": 59526,
+      "endTime": 89052,
+      "text": "matrix B, whether it's always the case that that product, the resulting matrix here is the same as the product of matrix B and matrix A, just swapping the order. I encourage you, so is this always true? It might be sometimes true, but in order for us to say that matrix multiplication is commutative, that it doesn't matter what order we are multiplying it, we have to figure out is this always going to be true. I encourage you to"
+    },
+    {
+      "startTime": 89052,
+      "endTime": 120960,
+      "text": "Pause this video and think about that for a little bit. Let's just think through a few things. First of all, let's just think about matrices of different dimensions. Let's say I have a matrix here. Let's say that matrix A is a, I don't know, let's say it is a 5 by 2 matrix. 5 by 2 matrix. And matrix B is a 2 by 3 matrix. The product AB is going to have what dimensions? If I multiply these two, you're going to get a third matrix. Let's just call that C for now. you're going to get a third matrix C."
+    },
+    {
+      "startTime": 120960,
+      "endTime": 150346,
+      "text": "What are going to be the dimensions of C? We know first of all that this product is defined under our convention of matrix multiplication because the number of columns that A has is the same as the number of rows B has and the resulting rows and column are going to be the rows of A and the columns of B. So, C is going to be a 5 by 3 matrix, a 5 by 3 matrix. Now, what about the other way around? What would b times ab?"
+    },
+    {
+      "startTime": 150346,
+      "endTime": 179858,
+      "text": "Once again, I encourage you to pause the video. If you were to take B, let me copy and paste that and multiply that times A. So I'm really just switching the order of the multiplication, so copy and paste. If we take that product right over there, what is that going to be equal to? What is this? What is this right over here going to be equal to? The first question is, is matrix multiplication even defined for these two matrices? When you look at the number of columns that B has,"
+    },
+    {
+      "startTime": 179858,
+      "endTime": 209181,
+      "text": "and the number of rows that A has, you see that it actually is not defined. That we have a different number of columns for B and a different number of rows for A. Here the product is not defined, is not defined. So this immediately is a pretty big clue that this isn't always going to be true. Here AB, the product AB is defined and you'll end up with a 5 by 3 matrix. The product here BA isn't even defined. This is already..."
+    },
+    {
+      "startTime": 209181,
+      "endTime": 239537,
+      "text": "we're already seeing that this is not the case. That order matters when you are multiplying, when you are multiplying matrices. To make things a little bit more concrete, let's actually look at a matrix. You might be saying, oh, maybe this doesn't work only when it's not defined. Hey, maybe it works if we're always to do square matrices or matrices where both products are always defined in some way, or maybe some other case. Let's look at a case where we're dealing with two by two matrices and see whether order matters. Let's say I have the matrix."
+    },
+    {
+      "startTime": 239537,
+      "endTime": 269226,
+      "text": "Let's say I have the matrix 1, 2, negative 3, negative 4 and I want to multiply that by the matrix. By the matrix negative 2, 0, 0, negative 3. What's that product going to be? Once again, I encourage you to pause the video and think about that. Let's think it through and we've done this many times now. This first entry here is going to be, we're essentially going to look at this row and this column. So, it's 1 times negative 2 which is negative 2 plus 2 times 0."
+    },
+    {
+      "startTime": 269226,
+      "endTime": 299517,
+      "text": "This is going to be -2. Now for this entry over here, we'll look at this row and this column, 1 times 0, which is 0, plus 2 times -3, which is -6. Then for this entry, we would look at this row and this column. -3 times -2 is +6, plus -4 times 0, which is just +6. We're going to have +6. And finally,"
+    },
+    {
+      "startTime": 299517,
+      "endTime": 331508,
+      "text": "For this entry, it's going to be the second row times the second column. Negative 3 times 0 is 0. Negative 4 times negative 3 is positive 12. So fair enough. Now what if we did it the other way around? What if we were to multiply negative 2, 0, 0, negative 3 times 1, 2, negative 3, negative 4? What's this going to be equal to? As always, it's a good idea to try to pause it and work through it on your own. Let's think about this. 2 times 1 is -2 plus 0 times -3."
+    },
+    {
+      "startTime": 331508,
+      "endTime": 359970,
+      "text": "So that's going to be -2. So far it's looking pretty good. Then if you have -2 times 2 is -4, plus 0 times -4 is -4. We already see that these two things aren't going to be equal, but let's just finish it just so that we have a feeling of completion. This entry right over here is going to be the second row, first column, 0 times 1 plus negative 3 times -3 is positive, 9."
+    },
+    {
+      "startTime": 359970,
+      "endTime": 389688,
+      "text": "Once again, it doesn't match up. Then finally, 0 times 2 is 0 + -3 times -4 is +12. That one actually did match up. But clearly, these two products are not the same thing. The order with which even those defined. It doesn't matter whether you take the yellow one times the purple one or the purple one times the yellow one. Both of those result in a defined product. But we see it's not the same product."
+    },
+    {
+      "startTime": 389688,
+      "endTime": 397201,
+      "text": "Once again, another case showing that multiplication of mantresses is not commutative."
+    }
+  ],
+  "manifestSha256": "a1a6db5cb11f4f108352b12c07ee848f06ff4e0906a9d8c1ce62b1b2be11c038",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "43bd9e3486fcb3388422537d3bb3a7d09572736c15d4f3fd5af2bb8703970b5f",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "6a787c14d838dd028f7860c8f2a66de31d0668f538468a5f600247767ea22548",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "ee0e79d28e948f0e9f6b2342af0734f2c3943998fe623786d158dc2ea1e8aa87"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "f52be0655d2e03d97486039caf447cd1e5b2213d30b073be8c25d3563b0f6fb4",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "f2714a1a5de4da3e6db52ad37074ca62bced15a2d317c7a739b6668fe200f56d"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "dc76e0b6d2db48aa09c50702855059da7e959a78f0689be3ab1749b38e985dc5",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "ad2a7eda14332ba3a05c78d3abae7a7a618be91a7c5cfe28b3291603bbbf80f0"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "fc7610ba36d8ea04d32008f7a8905b3d6bbf88e5355d7d9a7da7d68b88a5974b",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "10db4cbcaaf5effbbd452bdc7e9251cea3e3d89892cba2c561a95a2bebeb04cf"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "0e84950747ebe71d17651a026e439fb9a5903652cdf747c15d1dd4e0508736b4",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "45b31072d59d06d9a333285a660850ad7b57af3bc81e04959525971e7ff29270"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "2adbff0d444d089a5aeee8dfb811ccfff5d15fbbbc699a673ac9b9aab1f587fa",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "147c3209f053f2225df08fa9aad0e90357674f73d72c4fbb8070f569b14b5a48"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "0abd2714d00a78bfbc0dcf2c090d54afcd5c15f427a4adf3e1c7f575e234fe54",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "7a8558fd86b3d002d8990ba5c4b6be0b1b52bb51896eb09467be5fadffc4bcf4"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "635110c15e9cbbb87cd3b0e1442dd8d7c788c624e6f653d686fb80f1ac9b0a67",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "2cad2962cc61f926c28df8cbbfb1db1bee96ec822e56cc5a0ea47abc9d4217b6"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "f96e7d58c8e76fd69507fa4f4f8df596d2d947e27247755c9a65c53001214ea9",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "fb7daeab478203831056d8fdcac9f50a15cb8fbf623d7d391eefd76d481a425e"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "a8eec7ea0743d42d1947035d6b988ce02c0f0ddf370d51ec20489bd3ae282581",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "64f960389dbd03cefd0c96d86c290c28d265dd4761459d26bee8d8e772d8a169"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "22757a3c7a6d229a4ca1716dde31275cbdefde0f852ac35b46a4eb1498d4f8f2",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "44c604b3f9bdfe3cf06e4286957e64aa8b67a80af06a2fb14072068233ddf0f5"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "69237c12dc8a87e854a6943fb18f3cf045637d3ddcac76473cd763cfaa7bc34c",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "aa3cd165fb84e8ac1829f8536523500602be150fd165980a61f7212b08a5119b"
+      },
+      {
+        "rawFile": "local-chunk-012.json",
+        "rawSha256": "83bd7c41261ba1d98f8daf701576736569305c3d2d728bdc7520a873d43b82a6",
+        "audioFile": "chunk-012.wav",
+        "audioSha256": "8f2b51f1b4a3ccbfd899a7a6ed88db00f693b06c6d5ed77c9bca618b19687095"
+      },
+      {
+        "rawFile": "local-chunk-013.json",
+        "rawSha256": "6134c8ba7aa25ba9d30e4a827e8cc2b7395f53b60b95016c82fadffcc89d7668",
+        "audioFile": "chunk-013.wav",
+        "audioSha256": "77b87e0c0aa6cdd4baf330473d51c0bd35508d59da3a0516f228822aea1cd7d4"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "nWXuEHl6flQ",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/nWXuEHl6flQ.mp4/nWXuEHl6flQ.mp4",
+    "sourceVideoSha256": "a969f73fc67778602bb1b092dc012b63e76f60be3c8a60c85ef5cdc13f594124",
+    "checkedAt": "2026-11-24T19:25:08.275614+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "6a787c14d838dd028f7860c8f2a66de31d0668f538468a5f600247767ea22548",
+      "local-chunk-001.json": "f52be0655d2e03d97486039caf447cd1e5b2213d30b073be8c25d3563b0f6fb4",
+      "local-chunk-002.json": "dc76e0b6d2db48aa09c50702855059da7e959a78f0689be3ab1749b38e985dc5",
+      "local-chunk-003.json": "fc7610ba36d8ea04d32008f7a8905b3d6bbf88e5355d7d9a7da7d68b88a5974b",
+      "local-chunk-004.json": "0e84950747ebe71d17651a026e439fb9a5903652cdf747c15d1dd4e0508736b4",
+      "local-chunk-005.json": "2adbff0d444d089a5aeee8dfb811ccfff5d15fbbbc699a673ac9b9aab1f587fa",
+      "local-chunk-006.json": "0abd2714d00a78bfbc0dcf2c090d54afcd5c15f427a4adf3e1c7f575e234fe54",
+      "local-chunk-007.json": "635110c15e9cbbb87cd3b0e1442dd8d7c788c624e6f653d686fb80f1ac9b0a67",
+      "local-chunk-008.json": "f96e7d58c8e76fd69507fa4f4f8df596d2d947e27247755c9a65c53001214ea9",
+      "local-chunk-009.json": "a8eec7ea0743d42d1947035d6b988ce02c0f0ddf370d51ec20489bd3ae282581",
+      "local-chunk-010.json": "22757a3c7a6d229a4ca1716dde31275cbdefde0f852ac35b46a4eb1498d4f8f2",
+      "local-chunk-011.json": "69237c12dc8a87e854a6943fb18f3cf045637d3ddcac76473cd763cfaa7bc34c",
+      "local-chunk-012.json": "83bd7c41261ba1d98f8daf701576736569305c3d2d728bdc7520a873d43b82a6",
+      "local-chunk-013.json": "6134c8ba7aa25ba9d30e4a827e8cc2b7395f53b60b95016c82fadffcc89d7668"
+    },
+    "retainedTextSha256": "4e81a12a3d0702220b81fa58be3e4974d3241555dbe5f3882d6d5bb2f410e945",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "b78deef9ad17fc4f3930b8a74684b05b7031b9827fc853b4bd043dd5e0cad495"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "b9321784084ce6f82a78f0905045cee7079248cb168f03af9ab6a7c296dcb8e0"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "8bde6a61fc92615c4eda609d3122a0da357ecd68689c6b96a3fbd4fb6d0a04dd"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "a8687135ee207ae6ea567245481ebdd382e3dd296e3639e18e365b98d0287320"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "4c497942a1e272d96aaed040029fd299d4334379878687067babc59dd2dbaa96"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "2e3fed1575d966ec6cacbb693290d00e5eb04eef84efa927361cdc6dc95816fc"
+      },
+      {
+        "second": 360,
+        "file": "review-360.png",
+        "sha256": "8e2bbcfd780254cea1b2c27f43426d9d51206234ad1de779d043f3567b217d43"
+      },
+      {
+        "second": 397,
+        "file": "review-397.png",
+        "sha256": "8bd28066f1d14867b9b9a261dd2a33bf11046b7e5eeceadad2f13fc19d51b656"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 240,
+        "text": "The board asks whether AB=BA is always true, then marks NOT. For the dimension example, A is 5\u00d72 and B is 2\u00d73. AB is defined and has size 5\u00d73. BA would multiply a 2\u00d73 matrix by a 5\u00d72 matrix; the inner dimensions 3 and 5 differ, so that product is not defined."
+      },
+      {
+        "second": 397,
+        "text": "Matrix rows are separated by semicolons here. The yellow matrix is [1,2;\u22123,\u22124], and the purple matrix is [\u22122,0;0,\u22123]. In the displayed order, their product is [\u22122,\u22126;6,12]. In the reverse order, the product is [\u22122,\u22124;9,12]. For the reverse product, the top-left calculation starts with \u22122\u00d71+0\u00d7(\u22123)=\u22122, not positive 2\u00d71. Both products are defined but differ in their off-diagonal entries. The final spoken term rendered as \u201cmantresses\u201d in the raw text refers to matrices."
+      }
+    ],
+    "reason": "Read all fourteen complete unchanged English recognition windows covering 397.2005625 seconds. Independently checked opening source audio as English. Inspected spread frames and full180/397 boards. Separate notes preserve matrix dimensions, multiplication order, signed entries and final products. Raw words unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 240,
+      "text": "The board asks whether AB=BA is always true, then marks NOT. For the dimension example, A is 5\u00d72 and B is 2\u00d73. AB is defined and has size 5\u00d73. BA would multiply a 2\u00d73 matrix by a 5\u00d72 matrix; the inner dimensions 3 and 5 differ, so that product is not defined."
+    },
+    {
+      "second": 397,
+      "text": "Matrix rows are separated by semicolons here. The yellow matrix is [1,2;\u22123,\u22124], and the purple matrix is [\u22122,0;0,\u22123]. In the displayed order, their product is [\u22122,\u22126;6,12]. In the reverse order, the product is [\u22122,\u22124;9,12]. For the reverse product, the top-left calculation starts with \u22122\u00d71+0\u00d7(\u22123)=\u22122, not positive 2\u00d71. Both products are defined but differ in their off-diagonal entries. The final spoken term rendered as \u201cmantresses\u201d in the raw text refers to matrices."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "4e81a12a3d0702220b81fa58be3e4974d3241555dbe5f3882d6d5bb2f410e945"
+  }
+}

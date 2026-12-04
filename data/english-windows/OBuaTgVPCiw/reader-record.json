@@ -1,0 +1,231 @@
+{
+  "id": "OBuaTgVPCiw",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/telangana-class-10-physical-sciencein/x1ac9c643dc8dffee:refraction-of-light-at-curved-surfaces/x1ac9c643dc8dffee:image-formation-by-spherical-lenses/v/concave-lens",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/OBuaTgVPCiw.mp4/OBuaTgVPCiw.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-27T18:29:05.375249+00:00",
+  "audioDuration": 187.152875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60193,
+      "text": "We have talked a lot about convex lenses so I thought I would do a quick video on concave lenses. Although there are not as many combinations of what a concave lens can do, so just remember concave has the word cave in it. So I always imagine that it is caving inwards, bending light outward. Caving inwards is a little bit of an exaggerated drawing but I think you get the general idea. This is a concave lens right over here which bends light inward. Let me draw its principal axis which helps in understanding light behavior and how the lens bends. So this is its principal axis. It should curve at the beginning. Let me redraw that. Here's the principal axis and I will mark the focal points on either side to visualize the light. Let me draw one over here on the left side to show the focal point and then draw an equal distance focal point on the right side for clarity. And I am assuming that the two surfaces are both concave and they are symmetric over here. Now let's think about what's going to happen if I put an object"
+    },
+    {
+      "startTime": 60193,
+      "endTime": 119797,
+      "text": "Some place on the left side of this concave lens. We can start by placing the object between the focal point and the lens which will give us a specific type of image. Let me just stick it anywhere. So let me stick it right there. As always, I will draw two rays to see how the light behaves. But with the concave lens, I am going to do two rays, one parallel to the principal axis and then I will do one that passes straight through the center of the lens and let's think about what happens. So if we go parallel to the principal axis, this will get diffracted away. Since it's coming in parallel, it will get diffracted in a way that it diverges. It will get diffracted outwards so that it looks like it is coming from this focus. It will get diffracted in a way so it looks like it's coming from that focus point, creating an image. So it's getting diverged outward, I guess we could say, away from focus. Let me draw another point or rather another ray. I will use yellow to show its path. And this one will go straight through the center without being diffracted."
+    },
+    {
+      "startTime": 119797,
+      "endTime": 180947,
+      "text": "So it's just going to go straight through the center of the lens and not get diffracted. So what will the image be here? Well, clearly these two rays don't converge. So we won't form a real image, but instead we form a virtual one. But they do both look like they are diverging from someplace. And they look like they are diverging from right over there, which is where the virtual image forms. To someone observing from here, it will seem like their eyeball is positioned right over there. I could draw their nose just to make it clear where the eye is, so you can better visualize how the light is entering and forming an image. If they look from this side, they will see a virtual image of the object right here as the rays diverge but seem to originate from behind the lens. So what you are actually going to see is a virtual image of the object that is not inverted and it's going to be smaller. It will appear closer to the lens than it actually is, making it a virtual image. Anyway, that's all you really need to know. Of course, there's always more to learn."
+    },
+    {
+      "startTime": 180947,
+      "endTime": 187153,
+      "text": "But that's the basics of a concave lens and with that, we'll wrap up."
+    }
+  ],
+  "manifestSha256": "8ddfdcea4a8eef91fc265bae570ce4070cd7f2e325eaf08a360f3d934e64cb27",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "5dd9902761482fa1f2f67947751269f3350664ecae5b7d3bb6edf00ec63e42e5",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "fd3067aedf37a077520ec69ca6f93d182e530c8e7b01a744ee22ed2ccb8caa4a",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "fdfe3be813c84147f6a8379d2352e5e671bc027e2bf532a368c326b9f285cd8a",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "4805db84e349de43dcda93dde45ebb45401dc3d1c0685256a1b4857499fc3573",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "320728ebe0ef4989f03c0c32a9cbdf96f96cf0bd931c29315877b1fc01cc98d0",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "c0e56f6c6b22cc1eb2c6089f77b668e96f4dcce255b7e735210367e2cee27f99",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "e07843529c57998b7e1b173c7ae254217cf49c4701db8d810c81433eaa1d59dd",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-003.json",
+        "rawSha256": "f34d9cbd82399416ba0594dbc39aad22ca46a123ba3920c15d858a6232a1a42b",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "2babec37e2545622e87d98067d708358f08c056bfe78e7457c70676b1d6a37bb",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "fcfa1d3ba6282a7c81310be23773fdd96362350721e31335b9e6ec3efdfc1d51"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "OBuaTgVPCiw",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/OBuaTgVPCiw.mp4/OBuaTgVPCiw.mp4",
+    "sourceVideoSha256": "ddfd4929192f26a72feb41cd7651e987998ed390e7ef0c1e175a23d2961089b2",
+    "checkedAt": "2026-11-27T18:29:05.374876+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "fd3067aedf37a077520ec69ca6f93d182e530c8e7b01a744ee22ed2ccb8caa4a",
+      "medium-chunk-001.json": "4805db84e349de43dcda93dde45ebb45401dc3d1c0685256a1b4857499fc3573",
+      "medium-chunk-002.json": "c0e56f6c6b22cc1eb2c6089f77b668e96f4dcce255b7e735210367e2cee27f99",
+      "medium-chunk-003.json": "f34d9cbd82399416ba0594dbc39aad22ca46a123ba3920c15d858a6232a1a42b"
+    },
+    "retainedTextSha256": "9d690f0bb52497730fed228a6330afbf40fc0f46a43074aafd2e5be19a2c620d",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-001.png",
+        "sha256": "ca79a42b7c869f84abc4cb5366b3dcec389bb0e1871e06fc0d8c3f7e7e2ab46f"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "e106c4be1d319d236a17e53146c3803eef279be9f4cccc5b6dabe27587058294"
+      },
+      {
+        "second": 47,
+        "file": "review-047.png",
+        "sha256": "d86502d3bc4d6652ca9e1219448d4fd9ea0710d19f02a6c3a614ce13be8cd972"
+      },
+      {
+        "second": 70,
+        "file": "review-070.png",
+        "sha256": "688d62152a15e344de7e6d6fdebe9a76ad9baae9994f75bf4bf99086929be34a"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "34da52ca5fb007c9948244416a4816d17bb01b96913ff5eccdfc6c2e493dbd8c"
+      },
+      {
+        "second": 116,
+        "file": "review-116.png",
+        "sha256": "1a1576730c96604dbaf96512dc782ca3a3aeb701b5b2491b465e21232b4ea972"
+      },
+      {
+        "second": 139,
+        "file": "review-139.png",
+        "sha256": "038c0adcf1a4ec90533d726de8c6c11aa9452ba123d738a56241aa0e3ac81bcf"
+      },
+      {
+        "second": 162,
+        "file": "review-162.png",
+        "sha256": "9004e9d01fbf29f65208db1b43b73ec93eabd7073bb4045f7b6edf301843370a"
+      },
+      {
+        "second": 186,
+        "file": "review-186.png",
+        "sha256": "7ea964d22f2bb70b7c719826892b4ef212bf0302fad8edf5e84bf0cc15fd5a52"
+      }
+    ],
+    "reason": "All four full source audio windows, nine source frames and fullsize186 reviewed. All four medium raw outputs match the spoken explanation. The source itself uses inward and diffracted while discussing a diverging lens; source wording retained, not silently corrected or endorsed. All boundaries detected silence. Whole raw outputs unchanged with per-window model/hash provenance; no patches.",
+    "sourceConflictNote": {
+      "attributionOnly": true,
+      "noChoiceMade": true,
+      "summary": "The unchanged transcript preserves the recording, including its terminology. The speaker uses both outward and inward when discussing bending and repeatedly uses diffracted for the lens rays. These are source words, not editorial corrections or independently validated physics.",
+      "statements": [
+        {
+          "second": 24,
+          "text": "The source drawing shows a lens thinner in the middle and thicker at its edges. The early audio calls it concave while using both inward and outward for bending; the raw words remain as spoken."
+        },
+        {
+          "second": 186,
+          "text": "The final source diagram shows two rays spreading apart to the right of the concave lens, with backward extensions meeting on the left at a smaller upright image. This note describes the displayed diagram without replacing the source audio."
+        }
+      ]
+    }
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "9d690f0bb52497730fed228a6330afbf40fc0f46a43074aafd2e5be19a2c620d"
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "noChoiceMade": true,
+    "summary": "The unchanged transcript preserves the recording, including its terminology. The speaker uses both outward and inward when discussing bending and repeatedly uses diffracted for the lens rays. These are source words, not editorial corrections or independently validated physics.",
+    "statements": [
+      {
+        "second": 24,
+        "text": "The source drawing shows a lens thinner in the middle and thicker at its edges. The early audio calls it concave while using both inward and outward for bending; the raw words remain as spoken."
+      },
+      {
+        "second": 186,
+        "text": "The final source diagram shows two rays spreading apart to the right of the concave lens, with backward extensions meeting on the left at a smaller upright image. This note describes the displayed diagram without replacing the source audio."
+      }
+    ]
+  },
+  "reviewedFrames": [
+    {
+      "second": 1,
+      "file": "review-001.png",
+      "sha256": "ca79a42b7c869f84abc4cb5366b3dcec389bb0e1871e06fc0d8c3f7e7e2ab46f"
+    },
+    {
+      "second": 24,
+      "file": "review-024.png",
+      "sha256": "e106c4be1d319d236a17e53146c3803eef279be9f4cccc5b6dabe27587058294"
+    },
+    {
+      "second": 47,
+      "file": "review-047.png",
+      "sha256": "d86502d3bc4d6652ca9e1219448d4fd9ea0710d19f02a6c3a614ce13be8cd972"
+    },
+    {
+      "second": 70,
+      "file": "review-070.png",
+      "sha256": "688d62152a15e344de7e6d6fdebe9a76ad9baae9994f75bf4bf99086929be34a"
+    },
+    {
+      "second": 93,
+      "file": "review-093.png",
+      "sha256": "34da52ca5fb007c9948244416a4816d17bb01b96913ff5eccdfc6c2e493dbd8c"
+    },
+    {
+      "second": 116,
+      "file": "review-116.png",
+      "sha256": "1a1576730c96604dbaf96512dc782ca3a3aeb701b5b2491b465e21232b4ea972"
+    },
+    {
+      "second": 139,
+      "file": "review-139.png",
+      "sha256": "038c0adcf1a4ec90533d726de8c6c11aa9452ba123d738a56241aa0e3ac81bcf"
+    },
+    {
+      "second": 162,
+      "file": "review-162.png",
+      "sha256": "9004e9d01fbf29f65208db1b43b73ec93eabd7073bb4045f7b6edf301843370a"
+    },
+    {
+      "second": 186,
+      "file": "review-186.png",
+      "sha256": "7ea964d22f2bb70b7c719826892b4ef212bf0302fad8edf5e84bf0cc15fd5a52"
+    }
+  ]
+}

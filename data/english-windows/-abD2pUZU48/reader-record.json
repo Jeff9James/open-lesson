@@ -1,0 +1,295 @@
+{
+  "id": "-abD2pUZU48",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-8-ncf/x5c620ccbb96453eb:a-square-and-a-cube/x5c620ccbb96453eb:square-numbers/v/perfect-squares-and-odd-numbers",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-abD2pUZU48.mp4/-abD2pUZU48.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T23:10:23.113411+00:00",
+  "audioDuration": 435.968,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59946,
+      "text": "Hello everyone! Would you be surprised if I say there is a relation between perfect squares and odd numbers? Let us look at some perfect squares. Square of 1 is 1, square of 2 is 4, square of 3 is 9, then we have square of 4 which is 16, square of 5 is 25. Now, if I just subtract the first two perfect squares, 4 minus 1, we get a 3 which is an odd number. Now, if we subtract 4 and 9, then we get 9 minus 4 which is 5 which is the next odd number. Similarly, if we subtract the next two consecutive perfect squares, 16 minus 9, we get 7 which is the next odd number after 5. Now, 25 minus 16, this is 9, which is the next odd number."
+    },
+    {
+      "startTime": 59946,
+      "endTime": 120053,
+      "text": "next odd number after 7. So, what do we see over here? 1 plus 3, we get 4. And then when we add the next odd number 5 to 4, we get 9. Then 9 plus 7 is 16. Then 16 plus 9, the next odd number, is 25. So, if I add 11, which will be the next odd number, to 25, I'll get 36, which is the square of 6. So, we observe that adding consecutive odd numbers starting from 1 gives consecutive square numbers. For example, if we are just adding the first odd number, which is 1, we get 1. But if we add first two odd numbers, 1 plus 3, we get 4. Now, if we add first three odd numbers, 1 plus 3, which is 4 plus 5, 9."
+    },
+    {
+      "startTime": 120053,
+      "endTime": 179753,
+      "text": "If we add first 4 odd numbers, we get 16. If we add first 5 odd numbers, we get 25. Now, if we add first 6 odd numbers, we get 36. So, on adding the first odd number, we get 1, which is square of 1. On adding 2 consecutive odd numbers, we get 4, which is square of 2. On adding 3 consecutive odd numbers, we get square of 3. On adding 4 consecutive odd numbers, we get square of 4. On adding 5 consecutive odd numbers, we get square of 5. Similarly, on adding 6 consecutive odd numbers, we get square of 6. So, we come to a conclusion that sum of first n odd numbers is equal to n square. Sum of first 6 odd numbers is 6 square, right? So through this, we realize that some of our first"
+    },
+    {
+      "startTime": 179753,
+      "endTime": 240891,
+      "text": "n odd numbers is n squared. Also we can actually find out whether a number is a perfect square by successively subtracting odd numbers. Let's take an example 25. We know this is a perfect square. Let's verify this. Now if we keep subtracting odd numbers we'll subtract the first odd number 1. We get 24. Then we subtract the second odd number from 24 which is 3. We get 21. Then we subtract 5 from 21. We get 16. Then we'll subtract 7 from 16. We get 9. Then we subtract 9 from 9 the next odd number. We get 0. So on subtracting on successively subtracting odd numbers if it results in 0 that means that number is a perfect square. One more thing since we had to to subtract five consecutive odd numbers."
+    },
+    {
+      "startTime": 240891,
+      "endTime": 300673,
+      "text": "therefore 25 is the square of 5 that's a good result to have right let's take one more example now we test it with 14 now we know this is not a perfect square let's verify this we'll subtract 1 we get 39 and we'll subtract 3 then we'll subtract 5 then we subtract 7 we keep on doing this we subtract 9 then 11 and then 13 now we do not result in 0 so this is not a perfect square so we also realize that a natural number is not a perfect square if it cannot be expressed as a sum of successive or natural numbers starting from 1 only if a number can be expressed as sum of successive or numbers it is a perfect square"
+    },
+    {
+      "startTime": 300673,
+      "endTime": 360173,
+      "text": "Now, what if I ask you, can you find out square of 26 when it is given that square of 25 is 625? We can actually do this through a very interesting technique. Let's recall what we have studied, what we have just established. We established this, that sum of first n odd numbers is n squared. Now, when we say square of 25, let's say n is 25. Square of 25 is then sum of first 25 odd numbers, right? So, sum of first 25 odd numbers is 625. If I need to find 26 square, that means I need to find sum of first 26 odd numbers. Correct. Now, how do we do that? Sum of first 26 odd numbers will be equal to sum of first 25 odd numbers."
+    },
+    {
+      "startTime": 360173,
+      "endTime": 421128,
+      "text": "plus 26th odd number, right? We have sum of 2 odd numbers, 4. Then sum of 3 odd numbers is given by 4, that is sum of 2 odd numbers plus the next odd number, the third odd number. So, similarly, sum of first 26 odd numbers is sum of first 25 odd numbers plus 26th odd number. Now, we already have this sum of first 25 odd numbers. We need to find 26th odd number. How do we do that? Now, first odd number is 1, second odd number is 3, but we cannot keep on doing this till 26th odd number, right? We do have a formula for that. The nth odd number is given by 2n minus 1. So, 26th odd number is 2 into 26 minus 1. 2 into 26 is 52. 52 minus 1 is 51. So, let's put these values over here."
+    },
+    {
+      "startTime": 421128,
+      "endTime": 435968,
+      "text": "sum of first 26 odd numbers is equal to 625 plus 26th odd number which is 51 and we get 676 so 26 square is 676"
+    }
+  ],
+  "manifestSha256": "6a5680c0af4488462b922da7c44216c8e1bee0b93a67c214f880098eb1b56457",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "91f0f310c00fa863e0df6442d1d61c9f8d75918a7e212db149820f3bc9e36f37",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "a339d4912d32366083e5ba2a2368020025d1f7954179f51654cda30145cf0953",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "c01bbca549cb7286b998f220584363a028a611dd5559023c39641a24a860ce55"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "e72e19e8c36df7e618922210b8dfbd1cd8b7f29e01fd469827050a876ce85cc2",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "68b31278b1d9da42bc9d1d70e89ac00d14ad93af56cf68dab92385a25b7121ae"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "c510f12fc9c72c361dc715525c9b80f5d8181e9a56ec395708b09be702be88a5",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "25fce38c6754e969bf684fa1ef26d086a206033c28468bf406d5241d45b6362b"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "a78d8baf91c265bd0815c745931dedb58d879dfebea93bc3f3b1c4f7f8f523a2",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "4ee7c05e6b3546d1187878d4bd18054baace91fb93ae4d6c4955179236ca8aaf"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "5185cf829a142b5121f78c0a5464578e245b879b76490a42668c8406b9bd7013",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "f4acee28b3e43ac08e19bb82e033ecd573d0cd228d37a1439184cd3fe58b0693"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "63d02ca00b6d77dfef4b045d3daafb91af787ef368651061b0fb1679354a0b73",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "bf86ef363c168a95d682812edab7837d5770062a7b4dbbcf7f966d808b21c1f6"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "7b4d1a8302b034819b2dd916f0d465b501a7f69da15a0d8ebceba336d46e7075",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "44d9f650419f840aae206012836187b983c59ed607337a78604cb43d4493f09a"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "ce276e18bd8c7799b666f0bcaa3e30542993720ac4f635e2df85412279661685",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "671006b44a9695a07a3deb1a43504515259f8935a91846b961a51c326d1a3170"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-abD2pUZU48",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-abD2pUZU48.mp4/-abD2pUZU48.mp4",
+    "sourceVideoSha256": "60b337419e33984064d86320765ec9803d7a4eef665ddf2336a8e46f7848b2f1",
+    "checkedAt": "2026-11-25T23:10:23.101630+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "a339d4912d32366083e5ba2a2368020025d1f7954179f51654cda30145cf0953",
+      "local-chunk-001.json": "e72e19e8c36df7e618922210b8dfbd1cd8b7f29e01fd469827050a876ce85cc2",
+      "local-chunk-002.json": "c510f12fc9c72c361dc715525c9b80f5d8181e9a56ec395708b09be702be88a5",
+      "local-chunk-003.json": "a78d8baf91c265bd0815c745931dedb58d879dfebea93bc3f3b1c4f7f8f523a2",
+      "local-chunk-004.json": "5185cf829a142b5121f78c0a5464578e245b879b76490a42668c8406b9bd7013",
+      "local-chunk-005.json": "63d02ca00b6d77dfef4b045d3daafb91af787ef368651061b0fb1679354a0b73",
+      "local-chunk-006.json": "7b4d1a8302b034819b2dd916f0d465b501a7f69da15a0d8ebceba336d46e7075",
+      "local-chunk-007.json": "ce276e18bd8c7799b666f0bcaa3e30542993720ac4f635e2df85412279661685"
+    },
+    "retainedTextSha256": "ffe6fbd3db465e2f4d5eae8380f40cfab4e4d0bf72441506f2c1e5ffff367b37",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "6bbb1d8cf7ca706a4a05e1b3594e7c792a919960cb03f23dc69236d3bdc5b7e4"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "3ba1c7f5281aea10c605bb47ba35b7fb0f1bf4d300dbe143dbcdd2d1142818a1"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "86ecc1590085cb1aa6a3f8dc735eb02a772fa1e17e81a24330edcbeb60a3f906"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "378ca5b6b004f88244f418e116a2cc848e48422c359f026d6fa9ab236fd349c3"
+      },
+      {
+        "second": 80,
+        "file": "review-80.png",
+        "sha256": "d0c81b534ff592091f81a16b16dd2983205e7645c5ab007b5fc60236d7c73f78"
+      },
+      {
+        "second": 100,
+        "file": "review-100.png",
+        "sha256": "6305575201716aa11347c5f38a15d083fb40a6088aabbd0b6c184abc4c95b507"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "ff36d159ab4c1c3f8c7b204aec858d92237264cbf3bde53ab6f3c29dc4e7040a"
+      },
+      {
+        "second": 140,
+        "file": "review-140.png",
+        "sha256": "0b87f3dac6fd94dd76341b87e87db0a7ff5d729bbc43a3b0014e992307d182c4"
+      },
+      {
+        "second": 160,
+        "file": "review-160.png",
+        "sha256": "5f057051e3b88918aa11de3c8f159038a3b9dfc6d14b97928dd57a146a77337d"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "9477011313a8ed9fa6d692c4f36a1b7dfdad5823c2eaf8f68aa32aa6cbc8576c"
+      },
+      {
+        "second": 200,
+        "file": "review-200.png",
+        "sha256": "fae91c430dc1cd94ceb97b59324d0deb798f6dc1a42ff2bea7efb92fbdee8098"
+      },
+      {
+        "second": 220,
+        "file": "review-220.png",
+        "sha256": "27ca5ef11e37eb76732d457073b1ed9a5be24190e3f63d0cdf4d0aa28942aac5"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "459671f4fe2c3b7c1a739ed2f40d557ef16fd62482cae17ac4a92bb1399f0938"
+      },
+      {
+        "second": 260,
+        "file": "review-260.png",
+        "sha256": "1beff9eb51870097ba8ba61921c02425a1e4df8f524650124bc5894d4528dc9f"
+      },
+      {
+        "second": 280,
+        "file": "review-280.png",
+        "sha256": "340f334883d5a7a0257bc9e72bb5b86f5f28b11518600a860e3734640d22ba25"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "59d962061d5290bf2c41be9a143f85f58191418aa6cbb6765d640285fc50b928"
+      },
+      {
+        "second": 320,
+        "file": "review-320.png",
+        "sha256": "42402309f121ac3592dfa26c8f4af2fb9073a34aa5c1e83ff49400b62bb149c7"
+      },
+      {
+        "second": 340,
+        "file": "review-340.png",
+        "sha256": "b78cb15e0af87253680a61b6e5e07a371572db2988e41f203893738abc013dfb"
+      },
+      {
+        "second": 360,
+        "file": "review-360.png",
+        "sha256": "e708025090f2d969354888437d18510f420eef3462918c3d6c25ff36ea41ab4c"
+      },
+      {
+        "second": 380,
+        "file": "review-380.png",
+        "sha256": "b28ab84552dec542725c0b22c492b11f3e719007b14b89da42b69698d261caf2"
+      },
+      {
+        "second": 400,
+        "file": "review-400.png",
+        "sha256": "4fa1c0cc411918ce9e9c7cc73015ed8a0bb350224ca822be03d42d282ccf88bd"
+      },
+      {
+        "second": 420,
+        "file": "review-420.png",
+        "sha256": "ca7e486884807786173c02310ee61e4bcaa1434bada1ce322499e0eef50acfd7"
+      },
+      {
+        "second": 435,
+        "file": "review-435.png",
+        "sha256": "cf837901c0451f6a56cb2db647a6ad6715f4cde668a0e5054945cbe59fb4e47d"
+      }
+    ],
+    "sourceConflictNote": {
+      "attributionOnly": true,
+      "noChoiceMade": true,
+      "summary": "These notes describe the displayed mathematics separately from the unchanged generated audio text. Source-board numbers and formulas are attributed to the recording, not silently substituted into the raw transcript.",
+      "statements": [
+        {
+          "second": 180,
+          "text": "The source starts its odd-number sums at 1. It displays 1 + 3 = 4 = 2 squared, 1 + 3 + 5 = 9 = 3 squared, and continues through the first six odd numbers giving 36 = 6 squared. Its boxed statement is that the sum of the first n odd numbers equals n squared."
+        },
+        {
+          "second": 300,
+          "text": "The board compares two successive-subtraction examples. For 25 it shows 25 - 1 = 24, then subtracts 3, 5, 7 and 9 to reach 0, and labels 25 = 5 squared. The other displayed starting number is 40: 40 - 1 = 39, 39 - 3 = 36, 36 - 5 = 31, 31 - 7 = 24, 24 - 9 = 15, 15 - 11 = 4 and 4 - 13 = -9. This example does not reach zero. These board values are kept separate from any different number recognized in the raw audio text."
+        },
+        {
+          "second": 435,
+          "text": "The final worked example starts with 25 squared = 625. The source uses the nth odd number formula 2n - 1, so the 26th odd number is 2 times 26 - 1 = 51. It adds 625 + 51 = 676 and boxes 26 squared = 676. The first sum has 25 odd terms; the next sum has those terms plus the 26th odd number."
+        }
+      ]
+    },
+    "reason": "All8complete unchanged turbo outputs read. Independent English p0.999890.23spreadframes inspected plusfull180300435. All7internalcuts source-silence. Frame-cited source notes separate displayed40 from recognized14 and preserve formulas and starting-at1 condition without raw replacement."
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "noChoiceMade": true,
+    "summary": "These notes describe the displayed mathematics separately from the unchanged generated audio text. Source-board numbers and formulas are attributed to the recording, not silently substituted into the raw transcript.",
+    "statements": [
+      {
+        "second": 180,
+        "text": "The source starts its odd-number sums at 1. It displays 1 + 3 = 4 = 2 squared, 1 + 3 + 5 = 9 = 3 squared, and continues through the first six odd numbers giving 36 = 6 squared. Its boxed statement is that the sum of the first n odd numbers equals n squared."
+      },
+      {
+        "second": 300,
+        "text": "The board compares two successive-subtraction examples. For 25 it shows 25 - 1 = 24, then subtracts 3, 5, 7 and 9 to reach 0, and labels 25 = 5 squared. The other displayed starting number is 40: 40 - 1 = 39, 39 - 3 = 36, 36 - 5 = 31, 31 - 7 = 24, 24 - 9 = 15, 15 - 11 = 4 and 4 - 13 = -9. This example does not reach zero. These board values are kept separate from any different number recognized in the raw audio text."
+      },
+      {
+        "second": 435,
+        "text": "The final worked example starts with 25 squared = 625. The source uses the nth odd number formula 2n - 1, so the 26th odd number is 2 times 26 - 1 = 51. It adds 625 + 51 = 676 and boxes 26 squared = 676. The first sum has 25 odd terms; the next sum has those terms plus the 26th odd number."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "ffe6fbd3db465e2f4d5eae8380f40cfab4e4d0bf72441506f2c1e5ffff367b37"
+  }
+}

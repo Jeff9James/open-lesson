@@ -1,0 +1,117 @@
+{
+  "id": "DLmBhanInA0",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/od-math-class-8-revision-term-1-2026/x181d712c63c19d29:week-1/x181d712c63c19d29:a-square-and-a-cube/v/understanding-square-roots-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/DLmBhanInA0.mp4/DLmBhanInA0.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T16:51:06.473938+00:00",
+  "audioDuration": 80.1320625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60800,
+      "text": "We are asked to find the square root of 100. Let me write this down bigger. So the square root is this big check looking thing. The square root of 100. When you see it like this, this means the positive square root. If you are familiar with negative numbers, you know that there is also a negative square root. But when you just see this symbol, that means the positive square root. This is asking us to find the number, the positive number that when I multiply that number by itself I get 100. So what number when I multiply it by itself do I get 100? Well let's see if I multiply 9 by itself, that's only going to be 81. If I multiply 10 by itself, that is 100. So this is equal to, and let me write it this way, normally you could skip this step. But you could write this as the square root of and instead of 100, 100 is the same thing as 10 times 10, 10 times 10 and then you know the square root of something times itself."
+    },
+    {
+      "startTime": 60800,
+      "endTime": 80132,
+      "text": "that's just going to be that something. This is just equal to 10. So the square root of 100 is 10. Or another way you could write, I guess, the same truth is that 10^2, which is equal to 10 times 10, is equal to 100."
+    }
+  ],
+  "manifestSha256": "0aad2e54d29dc027aa553c08f34d035c333427ca4e302bf21e5e574e9abb0faf",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "93cece0e66bca83566d0b3737da41dba8f5aaedaf660fee0df2180adc3e0642d",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "3f47fe437942d8a9bdcfaf56e44e0f5c1bb561cdb4dab3a9bc2e56f295ee9151",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "8819384e7af9f58578b76740a75b8ce0f1528a8b341aba20217161c76258022d"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "2c8eb2d30845555d3c7ba4c18bc622563937cf89fdbae416056a891db0c38ff9",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "45e1c98779154d5f5867886ef06699b15cef534dd81c913c5916e78e00bc9ee1"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "DLmBhanInA0",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/DLmBhanInA0.mp4/DLmBhanInA0.mp4",
+    "sourceVideoSha256": "c1c0c5e40a1ce504d363929b2a91dc630c89a0b969695b1c1831b296e5d664fc",
+    "checkedAt": "2026-11-26T16:51:06.473493+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "3f47fe437942d8a9bdcfaf56e44e0f5c1bb561cdb4dab3a9bc2e56f295ee9151",
+      "medium-chunk-001.json": "2c8eb2d30845555d3c7ba4c18bc622563937cf89fdbae416056a891db0c38ff9"
+    },
+    "retainedTextSha256": "1e2b97494b1f799afd7a973f012534bac92a9f82151920699efd01d003b4089c",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "27e85843b83e0aeeaff686896e1ea625f0b9884db98144da7d51016caa9c4e7b"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "c77f2bb9ac253d50af6762344a38f7a652367d212d3f7eb5c2fd9c2034b99b4e"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "2ec2a1d06687ab19ad8a25eee66a287a16c0e682539c458ebd4c4367a86f6319"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "5677f470fbd7dc7cb2310dc509341e0795421278a655f3b9323d964b43e09f29"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "e3f9c93fab9d289be97794a6b05df2587b0783e3343a35c4428b2fa4d442a47d"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "e44834fb2420e487fbad325cabfc6f05cd6f824b78f02cc11ca7d17baf91b388"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "eced61dbb6bcf29c282d8c741fe75e59c9e9cbe718f9402cba5371c75003584c"
+      },
+      {
+        "second": 70,
+        "file": "review-70.png",
+        "sha256": "d511e0d3797a520617b250a7dadcbac7544982062dac7f9f378de13870b7da4f"
+      },
+      {
+        "second": 79,
+        "file": "review-79.png",
+        "sha256": "6cdef47bb0d7d560fdcfce41e469f894134ed6bf1c7105cc6d6fde8a418de48f"
+      }
+    ],
+    "reason": "Both whole first-choice medium.en outputs read. Independent overlapping0\u201342 and40\u201380 audio covers fullrecording and60.8silenceboundary. Nine spreadframes and full79 inspected. Source explicitly limits radical100 to positive root; sqrt100=sqrt10times10=10 and10squared=100 agree with board. No replacement explanation or source-error claim."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "1e2b97494b1f799afd7a973f012534bac92a9f82151920699efd01d003b4089c"
+  }
+}

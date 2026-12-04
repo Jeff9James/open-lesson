@@ -1,0 +1,250 @@
+{
+  "id": "UKBWHnyXSwM",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:probability-ncert-new/x6f66cbee9a2f805b:bayes-theorem-proofs/v/proving-bayes-theorem",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/UKBWHnyXSwM.mp4/UKBWHnyXSwM.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T11:04:53.133294+00:00",
+  "audioDuration": 339.081,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 30384,
+      "text": "In this video, we're going to formally define and prove Bayes' theorem. To do that, we have to look at the theorem of total probability. And to understand this, we have to look at this concept called partitions. So let's get started. This is our sample space, the sample space S. Now, here are a few partitions of S. So this is one way in which you can partition S. Now, I'm using the word partition, but it's a very technical term. It means the set of all the events e1 to en"
+    },
+    {
+      "startTime": 30384,
+      "endTime": 61344,
+      "text": "which satisfy two things. First, the sample space is the union of all of these partitions. So, sample space is equal to E1, union E2, union E3, and so on till En. This means there's nothing left in S that's not covered by these partitions. The second thing is EI intersection EJ is equal to phi. This means that each of these partitions taken pairwise have nothing in common. This means there is no overlap between any two of them."
+    },
+    {
+      "startTime": 61344,
+      "endTime": 90711,
+      "text": "And if the set of events satisfy these two things, then, and only then we call them the partitions of this sample space S. So now that we have our partitions ready, let's bring our event A. Let's try writing A as the intersection of A and S the entire sample space. If A sits under the sample space, then A is equal to A intersection S. And S can be written as E1, union E2, union E3, and so on till EN. So we can write A as"
+    },
+    {
+      "startTime": 90711,
+      "endTime": 119626,
+      "text": "A intersection E1 Union E2 Union E3 so on up till EN. Alright, so far so good. Now the right hand side can be rewritten as this. A intersection E1 Union E2 Union E3 can be written as A intersection E1 Union A intersection E2 Union A intersection E3 and so on till A intersection EN. We can do this because all of these are disjoint sets. There is nothing in common. Think about it. If we have to make up this event A, then we can"
+    },
+    {
+      "startTime": 119626,
+      "endTime": 149743,
+      "text": "say that this event a is the union of all of these subparts. This one is a intersection even this one is a intersection E two. This one is a intersection E three and so on. So a can be written as the union of the intersection of a with all of these events that are partitions of this sample space S. Now we want to figure out the probability. So probability of a is equal to probability of this thing. This is probability of something union, something else union, something else, and so on. Now, again,"
+    },
+    {
+      "startTime": 149743,
+      "endTime": 180440,
+      "text": "Each of these are disjoint. There is nothing in common. So we can say that the probability of A is equal to the sum of probabilities of individual events. This is probability of A intersection E1 plus probability of A intersection E2 plus probability of A intersection E3 and so on. Now by the multiplication rule, probability of A intersection E1 that's equal to probability of E1 times probability of A given E1. And this is true not just for E1. This is true for E2, E3 and so on till E1. So we can sum them up."
+    },
+    {
+      "startTime": 180440,
+      "endTime": 209493,
+      "text": "We can write probability of A is equal to sum of i equals to 1 to n probability of EI times probability of A given EI. And this right here is called the theorem of total probability. Now let's talk about the Bayes theorem. Now Bayes theorem helps us figure out the probability that one of these events has happened given that event A has happened. So Bayes theorem helps us figure out the probability of E1 given A. So if A has happened, what is the probability?"
+    },
+    {
+      "startTime": 209493,
+      "endTime": 239827,
+      "text": "that this event even has happened. For that, we can write this as probability of even given A has happened. And that's equal to probability of A intersection even divided by probability of A. And this denominator, we can replace this with this using the theorem of total probability. And this gives us our base theorem. Probability of A intersection even is probability of even times probability of A given even by multiplication rule. And probability of A is equal to sum sum of i equals to one to n"
+    },
+    {
+      "startTime": 239827,
+      "endTime": 269942,
+      "text": "probability of EI times probability of A given EI. We can write this by theorem of total probability. This right here is called the Bayes theorem. Now let's formally define them. First, let's define our partitions. A partition of a set S is a set of non-empty subsets of S such that every element in S is in exactly one of these subsets. This means they are non-empty and mutually disjoint sets. So they satisfy two things. S is equal to the union of all of them."
+    },
+    {
+      "startTime": 269942,
+      "endTime": 299197,
+      "text": "E1, union E2, union E3 and so on. Also, EI intersection EJ, intersection of any two of them will give us Phi. This means these events have nothing in common. Alright, so this is what a partition is. Now let's talk about theorem of total probability. Let E1 to EN be partitions of the sample space S and suppose each of these events has a non-zero probability of occurrence. Then, let A be an event associated with S. Then, probability of A is equal to"
+    },
+    {
+      "startTime": 299197,
+      "endTime": 330045,
+      "text": "Sigma I equals to one to N probability of EI times probability of a given EI. This is our theorem of total probability. Now let's also formally define base theorem. It says if E1 to EN are N non-empty events, which constitute a partition of the sample spaces. And suppose each of these events has a non-zero probability of occurrence. Let A be an event associated with S having non-zero probability. Then probability of E1 given A is equal to probability of E1 times probability of A given E1."
+    },
+    {
+      "startTime": 330045,
+      "endTime": 339081,
+      "text": "divided by \u03c3i equals to 1 to n probability of Ei times probability of A given Ei. This is the formal definition of Bayes' theorem."
+    }
+  ],
+  "manifestSha256": "a1f6b4ed32b35f4a7948a8a201d9f532a812d5adc397c090d45e08d4c033a468",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "a9b207fca02cbf6fde6faba6c3f2aaea0db0993fb700f1e854791810f4d6004d",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "de763fc362fb02e97d75baf49bd96d573a34052ec290a190c5268633ec2309b2",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "4213a35916cad9d81f99c3865284d0ac2d01448b50d68b8cded063e10fcc1213"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "58581d998d036232b3ca7e935abf103c0a3007457209b62e13c3b4399b8d2049",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "1149118cc71c0b272a7cfcc8a5f01f1bb9eec78fd0751de8c5213e83d6892d14"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "29167f6467a71776b0c9ba2e0b7cb7b1f471618ec5c108810a7723c28373965b",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "d88fcc33910b38c944c25f05781652df6777dec93c4b8c5539e12bc9c90f1ea7"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "7652bf0fc3ff728d67474a816a929d71e9d71a6c4cf3849c9be410ab979819e6",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "0f30417f25691cf374e7f6996f3a60a0dd0f272790af553a981cc67b656c7894"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "252259fd209a1d219b686bc38451a23e7ffbdc834685512a62064fd9feb419a3",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "dc155331f6f878e7e603d82d192d22d6911683afb9dd5f1f25747ac40e1fcd48"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "7965f3365ba5ae2763a10b8aaf751bae12a95ebba341f0330695b3744c9e2c79",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "32b7ae53ce9862d2d4ec50de2bf6e25b938bc0e4dbf911cf1469575bbede1070"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "56d0bf9d8810ac69d45dae65cc51080cd1dc409358f3bdbefadb303c86bba9bb",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "9f77c863e94cfcb6ad457bc072c15a418467482d7a1bc87365203a1465a207f7"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "38fcfe8b3da4be7d26f1b877368d59c42c70113fe6bf2204775f670831c177b4",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "7c8daa9cd70701027d50bbc62f3ce1cbc9e8f32d35eb3835e30ee16f34013dd2"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "b7fad69b85e12b90f10b3666c0f00e26d66798f92dd5f82dd2882d5f7ff7d997",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "536a309d1465b9ec8c381d7bee549dfcd3f8b02cdd690fd561ff81cc458601cc"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "817006e63aad5e1c297ab19a5243440ead1ebf70586e623166e782d54d26cf04",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "2e66dd41db9df4d50acc57640484f561f1dbcba6b41c05adb77145a856f17dcb"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "bab3436ae99f2583fa7decf750d868f218e8aad88f9dcea949fa1c702c8cc99f",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "0855fda2a4613d2d4ebc6bdfaac135a435683da802228d951bd806bd4ec87180"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "10d058eeea8ff5611a518fd0436da15f1d8df891b2d87d0d124e60bc325a63e3",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "ddf9ed44c26fb2a9a5f670001fed0b908040bf98424334f03bb9d0792799fbf8"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "UKBWHnyXSwM",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/UKBWHnyXSwM.mp4/UKBWHnyXSwM.mp4",
+    "sourceVideoSha256": "0ca7e20bb56a6703ac33ad944f029c6c22dbb945efd8dc434773c5abc2d2a6eb",
+    "checkedAt": "2026-11-24T11:04:53.121685+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "de763fc362fb02e97d75baf49bd96d573a34052ec290a190c5268633ec2309b2",
+      "local-chunk-001.json": "58581d998d036232b3ca7e935abf103c0a3007457209b62e13c3b4399b8d2049",
+      "local-chunk-002.json": "29167f6467a71776b0c9ba2e0b7cb7b1f471618ec5c108810a7723c28373965b",
+      "local-chunk-003.json": "7652bf0fc3ff728d67474a816a929d71e9d71a6c4cf3849c9be410ab979819e6",
+      "local-chunk-004.json": "252259fd209a1d219b686bc38451a23e7ffbdc834685512a62064fd9feb419a3",
+      "local-chunk-005.json": "7965f3365ba5ae2763a10b8aaf751bae12a95ebba341f0330695b3744c9e2c79",
+      "local-chunk-006.json": "56d0bf9d8810ac69d45dae65cc51080cd1dc409358f3bdbefadb303c86bba9bb",
+      "local-chunk-007.json": "38fcfe8b3da4be7d26f1b877368d59c42c70113fe6bf2204775f670831c177b4",
+      "local-chunk-008.json": "b7fad69b85e12b90f10b3666c0f00e26d66798f92dd5f82dd2882d5f7ff7d997",
+      "local-chunk-009.json": "817006e63aad5e1c297ab19a5243440ead1ebf70586e623166e782d54d26cf04",
+      "local-chunk-010.json": "bab3436ae99f2583fa7decf750d868f218e8aad88f9dcea949fa1c702c8cc99f",
+      "local-chunk-011.json": "10d058eeea8ff5611a518fd0436da15f1d8df891b2d87d0d124e60bc325a63e3"
+    },
+    "retainedTextSha256": "1b64deaebce4d142c1426b3446a3e8c42f4586dd55a26c990f46f61a3a5277a9",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "30e4b5e8c0d3930f83279eb4e13186cb6d8f62815075d9ccd2206cefec31255a"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "52d29c04423d41e997c267cfb1e9175ce3c65d4c52cda849cea06a226ad71b49"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "a0d598f80360d1ea32be7f1b74373db7b829a0245ba6aedd30b6a6636405800f"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "9870040b604fd2dcd2b9bcb7194296334b9f13010f080684842c061bcc75c512"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "b806b61c4244ce59d6844e9dc628141341d62f5199df9655648918e73856f663"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "ee3147c2d9bd11c552a56efb3aa4bc62062e1992ef7b53d8b790c545277acaa6"
+      },
+      {
+        "second": 338,
+        "file": "review-338.png",
+        "sha256": "021e13eff6bf46ddb2ca585e70054d2e58d6ab25268cc8dc9cae6c19b0ed1b0a"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 120,
+        "text": "The board labels the sample space S, the parts E\u2081, E\u2082, E\u2083, \u2026, E\u2099 and the green region Event A. It writes S = E\u2081 \u222a E\u2082 \u222a E\u2083 \u222a \u2026 \u222a E\u2099 and A = A \u2229 S = A \u2229 (E\u2081 \u222a E\u2082 \u222a E\u2083 \u222a \u2026 \u222a E\u2099). Its next line displays the union of the pieces A \u2229 E\u2081, A \u2229 E\u2082, A \u2229 E\u2083, \u2026, A \u2229 E\u2099, alongside a disjoint-sets label. This separate board note preserves the subscripts and set-operation symbols that raw recognition renders as words."
+      },
+      {
+        "second": 338,
+        "text": "The final board defines a partition as non-empty mutually disjoint subsets covering S, with every element in exactly one subset. For total probability it assumes each E\u1d62 has non-zero probability and writes P(A) = \u03a3 from i = 1 to n of P(E\u1d62) \u00b7 P(A | E\u1d62). For Bayes theorem it also states that A has non-zero probability and writes P(E\u2081 | A) = P(A \u2229 E\u2081)/P(A) = (P(E\u2081) \u00b7 P(A | E\u2081)) / (\u03a3 from i = 1 to n of P(E\u1d62) \u00b7 P(A | E\u1d62)). This separate note preserves the conditioning direction, numerator and full sum in the denominator. The raw text remains unchanged."
+      }
+    ],
+    "reason": "Read all twelve complete English outputs covering339.081seconds. Full opening independently checked as English. Inspected seven spread source frames and full120/338sec boards. Separate board notes preserve event subscripts, set operations and nested Bayes denominator. Raw recognition unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 120,
+      "text": "The board labels the sample space S, the parts E\u2081, E\u2082, E\u2083, \u2026, E\u2099 and the green region Event A. It writes S = E\u2081 \u222a E\u2082 \u222a E\u2083 \u222a \u2026 \u222a E\u2099 and A = A \u2229 S = A \u2229 (E\u2081 \u222a E\u2082 \u222a E\u2083 \u222a \u2026 \u222a E\u2099). Its next line displays the union of the pieces A \u2229 E\u2081, A \u2229 E\u2082, A \u2229 E\u2083, \u2026, A \u2229 E\u2099, alongside a disjoint-sets label. This separate board note preserves the subscripts and set-operation symbols that raw recognition renders as words."
+    },
+    {
+      "second": 338,
+      "text": "The final board defines a partition as non-empty mutually disjoint subsets covering S, with every element in exactly one subset. For total probability it assumes each E\u1d62 has non-zero probability and writes P(A) = \u03a3 from i = 1 to n of P(E\u1d62) \u00b7 P(A | E\u1d62). For Bayes theorem it also states that A has non-zero probability and writes P(E\u2081 | A) = P(A \u2229 E\u2081)/P(A) = (P(E\u2081) \u00b7 P(A | E\u2081)) / (\u03a3 from i = 1 to n of P(E\u1d62) \u00b7 P(A | E\u1d62)). This separate note preserves the conditioning direction, numerator and full sum in the denominator. The raw text remains unchanged."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "1b64deaebce4d142c1426b3446a3e8c42f4586dd55a26c990f46f61a3a5277a9"
+  }
+}

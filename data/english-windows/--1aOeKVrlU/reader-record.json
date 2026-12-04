@@ -1,0 +1,138 @@
+{
+  "id": "--1aOeKVrlU",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/college-careers-more/bjc/x4c51c62a:2022-challenge/x4c51c62a:2022-challenge-finalist-and-popular-vote-top-scorers/v/kyle-philippines-math-finalist-asia-regional-champion-2022-breakthrough-junior-challenge",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/--1aOeKVrlU.mp4/--1aOeKVrlU.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T06:57:27.148647+00:00",
+  "audioDuration": 90.8239375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 47497,
+      "text": "Mmm, pizza. Pizza is one of the most popular foods out there and frankly, one of my favorites. But have you ever wondered why some people hold it like this? But first, let's dive into the world of curvatures. Let me demonstrate. A paper, as you can see, is flat, meaning it has zero curves or curvature. However, a ball curves outward, meaning it has a positive curvature. While a chip, that curves inward, has a negative curvature. But wait, how did we know that the chip had a negative curvature if it had a curve going outward but also inwards? And here's where Carl Friedrich Gauss said that if we multiply the positive with the negative curvature from the chip, we would get its curvature."
+    },
+    {
+      "startTime": 47497,
+      "endTime": 90824,
+      "text": "which is negative. And that's theorama egregium, a remarkable theorem in English, which states that an object's curvature remains the same no matter how much we bend or roll it without distorting or breaking it into pieces. To the pizza example, when we pick it up normally, it bends outward and remains flat laterally. So, if we bend it like this, it bends inward and remains flat on the axis towards our mouth. So, the main concept here is that this theorem can be seen everywhere and is used for our understanding of shapes in the world and universe. So, if anyone asks how we know that Earth is a sphere or why we hold a pizza like this, tell them it's because of Gauss's remarkable theorem."
+    }
+  ],
+  "manifestSha256": "9997d1a9bdf7556fdf107edb696f3cce4bd87f1f7327a576c997cfa852a2073d",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "2ddb208d9b90c73a880585cfc686151553ffc35e3592e463a4e518cab7d0e4c0",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "a1273e7bb5af4767c37e5acd7640892cab0adea4665aaff82fc8b6046d911ea6",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "5bbf2baef7cbc001244e9c353ba0b764d66bab8f7a02cef999e28be29d7e88f3"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "e89f04660bc28e64d054129750b468c2805e5ec0928b5cef3478f014c7deeada",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "f0bbc3b501771e8b975f5b8f404dce6b570e43f2679194a424dae938e2729200"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "--1aOeKVrlU",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/--1aOeKVrlU.mp4/--1aOeKVrlU.mp4",
+    "sourceVideoSha256": "26f7884b1125826dce4b331da361a7c114aaef528d160bb37e9ed0b965287840",
+    "checkedAt": "2026-11-25T06:57:27.135366+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "a1273e7bb5af4767c37e5acd7640892cab0adea4665aaff82fc8b6046d911ea6",
+      "local-chunk-001.json": "e89f04660bc28e64d054129750b468c2805e5ec0928b5cef3478f014c7deeada"
+    },
+    "retainedTextSha256": "197db654c7a36935b3cc3d64799c7899032ecf245fe343eafc4f4ce30ade804c",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "fdba447e7f72a2b2b3e3d1b19dbc0b90fcb8665f3409c9153226445f6a86b5c7"
+      },
+      {
+        "second": 15,
+        "file": "review-15.png",
+        "sha256": "7ea488916c488588a68b24326ef503422aed6cdb3b2e1762ea6dd1806ac7c6fe"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "24b280cb4a47314ddda267ca7d1c2e5d768923a13a3cc2b52a67f4f9903afd8c"
+      },
+      {
+        "second": 45,
+        "file": "review-45.png",
+        "sha256": "09aea137c05fd72901d77c91ecc5776516f4680cd52116fbab07fde7a3fb785c"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "94f80449f534761d23f1e83242b08f6245cea9c6a4c2212f38b489c063380e46"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "952244808f0458a693ab2e0210df27e488ed557fc8b2b60f226dfc2b03f9d5f1"
+      },
+      {
+        "second": 85,
+        "file": "review-85.png",
+        "sha256": "f173434575a2637629ca67bccf08a4c2cc4fe7a9d8522c0aeb7f833803d01978"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "fac203d70178c56b5870ca08fb28554e6c8780e86190b9f2551ebe6e0dc647fd"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 45,
+        "text": "The recording labels the two directions across a chip as positive and negative and displays their product as negative Gaussian curvature."
+      },
+      {
+        "second": 60,
+        "text": "The source calls this Gauss\u2019 Remarkable Theorem. Its panel says curvature stays the same when an object is bent or rolled without distortion or breakage. This records the video\u2019s formulation rather than adding a fuller mathematical statement."
+      },
+      {
+        "second": 75,
+        "text": "The source illustrates the pizza example with a negative-direction curve and a zero-direction curve, labelled as a zero product."
+      }
+    ],
+    "reason": "Both unchanged complete English decoder windows read; eight spread source frames inspected. Internal boundary47.497is midpoint of detected source silence47.4416to47.5526. Old arbitrary-cut preparation and unsuccessful whole-recording decode logs retained unused. Source-board notes attribute the theorem formulation to the recording; raw wording is unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 45,
+      "text": "The recording labels the two directions across a chip as positive and negative and displays their product as negative Gaussian curvature."
+    },
+    {
+      "second": 60,
+      "text": "The source calls this Gauss\u2019 Remarkable Theorem. Its panel says curvature stays the same when an object is bent or rolled without distortion or breakage. This records the video\u2019s formulation rather than adding a fuller mathematical statement."
+    },
+    {
+      "second": 75,
+      "text": "The source illustrates the pizza example with a negative-direction curve and a zero-direction curve, labelled as a zero product."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "197db654c7a36935b3cc3d64799c7899032ecf245fe343eafc4f4ce30ade804c"
+  }
+}

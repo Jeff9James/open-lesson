@@ -1,0 +1,171 @@
+{
+  "id": "e_k-CgdQqVM",
+  "sourceMode": "khan-augmented-transcript",
+  "status": "ready",
+  "sourceUrl": "https://www.khanacademy.org/humanities/constitution-101/x7a03a96a83aa80ff:the-constitutional-convention-and-the-battle-for-ratification/x7a03a96a83aa80ff:the-quartet-and-the-push-for-reform/v/how-did-james-madison-argue-that-the-us-constitution-would-keep-america-peaceful-and-safe-01",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/e_k-CgdQqVM.mp4/e_k-CgdQqVM.mp4",
+  "text": "Madison is an interesting kind of thinker amongst the founders. If God were in the details, Madison would have been there to greet him upon arrival. Among the founders, he's one that's not trained as a lawyer. Neither was Washington, but Adams was, and Jefferson was, and many of the members of the convention were. But he thought like a lawyer.\n\nHe knew from the get-go that he wanted to see some fundamental reform in the Articles occur. \"What do we need to do in order to make that argument?\" Well, we need to demonstrate that the current arrangement as a confederation is eventually inadequate, likely to be plundered by European powers who are waiting for us to fail, and usually the members of the confederation go to war with each other.\n\nSo, he's like a lawyer preparing a case for the prosecution. He's going to assemble all the evidence that supports that view. He then goes back to all the confederations throughout European history to show it. Then, once you get into the convention, he's like the student that's most fully prepared to address the question.",
+  "sourceResponseSha256": "e98f19517b9bbda1e84a7bdf573a9ce3ab22e4390d16fc2b69ba14e5b7d47b4c",
+  "videoSha256": "ea906ce6ffc9303e39cfaa341de5ac5cdbbcd6d3831b56fb0114cf4e45674758",
+  "audioSha256": "05af1e10f125a1340c8f4b64aa51f2e98a8075f26c3b18a55cb208750cc4f8ec",
+  "audioDuration": 88.9556875,
+  "createdAt": "2026-11-29T18:31:15.014048+00:00",
+  "review": {
+    "fullAudioCompared": true,
+    "framesInspected": true,
+    "sourceTextIsEditedNotVerbatim": true,
+    "reason": "Complete source transcript compared to full88.9556875sec independent audio. Full explanation, names, legal comparison, confederations/European powers and ending retained. Source lightly omits connective and near ending; labeled edited, not verbatim.30frames0-87every3sec visually inspected: title, Madison/other founders portraits, Joseph Ellis speaker, Articles document, inadequate-confederation and European-weakness slides match explanation; no contradictory steps."
+  },
+  "frames": [
+    {
+      "second": 0,
+      "file": "review-000.png",
+      "sha256": "14909f9ef3a85f5e96603b7460335816374b909b0b762c26c9edd7c877371bd0"
+    },
+    {
+      "second": 3,
+      "file": "review-003.png",
+      "sha256": "c23a6f25cebd61ddd2d979f9f66b4f8c842bcd1bc2b18ead7591e949af924906"
+    },
+    {
+      "second": 6,
+      "file": "review-006.png",
+      "sha256": "7402a945840e50ceeca47fc07c5e6803f2a76931766d3e38f626d4e0e6d3988c"
+    },
+    {
+      "second": 9,
+      "file": "review-009.png",
+      "sha256": "3be0c69f3ed8b19e19db67143c6985874e2221d53ceb78f8cce195fdf663381e"
+    },
+    {
+      "second": 12,
+      "file": "review-012.png",
+      "sha256": "79559b492356db1db2980870590217994d9f2ec54bbbe99144c03d4d196ff2bf"
+    },
+    {
+      "second": 15,
+      "file": "review-015.png",
+      "sha256": "71ee87abd71101e5b068174fc718983589fe335e6f483711cc3f5d9130e46eb9"
+    },
+    {
+      "second": 18,
+      "file": "review-018.png",
+      "sha256": "a5a306b139755abd5b323153aad1fe24012a4fbc08d1c39425d542ba8e144ff3"
+    },
+    {
+      "second": 21,
+      "file": "review-021.png",
+      "sha256": "f8748e5de730c844eb75ff0e18f7bd8237667d54ad7fe822e708aafb71d9d42c"
+    },
+    {
+      "second": 24,
+      "file": "review-024.png",
+      "sha256": "d643ab271c509273e4d078310406b8c90f46b1f6a597ef5c8793f42d17768b25"
+    },
+    {
+      "second": 27,
+      "file": "review-027.png",
+      "sha256": "753eef42ddc4b568653ad5c5001a728a89d8f53afd16d4844dd5e0aec146d204"
+    },
+    {
+      "second": 30,
+      "file": "review-030.png",
+      "sha256": "d0c94ca945d6409f03e4e144bdc8e0129c32ebc7d0a0b2ff04c02db568161b1b"
+    },
+    {
+      "second": 33,
+      "file": "review-033.png",
+      "sha256": "021c4ccd3eff5a5515582f75472e6ba1acd28a8f357b8ea200c5eace500f2f3c"
+    },
+    {
+      "second": 36,
+      "file": "review-036.png",
+      "sha256": "b3b7c5754b0020014df629314bbbb3cf2d529a723de19c4e053e8df684fbad7b"
+    },
+    {
+      "second": 39,
+      "file": "review-039.png",
+      "sha256": "ae2a0a1aaaa8875476d3252e57cc282aefe16bb1e8859c068414a6d1f0877dcd"
+    },
+    {
+      "second": 42,
+      "file": "review-042.png",
+      "sha256": "b56194a54ceffc52019e64d5c31add8b6167f8515bc6330c6d37b61579e31bbf"
+    },
+    {
+      "second": 45,
+      "file": "review-045.png",
+      "sha256": "43f08cbf435c7dced68053ad388f84ff550231ea3ef09dca976013f5d61d9b81"
+    },
+    {
+      "second": 48,
+      "file": "review-048.png",
+      "sha256": "63711c78fc0b4baa40482db349dc2a1e4f93edd12512ee1c9111f36e8a3dd51e"
+    },
+    {
+      "second": 51,
+      "file": "review-051.png",
+      "sha256": "2f7d2f11de2707aa6329671a8063683fad7f0bd8428b9fdcad8e59f039e9f31a"
+    },
+    {
+      "second": 54,
+      "file": "review-054.png",
+      "sha256": "5a35a769f91e5f19540f35708ef0040f0f93ff3569024882f35d28c2bc12df7b"
+    },
+    {
+      "second": 57,
+      "file": "review-057.png",
+      "sha256": "adfc9016bb88d94274a9499386acd7df29f108edd1d057175b46907f48d9a3fc"
+    },
+    {
+      "second": 60,
+      "file": "review-060.png",
+      "sha256": "4f1a4325bfc3f192a2c08a3632890f8ea2d57867006724ad04ed3b2ceb05705c"
+    },
+    {
+      "second": 63,
+      "file": "review-063.png",
+      "sha256": "61ceb6255a32ec35b8ac8ea1bde5dcf26cdae6322e74e4730683fb56eb541a81"
+    },
+    {
+      "second": 66,
+      "file": "review-066.png",
+      "sha256": "a7551f28bfb3749dfa552e4b659baa515245d56d390b619cf6d6a71b1706b293"
+    },
+    {
+      "second": 69,
+      "file": "review-069.png",
+      "sha256": "1a322389ebdaea47d565fc9f7a253fbbfa3bd3e79195851f36ab7d8ff1cee577"
+    },
+    {
+      "second": 72,
+      "file": "review-072.png",
+      "sha256": "1f6e5dbac10054501fe0adb53b6d64517022ba9dc7323351c9f8a4588df17f00"
+    },
+    {
+      "second": 75,
+      "file": "review-075.png",
+      "sha256": "905a4fc20bade5131a6b66a12c569cedbffae9ab4665544296749ec502188330"
+    },
+    {
+      "second": 78,
+      "file": "review-078.png",
+      "sha256": "ba6bd8d59868c88d78c118de5f7bfe4a7e133b3da73a63f28e1811b24e23de37"
+    },
+    {
+      "second": 81,
+      "file": "review-081.png",
+      "sha256": "ec9511991b2073decdedc05c90973babdad83da6643533d9af2b03e5d39d6926"
+    },
+    {
+      "second": 84,
+      "file": "review-084.png",
+      "sha256": "7c8be71b8a79627e7ae27669b8d6923497dfa41f05d73dd8bf4618286b3e534b"
+    },
+    {
+      "second": 87,
+      "file": "review-087.png",
+      "sha256": "34a606c6125477555e2aeca63cb53b527bf674962a14508f8dec7f7bf478f47a"
+    }
+  ]
+}

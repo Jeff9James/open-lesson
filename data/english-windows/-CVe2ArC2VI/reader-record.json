@@ -1,0 +1,290 @@
+{
+  "id": "-CVe2ArC2VI",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/mechanics-essentials/xafb2c8d81b6e70e3:how-to-analyze-car-crashes-using-skid-mark-analysis/xafb2c8d81b6e70e3:how-fast-are-you-going-right-now/v/slope-of-the-tangent-gives-us-instantaneous-velocity",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-CVe2ArC2VI.mp4/-CVe2ArC2VI.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T17:42:06.455697+00:00",
+  "audioDuration": 633.9154375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60985,
+      "text": "This is the position time graph of an object in motion with a changing velocity. And we know that the slope of the tangent at any point, the slope of the tangent at any point gives us the instantaneous velocity of the object at that time instant. So the slope of this line gives us the instantaneous velocity at this time instant. In this video, we will see why does the slope give us the instantaneous velocity and also look at an example where we try to study the position time graph and try to figure out the instantaneous velocity of the object in motion at different time instant. We know that we can figure out the average velocity. Let's say we want to figure out the average velocity between these two time instant. We know that this is this is given by delta x divided by delta t. And that really is that really is the slope of this line. Slope of this line gives us the average velocity with some time interval delta t. This right here is the average velocity."
+    },
+    {
+      "startTime": 60985,
+      "endTime": 120043,
+      "text": "and if you want to figure out the average velocity between this point and and somewhere somewhere over here let's say let's say this point then again then again we have some delta t we have some delta x and the average velocity is delta x by delta t which is again the slope again the slope of this line this this right here would be delta t and this this right here would be delta x this your this is your delta x and this is your delta t so we see that when when we decrease the when we decrease the time interval the points so this point came closer to this point this point is now over here when we decrease the time interval delta t maybe it maybe it was four seconds to begin with and now it is two seconds so the points are coming closer when we decrease the time interval and if we keep on decreasing the time interval if we make it something something super small so let's say we can find average velocity between this point and this point maybe delta t over here is 0.5 seconds so the points are coming closer to each other as as the time interval decreases and"
+    },
+    {
+      "startTime": 120043,
+      "endTime": 182479,
+      "text": "and we can ask ourselves we can ask ourselves what is the velocity at one particular instant maybe maybe at this time and maybe let's say this time is let's call it let's call it two seconds what is the instantaneous velocity at two seconds so we can try and approximate it a bit and we can say that we always found velocity from a position time graph by figuring out the slope so if you want to figure out the velocity at two seconds we are again looking at some sort of slope delta x by delta t but now we do not really have a delta t right we are only interested at one particular instant we can approximate and say that we need to choose we need to choose a delta t which is extremely extremely small something super small almost almost tending to zero that delta t is almost zero so that the two points are almost on top of each other at at the two second mark and we are able to figure out the slope and the instantaneous velocity at that particular time instant and turns out when you do make delta t extremely small you get a line which is stretching the curve"
+    },
+    {
+      "startTime": 182479,
+      "endTime": 241404,
+      "text": "only at one point only at one point like this this is this is called a tangent this is a tangent to this curve at time two seconds and the slope of this line the slope of the tangent that gives us the instantaneous velocity for this case at time two seconds because we have a tangent to the curve at time two and there is a way of writing this in calculus so when when delta t when delta t becomes almost zero you also have extremely super small delta x which is almost tending to zero also so so the way of writing this in calculus is we write dx divided by dt this is this is the instantaneous velocity now here we see that the tangent is making an acute angle with the x-axis it has a positive slope we know that this we know that such lines have a positive slope the ones that make an acute angle with the x-axis a positive slope really tells us that the instantaneous velocity is in the positive x direction"
+    },
+    {
+      "startTime": 241404,
+      "endTime": 300279,
+      "text": "now we will take an example we will look at and we will look at a position time graph and try to figure out the instantaneous velocity at different time instance we will try to figure out the magnitude and the direction of the object that is moving just by looking at the position time graph so here we have one we have a position time graph and we have these different time instance two four six seconds eight seconds x-axis is time in seconds y-axis is position in meters and we have one value of position which is ten meters and we have a rabbit who is moving towards a carrot this graph is describing this rabbit's motion now let's try to figure out the instantaneous velocity of this rabbit at all of these different time instance we already have one snapshot of the rabbit's motion at the time instant zero when time is zero and we see rabbit at this position and the carrot at this position if you want to figure out the instantaneous velocity at time zero we draw a tangent to the curve at that time instead so the tangent tangent at time zero"
+    },
+    {
+      "startTime": 300279,
+      "endTime": 358403,
+      "text": "looks like this and what can we say about the instantaneous velocity just by looking at this tangent well we can see that the line is making an acute angle with the x-axis which means that the slope is positive and it has some value of the slope we don't know what the slope is at different points but it has some finite value it's not zero it's not a horizontal line so that means that the rabbit is moving to the right rabbit is moving to the right moving to the right with some speed its velocity is in the positive x direction to the right so let's let's show that let's show that with an arrow so rabbit has started moving to the right now at time two seconds again if you want to figure out the instantaneous velocity we draw a tangent at that point and tangent at t equals to two looks somewhat like this so now what do we see we see that again the line is still making an acute angle which means the slope is positive that means that a rabbit is still moving towards also write in the positive x direction."
+    },
+    {
+      "startTime": 358403,
+      "endTime": 418091,
+      "text": "But now the line is steeper, it's more steep, which means more slope, which means that the rabbit's instantaneous speed is more at this time instead. So at time two seconds, let's say this is a snapshot. And if you were to draw, if you were to draw the velocity, we were to show the velocity, this will be a bigger arrow. This will be a bigger arrow because it's moving with moving with a greater velocity. We have a steeper slope and still moving to the right positive x direction. The slope is still positive. So nothing wrong with that. Now, at time four, at time four, if you draw tangent at time four, we see the tangent is a horizontal line. So this means it has no slope. It has zero slope, which means the instantaneous velocity at this point is zero. And I forgot to mention it in the beginning. The carrot is at a position of 10 meters from the rabbit. So basically the rabbit has reached the carrot and is eating the carrot and is just standing there and eating it. so it has no velocity no instantaneous velocity at four seconds"
+    },
+    {
+      "startTime": 418091,
+      "endTime": 480010,
+      "text": "And then we see the graph turning and going like this. So at time 6 seconds, if we are figuring out the instantaneous velocity at 6, we are going to draw a tangent at this point. And when we do that, this is what the tangent could look like. Now here the tangent is making, this line is making an obtuse angle with the x-axis, which means it has a negative slope. And negative slope means that the direction of the velocity changed. If the rabbit was moving to the right in the first part of the motion, now it is moving to the left in this part of the motion. So the rabbit has consumed the carrot. It ate the carrot and like with some miracle, it did that in two seconds. It started moving back. And we can see that the slope steep, not as steep as this one, still quite steep. So let's show that. Let's show that. This is rabbit is now, rabbit is now moving back and the carrot is gone. And it's now moving with some velocity, not as high as time 2 velocities, but still quite high. and it's moving in a negative x direction."
+    },
+    {
+      "startTime": 480010,
+      "endTime": 538525,
+      "text": "And now at time 8, we see that the position is not really zero. It's not really zero. And instantaneous velocity we can figure out by drawing a tangent and studying its slope. Now here the slope is still negative. It's making an obtuse angle. And it's less steep than this one. So the speed is decreasing. The magnitude of the velocity is decreasing. And the rapid can be at this point. This point almost reached its initial position. Still moving with some speed. Very tiny amount of speed because it has almost reached its home. And this is how we can use a position time graph to describe an object's motion. Now we can try and get some more information from this graph. We know that at least from 0 to 2 seconds, from 0 to 2 seconds, the slope is constantly increasing. Even if we drew tangents at all of these time instants, no matter how many tangents you draw, you will see that the slope of the tangent increases between 0 to 2. So that really tells us that between these two time instants, the rabbit is really speeding up."
+    },
+    {
+      "startTime": 538525,
+      "endTime": 599259,
+      "text": "it is increasing its speed then between 2 to 4 we see that the slope the slope if you try and draw the slope if you try and draw the slope at these different time instants you will see that the slope decreases it's still positive but it's decreasing that means that the rapid is now slowing down it's slowing down until it comes to a state of rest at time 4 and now from between 4 to 6 again if you try and draw tangents at all of these different points you will see that the slope it's the tangents don't look good i mean we start drawing a tangent here then here then here the slope really it's negative but it's also increasing so that really means that the rabbit is again speeding up but speeding up in the opposite direction now because the slope is negative and in the last case we can say that it's slowing down it's again this is this is slowing down because the tangent slope it decreases still negative so going in the opposite direction but the slope is decreasing."
+    },
+    {
+      "startTime": 599259,
+      "endTime": 633915,
+      "text": "The line is getting less and less steep, which means that the rabbit is slowing down. Now we can have snapshots of the rabbit's motion. We can start with all of this information and draw a position time graph also. This can work both ways. But the big idea, the main idea here is that the slope of the tangent in position time graphs, it gives us the instantaneous velocity and also the sign of the slope, whether it's positive or negative. And the steepness of the slope also gives us more information about the instantaneous velocity at that time instant."
+    }
+  ],
+  "manifestSha256": "530124b16f0f8248f6c7aa7cdcc04b26022508e3252a2d0974c0eb3e5cafc601",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "080145fd455d8d9d5aaa83dc0f925c95912c1f68ac17bb25b468bf33ee2c5606",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "2b92d5b4ced7d45e5ca5a1bacd08ed741529c93d724ccddd133ce3f63ca40a4b",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "3b3f20d5c9c9b33e77c443c1c16a68aaeb8722387ec9d668565373252c8e0be0"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "6c8b71701f79f85b8bceaafcc486748e1a978dba72d107c5d281e0a58da5b9e1",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "b05cf26dd972df8268ae2f738cd22ef39b7123e8f0ab385c297f9b2321d18f53"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "6bbd6931d642815a1d15b73cf67dde70d72bf2c95514d98fdd43e3e751cdebc3",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "d3cd6e3518d2ee867b7a986108657750aa98ea0a1a8b541ffe6ccbd877b85c1a"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "1fced6fb6342b63a07690ce8b1e3bf9ee0769e696786e1db6e099d8681efc83c",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "b7feb0641f8e231ddb030d445ef5fa24743a195ff91392ac7b53dc56ed6c594d"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "4d8d8389283f3bd3b0fd0edd784d4541d5ab14a0a65db62b95af4ef95b61f921",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "6ba53f8b9a4bd975d3b54111639e9cf71141fbd22a9787fa48d2c4092d200a45"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "d54edfbd2000954e4aea8c46e1d48f25c05c694603f117aa65324fa639bc9336",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "4be9191687d3e1af7dd553e3198c9bb827e63a5a7175fe6970634fcd8920a5c3"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "e9caec39abf95a88882c4beedc0d5c81629348f61e02a85b9c6d9e0fc95cb6d9",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "7f386eed4383cb25f09c57277de58220a9ddd3cfe47c24b40c02548242de993c"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "d9da982668af7d18f48f20ef312f772cfb17459a939da12c952261cbe892ee41",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "f10ba6c85f67c991be74619b164d999d67907b83a5387bca51c62171de0384bc"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "5dcfb215b2c37d121873c119b45730d4850340a98fc21eecfa596c629e9971fe",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "29504354df42e34bbb94dbc52d947093c7382df4ba3b491a7de67633fcfc7b78"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "0c1013036a5abde21be4827a7d7011d62f7880719538c34ddb47c05ff4ca26c7",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "4cb24d1136108b950842a25036f3ae32fda92bbb2be4c08d2b5644cb102e8ce8"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "4c229f2038672d165b432225bc6577910731ce2ae3f256749a57025f3e148dab",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "d7c55c8fe0964690d6b04db46b1195fce7cb207c58a3a76ab3969a0c2338d21d"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-CVe2ArC2VI",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-CVe2ArC2VI.mp4/-CVe2ArC2VI.mp4",
+    "sourceVideoSha256": "97465087b906d52f71671fce021b53aa62b35f99267d680eec1cb6e269796ef6",
+    "checkedAt": "2026-11-25T17:42:06.454602+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "2b92d5b4ced7d45e5ca5a1bacd08ed741529c93d724ccddd133ce3f63ca40a4b",
+      "local-chunk-001.json": "6c8b71701f79f85b8bceaafcc486748e1a978dba72d107c5d281e0a58da5b9e1",
+      "local-chunk-002.json": "6bbd6931d642815a1d15b73cf67dde70d72bf2c95514d98fdd43e3e751cdebc3",
+      "local-chunk-003.json": "1fced6fb6342b63a07690ce8b1e3bf9ee0769e696786e1db6e099d8681efc83c",
+      "local-chunk-004.json": "4d8d8389283f3bd3b0fd0edd784d4541d5ab14a0a65db62b95af4ef95b61f921",
+      "local-chunk-005.json": "d54edfbd2000954e4aea8c46e1d48f25c05c694603f117aa65324fa639bc9336",
+      "local-chunk-006.json": "e9caec39abf95a88882c4beedc0d5c81629348f61e02a85b9c6d9e0fc95cb6d9",
+      "local-chunk-007.json": "d9da982668af7d18f48f20ef312f772cfb17459a939da12c952261cbe892ee41",
+      "local-chunk-008.json": "5dcfb215b2c37d121873c119b45730d4850340a98fc21eecfa596c629e9971fe",
+      "local-chunk-009.json": "0c1013036a5abde21be4827a7d7011d62f7880719538c34ddb47c05ff4ca26c7",
+      "local-chunk-010.json": "4c229f2038672d165b432225bc6577910731ce2ae3f256749a57025f3e148dab"
+    },
+    "retainedTextSha256": "0d1a5ad250afc3e9b1b1910e2e5227be3a3f6886dbdc91defe8ca4a0d19f5228",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "807690b60a906459b633e5181ade1d4bc8919cb527684197cdaceacbdd9f77b5"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "e6e46ebede31dcda29d67ccf931b21ce0ddb7237becac6de1df2b1ba2bb2e06b"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "f0e519a499eaf9eabdba9ed26d4f3b70b7119d08edfc61d2c7a8e67ee88a81c0"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "22fc7697ed4aa030c787ed3187eb845a4a07b120c5beec8b0ddeea9f783de609"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "a6812f06b4b4feb5b4f37a6d18ca30c334ff9d4ca9114cf35514fe6c35db83de"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "d53deb3a51d25af1249a0fefa37617cc1785687c4fd588decbbbb464aff595e4"
+      },
+      {
+        "second": 360,
+        "file": "review-360.png",
+        "sha256": "87eac1aa93de805700e79b982a0aff18376abad440ba26ba05903e692600a013"
+      },
+      {
+        "second": 420,
+        "file": "review-420.png",
+        "sha256": "80a6c2ba8c8a914377c0d5b0c5318777e357d44c2ed86f5fa4c3a1e0d89ddd94"
+      },
+      {
+        "second": 480,
+        "file": "review-480.png",
+        "sha256": "f1ebd5314d86327d75355600faefd7dc42b60ca6f456351025b02f30a63e4ffd"
+      },
+      {
+        "second": 540,
+        "file": "review-540.png",
+        "sha256": "ab8326574918064490fe6eb4a45727e1707ec2485b00af83bdf697fc8b791c7d"
+      },
+      {
+        "second": 600,
+        "file": "review-600.png",
+        "sha256": "993aa6ad2a6ad4da51faa66a884bdec869205ea9857605306ff65fec7585da3e"
+      },
+      {
+        "second": 632,
+        "file": "review-632.png",
+        "sha256": "83be983b38cb26c893c6b83320e7ef47497c4cde2043786a33e6b2bd80e4b4b3"
+      }
+    ],
+    "sourceConflictNote": {
+      "noChoiceMade": true,
+      "summary": "The final narration uses increasing and decreasing for negative slopes while the board labels the return motion by speed. These source descriptions are attributed separately and are not corrected or reconciled here. Raw recognition is unchanged.",
+      "statements": [
+        {
+          "second": 240,
+          "text": "The source board shows average velocity as delta x / delta t, marks delta t tending to zero, and labels dx/dt as instantaneous velocity. The blue line is the tangent at 2 seconds on the position-versus-time graph. These are descriptions of the visible source notation, not changes to the raw words."
+        },
+        {
+          "second": 420,
+          "text": "The example labels time horizontally in seconds and position vertically, with the peak at 10 m and 4 seconds. The blue tangent at the peak is horizontal; the narration assigns zero instantaneous velocity there. The rabbit drawings are snapshots of the same example."
+        },
+        {
+          "second": 480,
+          "text": "The source draws a downward-sloping tangent at 6 seconds and a left-pointing velocity arrow beside the rabbit. Its narration describes a negative slope and motion in the negative x direction."
+        },
+        {
+          "second": 600,
+          "text": "The board labels 0-to-2 seconds speeding up, 2-to-4 slowing down, 4-to-6 speeding up, and 6-to-8 slowing down. In the final explanation the narration calls the negative slope increasing during 4-to-6 and decreasing in the last interval. These spoken descriptions and the board labels are shown separately, not corrected or reconciled here."
+        },
+        {
+          "second": 632,
+          "text": "The final source board retains the speed labels and the tangent near 8 seconds. The closing narration describes that line as less steep and the rabbit as slowing down, and connects the sign and steepness of the tangent with instantaneous velocity. This note attributes the source presentation without replacing its explanation."
+        }
+      ]
+    },
+    "reason": "All11complete unchanged turbo windows read. Independent English p0.999867.12spreadframes inspected with fullsize240420480600632. All10internalcuts source silence. Parent23:10:41 approved attribution-only source-conflict note, raw unchanged, no replacementclaim or errorassertion."
+  },
+  "sourceConflictNote": {
+    "noChoiceMade": true,
+    "summary": "The final narration uses increasing and decreasing for negative slopes while the board labels the return motion by speed. These source descriptions are attributed separately and are not corrected or reconciled here. Raw recognition is unchanged.",
+    "statements": [
+      {
+        "second": 240,
+        "text": "The source board shows average velocity as delta x / delta t, marks delta t tending to zero, and labels dx/dt as instantaneous velocity. The blue line is the tangent at 2 seconds on the position-versus-time graph. These are descriptions of the visible source notation, not changes to the raw words."
+      },
+      {
+        "second": 420,
+        "text": "The example labels time horizontally in seconds and position vertically, with the peak at 10 m and 4 seconds. The blue tangent at the peak is horizontal; the narration assigns zero instantaneous velocity there. The rabbit drawings are snapshots of the same example."
+      },
+      {
+        "second": 480,
+        "text": "The source draws a downward-sloping tangent at 6 seconds and a left-pointing velocity arrow beside the rabbit. Its narration describes a negative slope and motion in the negative x direction."
+      },
+      {
+        "second": 600,
+        "text": "The board labels 0-to-2 seconds speeding up, 2-to-4 slowing down, 4-to-6 speeding up, and 6-to-8 slowing down. In the final explanation the narration calls the negative slope increasing during 4-to-6 and decreasing in the last interval. These spoken descriptions and the board labels are shown separately, not corrected or reconciled here."
+      },
+      {
+        "second": 632,
+        "text": "The final source board retains the speed labels and the tangent near 8 seconds. The closing narration describes that line as less steep and the rabbit as slowing down, and connects the sign and steepness of the tangent with instantaneous velocity. This note attributes the source presentation without replacing its explanation."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "0d1a5ad250afc3e9b1b1910e2e5227be3a3f6886dbdc91defe8ca4a0d19f5228"
+  }
+}

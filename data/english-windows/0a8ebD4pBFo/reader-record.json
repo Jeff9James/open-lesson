@@ -1,0 +1,210 @@
+{
+  "id": "0a8ebD4pBFo",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/mh-math-class-4-new/x0aa85301e8a9ef71:measurement-of-time/x0aa85301e8a9ef71:finding-position-of-clock-hands/v/finding-position-of-clock-hands",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/0a8ebD4pBFo.mp4/0a8ebD4pBFo.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T04:10:18.197221+00:00",
+  "audioDuration": 198.2506875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60407,
+      "text": "In this lesson, we are going to revise how clocks work and learn how to read time and also show time correctly on a clock. A clock has two important hands. The shorter hand is the hour hand, it tells us the hour. The longer hand is the minute hand, it tells us the minutes. Now let's understand how minutes work. One full round of the clock is one hour and one hour has 60 minutes. And the clock has 12 numbers. So these 60 minutes are divided among the 12 numbers. So 60 divided by 12 gives us 5 minutes. So each number on the clock represents 5 minutes. So when the minute hand points to 1, it means 5 minutes. 2 means 10 minutes, 315 minutes, 420 minutes, 525 minutes, 630 minutes and so on. and so on. In one hour,"
+    },
+    {
+      "startTime": 60407,
+      "endTime": 120814,
+      "text": "the minute hand makes one full round but the hour hand moves slowly in the same time it only moves from one number to the next number when it's five o'clock the hour hand is at five but when it is 15 minutes past five the hour hand is already slightly ahead of five and it keeps moving slowly towards six let's read the time from this clock first we look at the hour hand it's between one and two so the hour is the lower number which is one now we look at the minute hand it's pointing to number nine we know each number is five minutes so nine times five equals 45 minutes so the time is 45 minutes past one now let's read the time from this clock first we look at the hour hand it's between three and four so the hour is the lower number three now we look at the minute hand it's a little after four"
+    },
+    {
+      "startTime": 120814,
+      "endTime": 179553,
+      "text": "so let's count it's one and two lines after four we know that four means 20 as it is two lines after four so 20 plus 2 it's 22 minutes so the time is 22 minutes past three now we will try to draw the time 10 minutes past five first we will place the hour hand as it is 10 minutes past five it will be slightly after five 10 minutes is represented by the number two 10 divided by five is two so we'll place the minute hand at two now the clock shows 10 minutes past five now we will draw the time 23 minutes past four first we'll place the hour hand between four and five as the minutes are already 23 minutes the hour hand will be somewhere in the middle of four and five Now, we want to show 2030."
+    },
+    {
+      "startTime": 179553,
+      "endTime": 198251,
+      "text": "3 minutes. We know that 4 represents 20 minutes. So 23 minutes would be 1, 2, 3 lines after 4. So we will place our minute hand after 3 lines post 4. Now this clock shows 23 minutes past 4."
+    }
+  ],
+  "manifestSha256": "13b1ac84bf4c08fa5d9b87feb425e41dfc10bf750462664329e7e18acd0a77f9",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "aab46316ed1257f0604309074c884aaf7b4b359d64f0af8cf74f797e3db923d3",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "8498d8dbaa92332285c6a37b13bd5484cd962fa8ca7e893087b6c845d85797d0",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "e7731c650b72e252c77e574abf819206d279f37c1c7615235682752d8a4cd16f"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "7fa362c171bd3ae7e1750485f5ac22f91199aa758d5803d7dad9ccc39326d68b",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "f3fa2c186092b4be8055394c5aff0847aef2126347c756e927de2a1b531d5bf7"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "a71f60b40dbc53ad74063b7eb3fe5f5dbd04f076ff24a322fe7a69a75376812a",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "95293c5df9956223c925b5e8c7678fb4401b504a08d5b125c82f5dfd374494ce"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "f184628f274af1700d1c17a31cebfeab307f2dd2c4405002c9d18e8aaeeb552b",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "0f619cef28505a9ece27ccde45c0d5160c66575a361dbd031a44972e97ebf416"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "0a8ebD4pBFo",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/0a8ebD4pBFo.mp4/0a8ebD4pBFo.mp4",
+    "sourceVideoSha256": "6b9bb36f1af06139e4105de69e8520d9cc3fd05df16d6f1e0bc9c5780f800b00",
+    "checkedAt": "2026-11-26T04:10:18.193493+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "8498d8dbaa92332285c6a37b13bd5484cd962fa8ca7e893087b6c845d85797d0",
+      "local-chunk-001.json": "7fa362c171bd3ae7e1750485f5ac22f91199aa758d5803d7dad9ccc39326d68b",
+      "local-chunk-002.json": "a71f60b40dbc53ad74063b7eb3fe5f5dbd04f076ff24a322fe7a69a75376812a",
+      "local-chunk-003.json": "f184628f274af1700d1c17a31cebfeab307f2dd2c4405002c9d18e8aaeeb552b"
+    },
+    "retainedTextSha256": "b3b5689aed0ebdc1186246bc7fd4d06143209d40bf05d187055f55099614cfd5",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "47861bd04e6f6f997a54514282d89462f9baea41f14039a09aae3ce325438401"
+      },
+      {
+        "second": 15,
+        "file": "review-15.png",
+        "sha256": "ee55886e08f3a4c36d8d397c977690c96b29e4e9e9b0c86777e338598432a716"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "c694005496e8589cb90479cabb8db3aad281befc7b228582c8dfae274c9de9d2"
+      },
+      {
+        "second": 45,
+        "file": "review-45.png",
+        "sha256": "834bf55a12a8ce54d47f2801df9b115c52ba95a9b461183565b8f2c8270790b6"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "1e42e24e72693a7a1604bee441868a7869543cdd5849be703e1be177b7670c8a"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "8b8165254b72494cc903765654a5c0c16627bd572b8cfa9fff7f39317135b16e"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "8d7dfb90d006cb81eadadbf056ce73c3c505b79a715ddb5e0d5ba4705254979d"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "1185c15ba616160c5c48dd9bc306daf036899fa3c9e7c76fe817b3806bc082dc"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "adbf61f615ad28ad4f80e8ce691c897f71fba5b9d59f8146b80522942ddaaa7f"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "0c70852a888aaf4136f6a69a308014c58202171b316e869681987e5c529bb846"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "e91e22488be6b31c922824cbcc49ab90f46a55d5c26c275aa90d775f468ceda8"
+      },
+      {
+        "second": 165,
+        "file": "review-165.png",
+        "sha256": "0d46d565a52f218538c4526a761ac39f569a138880435ab1eb49c62766cdfc29"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "b4f5625ef5e204683ccfeef26a1e95091720646e74536aa1ec9707de01f95c50"
+      },
+      {
+        "second": 195,
+        "file": "review-195.png",
+        "sha256": "e7c2ca549e6d64312a81ba2ccf9f0ad43bbd84078dfed55f3e579d633ae49294"
+      },
+      {
+        "second": 197,
+        "file": "review-197.png",
+        "sha256": "a267b2022982ecb4010ec5a39fb962561b3106622d0fe307ce3f2484260545b2"
+      },
+      {
+        "second": 160,
+        "file": "review-160.png",
+        "sha256": "859b2a2b66d3810af220ab761500bf09bc8e5e11cc75dd773ebbafd34e5dcf8c"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 60,
+        "text": "Read the number/minute pairs on the source clock as separate entries: 1 \u2192 5 minutes, 2 \u2192 10, 3 \u2192 15, 4 \u2192 20, 5 \u2192 25, 6 \u2192 30, continuing in fives to 12 \u2192 60. The unchanged generated text runs several of these number pairs together."
+      },
+      {
+        "second": 135,
+        "text": "This source example is labeled 22 minutes past 3. The short red hand lies between 3 and 4; the long blue hand is two minute marks after 4. The source counts 20 + 2 minutes."
+      },
+      {
+        "second": 160,
+        "text": "The source drawing example is labeled 10 minutes past 5. It places the short red hand after 5 and the long blue hand at 2. The preceding source explanation uses 10 \u00f7 5 = 2 to locate the minute hand."
+      },
+      {
+        "second": 197,
+        "text": "The final source example is labeled 23 Minutes Past 4. The source heading instructs placing the minute hand three marks after 4, and its narration counts 20 + 3 minutes. An independent listen to 2:46\u20133:18 confirms that the time being discussed is 23 minutes, not 2030 followed by 3 minutes as the two unchanged generated windows render it. This note records the source label and narration without changing the raw transcript."
+      }
+    ],
+    "reason": "All four unchanged complete English outputs read. Source en, independent language p0.999829, all three cuts detected silence. Fifteen spread source frames/full60135160197 inspected. Independent last32seconds verifies spoken23minutes across final boundary. Separate frame-cited labels, number-pair spacing and source audio clarification retain raw without alteration. No independent claim about source drawing accuracy."
+  },
+  "boardCorrections": [
+    {
+      "second": 60,
+      "text": "Read the number/minute pairs on the source clock as separate entries: 1 \u2192 5 minutes, 2 \u2192 10, 3 \u2192 15, 4 \u2192 20, 5 \u2192 25, 6 \u2192 30, continuing in fives to 12 \u2192 60. The unchanged generated text runs several of these number pairs together."
+    },
+    {
+      "second": 135,
+      "text": "This source example is labeled 22 minutes past 3. The short red hand lies between 3 and 4; the long blue hand is two minute marks after 4. The source counts 20 + 2 minutes."
+    },
+    {
+      "second": 160,
+      "text": "The source drawing example is labeled 10 minutes past 5. It places the short red hand after 5 and the long blue hand at 2. The preceding source explanation uses 10 \u00f7 5 = 2 to locate the minute hand."
+    },
+    {
+      "second": 197,
+      "text": "The final source example is labeled 23 Minutes Past 4. The source heading instructs placing the minute hand three marks after 4, and its narration counts 20 + 3 minutes. An independent listen to 2:46\u20133:18 confirms that the time being discussed is 23 minutes, not 2030 followed by 3 minutes as the two unchanged generated windows render it. This note records the source label and narration without changing the raw transcript."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "b3b5689aed0ebdc1186246bc7fd4d06143209d40bf05d187055f55099614cfd5"
+  }
+}

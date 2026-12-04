@@ -1,0 +1,245 @@
+{
+  "id": "-h5qOLU6jWI",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/revision-up-science-class-6-full-term/x00110b31861f2508:week-3/x00110b31861f2508:a-journey-through-states-of-water/v/evaporation-is-matter-around-us-pure",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-h5qOLU6jWI.mp4/-h5qOLU6jWI.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T00:48:04.634714+00:00",
+  "audioDuration": 193.665125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60000,
+      "text": "In other videos we saw how to separate solid from a liquid, particularly a solid which is not soluble in a liquid. So it formed a heterogeneous mixture. In this video we will see how to separate a solid which is dissolved in a liquid. So in this case this solid over here, this is really soluble. And when this solid dissolves in a liquid it forms a solution. And you can take an example like salt dissolved in water or sugar dissolved in water. Either of that, both of them are soluble in water. Now if I ask you to separate solid from liquid now when it forms a solution, when a solute or the solid is dissolved in liquid, how will you do that? Turns out there are two methods. One method is called evaporation and the second method is called crystallization. So we will look at evaporation in this video. Now in order to separate the dissolved solid from water in this case and let's be specific, let's take salt and water."
+    },
+    {
+      "startTime": 60000,
+      "endTime": 120000,
+      "text": "what we can do is we can take we can take an evaporating dish which can look like this and we can take we can keep it on tripod stand this right here is a tripod stand and then heat it slowly from a Bunsen burner or a candle so you have this solution in the evaporating dish solution that is kept like this so when you start heating a solution the water in the solution it starts evaporating starts turning into water vapor right and when the entire water has been evaporated all that is left behind is the solute or the solid or salt in this case and crystals of such salt are obtained crystals of such salt are obtained in the evaporating dish so that is how we can separate the dissolved solid from liquid now there is one advantage to this method that is that this is a very simple method it does not require complicated equipment so you can just have a dish and some some heat source a candle or a Bunsen one but one disadvantage is that sometimes sometimes the solute can it"
+    },
+    {
+      "startTime": 120000,
+      "endTime": 182892,
+      "text": "can undergo thermal decomposition it can undergo thermal decomposition so what that means is basically the solid breaks down into two or more than two new chemical substances so for instance if you have some vitamins or minerals dissolved in water anymore and you just need pure vitamins and minerals maybe this method is not the best way to go because those vitamins or minerals can undergo thermal decomposition they can break down to form two new chemical substances so this method is not useful for all types of solutions but it is useful for some of them for such other types of solutions we can use the method of crystallization and we will learn about that in some other videos now this method of evaporation this method is also useful for farmers so farmers usually collect sea water and the heat from the Sun evaporates the water in from this from the solution which only leaves leaves behind crystals of salt that is how salt can can be obtained from seawater"
+    },
+    {
+      "startTime": 182892,
+      "endTime": 193665,
+      "text": "So there you go. Evaporation helps you separate dissolved solids into liquids but not all types of solids that are soluble in liquids."
+    }
+  ],
+  "manifestSha256": "2b52d946536681439d756ec5f75ade32124bbdd8f5434f97602840367a648b3f",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "4366e6d667e201a468d3397043c0953c9ffc928930de1aa1dcf8dc38efb1e907",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "a71760bc0c8c13c43f747b33c9dc36802e2f8931c65cf7058244eea153368092",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "6610b8f9f4bb64a62d71bf3d455ef30c813a2457d19e3bf9e097fdc78b02ce60"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "fe285bdc4b1b9f6eb945cbd08056876de8984285f6156e06645733de0ecdbc5b",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "9a82d10f90d6b9a8fde5990b2aa0879f5dbffe7e10447bf80dcbe639451f586c"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "ca6232b723f727043b8f0ff13042d3552b29022e25c5f93041254ee1e2fff37c",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "cf103ed51e7a09c6af59b343d10bb2e3aad094bc9c7794326577f41eae29677f"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "ac25c0861114deb4038d14cf608152fe556b1f12cda3b0fe3583479957c092d8",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "8ee226d9644ba5c23d836ded11d37c589c370468b9a0e51868f12ccbc9910d9b"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-h5qOLU6jWI",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-h5qOLU6jWI.mp4/-h5qOLU6jWI.mp4",
+    "sourceVideoSha256": "e26713daed737689e843bd275f8ad70e476d47b793283082540fefe06eb0704f",
+    "checkedAt": "2026-11-26T00:48:04.624995+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "a71760bc0c8c13c43f747b33c9dc36802e2f8931c65cf7058244eea153368092",
+      "local-chunk-001.json": "fe285bdc4b1b9f6eb945cbd08056876de8984285f6156e06645733de0ecdbc5b",
+      "local-chunk-002.json": "ca6232b723f727043b8f0ff13042d3552b29022e25c5f93041254ee1e2fff37c",
+      "local-chunk-003.json": "ac25c0861114deb4038d14cf608152fe556b1f12cda3b0fe3583479957c092d8"
+    },
+    "retainedTextSha256": "b515726b1bf076901547e9183de5d8d3b2e03f43e8e75f923ba75308ba879009",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "568847cd7ae61d98ca146790b5e47a2ee7238f313cdf04c0986868c83b397e08"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "f3f075fb9ff5e39eda04e7b320e91a2209c7d87cc8ed3765e8ff82309d6e6a7c"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "b9c803129cfdcdc395ffb27dcdb3f8049f58b1b8407b7854aee7f3fb1dd83bed"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "d82fc501e0f62bb90a28c621cdc53724f08c6fe2745179c8e822b45076e12ba7"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "f4662485a1bcfb60757b88415872c574e68dac4be354920f7de8cd2032741c30"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "7f15028b1727bd52b98aa11d9973961d6ea15f65f91520057caffad81801b01b"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "1fcf4188c35398c23d3a30ccee5305eb8c301b5a5fa264fc6c9dda87a34f6df8"
+      },
+      {
+        "second": 70,
+        "file": "review-70.png",
+        "sha256": "cc29407ed5779039188639c7945ee6aeda95f87f2064b15dd03c9200a7656d2c"
+      },
+      {
+        "second": 80,
+        "file": "review-80.png",
+        "sha256": "d6fd1b3253e8fd4ad664151e02e3f9704da072674dadb0e3e606406448fda8a2"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "f5d4b43d47570ccfed285f88875b1a319e0b4cb0265d9c0ef2e9868f17c7f894"
+      },
+      {
+        "second": 100,
+        "file": "review-100.png",
+        "sha256": "d21dba6c413592676125729884118070f9168ab1403c5abac0746e11b8963a74"
+      },
+      {
+        "second": 110,
+        "file": "review-110.png",
+        "sha256": "b72040eb8bf91ab66ae473f94f7bfc981521dc5e46ca0ccc97fe01182da69b31"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "df39543de1ee5af0dd27e45a49ae030a7281c4cc7c3510badcd18c8cc61cfb1e"
+      },
+      {
+        "second": 130,
+        "file": "review-130.png",
+        "sha256": "aaa5b489da2bc42b7aaf8f6d009e506e2fcdc0724ba848e7f8efd1c2239613d5"
+      },
+      {
+        "second": 140,
+        "file": "review-140.png",
+        "sha256": "eb912ca5eda0340317b36d24436becc182807a3075e50d56671663c09efef71a"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "de8c3f05b0f1f5a8267958405bdd3e31f83eec994cf3511b7158855b71c88336"
+      },
+      {
+        "second": 160,
+        "file": "review-160.png",
+        "sha256": "151434930bfae414c5415988a206b572620f08f8fdf5f8e47474b8bc9c708688"
+      },
+      {
+        "second": 170,
+        "file": "review-170.png",
+        "sha256": "c00c840d1f863bc606676ff641a208ec8c927e25520eb3197ae8952ce5d2661d"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "95d842a8521dab8baad8ece62f2d096d8065eb19922a794d0ca717bbc9e4328e"
+      },
+      {
+        "second": 190,
+        "file": "review-190.png",
+        "sha256": "2c8d31be2ac736d2fd0ae5542ac7628e007baeca1f7d859a91f344c9a61f1845"
+      },
+      {
+        "second": 193,
+        "file": "review-193.png",
+        "sha256": "d06734bc4f9bf782bd06c8ebcd2f98073c35792428b54e0055091a36e04d6108"
+      }
+    ],
+    "sourceConflictNote": {
+      "attributionOnly": true,
+      "noChoiceMade": true,
+      "summary": "These notes preserve the recording's separation example and diagram labels separately from the unchanged generated audio text. Its chemical examples and limitations are attributed to the recording, not independently validated here.",
+      "statements": [
+        {
+          "second": 30,
+          "text": "The source contrasts an insoluble solid forming a heterogeneous mixture with a dissolved solid forming a solution. It names salt or sugar in water, labels the solid soluble, and introduces evaporation and crystallization as two methods, while reserving crystallization for another video."
+        },
+        {
+          "second": 100,
+          "text": "The drawing shows a solution in an evaporating dish supported by a tripod, with a heat source below, vapor above and remaining solid labeled crystals. The narration describes water leaving and the dissolved salt remaining, rather than a method for collecting the water."
+        },
+        {
+          "second": 140,
+          "text": "The source names simple equipment as an advantage and writes thermal decomposition as a limitation. Its narration defines this as a solid breaking into new chemical substances, then uses vitamins or minerals in a solution as an example. This note preserves that source account without replacing or independently validating those chemical examples."
+        },
+        {
+          "second": 193,
+          "text": "The closing example describes solar evaporation of seawater leaving salt crystals. The final image retains its visible Jean-Pierre Dalb\u00e9ra / CC BY 2.0 / Wikimedia Commons credit. Read the drawing and preceding source account alongside the final raw sentence, which recognizes the direction of separation as into liquids; the raw sentence remains unchanged."
+        }
+      ]
+    },
+    "reason": "All4complete unchanged turbooutputsread. IndependentEnglishp0.999854.21spreadframes/full100140193inspected.60and120nonsilencecuts independentlylistened8secondclips;180sourcesilence. Attributiononlynotespreservesourcediagrams,separationdirection and chemicalexampleclaims. No rawrepair or replacementchemistry."
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "noChoiceMade": true,
+    "summary": "These notes preserve the recording's separation example and diagram labels separately from the unchanged generated audio text. Its chemical examples and limitations are attributed to the recording, not independently validated here.",
+    "statements": [
+      {
+        "second": 30,
+        "text": "The source contrasts an insoluble solid forming a heterogeneous mixture with a dissolved solid forming a solution. It names salt or sugar in water, labels the solid soluble, and introduces evaporation and crystallization as two methods, while reserving crystallization for another video."
+      },
+      {
+        "second": 100,
+        "text": "The drawing shows a solution in an evaporating dish supported by a tripod, with a heat source below, vapor above and remaining solid labeled crystals. The narration describes water leaving and the dissolved salt remaining, rather than a method for collecting the water."
+      },
+      {
+        "second": 140,
+        "text": "The source names simple equipment as an advantage and writes thermal decomposition as a limitation. Its narration defines this as a solid breaking into new chemical substances, then uses vitamins or minerals in a solution as an example. This note preserves that source account without replacing or independently validating those chemical examples."
+      },
+      {
+        "second": 193,
+        "text": "The closing example describes solar evaporation of seawater leaving salt crystals. The final image retains its visible Jean-Pierre Dalb\u00e9ra / CC BY 2.0 / Wikimedia Commons credit. Read the drawing and preceding source account alongside the final raw sentence, which recognizes the direction of separation as into liquids; the raw sentence remains unchanged."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "b515726b1bf076901547e9183de5d8d3b2e03f43e8e75f923ba75308ba879009"
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "id": "AI9ucrIaHEM",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/mh-math-class-4-new/x0aa85301e8a9ef71:patterns/x0aa85301e8a9ef71:geometric-patterns/v/completing-growing-and-reducing-patterns",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/AI9ucrIaHEM.mp4/AI9ucrIaHEM.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-27T06:44:42.095233+00:00",
+  "audioDuration": 156.223875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60186,
+      "text": "hello let's look at some interesting patterns and guess what comes next look at this one first we have one stick then there are two sticks and then three sticks can you guess what comes next yes four sticks as you can see the number is growing look at this Christmas tree the tree is getting smaller first if we count there are five triangles next we have four triangles then three triangles what comes next yes two triangles the tree is reducing now look at this flower it had six petals in the beginning then five"
+    },
+    {
+      "startTime": 60186,
+      "endTime": 120977,
+      "text": "Then four the petals are going away one by one What comes next? Yes, three petals Now let's do a challenging one Look at this pattern closely First we see just one stick. That's the start Next there are two sticks one down and one is going to the side Now in the third one, there are three sticks It's making a corner one straight one across and another down So the sticks are growing in number one, two, three Let's count the next shape There are four sticks and it's making a square Now in the next one, there is one extra stick going out on the top That's the fifth stick. So the number of sticks are growing"
+    },
+    {
+      "startTime": 120977,
+      "endTime": 156224,
+      "text": "one two three four five. Now what comes next? So if we follow the pattern we should add one more stick. So the next shape should have six sticks. As the previous stick that we added was going across so this one should be going down. You learnt how to find pattern that is growing and reducing. You can try creating some of these fun patterns on your own. Keep exploring and keep creating patterns. Bye bye."
+    }
+  ],
+  "manifestSha256": "26253d6834b1215dd1e8dab84dfef053466a3b8de2c121b0b725326f53134e3b",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "54ffbeb2629507b7630417eb5c9e423eae88b1f03a825bcc95dfff2e256d05d3",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "533e83994c342619e5d6306a15f87cf9645e67a6cf49ac3e33bda5e5bf776c9c",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "326e3e8ac5830b0061a22bd0b2165247177aba56f3c6104d303640aaeb559cf0",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "4a46c3feadb94d8eb029f65ab8fc01f3887624a2bcaf8e0e7f8d4bd40d966c73",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "171d3db726c906884f663c3fdd49e5084a01dca5c927aec5b8c06d356ca9cbf8",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "ae064e5c78331549dbcb36d621bb2f4cda62a2e77704a902df51a80d0f6a0979",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "822248c298177d9a9717d5a9917dd0a45954a765e7c531b079b2b260b2d8e3cc",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "AI9ucrIaHEM",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/AI9ucrIaHEM.mp4/AI9ucrIaHEM.mp4",
+    "sourceVideoSha256": "344f67fccbfdc9b4cb834d34ea9ac2442a85f4a69ca0a9e8c45d5cc7a15cbeb7",
+    "checkedAt": "2026-11-27T06:44:42.094144+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "533e83994c342619e5d6306a15f87cf9645e67a6cf49ac3e33bda5e5bf776c9c",
+      "medium-chunk-001.json": "4a46c3feadb94d8eb029f65ab8fc01f3887624a2bcaf8e0e7f8d4bd40d966c73",
+      "medium-chunk-002.json": "ae064e5c78331549dbcb36d621bb2f4cda62a2e77704a902df51a80d0f6a0979"
+    },
+    "retainedTextSha256": "600813e1001c48c4f8381660fe30d31811f4d3754ac757fd63fc177738ae5b5b",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-001.png",
+        "sha256": "8ecbdba48c79fbd6a4161ecde40a0789efcc60454a8501e2372c0b2d7574a0ec"
+      },
+      {
+        "second": 19,
+        "file": "review-019.png",
+        "sha256": "5ae20a56b6261c87596e4ec4d611d5571e429ae770e6650f55d30d4b4b201dc1"
+      },
+      {
+        "second": 38,
+        "file": "review-038.png",
+        "sha256": "847d3c72419a5fbaddf305c63c6b6757daf2dbb5666780cf8b85b7209ae2e0c5"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "2a8ea8e028554f4f3e1cd9c5359d22767d2f18556041416a82025cc5ae01dded"
+      },
+      {
+        "second": 76,
+        "file": "review-076.png",
+        "sha256": "5110b23c5ff4bb234f67aed74a74283378048c69225465908e5d194ec3b8347d"
+      },
+      {
+        "second": 95,
+        "file": "review-095.png",
+        "sha256": "d625d597e5f84343001ea31b240e83e543e889496776706499bc299908b2ce6c"
+      },
+      {
+        "second": 114,
+        "file": "review-114.png",
+        "sha256": "fc4ded922f68e6ef453fbd3177f4b2138ab94183983bfa194ab9f0f24e68a078"
+      },
+      {
+        "second": 133,
+        "file": "review-133.png",
+        "sha256": "d00a64847340bcd9e4682d13fc3991247ff1556762bfa46723bddeb1a78b5a36"
+      },
+      {
+        "second": 155,
+        "file": "review-155.png",
+        "sha256": "288ddd26cd5946a0b57859ad3383ad69087041a901bd7dd4419dbe3a64a3d476"
+      }
+    ],
+    "reason": "Full independent audio000001002 and nine source frames including final155 reviewed. All medium windows match complete growing/reducing patterns explanation. Sticks1to4,tree5to2triangles,flower6to3petals,challenge1to6sticks and nextdownwardstick verifiedframes. All counting and directional words match. Whole raw windows unchanged, no patches."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "600813e1001c48c4f8381660fe30d31811f4d3754ac757fd63fc177738ae5b5b"
+  }
+}

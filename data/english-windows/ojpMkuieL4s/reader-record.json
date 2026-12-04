@@ -1,0 +1,258 @@
+{
+  "id": "ojpMkuieL4s",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:inverse-trigonometric-functions-ncert-new/x6f66cbee9a2f805b:properties-of-inverse-trigonometric-functions/v/evaluating-compound-itfs",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/ojpMkuieL4s.mp4/ojpMkuieL4s.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T12:06:31.986161+00:00",
+  "audioDuration": 344.3751875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 31178,
+      "text": "In this video, we will evaluate some compound functions that have inverse trigonometric functions as part of them. Here is an example, sin of tan inverse x. We need to evaluate this. Now pause the video, think about how we can approach this. Okay, so let's think about this. This is sin of an angle. This angle is tan inverse x. So what we need is sin of this angle. Let this angle be theta. So if this angle is theta, then what we need is sin of this angle, sin of theta."
+    },
+    {
+      "startTime": 31178,
+      "endTime": 60980,
+      "text": "And what we know is this. We have assumed that tan inverse x is theta. This means tan theta is equal to x. Now imagine a right angle triangle. In this triangle, one angle is theta. What we know is tan of theta, that's equal to x. And what we need is sine of this angle, sine of theta. How can we approach this? Pause the video, try this out. Okay. So we can use this triangle. We can say that if tan theta is x, this is x and this is 1."
+    },
+    {
+      "startTime": 60980,
+      "endTime": 89399,
+      "text": "If this is x and this is 1 by Pythagoras theorem, this hypotenuse is \u221a1+x^2. Now we have all three sides, we can figure out sin or cos or whatever we want. We need sin\u03b8 here, sin of this angle. So sin\u03b8 is equal to the opposite by hypotenuse, that's equal to x by \u221a1+x^2. So using tan\u03b8, we figured out sin\u03b8, that's equal to x by \u221a1+x^2. This is what we needed."
+    },
+    {
+      "startTime": 89399,
+      "endTime": 119911,
+      "text": "we needed sin of this angle sin of theta that's equal to x by root of 1 plus x square. Let's try one more problem. We have tan of half of this thing. This is sin inverse this plus cos inverse this. This is sin inverse of 2x by 1 plus x square and this is cos inverse of 1 minus y square by 1 plus y square. Two different variables x and y. We need tan of half of all of this. Now, how do we evaluate this?"
+    },
+    {
+      "startTime": 119911,
+      "endTime": 149002,
+      "text": "Pause the video, try this out. Okay, so if you look closely, you will see the identities that are required. We have sine inverse of something. How can we make this sine of an angle such that sine inverse and sine can talk to each other? Similarly, this is cos inverse of something. How can we make this cos of an angle so that cos inverse and cos can talk? So if we assume x as tan , this becomes 2tan theta by 1+tan^2 theta."
+    },
+    {
+      "startTime": 149002,
+      "endTime": 179700,
+      "text": "That's actually sine of 2 theta. Similarly, if we assume this y as tan of phi, some other angle phi, this is 1-tan square phi by 1 plus tan square phi. So this becomes cos of 2 phi. So using these two substitutions, we will be able to cancel out sine inverse and cos inverse. Let's see how. This is sine inverse of 2x by 1 plus x square. That's equal to sine inverse of 2 tan theta by 1 plus tan square theta. That's equal to sin inverse of sin 2 theta."
+    },
+    {
+      "startTime": 179700,
+      "endTime": 210802,
+      "text": "Now sine inverse and sine cancel out, this becomes 2 theta. Similarly this is cos inverse of 1-y^2/1+y^2, that's equal to cos inverse of 1-tan^2 phi by 1+tan^2 phi. This is an identity, this is cos of 2 phi, so this becomes cos inverse cos of 2 phi, which means it's equal to 2 phi. So this thing is equal to 2 theta and this is equal to 2 phi. Now we need to add them and then take their half and then find the tan of this."
+    },
+    {
+      "startTime": 210802,
+      "endTime": 239182,
+      "text": "So half of their sum, 2 theta plus 2 phi, that's theta plus phi. So we need to find the tan of theta plus phi. That's another identity. Tan of a plus b is tan a plus tan b by 1 minus tan a tan b. So tan of theta plus phi is equal to tan of theta, that's x, plus tan of phi, that's y, divided by 1 minus tan theta tan phi, that's 1 minus x times y. So this expression is equal to"
+    },
+    {
+      "startTime": 239182,
+      "endTime": 270950,
+      "text": "x + y / 1 - xy. Let's solve one last problem. Tan inverse 2 cos 2 sin inverse half. So a lot was going on. We first find sin inverse of half, double it, then find cos of it, double it and then find tan inverse of this. Pause the video, try this out. Okay so let's start with the innermost angle sin inverse of half. So let's assume that this angle is Theta. This means Sine is equal to half."
+    },
+    {
+      "startTime": 270950,
+      "endTime": 300406,
+      "text": "What do we need? We need to double it and then take the cos, cos of twice of this angle, cos 2 theta. So which entity can we use? We can use cos 2 theta equals to 1-2sin^2 theta. We know sin theta, we can figure out cos 2 theta. That's equal to 1- twice of 1/4. That's 1-1/2. That's equal to 1/2. So cos 2 theta is equal to 1/2. Now what do we need to do? We need to find tan inverse of"
+    },
+    {
+      "startTime": 300406,
+      "endTime": 330171,
+      "text": "twice of cos2\u03b8. So tan inverse of twice of cos2\u03b8, which means tan inverse of twice of half, that's tan inverse of 1. Twice of half is 1. And what's tan inverse of 1? That's equal to \u03c0/4. So all of this, that's actually equal to \u03c0/4. And there's a slightly different way to do this. When we have sin\u03b8 = 1/2, we can directly say that \u03b8 = \u03c0/6. Sin of 30 degrees is 1/2. Double of this, that's \u03c0/3."
+    },
+    {
+      "startTime": 330171,
+      "endTime": 344375,
+      "text": "60 degrees and cos of 60 that's again equal to half. So we have cos of 60 here that's half. Doubling it will give us 1. What we need is tan inverse of 1 that's equal to pi by 4."
+    }
+  ],
+  "manifestSha256": "6e45edf8215690acd90309a1ed86561da6d58451fbe59e720b6518dfcdb07c0a",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "6d5df3a2130772b9f6b9df1f7aad91c912e5181be09f92cdb541964310549920",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "b2838bf2585b83cab82d2dace77834875186dcaa720354af7d0dbc0c8f83e98c",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "65103d324d508a8e1f7c96a426206200f562105b5e827f5b87a61c4d04729393"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "65dd78ac86923647b35f676eb62cee76411c17d382f3e4e1a92b98d20e081ff6",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "c5b634e162c0303558cb7c3f52b7d83c7860e69112590ad140596b1315b62d44"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "066f225167f551513a42a63c80502df0474936aa73964c81c7b090962dcdc8b5",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "5088f61ea7c0adf3f099fb7611e20a0ab99960c66bf09139e02cb9521b41c66a"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "233da0e7c6a06af7d55d6ffa1ac3b7786797cacc9d0a96e83713cc0567a7e013",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "521e63e2757b4941b5af78efe597702bf051116a883e269e88a956d24eef18f0"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "99c7435e44ac0dfc5a18e4251b23bad1c07cb8d4737692b0c295d8a20ac62e2e",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "16e24371e5226fde0aeaa9be0d0d751a59993ca7523d0e360c6734fe6fb2cea4"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "df428ffd498aad34c21a85e0967979be9f98ecac9349b252405e1395c1b6282f",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "0761f7d3acf3776123fcba780eed6798232932f3cb26fc0737e98be79ebc8b41"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "8983d7bd2d0b60b3215e11199c5f57da188bf20ec24f24e26a9b9ffcf5ac7a4b",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "249e44b43b5d49e0aba9378896cbe1167be435a0e9ac03adf4ef5bad77b7b0c7"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "eab6b33f3818510ca0212a9b8d08b0901aa0e3215b2655ae1977d798d336e640",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "831786142f158a7b74c09c76e6c6d6bda13aadd598c770c9c9d919dd83101998"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "a8ec6b0738d0363d95feae35095e31168ba3a4faf04a3f6f33b72ebf857dc757",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "3a7b2b2372d3b80602fc0cee43331f7953d7e76e5759ff30be5015d278d931de"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "16d5eb93de1e7ab13d08e83b4eb0d362d60a5710ea2308238241b86b08521028",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "6cf284c74d94641a7e8b87ea07b42bb74565617ab8a6e3eca5f675270de84693"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "969ba38bf3ad8bacae658102e10d458661e869c86192fb47b661de5cb7ac43be",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "ea4b762ab3e13cb87a32924e5d76e7eaffe18094757918eb380150fc5d10a4f5"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "4a5b0d140d89b7a09dbdb6425e0c6d1d02b53edc41fc415955e69bcabada4269",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "c8660f08c634df4eff60bbcd1a958f27b835cea50e84f87b48d6d58e2db647fb"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "ojpMkuieL4s",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/ojpMkuieL4s.mp4/ojpMkuieL4s.mp4",
+    "sourceVideoSha256": "03c33d25a5af69ad92a11b6bcf5e3a750597f9e66c2f228c9cb6fa5884d8a912",
+    "checkedAt": "2026-11-24T12:06:31.974787+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "b2838bf2585b83cab82d2dace77834875186dcaa720354af7d0dbc0c8f83e98c",
+      "local-chunk-001.json": "65dd78ac86923647b35f676eb62cee76411c17d382f3e4e1a92b98d20e081ff6",
+      "local-chunk-002.json": "066f225167f551513a42a63c80502df0474936aa73964c81c7b090962dcdc8b5",
+      "local-chunk-003.json": "233da0e7c6a06af7d55d6ffa1ac3b7786797cacc9d0a96e83713cc0567a7e013",
+      "local-chunk-004.json": "99c7435e44ac0dfc5a18e4251b23bad1c07cb8d4737692b0c295d8a20ac62e2e",
+      "local-chunk-005.json": "df428ffd498aad34c21a85e0967979be9f98ecac9349b252405e1395c1b6282f",
+      "local-chunk-006.json": "8983d7bd2d0b60b3215e11199c5f57da188bf20ec24f24e26a9b9ffcf5ac7a4b",
+      "local-chunk-007.json": "eab6b33f3818510ca0212a9b8d08b0901aa0e3215b2655ae1977d798d336e640",
+      "local-chunk-008.json": "a8ec6b0738d0363d95feae35095e31168ba3a4faf04a3f6f33b72ebf857dc757",
+      "local-chunk-009.json": "16d5eb93de1e7ab13d08e83b4eb0d362d60a5710ea2308238241b86b08521028",
+      "local-chunk-010.json": "969ba38bf3ad8bacae658102e10d458661e869c86192fb47b661de5cb7ac43be",
+      "local-chunk-011.json": "4a5b0d140d89b7a09dbdb6425e0c6d1d02b53edc41fc415955e69bcabada4269"
+    },
+    "retainedTextSha256": "94faeafbacaadbd1bab3acb00f726214b5329ad1a50a5afa76ac4f28f22bba78",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "174a15fc40b8380ce9166636e3746b6057dde7330498d6a5e75cd508de325fd0"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "46345a12e7b01adee7f57835af855a86cf6962dbf4f8ea32785ed04ed3cb2850"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "18b2dc27b9d4f026947fb4af67d1a789ecc38721c5dc20798e59baeed143d12c"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "5d08a3540c4d1474b6830ce817817c1eb3693c0d1d22f4b0387560afdddbcfba"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "3e7e160e74483fdf641cc70fbd251ea2d05a93a9790d9cfced3b3b35f4e384e2"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "ec2d911e72d734e477c74f3e86ce1b4f703bfe27c233be1536d5648f2c6dc158"
+      },
+      {
+        "second": 343,
+        "file": "review-343.png",
+        "sha256": "4b7f8c7cf47492ee72a3d16ce222655b554a4e6a11499047562e9ac69a18f8a3"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 240,
+        "text": "The first problem on the board is sin(tan\u207b\u00b9x), with the displayed restriction |x| < 1. It sets tan\u207b\u00b9x = \u03b8 and tan\u03b8 = x, labels the triangle sides x, 1 and \u221a(1 + x\u00b2), and writes sin\u03b8 = x/\u221a(1 + x\u00b2). Its displayed result is sin(tan\u207b\u00b9x) = x/\u221a(1 + x\u00b2). This separate note records the board notation and its stated restriction, without changing the raw transcript."
+      },
+      {
+        "second": 240,
+        "text": "The second problem is tan{(1/2)[sin\u207b\u00b9(2x/(1 + x\u00b2)) + cos\u207b\u00b9((1 \u2212 y\u00b2)/(1 + y\u00b2))]}, with the board restrictions |x| < 1, y > 0 and xy < 1. It sets x = tan\u03b8 and y = tan\u03c6, then displays sin\u207b\u00b9(sin2\u03b8) = 2\u03b8 and cos\u207b\u00b9(cos2\u03c6) = 2\u03c6. Its result is tan(\u03b8 + \u03c6) = (x + y)/(1 \u2212 xy). This note preserves the nesting, denominator parentheses and stated restrictions rather than treating inverse functions as unrestricted cancellations."
+      },
+      {
+        "second": 343,
+        "text": "The last problem is tan\u207b\u00b9[2cos(2sin\u207b\u00b9(1/2))]. The board sets sin\u207b\u00b9(1/2) = \u03b8, writes sin\u03b8 = 1/2 and cos2\u03b8 = 1 \u2212 2sin\u00b2\u03b8 = 1 \u2212 2/4 = 1/2, then obtains tan\u207b\u00b9(2cos2\u03b8) = tan\u207b\u00b91 = \u03c0/4. The alternative route on the board uses \u03b8 = \u03c0/6, 2\u03b8 = \u03c0/3 and cos(\u03c0/3) = 1/2. This separate note preserves the inner and outer function order. The raw text remains unchanged."
+      }
+    ],
+    "reason": "Read all twelve complete English outputs covering 344.3751875 seconds. Full opening independently checked as English. Inspected seven spread source frames and full 240/343 second boards. Separate board notes preserve compound inverse-function nesting, the stated variable restrictions and the final numeric example. Raw recognition unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 240,
+      "text": "The first problem on the board is sin(tan\u207b\u00b9x), with the displayed restriction |x| < 1. It sets tan\u207b\u00b9x = \u03b8 and tan\u03b8 = x, labels the triangle sides x, 1 and \u221a(1 + x\u00b2), and writes sin\u03b8 = x/\u221a(1 + x\u00b2). Its displayed result is sin(tan\u207b\u00b9x) = x/\u221a(1 + x\u00b2). This separate note records the board notation and its stated restriction, without changing the raw transcript."
+    },
+    {
+      "second": 240,
+      "text": "The second problem is tan{(1/2)[sin\u207b\u00b9(2x/(1 + x\u00b2)) + cos\u207b\u00b9((1 \u2212 y\u00b2)/(1 + y\u00b2))]}, with the board restrictions |x| < 1, y > 0 and xy < 1. It sets x = tan\u03b8 and y = tan\u03c6, then displays sin\u207b\u00b9(sin2\u03b8) = 2\u03b8 and cos\u207b\u00b9(cos2\u03c6) = 2\u03c6. Its result is tan(\u03b8 + \u03c6) = (x + y)/(1 \u2212 xy). This note preserves the nesting, denominator parentheses and stated restrictions rather than treating inverse functions as unrestricted cancellations."
+    },
+    {
+      "second": 343,
+      "text": "The last problem is tan\u207b\u00b9[2cos(2sin\u207b\u00b9(1/2))]. The board sets sin\u207b\u00b9(1/2) = \u03b8, writes sin\u03b8 = 1/2 and cos2\u03b8 = 1 \u2212 2sin\u00b2\u03b8 = 1 \u2212 2/4 = 1/2, then obtains tan\u207b\u00b9(2cos2\u03b8) = tan\u207b\u00b91 = \u03c0/4. The alternative route on the board uses \u03b8 = \u03c0/6, 2\u03b8 = \u03c0/3 and cos(\u03c0/3) = 1/2. This separate note preserves the inner and outer function order. The raw text remains unchanged."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "94faeafbacaadbd1bab3acb00f726214b5329ad1a50a5afa76ac4f28f22bba78"
+  }
+}

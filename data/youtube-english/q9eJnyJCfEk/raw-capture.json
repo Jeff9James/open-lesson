@@ -1,0 +1,216 @@
+{
+  "captionTracks": [
+    {
+      "kind": "asr",
+      "languageCode": "en",
+      "name": {
+        "simpleText": "English (auto-generated)"
+      }
+    }
+  ],
+  "capturedAt": "2026-11-23T09:55:53.521Z",
+  "duration": "383",
+  "kind": "YouTube auto-generated captions",
+  "panel": "\n  \n  \n  \n  \n    \n      Transcript\n      \n    \n    \n    \n  \n  \n  \n  \n  \n  \n\n\n\n\n\n\n  \n    \n      \n    \n    \n      \n    \n  \n\n  \n    \n      \n    \n    \n      \n    \n  \n\n  \n    \n      \n    \n    \n      \n    \n  \n\n  \n    \n      \n    \n    \n      \n    \n  \n\n\n\n\n\n",
+  "segments": [
+    {
+      "text": "What I hope to do in this video is give you a satisfying proof of the product rule. So let's just start with our definition of a derivative.",
+      "time": "0:00"
+    },
+    {
+      "text": "So if I have the function f of x and if I wanted to take the derivative of it by definition, the derivative of f ofx is",
+      "time": "0:08"
+    },
+    {
+      "text": "the limit as h approaches zero of fx + h minus fx all of that over h. If we want to think of it visually, this is the",
+      "time": "0:17"
+    },
+    {
+      "text": "slope of the tangent line and all of that. But now I want to do something a little bit more interesting. I want to find the derivative with respect to x",
+      "time": "0:24"
+    },
+    {
+      "text": "not just of f ofx but the product of two functions f ofx * g ofx. And if I can come up with a simple thing for this that essentially is the product rule.",
+      "time": "0:34"
+    },
+    {
+      "text": "Well, if we just apply the definition of a derivative, that means I'm going to take the limit as h approaches zero and",
+      "time": "0:44"
+    },
+    {
+      "text": "the denominator I'm going to have h and the denominator I'm going to write a big it's going to be a big rational expression. In the denominator I'm going",
+      "time": "0:52"
+    },
+    {
+      "text": "to have an h and then I'm going to evaluate this thing at x + h. So that's going to be f of x plus h, g of x + h.",
+      "time": "1:01"
+    },
+    {
+      "text": "And from that I'm going to subtract this thing evaluated f ofx or sorry this thing evaluated x. So that's going to be",
+      "time": "1:11"
+    },
+    {
+      "text": "f of x * g of x. And I'm going to put a big awkward space here. And you're going to see why in a second. So if I just if",
+      "time": "1:18"
+    },
+    {
+      "text": "I evaluate this at x, this is going to be minus f ofx g of x. All I did so far is I just applied the definition of the",
+      "time": "1:25"
+    },
+    {
+      "text": "derivative. Instead of applying it to f ofx, I applied it to f ofx * g of x. So",
+      "time": "1:33"
+    },
+    {
+      "text": "you have f of x plus h g of x plus h minus f of x g of x all of that over h limit as h approaches zero. Now why did I put this big awkward space here?",
+      "time": "1:39"
+    },
+    {
+      "text": "Because just the way I've written it right now it doesn't seem easy to algebraically manipulate. I don't know how to evaluate this limit. There doesn't seem to be anything obvious to",
+      "time": "1:51"
+    },
+    {
+      "text": "do. And what I'm about to show you, I guess you could view it as a little bit of a trick. I can't claim that I would have figured it out on my own. Maybe",
+      "time": "2:00"
+    },
+    {
+      "text": "eventually if I were spending hours on it, I'm assuming somebody was fumbling with it long enough that said, \"Oh, wait, wait. Look, if I just add and",
+      "time": "2:09"
+    },
+    {
+      "text": "subtracted the same term here, I can begin to algebraically manipulate it and get it to what we all know as the classic product rule.",
+      "time": "2:16"
+    },
+    {
+      "text": "So what do I add and subtract here?",
+      "time": "2:27"
+    },
+    {
+      "text": "Well, let me give you a clue. So if we have plus actually let me change this minus f of x plus h g of x I can't just",
+      "time": "2:29"
+    },
+    {
+      "text": "subtract if I subtracted I've got to added two. So I don't change the value of this expression. So plus f of x plus h g of x. Now I haven't changed the",
+      "time": "2:38"
+    },
+    {
+      "text": "value. I just added and subtracted the same thing. But now this thing can be manipulated in interesting algebraic",
+      "time": "2:46"
+    },
+    {
+      "text": "ways to get us to what we all love about the product rule. And at any point you get inspired. I encourage you to pause",
+      "time": "2:53"
+    },
+    {
+      "text": "this video. Well, to keep going, let's just keep exploring this expression. So, all of this is going to be equal to it's all going to be equal to the limit as h",
+      "time": "3:01"
+    },
+    {
+      "text": "approaches zero. So, the first thing I'm going to do is I'm going to look at I'm going to look at this part this part of the expression. And in particular, let's",
+      "time": "3:09"
+    },
+    {
+      "text": "see. I am going to factor out an f of x + h. So if you factor out an f of x plus",
+      "time": "3:17"
+    },
+    {
+      "text": "h, this part right over here is going to be f of x + h * g of x + h minus g of x",
+      "time": "3:24"
+    },
+    {
+      "text": "and then all of that over h. So that's this part here and then this part over here, this part over here. And actually it's still over h. So let me actually",
+      "time": "3:33"
+    },
+    {
+      "text": "circle it like this. So this part over here I can write as so then we're going to have um plus actually here let me let",
+      "time": "3:40"
+    },
+    {
+      "text": "me factor out a g of x here. So plus g of x * f of x + h minus f of x all of",
+      "time": "3:48"
+    },
+    {
+      "text": "that over h. Now we know from our limit properties the limit of all of this business. Well, that's just going to be",
+      "time": "3:55"
+    },
+    {
+      "text": "the same thing as the limit of this as h approaches zero plus the limit of this as h approaches zero. And then the limit",
+      "time": "4:02"
+    },
+    {
+      "text": "of the product is going to be the same thing as the product of the limits. So if I used both of those limit properties, I can rewrite this whole",
+      "time": "4:10"
+    },
+    {
+      "text": "thing as the limit as h approaches 0 of f of x + h times the limit as h",
+      "time": "4:19"
+    },
+    {
+      "text": "approaches 0 of g of x + h minus g of x / h plus the limit as h approaches 0 of",
+      "time": "4:27"
+    },
+    {
+      "text": "g of x times the limit as h approaches 0 of f of x + h - f of x / h. And all I",
+      "time": "4:34"
+    },
+    {
+      "text": "did here, the limit of the sum, that's going to be the sum of the limits.",
+      "time": "4:43"
+    },
+    {
+      "text": "That's going to be the limit of this plus the limit of that. And then the limit of the products is going to be the same thing as the product of the limits.",
+      "time": "4:47"
+    },
+    {
+      "text": "So I just use those limit properties here. But now let's evaluate them.",
+      "time": "4:53"
+    },
+    {
+      "text": "What's the limit? What's this thing right over here? The limit as h approaches zero of f of x plus h. Well,",
+      "time": "4:58"
+    },
+    {
+      "text": "that's just going to be f ofx. Now, this is the exciting part. What is this? the limit as h approaches zero of g of x + h",
+      "time": "5:05"
+    },
+    {
+      "text": "minus g of x / h. Well, that's just our that's the definition of our derivative.",
+      "time": "5:15"
+    },
+    {
+      "text": "That's the derivative of g. So this is going to be g prime of x.",
+      "time": "5:19"
+    },
+    {
+      "text": "So you're multiplying these two and then you're going to have plus what's the limit as h approaches zero of g of x?",
+      "time": "5:25"
+    },
+    {
+      "text": "Well, there's not even any h in here. So this is just going to be g of x. So plus g of x * the limit as h approaches zero of f of x plus h minus f ofx over h.",
+      "time": "5:32"
+    },
+    {
+      "text": "Well, that's the definition of the derivative of f ofx. This is frime of x.",
+      "time": "5:45"
+    },
+    {
+      "text": "So there you have it. The derivative of f of x * g of x is this. And if I wanted to write it a little bit more condensed",
+      "time": "5:50"
+    },
+    {
+      "text": "form, it is equal to f of x * g prime of x + g of x * frime of x. Or another way",
+      "time": "5:57"
+    },
+    {
+      "text": "to think about it, this is the first function times the derivative of the second plus the second function times the derivative",
+      "time": "6:05"
+    },
+    {
+      "text": "of the first. This is the proof or a proof. There's actually others of the product rule.",
+      "time": "6:14"
+    }
+  ],
+  "sourceUrl": "https://www.youtube.com/watch?v=q9eJnyJCfEk",
+  "title": "Product rule proof | Grade 11 | Physics | NCERT | Khan Academy (IN accent)",
+  "videoId": "q9eJnyJCfEk"
+}

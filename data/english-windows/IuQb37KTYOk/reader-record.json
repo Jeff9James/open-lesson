@@ -1,0 +1,241 @@
+{
+  "id": "IuQb37KTYOk",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/uk-math-class-6/x2779fb3c4322516d:decimals-ncert-new/x2779fb3c4322516d:comparing-decimals/v/ordering-decimals-2",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/IuQb37KTYOk.mp4/IuQb37KTYOk.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-29T15:33:32.876722+00:00",
+  "audioDuration": 95.0625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 48000,
+      "text": "Let's once again see if we can order now a different set of decimals, from least to greatest. And once again, I encourage you to pause this video and try to do this on your own. So let's go to the most significant place, the ones place here. None of these have any ones. So then we can go to the next most significant place, which is the tenths place. This has five tenths. This has six tenths. This has one tenth. This has five tenths. This has one tenth. So if we just look at the tenths place, the ones that have the fewest tenths. This has only one tenth. This one only has one tenth. This one has five tenths. This one has five tenths. And then this one has six tenths. So I've ordered it by what's going on in the tenths place. Now both of these have the same number of tenths. Let's move to the hundredths place."
+    },
+    {
+      "startTime": 48000,
+      "endTime": 95062,
+      "text": "To figure out which of these is larger, this one has six hundredths. This has five hundredths. So this one is larger. It has more hundredths. Same number of tenths, more hundredths. And hundredths are obviously more significant than thousandths. So it doesn't matter which one has the more thousandths. It matters that this one has more hundredths. And actually this one has more thousandths as well. But now let's go look at these two. These have the same number of tenths. They both have five tenths. But this one has six hundredths. While this one only has two hundredths. So this one is larger. And then finally, this one of course had six tenths. So this one had the most tenths. So we don't even have to look at the other places here. And we're done."
+    }
+  ],
+  "manifestSha256": "a140d6b682a04cca230db368d5711e433b479c8b9803c327bc5f75737ff6c300",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "b7f466f14cdb775f8149e1216941b264e2d30df69e540010113cbd37699b13b5",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "e880974116e34ebeccad3800104ea21ecc8af3c536f49ac0b8ef910750a5ed12",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "2491211895c4ae08afe2c15adf535d9ece189c1f5d6c1cdf9733b6660a627228",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "f2d9f339a40bb43775e73e83208e7722637525ec303422b36a25abf231de449b",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "377344558e439bb29dacee4a21df92ce6adbeaddbaf9e4aaa75818a0c62f49c6",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": false,
+    "unusedAttempts": [
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "4c5b0d3ab50627faa4a3fededb02c911dfdeb2f6e78552c43fbf090b8a813998"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "IuQb37KTYOk",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/IuQb37KTYOk.mp4/IuQb37KTYOk.mp4",
+    "sourceVideoSha256": "58efdb35c27c3f4edd033e12d65b86b21190463c20cf33cab1a33d5ac433cd4d",
+    "checkedAt": "2026-11-29T15:33:32.876722+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "e880974116e34ebeccad3800104ea21ecc8af3c536f49ac0b8ef910750a5ed12",
+      "medium-chunk-001.json": "f2d9f339a40bb43775e73e83208e7722637525ec303422b36a25abf231de449b"
+    },
+    "retainedTextSha256": "7dbbdcbcbb8e08e3c9ad6520b61049281ad44bf130d3c5c05fac74e7febc0021",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "52ba326d0635110e1c036e1f0d360f0fc8fd5bc0c79662139fe9c292b6565b18"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "4711793d2c5807e8d562c82e17541a8ef3d60e5f89472a08ccd9353c7e10b7d5"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "82e18f509df16ef56a2afa436ae15ba6cef023c1ad7b6a751a791dbb502ebabe"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "62f98c17ae3c912486a297add7a8dd517c396dcdc52e188770eef2c66bd8ac89"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "4813be987a53c17d9163e692bf6246ef9d16151afbbc203a772d5d08ee5c3672"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "e492039556d6c1c31bb1d97f019a4fff3121a46fae04f379460dc716e4f09c2c"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "11f67d3be04488d0d290dc62272eab589867d1ed4bf5c06216489ef1880a56e7"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "e183afb24049e6461470e78b8df880a3248c6cb28798069c05cf2cbc7c30a3cc"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "44de7c3eb5c5230f56f8425a62a3bab61de61673498888d7592cedb9168bfd5e"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "e426c034248f4d0216252bfea1b6789801fa79547d0394b57ee422798fc65842"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "4cc763058fa6369ecd26040f75974bbbe98fc5a049ed60c35cbcdb8cbc29699d"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "4b6d9311920fbc2837cba1134ff163001a862a0415d47a088e788a031ae3d86c"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "c079162e9e1a53a494db54731b76087b432fef8996902ba09e81c6bd84172025"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "94e4f2cec2c3d02469f9aa3de6499847c9ae035e617622dc39136f7477ac9134"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "3e18063e45a38b18dd91dce0060572c6285ac33389f941a99a5a43358b5ea012"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "d2dea95d65ae9604e2070313244398cc920c4825492451b6d6dceed14ef6931e"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "09ee2c41d307f74d83649e389e51c7754dd22ca847bd0cfbc034e36d604a90ee"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "d20c28e054cfdad0cfb30bdbc33e20109707ca2dd305876ad6d99d6756d4022a"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "53053099df7f1d7cda741a987826ee994d2542600fc2f9446b2d0f3cd437b1ae"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "4496383e25c2cc76d771f2ad5933dae858cd8bd0b29946a9f0b3af430a650438"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "165d6dacfe1f7cca738ab3df97cc38f115ab768114a1c88da006dcc5a1f345c8"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "b773453e29106816c1d4f2b4d8f99768bab7a588e11025e9cf47c6bce2fb87ea"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "7125b59e658efcd6049ee80a5803abe9bde1cfe83c80aec2118084a4ddc4c3c6"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "abb84b7dc30c07299bcae4409f6d00d23f2897f1dce677ec78f87aca6252739d"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "6d11826a359ce6b9b5d9a7bd9989a29ad00204f0f648d52a925d595eb4138916"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "fa621fca8ece37ab95749b714d4cb506940c51fd11d9d26788160c78ef92f550"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "63e9697ae3dc53a25eafd52680944a8d16e9abaf06c462b8ec24f48fdf94b609"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "e3bb133cad9f67c8f7b3a97926acfb4adc1e8cca5fb61c93676e6462670f3b1c"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "ef2dfd91f03a14e3fc51c1a3288e2d5fab10d6bfc5fd0bfaf4d0dfe970314c4e"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "c27ffd1afb89d79ca63d360e259acc566c344347ae90e167e0ae700cf7312f4b"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "22b5c9c72126e55e9dc9d27e23cfb4bfadc4fa221c52a1e7d9a9b1f6a9c5d9ae"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "55206c9e6fd650b7f922105f1eea92aeaccf708aadb7ba7d5c76ada288e8c686"
+      }
+    ],
+    "reason": "Full95.0625secondsource andboth48/47.0625secondwindows independently rendered and compared. Wholeunchangedturbo firstwindow andmediumsecondwindow match all instructionalwording,ones/tenths/hundredths/thousandths terms,ordering steps andclosing. Turbo secondwindow retainedunusedbecause itadds place atopening.32frames every3seconds0-93 inspected,confirm decimals0.5610,0.605,0.165,0.52,0.151andfinal0.151<0.165<0.52<0.5610<0.605. No textpatches/source notes."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "7dbbdcbcbb8e08e3c9ad6520b61049281ad44bf130d3c5c05fac74e7febc0021"
+  }
+}

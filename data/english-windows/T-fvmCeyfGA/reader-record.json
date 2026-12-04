@@ -1,0 +1,141 @@
+{
+  "id": "T-fvmCeyfGA",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/mh-grade-6-science/x7b6e0e817e3f7b33:fun-with-magnets/x7b6e0e817e3f7b33:properties-of-magnets/v/inseparability-of-magnets",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/T-fvmCeyfGA.mp4/T-fvmCeyfGA.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T04:09:01.422018+00:00",
+  "audioDuration": 94.5066875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60625,
+      "text": "Today we're going to perform a little science surgery. Look at this bar magnet. It's got a north pole and a south pole. They seem like total opposites, right? Now what if we wanted to separate them? What if we took a saw and cut this magnet right down the middle? You'd expect to have a north chunk in your left hand and a south chunk in your right hand. But nature has other plans. The moment that blade passes through, you don't get two halves. You get two brand new magnets. That fresh cut, it instantly becomes a new north and south pole. Why does this happen? Well, imagine the magnet isn't just one big block. Imagine it's a giant stadium where every single person is facing the exact same way. If you split the stadium in half, the people in the back of the first group are still looking at the backs of the people in the front. No matter where you break the line, you'll always have a front and a back. We can see this in action with iron filings. If we sprinkle these tiny metal bits over our broken pieces,"
+    },
+    {
+      "startTime": 60625,
+      "endTime": 94507,
+      "text": "they don't just stick to the original ends. They rush to the new ends we just created. The magnetic force is just as busy at the break as it is at the tips. This means magnetic poles cannot be separated. They are like the ultimate best friends. Wherever north goes, south is right there behind it. So remember, in the world of magnetism, you can't have a one pole wonder. It's always a package deal. But here's a brain tickler for you. If we keep cutting all the way down to a single atom, is it still a magnet? What do you think?"
+    }
+  ],
+  "manifestSha256": "44b8db1d855a947bdd052712b3d26aadbef036b7ea300ccf47f1308cb6ca2d73",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "e94180d7354a00b42dbb2e2b968a4aa5252ff73af31e95b6ed3c18bbee17d348",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "37d842e1639b27d39e400f0723f873ef55a890eaa358f56bfa4d313d1ec2fcd9",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "45d22d68ccacbad75eb585961b8f17a2d39329f6e781d3a515c5ef2ada6002a3",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "cd389dd8a6c281b9b6bcd7e262d53b7ad8948017aa42b643b53a4634e9f60678",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "ed45789aca7a30d72b07b6ac84c512992b6b04a0cabdc35a4a22accbab5217b1",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "T-fvmCeyfGA",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-reasoning-warning",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/T-fvmCeyfGA.mp4/T-fvmCeyfGA.mp4",
+    "sourceVideoSha256": "835166d6cdd405708d4c1318c9e4ffeb62c5fb2dc3fdade33f8d3ffab7f8d690",
+    "checkedAt": "2026-11-28T04:09:01.422018+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "37d842e1639b27d39e400f0723f873ef55a890eaa358f56bfa4d313d1ec2fcd9",
+      "medium-chunk-001.json": "cd389dd8a6c281b9b6bcd7e262d53b7ad8948017aa42b643b53a4634e9f60678"
+    },
+    "retainedTextSha256": "1ce5a3c9cb5dc12503124dad2dec8779372ac434f0b1d83f91622598a6eb64ce",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "178d14c9452a07af86c46195c86e3117eccc688efb38cc18e127609da7e2d0ec"
+      },
+      {
+        "second": 11,
+        "file": "review-011.png",
+        "sha256": "fca2e083ea9e33277f3b3005bb9baad4bc9cb02c693bbbbbc4dfb437f9649351"
+      },
+      {
+        "second": 22,
+        "file": "review-022.png",
+        "sha256": "575f4b634d5c2279ab443b8836865bc6d9a68afa0cfce2523511e173cbdd1a44"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "258c05eab055c90de066bf5d4737c4ac1b4e40b79a3100e455d227e1df216814"
+      },
+      {
+        "second": 44,
+        "file": "review-044.png",
+        "sha256": "dd840986819a8996ddaa0d0cbf9da2b383eb8168b1db05a133c53213791ac060"
+      },
+      {
+        "second": 55,
+        "file": "review-055.png",
+        "sha256": "749015b171d8da98847d26ea30b48dc90b00118bb71fb707196dd13288e6a741"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "21d154df6c58cb5ca3958a6811091bd6ad9c837c3621362370357d6ee4b5afcb"
+      },
+      {
+        "second": 77,
+        "file": "review-077.png",
+        "sha256": "574ab5582024cef9fb4103ba72517b1d56fe143cf56b67edfca1c2123d0c80a6"
+      },
+      {
+        "second": 91,
+        "file": "review-091.png",
+        "sha256": "7b8e242b6ee72e7a1aaf532dfc3e706abf8e5f00c1d3baed7e7ef21354bc7fd2"
+      }
+    ],
+    "reason": "Both complete source-audio windows and nine source frames reviewed. North and south poles, two new magnets, stadium analogy, iron-filings explanation and final atom question match. Both medium raw windows retained wholly unchanged, no alternatives or repairs. Separate attributed safety note treats sawing as a thought experiment and does not alter lecture text.",
+    "sourceReasoningWarning": {
+      "noProofRepair": true,
+      "summary": "Safety note: Treat the source illustration of sawing or breaking a magnet as a thought experiment, not an activity to try. K&J Magnetics warns that neodymium magnets are brittle and can shatter, and that dust from drilling or machining them is highly flammable. The source does not identify the magnet material. The raw lecture below is unchanged.",
+      "issues": [
+        {
+          "second": 22,
+          "text": "The source illustration of sawing or breaking a magnet is not an activity to try. The raw lecture remains unchanged. K&J Magnetics safety guidance: https://www.kjmagnetics.com/neodymium-magnet-safety.asp"
+        }
+      ]
+    }
+  },
+  "sourceReasoningWarning": {
+    "noProofRepair": true,
+    "summary": "Safety note: Treat the source illustration of sawing or breaking a magnet as a thought experiment, not an activity to try. K&J Magnetics warns that neodymium magnets are brittle and can shatter, and that dust from drilling or machining them is highly flammable. The source does not identify the magnet material. The raw lecture below is unchanged.",
+    "issues": [
+      {
+        "second": 22,
+        "text": "The source illustration of sawing or breaking a magnet is not an activity to try. The raw lecture remains unchanged. K&J Magnetics safety guidance: https://www.kjmagnetics.com/neodymium-magnet-safety.asp"
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "1ce5a3c9cb5dc12503124dad2dec8779372ac434f0b1d83f91622598a6eb64ce"
+  }
+}

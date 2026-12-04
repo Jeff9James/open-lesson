@@ -1,0 +1,208 @@
+{
+  "id": "yMGPAfpmxLQ",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/modern-physics-essentials/x1bb01bdec712d446:how-do-we-determine-the-age-of-fossils/x1bb01bdec712d446:revisiting-logarithms-in-anticipation-for-the-mathematics-of-radioactive-decay/v/logarithms-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/yMGPAfpmxLQ.mp4/yMGPAfpmxLQ.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T04:23:41.283975+00:00",
+  "audioDuration": 301.813,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 30540,
+      "text": "Let's learn a little bit about the wonderful world of logarithms. So, we already know how to take exponents. If I were to say 2^4, what does that mean? Well, that means 2*2*2*2. 2 multiplied or repeatedly multiplied 4 times. And so this is going to be 2*2=4, *2=8, *2=16. But what if we think about things in another way? We know that we get to 16 when we raise 2 to some power, but we want to know what that power is. For example,"
+    },
+    {
+      "startTime": 30540,
+      "endTime": 60274,
+      "text": "Let's say that I start with 2 and I say I'm raising it to some power. What does that power have to be to get 16? Well, we just figured that out. X would have to be 4. And this is what logarithms are fundamentally about, figuring out what power you have to raise to, to get another number. Now, the way that we would denote this with logarithm notation is we would say log base 2 of 16 is equal to what? Or in this case, since we have the x there, is equal to x."
+    },
+    {
+      "startTime": 60274,
+      "endTime": 88717,
+      "text": "This and this are completely equivalent statements. This is saying, hey, well, if I take 2 to the x power, I get 16. This is saying, what power do I need to raise 2 to get 16? And I'm going to set that to be equal to x. And you'll say, well, you have to raise it to the fourth power. And once again, x is equal to 4. So with that out of the way, let's try more examples of evaluating logarithmic expressions."
+    },
+    {
+      "startTime": 88717,
+      "endTime": 122251,
+      "text": "Let's say you had log base 3 of 81. What would this evaluate to? Well, this is a reminder, this evaluates to the power we have to raise 3 to, to get to 81. So, if you want to, you can set this to be equal to an x and you can restate this equation as 3 to the x power is equal to 81. Why is a logarithm useful? And you'll see that it has very interesting properties later on. But you didn't necessarily have to use algebra. To do it this way, to say that x is the power you raise 3 to, to get to 81."
+    },
+    {
+      "startTime": 122251,
+      "endTime": 149565,
+      "text": "you had to use algebra here, while with just a straight up logarithmic expression, you didn't really have to use any algebra. We didn't have to say that it was equal to x. We could just say that this evaluates to the power I need to raise 3 to get to 81. Well, what power do you have to raise 3 to get to 81? Well, let's experiment a little bit. So 3 to the first power is 3, 3 to the second power is 9."
+    },
+    {
+      "startTime": 149565,
+      "endTime": 180252,
+      "text": "3 to the third power is 27. 3 to the fourth power, 27 times 3 is equal to 81. 3 to the fourth power is equal to 81. x is equal to 4. So we could say log base 3 of 81 is equal to 4. Let's do several more of these examples and I really encourage you to give a shot on your own and hopefully you'll get the hang of it. So let's try a larger number. Let's say we want to take log base 6 of 216. What will this evaluate do? Well, we are asking ourselves,"
+    },
+    {
+      "startTime": 180252,
+      "endTime": 209560,
+      "text": "What power do we have to raise 6 to to get 216? 6 to the first power is 6. 6 to the second power is 36. 36 times 6 is 216. So this is 6 to the third power is equal to 216. So if someone says, what power do I have to raise 6 to this base here to get to 216? Well, that's just going to be equal to 3. 6 to the third power is equal to 216. Let's try another one. Let's say I had log base 2 of 64."
+    },
+    {
+      "startTime": 209560,
+      "endTime": 241474,
+      "text": "So what does this evaluate to? Well, once again, we're asking ourselves, well, this will evaluate to the exponent that I have to raise this base to. And you do this as a little subscript right here, the exponent that I have to raise to to, to get to 64. So 2 to the first power is 2, 2 to the second power is 4, 8, 16, 32, 64. So this right over here is 2 to the sixth power is equal to 64. So when you evaluate this expression, you say, what power do I have to raise 2, 2?"
+    },
+    {
+      "startTime": 241474,
+      "endTime": 271085,
+      "text": "to get to 64? Well, I have to raise to the sixth power. Let's do a slightly more straightforward one, or maybe this will be less straightforward depending on how you view it. What is log base 100 of 1? I'll let you think about that for a second. 100 is a subscript, so it's log base 100 of 1. That's one way to think about it. What does this evaluate to? Well, this is asking ourselves, or we would evaluate this as, what power do I have to raise 100 to, to get to 1? So let me write this down as an equation."
+    },
+    {
+      "startTime": 271085,
+      "endTime": 301813,
+      "text": "If I set this to be equal to x, this is literally saying 100 to what power is equal to 1? Well, anything to the 0 power is equal to 1. So, in this case, x is equal to 0. So, log base 100 of 1 is equal to 0. Log base anything of 1 is equal to 0. Because anything to the 0 power, and we're not talking about 0 here, anything that is to the power of 0 that is not 0 is going to be equal to 1. Thank you."
+    }
+  ],
+  "manifestSha256": "98857955323db1d37a47551ec4b026cd116258c7a69c19abeadda649632c298f",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "f4fb8bd4c04a62e071d796287a576221d216b639458fd575e0e58b058bf6b719",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "f42eae743917ca9d1690528a2b8759ba4e8a3cdfb3f20d54bf382ee0a2a113ab",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "aae49e4c16d20fe38d2b175e1308bc9fbaf749c0cbe216103f7719e83cf76a14"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "71d0e50dd897589f3cf25f6660d53c506283798e68393a23930bd98c826a8a8f",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "85c712b066ba5af95bf64ea9bd3da945203230d0b95debc833395c48c5d30f81"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "e2bed3bc3c6e9d373c06bcc5a8a59522a895231eaad20c9e122a67cace606b1d",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "e20ae3599c3aaa9e82d8c4bb2e0cd59026a3ee3a1ed14257dcf6a92be93d174a"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "cb95016297bdefe4520f231085f0392a913f8ab76b8c16281c9e3cd734112c45",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "4ae1936fbc4ea711b5f83ada614bcfd53dae9f789fb4623c8df81a2e40a6c025"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "e399614cee94ccf25486bdfb199259d8c60cd0d53a0dfe4df760c99bf49fbfa3",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "52d9dafe5314976ecb7b8664e27d5cacac7bd9f28853e59c4e39fc9a66c7d48e"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "c7bcbedc0dee1f25a3ec55cff165358d66859246dd62b7a469c1a7d420cd14ef",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "b8c700fef0b2fcaf3dd317974ebb8e3046956240cc27ac44a6b1b0db2eb6877b"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "9c266a923f8ca9c203232f9dcd2b324abf6ad7435865eb4d696b31aa709e87a8",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "fe87c3e18d5a8443effe2934143fb801ee8fe64cb21ca3f5445e9c5c05f80f26"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "e512348fda59d2fbf99722d89dce16bccaa688c6a8de2841f06f5db1b83fbe5e",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "2e6b76659c33b2e84b433c8d78aa1f24ef9e54870a49c9af5e0dc3b912f69a97"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "38369d48399d74fb17e14e048d696b12378cd832317088e2a47f30657b05ebe6",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "3b652afb7b1f3813740afd032a41176af46ff8c8c77326b14269b9d3efa4d617"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "e0a337a018f7bec2167bfc8b12481cbc0763d70d742309899ff1442b74787960",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "1f66cc45748bb29db0415980e0f571b078c2feca89a4bb79d0bb249d6fcb13bc"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "yMGPAfpmxLQ",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/yMGPAfpmxLQ.mp4/yMGPAfpmxLQ.mp4",
+    "sourceVideoSha256": "36aef6c7f68c8398ba76151fcbd9e9989758011974db0c1a1168d2e0c1084599",
+    "checkedAt": "2026-11-24T04:23:41.271064+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "f42eae743917ca9d1690528a2b8759ba4e8a3cdfb3f20d54bf382ee0a2a113ab",
+      "local-chunk-001.json": "71d0e50dd897589f3cf25f6660d53c506283798e68393a23930bd98c826a8a8f",
+      "local-chunk-002.json": "e2bed3bc3c6e9d373c06bcc5a8a59522a895231eaad20c9e122a67cace606b1d",
+      "local-chunk-003.json": "cb95016297bdefe4520f231085f0392a913f8ab76b8c16281c9e3cd734112c45",
+      "local-chunk-004.json": "e399614cee94ccf25486bdfb199259d8c60cd0d53a0dfe4df760c99bf49fbfa3",
+      "local-chunk-005.json": "c7bcbedc0dee1f25a3ec55cff165358d66859246dd62b7a469c1a7d420cd14ef",
+      "local-chunk-006.json": "9c266a923f8ca9c203232f9dcd2b324abf6ad7435865eb4d696b31aa709e87a8",
+      "local-chunk-007.json": "e512348fda59d2fbf99722d89dce16bccaa688c6a8de2841f06f5db1b83fbe5e",
+      "local-chunk-008.json": "38369d48399d74fb17e14e048d696b12378cd832317088e2a47f30657b05ebe6",
+      "local-chunk-009.json": "e0a337a018f7bec2167bfc8b12481cbc0763d70d742309899ff1442b74787960"
+    },
+    "retainedTextSha256": "9a6c93973a7cbde137c8201fbc107e81c717bd70b08c72bf9fc1cc8005b7b4dd",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "5b49a0288ba8b2ba23c87581fbfac870ed2d8006180793a186033be5d822d3e8"
+      },
+      {
+        "second": 55,
+        "file": "review-55.png",
+        "sha256": "5447f0addb0e82b7d807bf2d39aceff750377e5ea10a046a03ff584b416180c1"
+      },
+      {
+        "second": 115,
+        "file": "review-115.png",
+        "sha256": "b6fe459331698a0c0c1381786f204a4cd3a28d53a3f59fad0091ca68be7c6dd1"
+      },
+      {
+        "second": 175,
+        "file": "review-175.png",
+        "sha256": "9633107a9a08c5193f4a1a38ae2884c50399fa567076fc152cd581d6c09f692c"
+      },
+      {
+        "second": 235,
+        "file": "review-235.png",
+        "sha256": "8b9559e14468700bdcd504fc60ac51a8ca31a368bb7ab37297cfc68517f8ed0a"
+      },
+      {
+        "second": 299,
+        "file": "review-299.png",
+        "sha256": "5cfc1191ef16bfe53b298f55c930867e498c9944cde14e4c375b94a16e81bf21"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 299,
+        "text": "The visible board writes log\u2083(81) = 4 alongside 3\u2074 = 81, log\u2086(216) = 3 alongside 6\u00b3 = 216, and log\u2082(64) = 6 alongside 2\u2076 = 64. It also shows log\u2081\u2080\u2080(1) = x with 100\u02e3 = 1, x = 0, then log\u2081\u2080\u2080(1) = 0. This note records the visible logarithm base subscripts, arguments and exponent positions, separate from the unchanged generated words."
+      }
+    ],
+    "reason": "Read all ten complete English outputs covering301.813seconds. Full opening independently confirmed English. Inspected six spread source frames and enlarged299second board. Separate299sec note records only visible base subscripts, arguments and exponent positions. Raw wording and recognition artifacts remain unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 299,
+      "text": "The visible board writes log\u2083(81) = 4 alongside 3\u2074 = 81, log\u2086(216) = 3 alongside 6\u00b3 = 216, and log\u2082(64) = 6 alongside 2\u2076 = 64. It also shows log\u2081\u2080\u2080(1) = x with 100\u02e3 = 1, x = 0, then log\u2081\u2080\u2080(1) = 0. This note records the visible logarithm base subscripts, arguments and exponent positions, separate from the unchanged generated words."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "9a6c93973a7cbde137c8201fbc107e81c717bd70b08c72bf9fc1cc8005b7b4dd"
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "id": "M8KTTBxUukI",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/mr-class-6/x4c2bdd2dc2b7c20d:decimal-fractions/x4c2bdd2dc2b7c20d:converting-common-fractions-into-decimals/v/rewriting-decimals-as-fractions-036-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/M8KTTBxUukI.mp4/M8KTTBxUukI.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-29T14:13:06.995948+00:00",
+  "audioDuration": 72.7945625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 72795,
+      "text": "Let's see if we can write 0.36 as a fraction. There are several ways of doing it. The way I like to do it is to say, well, 0.36, this is the same thing as 36 hundredths, or one way to think about it is, this is in the hundredths place. This is in the tenths place, or you could view this as 30 hundredths. You could view this as 3/10 or 30 hundredths. So we could say that this is the same thing as 36 hundredths, or this is equal to 36/100. And we've already expressed it as a fraction, but now we could actually simplify it because both 36 and 100 have some common factors. They're both divisible by, well, looks like they're both divisible by 4. So if we could divide the numerator by 4 and the denominator by 4, we're doing the same thing to both. So we're not changing the value of the fraction. 36 divided by 4 is 9 and then 100 divided by 4 is 25. And now these two characters don't seem to share any other common factors. And so we've written it in simplified form, and we're done."
+    }
+  ],
+  "manifestSha256": "ecba4ba11547b9251248d52864fdf223068decf99ac68d2a10d6db34e7faef65",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "45aee8cdab67b67fc2ad0ee35fc46a13393637e1bfff6960eee4c4c515bb03fb",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "43bdda0b4fb1943002652080392a1b6057dc92d91accdc1971c141b707d8c5ee",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "45aee8cdab67b67fc2ad0ee35fc46a13393637e1bfff6960eee4c4c515bb03fb",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "M8KTTBxUukI",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/M8KTTBxUukI.mp4/M8KTTBxUukI.mp4",
+    "sourceVideoSha256": "7474c7ac87658e81a263a13ca05519c691503edfbb9140f654869e82b93a9d2f",
+    "checkedAt": "2026-11-29T14:13:06.995948+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "43bdda0b4fb1943002652080392a1b6057dc92d91accdc1971c141b707d8c5ee"
+    },
+    "retainedTextSha256": "e0bbd5971a86a6b4a77ae19dc9414e33d8c7d26a1974a05bb8c48c5a6ac19956",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "ca79a42b7c869f84abc4cb5366b3dcec389bb0e1871e06fc0d8c3f7e7e2ab46f"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "de5553266c965163d6d0dedf9fec8602252a6787672f3adea0bfab0937aa2bbd"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "73b52846a1e128fc6f4d7ddfff3d034364180b5bdcfbf2bdf09048f04bc90305"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "9338bf43691cbf3b78f6c3c6ea12bc33bc696c34da905b3bc6108dfefa259284"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "324418c34791fb4f970a20c7b6251017aa5b194b71b81a3db2a2effd4acc4730"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "804c85d84eacbed64a4f3a9fc576feafefa2a664651a3ef91b6833d7ad105ec9"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "85ba820a879c8dfb3894b26fb1365a5c58cd16ae00cff3947c35b4621b337d5e"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "0a3f43f9f8a047c39610bc5b25f768c0cfbbe70b0d150786aa3ca1e9366dda28"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "4049ece026f812f02f0d909226890ca8ded2fa62ba4243601b61650cd68b07b9"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "b034f5a1ac7dcf6fd4c75a71b87d431f51c124c6bbc115268134fa4dd4927603"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "9827ce676f05ac3b5a2e054899e336d06c131568dbf4160f08cf3525f5695ab6"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "4df92fdfe767cc333ad3a0cada8cc3923abeb1d2c8c2070887d926cb1c94f3bd"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "e44a32233c7dc1c3be32f441067f7778c9a80334e937201a34450b26affbf5e9"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "21e0c34f0a2403e8021d5327e138659480becae09a80bdc1c83cb3f621ed457f"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "ad9b4cb849d134dcc1e1e92c73a459f033c6188ecab0a9402ea6b237b32fa648"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "d9423b598abe250a061be8bded3bf12f0ab0314158ad6bbcb46e02914884ecb4"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "8dfcae98d72f71d0c042c6c7bc85875f6669fe08bc74291d55a7fbacc9d8f698"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "8fa080f285c2bfd6c9f08371ddcad2c511189d1529aded61feb121102aec144e"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "c2e14854280dee8bb206c497288e63526817b4031fc5b70a0165a2ceec93910a"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "f387e4323a8ee8f53ce2c32d5ce89299889309ba506f487cf93c609555bd048a"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "4fe7df6f867c049f41418e4bae7a855acc4f99b00d7924a382474124bf23e405"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "af4ba46ca606acee5f41aac9ee494453ae5d323904f527dff0774aba27b375c2"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "7dcbb1cc11ae812388beea2e46d5b39b854ce3a6eab50a12c1da2b22a1516250"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "5b2ec6c42c4e0038556d92b388ab6bfec4ab81512c2ba9db2bd58988ee6a8b42"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "342095e54bcb871bf0ae8563025fc237650d41e322299e55220cab36a8a0663f"
+      }
+    ],
+    "reason": "Full 72.7945625-second source and complete turbo window independently rendered and compared. Entire explanation retained unchanged beyond punctuation, case and equivalent numeric notation, including three tenths as 3/10 and thirty-six over one hundred as 36/100. Twenty-five frames at three-second intervals through 72 inspected: hundredths/tenths labels, 36/100, divide both terms by four, result 9/25. No patches or source notes required."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "e0bbd5971a86a6b4a77ae19dc9414e33d8c7d26a1974a05bb8c48c5a6ac19956"
+  }
+}

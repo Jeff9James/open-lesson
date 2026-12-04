@@ -1,0 +1,117 @@
+{
+  "id": "gYa-eL4spIc",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/physical-chemistry-essentials/x98cdf762ed888601:welcome-to-physical-chemistry/x98cdf762ed888601:untitled-452/v/physical-chemistry-course-intro",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/gYa-eL4spIc.mp4/gYa-eL4spIc.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T18:57:38.248935+00:00",
+  "audioDuration": 97.650625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 58804,
+      "text": "Physical chemistry. It's where we use the laws of physics at the atomic and the molecular level. Why study that you ask? Well, for one it gives us the power to control and manipulate chemical reactions to create more fertilizers, meaning more food for everyone, extend their shelf life and create shampoos that prevent hair loss. But that's not it. It also helps us understand how batteries convert their chemistry to electricity. How we can use heat to move things super fast and how we can even estimate the atomic radii. Isn't that incredible? So if you're excited about all of this, let's dive right in. We have put all the essential topics of physical chemistry of class 11th and 12th CBSE together as one single course. We feel this is a better way to learn and master these concepts. And inside each chapter you will find videos, to help you learn the concept."
+    },
+    {
+      "startTime": 58804,
+      "endTime": 97651,
+      "text": "exercises to help you practice these specific topics. You also have quizzes and unit tests that jumble all these questions up to identify your gaps which you can go back and relearn again. And of course once you do that for all the chapters at the end of it, you can take a course challenge which is going to give you questions from different chapters together so that you can master the entire course. So you can see that this is a very rigorous course which is focused on helping you strengthen all the essential concepts. So if you're pumped then I'll see you inside!"
+    }
+  ],
+  "manifestSha256": "9df6cd3f7433515e576d522c8823fcd147b892d165f18f28eaf6e4b5870932cd",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "54e1bc2f5af94138c425d193d0fcf9c63f174351cd9178f79a25e912b3d09591",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "c4db8532a7d1995916d42c50d35be66479609f59f437064d551826c2d4205fc3",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "f2d65f53e0433087e8676745f4767ff93eef8a1a908eb6f94599f32c73343b28"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "467aa05ce14eb0db2a5961520c2900080693d00bcfa666ba871eb0f622165de5",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "3994a40f2de9ff31bec00e3fb76c73694638fdf2354577daa69098ed6b9fa109"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "gYa-eL4spIc",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/gYa-eL4spIc.mp4/gYa-eL4spIc.mp4",
+    "sourceVideoSha256": "8f23e0637a15a75fa4248f621c8d5432be55bf38e2bc5a2cb6b6fd60d47fcdbf",
+    "checkedAt": "2026-11-26T18:57:38.239429+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "c4db8532a7d1995916d42c50d35be66479609f59f437064d551826c2d4205fc3",
+      "medium-chunk-001.json": "467aa05ce14eb0db2a5961520c2900080693d00bcfa666ba871eb0f622165de5"
+    },
+    "retainedTextSha256": "6b209e3246b7ed0ea8de10a9fa67be8d147db7bf5dc349ae7a8518f828698269",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "7cda5ded179f4de33fea15b14d21be8e30bd0fcbac5d6d97308deb3e154c60ac"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "073be06f7048ffe50822f4279581bb150024e40cbf83dd1e7172e455b9c08f8c"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "d861fbf4751b905c3f1b7963d0244e460dbed0e62af5b87cc1a904f389f42a41"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "a4ba046a56b49323c6bd162e176a3ece446bd369719c9be645fab9c7218b58fa"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "c53215628f3825630d8d0d76c12e9e3967ec8a8a03fb97be1d516e1ec24174a8"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "c63b22df7fbeab1bd55b3e16f8d8daf61e52040e6396b4be3784394658eaf746"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "b05e968a02fb3637d5470e099b550f9ecc3da0dbb44e5c02d14b57bd89c4a9bc"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "b92bd25773a92112298c487893eb4b215dc9d57a13bceaaf9d3bfa9cd17226b2"
+      },
+      {
+        "second": 96,
+        "file": "review-96.png",
+        "sha256": "802e97ec2f2f6673a0aef59be008fc2b5bc64c09e9596a2993a027c793dd9a53"
+      }
+    ],
+    "reason": "Both complete first-choice medium.en outputs read. Independent overlapping0\u201350 and48\u201397.651 audio covers full recording and silence boundary. Nine spreadframes and full96 inspected. Atomic and molecular physics, fertilizers and shelf life, shampoos, batteries, heat and atomic radii, CBSE11th12th course arrangement and source-platform practice features match the complete narration. No missing instructional words found. These are source claims about the original KhanAcademy course, not added features of this reading companion. No raw patch or replacement explanation."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "6b209e3246b7ed0ea8de10a9fa67be8d147db7bf5dc349ae7a8518f828698269"
+  }
+}

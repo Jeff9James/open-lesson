@@ -1,0 +1,175 @@
+{
+  "id": "-DlCeZw9RFw",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/partner-content/nasa/measuringuniverse/spacemath1/v/conjunctions",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-DlCeZw9RFw.mp4/-DlCeZw9RFw.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T17:55:51.198454+00:00",
+  "audioDuration": 185.202375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60057,
+      "text": "Sunset Triangle, presented by Science@NASA. Sunset is often the most beautiful part of the day. Low-hanging clouds glow vivid red and orange as the background sky turns cobalt blue. The first stars pop out in the heavenly dome overhead, drawing hopeful wishes from young sky watchers. It's a special time. Sunset of May 26 will be extra special. On that date, the fading glow in the western sky will be punctuated by a three-way conjunction of bright planets. Venus, Jupiter, and Mercury will form a tight triangle only three degrees wide. Triple conjunctions of planets are fairly rare. The last time it happened was in May 2011, and it won't happen again until October 2015. This triple is especially good because it involves the three brightest planets in the May night sky."
+    },
+    {
+      "startTime": 60057,
+      "endTime": 120080,
+      "text": "number one, Venus, number two, Jupiter, and number three, Mercury. The triangle will be visible even in places with heavy urban light pollution. The best time to look is about 30 to 60 minutes after sunset. The three planets will be hugging the horizon, so a clear view of the western sky is essential. Let Venus be your guide. It pops out of the fading twilight long before the others. As soon as you locate Venus, look in that direction using binoculars. If your binoculars are typical, all three planets will fit in the eyepiece simultaneously. As the twilight continues to fade, set the optics aside. Eventually, the triangle will become visible to the naked eye. You don't have to wait until May 26 to enjoy the show, however. The planets start gathering weeks earlier. Dates of special interest include May 11th through 13th, when the crescent moon venus and jupiter"
+    },
+    {
+      "startTime": 120080,
+      "endTime": 185202,
+      "text": "form a long diagonal line jutting upward from the sunset. May 23rd, when Jupiter and Venus converge to less than five degrees apart, close enough for simultaneous binocular viewing. May 24th, when Mercury passes Venus less than two degrees away, giving shape to the triangle that reaches maximum compactness two nights later, on May 26th. The triangle begins to disperse on May 27th, but even then the show is not over. On May 28th, Venus passes Jupiter at a distance of one degree, forming a truly spectacular pair. From beginning to end, the three naked-eyed planets will be close enough to fit inside the field of ordinary binoculars from May 23rd until early June. May 26th is just the best among many very good nights. Step outside, face west, and observe the planets. It's an extra beautiful way to end the day. For more news about bright things in the night sky, stay tuned to science.nasa.gov"
+    }
+  ],
+  "manifestSha256": "31774e1ee10f71d88610337067d5309dd08bcd9ba0bab639f1e4b976812f71e6",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "e098abbcba40ce8cbe727ecdde870d3958e8f9222c29764540717659ed12a3ec",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "521f1f938f91f6a1945df9565407a638eaba30a83f03dc540d7ca77820a62057",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "4f2f164ed37f22e186f321d3711bdf05ac9bb548a5e1a5ca502c6b83053d521e"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "7a3806a45cdaa61b1842d7cee1c35cdfb78a0d3f6d8f1c56905e477bc0704217",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "99f19c53258a1d25daaeb3c69bdc54cbbc20128bc857fc90002730a504586014"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "6539843e681b4656ce5b7c1e1a87e225d11e1b15c594b9bbc2b5a44300c1be97",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "d3fac89ea9cbe3e50cf6039493aaa53b74cb1df4e1b3a7e06d1e3720018313fe"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-DlCeZw9RFw",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-DlCeZw9RFw.mp4/-DlCeZw9RFw.mp4",
+    "sourceVideoSha256": "cf934730f9fa4b6fef7d0b77eabb72aa6dba94900478a05e6e80acf5c579d197",
+    "checkedAt": "2026-11-25T17:55:51.181344+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "521f1f938f91f6a1945df9565407a638eaba30a83f03dc540d7ca77820a62057",
+      "local-chunk-001.json": "7a3806a45cdaa61b1842d7cee1c35cdfb78a0d3f6d8f1c56905e477bc0704217",
+      "local-chunk-002.json": "6539843e681b4656ce5b7c1e1a87e225d11e1b15c594b9bbc2b5a44300c1be97"
+    },
+    "retainedTextSha256": "42566ad23c324ca6b8199c677d52931f4b9dfd7278647f1662850bbbf1110ab6",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "63d8696787991f9a12b710efc67b679a288951862df44bb447a30c4c8133dee9"
+      },
+      {
+        "second": 15,
+        "file": "review-15.png",
+        "sha256": "3cbe455923233d4e17733142c9b3332569c8e667254362d1689b3986c5ce629c"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "53f44278edb7765647e2521dc27f2aa90521811b52bf5fd55bbb4de389297cd4"
+      },
+      {
+        "second": 45,
+        "file": "review-45.png",
+        "sha256": "72030106b84e8177182413fe91ebd3915f3f5b34258881da05443e3eae01e4bc"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "8e4ca96e42f10e4702c423125789e11ac839bbfa6c0239d848d2f1b2f7b57b5b"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "b3270a700a24a7da096b85d7a2fe5bfdfdc04503b35db1003912b95575bf3433"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "fa6a5cd4083e62213d090fae0c926219dd3b6006eacec5f1dffd7ad89d8247f9"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "66d02783bb8aa37f9ea959382a678679d8a8c61d6cde3deab1445e2d1ca73cab"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "b0a80278b7b6a3df8a3373bbdfa70b050255c3195b423e92195838deb8b27326"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "73c8ea063317d9f31679d500f2b5fcdde8794844e7bfabd83dadb02d6c8b6f56"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "617d301e404aaf5432cc839fe833fa1fe624527e459157a208c913fce4fd94f6"
+      },
+      {
+        "second": 165,
+        "file": "review-165.png",
+        "sha256": "fd38ed9d9770f135326ef2267a051205ab07ddd241b139789d62129e2d002605"
+      },
+      {
+        "second": 183,
+        "file": "review-183.png",
+        "sha256": "7bb1a18bec6db8bd80f25b88c8f86844fc9c0563fcb1afca3cba1a74ce812db3"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 45,
+        "text": "Historical recording: the source sky simulation is dated May 26, 2013 and labeled 8:45 PM (EST). Its viewing advice, upcoming-event language, and references to 2011 and 2015 belong to that original recording, not a current sky forecast. The source labels Jupiter, Mercury and Venus in the sunset triangle."
+      },
+      {
+        "second": 120,
+        "text": "The source simulation labels this view May 12, 2013, 8:30 P.M. EDT. It marks the Moon and Jupiter above Venus. Dates and timezone labels are retained as displayed by the source."
+      },
+      {
+        "second": 150,
+        "text": "The source simulation labels this view May 28, 2013, 8:30 P.M. EDT and marks Mercury above Venus and Jupiter. The recording describes this historical sequence of changing apparent positions. These notes identify source frames without updating or repairing the raw narration."
+      }
+    ],
+    "reason": "All3complete unchanged turbo windows read. English independent detection p0.999890.13spreadframes inspected with fullsize45120150. Both internalcuts source-silence. Sourceframe dates establish historical2013context. Ordinary frameattribution notes only; no current forecast or rawedits."
+  },
+  "boardCorrections": [
+    {
+      "second": 45,
+      "text": "Historical recording: the source sky simulation is dated May 26, 2013 and labeled 8:45 PM (EST). Its viewing advice, upcoming-event language, and references to 2011 and 2015 belong to that original recording, not a current sky forecast. The source labels Jupiter, Mercury and Venus in the sunset triangle."
+    },
+    {
+      "second": 120,
+      "text": "The source simulation labels this view May 12, 2013, 8:30 P.M. EDT. It marks the Moon and Jupiter above Venus. Dates and timezone labels are retained as displayed by the source."
+    },
+    {
+      "second": 150,
+      "text": "The source simulation labels this view May 28, 2013, 8:30 P.M. EDT and marks Mercury above Venus and Jupiter. The recording describes this historical sequence of changing apparent positions. These notes identify source frames without updating or repairing the raw narration."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "42566ad23c324ca6b8199c677d52931f4b9dfd7278647f1662850bbbf1110ab6"
+  }
+}

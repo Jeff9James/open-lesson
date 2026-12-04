@@ -1,0 +1,147 @@
+{
+  "id": "_lMrwcdf730",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/in-in-class11th-physics/in-in-class11th-physics-laws-of-motion/in-in-class11th-physics-laws-of-motion-inclined-planes-friction/v/correction-to-force-of-friction-keeping-the-block-stationary-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/_lMrwcdf730.mp4/_lMrwcdf730.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-29T16:38:34.727319+00:00",
+  "audioDuration": 50.4106875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 50411,
+      "text": "just realized that I typed in the wrong numbers at the end of the last video when I was trying to put them in the calculator. We were trying to determine the coefficient of static friction and it's 50 newtons divided by 49 square roots of 3 newtons. And in the last video, by accident in the calculator, instead of doing 49 square roots of 3, I wrote 40 square roots of 3. So let's actually calculate it again. 50 divided by 49 times, let me write it this way, make sure we get 49 times the square root of 3 gives us a coefficient of static friction of, if we round it, 0.59. So this is equal to 0.59. And so that's it. I just forgot to, I did the calculation wrong on the calculator in the last video."
+    }
+  ],
+  "manifestSha256": "c1d8a0dc36bfd860af547a3b7032a70cdb1ff6ed21b73417f05aaeef9f5a28f1",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "bea7185108f17ac6514a88f1647653c67af90e3a18a9fb6b5d236306544f1266",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "6d8dfb56948063557a4e1e5f73fa6062a85cb60e3baff9d4691e24036ec82ff5",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "bea7185108f17ac6514a88f1647653c67af90e3a18a9fb6b5d236306544f1266",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "_lMrwcdf730",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/_lMrwcdf730.mp4/_lMrwcdf730.mp4",
+    "sourceVideoSha256": "4a093fa0abd174d9eabaeeea99ac04a6e3624114a775fb459a996082c894e473",
+    "checkedAt": "2026-11-29T16:38:34.727319+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "6d8dfb56948063557a4e1e5f73fa6062a85cb60e3baff9d4691e24036ec82ff5"
+    },
+    "retainedTextSha256": "d28a7f18db4650b383d2200277c521dd28ca74890bd5c8027750d1613bbf3ff0",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "e7076966ebe28643ee8a12c3f7314ca351fb04b898415a4cb34300bc08da575e"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "c57d8b14fe1384f169c55621272193828b0b448813ccc17df916e05e38c3627b"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "a878f4d0639202c0a4b26373695ec038f9caf0a10204af87103c53fff77ec911"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "4658a08da696859f093c337d8b2e4b1c90b85d3fa54b332809667729374abfbd"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "34f52656c737b06df83ba78f42676d573114a4de193e76e27126006ffac38cfc"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "66bfbd4d1eb78386bc22b552dcc11133cff209c1735da64e010781cbd0a090f3"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "33e766565dc2096fae64fa41b0f36be36f7c5dc33620f68afd75c97cae3b8fcd"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "7762246f918525f83779eac7c655cc8777b8f520ebab3fcca91ca1b61a62f621"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "823a21f74c83a4c07db49927e106c84f18121a460a9656d07f7f4ea3881210b7"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "7bec84e674c805d6001efee8fe341257d28571ded31ef41f743f058f1824a1a1"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "ef5da8a17acf4c9dbe60d8c5a5bc56abbe46d343913492c79c1127a6e232a7ef"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "1bce0b62c11ca7dffa06d2853c68d261837faf718aa447043fd0c3eeaa3e50fe"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "97abd7970a32787bfbaa2a4ab189af4dc4e7f0014f24c7b2f6bdb0a552a672d0"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "7921fce110af463dfbd4ea7d2d53ec400d0f5e7e64bf8b5799c72af7607e4d5b"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "c650193c71b2a37838e53487705543ca5f997c95153d88ef5bdab22418852133"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "d18e7f6d750d140d3d9e31f28aaee00c32d4e9c6ac485df09871d2b135e8730e"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "365cca5e68f17b0f96c9c4923fc4b4bd357a7cfa975395cc57f7e4b543596ff8"
+      }
+    ],
+    "reason": "Complete50.4106875secondsource independentlyrenderedandcomparedagainstwholeunchangedturbooutput.Allinstruction,staticfrictionterms,50N/(49sqrt3N),earlier40error,correct0.59andclosingmatchbeyondpunctuation/case/numericnotation.17framesevery3seconds0-48inspectedconfirmcalculatorre-entryandcorrection0.59.No patches/source notes."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "d28a7f18db4650b383d2200277c521dd28ca74890bd5c8027750d1613bbf3ff0"
+  }
+}

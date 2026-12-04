@@ -1,0 +1,144 @@
+{
+  "id": "y0_SdRP3jp8",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/grade-5-science-pakistan-national-curriculum/x5132c0690d5e9b7d:structure-and-function-human-body-systems/x5132c0690d5e9b7d:human-circulatory-system/v/integration-of-respiratory-and-circulatory-system",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/y0_SdRP3jp8.mp4/y0_SdRP3jp8.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-27T16:53:16.994886+00:00",
+  "audioDuration": 185.782875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59831,
+      "text": "Have you ever wondered how the air you breathe reaches every part of your body? Today we'll explore how the respiratory and the circulatory system works together to deliver oxygen to your cells and how this teamwork allows your whole body to function. So let's start with how do we get oxygen? The respiratory system brings oxygen into your body while you inhale. Air travels through your nose. Down your windpipe and into your lungs. Here oxygen enters your blood. Think about the last time you ran or played. Your breathing became faster because your muscles needed more oxygen. So a quick question. What do you notice in your breathing when you are active? Right faster breathing Now let's see how oxygen reaches our cells."
+    },
+    {
+      "startTime": 59831,
+      "endTime": 119988,
+      "text": "So once the oxygen enters the blood, the circulatory system carries it all to your cells. The heart pumps the blood through blood vessels, reaching every part of your body. Think about how a delivery system works. The oxygen is the package, and the heart and the vessels are the delivery service, making sure it reaches every cell. Now let's look at all the systems working together. The respiratory and circulatory systems work closely together, but they are not alone. Muscles, nerves. Muscles and nerves help these systems carry out their functions effectively. When you move, eat or think, multiple systems are working as a team without you even noticing. So a question. Can you think of another activity where your body systems work together like a team?"
+    },
+    {
+      "startTime": 119988,
+      "endTime": 185783,
+      "text": "Right, it could be any activity. If you guessed running, studying or even eating, those are all correct. Let's do a quick recap. Oxygen enters your body through a respiratory system, travels through your blood thanks to the circulatory system and reaches all your cells. This is just one example how your body systems integrate. Let's again look at all the systems. Respiratory, circulatory, muscular, nervous, digestive and skeletal. They all work together every day to keep you healthy, active and alive. Now before we end this video, I just want to ask another question. How does your body get oxygen to your muscles when you run? Wow! Good answer! Blood transport. Good job!"
+    }
+  ],
+  "manifestSha256": "5a98259d5c6feb6b61f313d2b2dd4214f05c729e131e786988f8c26c03526da1",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "95f0fbb1c6cb02954a0c22481ec83155bd4171c3e30549d887c1ba738b36b837",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "93ff8a3cda2e233a0e7bb3dd6cda8a79b2cf35f05abaa982656d8ebe0d378853",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "379bdc76623b3ec5604df435271bea297327a4d8171c47605fb5122c084b453b",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "c41f6ce920f65757fd1c9f9ee38e8f372729e772929c41858023af0087e5cdaf",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "5c97f899dfcfa6f44851c69e82b3f1fee04e421d7ebe0dc1acc70ef4aa5eece5",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "turbo-chunk-002.json",
+        "rawSha256": "38ddbcf70c359ad4a5a5727c7c8003e5b4345cfc17048998a217b2a784a2883b",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "389d754bb0862ad3aec435f109e2c8cac17eb17d1ca673ba19c3a0f033eba57c",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "964501e40d0fd60ae03d09f8f3ff8f00cdf0ee0f7d41b666976a7068b258283a"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "ebef2facc43e689b218afd3f485915665d3ae9ac1cbd707af102369e5d5226ee"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "y0_SdRP3jp8",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/y0_SdRP3jp8.mp4/y0_SdRP3jp8.mp4",
+    "sourceVideoSha256": "9ae003f710f73d87e76ab95bb701db12428796a65b900a27183d1dec4baf84be",
+    "checkedAt": "2026-11-27T16:53:16.985913+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "93ff8a3cda2e233a0e7bb3dd6cda8a79b2cf35f05abaa982656d8ebe0d378853",
+      "medium-chunk-001.json": "c41f6ce920f65757fd1c9f9ee38e8f372729e772929c41858023af0087e5cdaf",
+      "turbo-chunk-002.json": "38ddbcf70c359ad4a5a5727c7c8003e5b4345cfc17048998a217b2a784a2883b"
+    },
+    "retainedTextSha256": "10a7cc3a83d1e3bffc41ca882462180cbe461697a923a42a63f10570dbb54275",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-001.png",
+        "sha256": "9290706b42f61869a61915720d2dac0061198a51d04e9b6e2a63376c83638462"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "dfe089a900634277e4be134fc88070b16cda220f46099d8126ff27cd60e232b5"
+      },
+      {
+        "second": 47,
+        "file": "review-047.png",
+        "sha256": "47774d81c4433e1cdac4653bc0c317ae34f275bf63fd4897e2dccbde2348bb28"
+      },
+      {
+        "second": 70,
+        "file": "review-070.png",
+        "sha256": "a10ac54f6cec3cf796b6a248fad0a7b7ea29431664788564a8838e33ad7e68af"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "acf8f702cccb785f536789ee7bd65d2b6635c05b8a1b2a700d3923e08fa9c999"
+      },
+      {
+        "second": 116,
+        "file": "review-116.png",
+        "sha256": "9e337d31f72680e62ab203a1f91518d2693fdb8020966247316b8ef0412e3ca2"
+      },
+      {
+        "second": 139,
+        "file": "review-139.png",
+        "sha256": "74f270395f26190195d2aca8eda9b9098f1b5edf132cea40fb14c5169a7fa266"
+      },
+      {
+        "second": 162,
+        "file": "review-162.png",
+        "sha256": "0c37e122af88f30c1190a2d1025be4597dab7060e4ab673834a3759aa4d86f08"
+      },
+      {
+        "second": 184,
+        "file": "review-184.png",
+        "sha256": "3634c546bd9812782002ab0acbefc62d622723727d27a801c1c27103b6e10ff4"
+      }
+    ],
+    "reason": "All three full audio windows, nine frames and fullsize184 reviewed. Turbo000002 preserve all instruction and technical terms, while medium000 changes our cells to ourselves and medium002 truncates respiratory to Ptery. Medium001 matches full source including repeated muscles nerves. All whole raw windows unchanged, all attempts retained, per-window model and hash provenance. All boundaries detected silence. No patches."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "10a7cc3a83d1e3bffc41ca882462180cbe461697a923a42a63f10570dbb54275"
+  }
+}

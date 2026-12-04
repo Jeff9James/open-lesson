@@ -1,0 +1,227 @@
+{
+  "id": "-IR3SJfOjIc",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-7-ncf/x063f95a40c290960:a-tale-of-three-intersecting-lines/x063f95a40c290960:properties-of-triangles-part-2/v/angles-in-a-triangle-sum-to-180-proof-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-IR3SJfOjIc.mp4/-IR3SJfOjIc.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T01:22:47.723844+00:00",
+  "audioDuration": 246.9906875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 29470,
+      "text": "I've drawn an arbitrary triangle right over here, and I've labeled the measures of the interior angles. The measure of this angle is x, this one is y, this one is z, and what I want to prove is that the sum of the measures of the interior angles of a triangle, that x + y + z is equal to 180 degrees. And the way that I'm going to do it is using our knowledge of parallel lines, or transversals of parallel lines, and corresponding angles."
+    },
+    {
+      "startTime": 29470,
+      "endTime": 61032,
+      "text": "And to do that, I'm going to extend each of these sides of the triangle, which right now are line segments, but extend them into lines. So this side down here, if I keep going on and on forever in the same directions, then now all of a sudden I have an orange line. And what I want to do is construct another line that is parallel to the orange line that goes through this vertex of the triangle right over here. And I can always do that. I could just start from this point and go in the same direction as this line."
+    },
+    {
+      "startTime": 61032,
+      "endTime": 89518,
+      "text": "And I will never intersect, I'm not getting any closer or further away from that line. So I'm never going to intersect that line. So these two lines right over here are parallel, this is parallel to that. Now I'm going to go to the other two sides of my original triangle and extend them into lines. So I'm going to extend this one into a line, so I will do that as neatly as I can. And you see that this is clearly a transversal of these two parallel lines."
+    },
+    {
+      "startTime": 89518,
+      "endTime": 119242,
+      "text": "Now, if we have a transversal here of two parallel lines, then we must have some corresponding angles. And we see that this angle is formed when the transversal intersects the bottom orange line. Well, what's the corresponding angle when the transversal intersects this top blue line? What's the angle on the top right of the intersection? Angle on the top right of the intersection must also be x. The other thing that pops out at you is there's is another vertical angle with x, another angle that must be equivalent."
+    },
+    {
+      "startTime": 119242,
+      "endTime": 152149,
+      "text": "On the opposite side of this intersection, you have this angle right over here. These two angles are vertical. So, if this has measure x, then this one must have measure x as well. Let's do the same thing with the last side of the triangle that we have not extended into a line yet. So, let's do that. So, if we take this one. So, we just keep going. So, it becomes a line. So, now it becomes a transversal of the two parallel lines just like the magenta line did. And we say, hey, look, this angle y right over here, this angle is formed from the intersection of the transversal on the bottom parallel line."
+    },
+    {
+      "startTime": 152149,
+      "endTime": 179685,
+      "text": "What angle to correspond to up here? Well, this is kind of on the left side of the intersection. It corresponds to this angle right over here where the green line, the green transversal intersects the blue parallel line. Well, what angle is vertical to it? Well, this angle. So this is going to have measure y as well. So now we are really at the home stretch of our proof because we will see that the measure, we have this angle and this angle. This has measure angle x."
+    },
+    {
+      "startTime": 179685,
+      "endTime": 211102,
+      "text": "this has measure z. They're both adjacent angles. If we take the two outer rays that form the angle, and we think about this angle right over here, what's this measure of this wide angle right over there? Well, it's going to be x+z, and that angle is supplementary to this angle right over here, that has measure y. The measure of this wide angle, which is x+z, plus the measure of this magenta angle, which is y, must be equal to 180 degrees, because these two angles are supplementary."
+    },
+    {
+      "startTime": 211102,
+      "endTime": 240128,
+      "text": "The measure of the wide angle, x + z + the measure of the magenta angle, which is supplementary to the wide angle, it must be equal to 180 degrees because they are supplementary. Well, we could just reorder this if we want to put in alphabetical order, but we've just completed our proof. The measure of the interior angles of the triangle, x + z + y. We could write this as x + y + z if the lack of alphabetical order is making you uncomfortable,"
+    },
+    {
+      "startTime": 240128,
+      "endTime": 246991,
+      "text": "we could just rewrite this as x plus y plus z is equal to 180 degrees. And we are done."
+    }
+  ],
+  "manifestSha256": "de538c62b64caf8bda66fd95b7c5bd6dc9a884ee84d1a2494229461884d1524f",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "e8f68c47f6344c11021e1cb87cdb3f4c2f6981df3f50089a0340a0bf73ffec01",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "6e4596acc9b1b83ed773b8689d3c5feabf7a4b025287b55b7cb6a26e0b2f12e9",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "113516a4f09306a175b6da0323833aebd0e47feac12b53e291facf53748f9b4a"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "8fbe36a7dfada031dd48378d69580fcd1ba64c4cc7d0c602d92a2b3223bf52db",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "fef2944eb8072dc0d3e9204d19fede09f746f8b325ff55eb895ef89bc0f8ad96"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "ae4eb378c3478ca74e1d89ab2a199e54ddd6de38f5643053310fff000d8e028a",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "d0ff0c30ac53e3ffa7a788df14d9612e5ffc295fa5afe69c7530dd75f2c991ff"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "8b718477d104594dc07b7241d5650f0a18df6953c8ed13b10a8e912e9775fab4",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "cc4d48b69a9ea535e2b6a202038298d555e2f27ce00cf8b026da5ce5b175154c"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "5011ab210659bbe86b8aaebfd40dd7ab9f2985410181ccafeab1cb0c3050abf4",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "fe013addd4679fdfe50dcf4e9fd3519ca943aed4f7da7f77ca82d8cfd3967ea3"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "63db6da5accebf4e67d6e13e24fdff085b011f2fb14936bade10b4ee4238714c",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "2e2d92daf6b1f3bd895040d16ccb4230566f2304df481d63435cd44c1117635f"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "81b74a74f9cec723f89091b48117dafd81ce4f6aabcab7e5c1e9b86af7252e91",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "14cdd83f2d62c82ae5b603afb8ce6bebe3b0715a79815a77cf3373e159a1f6b2"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "1c94c91aa3c3adc4ef57b203400344a1fdc51d13baacd4fb44a00f3abcdbfe16",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "ff1b2a545c5057fd9d37af14d1ac278e5e7f0850c1bb28e3cbcae81f1d4d8822"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "37a7577f36e3c323708b754802c8b8c0fcc85e2c731aea248e810751e8364275",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "999f0ed43e40770e11eb909ac740b0dedc60d0b9deaf8e07c03cd01bf470f3a8"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-IR3SJfOjIc",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-IR3SJfOjIc.mp4/-IR3SJfOjIc.mp4",
+    "sourceVideoSha256": "78539d7d43a9e8e09b7354cdda4089279590aa2ebc2e0888cc12f1a0ae25353c",
+    "checkedAt": "2026-11-25T01:22:47.723283+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "6e4596acc9b1b83ed773b8689d3c5feabf7a4b025287b55b7cb6a26e0b2f12e9",
+      "local-chunk-001.json": "8fbe36a7dfada031dd48378d69580fcd1ba64c4cc7d0c602d92a2b3223bf52db",
+      "local-chunk-002.json": "ae4eb378c3478ca74e1d89ab2a199e54ddd6de38f5643053310fff000d8e028a",
+      "local-chunk-003.json": "8b718477d104594dc07b7241d5650f0a18df6953c8ed13b10a8e912e9775fab4",
+      "local-chunk-004.json": "5011ab210659bbe86b8aaebfd40dd7ab9f2985410181ccafeab1cb0c3050abf4",
+      "local-chunk-005.json": "63db6da5accebf4e67d6e13e24fdff085b011f2fb14936bade10b4ee4238714c",
+      "local-chunk-006.json": "81b74a74f9cec723f89091b48117dafd81ce4f6aabcab7e5c1e9b86af7252e91",
+      "local-chunk-007.json": "1c94c91aa3c3adc4ef57b203400344a1fdc51d13baacd4fb44a00f3abcdbfe16",
+      "local-chunk-008.json": "37a7577f36e3c323708b754802c8b8c0fcc85e2c731aea248e810751e8364275"
+    },
+    "retainedTextSha256": "99981d845de6b67e5e5b93fcf8876b2c142df4d29c9d8b74b23628d99d0f271c",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "e4457c25ee8177f9a0215296ef937874450bcab31dc2c48f4b274a318237189c"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "902e3271c1bcc053ea6984ba893289aba61226340a0a200743b39f049f12e578"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "f2b882c9b36325428ca382d1f5d0da3c923af74277ca914531bd56f90c31cc13"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "0ba6e6a3aa94215ba1450e8c827b9f3743ddac93f8d7e30c71c153b15115517e"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "9051da06b6822cfd96b6097a6c3f731c37ac66ccbe5c0d8c203a755ab33c4904"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "4ea72c6b05e7c98970a82d2d49f7d0b49bdd457bc5ff4a6cb94d21c9b4eee6b9"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "852eb4e2f7a1ccee8eedf18d4662a14556159fced29f81308cc07ba7689253bd"
+      },
+      {
+        "second": 210,
+        "file": "review-210.png",
+        "sha256": "72847076a50a719bf1cb471c41874d1bc65717472488739fde80c5791b85f037"
+      },
+      {
+        "second": 246,
+        "file": "review-246.png",
+        "sha256": "36b33f83849c99d1ff4d6ee36a1495e60080882ca437ed3bf7d5bfba3f82c03a"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 120,
+        "text": "The blue line through the upper vertex is parallel to the orange line containing the opposite side. The magenta line is a transversal. Corresponding angles give an angle of measure x at the upper intersection; its vertically opposite angle also has measure x."
+      },
+      {
+        "second": 180,
+        "text": "Extending the remaining triangle side gives the green transversal. Corresponding angles transfer the original y to the upper intersection, and vertically opposite angles give the second y there. The angle z remains the original upper interior angle of the triangle."
+      },
+      {
+        "second": 246,
+        "text": "The adjacent angles x and z form the wider angle x+z shown by the white arc. This wider angle and the adjacent y form a straight angle, so x+z+y=180\u00b0. Reordering gives x+y+z=180\u00b0. The displayed equation uses the three original triangle interior angles, not the sum of every labeled angle around the upper intersection."
+      }
+    ],
+    "reason": "All nine unchanged decoder windows read. Independent opening audio transcription verified English. Inspected nine-frame spread and full boards at 120, 180 and 246 seconds. Separate board notes preserve parallel lines, corresponding and vertically opposite angles, adjacent-angle addition and the supplementary-angle equation. No source conflict or reasoning repair."
+  },
+  "boardCorrections": [
+    {
+      "second": 120,
+      "text": "The blue line through the upper vertex is parallel to the orange line containing the opposite side. The magenta line is a transversal. Corresponding angles give an angle of measure x at the upper intersection; its vertically opposite angle also has measure x."
+    },
+    {
+      "second": 180,
+      "text": "Extending the remaining triangle side gives the green transversal. Corresponding angles transfer the original y to the upper intersection, and vertically opposite angles give the second y there. The angle z remains the original upper interior angle of the triangle."
+    },
+    {
+      "second": 246,
+      "text": "The adjacent angles x and z form the wider angle x+z shown by the white arc. This wider angle and the adjacent y form a straight angle, so x+z+y=180\u00b0. Reordering gives x+y+z=180\u00b0. The displayed equation uses the three original triangle interior angles, not the sum of every labeled angle around the upper intersection."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "99981d845de6b67e5e5b93fcf8876b2c142df4d29c9d8b74b23628d99d0f271c"
+  }
+}

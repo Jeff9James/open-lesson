@@ -1,0 +1,216 @@
+{
+  "id": "Eek402g9kfA",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/tg-math-class-12-board-exam-revision-with-pyqs/xc31c139d76ecd0b3:statistics-and-probability/xc31c139d76ecd0b3:probability/v/conditional-probability-using-combinatorics",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/Eek402g9kfA.mp4/Eek402g9kfA.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T02:59:21.192833+00:00",
+  "audioDuration": 295.61325,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 30664,
+      "text": "A committee of four students is selected at random from a group consisting of eight boys and four girls. Given that there is at least one girl on the committee, calculate the probability that there are exactly two girls on the committee. So we're selecting a committee of four students out of 12 of which eight are boys and four are girls. And we're given that in this committee, there's at least one girl. We want to figure out the probability that in this committee, we have exactly two girls. Pause the video. Give this a try."
+    },
+    {
+      "startTime": 30664,
+      "endTime": 61519,
+      "text": "Okay, let's do this together. Let A be the event that we have at least one girl selected in the committee. So how do we figure out the probability of A? For that we can figure out the probability of A- we want to figure out the probability that at least one girl is selected. Let's figure out the probability that no girl is selected. So the probability that no girl is selected, that's A- that's going to be 8C4 by 12C4. The numerator is eight C four because we're selecting four boys out of these eight."
+    },
+    {
+      "startTime": 61519,
+      "endTime": 90067,
+      "text": "And denominator is 12 C4 because we're selecting four out of all 12. So of the total scenarios, 12 C4, we're taking eight C4, all the scenarios where we're only selecting boys. So this is going to give us the probability that no girl is selected in this committee. Let's solve this one first. What's eight C4? Eight C4 is eight times, seven times, six times, five divided by four times, three times, two times, one. So four times two is eight. So eight cancels out."
+    },
+    {
+      "startTime": 90067,
+      "endTime": 120161,
+      "text": "and 3 cancels out with 6. We have 7 times 2 times 5. That's going to be 7 times 10. That's going to be 70. So the numerator here is 70. Let's figure out the denominator. 12c4, that's 12 times 11 times 10 times 9 by 4 times 3 times 2 times 1. 4 times 3 is 12. So that cancels out. And then we have 2 cancelling out with 10. We have 5 here. So this is 11 times 5 times 9. That's 11 times 45. That's going to be"
+    },
+    {
+      "startTime": 120161,
+      "endTime": 150416,
+      "text": "495. So that's 12 C4 that's equal to 495. So what's P of a dash? What's the probability that we don't select a single girl in the committee? That's going to be 70 by 495, canceling this by five each, that's going to be 14. And the denominator is going to be 99. So the probability that we don't select a single girl is going to be 14 by 99. This will help us figure out the probability of a. So probability of a is going to be one minus probability of a dash its compliment."
+    },
+    {
+      "startTime": 150416,
+      "endTime": 179224,
+      "text": "That's going to be one minus 14 by 99. That's going to be 19 minus 14. That's 85. So that's 85 by 99. So this is probability of a that at least one girl is selected in this committee. All right. Let's have a different event B, which says we have exactly two girls selected in the committee. Now we don't want the probability of B. We want the probability of a intersection B. We want a intersection B. So what's intersection B intersection B means."
+    },
+    {
+      "startTime": 179224,
+      "endTime": 208895,
+      "text": "This has to be satisfied and this has to be satisfied. So a says at least one girl is selected and B says exactly two girls are selected. So intersection B means exactly two girls are selected. And if you have exactly two girls, which this means we have the other two as boys. So probability of intersection B is going to be probability of two boys and two girls. So how do we select two boys and two girls? We select two boys from eight boys and two girls from these four girls."
+    },
+    {
+      "startTime": 208895,
+      "endTime": 240904,
+      "text": "So 8c2 selecting two boys and 4c2 selecting two girls divided by 12c4. This means selecting four students out of 12. So let's figure this out as well. 8c2 is going to be 8 times 7 by 2. That's 4 times 7. That's 28. 4c2 is 6. So the numerator is 28 times 6. The denominator is 495. This is something that we've already calculated. So let's simplify this. This is going to be 28 times 6 by 495. That's 168 by 495."
+    },
+    {
+      "startTime": 240904,
+      "endTime": 271725,
+      "text": "This canceled out by three. So the numerator is going to be five and six, 56. And the denominator is going to be one, six, five, one 65. That's 56 by one 65. Now we have probability of A intersection B and we have probability of A. So we can figure out the probability of B given A. B given A means we're going to figure out the probability that exactly two girls are selected. Given that at least one girl is selected in the committee. So probability of B given A is going to be probability of A intersection B."
+    },
+    {
+      "startTime": 271725,
+      "endTime": 295613,
+      "text": "divided by probability of a we have both of these probabilities so we can plug them here probability of a intersection b is 56 by 165 and probability of a is 85 by 99 now if we simplify this what we get is 168 by 425 this is the probability that we have exactly two girls selected in the committee given that at least one girl is selected in the committee"
+    }
+  ],
+  "manifestSha256": "25c81366ca4783efd78b1de90d5daa77910b6301127318b81c193df6a82b6a9f",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "363fd4b81386970bc3c1f3bd6a0680735240fa3c98f431bfed9d3b6b5b129089",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "b23d22fad8de5c74f70519126d556ecae98cbdf11912a173b271a6cb7fae4409",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "7a1637bcc41c2fc37287e98bd1ce3a6a121038aeeacaa4c0be5554f9d76f2a3f"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "f891edd6ca232e4293d8057c57ee27ec3be39dde74a7f1fcfd4d4453ff88ebd5",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "1e9d306b3d998f269dbe1edda7b109b151670959fe9b7a90f97bc61e83220afd"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "be1de46a511d6f715677cd277ebc148e9129219c43402b673b871dd9615e1a1a",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "c44f2c99058dc141e10c8314c99ad67f2331b302b1531a65d252a991259cadff"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "9c186562d79bc6558fb971337ad7158a2e2e557252aedc33e52bd0e9cb02c477",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "0efa4feb877c8f4cbd64d0ec980fb0aab2ca050698353fa9c2eb766f2c0624ac"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "71e17340d590184fe11221ee87b1550f742cceae6b211e1ed0b5d905a47e594b",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "d344cdf1c205248e2938f695e810b85b8bb291b5305118f22d619708dade75de"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "ee75178de070c57135be0b4d1c9163017fb002bb3a6f7730182b8e80eb21cf78",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "6d706365be6fb2099071d6c93141af3b1e7106f3f3bcd55e92d6c0cd9aa264ba"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "58af07495327b45b936bc1f4b46fb9a5cb06f72a5f929e12766ead2260abb8ee",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "3265506d8c44431328357dc244c1f3dbf208abdff37727939b6795047dde8dbd"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "4076fed723f37fdf324e76c48f6f9844c0d387ec312d946385562233472d1334",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "e6f3f59fc2c78baac7ea60503680a3a9a59a4f4b65827a95eb7a2c6b2269d24e"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "26ea115a85d0eedad0829e14b203ad9c2cee4654913a3edd05898bdcdc47c3f1",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "78f43b154bf163e4eb86e1de453b0c73d682453c9396380b77a45d97648e26b2"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "1d15415a04ae499cbebb25d3bc9004da07d01cf80f37e1e9200b24055ae48a3e",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "3a022ebf150e64379c7937f15909caecd13d6f61efb9cd70e6e9ce900319954c"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "Eek402g9kfA",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/Eek402g9kfA.mp4/Eek402g9kfA.mp4",
+    "sourceVideoSha256": "05e83b48ff5fe83393688cdf1530e519026195213959fc64a2d3cb46d295e795",
+    "checkedAt": "2026-11-24T02:59:21.178200+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "b23d22fad8de5c74f70519126d556ecae98cbdf11912a173b271a6cb7fae4409",
+      "local-chunk-001.json": "f891edd6ca232e4293d8057c57ee27ec3be39dde74a7f1fcfd4d4453ff88ebd5",
+      "local-chunk-002.json": "be1de46a511d6f715677cd277ebc148e9129219c43402b673b871dd9615e1a1a",
+      "local-chunk-003.json": "9c186562d79bc6558fb971337ad7158a2e2e557252aedc33e52bd0e9cb02c477",
+      "local-chunk-004.json": "71e17340d590184fe11221ee87b1550f742cceae6b211e1ed0b5d905a47e594b",
+      "local-chunk-005.json": "ee75178de070c57135be0b4d1c9163017fb002bb3a6f7730182b8e80eb21cf78",
+      "local-chunk-006.json": "58af07495327b45b936bc1f4b46fb9a5cb06f72a5f929e12766ead2260abb8ee",
+      "local-chunk-007.json": "4076fed723f37fdf324e76c48f6f9844c0d387ec312d946385562233472d1334",
+      "local-chunk-008.json": "26ea115a85d0eedad0829e14b203ad9c2cee4654913a3edd05898bdcdc47c3f1",
+      "local-chunk-009.json": "1d15415a04ae499cbebb25d3bc9004da07d01cf80f37e1e9200b24055ae48a3e"
+    },
+    "retainedTextSha256": "23f63dde67de5479f26f4779fadd5c4be52dabb38b3d6de933e78c46d450facd",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "e6e861c1315c59e3b40e0bc2b76ce40807712f373025a3bba0a643406148df66"
+      },
+      {
+        "second": 55,
+        "file": "review-55.png",
+        "sha256": "4dcbc0c5f94e835b78a4b771334da220a7034ff5adabf0f84292d06fcfd00151"
+      },
+      {
+        "second": 115,
+        "file": "review-115.png",
+        "sha256": "76d9c77812f7287a1c50c1dbeda8a94b6e261e240f8221128c550f08b97c6cc6"
+      },
+      {
+        "second": 175,
+        "file": "review-175.png",
+        "sha256": "ba8fb1e7081ef820c8e39fdae65671719552e3a6f51a716e71fb188711bbeaff"
+      },
+      {
+        "second": 235,
+        "file": "review-235.png",
+        "sha256": "973f557d5a8594ff08de19483d9107b61348eafdcabb78e00ac9812bda747697"
+      },
+      {
+        "second": 293,
+        "file": "review-293.png",
+        "sha256": "028799d10dc97c259abf767001d781ab0767613274819c88b4448ec3dd94a669"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 175,
+        "text": "The source board defines A as at least one girl selected and B as exactly two girls selected. It writes P(A\u2032) = \u2078C\u2084 / \u00b9\u00b2C\u2084 = 70/495 = 14/99, and P(A) = 1 \u2212 14/99 = 85/99. This records the visible complement mark and fraction values, separate from the unchanged generated words."
+      },
+      {
+        "second": 293,
+        "text": "The source board writes P(A \u2229 B) = (\u2078C\u2082 \u00b7 \u2074C\u2082) / \u00b9\u00b2C\u2084 = 168/495 = 56/165. Its displayed conditional fraction is P(B | A) = P(A \u2229 B) / P(A) = (56/165) / (85/99) = 168/425. This records the visible intersection symbol, conditional bar, combination indices and fraction grouping, separate from the unchanged generated words."
+      }
+    ],
+    "reason": "Read all ten complete English outputs covering295.61325seconds. Full opening independently confirmed English. Inspected six spread source frames and enlarged293second final board. Separate175sec and293sec notes record visible complement, intersection, combination and conditional notation. Raw errors such as 19 minus14 and compliment remain unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 175,
+      "text": "The source board defines A as at least one girl selected and B as exactly two girls selected. It writes P(A\u2032) = \u2078C\u2084 / \u00b9\u00b2C\u2084 = 70/495 = 14/99, and P(A) = 1 \u2212 14/99 = 85/99. This records the visible complement mark and fraction values, separate from the unchanged generated words."
+    },
+    {
+      "second": 293,
+      "text": "The source board writes P(A \u2229 B) = (\u2078C\u2082 \u00b7 \u2074C\u2082) / \u00b9\u00b2C\u2084 = 168/495 = 56/165. Its displayed conditional fraction is P(B | A) = P(A \u2229 B) / P(A) = (56/165) / (85/99) = 168/425. This records the visible intersection symbol, conditional bar, combination indices and fraction grouping, separate from the unchanged generated words."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "23f63dde67de5479f26f4779fadd5c4be52dabb38b3d6de933e78c46d450facd"
+  }
+}

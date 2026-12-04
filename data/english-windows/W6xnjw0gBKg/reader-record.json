@@ -1,0 +1,477 @@
+{
+  "id": "W6xnjw0gBKg",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/grade-5-science-pakistan-national-curriculum/x5132c0690d5e9b7d:structure-of-the-earth/x5132c0690d5e9b7d:volcanoes/v/volcanoes-earth",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/W6xnjw0gBKg.mp4/W6xnjw0gBKg.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-29T10:59:25.951176+00:00",
+  "audioDuration": 210.0709375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 55000,
+      "text": "In this video we'll discuss about volcanoes, how they erupt, why they erupt, and what to do if you are next to one. Volcanoes, I think, are very fascinating to look at, but in pictures and maybe from a very far distance. I've never seen a volcano in real life, but I wish to do so soon. Well, we have one volcano not too far in an island called the Barren Island, which is part of the Andaman and Nicobar group of islands. This volcano has been active since 2021. Well, let's try to understand how volcanoes actually function. Here's a picture or a diagram rather of a volcano that is erupting. Let's look at the different parts of the volcano. Here we've got the magma, which is molten rock. Now below the Earth's surface, below the crust of the Earth, we have molten rock which is flowing all around. Now at times what happens is that"
+    },
+    {
+      "startTime": 55000,
+      "endTime": 110000,
+      "text": "molten rock starts coming up towards the surface and it then comes out and when this magma or molten rock comes outside the earth or on the earth's surface it is then called lava. So magma is the name for molten rock inside the earth's surface when it's outside it's called lava. Now we also have a lot of smoke and ash and vapor that comes out in a volcano. Well let's get to how volcanoes actually function and to understand that I'll compare it to a pressure cooker because they're very similar. Now inside a pressure cooker we usually have food that gets heated and boiled and at some point the pressure increases and there's a high pressure zone created inside the pressure cooker and inside the volcano. Well this high pressure starts forcing its way out of the pressure cooker and then we have something like"
+    },
+    {
+      "startTime": 110000,
+      "endTime": 165000,
+      "text": "this we start having vapors coming out of the pressure cooker. Now why does the vapor come out of the pressure cooker? Well we know that there's a high pressure inside the pressure cooker pushing upwards but we also know that the weight of the pressure cooker, this small pressure cooker, weight is pushing downwards right and these are balancing each other out. In the volcano we have a very similar situation. Inside the volcano we have a very high pressure zone with molten rock trying to push outward. But on the other hand land is pushing it downward right and these two are fighting against each other. At some point the high pressure wins and then it bursts out with lava coming out and smoke and ash and vapor coming out. Well that's how a volcano works. Check out this video of a volcano."
+    },
+    {
+      "startTime": 165000,
+      "endTime": 210071,
+      "text": "in action. That's molten rock that's being splashed around there and molten rock is flowing down the mountain. This can be very very dangerous. So what do we do if we're stuck in a situation where there's a volcano nearby? Never venture out anywhere near an active volcano. The second thing that you need to take care of is that you don't go to basements and other low-lying areas where lava might flow into. If you are within 20 kilometers of a volcano, wear a mask because the fumes that come out of the volcano, the smoke that comes out of the volcano can be dangerous for our lungs. Watch out for government advisories and follow them. That's it for this video. Thank you."
+    }
+  ],
+  "manifestSha256": "8751366474c57cf827cc2558542d3d1422c6a6220f116760b1b591b39fbbd48b",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "e2bbed5726da8e90dfe9eb0c8fb7026a35586770b2e8dcdce01fb399fc4f79be",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "c91a9a7f229c17ff9fbc97709df4d3a84d630f0709eb3c468bd238af551633c0",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "d2e4b19fbb1969aeafd824c1fed7c818287c4d43177d0ce412547b8fe9eb6e6d",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "c0c8578953024429be5a37ddb2bec2987e8a14138c528fd3e7f437d7b2d8ba74",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "c1715d3384b350279fc0436ea64ebe2a2c81f48c5a32fd0ac105c40710deb1c1",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "turbo-chunk-002.json",
+        "rawSha256": "a62d12a223a5ea284e8c16790c25f2158b90cf1025652250afb70653b23aa342",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "e9c0d6e1b92df4038ca61a58ba430b3115fe55afd8b2b392769247a7e1a6ca85",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-003.json",
+        "rawSha256": "c993c48a391cf1f2c5803920df4e64fb9c2637cf44a73f8d67eb26638a45ca41",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "0ec06c825005d2d6ff94a00973000c20f773e1c2eebec0c8beb386195c202cec",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": false,
+    "unusedAttempts": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "c1171ee85c53185242e38ea38c3293c7bff3fb124a7cb66259796dd7cee332c6"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "17d487cf38c65cedabecbf8ff834158c2046bad1f9e792916ff79f0b51db1927"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "W6xnjw0gBKg",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/W6xnjw0gBKg.mp4/W6xnjw0gBKg.mp4",
+    "sourceVideoSha256": "5e2af679c9adcb97806c82fa12f24c6ffbfd0b88cbe8f37945e26cffd73b5316",
+    "checkedAt": "2026-11-29T10:59:25.951176+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "c91a9a7f229c17ff9fbc97709df4d3a84d630f0709eb3c468bd238af551633c0",
+      "medium-chunk-001.json": "c0c8578953024429be5a37ddb2bec2987e8a14138c528fd3e7f437d7b2d8ba74",
+      "turbo-chunk-002.json": "a62d12a223a5ea284e8c16790c25f2158b90cf1025652250afb70653b23aa342",
+      "turbo-chunk-003.json": "c993c48a391cf1f2c5803920df4e64fb9c2637cf44a73f8d67eb26638a45ca41"
+    },
+    "retainedTextSha256": "e6355c892fec8b26d0fd8b4e6fea664b8a7f538d74553ed67a35f008b827563f",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "8874487e8da7feffd5fc19d5d2067bfdf48edea3160434ca2f09025fb6a92820"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "5b7276c875d6faaf7978aa40853e01eb7f3e01853ac6ac027c9e288fbc2777e9"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "e4dfbe7f759176f05d1eaa8e0a1139f31287ff9afad04dd97e2dd6294c7953d4"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "84f2e87295db96248bde8b4a09324a4cdaf96c61d34adade92fb9f889d80c197"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "0ca4533bb5e40214f7e08b43cee18c370f6548f20cd110d6f9ec8bb27394f33f"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "d257bc0c98fbb6748928d463d4480d792ca535fa169f3e38f1803fc30fd5ece6"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "f9c68f4c1f63cf8f25c53414300443efabd1ee9772eee14d7811b84f396f5cbf"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "05f3fe8c33791164851ddcea8bd7c2b3145577c01d496e497af0a5478a7af541"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "152e40c937304a0e1b41f91b164cfb6c93d316b942df256e36aa357c09e6e951"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "b1b6413cca60e8e8b51adf167c0b85049748137ec53b1d92d148d374278adb32"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "4239fe72b0c7703f76f2a5b5efd22572886e683712ac06687d0821e8d6baf96e"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "e2070d1f0a96fdcdf81d67ea85c4874cea0d6a6c515f2ed31932cb38c25b1e11"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "0914bab5576aaeb2b7b5c8684271a75152b17a90c945f8bcf1ecb1c51c4c6240"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "4b10f0b1dd546d2c6e4422d83e250b1a12ff96f871c574fafacc60d7eeec6ff9"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "0e6b63a776ad6f85f92f975bd70db2c36c1c1a6dfa5ab667cb55b602be6f48d3"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "477054b503f8d882e47869114e8c88f5b1a91d0d0b3c7ee2560bc0ecc804ae17"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "ff1b61b57e1db2d550df764fd9de5bcc8ce99a9bcc2c4d2e12c5777dc2c220f5"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "880496bfe9b29b264498596e63453ee5c70ff6c2537a75ec16c8876d85bfd920"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "da3a605be0d69652f02f027b0b7bf656d79c48fa216a729834cad722e34fb16d"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "e82c70194a920791dc4c4ebfa5d2cacd1960321a41a956e48d52418c540978bc"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "fa10263bb7e222cee47846c442c30fd21235d487ccc244c2c90093fbb0436a33"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "e9b88c05552ca0ba6877c74984a66578789fed200bc47fa8372488a01ccf8009"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "7c3fce1f169045454e082e08852c1b9cb23a925b6ff5401695107c6fec052dc9"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "0109b01bd4fb6c46a888085362ec22169162930ffb0fbb15b57107219f1320eb"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "0be1f0f3135be33cafb7b2e328c3c76b344ea40f5105057cf0004c7fafb14a0f"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "774e1ec8e5f13eb99006016bac4cb22b1471b85a60db089f804d0f090d7cdbe7"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "a6e252ec6816517c62e63e6ec46a48e8cb607590e821c48cd3242636c95e0393"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "c5aaaed70ceb523da013c03d083e37e2ecf216935afe615e9ca975611a97e9f1"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "61b905d54a7d01a4adca3a15c70e3065f6c677d532222fe4f43805891512d95d"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "431047c83ef7836170e5b9c085eae165aca0dbaf4abea8558807528a05d1601e"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "e82a0537cd05a4c2b9d3050932b24d23b66460279bf3c53204d2ce5942b59960"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "29dec492ebee55f08649b0f18dcc935d8a3a8d150158253d5c57f749ba39e462"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "8d1066d342f457fcb93799d7d24d86d29ddfca8ce9abcc6b0a7cd974cfa6da37"
+      },
+      {
+        "second": 99,
+        "file": "review-099.png",
+        "sha256": "33aa7fe0581657326fc068c7fbc24ef84a0ea4d3c8f08348a8492bf1c9c43a28"
+      },
+      {
+        "second": 102,
+        "file": "review-102.png",
+        "sha256": "31a238d0dd38b743e01696858ee6caa4edc59538b73c1d98f0fec77d3d277fe1"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "dc9d4a32c32e989fd525bc0c0dd1c914c2281e9ddba34e3a119451f6455729cd"
+      },
+      {
+        "second": 108,
+        "file": "review-108.png",
+        "sha256": "6220b0d91d8d2d1b9736ec2ba83e107d48ac6ef6aa490696ca18a73f6f98987a"
+      },
+      {
+        "second": 111,
+        "file": "review-111.png",
+        "sha256": "3acffba212ec789aaa0b113b55ef34f794b0ba03f77314b4032e02ecc4c5ffa5"
+      },
+      {
+        "second": 114,
+        "file": "review-114.png",
+        "sha256": "71663271e20824d1dba4f58eabec10ad1ea097092c18baabe0311387d4021b41"
+      },
+      {
+        "second": 117,
+        "file": "review-117.png",
+        "sha256": "d3087a1616d3377abfb6b4b9bdd218f9ce5e2dfbcab9248cd3ccc5e8046b3021"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "f831f102d31e3b646ba8e4d7cc4d2f326cdd2319d9b387ef6e919ab170c02a03"
+      },
+      {
+        "second": 123,
+        "file": "review-123.png",
+        "sha256": "86ea1d9f6dc84f2aa6fe2b9b047773d3592dd71f7d06b8ddeb78c8d538b53e09"
+      },
+      {
+        "second": 126,
+        "file": "review-126.png",
+        "sha256": "7b99016f19981bbf9cd6dd7ef8d2e5703c13b044b23c847c1ea2efd020712495"
+      },
+      {
+        "second": 129,
+        "file": "review-129.png",
+        "sha256": "1804563eccfeef95c4cf0d4be5ea47300836b93ca633ae2ca30abb7581ddaff0"
+      },
+      {
+        "second": 132,
+        "file": "review-132.png",
+        "sha256": "a49bf45c23589b59c006a58f8200b04a5e50099c2fa995ceb880f7691139187b"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "d6e49f0c3bc10716c315c2c723013ec01eaece2c72bf9f046fa2cc7f6a2a29df"
+      },
+      {
+        "second": 138,
+        "file": "review-138.png",
+        "sha256": "bb545835a0f0ea6a0746b498b7cae3aec3191663954f968a9303bc343d6d3ed6"
+      },
+      {
+        "second": 141,
+        "file": "review-141.png",
+        "sha256": "0b87501f0b857e1ff88166aa8cd5463a61bf331609b1dfe6497053b88f8d6868"
+      },
+      {
+        "second": 144,
+        "file": "review-144.png",
+        "sha256": "9c43a340e1b19b711212280fdb3ebbf5db9fadd8ea83ea1b37d6fec7bcd38b7a"
+      },
+      {
+        "second": 147,
+        "file": "review-147.png",
+        "sha256": "9876ea81e83127736126e5531750796745f69a222790377ceb90eae886a7e4ae"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "a9bf03347220b5c1dfc96533a305662295643bb8adea3ab524acbe992bb62b04"
+      },
+      {
+        "second": 153,
+        "file": "review-153.png",
+        "sha256": "f7f4d8b32a91be39834bf9ad5c8b78aafe0df8a83165939db78c804d2cee2103"
+      },
+      {
+        "second": 156,
+        "file": "review-156.png",
+        "sha256": "6fef8291fdd959efbcd8355a7daf0cccb771bf7e6c5e6178edb1f0c1e5e6a0a9"
+      },
+      {
+        "second": 159,
+        "file": "review-159.png",
+        "sha256": "e006453cba23160db1e3d35bae7a3847aa7891943e67216573beb9926a55a6db"
+      },
+      {
+        "second": 162,
+        "file": "review-162.png",
+        "sha256": "9572d1d92a9e0fa220b174072728fd925686a06e2a04fd41ab498de5b93b5bdd"
+      },
+      {
+        "second": 165,
+        "file": "review-165.png",
+        "sha256": "f7a91ec1f25bf5569a1d3bfa63078a7d5ec3ef4d3cff4f551dd3341f00b31f78"
+      },
+      {
+        "second": 168,
+        "file": "review-168.png",
+        "sha256": "8af4623f62d47096f2441142248b3cf5951555e7c1fcbe483500f0019da39595"
+      },
+      {
+        "second": 171,
+        "file": "review-171.png",
+        "sha256": "f43603e559d427ba9f0ce4daf0d47338e38241de1f9abc29ad298f46dbe50250"
+      },
+      {
+        "second": 174,
+        "file": "review-174.png",
+        "sha256": "f638d6b843b973fea14239cd0cbe21d2fa07c3bb5939e1bc480b80658886fc5a"
+      },
+      {
+        "second": 177,
+        "file": "review-177.png",
+        "sha256": "927c2f9d2aff06ceb49787da99e9a263e6d9646cb80a67c60b150bcac91f6591"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "d8f8515d81680370db39378ba8c4022486165921736afa81f18df6cd036e3e4d"
+      },
+      {
+        "second": 183,
+        "file": "review-183.png",
+        "sha256": "cf9f60c1254c6601766b3ff82c47226b9ff0f43111cbec5abbe1c1eca5b403ab"
+      },
+      {
+        "second": 186,
+        "file": "review-186.png",
+        "sha256": "bda74fe4e8cad08ef3adba621d301a8bea239348744c76da99653e97039e18a1"
+      },
+      {
+        "second": 189,
+        "file": "review-189.png",
+        "sha256": "53e2d3a2858d59e1d057e692485751420f97559c18cf06b2225b7c412b51e989"
+      },
+      {
+        "second": 192,
+        "file": "review-192.png",
+        "sha256": "fbfe6ec5a6cc482f3a38ec52fb54af5601a630c0d9b9c5f6a528c4486924668e"
+      },
+      {
+        "second": 195,
+        "file": "review-195.png",
+        "sha256": "74d3c83165400e9b1cc9a415c29c5993b0f9c14ded6ab43855d16bed71a61007"
+      },
+      {
+        "second": 198,
+        "file": "review-198.png",
+        "sha256": "36f07b24d6b599886b42acb625302073c59a383ded75be7df1f6cb23574c1e8a"
+      },
+      {
+        "second": 201,
+        "file": "review-201.png",
+        "sha256": "d1a2a9b4054ee4f076ea9e3dd1b833573d478fb6d549f8a7fc7c8bceaf0d79d3"
+      },
+      {
+        "second": 204,
+        "file": "review-204.png",
+        "sha256": "d8856bca021c0d34b56cc3295f280b76c408c3c2be5c7478890dfd0c7f19d0d9"
+      },
+      {
+        "second": 207,
+        "file": "review-207.png",
+        "sha256": "7dff6b2f744beeaff9a0578dda0e9365f7c1aaece26a1d415f5c5b90e414ba20"
+      }
+    ],
+    "reason": "Full 210.0709375-second source and all four windows independently rendered and compared. Turbo first, third and final plus medium second preserve explanation, Barren Island example, magma/lava distinction, pressure-cooker analogy and safety list beyond punctuation/case and kilometers numeric spelling. Medium second retains Earth's possessive where turbo loses it. All unused outputs retained. Seventy source frames at three-second intervals from zero through 207 inspected, covering diagrams, arrows, pressure/weight comparison and safety list. No patches. Attributed notes distinguish the recording's historical claim and simplified safety instructions from current guidance."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "e6355c892fec8b26d0fd8b4e6fea664b8a7f538d74553ed67a35f008b827563f"
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "summary": "The raw transcript keeps the recording's historical statement and safety list unchanged. These are attributed to the recording, not presented as current eruption status or a complete emergency plan.",
+    "statements": [
+      {
+        "second": 27,
+        "text": "The recording states that Barren Island has been active since 2021. This is the recording's statement, not a check of the volcano's current activity."
+      },
+      {
+        "second": 192,
+        "text": "The recording gives a simplified safety list, including a mask instruction within 20 kilometers. This is the source's advice, not a complete emergency plan or an assurance that a mask makes volcanic fumes safe. Follow current local emergency advisories and evacuation instructions."
+      }
+    ]
+  }
+}

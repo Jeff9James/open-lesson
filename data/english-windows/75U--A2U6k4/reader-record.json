@@ -1,0 +1,140 @@
+{
+  "id": "75U--A2U6k4",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-1-ncf/x2d5c3431f095f37d:making-10/x2d5c3431f095f37d:ordering-numbers-1-20/v/comparing-numbers-using-more-and-less",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/75U--A2U6k4.mp4/75U--A2U6k4.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-27T05:58:51.924799+00:00",
+  "audioDuration": 159.0799375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59404,
+      "text": "Hello. Maya and Raju are playing together. They are learning how to count and compare. Let's join them in. Both of them have picked some flowers. Now let's count Maya's flowers. 1, 2, 3, 4, 5, 6, 7, 8, 9. Now let's count Raju's flowers. 1, 2, 3, 4, 5. Can you guess who has more flowers? Yes, Maya has more flowers because she kept counting even after Raju stopped. When we count starting from 1, you can see that 9 comes after 5. That means 9 is more and 5 is less. More means"
+    },
+    {
+      "startTime": 59404,
+      "endTime": 120605,
+      "text": "greater and less means smaller. So, we can say 9 is greater than 5 and 5 is smaller than 9. Now let's take another example. Maya found 13 pebbles and Raju found 16 pebbles. 16 comes after 13. That means 16 is more and 13 is less. So, 16 is greater than 13 and 13 is smaller than 16. Now Maya and Raju got 7 laddus each. Now when they started counting 1, 2, 3, 4, 5, 6, 7, both of them stopped at the same time. That means they both have the same number of laddus."
+    },
+    {
+      "startTime": 120605,
+      "endTime": 159080,
+      "text": "So, we can say 7 is equal to 7. So, what did we learn? When we count two numbers and someone has more number of things, their number is greater than the other person. And if someone has less number of things, their number is smaller than the other person. More means greater, less means smaller. And if both of them have same number of things, their number is equal. Bye bye."
+    }
+  ],
+  "manifestSha256": "bdbaa192b707a65dad8b295366ece3c38fdec610a89cd39359a0dbd7b22fa651",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "af01425bf81b5da0f3b8cd7ee455b9b3581a6a98080edf4b7986672e38e97741",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "8235b02e60cbf55073246d1521647dffa77e52241a77ff3476d52ea39a0058aa",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "8a7c9bac34efbea6a06ac79e5ac00150985aa2e93e2e8bf43be647fffef19efc",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "498ce05b29cd76ad25465170a9cf99c8230f845f74c76715a270747e0479a601",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "0927ecccd58f1d97d6978d0b49771d67c3dc7e111f4bc60f69beba91fb8dfcd4",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "294d294c4bd72b90b0cb10b1a8a7c14b323b585d33854fc14ca460fd2de00af2",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "072446d71284a60a6b64faff6d08239b6d948c939356ee3cad6fb9bb1b2d8e92",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "8fd40e1ed7f0b0157695ae367061209c997a54792025beb3ed6f5c850b91e672"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "75U--A2U6k4",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/75U--A2U6k4.mp4/75U--A2U6k4.mp4",
+    "sourceVideoSha256": "1a553afa634b92e781ea4c8db915759abd7ed0c5c96b78e0429c9382de6edc9c",
+    "checkedAt": "2026-11-27T05:58:51.921829+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "8235b02e60cbf55073246d1521647dffa77e52241a77ff3476d52ea39a0058aa",
+      "medium-chunk-001.json": "498ce05b29cd76ad25465170a9cf99c8230f845f74c76715a270747e0479a601",
+      "medium-chunk-002.json": "294d294c4bd72b90b0cb10b1a8a7c14b323b585d33854fc14ca460fd2de00af2"
+    },
+    "retainedTextSha256": "66cdf009220b735e53789add3505d3f141e8dfadf00db29e08ca7f3c64b5b35e",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-001.png",
+        "sha256": "2d469a5eb19c4bfd1f5234e9babeb07dc05407a4dffc37a047ee7fa51528aed7"
+      },
+      {
+        "second": 19,
+        "file": "review-019.png",
+        "sha256": "e6ba9b7dd8337c7fd08c43cdc6aadd8ba4bdac5b584a52305f94ced44d36a9f0"
+      },
+      {
+        "second": 38,
+        "file": "review-038.png",
+        "sha256": "a92af13d577c83e6c3cc708f68d4338e2d6b2e87d889b237beec566a6041faa4"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "1a3e3ab377e3416280c4023c1ff92a1f01e2197f5a4ec2b8ef26221859897952"
+      },
+      {
+        "second": 76,
+        "file": "review-076.png",
+        "sha256": "b7679e9be1ca687f4821511d814c895137155cb1bf1cc968e5cc70ad12d4dc9a"
+      },
+      {
+        "second": 95,
+        "file": "review-095.png",
+        "sha256": "a84d9478f907cda727642ba3a9ec210043268c12151fe2e84f0659ec342c6b51"
+      },
+      {
+        "second": 114,
+        "file": "review-114.png",
+        "sha256": "b3ac9ccb3b4891ebb64f4778866e32d2271092df7ac96aefec10594100040781"
+      },
+      {
+        "second": 133,
+        "file": "review-133.png",
+        "sha256": "0fcab070d40015fe56f855633d49cd609c568a6649b14a72363ae228ce92102a"
+      },
+      {
+        "second": 158,
+        "file": "review-158.png",
+        "sha256": "1bd6946b048fe1fbdbbd356a9477d5f114275fca296e30fe39c7eade863c20c9"
+      }
+    ],
+    "reason": "Full independent audio000001002 and nine source frames including final158 reviewed. Whole turbo000 and medium001002 match all speech, counting and comparative terms. Maya9flowersRaju5,13pebbles16pebbles,7laddus each. More greater,less smaller,same equal verified board. Medium000 hallucinated final water clause and stays unused. Complete selected raw windows retained unchanged, no patches."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "66cdf009220b735e53789add3505d3f141e8dfadf00db29e08ca7f3c64b5b35e"
+  }
+}

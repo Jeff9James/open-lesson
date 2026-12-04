@@ -1,0 +1,250 @@
+{
+  "id": "a9If9OCr8jM",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:matrices-ncert-new/x6f66cbee9a2f805b:multiplication-by-a-matrix/v/conceptual-problems-on-multiplication-of-matrices",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/a9If9OCr8jM.mp4/a9If9OCr8jM.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T10:41:58.654832+00:00",
+  "audioDuration": 338.036125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 29841,
+      "text": "In this video, we'll look at a few conceptual problems on multiplication of matrices. Here are 5 matrices and here are their orders. So the matrices are X, Y, Z, W and P. And their orders are: The order of X is 2/N. This means X has 2 rows in N columns. The order of Y is 3/K. The order of Z is 2/P. Order of W is N/3."
+    },
+    {
+      "startTime": 29841,
+      "endTime": 60204,
+      "text": "an order of p is p by k there are variables in all of these orders now the question is what is the restriction on these variables on n k and p such that this matrix py plus wy is defined pause the video think about it okay so for py plus wy to be defined these two matrices independently have to be defined this product should be defined which which means,"
+    },
+    {
+      "startTime": 60204,
+      "endTime": 90371,
+      "text": "Py is defined. Then we have Wy, this should be defined. And it's not enough for both of them to be defined. Their sum should also be defined. That's what we are asked. What is the restriction such that their sum is defined? So how do we do this? Let's talk about the products first. When we are multiplying two matrices, let's say we multiply A and B to get C, this is how their orders work. First of all, the number of columns of A should match the number of rows of P."
+    },
+    {
+      "startTime": 90371,
+      "endTime": 120193,
+      "text": "Only then their product is defined. So if the order of A is P by Q, if it has Q columns, then B should have Q rows. If this is not the case, then you can't multiply. Then the multiplication is not valid. So this is P by Q and this is Q by R. Now when you multiply, you get C with order P by R. Number of rows of C match the number of rows of this first matrix, A, this is P. And number of columns of C match the number of"
+    },
+    {
+      "startTime": 120193,
+      "endTime": 149668,
+      "text": "columns of this second matrix so this is R. So if A is P by Q and B is Q by R their multiplication is defined and when you multiply you get C with order P by R. So let's use this to figure out what is the restriction on N, K and P for PY to be defined. Let's see where's P, P is here, order of P is P by K and Y, Y is here, the order of Y is 3 by K."
+    },
+    {
+      "startTime": 149668,
+      "endTime": 178980,
+      "text": "For this product to be defined, the columns of P should match the rows of Y. Let's write this down. Number of columns of P should match the number of rows of Y. So here we have K and here we have 3. This means we get K is equal to 3. When K is equal to 3, this product is defined. PY is defined. And what's the order of this product? The order comes from the number of rows of P and number of columns of Y."
+    },
+    {
+      "startTime": 178980,
+      "endTime": 210797,
+      "text": "rows of the first matrix and column of the second matrix so the order of py that's going to be p by k so the order of py is p by k and if k is 3 this order is p by 3 so the order of py is p by 3. let's move on we have wy we also have to make sure that this is defined so wy is defined when the columns of w match the rows of y so 3 matches 3"
+    },
+    {
+      "startTime": 210797,
+      "endTime": 239856,
+      "text": "Well, that's always the case. So we got nothing new here. Number of columns of W should match number of rows of Y. This is true because three is equal to three, but what's the order of WI for the order of WI for the order of this product, we take the rows of W and the columns of Y. So the order of WI that's N by K. So that's N by K. And when K is equals to three, the order is N by three."
+    },
+    {
+      "startTime": 239856,
+      "endTime": 269849,
+      "text": "So, we have the order of Py and we have the order of Wy. Now let's look at their sum. Py + Wy. This is defined when both of these matrices are of the same order. You can only add matrices which have the same order. So this should match this. Order of Py should match order of Wy. Which means n/3 should match p/3. This part matches. This part should also match. This means P is equal to N."
+    },
+    {
+      "startTime": 269849,
+      "endTime": 299947,
+      "text": "Now these are the restrictions k should be equal to 3 and p should be equal to n. These are the restrictions on n, k and p for this matrix to be defined py + wy. Here is the second part. If n is equal to p, what is the order of the matrix 7x - 5z? Now pause the video, try this out. Okay, let's do this together. Let's look at x and z. If n is equal to p, the order of x is 2 by n and the order of"
+    },
+    {
+      "startTime": 299947,
+      "endTime": 329873,
+      "text": "Z, that's 2/P, but n is equal to P, so that's also 2/n. So both of them have the same order, that's 2/n. Now let's look at 7x-5z. If you multiply by a scalar, the order does not change, so the order of 7x remains the same, that's 2/n. Same thing is true for 5z, the order of 5z, that's also 2/n. And if you subtract, if you add or subtract, you are adding or subtracting matrices of the same order."
+    },
+    {
+      "startTime": 329873,
+      "endTime": 338036,
+      "text": "the resultant will also be of the same order. So the order of 7x-5z that's also equal to 2/n."
+    }
+  ],
+  "manifestSha256": "d72b00105114a20398acb2000073880d85cdc1084d7bd85a53101e193f36c1e6",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "cde2070385b9f99a1fd4d646f796b0bd7d6388d4b102b2610e0ead3f03af7ce2",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "3a68dd5d0f09d19a7271e3578ac493426b4ab938ac376652c0310f0180eee869",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "c4936b9a5a259c1474eb701165d7cd175267dc7b4bf6349cb8d3bf505607a833"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "a0daec23300e91804656087134de010fa64299f5c5fa888e8477df01ba66e2ac",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "14a808b9896c9e5599933f5b8b7901b01aa00826d3a14642f0110886613cef46"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "a35fabd1297811cfae6afd9a0cee84002b1ee8a54d2f8daa71f1471adeb9bfbf",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "41d5e6fb31b92b4e4bd4c19eb61ffd5cd7314a47513186196255e9c24f32f0bc"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "e128de9f9a11f98a522840da220b0e9699f1d5b9b3da6993573c6593f6b0b4a7",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "7da2a2dd782278048738b22986b014bd21e2bb448669ffaaf6719996cd64ba08"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "ac537dcbe98f3181806d87b96b988d02ba2382154a812dacd72e92fd739b9253",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "77ea89010483f6a4e8651bf226ea6043f0ca874e981d0925b2da3766c344aa63"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "3bf6bf703b62b81c468a0652a6a6120ea6bb24f70f3765bbe14a6dfef4684b1c",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "ce3c7bba7aa041ac91b0690c636db0ddb7d78a29f3e9a902d12e26db52a30bd3"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "6e0635868f4839f76cdc803d66d700f2d9cff7085c01752bd3e3176f271d4abf",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "bca67e65299d32f4fca6a5ddf1a3f1451a2aacd2aa8fa8f21cf72d9c54c4ac83"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "0f74bb9d9219594b09fcb5e2aa6ee830466ba7f2b34494e7c9868bcfd11380cf",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "7884a8f8862a0515d14c56938fce2d162c1b9b47b66b6ae87200f8b348fc8199"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "3b984633b9869f53b2f6d4ccea69686cf0769e8252c67f27939abae205f8c2fd",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "d0077ae24d6850cf9369f05567376da456b04ca3ccc780e724d1de994bdb2d9b"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "349bc7d6b23de2ccf845b0c8f91d6853360e92ab1d391b109b90f2b8f8ec02df",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "ca13e39a02c1538e3fb80b769145a5878b4195d3bb9f20395d31fef114b9b063"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "af7ead1bb06e772fa0aefbffde14ff0f3fb658e8f591bca85f6123c048fd5478",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "aabbc272003ea799b41f570458a6d4fac9e14d88735e1faabb8745c02352e3c3"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "e4bce727c5013f2c4d2b545eabc4ea39a6588711616298a6205d0762b2607400",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "7d5509695b3f279deaec1568c6b329efca535aed051022ea46183bfef38ba3ff"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "a9If9OCr8jM",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/a9If9OCr8jM.mp4/a9If9OCr8jM.mp4",
+    "sourceVideoSha256": "ff132dfbccdf923c9a5f2c8ee1dccc084c27d73a2b36279e270c76a88b4b475c",
+    "checkedAt": "2026-11-24T10:41:58.643035+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "3a68dd5d0f09d19a7271e3578ac493426b4ab938ac376652c0310f0180eee869",
+      "local-chunk-001.json": "a0daec23300e91804656087134de010fa64299f5c5fa888e8477df01ba66e2ac",
+      "local-chunk-002.json": "a35fabd1297811cfae6afd9a0cee84002b1ee8a54d2f8daa71f1471adeb9bfbf",
+      "local-chunk-003.json": "e128de9f9a11f98a522840da220b0e9699f1d5b9b3da6993573c6593f6b0b4a7",
+      "local-chunk-004.json": "ac537dcbe98f3181806d87b96b988d02ba2382154a812dacd72e92fd739b9253",
+      "local-chunk-005.json": "3bf6bf703b62b81c468a0652a6a6120ea6bb24f70f3765bbe14a6dfef4684b1c",
+      "local-chunk-006.json": "6e0635868f4839f76cdc803d66d700f2d9cff7085c01752bd3e3176f271d4abf",
+      "local-chunk-007.json": "0f74bb9d9219594b09fcb5e2aa6ee830466ba7f2b34494e7c9868bcfd11380cf",
+      "local-chunk-008.json": "3b984633b9869f53b2f6d4ccea69686cf0769e8252c67f27939abae205f8c2fd",
+      "local-chunk-009.json": "349bc7d6b23de2ccf845b0c8f91d6853360e92ab1d391b109b90f2b8f8ec02df",
+      "local-chunk-010.json": "af7ead1bb06e772fa0aefbffde14ff0f3fb658e8f591bca85f6123c048fd5478",
+      "local-chunk-011.json": "e4bce727c5013f2c4d2b545eabc4ea39a6588711616298a6205d0762b2607400"
+    },
+    "retainedTextSha256": "e48e7cda5fc8395527d2b6ec20a1db1464bf4e26004b4c99225ab4cd9b859675",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "c3557b52288b857f0f3691de233cbb93e01d9f1d3f97b0410c937d7503c1e93a"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "620efa5a9eaabdcd7fdb7a3e98b24a9a135611403e852de430175ec3bf7fc0f1"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "d2447658caeaefdf5f4bfdb6573a9583b2e1e46a022327f0b3e2782b5687d3bf"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "8cde63f5338c53a5c283763dbe254fcc2ce0e2393f797a45e02ee4e1caae33a5"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "8858c940ab8ffe301604b690f17eed1316bf822a07ac24f07234445b3005b4da"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "646c499943367e414ca14c7fca95e7d3a8e650dcadd0d3e4e20048656a1e88b4"
+      },
+      {
+        "second": 337,
+        "file": "review-337.png",
+        "sha256": "40d57dbe2793880e01bc3ba0903f8267d691a5ec3a75d95bb8ba851d4fa2a549"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 120,
+        "text": "The board lists matrix orders X: 2 \u00d7 n; Y: 3 \u00d7 k; Z: 2 \u00d7 p; W: n \u00d7 3; P: p \u00d7 k. These are row-by-column dimensions, not fractions. It writes the general multiplication rule [A]_(p\u00d7q) \u00b7 [B]_(q\u00d7r) = [C]_(p\u00d7r), so the shared inner dimension belongs to A and B. This separate board note preserves the multiplication signs and matrix letters where raw recognition uses slashes or another letter."
+      },
+      {
+        "second": 337,
+        "text": "The completed board shows PY with order p \u00d7 k = p \u00d7 3 and condition k = 3. It shows WY with order n \u00d7 k = n \u00d7 3; its inner dimensions already match because 3 = 3. For their sum it writes Order of PY = Order of WY and p = n. In the second question, if n = p, the board writes Order of X = Order of Z = 2 \u00d7 n, Order of 7X = 2 \u00d7 n, Order of 5Z = 2 \u00d7 n, and Order of 7X - 5Z = 2 \u00d7 n. This separate note preserves the dimensions and the distinct uppercase matrix names."
+      }
+    ],
+    "reason": "Read all twelve complete English outputs covering338.036125seconds. Full opening independently checked as English. Inspected seven spread source frames and full120/337sec boards. Separate board notes preserve row-by-column dimensions, matrix letters and restrictions. Raw recognition unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 120,
+      "text": "The board lists matrix orders X: 2 \u00d7 n; Y: 3 \u00d7 k; Z: 2 \u00d7 p; W: n \u00d7 3; P: p \u00d7 k. These are row-by-column dimensions, not fractions. It writes the general multiplication rule [A]_(p\u00d7q) \u00b7 [B]_(q\u00d7r) = [C]_(p\u00d7r), so the shared inner dimension belongs to A and B. This separate board note preserves the multiplication signs and matrix letters where raw recognition uses slashes or another letter."
+    },
+    {
+      "second": 337,
+      "text": "The completed board shows PY with order p \u00d7 k = p \u00d7 3 and condition k = 3. It shows WY with order n \u00d7 k = n \u00d7 3; its inner dimensions already match because 3 = 3. For their sum it writes Order of PY = Order of WY and p = n. In the second question, if n = p, the board writes Order of X = Order of Z = 2 \u00d7 n, Order of 7X = 2 \u00d7 n, Order of 5Z = 2 \u00d7 n, and Order of 7X - 5Z = 2 \u00d7 n. This separate note preserves the dimensions and the distinct uppercase matrix names."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "e48e7cda5fc8395527d2b6ec20a1db1464bf4e26004b4c99225ab4cd9b859675"
+  }
+}

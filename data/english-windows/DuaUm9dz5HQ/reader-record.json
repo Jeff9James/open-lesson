@@ -1,0 +1,121 @@
+{
+  "id": "DuaUm9dz5HQ",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-6-ncf/x04ca845a9a148c80:data-handling-and-presentation/x04ca845a9a148c80:drawing-a-bar-graph/v/creating-a-bar-graph-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/DuaUm9dz5HQ.mp4/DuaUm9dz5HQ.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T02:38:26.679447+00:00",
+  "audioDuration": 66.7341875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59445,
+      "text": "20 teachers were asked about their favorite course, 7 teachers said language, 3 teachers said history, 9 teachers said geometry, 1 teacher said chemistry, 0 teachers said physics. Create a bar chart showing everyone's favorite courses. So we have got the bar chart right over here and let's see what we need to plot. So it said 0 teachers said physics which is surprising to me since physics is arguably my favorite course but let's plot what the data has. So physics, so right now it looks like it's halfway between 0 and 1 so you actually have to bring the physics down to 0. Let's see chemistry, let's see 1 teacher said chemistry, so we got to bring chemistry up to 1. Now 9 teachers said geometry, so geometry let's bring that up to 9. 1 teacher said chemistry, oh I already read that, history, history, 3 teachers said history so let's bring history up to 3 and then language, 7 teachers said language so let's move this up to 7."
+    },
+    {
+      "startTime": 59445,
+      "endTime": 66734,
+      "text": "and I think if I didn't make any careless mistakes, we should be done. Yup, very good."
+    }
+  ],
+  "manifestSha256": "96c206cca40a30b1665edf64c8f7718df29ea60dba2dcb3f06e28d1aa514ba05",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "06374b34be0a0bd0a4d22e1432621e9edba9391de882650c21f3225c050efe10",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "c9e88fe356d09bbde9c6279abdc9441253958628cbaabeb7b284f9576c47ac3a",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "1ad3b8546f98b4a5513bee1e231e7cb1eab354f3b2f18d5ad5dc5906dc3aa6d7",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "eb49af1b8309f62b7ff907411f3b74396ce9202d1b56e29fbe9c8d2e1584b562",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "fe588152b1c767ff0dc3929019a1a1333be7e58325ecde236285995906d29c3e",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "DuaUm9dz5HQ",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/DuaUm9dz5HQ.mp4/DuaUm9dz5HQ.mp4",
+    "sourceVideoSha256": "595677598eae9ef192317c9fc5524c0c8b3bfe9a3eccc61fd83ec2060135f2f8",
+    "checkedAt": "2026-11-28T02:38:26.679447+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "c9e88fe356d09bbde9c6279abdc9441253958628cbaabeb7b284f9576c47ac3a",
+      "medium-chunk-001.json": "eb49af1b8309f62b7ff907411f3b74396ce9202d1b56e29fbe9c8d2e1584b562"
+    },
+    "retainedTextSha256": "d0c6f892c9ed6814808223e0b66f0becc623852cd0b7c1964357df54b0f29595",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "45af994699677350ee036e45c3b4ab6fbb7fd3fc3d146379fb98378715fcf634"
+      },
+      {
+        "second": 8,
+        "file": "review-008.png",
+        "sha256": "9de9a0a97f3448fe445a276da7893e82cf2999865a37194882f1d5f8dd541f1a"
+      },
+      {
+        "second": 16,
+        "file": "review-016.png",
+        "sha256": "4c071de315106c6a043457d7f4a043f5221f99f9f7551702d9916638a509f61e"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "d8918cb337786c3ecf73d25a7466021137274313d3267c963b9041fe7bc90408"
+      },
+      {
+        "second": 32,
+        "file": "review-032.png",
+        "sha256": "ff5198dc5360fff00120da8fcb9f5f819c4fb726133d979d8b015f8d26e0f51d"
+      },
+      {
+        "second": 40,
+        "file": "review-040.png",
+        "sha256": "3ac8f7748b06d04623976520e7631462e0e8af44e55164b886096423a8cfed4c"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "b8ea206b43d893871e650a895a35eed29c0087d64d0f48709cd263a5d663af25"
+      },
+      {
+        "second": 56,
+        "file": "review-056.png",
+        "sha256": "1a932d0637eb07126a61416cd6ad3d2932d307c2c5eed80020610cdd604bfe34"
+      },
+      {
+        "second": 65,
+        "file": "review-065.png",
+        "sha256": "7d85faabb3ecfb2a4270565241a21b0ecd85932745bd6ccaec164ef25e39348d"
+      }
+    ],
+    "reason": "Full000001 source audio and nine overview frames reviewed. Both complete unchanged medium windows retain the full bar-chart task, each subject count and every drag instruction. Physics zero, chemistry one, geometry nine, history three, language seven match final source chart and total twenty. Source repeated chemistry mention retained. No alternatives or patches; boundary falls between complete utterances."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "d0c6f892c9ed6814808223e0b66f0becc623852cd0b7c1964357df54b0f29595"
+  }
+}

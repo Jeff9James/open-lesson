@@ -1,0 +1,230 @@
+{
+  "id": "16dhPmwh1c0",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/grade-8-math-cambridge/xe0bfd77fbeddfff9:statistics/xe0bfd77fbeddfff9:frequency-polygons/v/drawing-a-frequency-polygon-statistics",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/16dhPmwh1c0.mp4/16dhPmwh1c0.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T10:20:08.605026+00:00",
+  "audioDuration": 445.3819375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 58842,
+      "text": "In this video, we'll talk about frequency polygons. Here we have a histogram. This histogram is representing the people of different age groups in a particular area. So here we have about 40 people in the age groups of 0 to 10. We have about 60 in the age group of 10 to 20, 20 in the age group of 20 to 30, 100 in the age group of 30 to 40, and about 60 in the age groups of 40 to 50. Now, the same data can be represented in a slightly different, visually different way. Let's see how. So here I have the same histogram. And what I'm going to do is I'm going to join the midpoint. So the tops of these lines. Let's see how that looks like. Let's join them. And let's remove this part. And here, this is what we call as a frequency polygon. A polygon is a closed figure made up of multiple line segments."
+    },
+    {
+      "startTime": 58842,
+      "endTime": 118788,
+      "text": "and that's exactly what this is here. So this is a closed figure including the x-axis is a polygon. Now frequency is the number of times a value occurs. For example here we have about 40 occurrences of people in the age groups of 0 to 10. If you went to the area and counted people you would count about 40 people in the age groups of 0 to 10 and about you would count about 60 in the age groups of 40 to 50 and that's what this polygon is representing. That's why it's known as a frequency polygon. But we already have a histogram to do something very similar. Then why do we need a frequency polygon? Let's see. Here I have the data of two different areas. So this is one area and this is another area and you can see that the distributions are different. If you just look at these two graphs at a glance you can see that this is better for giving a general trend of how the things look like just at a glance right the general"
+    },
+    {
+      "startTime": 118788,
+      "endTime": 179536,
+      "text": "shape of this curve is better and slightly cleaner to look at and gives you a simpler idea of what general trend of the data is like. So it's increasing this way and this you can see that it's reducing and then it's again increasing. And another even more important use case is if we try to compare both at the same time. So if I try to combine these two areas, now you can see that the data of the previous area is completely hidden. So we're not able to see that at all. So it's not possible for me to compare these two here. But if I combine this, now we can clearly see how we can differentiate these two data sets. You can see that it's exactly the same over here between 10 to 20 years and it peaks here while this peaks over here. It's much easier for me to make a comparison in this case. And that's the bigger use case of a frequency polygon. And another important difference between histograms and frequency polygons is a histogram you can see that it's a line here. I I have to draw a line to represent this particular"
+    },
+    {
+      "startTime": 179536,
+      "endTime": 238166,
+      "text": "data set so for example if i have to say that 10 to 20 is about 60 people i i'm going to put a line at 60 and make a box like this but here in this case you can see that it's a point so i put a point but how is it that i'm able to convert an entire interval into a singular point and figure out a coordinate over there that's where we need to learn how to draw a frequency polygon let's do that this is a area let's say it's area a and we have the ages of different people in different age brackets now as we just saw we need to find coordinates we need to find an x and a y coordinate for each point to plot our frequency polygon the y coordinates are pretty straightforward these are the frequency is always going to be represented on the y-axis and these are the y coordinates these are our y coordinates we need to find the x coordinate to do that we need to"
+    },
+    {
+      "startTime": 238166,
+      "endTime": 299780,
+      "text": "find one point in this entire interval and that point has been chosen to be the midpoint. It is also called the class mark. It is just another name given to represent the midpoint of these intervals. Now, how do we find the class mark? There is a particular formula that has been told which is the lower class limit plus the upper class. This is the lower class limit and this is the upper class limit. The lower class limit plus this is a class. So, this is the lower class limit and this is the upper class limit. The simplest way to think about it is just add these two numbers and divide them by two. That is all you need to do. You might have to remember this formula for your exams but the actual idea behind it is simply to add the two numbers and divide them by two. Now, let us do that. So, what is 0 plus 10? 10. 10 by 2 is 5. That is our first point and then second point would be 15. Similarly, third point would be 25 and the fourth point would be 35 and the fifth point would be 25."
+    },
+    {
+      "startTime": 299780,
+      "endTime": 361310,
+      "text": "45 and there we have a coordinates now. So our coordinates would be 5, 4, 15, 8, 25, 16, 35, 14 and 45, 8. These are all our coordinates. Now let's start plotting. So as I said the x-axis will always be the class or the interval in this case which is the age and the y-axis will always have the frequency. In this case it is the number of people. Let's start plotting. And this is our origin. And our intervals are going to be, we have chosen intervals to be 10, 20, 30, 40, 50 because we have those as the intervals here. And here we have chosen all even numbers because fortunately are in even numbers. Now let's start plotting. So first point is 5, 4. So 5, 4. This is where our first point would be. Let's plot that. And the next point is 15, 8. 15, 8. It's going to be over here. And the next point is 25, 25, 16. That's going to be over here."
+    },
+    {
+      "startTime": 361310,
+      "endTime": 419977,
+      "text": "and the next point is 35 comma 14 35 comma 14 that's going to be over here and the next point is 45 comma 8 it's going to be over here now let's join them right but where is our polygon the polygon is supposed to be a closed figure right we have to figure out a way to join it to our x-axis the way we do that is by adding one extra interval before and after our first and last interval so zero is the starting and 50 is our last stage right so but we need to figure out one before and one after because we want to join it to the x-axis we need some class so which can help us join our point to the x-axis so all of our intervals are in sections of 10 so So all these are differences of 10, right? So 0 plus 10 is 10, 10 plus 10 is 20, 20 plus 10 is 30."
+    },
+    {
+      "startTime": 419977,
+      "endTime": 445382,
+      "text": "what number when added with 10 gives you a zero so what plus 10 gives you a zero it's minus 10 correct so and this is going to be 60 so we're going to find the midpoint here again midpoint of this is 55 so we'll plot that plot that and join these two lines and there we have the frequency polygon and that's about frequency polygons see you in the next video"
+    }
+  ],
+  "manifestSha256": "0659d52984a69d140f35d40c4a9f855b7e1b837669502480edee3179a7709e62",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "11d857b19291494df739609e061bcc5dc7b1d2da49f26fceb756efa8e7672012",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "52ac7cdb07d288b66f6f9227581d7b95694a1f5af20ad133607ff203ab2a4071",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "86142813c0ebb517ced4403f9d2f447b679e500a3a2ceb7d27e60186013fa728"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "9ad4a21119831531464ad62d0dbb27973650c814a074a1cc132a97c1d166153f",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "ea92781ff7a4f1a566cf78e5d11d206c4671dfa6da6691e13dd84031d193250e"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "2413944d5a56f07331b13a371d113bc8daa3adcb8cc7fcd485f16e22375a8fd7",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "39069da2c5f4ec664e4c6e51b92ceb20d1027d7dae29997bb9097888c725193a"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "f66049e755c27504bebf3789cdc1de03f1d659552aceda2ac26ce8733ec6bfd0",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "fd28049af9d77bd4fe51111d8cb85cead69b7efc97147c30226de078ea095bd8"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "ab49c62d21a140622b756d19c733724eedf2fa2d7d3b68b68176a8d66d4e3071",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "85b33ce2d88562e039f76924f5d2e3bb6e507ba995911b40b0469854dbd93d65"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "294cb9d07c49b5398c17aeb40b38eb54b4b0a722382c46dfdf8f67d949ab43fd",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "c04d67deb376b02317e7c57cdb57e0b06d15379bbe44a1941225d33540b81136"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "3c587d24d39234a5c4e93e9d9f440ecb96547c5573bbb32e52f7f4e1f9cdc579",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "d3543cebaed7ece59e8b549c8e6279b30a42a79838524fc734bcba58fef28f48"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "85bf9ea71012bde4c1a62b34c5d5e2ca4f4fd58c0d3fe0eb8ac5c434ce78b6c5",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "a1ad1556d3f8c389f406497a8d823d5ff7fbbe9daa97da7efdafe550c28937de"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "16dhPmwh1c0",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/16dhPmwh1c0.mp4/16dhPmwh1c0.mp4",
+    "sourceVideoSha256": "4ecccf12c33b09b6eb8da97c5216d3188ff5f1ed2c3fe8e5caf0a5bb27cc237a",
+    "checkedAt": "2026-11-25T10:20:08.566157+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "52ac7cdb07d288b66f6f9227581d7b95694a1f5af20ad133607ff203ab2a4071",
+      "local-chunk-001.json": "9ad4a21119831531464ad62d0dbb27973650c814a074a1cc132a97c1d166153f",
+      "local-chunk-002.json": "2413944d5a56f07331b13a371d113bc8daa3adcb8cc7fcd485f16e22375a8fd7",
+      "local-chunk-003.json": "f66049e755c27504bebf3789cdc1de03f1d659552aceda2ac26ce8733ec6bfd0",
+      "local-chunk-004.json": "ab49c62d21a140622b756d19c733724eedf2fa2d7d3b68b68176a8d66d4e3071",
+      "local-chunk-005.json": "294cb9d07c49b5398c17aeb40b38eb54b4b0a722382c46dfdf8f67d949ab43fd",
+      "local-chunk-006.json": "3c587d24d39234a5c4e93e9d9f440ecb96547c5573bbb32e52f7f4e1f9cdc579",
+      "local-chunk-007.json": "85bf9ea71012bde4c1a62b34c5d5e2ca4f4fd58c0d3fe0eb8ac5c434ce78b6c5"
+    },
+    "retainedTextSha256": "cdb7690db7b26bdab00ae93fecbaf81b48df29f19fe1ee6399044bb1d8f72290",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "9505ff7dc426b8339a4cacce840dd53918911f9584835ec00606c385b8d740e8"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "1c2373c060b7118e9d7029acac085088e353c62f8556e91fca16f7490b269574"
+      },
+      {
+        "second": 80,
+        "file": "review-80.png",
+        "sha256": "bca0cab48bb13fde85db532ebb8312c45fdbaa76efdaf025ca2608aa5a6bfe85"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "70b8b74765321bfb42ddbccb12a20c9f7a8366b7686316530b45ebce9472f105"
+      },
+      {
+        "second": 160,
+        "file": "review-160.png",
+        "sha256": "8b41f7963c273cb50b029c430a0cc42f5fed7a11a500b0c6cca32cb331aaddff"
+      },
+      {
+        "second": 200,
+        "file": "review-200.png",
+        "sha256": "7e48a413b5075dba71df278af2585a0adec4b2ca8ae5b9d8f808d4857f6a7da3"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "031159cedfc6b23681ed3f8bdc808bcf6f339e3713fc2e5e26344ba578549e29"
+      },
+      {
+        "second": 280,
+        "file": "review-280.png",
+        "sha256": "2cdf04796a46a42a2e0bb2af48a1d9043751c2ba806c29dcff986fa60b297892"
+      },
+      {
+        "second": 320,
+        "file": "review-320.png",
+        "sha256": "5a25f4703a642c5a7bec3aa9555131c1b6726e826c967ad8892d2c045937c19f"
+      },
+      {
+        "second": 360,
+        "file": "review-360.png",
+        "sha256": "36eb01772e3c6337a749972e9e8dce2a91ff5d321c6a56fab3bee502e48ebb92"
+      },
+      {
+        "second": 400,
+        "file": "review-400.png",
+        "sha256": "8b5769817c79fde7bbbd2882d966def23eb87be5e73486962fb6ed1705c8dbaa"
+      },
+      {
+        "second": 444,
+        "file": "review-444.png",
+        "sha256": "6b1c27403eb3949eef5ac58563331cc8fbf0625825266c8fd2cedd620ecd3c82"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 280,
+        "text": "The source writes class mark (midpoint) = (lower class limit + upper class limit) / 2."
+      },
+      {
+        "second": 320,
+        "text": "The source lists midpoints 5, 15, 25, 35, 45 with coordinates (5,4), (15,8), (25,16), (35,14), (45,8). The preceding raw independent window ends with 25 for the fifth midpoint; the next window starts with 45. Both outputs remain unchanged. This frame shows the written fifth midpoint as 45."
+      },
+      {
+        "second": 444,
+        "text": "The source closes the frequency polygon at zero frequency using the midpoints of the extra intervals before 0-10 and after 40-50. The final plot shows endpoints at (-5,0) and (55,0)."
+      }
+    ],
+    "reason": "All8complete unchanged English windows read. Independent language detection en p0.999893.12spread sourceframes inspected with fullsize280,320,444. All7internal boundaries detected silence. Existing frame-cited source-board notes show written midpoint formula,coordinate list,and endpoints without editing raw text."
+  },
+  "boardCorrections": [
+    {
+      "second": 280,
+      "text": "The source writes class mark (midpoint) = (lower class limit + upper class limit) / 2."
+    },
+    {
+      "second": 320,
+      "text": "The source lists midpoints 5, 15, 25, 35, 45 with coordinates (5,4), (15,8), (25,16), (35,14), (45,8). The preceding raw independent window ends with 25 for the fifth midpoint; the next window starts with 45. Both outputs remain unchanged. This frame shows the written fifth midpoint as 45."
+    },
+    {
+      "second": 444,
+      "text": "The source closes the frequency polygon at zero frequency using the midpoints of the extra intervals before 0-10 and after 40-50. The final plot shows endpoints at (-5,0) and (55,0)."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "cdb7690db7b26bdab00ae93fecbaf81b48df29f19fe1ee6399044bb1d8f72290"
+  }
+}

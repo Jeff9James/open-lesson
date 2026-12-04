@@ -1,0 +1,238 @@
+{
+  "id": "e0-iRTEC9Q8",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/tg-math-class-12-board-exam-revision-with-pyqs/xc31c139d76ecd0b3:integral-calculus/xc31c139d76ecd0b3:differential-equations/v/verifying-solutions-to-differential-equations-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/e0-iRTEC9Q8.mp4/e0-iRTEC9Q8.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T06:17:25.464080+00:00",
+  "audioDuration": 312.4053125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 29677,
+      "text": "So let's write down our differential equation. The derivative of y with respect to x is equal to 4y over x. And what we'll see in this video is the solution to a differential equation isn't a value or a set of values, it's a function or a set of functions. But before we go about actually trying to solve this or figure out all of the solutions, let's test whether certain equations, certain functions are solutions to this differential equation. So for example, if I have y is equal to 4x,"
+    },
+    {
+      "startTime": 29677,
+      "endTime": 59576,
+      "text": "Is this a solution to this differential equation? Pause the video and see if you can figure it out. Well, to see if this is a solution, what we have to do is figure out the derivative of y with respect to x. And see, is that truly equal to 4 times y over x? And I'm going to try to express everything in terms of x to see if I really have an equality there. So first, let's figure out the derivative of y with respect to x. Well, that's just going to be equal to 4."
+    },
+    {
+      "startTime": 59576,
+      "endTime": 90615,
+      "text": "We've seen that many times before. And so what we need to test is, is 4, the derivative of y with respect to x, equal to 4 times I could write y. But instead of y, let's write 4x. I'm going to put everything in terms of x. So y is equal to 4x. So instead of 4y, I could write 4 times 4x, all of that over x. Is this true? Well, that x cancels with that, And I'm going to get 4 is equal to 16."
+    },
+    {
+      "startTime": 90615,
+      "endTime": 118131,
+      "text": "which it clearly is not. And so this is not a solution, not a solution to our differential equation. Let's look at another equation. What about y is equal to x to the fourth power? Pause this video and see if this is a solution to our original differential equation. Well, we're going to do the same thing. What's the derivative of y with respect to x? This is equal to just using the power rule, 4x to the third power. And so what we have to test is,"
+    },
+    {
+      "startTime": 118131,
+      "endTime": 150451,
+      "text": "4x to the third power, that's the derivative of y with respect to x, equal to 4 times y. Instead of writing a y, I'm going to write it all in terms of x. So is that equal to 4 times x to the fourth? Because x to the fourth is the same thing as y divided by x. And so let's see. x to the fourth divided by x. That is going to be x to the third. And so you will indeed get 4x to the third is equal to 4x to the third. So check, this is a solution. So is a solution. It's not necessarily the only solution."
+    },
+    {
+      "startTime": 150451,
+      "endTime": 179714,
+      "text": "but it is a solution to that differential equation. Let's look at another differential equation. Let's say that I had, and I'm going to write it with different notation, f prime of x is equal to f of x minus x. And the first function that I want to test, let's say I have f of x is equal to 2x. Is this a solution to this differential equation? Pause the video again and see if you can figure it out. Well, to figure that out, you have to say, well,"
+    },
+    {
+      "startTime": 179714,
+      "endTime": 210177,
+      "text": "what is f prime of x? f prime of x is just going to be equal to 2. And then test the equality is 2 is f prime of x equal to f of x, which is 2x minus x minus x. And so let's see we are going to get 2 is equal to x. So you might be tempted to say, oh, hey, I just solved for x or something like that. But this would tell you that this is not a solution because this needs to be true for any x that is in the domain of this function. And so this is I'll just put an x there, or I'll put or incorrect there to say,"
+    },
+    {
+      "startTime": 210177,
+      "endTime": 242391,
+      "text": "not a solution. Just to be clear again, this needs, in order for a function to be a solution of this differential equation, it needs to work for any x that you can put into the function. Let's look at another one. Let's say that we have f of x is equal to x plus 1. Pause the video and see, is this a solution to our differential equation? Well, same drill, f prime of x is going to be equal to 1. And so we have to see, is f prime of x, which is equal to 1, is it equal to f of x which is x plus 1, x plus 1 minus x."
+    },
+    {
+      "startTime": 242391,
+      "endTime": 271155,
+      "text": "And so here, you see no matter what x is, this equation is going to be true. So this is a solution, is a solution. Let's do a few more of these. Let me scroll down a little bit so I have a little bit more space. But make sure we see our original differential equation. Let's test whether, I'm going to do it in a red color. Let's test whether f of x equals e to the x plus x plus 1 is a solution to this differential equation. Pause the video again and see if you can figure it out."
+    },
+    {
+      "startTime": 271155,
+      "endTime": 301577,
+      "text": "Alright, well, let's figure out the derivative here. f prime of x is going to be equal to derivative of e to the x with respect to x is e to the x, which I always find amazing. And so and then plus 1 and the derivative of this with respect to x is just 0. And then let's substitute this into our original differential equation. So f prime of x is e to the x plus 1. Is that equal to f of x, which is e to the x plus x plus 1 minus x minus x."
+    },
+    {
+      "startTime": 301577,
+      "endTime": 312405,
+      "text": "And if that x cancels out with that x, it is indeed. They are indeed equal. So this is also a solution. So this, this is a solution. And we're done."
+    }
+  ],
+  "manifestSha256": "578ca7062af8b87f6960600d08c8d00f33ef838c7782d70b1267150687504487",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "8da01ef68614c07fa71cfa3f0185b442270f5d8774ba21cb16c5f74171514659",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "4172a797b9e2f9aa1dcf63bd6e90b98503fd60e56ba8697c72f6220b8fad28ca",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "0cd396417f8077e7a461ba47892a32840742d47191c26ff8b43d15b4131d1f8c"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "1511f5dd107d2e03dcfd290f15945f0d18491ffdc450755fa82d1f75b4f80f4f",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "21f01be87e2a4e4b95a732a46c870faecafae853c66e1892d7402ab641d88680"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "e308ce5b3fd6dc44c300f22f28437e686e311f43b6fa8cb4d2e5f6d48930cf71",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "a33fd53f9785ce3f2c5fec0eeddda28df40c5151db3155f1fdf558c3d76e6b7e"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "a0f9327ead78a3a4c177bec5d6878488b0be92a5d0182b1d29fb1b807701fb1f",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "775661733951bec6f15b9c80ef68fb85cb2fbf63fcc8026d4be25239e0d654c6"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "455c7e3861b2d025351efd71018a2f72c922c29759664d4078b2b2057eada516",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "7d404cc8a256b1a1d7e0a330c60b74e07cff233228a9ac1d09efe55fff38475a"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "fba027f73e2696f0510062e321d26f0da00912b1c08b1e60df6b3e9157c7b35c",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "7eec637d0d18ed0afb8b6ecc8a77cd5bcb57a7ec9d3eabf2c34b3d943320ab6d"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "bc00a5cb246de028caead5f7b1c44ab5138c1ace6686415852cb433ab4e9c3c9",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "dcab6a5ba30469486cac8ea9564ee4a3eb25caa6ac90b4f68244445097cb5ea9"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "f8f9d9257c7494231976744602ba586ed5192321e34527832e9fb3f54ce21efe",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "d58acc7945560c8095843b466716c9157174d6d78f1a06c55da9df66c636f95b"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "86d9cfe392ed7fb2789cbae62957eb7f3a5f95b0fd4b25399e62d995f3e559d0",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "73faaa05ebf7f562100a304d69a494d4ea0ad13453dbc75a68ccdf795374aa7d"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "ca95774b0d749ecc5ff92ac0b47ee0127ac1d744fc05b60c06b75f1af5a3b7a7",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "5e527015b3b4d8e21f35cdbac97cd402efa25df28b4abc886dc0e2a343816187"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "3ab2bfaab3bfb9d52d5a457ba71de65ca7b564db4fc4ef510972840623ab1b97",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "b4a56477266e6c0a644214595fa1ee40ebb7f85d5e168711e8e0c308ea5eb76e"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "e0-iRTEC9Q8",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/e0-iRTEC9Q8.mp4/e0-iRTEC9Q8.mp4",
+    "sourceVideoSha256": "efbaae4e9fea188eeff381ef5ab3b5416965e39423000031dd14a4a8f2306ca1",
+    "checkedAt": "2026-11-24T06:17:25.453928+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "4172a797b9e2f9aa1dcf63bd6e90b98503fd60e56ba8697c72f6220b8fad28ca",
+      "local-chunk-001.json": "1511f5dd107d2e03dcfd290f15945f0d18491ffdc450755fa82d1f75b4f80f4f",
+      "local-chunk-002.json": "e308ce5b3fd6dc44c300f22f28437e686e311f43b6fa8cb4d2e5f6d48930cf71",
+      "local-chunk-003.json": "a0f9327ead78a3a4c177bec5d6878488b0be92a5d0182b1d29fb1b807701fb1f",
+      "local-chunk-004.json": "455c7e3861b2d025351efd71018a2f72c922c29759664d4078b2b2057eada516",
+      "local-chunk-005.json": "fba027f73e2696f0510062e321d26f0da00912b1c08b1e60df6b3e9157c7b35c",
+      "local-chunk-006.json": "bc00a5cb246de028caead5f7b1c44ab5138c1ace6686415852cb433ab4e9c3c9",
+      "local-chunk-007.json": "f8f9d9257c7494231976744602ba586ed5192321e34527832e9fb3f54ce21efe",
+      "local-chunk-008.json": "86d9cfe392ed7fb2789cbae62957eb7f3a5f95b0fd4b25399e62d995f3e559d0",
+      "local-chunk-009.json": "ca95774b0d749ecc5ff92ac0b47ee0127ac1d744fc05b60c06b75f1af5a3b7a7",
+      "local-chunk-010.json": "3ab2bfaab3bfb9d52d5a457ba71de65ca7b564db4fc4ef510972840623ab1b97"
+    },
+    "retainedTextSha256": "8f6428d3a6d645d02836ef22d69f055e1be4f0f36eff782af257bb75af4b5482",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "54048b0302e389a5e10c7e39d1165488f99171458a556ab8c1baef279ba309ee"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "3a7afa5c73e31ef43f3b8031c4cac6bff969e6302c08c3ebd4c3860d1bc3e216"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "71c5553aaf29f2700f5039acc6c5f7d9d489ff6c685f7c9fcc240a6cb96d69f5"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "cae8c22f091795396cc1610804f3b8254643f3fa06fd5d3a15c4abd4b915f32e"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "3a542a817650e8da8ff0ba04e224cf7f746bb74d58ae27f02328e45ab0635313"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "7f0c3a6bec07a23686136218a9fec61b0abf31aeedc576684a599e6b910936c5"
+      },
+      {
+        "second": 310,
+        "file": "review-310.png",
+        "sha256": "91579b9e0755d2e507a615e9be2ee0518277121a97215e15e98855538aadd091"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 150,
+        "text": "The board writes dy/dx = 4y/x. For y = 4x it writes dy/dx = 4 and the test 4 = 4(4x)/x, then 4 = 16 with a cross and not-a-solution label. For y = x\u2074 it writes dy/dx = 4x\u00b3 and the test 4x\u00b3 = 4(x\u2074)/x, with a check. This note records visible quotient grouping, exponents and test markings separately from the unchanged generated words."
+      },
+      {
+        "second": 310,
+        "text": "The source board writes f\u2032(x) = f(x) \u2212 x. For f(x) = 2x it shows f\u2032(x) = 2 and 2 = 2x \u2212 x, then 2 = x with a cross and not-a-solution label. For f(x) = x + 1 it shows f\u2032(x) = 1 and 1 = x + 1 \u2212 x with a check. The final function is f(x) = e\u02e3 + x + 1, with f\u2032(x) = e\u02e3 + 1; the test reads e\u02e3 + 1 = e\u02e3 + x + 1 \u2212 x, with the +x and \u2212x crossed out. The exponent is x only, and the final test has one subtraction of x. This records the visible board without changing raw recognition."
+      }
+    ],
+    "reason": "Read all eleven complete English outputs covering312.4053125seconds. Full opening independently checked as English. Inspected seven spread frames plus enlarged150 and310sec boards. Separate notes record quotient grouping, exponents and visible cancellation/test markings; raw repeated minus-x wording unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 150,
+      "text": "The board writes dy/dx = 4y/x. For y = 4x it writes dy/dx = 4 and the test 4 = 4(4x)/x, then 4 = 16 with a cross and not-a-solution label. For y = x\u2074 it writes dy/dx = 4x\u00b3 and the test 4x\u00b3 = 4(x\u2074)/x, with a check. This note records visible quotient grouping, exponents and test markings separately from the unchanged generated words."
+    },
+    {
+      "second": 310,
+      "text": "The source board writes f\u2032(x) = f(x) \u2212 x. For f(x) = 2x it shows f\u2032(x) = 2 and 2 = 2x \u2212 x, then 2 = x with a cross and not-a-solution label. For f(x) = x + 1 it shows f\u2032(x) = 1 and 1 = x + 1 \u2212 x with a check. The final function is f(x) = e\u02e3 + x + 1, with f\u2032(x) = e\u02e3 + 1; the test reads e\u02e3 + 1 = e\u02e3 + x + 1 \u2212 x, with the +x and \u2212x crossed out. The exponent is x only, and the final test has one subtraction of x. This records the visible board without changing raw recognition."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "8f6428d3a6d645d02836ef22d69f055e1be4f0f36eff782af257bb75af4b5482"
+  }
+}

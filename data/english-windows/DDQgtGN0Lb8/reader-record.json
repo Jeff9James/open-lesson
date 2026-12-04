@@ -1,0 +1,135 @@
+{
+  "id": "DDQgtGN0Lb8",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-6-ncf/x04ca845a9a148c80:perimeter-and-area/x04ca845a9a148c80:area-formula/v/finding-missing-side-when-given-area-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/DDQgtGN0Lb8.mp4/DDQgtGN0Lb8.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-27T03:49:12.068238+00:00",
+  "audioDuration": 141.6649375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60341,
+      "text": "The picture has an area of 80 square centimeters. What is the width of the picture? So here's our picture. This super fun giraffe listening to music and our picture's shape is a rectangle. And we're asked to find the width of that rectangle. Well, maybe we don't know a special formula or a special equation to find width, but we do know one to find area of a rectangle. So let's use that formula and see how it can help us. We know that area of a rectangle can be found by multiplying the length of the rectangle over here, the length times the width. So if we multiply the two side lengths of a rectangle, we get its area. And on this picture, in this rectangle, we are told that our area is 80 square centimeters. So we already know the area and we can use that to help us. We also know the length. We're told that this distance from here to here, this length is 10 centimeters. So, the length is 10 times the width, we don't know the width."
+    },
+    {
+      "startTime": 60341,
+      "endTime": 120364,
+      "text": "That's what we're looking for. So what we do know though, is that we need our width to be a number that when it's multiplied times 10, we get 80 for an answer. So what number times 10 equals 80? Is 8. 8 times 10 equals 80. So that means the width of our picture is 8 centimeters. Let's try one more. A rectangle has an area of 24 square meters. The width of the rectangle is 4 meters. What is the length of the rectangle? So this time we don't even have a picture to look at. But we have enough information up here to solve this. Again we can use our formula that tells us area of a rectangle is the length times the width. Now we could draw this rectangle. It might be helpful to visualize it, but I'm going to show you here. We can actually solve it without ever even seeing the rectangle. Because we know the area is 24 square meters. So the space the rectangle covers is 24 square meters. And the length, we don't know the length, we're asked what is the length. but we do know that the width..."
+    },
+    {
+      "startTime": 120364,
+      "endTime": 141665,
+      "text": "is 4 meters. So our length has to be some number that when it's multiplied times 4 we get 24 for the answer. And that number must be 6 because 6 times 4 equals 24. So the length of our rectangle is 6. And in this case we're talking about meters. So 6 meters."
+    }
+  ],
+  "manifestSha256": "75608f76ea846765a54db79384b78eddbefd578d7b243c0e984ea9df705b4382",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "de324832943d76e7be17c7aadc4b6db14611ac083ce747a7501778f1a9b63d54",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "3d7950265cc27aa215b94ac8c3c5a8453337ebb204e0c90c3bc27c426160a2cf",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "c62341d8b8108b9feafc907fa152b887daff84f4cea4e3497813c569fae07fe4",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "daa71133bf8e2de991c7d2360f70b52b8c2a0ab42799d8cd1ddbcd3b2c3a08dd",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "c60c9a636a0b59432874e9a5baf70b16ddce57902772e4ec1fc00f0618092c4c",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "cca142945464adc6ffe0e62d38577c2b388fb764f62a26a3fc10d9e210a6ee12",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "d38cbe5a72b8ab99ac7b6a4c59d0cf9a5b9d52ac64bc3078c23e8e5479964034",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "DDQgtGN0Lb8",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/DDQgtGN0Lb8.mp4/DDQgtGN0Lb8.mp4",
+    "sourceVideoSha256": "907610de875cb33d2a86b874e6f5fb49ab9ca9961952a5a04a524ec55010098e",
+    "checkedAt": "2026-11-27T03:49:12.066806+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "3d7950265cc27aa215b94ac8c3c5a8453337ebb204e0c90c3bc27c426160a2cf",
+      "medium-chunk-001.json": "daa71133bf8e2de991c7d2360f70b52b8c2a0ab42799d8cd1ddbcd3b2c3a08dd",
+      "medium-chunk-002.json": "cca142945464adc6ffe0e62d38577c2b388fb764f62a26a3fc10d9e210a6ee12"
+    },
+    "retainedTextSha256": "e8117ccb29c2dcc748fb714281128df9b732f91ea8669061cf2537bf1917a046",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "36203e6e21b55c55be28ad2f23a0d59a8a8210b98065ff60eebd2031ebc743de"
+      },
+      {
+        "second": 17,
+        "file": "review-17.png",
+        "sha256": "2cb30aeadd1bb15123be27cd13b6feff9367aff48be5653c95787a042e72f2c5"
+      },
+      {
+        "second": 34,
+        "file": "review-34.png",
+        "sha256": "2199d6ea5b1d2a326376ac33a55de2523ab5409327b3216f424be2a7eebc0ec9"
+      },
+      {
+        "second": 51,
+        "file": "review-51.png",
+        "sha256": "380f7ff2e8e94f772bf0418d76b78f0af3aec901cdb46aecef552ddcf0dfb71f"
+      },
+      {
+        "second": 68,
+        "file": "review-68.png",
+        "sha256": "18fb55fe9d0ee34c60756d6a6c87378ce16242436986a69d453b42a58d27853e"
+      },
+      {
+        "second": 85,
+        "file": "review-85.png",
+        "sha256": "6d15c6b353926e36897705a2c63de73cc418311e19973e66c2845bd01eaa7b5c"
+      },
+      {
+        "second": 102,
+        "file": "review-102.png",
+        "sha256": "e783861a4c65580205275adca38f45a10d32efb75a19f1f3bbe44647c7149dd2"
+      },
+      {
+        "second": 119,
+        "file": "review-119.png",
+        "sha256": "7f3431b483df1f43590541381bb9f8c41cb274cc7620810343c545873c797e98"
+      },
+      {
+        "second": 140,
+        "file": "review-140.png",
+        "sha256": "b3294bbebf52b3a88582ea888942baf66bb0fc2f55110d35eb256e2634070bcc"
+      }
+    ],
+    "reason": "Full independent audio000001002 and nine source frames reviewed. All medium windows preserve the complete spoken explanation. Board verifies area80 equals10 times8, width8centimeters, area24 equals6 times4, length6meters. Literal independent windows retained without edits. Source spoken setup uses length10 timeswidth; displayed equation clarifies the area relationship."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "e8117ccb29c2dcc748fb714281128df9b732f91ea8669061cf2537bf1917a046"
+  }
+}

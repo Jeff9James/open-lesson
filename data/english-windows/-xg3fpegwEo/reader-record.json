@@ -1,0 +1,249 @@
+{
+  "id": "-xg3fpegwEo",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ap-statistics/xfb5d8e68:exploring-one-variable-data-and-collecting-data/xfb5d8e68:the-investigative-question-revisited-and-data-collection/v/understanding-the-components-of-an-investigative-question",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-xg3fpegwEo.mp4/-xg3fpegwEo.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T02:31:47.785542+00:00",
+  "audioDuration": 317.4613125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59915,
+      "text": "- Anna is the director at a public library. She randomly assigns 84 cardholders who have items checked out to receive either a text message reminder or the library's standard email reminder before their due dates. She believes that the text message reminder may result in a smaller proportion of late returns than the email reminder for the library's cardholders. Determine a valid investigative question for Anna's study. So pause this video, have a go at that. Okay, this sounds very fancy investigative question, but they've given us a lot of information here. And frankly, the way they've even framed the context is almost an investigative question. An investigative question is the question that a study aims to answer using a data. We have to think about who is being studied. We have to think what is being compared. What is being compared"
+    },
+    {
+      "startTime": 59915,
+      "endTime": 120567,
+      "text": "or measured. In this case, it is compared. You're comparing people who get a text message to the people who get an email. And then you're also thinking about the outcome. The outcome. And so who is, who are we talking about? Well, we're talking about the cardholders for the library. So this is cardholders, cardholders. What is being compared or measured? That is going to be the proportion, proportion who have, who return their, who go, who don't, who are not overdue. So proportion of late returns, maybe, of late returns. You could say proportion of not late returns, or you could say proportion of late returns between the email group and the text group. And then what's the outcome of it? Well, the outcome of it,"
+    },
+    {
+      "startTime": 120567,
+      "endTime": 180950,
+      "text": "Anna is the director at a public library. She randomly assigns 84 cardholders who have items checked out to receive either a text message reminder or the library's standard email reminder before their due dates. She believes that the text message reminder may result in a smaller proportion of late returns than the email reminder for the library's cardholders. Determine a valid investigative question for Anna's study. So this might sound very fancy. What is an investigative question? Well, that's just the question that the study aims to answer using data. And there's a bunch of things we're just trying to figure out here. There is the who the study is about. And in this case, it is going to be the library's cardholders. The other question could be, What are you comparing?"
+    },
+    {
+      "startTime": 180950,
+      "endTime": 240000,
+      "text": "So, or what are you measuring or comparing? Comparing, measuring. In this case, we are comparing. We're comparing people who get a text message to people who get the standard email reminder. So we're comparing or measuring, in this case, text versus email. And then what is the outcome that is being measured? Well, the outcome, the outcome, in this case, is going to be the proportions. And really, you're going to think about the difference in proportions. So we could say the proportion of, or maybe the difference in the proportion of late returns. The difference in proportions of late returns. So you don't have to do all of this if you were actually just determining a value"
+    },
+    {
+      "startTime": 240000,
+      "endTime": 300567,
+      "text": "a solid investigative question, but let's just put all of this into a sentence. So if I were to do that, I would write, I would write, let me see if I could use similar colors here. I would say for the library's cardholders, or let's just say for cardholders, for the library cardholders, maybe I'll switch into the blue then, do text messages, do texts versus emails, versus emails, result in a smaller proportion of late returns. Result, result in a smaller proportion of late returns. Result in a smaller proportion of,"
+    },
+    {
+      "startTime": 300567,
+      "endTime": 317461,
+      "text": "late, late returns. And we're done. Obviously, it doesn't have to be exactly framed this way, but we're answering who we're talking about, what we're comparing or measuring, and what's the outcome. In this case, it's going to be the difference in the proportion of late returns."
+    }
+  ],
+  "manifestSha256": "b959232bcb9dbcc0207f5b2baa2caab7411768929fa60b9706bcc6bd949bad79",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "796bf044eaca4fcc33e26fe565696c1c8caa5dddcc00679465a6429ee09bf7ed",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "6acc461c841ffd4566e28bcae92779b713d452ebf4a48bedad59ac66a740a1bc",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "b4bcfd0c9e4e8ab4519b6c5e99a132a2057d46f5b9d6c7ab5ea5eb669f51ae57"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "4b7102322e718e5d92f9bf1843215a7085f5f6dfc0ffc045222981eccde35986",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "6171292d94db5c4e4efdefee1ca60de62e0823d0ae1ead015e06028a8d74a651"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "0c58ef10ff7494d574bb32c9a9290784ba2984662ea71210bef934db9d969248",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "e9af04e5642db93829f7110feecb40a242a2f9db7c32531447f5a932a8d201cb"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "09c11e806b9e7c224f1afba05c41f19c484bc6709445ab66ce226707f90a27f2",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "a7bbce565e86fae2d1fa1265b029a0e05cfcf7d8532d6e6eef6195b778214b43"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "fcc39fcc7bf7cf4bfafb615d84fad991d871cab6ebf88565e3064aab8e5304bc",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "168ece3dfede160bd7293be95c4285be89a422c758fea3bb507181f78a4ea8fd"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "1d9a05d1641f9f077a8f8c7f839f46558068ad900cb2e4667338e3d138c3e0b2",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "1c923980a23dcfdbc381e3058adb53c29ddb19dba4f3fbbeb6cff5319e73cc14"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-xg3fpegwEo",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-xg3fpegwEo.mp4/-xg3fpegwEo.mp4",
+    "sourceVideoSha256": "e550f4d1c7d26e5617a7b1e0e55e7a53e39676dc4bdfa8718d9a06241395677f",
+    "checkedAt": "2026-11-26T02:31:47.783445+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "6acc461c841ffd4566e28bcae92779b713d452ebf4a48bedad59ac66a740a1bc",
+      "local-chunk-001.json": "4b7102322e718e5d92f9bf1843215a7085f5f6dfc0ffc045222981eccde35986",
+      "local-chunk-002.json": "0c58ef10ff7494d574bb32c9a9290784ba2984662ea71210bef934db9d969248",
+      "local-chunk-003.json": "09c11e806b9e7c224f1afba05c41f19c484bc6709445ab66ce226707f90a27f2",
+      "local-chunk-004.json": "fcc39fcc7bf7cf4bfafb615d84fad991d871cab6ebf88565e3064aab8e5304bc",
+      "local-chunk-005.json": "1d9a05d1641f9f077a8f8c7f839f46558068ad900cb2e4667338e3d138c3e0b2"
+    },
+    "retainedTextSha256": "1c7f959bc4ef39a5345323aa942c7b46c32b5bebf8dd662d3ac9ad15936756e8",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "e57331976fa4842374f75ce79190e8ca71226208052e072e52b7309d76ff3dd6"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "952814baf7326027ee8aadcdfcef6473b8e30321ecb31adcbeabf70c918a983c"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "9b90c7396343f6c1f7eae8dfa0ca7e2bf129e1ef07cd428f495465209685d75a"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "5dd4338c3080eee03906ed047acbc8413fe4d9bd2a69f060964b3096613c74b8"
+      },
+      {
+        "second": 80,
+        "file": "review-80.png",
+        "sha256": "16ed6d5a31bd45dfd6c8bb47999593303ef8686d4a7b9ac840da8e39d82a0d9c"
+      },
+      {
+        "second": 100,
+        "file": "review-100.png",
+        "sha256": "5698b4d4a589da25892b3a929612ee6670553e242478602154ab82a4687f7d32"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "7352067d958704d5bf4e9a3c5c0bc6d6a5698442932ea2139771d6dd28f00bb2"
+      },
+      {
+        "second": 140,
+        "file": "review-140.png",
+        "sha256": "b35888e7fb2e3b680c1c1407587b2b4100cab2ab2bc6b712ae3b2d81aa327d73"
+      },
+      {
+        "second": 160,
+        "file": "review-160.png",
+        "sha256": "65528d8125f4b59294347af8471f67b63ceccff00495896e073b57c1b587457b"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "927774be3e03081b8628236330fe6ee6c574485e7815253df0d915c558d692d3"
+      },
+      {
+        "second": 200,
+        "file": "review-200.png",
+        "sha256": "929b9a4e4232697c0af327247684af0e007625ce5fc2cd74bf0049b8725cce3c"
+      },
+      {
+        "second": 220,
+        "file": "review-220.png",
+        "sha256": "898040daecb140584e715cdab2281671f98316f9bb8f136ef26c861cfba0c432"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "5b8d9f2745c92edc5b0d8311b1779ded57acffd01673a4042d4af5ba03d3425e"
+      },
+      {
+        "second": 260,
+        "file": "review-260.png",
+        "sha256": "3a65a1f30d5833c22c28edd1df3182ad53cf90933c86aabb5743ef73bfb1f2a9"
+      },
+      {
+        "second": 280,
+        "file": "review-280.png",
+        "sha256": "c6b0ec8dac9c657387931c9642d854d303de89301ed4d7d3983b190799026804"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "73bc2c5f38e2c882edf842a5acd1c300a1dc7ed5f0d95bd261c69b8fcd280243"
+      },
+      {
+        "second": 316,
+        "file": "review-316.png",
+        "sha256": "5b140548c0e73b516becf620a21b80a933c0279b748765a2111a4e0abae28287"
+      }
+    ],
+    "sourceConflictNote": {
+      "attributionOnly": true,
+      "noChoiceMade": true,
+      "summary": "These notes preserve the source problem, its on-screen restart and its final question separately from the unchanged generated audio text. The repeated problem statement is present in the source recording, not a removed or repaired passage.",
+      "statements": [
+        {
+          "second": 120,
+          "text": "The displayed problem names Ana, a public-library director, randomly assigning 84 cardholders with items checked out to text or standard email reminders before due dates. The source asks for a valid investigative question, not a conclusion from observed results. The raw text spells the name Anna; the source board spelling is Ana."
+        },
+        {
+          "second": 160,
+          "text": "After an initial attempt that lists cardholders and proportion of late returns, the recording clears its annotations and repeats the problem aloud. Both attempts remain in the generated audio text. An independent source-audio check across the restart confirms that the repetition belongs to the recording."
+        },
+        {
+          "second": 240,
+          "text": "The rebuilt three-part board identifies who as cardholders, comparing or measuring as text versus email, and outcome as the difference in proportion of late returns. The narrator revises the wording while speaking. The source framework is kept here without rewriting those revisions into the raw text."
+        },
+        {
+          "second": 316,
+          "text": "The final board asks whether, for cardholders, texts versus emails result in a smaller proportion of late returns. The narrator says the exact phrasing can vary if it includes the people, the comparison or measurement, and the outcome. This is the source question, not evidence that either reminder has a smaller late-return proportion."
+        }
+      ]
+    },
+    "reason": "All six complete unchanged turbo outputs read. Independent English p0.999870, source en. Four cuts source silence; 240-second nonsilence cut independently checked using eight-second audio. Seventeen spread frames/full120240316 inspected. Independent57-second112..169sourceaudio confirms actual restart/repeatedproblem. Separate notes preserve source spelling, experimental setup, restart, threepartframework and finalquestion without inventing results."
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "noChoiceMade": true,
+    "summary": "These notes preserve the source problem, its on-screen restart and its final question separately from the unchanged generated audio text. The repeated problem statement is present in the source recording, not a removed or repaired passage.",
+    "statements": [
+      {
+        "second": 120,
+        "text": "The displayed problem names Ana, a public-library director, randomly assigning 84 cardholders with items checked out to text or standard email reminders before due dates. The source asks for a valid investigative question, not a conclusion from observed results. The raw text spells the name Anna; the source board spelling is Ana."
+      },
+      {
+        "second": 160,
+        "text": "After an initial attempt that lists cardholders and proportion of late returns, the recording clears its annotations and repeats the problem aloud. Both attempts remain in the generated audio text. An independent source-audio check across the restart confirms that the repetition belongs to the recording."
+      },
+      {
+        "second": 240,
+        "text": "The rebuilt three-part board identifies who as cardholders, comparing or measuring as text versus email, and outcome as the difference in proportion of late returns. The narrator revises the wording while speaking. The source framework is kept here without rewriting those revisions into the raw text."
+      },
+      {
+        "second": 316,
+        "text": "The final board asks whether, for cardholders, texts versus emails result in a smaller proportion of late returns. The narrator says the exact phrasing can vary if it includes the people, the comparison or measurement, and the outcome. This is the source question, not evidence that either reminder has a smaller late-return proportion."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "1c7f959bc4ef39a5345323aa942c7b46c32b5bebf8dd662d3ac9ad15936756e8"
+  }
+}

@@ -1,0 +1,416 @@
+{
+  "id": "2p1GEuOiUfA",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-9-tg/x06d55bfa213a79fd:circles/x06d55bfa213a79fd:angle-subtened-by-an-arc-of-a-circle/v/inscribed-angle-theorem-proof-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/2p1GEuOiUfA.mp4/2p1GEuOiUfA.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T09:42:02.124705+00:00",
+  "audioDuration": 855.5856875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 57973,
+      "text": "What I want to do in this video is to prove one of the more useful results in geometry and that's that an inscribed angle is just an angle whose vertex sits on the circumference of the circle. So that is our inscribed angle. I will denote it by Psi. I'll use the Psi for inscribed angle and angles in this video. That Psi, the inscribed angle, is going to be exactly half of the central angle that substance the same arc. So I just used a lot of fancy words but I think you will get what I am saying. So this is Psi. It is an inscribed angle. Its vertex sits on the circumference and if you draw out the two rays that come out from this angle or the two cords that define this angle it intersects the circle at at the other end."
+    },
+    {
+      "startTime": 57973,
+      "endTime": 119820,
+      "text": "And if you look at the part of the circumference of the circle that's inside of it, that is the arc that is subtended by PSI. It's all very fancy words, but I think the idea is pretty straightforward. This right here, this is the arc subtended by PSI, where PSI is that inscribed angle right over there, the vertex sitting on the circumference. Now a central angle is an angle where the vertex is sitting at the center of the circle, so let's say that this right here, I'll try to eyeball it, that right there is the center of the circle, so let me draw a central angle that subtends the same arc. So that looks like a central angle subtending that same arc, just like that."
+    },
+    {
+      "startTime": 119820,
+      "endTime": 180111,
+      "text": "call this theta. So this angle is psi, this angle right here is theta. What I am going to prove in this video is that psi is always going to be equal to half of theta. So if I were to tell you that psi is equal to, I don't know, 25 degrees, then you would immediately know that theta must be equal to 50 degrees. Or if I told you that theta was 80 degrees, then you would immediately know that psi was 40 degrees. So let's actually prove this. So let me clear this. So a good place to start or the place I am going to start is a special case. I am going to draw an inscribed angle, but one of the chords that define it is going to be the diameter of the circle. So this isn't going to be the general case. This is going to be a special case. So let me see, this is the center right here of my circle. I'm trying to eyeball it. Center looks like that. So let me draw."
+    },
+    {
+      "startTime": 180111,
+      "endTime": 239772,
+      "text": "diameter so the diameter looks like that then let me define my inscribed angle this diameter is one side of it and then the other side maybe is just like that so let me call this right here Psi if that Psi this length right here is a radius that's our radius of our circle then this length right here is going to be the radius of our circle going from the center to the circumference your circumference is defined by all of the points that are exactly a radius away from the center so that's also a radius now this triangle right here is an isosceles triangle it has two sides that are equal two sides that are definitely equal we know that when we have two sides being equal their base angles are also equal so this will also be equal"
+    },
+    {
+      "startTime": 239772,
+      "endTime": 300322,
+      "text": "2 psi you might not recognize it because it's tilted up like that But I think many of us when we see a triangle that looks like this if I told you this is R And that is R that these two sides are equal and if this is psi then you would also know That this angle is going to be psi Base angles are equivalent on an isosceles triangle, so this is psi that is also psi now Let me look at the central angle This is the central angle subtending the same arc. Let's highlight the arc that they are both subtending This right here is the arc that they are both going to subtend. So this is my central angle right there theta Now if this angle is theta, what's this angle going to be this angle right here? Well, this angle is supplementary to theta. So it's 180 minus theta when you add these two angles together You go 180 degrees around"
+    },
+    {
+      "startTime": 300322,
+      "endTime": 359797,
+      "text": "the kind of formal line they are supplementary to each other now we also know that these three angles are sitting inside of the same triangle so they must add up to 180 degrees so we get Psi this is Psi plus that Psi plus Psi plus this angle which is 180 minus theta plus 180 minus theta these three angles must add up to 180 degrees they are the three angles of a triangle now we would subtract 180 from both sides Psi plus Psi is 2 Psi minus theta is equal to 0 add theta to both sides you get 2 Psi is equal to theta multiply both sides by half or divide both sides by 2 you get Psi is equal to half of theta so we just proved what we set out to prove for the"
+    },
+    {
+      "startTime": 359797,
+      "endTime": 418356,
+      "text": "special case where our inscribed angle is defined where one of the rays if you want to view these lines as rays where one of the rays that defines this inscribed angle is along the diameter the diameter forms part of that ray so this is a special case where one edge is sitting on the diameter so we already we could generalize this so now that we know that if this is 50 that this is going to be hundred degrees and likewise right whatever psi is or whatever theta is psi is going to be half of that or whatever psi is theta is going to be two times that and now this will apply for any time we could use this notion any time that let me clear this anytime that so let me just using that result we just got we can now"
+    },
+    {
+      "startTime": 418356,
+      "endTime": 479946,
+      "text": "generalize it a little bit, although this won't apply to all inscribed angles. Let's have an inscribed angle that looks like this. So, yeah, like this. So this situation, the center, you can kind of view it as it's inside of the angle. That's my inscribed angle. And I want to find a relationship between this inscribed angle and the central angle that's subtending to same arc. So that's my central angle subtending the same arc. Well, you might say, hey, none of these ends or these cords that define this angle, neither of these are diameters. But what can we do is we can draw a diameter. If the center is within these two cords, we can draw a diameter. We can draw a diameter just like that. If we draw a diameter just like that, if we define this angle as psi, one, that angle as psi two, clearly psi is the sum of those two angles. And we call this angle."
+    },
+    {
+      "startTime": 479946,
+      "endTime": 539547,
+      "text": "theta 1 and this angle theta 2. We immediately you know that just using the result I just got since we have one side of our angles in both cases being a diameter now we know that psi 1 is going to be equal to half theta 1 and we know that psi 2 is going to be half of theta 2. Psi 2 is going to be half of theta 2. So psi which is psi 1 plus psi 2 so psi 1 plus psi 2 is going to be equal to these two things half theta 1 plus half theta 2. Psi 1 plus psi 2 that is equal to the first inscribed angle that we want to deal with just regular psi that's psi and this right here this is equal to half times theta 1 plus."
+    },
+    {
+      "startTime": 539547,
+      "endTime": 599005,
+      "text": "theta 2. What's theta 1 plus theta 2? Well that's just our original theta that we were dealing with. So now we see that psi is equal to half theta. So now we have proved it for a slightly more general case where our center is inside of the two rays that define that angle. Now we still haven't addressed a slightly harder situation or a more general situation where if this is the center of our circle. Where if this is the center of our circle and I have an inscribed angle where the center isn't sitting inside of the two cords. Let me draw that. So that's going to be my vertex and I will switch colors. So let's say that this is one of the cords that defines the angle just like that and let's say that is the other cord that defines the angle just like that."
+    },
+    {
+      "startTime": 599005,
+      "endTime": 659634,
+      "text": "So how do we find the relationship between let's call this angle right here. Let's call it psi 1 How do we find the relationship between psi 1 and the central angle that subtends the same arc? So when I talk about the same arc, that's that right there So the central angle that subtends the same arc will look like this It will look like this Let's call that theta 1 What we can do is use what we have just learned when one side of our inscribed angle is a diameter So let's construct that So let me draw a diameter here The result we want still is that this should be half of this but let's prove it. Let's draw a diameter just like that Let me call this angle right here Let me just"
+    },
+    {
+      "startTime": 659634,
+      "endTime": 720208,
+      "text": "Let me call that psi 2, psi 2 and it is subtending this arc right there, correct? Okay, let me do that in a darker color. It is subtending this arc right there. So the central angle that subtends that same arc, let me call that theta 2. Now we know from the earlier part of this video that psi 2 is going to be equal to half theta 2, correct? They share, the diameter is right there. The diameter is one of the cords that forms the angle. So psi 2 is going to be equal to half theta 2. This is exactly what we have been doing in the last video, right? This is an inscribed angle. One of the cords that define is sitting on the diameter. So this is going to be half theta 2."
+    },
+    {
+      "startTime": 720208,
+      "endTime": 780376,
+      "text": "half of this angle of the central angle that subtends the same arc. Now let's look at this larger angle. This larger angle right here, psi 1 plus psi 2, right? That larger angle is psi 1 plus psi 2. Once again this subtends this entire arc right here and it has a diameter as one of the cords that defines this huge angle. So this is going to be half of the central angle that subtends the same arc. We are just using what we have already shown in this video. So this is going to be equal to half of this huge central angle of theta 1 plus theta 2. So far we have just used everything that we have learnt earlier in this video. Now we already know that."
+    },
+    {
+      "startTime": 780376,
+      "endTime": 839811,
+      "text": "psi 2 is equal to half theta 2 so let me make that substitution this is equal to that so we can say that psi 1 plus instead of psi 2 i will write half theta 2 is equal to half theta 1 half theta 1 plus half theta 2 we can subtract half theta 2 from both sides and we get our result so psi 1 is equal to half theta 1 and now we are done we have proven the situation that the inscribed angle is always half of the central angle that subtends the same arc regardless of whether the center of the circle is inside of the angle outside of the angle whether we have a diameter on One side."
+    },
+    {
+      "startTime": 839811,
+      "endTime": 855586,
+      "text": "So, any other angle can be constructed as a sum of any or all of these that we have already done. So hopefully you found this useful and now we can actually build on this result to do some more interesting geometry proofs."
+    }
+  ],
+  "manifestSha256": "c16ce318b43cd259b51bb67f8d9f7af48e62f347f60f82b907bfdf004eac1fcb",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "ffacf0de7e890860441bb234d65b3b94910536b102732321aefd3a9aefa309a2",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "879b59646ce2c48c7f12d71738b4e23af96ce1b2ff93952533aab9a1fa99ea63",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "1a230f4ef75eeb504dab37443e48940bea3ffbe666504c8f92f6a7dba6968dc7"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "537c232fae41f0ecd365927b4ea58b804b6dbdfcbcbcc10c84ae496c0ec42891",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "90e1f00eff86e19f02ee45c2a32c3aaa85bc27368ab12e0540eca8df44eed6f1"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "dd16461545feb573cd605f21dcf50797d239ec0b850b6796de84cd27238f379e",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "d0d5112dc68b13ec118daa90aab1104435dbec039ef63c90d1874e6f051c04cd"
+      },
+      {
+        "rawFile": "medium-chunk-003.json",
+        "rawSha256": "8a9c807c1d323f1a62b2f9fc2b3cc5ed499671c152427d3b87d254a6dde4a81d",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "466c0f07e1d36060f174f6d4e4d34100715984432ab9218c762bdf6da3877dd0"
+      },
+      {
+        "rawFile": "medium-chunk-004.json",
+        "rawSha256": "a3d38a783ddbe07fdbc564bff0f222436e76019eb1925d0211692cf83af75a8d",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "07388454d68a1e546a4a8363db61bca0872a617d7cd1b11dd19bb948796a8812"
+      },
+      {
+        "rawFile": "medium-chunk-005.json",
+        "rawSha256": "e82668024ad6d71d3da5518d044ec6f51a73f98c420a613439fdb4af6ee50636",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "bd8361df7311f871a9e415f84f240f2e52f45a3c4ce3ce276f555c83bf853372"
+      },
+      {
+        "rawFile": "medium-chunk-006.json",
+        "rawSha256": "2d383641a6f74f0f73a11b50222c4afe3efc8a92bd0f5cf86e23f19f320c2083",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "1ee20ae157422148115e6c622cfab2c1b952c09e57af8d85eb120408b60644ae"
+      },
+      {
+        "rawFile": "medium-chunk-007.json",
+        "rawSha256": "193e09dc6d2fd5285514c06c1ddd1d94df64c75739086f65ce6a775dce8f9710",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "2687d50accd3fb7251defdf45ac085b044a65ef5d16ca7fcfddbcd188bc677e8"
+      },
+      {
+        "rawFile": "medium-chunk-008.json",
+        "rawSha256": "3ecec1523cf84fd55728a8469a3a597f1e77ee572f1257784e1fe76496c0d3f9",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "8240dac9a9f3d51a9eec1f05f9f9ff69a5f020f1a22d7ef4b92bf515b425e717"
+      },
+      {
+        "rawFile": "medium-chunk-009.json",
+        "rawSha256": "f9ac34f9d59a10a0f7883b375016afb16479654ebef5960b01e11959b2d1074e",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "c23caa7d51eb29842a861442552f546cefb994e621523875e92e37aa2253b96d"
+      },
+      {
+        "rawFile": "medium-chunk-010.json",
+        "rawSha256": "7f6a25df872629812b4183b2d45150a37594f66f92ae3155d117e8d54e94a997",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "da2dc1082c2de7e23f38a4e65e043503e6e2a5d081ac88c5bf7e4d0843755c1a"
+      },
+      {
+        "rawFile": "medium-chunk-011.json",
+        "rawSha256": "7dd47073b8ee8510b5986fd87f8ccc50b1653fbd2baeaf51b582e90a0b20386e",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "a370e6a9aad07067b4c0bf51eef7be4844e55ad489f8b06786bc5c3cdd4fbfb8"
+      },
+      {
+        "rawFile": "medium-chunk-012.json",
+        "rawSha256": "13ae665e799e0e8cc4d6a224f1bba4b54aeebc646e99c7ca6cbf7b61f7ba3078",
+        "audioFile": "chunk-012.wav",
+        "audioSha256": "3e2ad042d89bb55bccd637d88f662f68ac8172755a8c76e4d819e654f5a7e9c4"
+      },
+      {
+        "rawFile": "medium-chunk-013.json",
+        "rawSha256": "8377ffbf13629e296d61aa79752352912007f51018ad8e9a0612a2785c377c30",
+        "audioFile": "chunk-013.wav",
+        "audioSha256": "e2091690289ebb61dd3823eb14f86bd92750390f407a7de00b87493183e8b026"
+      },
+      {
+        "rawFile": "medium-chunk-014.json",
+        "rawSha256": "e2ec595cdceb49e8fd12848cef101f7eab18ae52e3b07b4bf0dc206c2d1456e8",
+        "audioFile": "chunk-014.wav",
+        "audioSha256": "cc677243e7de956228de5b118981b16a12bc6cf3f756b017b0b5db83c28c5b77"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "f96fe99a6226923ead654a44e29095c45bbbf7698018cbed3699d220bb42f6c4"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "eb3e472a9fe9847f6d97b14bda95506072f5129b138da370cf791f37f9fe9eeb"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "2df6138a1c08ce863870a19fbc692a04198863427dee68cb2bed180405ccb6e6"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "3b6a0dd7dadd41936465b01de3ccbefac99e9e85852c3e61812c0d91adcd5789"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "cf30874b54dab97ffd15927d751778f028fff61f9d717d2b94510a71099fa9ee"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "ab1911674ca9e04c1846223276c0e5e86dea0bb7df48245985cdc833b6465743"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "cde83a573ae13e77d9919c310893f659c04ddc15c23a625348af24cfbcb859c6"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "c6f9a310da3e103227eb9c1380d0c0dcfcec691ced7b99e96d726793fbdb6ebf"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "a3c557112da42b5ab9d58487e6ac39b82df54808b27c0c44b5fb79ef6e4dcffd"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "9384b6a50cf7a2b4d20645ac7d23b1f430bd9c3404d50ccb7ea4bdcc5f9e7eee"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "69682e9973ab8ba71803a7520f0240f278ac99b1b8c2c116369bca50f02589ae"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "a9ed90ada9bda2587e0d94e9aa8bbf5d21833d18b2a5a4b9224d4d7001e655ce"
+      },
+      {
+        "rawFile": "local-chunk-012.json",
+        "rawSha256": "e735f53a1af9073b5a380e18e0fbaa54cb7d031f6491ed3c586b3beb772febaf"
+      },
+      {
+        "rawFile": "local-chunk-013.json",
+        "rawSha256": "e3ad3431711cd5146e51b4d3f70192f9d7948668b21b222e979c3143a960b270"
+      },
+      {
+        "rawFile": "local-chunk-014.json",
+        "rawSha256": "6a4417472d0b888e0803e90fee0beb81b5d6cd7e151eb62880af430ad057e58b"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "2p1GEuOiUfA",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/2p1GEuOiUfA.mp4/2p1GEuOiUfA.mp4",
+    "sourceVideoSha256": "f90b0955c858b95a01ad23b15c0ac2f7e30ab23beb88f8b18d1ae5dbad9b2e4e",
+    "checkedAt": "2026-11-26T09:42:02.104537+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "879b59646ce2c48c7f12d71738b4e23af96ce1b2ff93952533aab9a1fa99ea63",
+      "medium-chunk-001.json": "537c232fae41f0ecd365927b4ea58b804b6dbdfcbcbcc10c84ae496c0ec42891",
+      "medium-chunk-002.json": "dd16461545feb573cd605f21dcf50797d239ec0b850b6796de84cd27238f379e",
+      "medium-chunk-003.json": "8a9c807c1d323f1a62b2f9fc2b3cc5ed499671c152427d3b87d254a6dde4a81d",
+      "medium-chunk-004.json": "a3d38a783ddbe07fdbc564bff0f222436e76019eb1925d0211692cf83af75a8d",
+      "medium-chunk-005.json": "e82668024ad6d71d3da5518d044ec6f51a73f98c420a613439fdb4af6ee50636",
+      "medium-chunk-006.json": "2d383641a6f74f0f73a11b50222c4afe3efc8a92bd0f5cf86e23f19f320c2083",
+      "medium-chunk-007.json": "193e09dc6d2fd5285514c06c1ddd1d94df64c75739086f65ce6a775dce8f9710",
+      "medium-chunk-008.json": "3ecec1523cf84fd55728a8469a3a597f1e77ee572f1257784e1fe76496c0d3f9",
+      "medium-chunk-009.json": "f9ac34f9d59a10a0f7883b375016afb16479654ebef5960b01e11959b2d1074e",
+      "medium-chunk-010.json": "7f6a25df872629812b4183b2d45150a37594f66f92ae3155d117e8d54e94a997",
+      "medium-chunk-011.json": "7dd47073b8ee8510b5986fd87f8ccc50b1653fbd2baeaf51b582e90a0b20386e",
+      "medium-chunk-012.json": "13ae665e799e0e8cc4d6a224f1bba4b54aeebc646e99c7ca6cbf7b61f7ba3078",
+      "medium-chunk-013.json": "8377ffbf13629e296d61aa79752352912007f51018ad8e9a0612a2785c377c30",
+      "medium-chunk-014.json": "e2ec595cdceb49e8fd12848cef101f7eab18ae52e3b07b4bf0dc206c2d1456e8"
+    },
+    "retainedTextSha256": "483ebe43f5df8a229947110354c61a7c909e828409e5f70922db70e72e55cefb",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "b6ec94e46b9c5dd7f533cc9f8f932b48defc56d5242c03cb48bda40213c7311e"
+      },
+      {
+        "second": 45,
+        "file": "review-45.png",
+        "sha256": "189948e49d17accc62d82568ef692e72d550385e153f556071ec944994bb97c5"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "f15731ce84f1206f30e2b6f34a6f52c0914eafa4584d50b3d99da63b81a3a165"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "96d50f94fe0e5ad590741f9c6807ab47e08d6e705bd402f0865630d6891312e7"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "d80892c4523678693fa079cf00cc66121b050ef9e686d8052d90c52d74cbb0cf"
+      },
+      {
+        "second": 225,
+        "file": "review-225.png",
+        "sha256": "defaacf2229fd2bc89e642525fc816936fc45f832c5c8a5c3da253b8c8ea200c"
+      },
+      {
+        "second": 270,
+        "file": "review-270.png",
+        "sha256": "194f3d62b4acc010620bf46a23c69d1f437561ea72eb3402cef6b6735ab13376"
+      },
+      {
+        "second": 315,
+        "file": "review-315.png",
+        "sha256": "805f4ade8c3e699adff9e9f61c83812a1dfa4aa1ddee7eca92361e63aaef1a87"
+      },
+      {
+        "second": 360,
+        "file": "review-360.png",
+        "sha256": "e00ffb11af7ae5450a68b4107e508cd2eeec934e1a1a96ace2888fce92cba5ec"
+      },
+      {
+        "second": 405,
+        "file": "review-405.png",
+        "sha256": "26d0d9b93d28f1d136c8ab9094b7c486f63a1382e8e286c3b799ceb40c0b0d56"
+      },
+      {
+        "second": 450,
+        "file": "review-450.png",
+        "sha256": "82e27572394dda4d66146c8dfe4aeb2bc87baa99cdbb0951120ae69e2627fe8e"
+      },
+      {
+        "second": 495,
+        "file": "review-495.png",
+        "sha256": "7a7004a770c388270681b3678832882490c1d502bfc9812c533f6da8ff9a607f"
+      },
+      {
+        "second": 540,
+        "file": "review-540.png",
+        "sha256": "e946f3860397be4d946afbb76ca8a35df155a4ebea7bd74498d88983035b236e"
+      },
+      {
+        "second": 585,
+        "file": "review-585.png",
+        "sha256": "d6b399ece3b4d048a5c50543920c4e42f4b103070a5d6bb385159bd170ed5afb"
+      },
+      {
+        "second": 630,
+        "file": "review-630.png",
+        "sha256": "9f1f45ba2c4aabb901440ec7eb875068cd58c56aca900ad0b77105e1400c075d"
+      },
+      {
+        "second": 675,
+        "file": "review-675.png",
+        "sha256": "15972d8d275bd494a8eb5742b7626dbb4b48e651774ad989ecfbbb80030e897c"
+      },
+      {
+        "second": 720,
+        "file": "review-720.png",
+        "sha256": "227138c22e7551de3082c8a0ee2598432820ea01d5bd8524ad9e90aac5d4db8a"
+      },
+      {
+        "second": 765,
+        "file": "review-765.png",
+        "sha256": "80b5f38e92c0848d82aa93da35853feee821c692e8bb3826fcf6f9115241cf9b"
+      },
+      {
+        "second": 810,
+        "file": "review-810.png",
+        "sha256": "7ab208df0721a1d9154d809ae72c76e8675094eacfabb41f30c165da7902854c"
+      },
+      {
+        "second": 855,
+        "file": "review-855.png",
+        "sha256": "b9084e6610ac93b560e351db44c2818ad4bf616456d8a5355383c39e22291502"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 360,
+        "text": "The source board labels the equal base angles \u03c8 and the central angle \u03b8. In this diameter case it writes \u03c8 + \u03c8 + 180\u00b0 \u2212 \u03b8 = 180\u00b0, then 2\u03c8 \u2212 \u03b8 = 0, 2\u03c8 = \u03b8 and \u03c8 = \u00bd\u03b8. The raw phrase \u201c2 psi\u201d at the start of the fifth window represents the spoken \u201cto psi\u201d across that cut; the two base angles are labeled \u03c8, not 2\u03c8."
+      },
+      {
+        "second": 540,
+        "text": "For the center-inside case, the source diagram splits \u03c8 into \u03c8\u2081 + \u03c8\u2082 and \u03b8 into \u03b8\u2081 + \u03b8\u2082. The board writes \u03c8\u2081 = \u00bd\u03b8\u2081 and \u03c8\u2082 = \u00bd\u03b8\u2082, then adds these equalities. These subscripts and half factors are supplied separately from the unchanged raw recognition text."
+      },
+      {
+        "second": 855,
+        "text": "For the center-outside case, the board writes \u03c8\u2082 = \u00bd\u03b8\u2082 and \u03c8\u2081 + \u03c8\u2082 = \u00bd(\u03b8\u2081 + \u03b8\u2082). It substitutes \u00bd\u03b8\u2082 for \u03c8\u2082 and cancels \u00bd\u03b8\u2082 from both sides to display \u03c8\u2081 = \u00bd\u03b8\u2081. This is the final boxed equation in the recording."
+      }
+    ],
+    "reason": "All fifteen complete medium.en outputs read. Complete turbo attempt retained unused because010added unsupported closing thanks and007duplicated phrase. Independent English opening,240and480and660 boundary audio and final26sec inspected. Medium010retains source filler with no thanks and007has no duplicate. All14cutsdetected silence;whole intervals cover855.5857sec.20spreadframes plus full360540855 inspected;source-board notation preserved in separate cited notes.Raw unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 360,
+      "text": "The source board labels the equal base angles \u03c8 and the central angle \u03b8. In this diameter case it writes \u03c8 + \u03c8 + 180\u00b0 \u2212 \u03b8 = 180\u00b0, then 2\u03c8 \u2212 \u03b8 = 0, 2\u03c8 = \u03b8 and \u03c8 = \u00bd\u03b8. The raw phrase \u201c2 psi\u201d at the start of the fifth window represents the spoken \u201cto psi\u201d across that cut; the two base angles are labeled \u03c8, not 2\u03c8."
+    },
+    {
+      "second": 540,
+      "text": "For the center-inside case, the source diagram splits \u03c8 into \u03c8\u2081 + \u03c8\u2082 and \u03b8 into \u03b8\u2081 + \u03b8\u2082. The board writes \u03c8\u2081 = \u00bd\u03b8\u2081 and \u03c8\u2082 = \u00bd\u03b8\u2082, then adds these equalities. These subscripts and half factors are supplied separately from the unchanged raw recognition text."
+    },
+    {
+      "second": 855,
+      "text": "For the center-outside case, the board writes \u03c8\u2082 = \u00bd\u03b8\u2082 and \u03c8\u2081 + \u03c8\u2082 = \u00bd(\u03b8\u2081 + \u03b8\u2082). It substitutes \u00bd\u03b8\u2082 for \u03c8\u2082 and cancels \u00bd\u03b8\u2082 from both sides to display \u03c8\u2081 = \u00bd\u03b8\u2081. This is the final boxed equation in the recording."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "483ebe43f5df8a229947110354c61a7c909e828409e5f70922db70e72e55cefb"
+  }
+}

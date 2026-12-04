@@ -1,0 +1,181 @@
+{
+  "id": "0CNiY-pMFKw",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/french-advocate-math-content/xdd39aa8f9fd002bf:trigonometric-functions/xdd39aa8f9fd002bf:changing-the-period/v/period-of-a-sine-function",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/0CNiY-pMFKw.mp4/0CNiY-pMFKw.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T02:46:16.416002+00:00",
+  "audioDuration": 157.10625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 29169,
+      "text": "So, in the previous video we have seen how to change the amplitude and vertical shift of a sine function. And today, I would like to show you how to change the period of a sine function. So, let's start by looking at the period of a bog standard sine function. So, we see that the period here is 2pi for this sine function, meaning that every 2pi, if we move 2pi on the x-axis,"
+    },
+    {
+      "startTime": 29169,
+      "endTime": 58566,
+      "text": "the function starts repeating itself. Let's say we want to shorten the period twofold. We can multiply the x in the sine function by two, and that kind of makes sense if you think about it. Now every x value will be twice as large, meaning we've run through our period twice as fast. Okay, let's say we want to make the period twice as long. Well, we can multiply our x by 0.5,"
+    },
+    {
+      "startTime": 58566,
+      "endTime": 91729,
+      "text": "And now, every x value will be twice as small, so our period will end up twice as long. Maybe it isn't a bad idea to represent the number, we are multiplying x by as the parameter b. Okay, so what if we want to set our period to a specific value? How would we go about that? Let's say we want to set our period to 1 unit instead of 2 pi. What value do we need to plug in to our B parameter?"
+    },
+    {
+      "startTime": 91729,
+      "endTime": 120499,
+      "text": "such that the period will be equal to one. So, if our period is currently two pi, and we want our period to be one unit long, we need to multiply x by two pi, so that our x grows by a factor of two pi, meaning the period decreases by two pi. And we could write this relationship between the parameter b and the period as follows."
+    },
+    {
+      "startTime": 120499,
+      "endTime": 150271,
+      "text": "B is equal to 2 pi divided by the period. Meaning that if the period is 2 pi, B will be equal to 1. And nothing in our sine function changes. So if we want our period to be 3 units, we would plug in. So if we want our period to be 4 units, we just plug in 4 and solve for our parameter B. And we see that B should be equal to pi over 2."
+    },
+    {
+      "startTime": 150271,
+      "endTime": 157106,
+      "text": "So now we have another parameter with which we can manipulate assigned functions."
+    }
+  ],
+  "manifestSha256": "5812cf83beeeebb2429f5eb98e537e160d9b68f5a2886e309b42f70ad8dfd883",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "9c0af68b52ab7a176d55c6a6a5981b82badd3a34e0cf0b91efccc941fc68c94a",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "932658b3310d7f3d35f4bf6de6cf1c2847beb5bb6b8ead381df4049fffa13a0c",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "01441f36428aacfdc2e35e896e04e456e1e7457c01a64811c2966c2212c2d3ae"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "384b57d29aa8e930098ccebfaa49bf1f17a0f7c10aebd7e0af1b0d19863c1d6c",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "615060a8b129fcb2bc200a88cbeb4ff74840ea7c74ecc6481f3b15bd38badb5d"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "a20ea43c222da47fea905c6082c2237ee508f0fb9ea03cac63b0707817e8400d",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "89923137b99ce44935118c164e8f54b280e9ac22ed9aa66201edfaf34334b19b"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "7ba809cf05a9c8b13900a3a7064487336f8bf506b638bf14fb4bce9b24f904a0",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "fc6792c9121319f727efd7a95bac86c3ebe35e2ea4f89b200ebab5c59b90827e"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "3b9f22f2e35494d1ea32eaa9a3de1bdc8488a19d191f228ed80d2379265fcaec",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "0432b4d73444264e1ccea6d9a8dc8391561bc1eaece5d7d7056207b540fcf445"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "23f4b5a1502eeb8276cc420c7350105ca7ce61541e8a9655b417b90d24d8b85e",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "5c8c8a29d00a8f3875e7e4a46c19082374899d9956e8019f3360e815c2a3d2ac"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "0CNiY-pMFKw",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/0CNiY-pMFKw.mp4/0CNiY-pMFKw.mp4",
+    "sourceVideoSha256": "c77570f7d27ef105acc32b9965cbb979f3910d76fee18de02ba57c7d45eb0315",
+    "checkedAt": "2026-11-25T02:46:16.415510+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "932658b3310d7f3d35f4bf6de6cf1c2847beb5bb6b8ead381df4049fffa13a0c",
+      "local-chunk-001.json": "384b57d29aa8e930098ccebfaa49bf1f17a0f7c10aebd7e0af1b0d19863c1d6c",
+      "local-chunk-002.json": "a20ea43c222da47fea905c6082c2237ee508f0fb9ea03cac63b0707817e8400d",
+      "local-chunk-003.json": "7ba809cf05a9c8b13900a3a7064487336f8bf506b638bf14fb4bce9b24f904a0",
+      "local-chunk-004.json": "3b9f22f2e35494d1ea32eaa9a3de1bdc8488a19d191f228ed80d2379265fcaec",
+      "local-chunk-005.json": "23f4b5a1502eeb8276cc420c7350105ca7ce61541e8a9655b417b90d24d8b85e"
+    },
+    "retainedTextSha256": "d083bc193df82d2f8e7dbe96eb2efece339cbce97b40a3d471b12c4ae6d87d4d",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "8205178d8efc19696ba4e4fb0112a81b6c3e0cd7dbe61671a846e90956f49ed8"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "f5599b93fe86e6f3b05d75d729e0b6881786d80da36c12e7204db3b0d733895b"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "102d1e225f402bc3eb21334df83122e46fba6a7d786a0a915bce8ee10063bb89"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "5fa9d17e26936fc10cbe719a39c884a63d45a08d5cc2a0546e5ad3b8f85657d7"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "051b5eb7b7a836a6e690f2ac03787aafee3ea7c63d01b62481d079e53898f76b"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "909f0278db8eb1e8fb4d06950b4baa97e099960f48fa8fd9565f599b3721f273"
+      },
+      {
+        "second": 157,
+        "file": "review-157.png",
+        "sha256": "6941f91213e9e711d775746a69318b470dd5a3017bbb61685ab884b2e7670ab1"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 120,
+        "text": "The source board writes sin(bx), b = 2\u03c0/period, and b = 1.0 for the displayed standard period of approximately 6.28. The multiplier b belongs inside the sine argument, not outside as an amplitude multiplier."
+      },
+      {
+        "second": 150,
+        "text": "The final worked target on the source board is period = 4.0 with b = 1.57, corresponding to b = 2\u03c0/4 = \u03c0/2. The speaker starts to say three units and then restarts with four units. Both starts remain in the raw transcript; the completed worked example uses four."
+      },
+      {
+        "second": 157,
+        "text": "The final frame still shows sin(bx), period = 4.0 and b = 1.57. The raw recognition of the closing reference as assigned functions should be read against the visible sine-function notation; the raw decoder text has not been rewritten."
+      }
+    ],
+    "reason": "All six unchanged windows read and opening independently transcribed as English. Spread source frames and full boards120and150inspected. Independent chunk004 transcript confirms speaker restarts three as four, not silently repaired. Separate source-board notes preserve sin(bx), b=2\u03c0/period and final period4,b\u22481.57."
+  },
+  "boardCorrections": [
+    {
+      "second": 120,
+      "text": "The source board writes sin(bx), b = 2\u03c0/period, and b = 1.0 for the displayed standard period of approximately 6.28. The multiplier b belongs inside the sine argument, not outside as an amplitude multiplier."
+    },
+    {
+      "second": 150,
+      "text": "The final worked target on the source board is period = 4.0 with b = 1.57, corresponding to b = 2\u03c0/4 = \u03c0/2. The speaker starts to say three units and then restarts with four units. Both starts remain in the raw transcript; the completed worked example uses four."
+    },
+    {
+      "second": 157,
+      "text": "The final frame still shows sin(bx), period = 4.0 and b = 1.57. The raw recognition of the closing reference as assigned functions should be read against the visible sine-function notation; the raw decoder text has not been rewritten."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "d083bc193df82d2f8e7dbe96eb2efece339cbce97b40a3d471b12c4ae6d87d4d"
+  }
+}

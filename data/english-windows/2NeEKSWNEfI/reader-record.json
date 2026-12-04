@@ -1,0 +1,167 @@
+{
+  "id": "2NeEKSWNEfI",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-7/x26f4f4b84655c15c:comparing-quantities-ncert-new/x26f4f4b84655c15c:percentage-conversions/v/fraction-decimal-and-percent-from-visual-model-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/2NeEKSWNEfI.mp4/2NeEKSWNEfI.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T05:47:52.942829+00:00",
+  "audioDuration": 180.7905625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 58346,
+      "text": "So let's assume that this entire square represents a whole and we can see that part of it is shaded in blue. What we're going to do in this video is try to represent the part that is shaded in blue as a fraction, as a decimal, and as a percent. So pause the video and see if you can do that. Well, let's first think about it as a fraction. So the whole is split into 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 equal sections and 6 of them are filled in. So the blue represents 6 tenths of a whole or it represents, you could just say 6 tenths and you could also rewrite that. If you divide the numerator and the denominator by 2, that's the same thing as 3 fifths. Fair enough. Now let's represent it as a decimal. What decimal would it be? Pause the video again and see if you you can do that."
+    },
+    {
+      "startTime": 58346,
+      "endTime": 120578,
+      "text": "Well, 6 tenths, we could literally just go to our place value. So that's the one place, we have a decimal, and then you have your tenths place. And so we have 6 tenths, so you could just put it right over there. We are putting a 6 in the tenths place to represent 6 tenths. Now, what about a percentage? Well, percent means per 100. So one way to think about it is 6/10 is the same thing as what per 100. That is equal to, if we multiply the numerator and the denominator by 10, that's the same thing as 60 per 100. Or another way of thinking about it, 60 per instead of 100, you could say cent. And so this would be equal to 60%. Let's do another example. So here, once again, our entire square represents a whole. So see, if you can represent this as the part that's shaded in blue as a fraction, pause the video and do that. Well, you can see that this is a 10 by 10 grid. So there's 100 equal sections here, 100 equal sections."
+    },
+    {
+      "startTime": 120578,
+      "endTime": 180791,
+      "text": "each of these squares represents 100th. And how many of them are there? Well, let's see. This row is 10, 20, 30, 40, and then 1, 2, 3, 4. So, this is 44 over 100, 44 hundredths. And we could actually represent this in other ways. We could divide the numerator and the denominator by 4, in which case you would get 11 25ths. That's another way to represent this same fraction. Now, what about as a decimal? Well, 44 hundredths, you could say, well, you have your 1's place. And then this is the same thing. You could literally just say, this is 44 hundredths. This is another way of representing 44 hundredths. It's 4 tenths and 4 hundredths is 44 hundredths. And then if you were to do a percent, well, this is 44 per 100 or 44 hundredths. But even here, I like look at it as 44 per 100 or 44%. So, this is going to be 44%. And we're done."
+    }
+  ],
+  "manifestSha256": "6224ef19160d096b538866f2d82027b3a36b3ef1ca862fb5a8fc74bac41e0c97",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "7ca3328346f360297126a9a0b41839c4fee147648cdd2a2faed71fd9bf1d33a8",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "09d9204f870d507fc5061d90317057929d4846bf5cd5b50b5723bd3f94a4a989",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "bbd8874e48279c7cdb52a2290960f278cee2fd25a56fb2288e1c7d5eae87f120"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "8abeab51a9e1c33508ad047214036fc1e979eed8bd1d00371ef7960c81b9e032",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "1886b11b2ce9432d8a57b050607c18c318228d26e2f2aacad9dabf787b0c3cc5"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "79c3efef206c50898e547cd3b2c131205077da7ef8b43aa34f6339b514b91133",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "9e6bc54a8eb82b407cbaf6ca45312dcdd636a1d42810824948f939ac970010cc"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "2NeEKSWNEfI",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/2NeEKSWNEfI.mp4/2NeEKSWNEfI.mp4",
+    "sourceVideoSha256": "701dca018946372286498ac6d3cc8f3a8ec65b2adfc52ea0428ac0a8c6d6571c",
+    "checkedAt": "2026-11-26T05:47:52.940431+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "09d9204f870d507fc5061d90317057929d4846bf5cd5b50b5723bd3f94a4a989",
+      "local-chunk-001.json": "8abeab51a9e1c33508ad047214036fc1e979eed8bd1d00371ef7960c81b9e032",
+      "local-chunk-002.json": "79c3efef206c50898e547cd3b2c131205077da7ef8b43aa34f6339b514b91133"
+    },
+    "retainedTextSha256": "cb2c3ce7823760f96fa54ac21c56146f2737573b1847391cb9b6de16eb2633c8",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "1ee7163ff3bedb2f56c4a5a0dbca74da8958456177c2fad14494b8b9bf6ff42f"
+      },
+      {
+        "second": 15,
+        "file": "review-15.png",
+        "sha256": "77605dc8066cafe42919cc58be9d20799b2e710c710cdded828d48b980f9f632"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "5435c82a6e98c0f525091132d14793d3166442e7664adb0a4429b91cfeb922bf"
+      },
+      {
+        "second": 45,
+        "file": "review-45.png",
+        "sha256": "3328cf5b4cdbc727f832611f9c1e58c5f75b7a515b328d93dfaccec8db3d3cb2"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "311585f677e1b500c21306590a0e38972f70347fcb6d930395517e6cd27f1bce"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "8581c96794e1e2dd20ded0a47f829258d66e10641ce886b04dba4630a2b230d0"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "ec97ae079fd19fa45e7e85655cf0a7d151248a1c9f54795c33ffb0ca24804c08"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "e3cd457b566764589bbaa467d3b9d4f5f542a698db4dd60c94f039b280e30bde"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "e6a23ccb5eca46c65db50e73ee605cafb7cfcb382ff37bc8fc66d6877dfa8ad7"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "507145ce935dbc3e6bd053d232908e4703a60d10bd2498d77463448cc813c78d"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "62e29faf46eaccfd6756088b74c06f3380d7bca423dc1c0f00f07e1233f3b1dd"
+      },
+      {
+        "second": 165,
+        "file": "review-165.png",
+        "sha256": "fbe103c12c1d4085aa3b7546bb8781cf82e6e1508788424444e031c0f1cf069a"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "fe08c6b8bcce27b2a679839646b80184b5fea66e6c2b99513cbad34f7807fb2a"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 90,
+        "text": "The first square has ten equal vertical strips, six shaded blue. The board writes 6/10 = 3/5, decimal 0.6, and 6/10 = 60/100 on the percent line. Each fraction refers to the same whole square."
+      },
+      {
+        "second": 180,
+        "text": "The final board writes 60% for the first model. The second model is a ten-by-ten grid with four full blue rows and four more blue squares. Beneath it the source writes 44/100 = 11/25, decimal 0.44, and 44%. These are separate visual models, each with its own whole."
+      }
+    ],
+    "reason": "All three whole unchanged English outputs read. Independent opening source audio confirms English and the blue-square task. Both cuts detected silence. Thirteen spread frames plus full90180 inspected. Frame-cited notes preserve displayed fractions, decimal place values, shaded counts and percent notation without rewriting raw narration or making source-error claims."
+  },
+  "boardCorrections": [
+    {
+      "second": 90,
+      "text": "The first square has ten equal vertical strips, six shaded blue. The board writes 6/10 = 3/5, decimal 0.6, and 6/10 = 60/100 on the percent line. Each fraction refers to the same whole square."
+    },
+    {
+      "second": 180,
+      "text": "The final board writes 60% for the first model. The second model is a ten-by-ten grid with four full blue rows and four more blue squares. Beneath it the source writes 44/100 = 11/25, decimal 0.44, and 44%. These are separate visual models, each with its own whole."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "cb2c3ce7823760f96fa54ac21c56146f2737573b1847391cb9b6de16eb2633c8"
+  }
+}

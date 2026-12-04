@@ -1,0 +1,117 @@
+{
+  "id": "cCgAKgumRo4",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-7-ncf/x063f95a40c290960:a-peek-beyond-the-point/x063f95a40c290960:locating-and-comparing-decimals/v/identifying-tenths-on-a-number-line_indian_accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/cCgAKgumRo4.mp4/cCgAKgumRo4.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T17:40:15.672858+00:00",
+  "audioDuration": 89.2110625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59807,
+      "text": "where is the point on the number line well here it is here is the point but I'm guessing that they're asking not literally just to find it and look at it but what number is this point graphed at where is this on the number line so one thing we know pretty quickly is the number is between three and four it's greater than three but it's not quite four but to figure out how much greater than three we need to know what these black tick marks represent so between three and four there is one two three four five six seven eight nine ten equal spaces so each of these distances each of these equal spaces is one tenth or one tenth of the distance between three and four it's one out of ten equal spaces so if that's one tenth and this next space is another one tenth and then we have to travel one more tenth to get to a point so we went three we know it's three"
+    },
+    {
+      "startTime": 59807,
+      "endTime": 89211,
+      "text": "plus one, two, three tenths, three and three tenths. Or let's write this as a decimal. Let's look at it as a decimal. If we wanted, we could have our ones place value and then after the ones, the decimal and the tenths. So for the ones, there's three ones. And how many tenths did we see here? There were three tenths. So either way we can say three and three tenths or three and three tenths. Our decimal, our point is 3.3 on the number line."
+    }
+  ],
+  "manifestSha256": "80774aec5918209a8a1d3adc3c29904be4d9fcca7236dac24592c26c1a03dd23",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "4468dcd89da91aeed7bac6eb5984b9038bcf999c58a62f9891ba61a0f2d944c2",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "a935f9c7040f7c9670083b536addcdb5d290659d00047fa66c161406d5ab5c3d",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "cdb68835be1e8b7e5548ace11a1bd18c3def90846db95e630c8b70eb46c14d99"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "098e92bca38afba74f976a47c6739988254c26f24433da6ed7ed97c777fc51ef",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "3fc4eb4f67e49c0b9a1629f67a9b4255ade252f0479fee1aa8a992ff8fdfba89"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "cCgAKgumRo4",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/cCgAKgumRo4.mp4/cCgAKgumRo4.mp4",
+    "sourceVideoSha256": "29a4f8a55b3f3ef80592a6a41da75bd79fd74cf9825f18eefcb55aaf3b3b8a3d",
+    "checkedAt": "2026-11-26T17:40:15.670664+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "a935f9c7040f7c9670083b536addcdb5d290659d00047fa66c161406d5ab5c3d",
+      "medium-chunk-001.json": "098e92bca38afba74f976a47c6739988254c26f24433da6ed7ed97c777fc51ef"
+    },
+    "retainedTextSha256": "ae3097cb2fb5a57c3e1df9b170442561fa2bc81e7829dffc4b6118b38639f241",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "7620383f2ac10a897f6cc2c6ee36da8fdd8f9858dab9f5caf0da79b4690b8776"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "26e249a3401cde0e4618c9e68736b50572b6b3244ca91163fcc05bffcfd32557"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "e81f008b9785498af13cbf0a8d115d1f4c65a6236b10a46c4b6ca59eede48fc2"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "1aab4ad911bf0932f162477b5ce3ef26bd8a6a244bfde1dde0cf1c9c816114b5"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "e70bd0466d9d9ed06227b0fe27a15acedc7e9b32e7bfd482e1a748c9933fa5e6"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "0370ea3ffd1585d832f328bca8fc20ce3f805a592cb92d5826f388251d034f2b"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "f70d1e19247b0171198837c64d415e17cab3ff74408357fc676647b6d532b762"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "42389dd5d92218fb6cbb780c01522b120418a6f936466787e00bb16a5ca93f5e"
+      },
+      {
+        "second": 89,
+        "file": "review-89.png",
+        "sha256": "1d2ad43b198d41ee871aeec98f374c54df77a3aba386f2db231803a30ee8eb27"
+      }
+    ],
+    "reason": "Both complete first-choice medium.en outputs read. Independent overlapping0\u201347 and45\u201389.211 audio covers full recording and59.807silence boundary. Nine spreadframes and full89 inspected. Ten equal spaces between3and4, three tenths beyond3, mixed number3and3tenths and decimal3.3 match the source board. Natural repetition retained. No replacement explanation or source-error claim."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "ae3097cb2fb5a57c3e1df9b170442561fa2bc81e7829dffc4b6118b38639f241"
+  }
+}

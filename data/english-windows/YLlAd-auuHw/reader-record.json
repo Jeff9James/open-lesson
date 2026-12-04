@@ -1,0 +1,208 @@
+{
+  "id": "YLlAd-auuHw",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:probability-ncert-new/x6f66cbee9a2f805b:properties-of-conditional-probability/v/applying-properties-of-conditional-probability",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/YLlAd-auuHw.mp4/YLlAd-auuHw.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T03:48:51.271367+00:00",
+  "audioDuration": 297.4940625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 30121,
+      "text": "Given that E and F are events such that probability of E is 0.6, probability of F is 0.3, and probability of E intersection F is 0.2, find probability of E given F and probability of F given E. Pause the video, try this out. Okay, so what we have to find is conditional probability. Probability of A given B is given as probability of A intersection B divided by probability of B. So we take probability of B as the denominator and we take probability of A intersection B as the numerator. Let's apply this formula here."
+    },
+    {
+      "startTime": 30121,
+      "endTime": 59918,
+      "text": "probability of E given F that's probability of E intersection F by probability of F. We have both the values. This is 0.2 by 0.3. That's going to be 2 by 3. And what's probability of F given E? That's probability of E intersection F divided by probability of E. So that's going to be 0.2 by 0.6. This is 2 by 6 or 1 by 3. Let's try a few more. Compute probability of A given B if probability of B is 0.5 and probability of A intersection B is 0.32. So let's apply the formula again."
+    },
+    {
+      "startTime": 59918,
+      "endTime": 90996,
+      "text": "We have probability of A given B that's going to be 0.32 divided by 0.5. That's 32 by 50 or 16 by 25. If probability of A is 0.8, probability of B is 0.5 and probability of B given A is 0.4. Find these three probabilities. Probability of A intersection B, probability of A given B and probability of A union B. Pause the video. Try this out. Okay. probability of B given a that's something that we know."
+    },
+    {
+      "startTime": 90996,
+      "endTime": 119997,
+      "text": "We can apply the formula here. B given A, that's going to be probability of A intersection B by probability of A. We know the probability of A and probability of B given A. Using both of these, we can figure out the probability of A intersection B. So that's going to be part of these two. This is going to be 0.4 times 0.8. That's 0.32. That's the probability for A intersection B. Now let's find probability of A given B. That's going to be probability of A intersection B by probability of B. So that's probability."
+    },
+    {
+      "startTime": 119997,
+      "endTime": 149418,
+      "text": "0.32 divided by 0.5 or 0.64. Now let's find the third one probability of a union B that's probability of a plus probability of B minus probability of a intersection B. We have all three values. This is 0.8 plus 0.5 minus 0.32. That's 1.3 minus 0.32. That's going to be 0.98. So we have all three values. Let's try a few more. Evaluate probability of a union B. If"
+    },
+    {
+      "startTime": 149418,
+      "endTime": 179774,
+      "text": "twice of probability of A equals to probability of B equals to 5 by 13 and probability of A given B is 2 by 5. Again pause the video try this out. Okay so let's see what we have. We have probability of B that's 5 by 13. We have probability of A that's 5 by 26 because it's half of this and we have probability of A given B that's going to be 2 by 5. Now what we need to find is probability of A union B. We can find probability of A intersection B"
+    },
+    {
+      "startTime": 179774,
+      "endTime": 209339,
+      "text": "and then apply the formula for A union B. So probability of A given B is probability of A intersection B by probability of B. We can plug in the values to find probability of A intersection B. So probability of A intersection B is product of these two. That's 2 by 5 times 5 by 13. That's going to be 2 by 13. 5 cancels out. So we have 2 by 13. Now we have A intersection B. We have A and we have B. So we can figure out A union B. Probability of A union B."
+    },
+    {
+      "startTime": 209339,
+      "endTime": 240783,
+      "text": "is probability of A plus probability of B minus probability of A intersection B. This is 5 by 26 plus 5 by 13 minus 2 by 13. So this becomes 26 as the denominator. This becomes 5 plus 10 minus 4. That's 15 minus 4. That's going to be 11 by 26. One last problem. If probability of A is 6 by 11 and probability of B is 5 by 11 and probability of A union B is 7 by 11, Find the probabilities of A intersection B"
+    },
+    {
+      "startTime": 240783,
+      "endTime": 269750,
+      "text": "A given B and B given A. Pause the video. Try this out. Okay. So let's first find probability of A intersection B. We have A, B and A union B. Probability of A union B is probability of A plus probability of B minus probability of A intersection B. We can rearrange to find probability of A intersection B. This is A plus B minus A union B. This is going to be 6 by 11 plus 5 by 11 minus 7 by 11. That's 11 minus 7. That's 4 by 11."
+    },
+    {
+      "startTime": 269750,
+      "endTime": 297494,
+      "text": "So probability of A intersection B is 4 by 11. Now let's apply the formula for probability of A given B. That's going to be probability of A intersection B by probability of B. That's going to be 4 by 11 divided by 5 by 11. So that's 4 by 5. Finally, let's find probability of B given A. That's going to be probability of A intersection B by probability of A. Probability of A is 6 by 11. So the denominator changes. We have 4 by 11 divided by 6 by 11. That's 4 by 6 or 2 by 3."
+    }
+  ],
+  "manifestSha256": "96916b83f95ff08e5ca053af51a45f3b5f6130ee4248c863a8c6ea3fcbb5d597",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "eff74261ac2a3c2889aeff62c6411d82367cfba31aec63975e0d949add05d8eb",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "b243a0ed07d6a89ae204da0b47f5e7dc89d9ea23f2aa28e0e49631eaccf348d6",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "2ae33e6e9f54ce9d804b89e45140db96159cee44a700af688dd6c7428c142af0"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "be85ac95c50a3daa5ce8883ba36d0931b789fbc4bd79b8a99479891aa5286025",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "2a5eef422deb62d85c42ee8874c4e53c51f4b469cc46130d994fc2d9d9c8d5e4"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "8f1c48a19021361c4da6998a9ec02c7279cbac6a402df76bf2e3aa15d8b84526",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "841d9e668b5adc9d1d4cc577193fa3da327245a7541f71ea1f3f0a6eda96d3bb"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "f3300650d96c7a8c2e5fc60674fc0a816cf7cce44492e08d0e675ecfa0164420",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "7c42b05537b6177ca0b803923f5f4bcf29beb28f4f4c320e9a92b5a384042834"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "981f6aed5392951234b3372ec548df0344cfbff838e37204c092d1dfe5d8522f",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "b17e9f8ee6d3fbb3a78b9191a716c9b924bc6390dac5dbe3ffc763d8263f038a"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "50a9fabce7b1673bdec46be253b406ac339b7ea9f9d0e6bfa4bfad7c762deab0",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "f054b97a7b05f378beecf8c20f0a50f344b5bcb3916caa45f7ea594ea3425b23"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "1f52fc2fbfb4de4b512c16fa39223e7b2b1d475e1608e84389b630bd0c1b59fa",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "7fd175415ce898d79d64037ce06fcb2d941564d14643d03505afe2d29548602c"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "681c5fdcb7a6880d33c869275b812417245ba5310b82991d6cabc90edcf90ac0",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "4fe090e47618dbdbf0c927f5b71d3ab54bbd85c2b40910457273d22d4e0f1cd0"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "54f53f68b081f5cef06114c40af9f489938b3bb43da1c9beeb041ba863f9730d",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "0871281a391b7e7512cb5b1c26a16dfa9ca9d78176b74a70ecffa0856c208366"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "b5e313cc7e0ef6d8ff1c331b2ff2cd099c7567fb7eaa64f02054f8b146e5aa24",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "4df7c80a77dee2091b2f28b8939f1ee5ab55611c8eef458faba5b852dbbc7dbc"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "YLlAd-auuHw",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/YLlAd-auuHw.mp4/YLlAd-auuHw.mp4",
+    "sourceVideoSha256": "06b76c15775cf65725683130c0e724665a00e59f6e293b89a5790d0397df0e07",
+    "checkedAt": "2026-11-24T03:48:51.259727+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "b243a0ed07d6a89ae204da0b47f5e7dc89d9ea23f2aa28e0e49631eaccf348d6",
+      "local-chunk-001.json": "be85ac95c50a3daa5ce8883ba36d0931b789fbc4bd79b8a99479891aa5286025",
+      "local-chunk-002.json": "8f1c48a19021361c4da6998a9ec02c7279cbac6a402df76bf2e3aa15d8b84526",
+      "local-chunk-003.json": "f3300650d96c7a8c2e5fc60674fc0a816cf7cce44492e08d0e675ecfa0164420",
+      "local-chunk-004.json": "981f6aed5392951234b3372ec548df0344cfbff838e37204c092d1dfe5d8522f",
+      "local-chunk-005.json": "50a9fabce7b1673bdec46be253b406ac339b7ea9f9d0e6bfa4bfad7c762deab0",
+      "local-chunk-006.json": "1f52fc2fbfb4de4b512c16fa39223e7b2b1d475e1608e84389b630bd0c1b59fa",
+      "local-chunk-007.json": "681c5fdcb7a6880d33c869275b812417245ba5310b82991d6cabc90edcf90ac0",
+      "local-chunk-008.json": "54f53f68b081f5cef06114c40af9f489938b3bb43da1c9beeb041ba863f9730d",
+      "local-chunk-009.json": "b5e313cc7e0ef6d8ff1c331b2ff2cd099c7567fb7eaa64f02054f8b146e5aa24"
+    },
+    "retainedTextSha256": "c5dfd707f0177b385147d0ce4a7e730012b1dfb8670b165cea55730962b6586d",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "9418c330ca65a8024b1852f344d030970fd2990f376a52e019535399365ea59d"
+      },
+      {
+        "second": 55,
+        "file": "review-55.png",
+        "sha256": "b08b12706229813388fbed4e36dae91aebab06f46991514fce133763d17f6997"
+      },
+      {
+        "second": 115,
+        "file": "review-115.png",
+        "sha256": "2ec67f0b623c735838105fba2c05f78d9656e8ef28dcaf0a733979b885b16171"
+      },
+      {
+        "second": 175,
+        "file": "review-175.png",
+        "sha256": "650d0c84a67803dfb6464cce3f8e27f0cb049ee4d3f9117b8d6db5b63c8abd2a"
+      },
+      {
+        "second": 235,
+        "file": "review-235.png",
+        "sha256": "c581eeeae59b6c5bf2d5e324088957ef538345b137013bd4a12f77a952988e26"
+      },
+      {
+        "second": 295,
+        "file": "review-295.png",
+        "sha256": "9aebcfb8af648946ab39fe77ddae4da73ea03915d2910cb3ccd7b9019d9d10cc"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 295,
+        "text": "The visible board writes P(A \u222a B) = P(A) + P(B) \u2212 P(A \u2229 B) and rearranges this as P(A \u2229 B) = P(A) + P(B) \u2212 P(A \u222a B) = 4/11. It writes P(A | B) = P(A \u2229 B) / P(B) = (4/11) / (5/11) = 4/5. For the reverse condition it writes P(B | A) = P(A \u2229 B) / P(A) = (4/11) / (6/11). This note records the visible union, intersection, conditional bars and denominator grouping, separate from the unchanged generated words."
+      }
+    ],
+    "reason": "Read all ten complete English outputs covering297.4940625seconds. Full opening independently confirmed English. Inspected six spread source frames and enlarged295second board. Separate295sec note records visible union/intersection, conditional bars and denominator grouping. No result beyond the visible final fraction is reconstructed in the note; raw wording remains unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 295,
+      "text": "The visible board writes P(A \u222a B) = P(A) + P(B) \u2212 P(A \u2229 B) and rearranges this as P(A \u2229 B) = P(A) + P(B) \u2212 P(A \u222a B) = 4/11. It writes P(A | B) = P(A \u2229 B) / P(B) = (4/11) / (5/11) = 4/5. For the reverse condition it writes P(B | A) = P(A \u2229 B) / P(A) = (4/11) / (6/11). This note records the visible union, intersection, conditional bars and denominator grouping, separate from the unchanged generated words."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "c5dfd707f0177b385147d0ce4a7e730012b1dfb8670b165cea55730962b6586d"
+  }
+}

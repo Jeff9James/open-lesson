@@ -1,0 +1,158 @@
+{
+  "id": "8khxAh_hC5E",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/tesda-foundational-skills-bridge-program/x322e07246fdeb08b:numeracy-2b/x322e07246fdeb08b:l8-convert-between-common-units-for-a-task/v/converting-between-common-units-for-a-task",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/8khxAh_hC5E.mp4/8khxAh_hC5E.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-27T18:00:56.454814+00:00",
+  "audioDuration": 187.3618125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 61176,
+      "text": "One measurement, two units. Let's learn how to convert units. Mario's job card says cut the steel bar at 250 centimeters. His tape measure shows meters. The form and the tool use different units. A problem every trade meets. By the end of this video, you can change any measurement into the unit the job needs. That skill means right cuts, right mixes, and no wasted material. Three unit families do most of the measuring work. Meters and centimeters measure length. The conversion factor is 100. Kilograms and grams measure the weight. And liters and milliliters measure volume. For both, the factor is 1000. Here's the direction rule. Let's say we are converting from meters to centimeters. Is it multiply or divide? Look at the boxes."
+    },
+    {
+      "startTime": 61176,
+      "endTime": 119404,
+      "text": "1 meter holds 100 centimeters. So that's going big to small. The count grows. So we multiply. Going small to big, the count shrinks. So we divide. Back to Mario. 250 centimeters and he needs it in meters. So that's small to big. So we divide by 100. 250 divided by 100 is 2.5 meters. He marks the bar and cuts once correctly. Another problem. Rosa's recipe needs 2 kilograms of flour and her bakery scale reads grams. So that's from big to small. So we multiply by 1,000. 2 times 1,000 is 2,000 grams. Small to big divide."
+    },
+    {
+      "startTime": 119404,
+      "endTime": 180399,
+      "text": "Big to small, multiply. A common trap is to divide when the unit gets small. That's wrong. We don't divide when the unit gets small. Smaller unit equals more of them. So we multiply. Your turn. Supposing a delivery form says 6 liters of vinegar and your jug measures milliliters. So that's liters to milliliters is going big to small. So we should multiply. 6 times 1000 is 6000 milliliters. Now let's recap the words we learned so far. A conversion factor is the number you multiply or divide by. On a bigger job, put both amounts in the same unit then compare before you multiply or divide. Big unit to small unit, multiply. Small unit to big unit."
+    },
+    {
+      "startTime": 180399,
+      "endTime": 187362,
+      "text": "Divide. Convert with confidence and the form, the tool, and the job all agree."
+    }
+  ],
+  "manifestSha256": "41ab347ed432f2ac7b9efb158b3969ab5e34536f2cd40a7d14baa9895970df0d",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "3dcc41bff6de0fea7e3468da221eb5506f8fc9030c9b37a3459adaafbab492de",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "4c8962f49e958c778a3aa96b6ecac2655f8b0bb14d1ffcb985a7db880f344586",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "0db8da21e052e3f918dabdad2d1b5fb64d9b332007ea78650a01a1cc31ef2add",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "1a94b952a91906fbb278624361b04f875560cb60bcf811a368cf76e7f2c5b9f6",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "43d7aad8330f5db4b7281483b1c72c4b0426f7925977198f24bfdc152556acbb",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "7e6b83a3b0e35359f6ae784c1446a9ea0c7eb725b3be4a6ad1332011a8d2d714",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "0a0d5b8e2545fca37fdb4e516d256a4bad10a858c4702b537c6a8a34ea49fc2e",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-003.json",
+        "rawSha256": "004554495a1f5ed10a252d60138a913e3cefc5971dec2614fd0412be66db7aab",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "707e2f85460f2176278f247c470a10ca6d7d6bfe11d34884058df48adb41ed23",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "cd35bb4b45a9e158702b0041740cca19541a71f8e9e42dd03d5dba3cc64a7d28"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "ae42cfa3dab91c17588bcfeacaa05c0c7720ea3df5d5d31971733fb31acfa40f"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "8khxAh_hC5E",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/8khxAh_hC5E.mp4/8khxAh_hC5E.mp4",
+    "sourceVideoSha256": "efa6540c6d54c5bb64ca5eee42b35cf637e9a638294f7ac19d52ca32b4d0e436",
+    "checkedAt": "2026-11-27T18:00:56.449524+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "4c8962f49e958c778a3aa96b6ecac2655f8b0bb14d1ffcb985a7db880f344586",
+      "turbo-chunk-001.json": "1a94b952a91906fbb278624361b04f875560cb60bcf811a368cf76e7f2c5b9f6",
+      "medium-chunk-002.json": "7e6b83a3b0e35359f6ae784c1446a9ea0c7eb725b3be4a6ad1332011a8d2d714",
+      "medium-chunk-003.json": "004554495a1f5ed10a252d60138a913e3cefc5971dec2614fd0412be66db7aab"
+    },
+    "retainedTextSha256": "3f8f0c6640443fe433bcb8d27f578f6bc0b67fe91609e26b45693449bf7213bf",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-001.png",
+        "sha256": "8c170d805146278bf6bc2f1f5b407c10a7076b4ab6c22b12870f383680a9d98c"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "212e9ef2447bc6281e3a27e63b990403698012eeb797362fc0551e06f9473f6f"
+      },
+      {
+        "second": 47,
+        "file": "review-047.png",
+        "sha256": "4706131f4dcdae5070507b6ce4a416d03959d1af6552c20740aae7af92ad2715"
+      },
+      {
+        "second": 70,
+        "file": "review-070.png",
+        "sha256": "26a4c70470691c8d2da8cb7470e2699b5451388fa00236458fd9e6280ad43063"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "5a9a2df95d04ebf3708d5a9be18e280feb688dbf959b7aa846c8938cc520c2f4"
+      },
+      {
+        "second": 116,
+        "file": "review-116.png",
+        "sha256": "6ebda1dea058485612374879296f2e03e2bd27195cf9113f5233d5e55ea7a88a"
+      },
+      {
+        "second": 139,
+        "file": "review-139.png",
+        "sha256": "789bdfac36bf294f925565ce4db495f93282cd37e98299eb2bfcb813aa546079"
+      },
+      {
+        "second": 162,
+        "file": "review-162.png",
+        "sha256": "712e30538eed2175f2ee2640765a236c72ddf8211cc70cfc4090a5dc93748f55"
+      },
+      {
+        "second": 186,
+        "file": "review-186.png",
+        "sha256": "db124ce684f5d878a829443b5a6a751e0d8a5628c4399f4739dfc9c54ec29aeb"
+      }
+    ],
+    "reason": "All four full audio windows, nine source frames and final186 reviewed. Turbo000001 preserve all explanation, units, conversion factors and examples. Medium000 changes That skill to Cut scale;medium001 repeats is. Medium002003 match full source. All selected whole raw windows unchanged, alternatives retained, per-window model/hash provenance, silence boundaries. No text patches."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "3f8f0c6640443fe433bcb8d27f578f6bc0b67fe91609e26b45693449bf7213bf"
+  }
+}

@@ -1,0 +1,322 @@
+{
+  "id": "G5dqBICf4JI",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/mh-grade-7-science/xdd6af5ad326262c4:properties-of-a-magnetic-field/xdd6af5ad326262c4:magnetic-field-lines/v/penetrating-ability-of-magnet",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/G5dqBICf4JI.mp4/G5dqBICf4JI.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T17:44:19.431963+00:00",
+  "audioDuration": 124.032,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 58180,
+      "text": "Have you ever tried picking up pins with a magnet but placed a book or cardboard in between? And surprisingly, the pin still moves. Wait a minute, how is the magnet reaching through something solid? What is happening here? So let's break this down. The magnet does work when it touches the object. And around every magnet, there is an invisible region called the magnetic field. Think of it like this, it's as if the magnet has an invisible force zone around it. And now here is the interesting part. This magnetic force zone extends in all directions. You can't see it, you can't touch it, but it has real effects. Magnetic field is not stopped by everyday materials. So even if you place a cardboard, a plastic paper or water between objects, between magnet and the pin, the magnetic field can still pass through the materials. That's why the pins still move towards the magnet."
+    },
+    {
+      "startTime": 58180,
+      "endTime": 124032,
+      "text": "The magnet is not touching them but it's the magnetic field reaching them through the material. But does it work always the same way? Not exactly. As the distance increases or as we add more layers of cardboard. As in this case, the effects become weaker. The strength decreases. One thin cardboard, the effect is very strong. And if there are more layers, the effect is weaker. So what can we conclude? We can say something very important here that the magnetic field can pass through materials but their strength decreases with distance and barriers. So the key takeaway is very simple and clear. A magnet creates an invisible magnetic field. This field can pass through cardboard, plastic and water. It allows magnet to act without direct contact. But the strength of the magnetic field decreases with the distance and obstacles. So next time you see a magnet pulling something without touching it, remember it's not magic. It's the invisible magnetic field lines working through space and even objects."
+    }
+  ],
+  "manifestSha256": "57cabd7ee7db1473626c2af5b130da0d39f4520d87a3b7122ca367f4e6beb82b",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "fffc1a5835c19e109d8044f0f8d853f6961027b728c34a12979920342934b440",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "9990f9db8e396ece090847a25b3ccb64478a76167a1fc7c896096385d098ecc1",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "26682c8e6d4a869a3d68d84d3a64e45644ea4ba12d66251be7cfac267afca7b9",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "214ea874bfdd164f7e210a7b1836bfff6339e95b6be5ba789ad87bd52a8c2396",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "028332712bd0454d7a77c8e8c21c98e27b0d7a1679a9e7bfb2a6897a00afe3be",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": false,
+    "unusedAttempts": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "c4e4051d238a703286b28704a2525d0a57278d48150fc973ab0d756e3823ebaf",
+        "reason": "Turbo omits opening Have and renders magnetic field as magnetic feel. Whole medium window retains both."
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "G5dqBICf4JI",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/G5dqBICf4JI.mp4/G5dqBICf4JI.mp4",
+    "sourceVideoSha256": "2bf62e9110fc3ce179892a1de0a16b1e3165d5608a8a767f6dbfd9b9e89f35dd",
+    "checkedAt": "2026-11-28T17:44:19.431963+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "9990f9db8e396ece090847a25b3ccb64478a76167a1fc7c896096385d098ecc1",
+      "turbo-chunk-001.json": "214ea874bfdd164f7e210a7b1836bfff6339e95b6be5ba789ad87bd52a8c2396"
+    },
+    "retainedTextSha256": "fe175568ef78f775d3dbb67395b26888f66256275e8b7f9b918584bec40d96d4",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "1b8cc8c28bcb834798ee099ef463655a5f1021a59207e18e69a571a95aa1c39b"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "9e67fc00c85207b89a17d778a98f5e0af90a3d87fe946e5eb2826cb7cdf3377b"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "790c59f2ac6803107498e1d586913d76c77063cdc3e877fc45d595fb6bfc3d57"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "a9c099026df265243977ec19dd470be6562e9d33cab81296bb8c555edf317192"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "29669ab6cf3cf0943209096ba0cef646d3d10fe8fada94ada52abf54f9670a9d"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "a30c007115b9a5852d78349528dd60f9aeb8ce98dfc757100d02638ea09ce136"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "ad06780f0fc10188b8d19669b3f4db085814032d7a5fc1284d00da3b9783113a"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "01680363fe6bf3eeb1e559631dea253f60ea8182bb460d939253fd0652606db9"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "16f42abb5b25a4fc29c9271c10d2139ecaf4ea0424bf6aa700f2d64929cc032c"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "b2b06476a62493165ab993ed95309415e1968c64885bc18e352c7d4b4c1c1579"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "c927163c0054664592e5aa1cb3454ea52eb74af78a8f34dac1ff91a3c05f091c"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "ff5db0c48e95a40ade9808d63241e63df4b4dc24f015c026de3a0b76f4a15162"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "37c7e917eb6eb8a20dc7769f0197026bd8932246833c28ed080c1b7a94e36a72"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "86a670a80bb2e2605bd32f72ecd98257370b50368dc54c8bef760c4cf0c860b4"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "ed9f648189a88fae752649352db8698580ca3ce6069b5c346de4c821d0e7ec8e"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "40cfdcbc5cca8726ae7568683b58f8a013e1c0e11ba59159dccbbdb89b5ecaad"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "86d680f3b7fa055bdd52a8823543d2fdda2c665246154444e1dbcefe6ecb8e01"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "bab05a2d39789e1758550b297105c9bbda0627fa4bb67aaf8beedf8b3827804d"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "c2d4786b5653f7a647e35279214d2447edd13430b0b8ee7e825af500b9892ca2"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "5f4c15db091833adec449e8a10c549c0f23d09552699eae5125079d969128ace"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "56ebd3be2c9667aa562cde1ec8187ec82057eea1c0514c07f2516f7ed79029a5"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "dbfb8b7b673e8c315ef178ea6afa96f4d01f1beb7b4703c4b7d2048b579f151d"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "4c18daa2f8a7078607554301b1d16d8191d96f9859ee17868ffdc2a2cfead04f"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "f36d8d2c7dde95e77e49e6f4fecd64178dda95ecfac0fcecf3abb449cf818c5d"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "5cf51f3e24bcde7d5ca7f45ba343d2935f5443f6cff31191744202c28c7263d8"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "8756fe481957fee753103605f558e40befc3fa35dccbaab4992ccd83598bdfd6"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "9782e347790b9eb75990cb12605721d497b53cfa2f9b4b528a187c719f4c3c83"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "37f2f394a30bb5a7727c80c3a74fc7a83d58853aa913bc338ddee46c042fc9ea"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "38e83c7fe21accc09350f0d2356972f282fddb7a222f07c06c1e0701be9f0ec2"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "60fece190d116d0cd3f7a2c224629c110788504f486ea9a7dd076e937cbc82fa"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "9855a07b5e8625a4a22a05fee9f585dd52cba8677992d49372b022baff48e351"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "efeaf37c381b488d0ceed279567d9f1940b429b9af7ab9861fb88c3a3e15962e"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "7f97326162be4def82697ca489e7a909fc1960984f168aebf3a1526d09d3aafb"
+      },
+      {
+        "second": 99,
+        "file": "review-099.png",
+        "sha256": "e78f83ed2d0e4e3606a2134f3ae007d749e08d02b28f03aafbcfc50685900c69"
+      },
+      {
+        "second": 102,
+        "file": "review-102.png",
+        "sha256": "7731073ae603b6a958271b30c04ade499b230a599a8029fbcaacce775e612897"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "1057c5af7a1591352b80435bab4108e913a3e8768897b7089fec364597483db2"
+      },
+      {
+        "second": 108,
+        "file": "review-108.png",
+        "sha256": "c6e56bc3173441094e12b7f24c1e40693a14ff38c2e053ba893fcd5641b7c56f"
+      },
+      {
+        "second": 111,
+        "file": "review-111.png",
+        "sha256": "b4627073101aa1281c81879bb741762b9c95a08e91d05ad6ab0981a8a36c0dca"
+      },
+      {
+        "second": 114,
+        "file": "review-114.png",
+        "sha256": "71c0afe218f8a01b49b5fcd0eb68c0c3955d0d4810cb22aa941094dd762c881e"
+      },
+      {
+        "second": 117,
+        "file": "review-117.png",
+        "sha256": "b94c6999ec22d18b1ef18b20b8b8bbbf2201b5c67d40bdf2738d7d725bee2f08"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "3bf79e210aa41126491ca047e4b5a40c73a00d7d840ae243341ae67cac97add2"
+      },
+      {
+        "second": 123,
+        "file": "review-123.png",
+        "sha256": "bb09dbb98d8c953d973d79aa45a668c50dea6286d21652506a5c1349bfa339e6"
+      }
+    ],
+    "reason": "Full 124.032-second source audio independently rendered and compared with unchanged medium000 and turbo001 windows. All spoken explanation and terms match. Forty-two source frames inspected showing pins, field region, cardboard/plastic/water examples, increasing separation and final takeaway. Medium000 avoids turbo opening and magnetic-field errors. All three raw outputs retained. Source simplifications and board wording remain attributed without repair.",
+    "sourceConflictNote": {
+      "noChoiceMade": true,
+      "attributionOnly": true,
+      "summary": "Source context, separate from the recording: the lesson uses simplified statements about everyday materials, magnetic fields and barriers. These are retained as this recording presents them, not independently validated or silently repaired.",
+      "statements": [
+        {
+          "second": 18,
+          "text": "The source says the magnet does work when it touches the object, then explains action without direct contact. Both statements are retained."
+        },
+        {
+          "second": 96,
+          "text": "The cardboard, plastic and water demonstrations and statements about barriers are attributed to this source. The spoken wording uses magnet in the takeaway while the board uses magnets. Raw text and original frames remain unchanged."
+        }
+      ]
+    }
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "fe175568ef78f775d3dbb67395b26888f66256275e8b7f9b918584bec40d96d4"
+  },
+  "sourceConflictNote": {
+    "noChoiceMade": true,
+    "attributionOnly": true,
+    "summary": "Source context, separate from the recording: the lesson uses simplified statements about everyday materials, magnetic fields and barriers. These are retained as this recording presents them, not independently validated or silently repaired.",
+    "statements": [
+      {
+        "second": 18,
+        "text": "The source says the magnet does work when it touches the object, then explains action without direct contact. Both statements are retained."
+      },
+      {
+        "second": 96,
+        "text": "The cardboard, plastic and water demonstrations and statements about barriers are attributed to this source. The spoken wording uses magnet in the takeaway while the board uses magnets. Raw text and original frames remain unchanged."
+      }
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "id": "BoofT9tNMJc",
+  "sourceMode": "khan-augmented-transcript",
+  "status": "ready",
+  "sourceUrl": "https://www.khanacademy.org/humanities/constitution-101/x7a03a96a83aa80ff:slavery-the-emancipation-and-the-civil-war-and-reconstruction/x7a03a96a83aa80ff:the-civil-war-and-emancipation/v/what-is-the-constitutional-legacy-of-the-civil-war-02",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/BoofT9tNMJc.mp4/BoofT9tNMJc.mp4",
+  "text": "In large measure, the Civil War was fought about the Constitution and for the Constitution. The issues that went into the Civil War were numerous ones: secession, sectionalism, slavery. All of these important matters were fundamentally an argument about the Constitution.\n\nWhat the Constitution said and protected, and did not say and did not protect, what it allowed and did not allow \u2013 it's resolved in the end as a constitutional issue, too. The Constitution is the environment in which the Civil War, as a struggle, is fought out.\n\nIn a way, you might say that the Civil War is a way of showing that the Constitution can handle the stress, even of a crisis as severe and life-threatening to the nation as the American Civil War was.",
+  "sourceResponseSha256": "8a28c0b7d30e48ed265f2f69c981220f6229cced5ecb4ce694aedd9752a7e342",
+  "videoSha256": "632340fd83122bb0472450a7b8bb85e65bd490f077e66d3f6f872f02ddf5e034",
+  "audioSha256": "32b6918f33b3908eed1e0e8f7459a29a1371928f99420db2582563739d08bd66",
+  "audioDuration": 66.293,
+  "createdAt": "2026-11-29T18:21:13.363440+00:00",
+  "review": {
+    "fullAudioCompared": true,
+    "framesInspected": true,
+    "sourceTextIsEditedNotVerbatim": true,
+    "reason": "Complete source transcript independently compared to full66.293second audio. Source lightly edits wording/connectives, notably all these important matters sentence, and severe and life-threatening versus audio as. All explanation and topics retained. Not claimed verbatim.23frames at0-66every3sec visually inspected show title, Allen Guelzo, map, photographs and Constitution matching talk. No mathematical board or hidden instructional steps."
+  },
+  "frames": [
+    {
+      "second": 0,
+      "file": "review-000.png",
+      "sha256": "3bdfc7b033afbd0b6dd2b6b939c3b39d2e118ed78c032390a18a1a78d8a0a092"
+    },
+    {
+      "second": 3,
+      "file": "review-003.png",
+      "sha256": "4efac64d6374333773f6a92c8ef1f457cfac8ccf7874634dd791fe87e215428f"
+    },
+    {
+      "second": 6,
+      "file": "review-006.png",
+      "sha256": "e50675481ad0091828b97c63667bd5aa6222b7812dde19e8da75806ed0c35032"
+    },
+    {
+      "second": 9,
+      "file": "review-009.png",
+      "sha256": "9c6b349e2cda978bf52fba8a318062f37084bb1a61490966d1cf95862cedc01e"
+    },
+    {
+      "second": 12,
+      "file": "review-012.png",
+      "sha256": "e720211638dd3974d3c99b361493e0e396dfb8c721315061a4bab25442c2c77f"
+    },
+    {
+      "second": 15,
+      "file": "review-015.png",
+      "sha256": "dc6aee1118b43044b6d2ee48a36c32bda19ab82d44e7c7c09459782a2d8938a2"
+    },
+    {
+      "second": 18,
+      "file": "review-018.png",
+      "sha256": "0ba7612fecc0b9894ab43f0712e97ee7a46759728d7682e7634d8095d45d9efa"
+    },
+    {
+      "second": 21,
+      "file": "review-021.png",
+      "sha256": "0597f347c5aee4855c5a400e8f6071430e11b8983d82c76d2c2f3f60b4229e25"
+    },
+    {
+      "second": 24,
+      "file": "review-024.png",
+      "sha256": "72ac3df140983bbb3604f7b954781dfc66571a07f5ea4947af9d0f88588ee202"
+    },
+    {
+      "second": 27,
+      "file": "review-027.png",
+      "sha256": "446b14468e8963501cefa9d3fc10766749fb492239927f7cd254b272cc04c2da"
+    },
+    {
+      "second": 30,
+      "file": "review-030.png",
+      "sha256": "a96df8afe753d67cc6563e13d46aff89d104f7a98faa797bc1072e90e6c9e2c1"
+    },
+    {
+      "second": 33,
+      "file": "review-033.png",
+      "sha256": "93c42f2bbe3a3b06b1d1f6578b05977aaa64f956c4f0c53a085f9f4d9700a917"
+    },
+    {
+      "second": 36,
+      "file": "review-036.png",
+      "sha256": "f06ca8bff67a7805a7bbd1fab6b06ba27db40b3e5fc1c7dd409cef6dc1e38682"
+    },
+    {
+      "second": 39,
+      "file": "review-039.png",
+      "sha256": "3e6d2d1f597d5da007f74eac9eefb9d1c4fbd9484de49e3c516eb3313f97d1e9"
+    },
+    {
+      "second": 42,
+      "file": "review-042.png",
+      "sha256": "2f9d3898d4fb92c5983f22b9f8db964cf5c2525230e52de9cbd6bd5b5dffcf6e"
+    },
+    {
+      "second": 45,
+      "file": "review-045.png",
+      "sha256": "f5c5ca411e0d1d9db3704c4908be2730e6f656d7119ecbdb2cf6b40846097e87"
+    },
+    {
+      "second": 48,
+      "file": "review-048.png",
+      "sha256": "388e7c4bf00b3d861dc0d041dbc24e0df6a594c82aadd0471bf8f029c9d09122"
+    },
+    {
+      "second": 51,
+      "file": "review-051.png",
+      "sha256": "553b35be4c0178027e88d21e9f19c8c2a51a6149087efd90e020a1bb23352476"
+    },
+    {
+      "second": 54,
+      "file": "review-054.png",
+      "sha256": "22be392d6ae82bfdedaa55c6c3498360723c228e629757c78241b96017849933"
+    },
+    {
+      "second": 57,
+      "file": "review-057.png",
+      "sha256": "711721ac80a885ea5f96233dedb61b145de1cd8dc4a0fa3fabd7323269e61c6a"
+    },
+    {
+      "second": 60,
+      "file": "review-060.png",
+      "sha256": "38e359713b0311bb4f8c64a0bb783907b6deaef013fdc460972f507ad579428c"
+    },
+    {
+      "second": 63,
+      "file": "review-063.png",
+      "sha256": "25cbcbdd2f42c9b0d0b7c55d5bebf1c77c2b5a61e1133b8f54b9fa022553c02e"
+    },
+    {
+      "second": 66,
+      "file": "review-066.png",
+      "sha256": "c6e88d1fa0a553c6e4c292a9a5c015e7c76ed94b47018758878eddcdf0695f3a"
+    }
+  ]
+}

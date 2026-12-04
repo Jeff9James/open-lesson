@@ -1,0 +1,157 @@
+{
+  "id": "MNAroW4mQFI",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/grade-7-science-snc-aligned/x64f379bc07a3640a:waves-and-energy/x64f379bc07a3640a:sound-an-example-of-longitudinal-waves/v/sound-can-travel-in-liquids-ur",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/MNAroW4mQFI.mp4/MNAroW4mQFI.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T16:16:47.696432+00:00",
+  "audioDuration": 55.3331875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 55333,
+      "text": "I have this bowl of water with me and I'll take two spoons and strike them. So we could hear sound when objects were getting collided inside water right. So this shows us that sound can also travel in liquids in this case water. It traveled through water then through air then it reached our ears. And this property that sound can travel in water in liquids can be seen in many places. Whales can communicate with each other because sound can travel in water. And even underwater constructions that happen in underwater the workers who are working there they can communicate with each other using this property of sound that it can travel in water."
+    }
+  ],
+  "manifestSha256": "968fe85fdf0a9ab0bb268add95af99db4b063c730d9b70be160c1f221f9264ec",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "57684357f3eb08e80988dcaf60fc8ba0deacaa112e6b2ae5a4bab0acd476e4af",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "264cb6d48277b93356d6680ffe01460161b61335a4486a4ca8092d537d4d6a34",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "30bea635594109819ddfa15c3acc9c3037e7c1878ea54d22c216a71d0e7e54da",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "MNAroW4mQFI",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/MNAroW4mQFI.mp4/MNAroW4mQFI.mp4",
+    "sourceVideoSha256": "cc6599abe8a6588fe726df9786842cb85a1395641e2f040c43754ec9084a5f2b",
+    "checkedAt": "2026-11-28T16:16:47.696432+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "264cb6d48277b93356d6680ffe01460161b61335a4486a4ca8092d537d4d6a34"
+    },
+    "retainedTextSha256": "7410dd29e1e7524d3494eaea5fbc86270beb721601010d1be3d014f3cce0d8db",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "2e8128103ca0f2e3b4d5ab8e0dd8d6033a509b160b08e71e80c9fed747e13fb1"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "c3e6a9c55de15019fb208db99c0abbfee28bcffa55a12ae3f4678be5afcff967"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "b88a1c9039304fe549cee598214d262deeecf6763785b801d8c0f2c8d940228f"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "12abce6f83bb7d399349001b02f37e68bacb1305bad1938941a5354fa55020a1"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "f31fe11bd0da07c81a120c9c5b20823f119ba23e5a7c50065e34463591f9d490"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "762baacf4799a19740fcefdac50898da269cb5eee722723a3d4bd3e67d863141"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "e37407012224c6789acabb2be7d828d02f89dffd0941659cf0da53bda606682a"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "2da951f9476ea6924e022f16b7ad0b829c404c4c7d54538bc9c8b5902cef09c1"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "76400eb2f89dce61abd1aa1d54c8ee6f243fcd99551fa2ecc60d8b3c433613d2"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "2fa70cce036183f6a9ddba126fd13d3feeb1563a9bbb470594dd443881becbac"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "74bbd0e2df0ba62913a8351d9e6f4a7e1f64a00c35dcdbd3376d3006f5d5ab33"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "9a073fea1fa2c6ac7e93b7502c372cdbb49fa2d4737f2ef2c7763d83d5e2eca9"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "f0ef340f2a1123c8caf6dd7d0f24f9feaccdcaac921cb56e90547822aaf41832"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "b6074f9c444ffe0017a475663c5943eece39944a6c85ab41812b9a51f4cd10dc"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "30f3bfe0b7f3bdb2050c37691382cfddc294b3989165e8cf5bdd5bdcbb7014f2"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "c9ebe2d661b1ec5242fb8766613610743dcce92987d55c7450bd44e23339e292"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "5187c32da606ea8710706f935dab4af0c5d772a0307ddb613ff3682f2001989e"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "3f936ff59b100e1eb2a93b96953074a4ea5859971aa46a2438cf5ba58d69c69b"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "bc346726305905dca366bb052d811b61ee0e289e0a8ec5034e74f1037d41d7f3"
+      }
+    ],
+    "reason": "Full 55.333-second source audio independently rendered and compared with the complete unchanged turbo window. Every spoken explanation and technical term matches. Nineteen source frames inspected showing submerged spoons, a bowl of water, whales and underwater workers. No mathematical calculation or text patches. The underwater workers are a source example, not a diving activity instruction. First-choice decoder, no alternative needed."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "7410dd29e1e7524d3494eaea5fbc86270beb721601010d1be3d014f3cce0d8db"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "id": "9cctji2EIlE",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/tg-math-class-12-board-exam-revision-with-pyqs/xc31c139d76ecd0b3:integral-calculus/xc31c139d76ecd0b3:integration/v/u-substitution-example-2-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/9cctji2EIlE.mp4/9cctji2EIlE.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-23T21:40:21.484357+00:00",
+  "audioDuration": 240.6186875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59387,
+      "text": "So we want to take the indefinite integral of 4x to the third over x to the fourth plus 7 dx. So how can we tackle this? It seems like a hairy integral. Now the key inside here is to realize you have this expression x to the fourth plus 7 and you also have its derivative up here. The derivative of x to the fourth plus 7 is equal to 4x to the third. Derivative of x to the fourth is 4x to the third. Derivative of 7 is just zero. So that's a big clue that u substitution might be the tool of choice here. I'll just write the whole thing. u substitution could be the tool of choice. So given that, what would you want to set your u equal to? And I'll let you think about that because I can figure out this part and the rest will just boil down to a fairly straightforward integral. Well, you want to set to be equal to the expression that you have its derivative laying around. So,"
+    },
+    {
+      "startTime": 59387,
+      "endTime": 120392,
+      "text": "We could set u equal to x to the fourth plus 7. Now, what is du going to be equal to? du, I'm doing it in magenta. du, well, it's just going to be the derivative of x to the fourth plus 7 with respect to x. So 4x to the third plus zero times dx. I wrote it in differential form right over here. It's a completely equivalent statement to saying that du, the derivative of u with respect to x, is equal to 4x to the third power. When someone writes du over dx, like, this is really a notation to say the derivative of u with respect to x. It really isn't a fraction in a very formal way, but oftentimes you can kind of pseudo-manipulate them like fractions. So if you want to go from here to there, you can kind of pretend that you're multiplying both sides by dx. But these are equivalent statements. And we want to get it in differential form."
+    },
+    {
+      "startTime": 120392,
+      "endTime": 180000,
+      "text": "in order to do proper use of u substitution. And the reason why this is useful, and I'll just rewrite it up here so that it becomes very obvious. Our original integral we can rewrite as 4x to the third dx over x to the fourth plus 7. And then it's pretty clear what's du and what's u. u, which we set to be equal to x to the fourth plus 7. And then du is equal to this. It's equal to 4x to the third dx. We saw it right over here. So we could rewrite this integral. I'll try to stay consistent with the colors as the indefinite integral. Well we have in magenta right over here. That's du over. Try to stay true to the colors. Over x to the fourth plus 7, which is just u. Or we could rewrite this entire thing as the integral of 1 over u du. Thank you."
+    },
+    {
+      "startTime": 180000,
+      "endTime": 240619,
+      "text": "Well, what is the indefinite integral of 1 over u du? Well, that's just going to be equal to the natural log of the absolute value, and we use the absolute value so it'll be defined even for negative u's. And it actually does work out. I'll do another video where I'll show you it definitely does. The natural log of the absolute value of u, and then we might have a constant there that was lost when we took the derivative. So that's essentially our answer in terms of u. But now we need to unsubstitute the u. So what happens when we unsubstitute the u? Well, then we are left with, this is going to be equal to the natural log of the absolute value of u is x^4+7, not c, plus 7. And then we can't forget our +c out here. And we are done. Thank you."
+    }
+  ],
+  "manifestSha256": "4d740aea13101295546ea90507082b65bd169744bb06dcc94ac0b1e5ae7e62cf",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "c7967924bd1c0f06f3f28a3b44f60da9764481b67498dbf6275feabb9280b2f3",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "f789f77e45509c1a4e05e0a9ed8049365eb5508daa62b18adb34a6674f4f0675",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "737040cb9bcc84a6569e0d6149524901507b8d2523b90037859aea93406148b2"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "761fd7c8c004998a5aace322d8b8a67c3c32cf71cd9537452307dace198bae9f",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "d5a056350dfbe3b36cee030759389b2d75f86fd41990f89da25aff1d46010a2c"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "aaf99c889ad9eccaf7d842fcc24761359446b1189a249a9020e7b98de1c304b5",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "85e19f1f74827799ff063778db0660fc1bd0efa7e31afdb8f684bed968b31bed"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "e26a413d939236ebe01d1c554f2fe41e84cb84c4124a1ce981bbb7f7ea29340e",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "30bd24819ba4a9574c00cf8ad147f579f56ed62c3ff28dee0a0c4681002c26d1"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "9cctji2EIlE",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/9cctji2EIlE.mp4/9cctji2EIlE.mp4",
+    "sourceVideoSha256": "9db5707abdf2b30bdc8922f965530bbc2bb4ba3a9bfcdc699b6069af8df8b5c6",
+    "checkedAt": "2026-11-23T21:40:21.476084+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "f789f77e45509c1a4e05e0a9ed8049365eb5508daa62b18adb34a6674f4f0675",
+      "local-chunk-001.json": "761fd7c8c004998a5aace322d8b8a67c3c32cf71cd9537452307dace198bae9f",
+      "local-chunk-002.json": "aaf99c889ad9eccaf7d842fcc24761359446b1189a249a9020e7b98de1c304b5",
+      "local-chunk-003.json": "e26a413d939236ebe01d1c554f2fe41e84cb84c4124a1ce981bbb7f7ea29340e"
+    },
+    "retainedTextSha256": "6f4cd081998a8005296a007a4363e38d26d426faf9dfa595b7b5d0203086ea06",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "ab8754c94b0835c9b986a0fa875ffbe2ce0bc987136602a7ef31b31fa3552872"
+      },
+      {
+        "second": 55,
+        "file": "review-55.png",
+        "sha256": "70a4485e7a64ec77284f716afcca81b6043e71ac1a3cf32269812d07fcfd6d90"
+      },
+      {
+        "second": 115,
+        "file": "review-115.png",
+        "sha256": "77a0cc67cd6fb16e423d4298a1811a434a0027a5d5767a5ac5ad9d1dca81e07f"
+      },
+      {
+        "second": 175,
+        "file": "review-175.png",
+        "sha256": "dd04ea17a48bf248b6a31a70d34a99e30f19823a0a8e5aa452d3b4b5c01bbdb6"
+      },
+      {
+        "second": 237,
+        "file": "review-237.png",
+        "sha256": "baebf71a0b3431f432be3cb781050c087e07afb49cac5431900169d3808881c7"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 237,
+        "text": "The source board at 3:57 displays u = x\u2074 + 7, du = 4x\u00b3 dx and du/dx = 4x\u00b3. It rewrites \u222b[4x\u00b3/(x\u2074 + 7)] dx as \u222bdu/u = \u222b(1/u) du, then writes ln|u| + C and ln|x\u2074 + 7| + C. These are the exact displayed symbols and grouping. This note is separate from the raw audio transcript and does not repair its wording or add a derivation."
+      }
+    ],
+    "reason": "Read all four complete English outputs covering240.6186875seconds. Inspected five spread source frames and enlarged237second final board. Separate board note records the visible substitution, differential relation, logarithm and constant only. Raw wording including boundary thanks remains unchanged. The180second cut lacks detected silence and is retained/disclosed as an independent window, not silently joined."
+  },
+  "boardCorrections": [
+    {
+      "second": 237,
+      "text": "The source board at 3:57 displays u = x\u2074 + 7, du = 4x\u00b3 dx and du/dx = 4x\u00b3. It rewrites \u222b[4x\u00b3/(x\u2074 + 7)] dx as \u222bdu/u = \u222b(1/u) du, then writes ln|u| + C and ln|x\u2074 + 7| + C. These are the exact displayed symbols and grouping. This note is separate from the raw audio transcript and does not repair its wording or add a derivation."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "6f4cd081998a8005296a007a4363e38d26d426faf9dfa595b7b5d0203086ea06"
+  }
+}

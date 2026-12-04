@@ -1,0 +1,280 @@
+{
+  "id": "MGJTiljFtiw",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/revision-term-1-ncert-math-class-12/x6a634f0b79812b7f:week-1/x6a634f0b79812b7f:matrices/v/expressing-as-a-sum-of-symmetric-and-skew-symmetric-matrix",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/MGJTiljFtiw.mp4/MGJTiljFtiw.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T19:01:09.653073+00:00",
+  "audioDuration": 393.8336875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 30054,
+      "text": "In this video, we'll learn how to express any given matrix as a sum of a symmetric and a skew symmetric matrix. And for this, we'll leverage these two facts. The first one is A+A' is always symmetric, and the second one is A-A' is always skew symmetric. This is something that we derived in the previous video. Let's have a refresher. For this matrix A, A+A' is symmetric and A-A' is skew symmetric."
+    },
+    {
+      "startTime": 30054,
+      "endTime": 60274,
+      "text": "Let's verify this. If we have A transpose, 1, 2, 3, 1, 2, 3, 2, 4, 6, 2, 4, 6, 5, 2, 1, 5, 2, 1. Now if we add A and A transpose, we get this matrix. We can check that this is actually symmetric. 2, 4, 8, 2, 4, 8, 4, 8, 8, 8, 8, 8, 2 and 8, 8, 2. So this is symmetric. Let's do the same for A-A' if we subtract, we get this matrix and this is a skew symmetric matrix."
+    },
+    {
+      "startTime": 60274,
+      "endTime": 90384,
+      "text": "2 - 4 = 0, -2 = 4 and 0. For all the diagonals we have 0. Here we have 0 - 2 = 4 and here we have 0, 2 and -4. The negatives of these. So this is skew symmetric and this is symmetric. We also have proofs for these. Let's have a look. If B is A + A' we can prove that B' is same as B. So B dash is a plus a dash dash that's a dash plus a dash dash dash dash dash dash dash dash"
+    },
+    {
+      "startTime": 90384,
+      "endTime": 119322,
+      "text": "a dash dash. If we are taking the transpose of the sum, we can take the sum of the transposes. So b dash is equal to a dash plus a. Transpose of transpose is the same matrix. Now look at this. b is a plus a dash and b dash is a dash plus a. Most of them are same which means b and b dash are the same. Similarly we can prove this as well. If we take a matrix c as a minus a dash, we can prove that c dash is the negative of c."
+    },
+    {
+      "startTime": 119322,
+      "endTime": 148726,
+      "text": "So, C dash is A minus A dash dash. That's A dash minus A dash dash. So this is transpose of transpose. This becomes A. C dash is A dash minus A, whereas C is A minus A dash. These two are negatives, which means C dash is negative of C, which means this is a skew symmetric matrix. Now that we have proved these two results, let's use them. So this is A, we have A plus A dash and we have A minus A dash."
+    },
+    {
+      "startTime": 148726,
+      "endTime": 180093,
+      "text": "Let's take half of these two matrices. What's A+A' by 2? That's half of all of these elements. That's 1, 2, 4, 2, 4, 4, 4, 4, 1. Look at this matrix. If A+A' is symmetric, half of it will also be symmetric. We can check that. We don't have to worry about the diagonals. Here we have 2, 2, 4, 4, 4, and 4. So this is still symmetric."
+    },
+    {
+      "startTime": 180093,
+      "endTime": 210569,
+      "text": "The same can be set for a minus a dash by 2. Let's half all of these elements as well. We'll have 0, 0, minus 1, 0, 0, 2, 1, minus 2, and 0. This new matrix is also skew symmetric. We can check that. All the diagonals are 0. Then we have 0 and 0, minus 1 and 1, 2 and minus 2. Negatives of each of these. So this is still skew symmetric. So taking half of this gives us a matrix which is still symmetric."
+    },
+    {
+      "startTime": 210569,
+      "endTime": 239118,
+      "text": "Taking half of this gives us a matrix which is still skew symmetric. Now interestingly we can add these two to get back A. You can see that A+A'/2+A-A'/2 is actually A. A'/2 cancels out and A/2+A/2 will give us A. So we have now broken down A as sum of two matrices. One of them is symmetric and the other one is skew symmetric."
+    },
+    {
+      "startTime": 239118,
+      "endTime": 268994,
+      "text": "So this part is symmetric and this part is skew symmetric. And we can do this with any matrix A. We can find A' add them and take half that will be the symmetric part and we can take A - A' half of it that's going to be the skew symmetric part. Now let's practice. Express as a sum of a symmetric and a skew symmetric matrix. This is the matrix that we are given. B is 2 - 2 - 4 - 1 - 3 4 1 - 2 and - 3."
+    },
+    {
+      "startTime": 268994,
+      "endTime": 299334,
+      "text": "Pause the video, give this a try. Okay. Let's find B' first. So 2-2-4, 2-2-4, -1, 3 and 4, -1, 3 and 4, 1-2-3, 1-2-3. Now we have B and B'. Let's add and subtract them. B plus B' will be the sum of these two. 2 + 2 = 4, -2 form -1, -3 -4, 1 -3, -1, -2, minus 3,"
+    },
+    {
+      "startTime": 299334,
+      "endTime": 330034,
+      "text": "3 3 6 4 minus 2 2 1 minus 4 gives minus 3 minus 2 4 is 2 and minus 3 minus 3 is minus 6 so we have b plus b dash let's half this b plus b dash by 2 this will be the symmetric part 2 3 minus 3 on the diagonals and this side we have minus 1.5 minus 1.5 here we have minus 1.5 here as well we have minus 1.5 1 and 1 so this is symmetric"
+    },
+    {
+      "startTime": 330034,
+      "endTime": 361428,
+      "text": "Now, let's find its skew symmetric part, b minus b dash, that's subtracting b dash from b. This gives us 2 minus 2 is 0, 3 minus 3 is 0, minus 3 minus 3 is also 0, so we have zeros on the diagonals. Here we have minus 2 minus minus 1, that's minus 1, minus 4 minus 1 is minus 5, and 4 minus minus 2 is 6. And on this side we have minus 1 minus minus 2, that's 1, is negative of minus 1. Here we have one minus minus four, that's five."
+    },
+    {
+      "startTime": 361428,
+      "endTime": 393834,
+      "text": "That's negative of minus five. And this is minus two minus four. That's minus six, which is negative of six. So this is skew symmetric. Half of it is also skew symmetric. This is zero minus half minus two and a half. Half zero three. Two and a half minus three and zero. And now we can piece these together. B is equal to this plus this, which means B is equal to this matrix plus this matrix. This is its symmetric part and this is its skew symmetric part."
+    }
+  ],
+  "manifestSha256": "cd4c3f5e6d2f2930b8f1c06fa0a03be3de2cdaa7cb564cca13fa64a6a9b9e359",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "0102a2c184fd85d0abd3ae0cfd3e773496574c2d2e55240d486e98f7f6c3b64b",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "a56cff2bcf18b8b7396db71512949cde38338d67b87c7d45f645eb42c1c6d018",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "1f72ce9dd0a3628cb423c0974fe9ded599f8e446d88833ff90f9b5ac0334d571"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "f4f6c22d19570d29406ccdc8a34ed48f0868317119bb63d52598bbbe02094eb2",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "ddd2d14e96152c86998510616a9eb1f7696f22267a277f1801c2ddb37ae85c1e"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "c5b290b6167a9e054b54e424b36168e429ca7ce2d26ccd8c3c0db682bc8c6aec",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "9c56c9a8986f6021fab4f0c70ff576b292d2292995b83ca3b70241e62b56b43b"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "c6cc67df9d2c633dee4c4a841993fa00f97c09b4cb12b8e52c34a4ac43680a28",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "d0fd8e0383edb4781073632af3185551129f48abc4d0fe6edb6a59e8fbfd08fd"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "eb23072459747eb14f72a863a8f9a1a715b6ed1e8e0e0154cb777f2f5b7f73fd",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "051d94b63e458560f7f8477dc938d20573af8ddcd8c5df169fcab1fcba5035e2"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "2390910dc6b881d26ec8cccd6f1087c36177991b0f0db9fc847052707dbfb46c",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "4113065ca18a91c6a5fb25ad60812baf87c81a90c5a96370e83fe2f7f06369a9"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "235c9e41018abdc7f7328231ac65d1da989eb442ac3934ef6b814a96b4683547",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "93984a7ecd7ce5e0244d7277768ebb9a85bdd63afc7cde0e2acd3fa4a591a979"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "9982203a2c9b3d8b66af6258205cfe06415025f042cc8d1590afa42254c6bc32",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "d280342022be10e5e14a9fc9b1425488b6c7898f7d7af611416d8cf902b812a3"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "127abf2e0f1f9a4b0d46867b85dfb8063fbde55f6241ba2de64cc162db7ef83c",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "4aad226d6016a53a441301290ee161ccbdba4269501e1cc661d95a6e7538915d"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "c76bac4baf50379ad52b0263df67213d5846560232a6e308e53228260b62f293",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "f9fece1bd8ad479b66b4370f1fa9e9023852dce6f544ebacdaf0c5ad0982e0f0"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "488895c4ce925f8e3399d07cb2d0d023664fdf7b6cb220f18674b4ca38e2ee28",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "82f291602aad988ab26b8cbdadb0db9ed2899da46ebaa37420680359c42fa68f"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "1c680e22c31940f95199a7dc3b644fd25b35a9c5dcf800b98beef4e9c479e772",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "4bcdc3dd37ce24279153b0d7e9ff9d9bc815f086a90ba1a62110195584943cd0"
+      },
+      {
+        "rawFile": "local-chunk-012.json",
+        "rawSha256": "adc61f30ec7cb1be5886c1a8af774f30f2b404586a4551ef594caa6704e6252f",
+        "audioFile": "chunk-012.wav",
+        "audioSha256": "2bb06c6baace47bf25aad7c2b0adf305813b3fe01018254ea2a3c39722d66168"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "MGJTiljFtiw",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/MGJTiljFtiw.mp4/MGJTiljFtiw.mp4",
+    "sourceVideoSha256": "30a6aeb262303d1a2c37041a6740fe64ffc10a1e457cfb839c090e2d2fa5c296",
+    "checkedAt": "2026-11-24T19:01:09.635567+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "a56cff2bcf18b8b7396db71512949cde38338d67b87c7d45f645eb42c1c6d018",
+      "local-chunk-001.json": "f4f6c22d19570d29406ccdc8a34ed48f0868317119bb63d52598bbbe02094eb2",
+      "local-chunk-002.json": "c5b290b6167a9e054b54e424b36168e429ca7ce2d26ccd8c3c0db682bc8c6aec",
+      "local-chunk-003.json": "c6cc67df9d2c633dee4c4a841993fa00f97c09b4cb12b8e52c34a4ac43680a28",
+      "local-chunk-004.json": "eb23072459747eb14f72a863a8f9a1a715b6ed1e8e0e0154cb777f2f5b7f73fd",
+      "local-chunk-005.json": "2390910dc6b881d26ec8cccd6f1087c36177991b0f0db9fc847052707dbfb46c",
+      "local-chunk-006.json": "235c9e41018abdc7f7328231ac65d1da989eb442ac3934ef6b814a96b4683547",
+      "local-chunk-007.json": "9982203a2c9b3d8b66af6258205cfe06415025f042cc8d1590afa42254c6bc32",
+      "local-chunk-008.json": "127abf2e0f1f9a4b0d46867b85dfb8063fbde55f6241ba2de64cc162db7ef83c",
+      "local-chunk-009.json": "c76bac4baf50379ad52b0263df67213d5846560232a6e308e53228260b62f293",
+      "local-chunk-010.json": "488895c4ce925f8e3399d07cb2d0d023664fdf7b6cb220f18674b4ca38e2ee28",
+      "local-chunk-011.json": "1c680e22c31940f95199a7dc3b644fd25b35a9c5dcf800b98beef4e9c479e772",
+      "local-chunk-012.json": "adc61f30ec7cb1be5886c1a8af774f30f2b404586a4551ef594caa6704e6252f"
+    },
+    "retainedTextSha256": "215d600934f0e306eef144272afddb21ce046e54e62eeafd0dde0d56535d75b1",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "303d614dbc0aa1a687bf341836557cbab90fcab2f6c04693cc96498ea44fa2bd"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "072426877b63a018847f124d8d4078f4d8b3ad01e4d6bddd5aaf4e8bb468d130"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "9aa1b04e51be759c47437c3e925bcc2533ea599f60623056b196e96d9a1d3bb5"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "c3256794016cc48a5715a973068fd25f1e8e9d8552821f7d74492cfd2bc7ec36"
+      },
+      {
+        "second": 145,
+        "file": "review-145.png",
+        "sha256": "acdd575e3c0032fe8911385851559d79fdf7555677ab25a53ab6af696eb617d2"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "efe367ed2573868431528aea649193be05ab34f293e8eccd3bb3aef47b61ee2f"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "e6885b7a2dd3e9637bbd08d2e68bd422e5e757df4086859f81c4c90e54789d1f"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "d4126d51e3910b0c4bb1a73f5bfcbf921285e5c540b25f8b44793bfa8ee66587"
+      },
+      {
+        "second": 393,
+        "file": "review-393.png",
+        "sha256": "7a774644326bcf0fae6569d84f3bf616ac1b264b3249fc78a7c94ac76c1984a8"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 135,
+        "text": "A prime denotes transpose, not a derivative. Matrix rows are separated by semicolons here. The source has A=[1,2,3;2,4,6;5,2,1] and A\u2032=[1,2,5;2,4,2;3,6,1]. It displays A+A\u2032=[2,4,8;4,8,8;8,8,2] and A\u2212A\u2032=[0,0,\u22122;0,0,4;2,\u22124,0]. For the proof, if B=A+A\u2032, then B\u2032=(A+A\u2032)\u2032=A\u2032+(A\u2032)\u2032=A\u2032+A=B. If C=A\u2212A\u2032, then C\u2032=(A\u2212A\u2032)\u2032=A\u2032\u2212(A\u2032)\u2032=A\u2032\u2212A; the source explains that this is \u2212C. These are transpose operations on the entire parenthesized expressions."
+      },
+      {
+        "second": 240,
+        "text": "The decomposition shown is A=(A+A\u2032)/2+(A\u2212A\u2032)/2. Each denominator 2 applies to the entire matrix sum or difference. The symmetric part on the board is [1,2,4;2,4,4;4,4,1]; the skew-symmetric part is [0,0,\u22121;0,0,2;1,\u22122,0]. The source labels the first still symmetric and the second still skew symmetric. The two A\u2032 terms cancel in their sum, leaving A."
+      },
+      {
+        "second": 393,
+        "text": "The practice matrix is B=[2,\u22122,\u22124;\u22121,3,4;1,\u22122,\u22123]. Its middle diagonal entry is +3. The displayed transpose is B\u2032=[2,\u22121,1;\u22122,3,\u22122;\u22124,4,\u22123]. The board gives B+B\u2032=[4,\u22123,\u22123;\u22123,6,2;\u22123,2,\u22126] and B\u2212B\u2032=[0,\u22121,\u22125;1,0,6;5,\u22126,0]. The final symmetric part is (B+B\u2032)/2=[2,\u22121.5,\u22121.5;\u22121.5,3,1;\u22121.5,1,\u22123], and the skew-symmetric part is (B\u2212B\u2032)/2=[0,\u22120.5,\u22122.5;0.5,0,3;2.5,\u22123,0]. B is displayed as their sum. The row groupings and signs here preserve the source boards rather than the raw speech output\u2019s repeated or run-together numbers."
+      }
+    ],
+    "reason": "Read all thirteen complete unchanged English recognition windows covering 393.8336875 seconds. Independently checked opening source audio as English. Inspected spread frames and full135/145/240/393 boards. Separate source-board notes preserve transposes, proof grouping, full-matrix division, row order, signed entries and both displayed decompositions. Raw words unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 135,
+      "text": "A prime denotes transpose, not a derivative. Matrix rows are separated by semicolons here. The source has A=[1,2,3;2,4,6;5,2,1] and A\u2032=[1,2,5;2,4,2;3,6,1]. It displays A+A\u2032=[2,4,8;4,8,8;8,8,2] and A\u2212A\u2032=[0,0,\u22122;0,0,4;2,\u22124,0]. For the proof, if B=A+A\u2032, then B\u2032=(A+A\u2032)\u2032=A\u2032+(A\u2032)\u2032=A\u2032+A=B. If C=A\u2212A\u2032, then C\u2032=(A\u2212A\u2032)\u2032=A\u2032\u2212(A\u2032)\u2032=A\u2032\u2212A; the source explains that this is \u2212C. These are transpose operations on the entire parenthesized expressions."
+    },
+    {
+      "second": 240,
+      "text": "The decomposition shown is A=(A+A\u2032)/2+(A\u2212A\u2032)/2. Each denominator 2 applies to the entire matrix sum or difference. The symmetric part on the board is [1,2,4;2,4,4;4,4,1]; the skew-symmetric part is [0,0,\u22121;0,0,2;1,\u22122,0]. The source labels the first still symmetric and the second still skew symmetric. The two A\u2032 terms cancel in their sum, leaving A."
+    },
+    {
+      "second": 393,
+      "text": "The practice matrix is B=[2,\u22122,\u22124;\u22121,3,4;1,\u22122,\u22123]. Its middle diagonal entry is +3. The displayed transpose is B\u2032=[2,\u22121,1;\u22122,3,\u22122;\u22124,4,\u22123]. The board gives B+B\u2032=[4,\u22123,\u22123;\u22123,6,2;\u22123,2,\u22126] and B\u2212B\u2032=[0,\u22121,\u22125;1,0,6;5,\u22126,0]. The final symmetric part is (B+B\u2032)/2=[2,\u22121.5,\u22121.5;\u22121.5,3,1;\u22121.5,1,\u22123], and the skew-symmetric part is (B\u2212B\u2032)/2=[0,\u22120.5,\u22122.5;0.5,0,3;2.5,\u22123,0]. B is displayed as their sum. The row groupings and signs here preserve the source boards rather than the raw speech output\u2019s repeated or run-together numbers."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "215d600934f0e306eef144272afddb21ce046e54e62eeafd0dde0d56535d75b1"
+  }
+}

@@ -1,0 +1,524 @@
+{
+  "captionTracks": [
+    {
+      "kind": "asr",
+      "languageCode": "en",
+      "name": {
+        "simpleText": "English (auto-generated)"
+      }
+    }
+  ],
+  "capturedAt": "2026-11-23T09:55:33.416Z",
+  "duration": "932",
+  "kind": "YouTube auto-generated captions",
+  "panel": "\n  \n  \n  \n  \n    \n      Transcript\n      \n    \n    \n    \n  \n  \n  \n  \n  \n  \n\n\n\n\n\n\n  \n    \n      \n    \n    \n      \n    \n  \n\n  \n    \n      \n    \n    \n      \n    \n  \n\n  \n    \n      \n    \n    \n      \n    \n  \n\n  \n    \n      \n    \n    \n      \n    \n  \n\n\n\n\n\n",
+  "segments": [
+    {
+      "text": "We're first exposed to the idea of a slope of a line early on in our algebra careers, but I figure it never hurts to review it a bit. So, let me draw some",
+      "time": "0:00"
+    },
+    {
+      "text": "axis. That is my y-axis. Maybe I should call it my f of x-axis. y is equal to f",
+      "time": "0:09"
+    },
+    {
+      "text": "ofx. Let me draw my x-axis just like that. That is my x-axis.",
+      "time": "0:16"
+    },
+    {
+      "text": "And let me draw a line. Let me draw a line like this.",
+      "time": "0:23"
+    },
+    {
+      "text": "And what we want to do is remind ourselves how do we find the slope of that line.",
+      "time": "0:28"
+    },
+    {
+      "text": "And what we do is we take two points on the line.",
+      "time": "0:37"
+    },
+    {
+      "text": "So let's say we take this point right here. Let's say that that is the point x is equal to a. And then what would this",
+      "time": "0:42"
+    },
+    {
+      "text": "be? This would be the point f of a where the function is going to be some line.",
+      "time": "0:49"
+    },
+    {
+      "text": "We could write f of x is going to be equal to mx plus b. We don't know what m and b are. But this is all a little bit",
+      "time": "0:55"
+    },
+    {
+      "text": "of review. So this is a and then the y value is what happens to the function when you evaluated it at a. So that's",
+      "time": "1:03"
+    },
+    {
+      "text": "that point right there. And then we could take another point on this line. Let's say we take point b right there.",
+      "time": "1:10"
+    },
+    {
+      "text": "And then this coordinator up here is going to be the point b f of b, right? because this is just the",
+      "time": "1:16"
+    },
+    {
+      "text": "point when you evaluate the function at B. You put B in here, you're going to get that point right there. So let me just draw a little line right there. So",
+      "time": "1:24"
+    },
+    {
+      "text": "that is f of B right there. Actually, let me make it clear that this coordinate right is the point A, F of A.",
+      "time": "1:32"
+    },
+    {
+      "text": "So how do we find the slope between these two points or more generally of this entire line? Because hold the slope is consistent the whole way through it.",
+      "time": "1:40"
+    },
+    {
+      "text": "And we know that once we find the slope, that's actually going to be the value of this m. That's all a review of your algebra. But how do we do it? Well, a",
+      "time": "1:48"
+    },
+    {
+      "text": "couple of ways to think about it. Slope is equal to rise over run.",
+      "time": "1:56"
+    },
+    {
+      "text": "You might have seen that when you first learned algebra. Or another way of writing it, it's change in y over change",
+      "time": "2:05"
+    },
+    {
+      "text": "in x. So let's figure out what the change in y over the change in x is for this particular case. So the change in y",
+      "time": "2:12"
+    },
+    {
+      "text": "is equal to what? Well, let's just take you can take this guy as being the first point or that guy as being the first",
+      "time": "2:21"
+    },
+    {
+      "text": "point. But since this guy has a larger x and a larger y, let's start with him.",
+      "time": "2:28"
+    },
+    {
+      "text": "The change in y between that guy and that guy is this distance right here. So let me draw a little triangle. That distance right there is a change in y.",
+      "time": "2:34"
+    },
+    {
+      "text": "Or I could just transfer it to the y-axis. This is the change in y. That is your change in y, that distance. So what",
+      "time": "2:44"
+    },
+    {
+      "text": "is that distance? It's f of b minus f of a. So it equals f of b minus f of a.",
+      "time": "2:50"
+    },
+    {
+      "text": "That is your change in y.",
+      "time": "3:00"
+    },
+    {
+      "text": "Now what is your change in x? The slope is change in y over change in x. So what our change in X? What's this distance?",
+      "time": "3:03"
+    },
+    {
+      "text": "Remember, we're taking this to be the first point. So we took its Y minus the other points Y.",
+      "time": "3:11"
+    },
+    {
+      "text": "So to be consistent, we're going to have to take this point X minus this point X.",
+      "time": "3:17"
+    },
+    {
+      "text": "So this point's X coordinate is B. So it's going to be B minus A.",
+      "time": "3:21"
+    },
+    {
+      "text": "And just like that, if you knew the equation of this line or if you had the coordinates of these two points, you would just plug them in right here and you would get your slope.",
+      "time": "3:30"
+    },
+    {
+      "text": "That straightforward. And that comes straight out of your algebra 1 class.",
+      "time": "3:40"
+    },
+    {
+      "text": "And let me just just to make sure it's concrete for you. If this was the point 2, 3",
+      "time": "3:45"
+    },
+    {
+      "text": "and let's say that this up here was the point 5, 7. Then if we wanted to find",
+      "time": "3:54"
+    },
+    {
+      "text": "the slope of this line, we would do 7 - 3.",
+      "time": "4:01"
+    },
+    {
+      "text": "That would be our change in y. This would be 7 and this would be 3.",
+      "time": "4:06"
+    },
+    {
+      "text": "And then we do that over 5 minus 2 because this would be a five and this",
+      "time": "4:11"
+    },
+    {
+      "text": "would be a two and so this would be your change in x 5 - 2. So 7 - 3 is 4 and 5 - 2 is 3.",
+      "time": "4:18"
+    },
+    {
+      "text": "So your slope would be 4 over 3. Now let's see if we can generalize this.",
+      "time": "4:28"
+    },
+    {
+      "text": "And this is what the new concept that we're going to be learning as we delve into calculus. Let's see if we can generalize this somehow to a curve.",
+      "time": "4:34"
+    },
+    {
+      "text": "So let's say I have a curve. We have to have a curve before we can generalize it to a curve. Let me scroll down a little.",
+      "time": "4:43"
+    },
+    {
+      "text": "Well, actually I want to leave this up here. Show you the similarity. Let's say I have I'll keep it pretty general right now.",
+      "time": "4:49"
+    },
+    {
+      "text": "Let's say I have a curve. I'll make it a familiar looking curve.",
+      "time": "4:56"
+    },
+    {
+      "text": "Let's say it's the curve y is equal to x^2 which looks something like that.",
+      "time": "5:01"
+    },
+    {
+      "text": "and I want to find the slope.",
+      "time": "5:08"
+    },
+    {
+      "text": "Let's say I want to find the slope at some point.",
+      "time": "5:11"
+    },
+    {
+      "text": "And actually before even talking about it, let's even think about what it means to find the slope of a curve. Here the slope was the same the whole time, right? But",
+      "time": "5:15"
+    },
+    {
+      "text": "on a curve, your slope is changing. And just to get an intuition for that means is what's the slope over here? Your slope over here is the slope of the tangent line.",
+      "time": "5:24"
+    },
+    {
+      "text": "The line just barely touches it. That's the slope over there. It's a negative slope. Then over here, your slope is still negative, but it's a little bit less negative. It goes like that. I",
+      "time": "5:33"
+    },
+    {
+      "text": "don't know if I did that, drew that. Let me do it in a different color. Let me do it in purple. So over here, your slope is slightly less negative. It's a",
+      "time": "5:42"
+    },
+    {
+      "text": "slightly less downward sloping line. And then when you go over here at the zero point right here,",
+      "time": "5:50"
+    },
+    {
+      "text": "your slope is pretty much flat because the horizontal line y= 0 is tangent to this curve. And then as you go to more",
+      "time": "5:57"
+    },
+    {
+      "text": "positive x's then your slope starts increasing. I'm trying to draw a tangent line.",
+      "time": "6:05"
+    },
+    {
+      "text": "And here it's increasing even more. It's increased even more. So your slope is changing the entire time. And this is kind of the big change that happens when",
+      "time": "6:11"
+    },
+    {
+      "text": "you go from a line to a curve. A line your slope is the same the entire time.",
+      "time": "6:19"
+    },
+    {
+      "text": "You could take any two points of a line, take the change in y over the change in x, and you get the slope for the entire",
+      "time": "6:24"
+    },
+    {
+      "text": "line. But as you can see already, it's going to be a little bit more nuanced when we do it for a curve because it depends what point we're talking about.",
+      "time": "6:31"
+    },
+    {
+      "text": "We can't just say what is the slope for this curve. The slope is different at every point along the curve. It changes.",
+      "time": "6:40"
+    },
+    {
+      "text": "If we go up here, it's going to be even steeper. It's going to look something like that. So let's let's try a bit of an experiment. And I know how this",
+      "time": "6:46"
+    },
+    {
+      "text": "experiment turns out. So it won't be too much of a risk. Let me draw better than that. So that is my axis and that's my x-axis.",
+      "time": "6:54"
+    },
+    {
+      "text": "Let's call this we can call this y or we can call this the f of x-axis either way.",
+      "time": "7:08"
+    },
+    {
+      "text": "And let me draw my curve again.",
+      "time": "7:15"
+    },
+    {
+      "text": "And I I'll just draw it in the positive coordinate like that. That's my curve.",
+      "time": "7:19"
+    },
+    {
+      "text": "And what if I want to find the slope right there? What can I do? Well, based on our definition of a slope, we need two points to find a slope. Right here,",
+      "time": "7:25"
+    },
+    {
+      "text": "I don't know how to find the slope with one point.",
+      "time": "7:33"
+    },
+    {
+      "text": "So, let's just call this point right here. That's going to be X.",
+      "time": "7:37"
+    },
+    {
+      "text": "We're going to be general. This is going to be our point X. But to find our slope, according to our traditional algebra, one definition of a slope, we",
+      "time": "7:44"
+    },
+    {
+      "text": "need two points. So, let's get another point in here. Let's just take a slightly larger version of this X. So",
+      "time": "7:51"
+    },
+    {
+      "text": "let's say we want to take actually let's do it even further out just because it's going to get messy otherwise. So let's",
+      "time": "7:58"
+    },
+    {
+      "text": "say we we have this point right here and the difference it's just h bigger than X or actually instead of saying h bigger",
+      "time": "8:05"
+    },
+    {
+      "text": "let's just well let me just say h bigger. So this is X + H. That's what that point is right there. So what going to be their corresponding y-coordinates",
+      "time": "8:14"
+    },
+    {
+      "text": "on the curve? Well, this is the curve of y is equal to f ofx.",
+      "time": "8:22"
+    },
+    {
+      "text": "So this point right here is going to be f of our particular x right here. And maybe to show you that",
+      "time": "8:27"
+    },
+    {
+      "text": "I'm taking a particular x, maybe I'll do a little zero here. This is x knot. This is x + h. This is is f of x knot. And then what is this going to be up here?",
+      "time": "8:34"
+    },
+    {
+      "text": "this point up here, that point up here, its y-coordinate is going to be f of f",
+      "time": "8:46"
+    },
+    {
+      "text": "of this x coordinate, which I shifted over a little bit. It's right there. f of this x coordinate, which is f of x +",
+      "time": "8:54"
+    },
+    {
+      "text": "h. That's its y-coordinate. So, what is the slope going to be between these two points that are relatively close to each other? Remember, this isn't going to be",
+      "time": "9:02"
+    },
+    {
+      "text": "the slope just at this point. This is the slope of the line between these two points. And if I were to actually draw",
+      "time": "9:10"
+    },
+    {
+      "text": "it out, it would actually be a seeant line between to the curves. So it would intersect the curve twice. Once at this point, once at this point. You can't see",
+      "time": "9:18"
+    },
+    {
+      "text": "it. If I blew it up a little bit, it would look something like this.",
+      "time": "9:26"
+    },
+    {
+      "text": "This is our coordinate x f of x knot.",
+      "time": "9:33"
+    },
+    {
+      "text": "And up here is our coordinate for this point which would be the x coordinate would be x + h.",
+      "time": "9:39"
+    },
+    {
+      "text": "And the y-coordinate would be f of x + h. Just whatever this function is, we're evaluating it at this x coordinate. That's all it is.",
+      "time": "9:47"
+    },
+    {
+      "text": "So these are the two points. So maybe a good start is to just say, hey, what is the slope of this second line? And just like we did in the previous example, you",
+      "time": "9:56"
+    },
+    {
+      "text": "find the change in y and you divide that by your change in x.",
+      "time": "10:04"
+    },
+    {
+      "text": "Let me draw it here. Your change in y would be that right here. Change in y.",
+      "time": "10:10"
+    },
+    {
+      "text": "And then your change in x would be that right there. So what is the slope going to be of the second line?",
+      "time": "10:14"
+    },
+    {
+      "text": "The slope is going to be equal to let's start with this point up here just because it seems to be larger. So we want a change in y. So this value right",
+      "time": "10:21"
+    },
+    {
+      "text": "here, this y value is f of x knot plus h. I just evaluated this guy up here.",
+      "time": "10:30"
+    },
+    {
+      "text": "Looks like a fancy term, but all it means is look the slightly larger x evaluate its y-coordinate where the curve is at that value of x. So that is",
+      "time": "10:36"
+    },
+    {
+      "text": "going to be so the change in y is going to be f of x kn plus h. That's just the y-coordinate up here minus this",
+      "time": "10:45"
+    },
+    {
+      "text": "y-coordinate over here. So minus f of x knot.",
+      "time": "10:54"
+    },
+    {
+      "text": "So that equals our change in y and you want to divide that by your change in x.",
+      "time": "11:00"
+    },
+    {
+      "text": "So what is this? This is the larger x value. We started with this coordinate.",
+      "time": "11:09"
+    },
+    {
+      "text": "So so we start with its xcoordinate. So it's x + h minus this x coordinate. Well, we just",
+      "time": "11:13"
+    },
+    {
+      "text": "picked a general number. It's x knot. So that is over your change in x just like that. So this is the slope of the secant",
+      "time": "11:21"
+    },
+    {
+      "text": "line. We still haven't answered what the slope is right at that point. But maybe this will help us get there if we simplify this. So let me write it down like this.",
+      "time": "11:30"
+    },
+    {
+      "text": "The slope of the second let me write that properly.",
+      "time": "11:40"
+    },
+    {
+      "text": "The slope of the second line is equal to the value of the function at this point.",
+      "time": "11:46"
+    },
+    {
+      "text": "f of x knot plus h minus the value of the function here minus f of x knot. So",
+      "time": "11:53"
+    },
+    {
+      "text": "that just tells us the change in y. It's the exact same definition of slope we've always used over the change in x. And we",
+      "time": "12:01"
+    },
+    {
+      "text": "can simplify this. We have x + h - x. So x knot min - x knot cancel out. So you",
+      "time": "12:08"
+    },
+    {
+      "text": "have that over h. So this is equal to our change in y over change in x.",
+      "time": "12:15"
+    },
+    {
+      "text": "Fair enough. But I started off saying I want to find the slope of the line at that point at this point right here.",
+      "time": "12:20"
+    },
+    {
+      "text": "This is the zoomed out version of it. So what can I do? Well, I defined second point here as just the first point plus some h.",
+      "time": "12:27"
+    },
+    {
+      "text": "And we have something in our toolkit called a limit. This h is just a general number. It could be 10. It could be 2.",
+      "time": "12:37"
+    },
+    {
+      "text": "It could be 0.02. It could be 1 * 10 to the -100. It could be an arbitrarily small number. So what happens? What",
+      "time": "12:45"
+    },
+    {
+      "text": "would happen at least theoretically if I were take the limit as h approaches zero. So you know first maybe h is this",
+      "time": "12:53"
+    },
+    {
+      "text": "fairly large number over here. And then if I take h a little bit smaller then I'd be finding the slope of this secant line. If I took h to be even a little",
+      "time": "13:01"
+    },
+    {
+      "text": "bit smaller, I'd be finding the slope of that secant line. If h is a little bit smaller, I'd be finding the slope of that line. So, as h approaches zero,",
+      "time": "13:10"
+    },
+    {
+      "text": "I'll be getting closer and closer to finding the slope of the line right at my point in question. Obviously, if h is a large number, my seeant line is going",
+      "time": "13:17"
+    },
+    {
+      "text": "to be way off from the slope at exactly that point right there. But if h is 0",
+      "time": "13:26"
+    },
+    {
+      "text": "01, if it's an infinite decimally small number, then I'm going to get pretty close. So what happens if I take the",
+      "time": "13:34"
+    },
+    {
+      "text": "limit as h approaches zero of this? So the limit as h",
+      "time": "13:40"
+    },
+    {
+      "text": "approaches zero of my second slope of",
+      "time": "13:47"
+    },
+    {
+      "text": "f of x plus h - f of x. That was my change in y over h which is my change in",
+      "time": "13:53"
+    },
+    {
+      "text": "x. And now just to clarify something and sometimes you'll see it in different calculus books. Sometimes instead of an",
+      "time": "14:01"
+    },
+    {
+      "text": "h they'll write a delta x here where this second point would have been defined as x plus delta x and then this",
+      "time": "14:09"
+    },
+    {
+      "text": "would have simplified to just delta x over there. And we'd be taking the limit as delta x approaches zero. The exact same thing h delta x doesn't matter.",
+      "time": "14:17"
+    },
+    {
+      "text": "We're taking h as the difference between one x point and then the higher x point.",
+      "time": "14:27"
+    },
+    {
+      "text": "And then we're just going to take the limit as that approaches zero. We could have called that delta x just as easily.",
+      "time": "14:31"
+    },
+    {
+      "text": "But I'm going to call this thing which equals the slope of the tangent line. And it does equal the slope of the",
+      "time": "14:37"
+    },
+    {
+      "text": "tangent line. I'm going to call this the derivative of f. Let me write that down.",
+      "time": "14:45"
+    },
+    {
+      "text": "And uh I'm going to say that this is equal to frime of x. And this is going to be another function because remember",
+      "time": "14:54"
+    },
+    {
+      "text": "the slope changes at every x value. No matter what x value you pick, the slope is going to be different. Doesn't have",
+      "time": "15:03"
+    },
+    {
+      "text": "to be. But the way I drew this curve, it is different. It can be different. So now you give me an x value in here. I'll apply this formula over here. And then I can tell you the slope at that point.",
+      "time": "15:10"
+    },
+    {
+      "text": "And it all seems very confusing and maybe abstract at this point. In the next video, I'll actually do an example of calculating a slope and it'll make it everything a little bit more concrete.",
+      "time": "15:21"
+    }
+  ],
+  "sourceUrl": "https://www.youtube.com/watch?v=br00fTcCnrA",
+  "title": "Formal definition of the derivative as a limit | Grade 11 | Physics | Khan Academy (IN accent)",
+  "videoId": "br00fTcCnrA"
+}

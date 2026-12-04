@@ -1,0 +1,80 @@
+{
+  "id": "tdDdCodCnEQ",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/karnataka-bridge-course-class-12th-physics/x314b60cd774aae75:magnetic-effects-of-current/x314b60cd774aae75:magnetism-i/v/magnetic-effect-of-electric-current-intro",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/tdDdCodCnEQ.mp4/tdDdCodCnEQ.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-23T16:40:15.483269+00:00",
+  "audioDuration": 32.8205,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 32821,
+      "text": "What is common in washing machines, fans and electric cars? They all use electricity to push on things and make them move. But electricity is just moving electrons. And these electrons are so so tiny. How can these super light microscopic electrons push on such huge things? That's what we will find out in this chapter. So let's start learning."
+    }
+  ],
+  "manifestSha256": "5eb1fd043609dec0bdd8e37e2f5b2ed86371e99bd89a9966c0c6a67c0ce61658",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "0a0b4b4b6c83758eabafebec8fa6577fd4cf45f68f606e0fbdde4678f7944b78",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "be1199e27f1c4d963f2b1ee71912264ea40a0446c1d8f37df030216a9dc2dd1a",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "0a0b4b4b6c83758eabafebec8fa6577fd4cf45f68f606e0fbdde4678f7944b78"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "tdDdCodCnEQ",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/tdDdCodCnEQ.mp4/tdDdCodCnEQ.mp4",
+    "sourceVideoSha256": "7a7a85bce3652b3d35953eb418f9f9c214ccf6c7b20edc72a88165d278fa11aa",
+    "checkedAt": "2026-11-23T16:40:15.479273+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "be1199e27f1c4d963f2b1ee71912264ea40a0446c1d8f37df030216a9dc2dd1a"
+    },
+    "retainedTextSha256": "156fd95f745d26f3bae732642983b7de3492accc9683b36b8cbfa038df4a8df1",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "c99f3eb488028bf6e3d89a60c00b22731668889e50586783d993db1758d74240"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "9ac0a93a0514e98a8a19c351d82c08b2fdef91b5a6816c5cbc1eb3de3b670417"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "e5c40691182692c555bcbd67e5c93e7256e8e1b3cac882a65abb334c433fcc36"
+      },
+      {
+        "second": 31,
+        "file": "review-31.png",
+        "sha256": "d27ce5767992fb9118b5f53fe40529683bb37726c4794e7d4ab16ced3038f97b"
+      }
+    ],
+    "corrections": [],
+    "reason": "Read the complete single English decoder output, covering the entire32.8205second source, and inspected four spread source frames. The illustrations match the washing machine, electric car, fan and electron-motion introduction. No mathematical notation correction or additional explanation is added. All raw words are unchanged."
+  },
+  "boardCorrections": [],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "156fd95f745d26f3bae732642983b7de3492accc9683b36b8cbfa038df4a8df1"
+  }
+}

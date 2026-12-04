@@ -1,0 +1,147 @@
+{
+  "id": "vfgmiXnv-Eo",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/ka-biology-grade-12/x406cf103e0507862:in-in-evolution/x406cf103e0507862:in-in-evolution-and-natural-selection/v/ape-clarification-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/vfgmiXnv-Eo.mp4/vfgmiXnv-Eo.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T21:49:25.714419+00:00",
+  "audioDuration": 50.7306875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 50731,
+      "text": "In the first video on evolution, I drew something that I called an ape. And then I drew a tail on it. And what I want to do in this video is clarify that that was absolutely wrong. Apes have no tails. And it's actually one of the main distinguishing characteristics of apes. There's obviously other primates that also have no tails. But apes definitely have no tails. And just to clarify, there's kind of two families within apes. And their common names are the lesser apes and the great apes. And the lesser apes are things like gibbons. And the great apes are things like chimpanzees and gorillas and me, human beings. So these right here, these are the great apes. And clearly this great ape right here did not have a great sense of style in 1994. And really didn't feel the need to have a haircut."
+    }
+  ],
+  "manifestSha256": "8f9bbc9d0c5c76a538d68e0c4b8d8a7095ada5b987f18339fdb53f21f4d6b21a",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "03667f3e158103535a61b26e0d92dbbd4029e0b499bf93a401bf035536b2f66f",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "3cae4d1367b35357e232e664afa81bb8c598fb5d7f904e2c69f90a2f683b74c7",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "03667f3e158103535a61b26e0d92dbbd4029e0b499bf93a401bf035536b2f66f",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "vfgmiXnv-Eo",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/vfgmiXnv-Eo.mp4/vfgmiXnv-Eo.mp4",
+    "sourceVideoSha256": "bfafdaf745a2edbf5757bf63af22500a779592d25481e8dfcbc70763fddcc68c",
+    "checkedAt": "2026-11-28T21:49:25.714419+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "3cae4d1367b35357e232e664afa81bb8c598fb5d7f904e2c69f90a2f683b74c7"
+    },
+    "retainedTextSha256": "885b7a50e6050a3299a0c5575757cbbc55f248b19cfd5cbac4c0debca2c0f5ee",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "4e69122bcc9cd24f14a2f518eed7575808ae8b21b60c38d59b7e3a3008c9cf3e"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "72284926ad0c2625ec5902a7c62bf768510a4dc00b973fa9153f0e8b682e4a04"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "96bf935d3100f64a2388603a5928d97288aaf44f58ce236869a1a07483cc8e0b"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "a0f663c70bbb2e1ee9c4cfe4332fbe58c14591e7dc8d6f1063b8495cbb97dddc"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "9b6d232a12821aabfe5381485fa669cbe09cead1ef57617a07713dbde439dd9d"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "426eea2972cc9451bc0999b8e38b7974420db2245af11e8e0835e3ca320d4cb8"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "97bcf6a35e496377b933f8b88bd46f41372bb36dcefae3ad7e34854fc4d68ddc"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "431f1060b6f59afc3708e3fe14bb93abcf48a598e6e27620c5b47a00edc001bb"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "ed6599f587e61bc2d256e345ef6dce99deb10ba5982857ff05d8986c1a4ed8fc"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "5d10ffa177564d755f3eaa0edd0d6001c639045424063e23b486aa5c7ccab6a6"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "e3bf64e7e4036cff5a1a6ad96e192a2467a87ff85781267ae124b776eaecf9dd"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "852bed7107775518cdb4127120639dc61a45e5e8f8ecd3ba1ca6ba629e6f1c41"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "0ba389b5fcfecebd19f588cccf6da920fc65280ad7cd3551711c362e88c5124b"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "45c6bb9802794760b68c999c5783d3a69081cfd7b13171e40602b7c595218f84"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "14f74b1e75dea147408cd765bbaf6025c45ea98b4a49ec4bfd209e458a35d803"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "4c4f30311fede85f5e4311665d587b49c418b09116c8efd8ccbd3c0cefa1b828"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "d1af8dfd6f83fa76ac5172c8924568c405b004b3a28bad3f07f55fa2a14749c4"
+      }
+    ],
+    "reason": "Full 50.731-second source audio independently rendered and compared with the complete unchanged turbo window. All instructional claims and terms match, including the ape tail correction, lesser and great ape examples, and closing 1994 joke. Seventeen source frames inspected showing gibbon, chimpanzee, gorilla and human images, and original annotations. No text patches, repairs, or omissions. First-choice decoder, no alternative attempted."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "885b7a50e6050a3299a0c5575757cbbc55f248b19cfd5cbac4c0debca2c0f5ee"
+  }
+}

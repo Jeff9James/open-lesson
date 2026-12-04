@@ -1,0 +1,208 @@
+{
+  "id": "s86CfOGB8ic",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:probability-ncert-new/x6f66cbee9a2f805b:bayes-theorem-proofs/v/bayes-theorem-tree-diagrams-and-notations",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/s86CfOGB8ic.mp4/s86CfOGB8ic.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T02:21:25.960941+00:00",
+  "audioDuration": 286.650375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 28496,
+      "text": "In the previous few videos, we've been solving problems of Bayes' theorem using the tree diagram approach. But in the last video, we derived the Bayes' theorem and the total probability theorem. In this video, we'll realize that both of these mean exactly the same thing. Let's see that in action using an example. Here's a problem. Bag 1 contains 3 red and 4 black balls, while another bag 2 contains 5 red and 6 black balls. One ball is drawn at random from one of the bags and it is found to be red."
+    },
+    {
+      "startTime": 28496,
+      "endTime": 59904,
+      "text": "Find the probability that it is drawn from bag two. Pause the video. Try this out. Okay. So we start and then we have two options. Either we pick bag one or we pick bag two. Both of these bags have red and black balls. So if we pick a ball at random, we can either get a red ball or a black ball. Same is the case here. We can either get a red ball or a black ball. Now this is our tree diagram. Let's put in some probabilities. What's the probability that we pick bag one? Because both of these bags are equally likely to be picked. This is half and half."
+    },
+    {
+      "startTime": 59904,
+      "endTime": 88874,
+      "text": "Now, given that we have bag 1, what's the probability that we pick a red ball? Bag 1 has 3 red out of 7 total. So, the probability here is going to be 3/7, which means the probability here is going to be 4/7. Bag 2 has 5 red out of 11 total balls. This means probability here is going to be 5/11, which means probability here is going to be 6/11. So, these are the probabilities. The question says that the ball drawn is found to be red."
+    },
+    {
+      "startTime": 88874,
+      "endTime": 118386,
+      "text": "which means from start we reached this point, we reached red. We need to figure out the probability that it was drawn from bag two, which means given that we moved from start to red, what is the probability that we took this path, we took this branch? So that's probability of bag two given that we took the red ball. For this, we figure out the probability of red first. That's the sum of probabilities of both of these branches. That's half times three by seven plus half times five by 11."
+    },
+    {
+      "startTime": 118386,
+      "endTime": 149036,
+      "text": "In this video, we don't care about the answer. We are connecting the tree diagram with total probability theorem and Bayes' theorem. So instead of worrying about the answer, let's come back to these events and name them. Let E1 be the event that we pick bag 1 and E2 be the event that we pick bag 2. This means probability of E1 is same as probability of E2 is equal to half. Now let A be the event that the ball drawn is red. So what's this probability? Bag 1 to red. This probability is given that we've picked bag 1,"
+    },
+    {
+      "startTime": 149036,
+      "endTime": 179752,
+      "text": "probability of finding a red ball. So this is probability of A given E1, probability of drawing a red ball from bag 1. And what's this? That's 3 by 7. Similarly, probability of A given E2, that's this probability. Given that we've picked bag 2, what's the probability that we have drawn a red ball, which means probability of drawing a red ball from bag 2, that's 5 by 11. So we have these two probabilities as probability of E1 and probability of E2. And then we have these two conditional probabilities probability of"
+    },
+    {
+      "startTime": 179752,
+      "endTime": 211262,
+      "text": "A given even and probability of A given E2. Using these four probabilities, we can figure out the probability of A which means probability of drawing a red ball using the total probability theorem. Total probability theorem says that probability of A is equal to sum of all of these product of probabilities. That's probability of E1 times probability of A given E1 plus probability of E2 times probability of A given E2. And this is exactly what we will be doing using the tree diagram. We can see that both of these mean exactly the same thing."
+    },
+    {
+      "startTime": 211262,
+      "endTime": 239387,
+      "text": "probability of even is half times A given even that's 3/7 so this is half times 3/7 plus probability of E2 is half times probability of A given E2 that's 5/11. This means this is an algebraic way of writing this and this is a visual way of writing the exact same thing. And we can say the same for a Bayes' theorem as well. Probability of back 2 given red that's equal to probability of this branch divided by probability of red."
+    },
+    {
+      "startTime": 239387,
+      "endTime": 271087,
+      "text": "And what's the probability of this branch? That's half times 5 by 11. That's probability of E2 times probability of A given E2. And this is exactly what Bayes theorem tells us. Probability of E2 given A, this means probability of picking back 2, given that we have the red ball, that's equal to probability of E2 times probability of A given E2. That's half times 5 by 11 divided by probability of E1 times probability of A given E1. That's probability of branch 1 plus probability of E2 times probability of A given E2."
+    },
+    {
+      "startTime": 271087,
+      "endTime": 286650,
+      "text": "that's probability of branch 2. So this is the denominator. We got this using the theorem of total probability and this is the numerator. We got this using the multiplication theorem and dividing this by this is exactly what the Bayes theorem tells us to do."
+    }
+  ],
+  "manifestSha256": "e91574cab5d2fb9fab65bbb187995ddd29bf41c5292325e241589c097c5c9a67",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "5d755f07555688f8500ed43cfc7745faf590d94afade0e628d1ecb08c4452225",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "c0838ad8d7bcb22cf6c62e76ea01489888d80b104a6da4295b122fef1e8588f1",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "2cdee82e6a5e35d3d1b0af51557f6a628cf0dfa5517270f6f7fa70e68ba6e84b"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "b2c2348fec28edabde2f2dcad6ea7a6762a174d58d6dc98e0a577ec089d83a3c",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "db9e77a864582e0f4fffc2acd0f991ae3140444265ec162d94158dc094a38037"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "5be6bb5b5b11ce9a7d606d8b223c1571d46d63d0c36f35e82742ed64614098a1",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "e6171ab01f070f51bb58c599fb1afcc63bd14bccab38dd86e8be40c7027801f5"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "e80f359430db21b0ecf73ea7a2588a2dc35f1b8502aaba8faa347b0981ba90f3",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "17de370781e858c5823754dd45740200e40b56eaf4723b86cf250bd56bf49530"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "2f382371de1f149a850aa8fcc4b080a416db2c64c0a6d5912180bec75058be82",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "17eb2ed428d202895629b74fed1240e38f0dd3e701491404c78f27a2b3ec5bf3"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "05577841e2158f9131d9f6c808a24dee5dd5bcbb2a74145d56064e138475801e",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "759ffebfbeb6e91c434c3982754c8f642f3746d85e6f6ced6fb9681e40a2b7ba"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "d83a31baa56ad3ac91e4db249f6e0f4fe81ace9fd897e19cc27deff57f5b4335",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "a42f0dc3e6632600dc7827e7f3eacda022a49a382bf12184e57f3308b38bed93"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "5b5e07cb19120fccc991edce37e3491e4516439c8f40d26e1028522a2298a1a4",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "dfd1931f83186f98205e48bb34d32911fd4e4479d67292460fe9f9f0d291f676"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "17a8da457a2bf40f6e204c03091db1c58fb4d3c41a963793d8b7376d1577c0a3",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "bfad9c1456437c970913b028ab3a782d9794ec21746d0a54a90c8934ae3abefa"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "55441491ff6e9c55e496a70ffc7e64be6fc2955308ea4ef3a7ae7c185d776085",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "74c377ca5ff1927de24cea671172d5ce462e2177b676d691557ed11dae685e30"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "s86CfOGB8ic",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/s86CfOGB8ic.mp4/s86CfOGB8ic.mp4",
+    "sourceVideoSha256": "b8c00206d333d095dd30bdd68ff563969cd67be26971c0ef71b0a14b4613d1c0",
+    "checkedAt": "2026-11-24T02:21:25.949853+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "c0838ad8d7bcb22cf6c62e76ea01489888d80b104a6da4295b122fef1e8588f1",
+      "local-chunk-001.json": "b2c2348fec28edabde2f2dcad6ea7a6762a174d58d6dc98e0a577ec089d83a3c",
+      "local-chunk-002.json": "5be6bb5b5b11ce9a7d606d8b223c1571d46d63d0c36f35e82742ed64614098a1",
+      "local-chunk-003.json": "e80f359430db21b0ecf73ea7a2588a2dc35f1b8502aaba8faa347b0981ba90f3",
+      "local-chunk-004.json": "2f382371de1f149a850aa8fcc4b080a416db2c64c0a6d5912180bec75058be82",
+      "local-chunk-005.json": "05577841e2158f9131d9f6c808a24dee5dd5bcbb2a74145d56064e138475801e",
+      "local-chunk-006.json": "d83a31baa56ad3ac91e4db249f6e0f4fe81ace9fd897e19cc27deff57f5b4335",
+      "local-chunk-007.json": "5b5e07cb19120fccc991edce37e3491e4516439c8f40d26e1028522a2298a1a4",
+      "local-chunk-008.json": "17a8da457a2bf40f6e204c03091db1c58fb4d3c41a963793d8b7376d1577c0a3",
+      "local-chunk-009.json": "55441491ff6e9c55e496a70ffc7e64be6fc2955308ea4ef3a7ae7c185d776085"
+    },
+    "retainedTextSha256": "18a3f11d300321dc3cd5ce1312d64bda1dce285f8c3cde4c9c93101bfece13fd",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "6ab87ee8cf6c4191f9242b756ddf153fe9d242d73ef1e985cc9d457f9fb436b5"
+      },
+      {
+        "second": 55,
+        "file": "review-55.png",
+        "sha256": "b1449bf35958dcc14dab4a30a8134aeabff2f8b407a47e602f5795f996db6826"
+      },
+      {
+        "second": 115,
+        "file": "review-115.png",
+        "sha256": "e5a2853840b2f269b522405787cef05fef485539f94b5c74b96ee17c38eb83c2"
+      },
+      {
+        "second": 175,
+        "file": "review-175.png",
+        "sha256": "474d944ce271c2d6ec51f32680aeea7778fd979a9cd8e4650a07912df82d7f94"
+      },
+      {
+        "second": 235,
+        "file": "review-235.png",
+        "sha256": "dc3435e0e94bc3ce3d88b15ffb61a46ab1dd207324fdb77f5ddcc0be3ac07fd7"
+      },
+      {
+        "second": 284,
+        "file": "review-284.png",
+        "sha256": "3a3594a772971696fa754a0d0f886ffe326e9ccdf8f4ca96f1ff8fde73b511bb"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 284,
+        "text": "The board labels the bag-choice probabilities P(E\u2081) = P(E\u2082) = 1/2. The red-ball branches are P(A | E\u2081) = 3/7 and P(A | E\u2082) = 5/11. It writes P(A) = P(E\u2081)P(A | E\u2081) + P(E\u2082)P(A | E\u2082). The displayed Bayes fraction is P(E\u2082 | A) = [P(E\u2082)P(A | E\u2082)] / [P(E\u2081)P(A | E\u2081) + P(E\u2082)P(A | E\u2082)]. This note records the visible subscripts, conditional bars and fraction grouping, separate from the unchanged generated words."
+      }
+    ],
+    "reason": "Read all ten complete English outputs covering286.650375seconds. Full opening independently confirmed English. Inspected six spread source frames and enlarged284second final board. Distinct notation note records visible event subscripts, conditional bars and Bayes fraction grouping. Raw recognition wording such as even for E1 and back for bag remains unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 284,
+      "text": "The board labels the bag-choice probabilities P(E\u2081) = P(E\u2082) = 1/2. The red-ball branches are P(A | E\u2081) = 3/7 and P(A | E\u2082) = 5/11. It writes P(A) = P(E\u2081)P(A | E\u2081) + P(E\u2082)P(A | E\u2082). The displayed Bayes fraction is P(E\u2082 | A) = [P(E\u2082)P(A | E\u2082)] / [P(E\u2081)P(A | E\u2081) + P(E\u2082)P(A | E\u2082)]. This note records the visible subscripts, conditional bars and fraction grouping, separate from the unchanged generated words."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "18a3f11d300321dc3cd5ce1312d64bda1dce285f8c3cde4c9c93101bfece13fd"
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "id": "zufhLCGKELI",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/cambridge-o-level-physics-cie/x0e04e0cb682fb793:thermal-properties-of-matter/x0e04e0cb682fb793:thermal-expansion-of-solids-and-liquids/v/explanation-thermal-expansion-of-liquids-ur",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/zufhLCGKELI.mp4/zufhLCGKELI.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-29T01:46:37.401898+00:00",
+  "audioDuration": 63.5994375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 35000,
+      "text": "all right so why did the water level rise now it turns out when we kept the bottle into the container full of hot water that hot water heated up the glass bottle and the heated glass then heated the water inside the bottle because of which water got heated and it expanded so once the water expanded it needed more space to occupy right so we saw that as the rise of the level inside the bottle because now the water has expanded so it is occupying more space so this activity shows how"
+    },
+    {
+      "startTime": 35000,
+      "endTime": 63599,
+      "text": "when you provide some heat energy to liquids even they can expand and you must have seen this when you are using a clinical thermometer when you have a fever or anything when you're measuring the temperature of your body you must you must have seen the mercury rising here the body temperature is really high so the heat energy is coming from the from the body itself this is also an example of thermal expansion or expansion of liquid when you supply some heat energy to it"
+    }
+  ],
+  "manifestSha256": "ef1918f42748254071042be7df006765537acae027b090566ebccc0798047f9e",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "e30bde95e977d36889f590d2674f02bd3c786b759ac0194564ac3441c3f63401",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "fdd56bc7d4201cfffc9cddef909e96a3d765020dc5db470278bf3c515a6d525e",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "203245874a9bc2604c8f45f74fe6b15349221ccbb9de6753ae820201121b8477",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "d37ee09f263e97add515f908f3d97c216c0d353c1cfa502ff74e5c964da9fa04",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "772d59119370d3f45ea72bb18da16338665a925821dc60dba07b5e9f2565da68",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "zufhLCGKELI",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/zufhLCGKELI.mp4/zufhLCGKELI.mp4",
+    "sourceVideoSha256": "5a0eeb82e34bf3adc9884f5e852f1a09a3cab34172122bf0470b4628e4183171",
+    "checkedAt": "2026-11-29T01:46:37.401898+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "fdd56bc7d4201cfffc9cddef909e96a3d765020dc5db470278bf3c515a6d525e",
+      "turbo-chunk-001.json": "d37ee09f263e97add515f908f3d97c216c0d353c1cfa502ff74e5c964da9fa04"
+    },
+    "retainedTextSha256": "1c3b75dc11128ed5ecee9e63a0aec9eb5963ffcb7f55f99b26de1be4a7123115",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "17180106aa4c005b0a7a2660b8bcb0abdfa645865f3089a70b272fe0642777ed"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "2ee8033c234fa87216ee501e5435eaa43bffa5edfb2db2b34fc381679d64b074"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "af3dc060e692279ef860bb8cde9e4c782362f166ff5093af9b32b745c33f7db2"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "4b13ba3df1551b348356501432aec36d3983d7a48f20da830cfc3319eed24ec1"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "fc3bb42e60bdef62b2a38a0de912a4b05ea0cc62f19c4ffca0c6d5e40b2b2065"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "49a3770e1e44388ab4022970ae9b92c7f67113774e536f5d4987515179f669aa"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "d7c495591ffc0a96900621823ead9fda19bda469fa010ab05394662635a0fe32"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "f47d45f252876e61ec59fde012187103c076579681b85397700b2da9d52ba18e"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "0885bd040b849bd694f0e792cee55597ee8f713eeb4e1add21076687b7b5830a"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "d493eb649e6afdc8ac4d0dd724e32112e9a8270c355e6eb48c25dbac515f3cc0"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "34abf5c5253f4427175cc02ed98b9c5cd4ea7372b78aacc02500b05fd8d0856e"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "6a754b1e55f28c5e1d8a5bd1f44bb43e4d37287b19b7d4c8ed94449a523c057b"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "a4a241f2ed29f35c7e4415ff8aaac9957c8330552d9a08f03a5e03eedc402195"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "b32236d46eb519099b607a0c26b039e3a69cee513f10085a0268a5698879b77a"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "43b64e174684096bea2557fe8fdb0e7f35a1724a6b561d128588919b34b93ee6"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "7572a719fdd3871d3e7b29cb2b47647fe3c80a9828c0c65176a6bb734a0cc861"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "9ceae7d76dc85ff1c08cacf01b6f30852dc730563940a4883bdf2544d2660c0d"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "c8f6aac0177866a84318c2e77c78e47ce9af60d139dc9fa1dcf5dd7b5f961ca4"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "35f9c52b47c88de910893027b944db54ff5cda9ac4ff33b0211915fed3488ccf"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "b5298937e810ee540eeee244d1cd9fb39b76162f9e24507f02bb227b3cb9fa22"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "be64bcb603787afdf348b5cb6d25d44c16c49f185e30413c4e8f413381a9ed71"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "2cb8716620841338f816b3c426b5059a9f6ca3d4e35ab2c31f749797e4111fa7"
+      }
+    ],
+    "reason": "Full 63.5994375-second audio independently rendered and compared with both complete unchanged turbo windows. Entire explanation, heated bottle heating water, expansion requiring more space, thermometer example, mercury rising and thermal expansion terms match. Narrow approved caveat: second window repeats you must and from the, non-instructional repetitions only. No patched text or alternative models. Twenty-two three-second source frames inspected, bottle level arrows through 39 seconds and thermometer thereafter."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "1c3b75dc11128ed5ecee9e63a0aec9eb5963ffcb7f55f99b26de1be4a7123115"
+  }
+}

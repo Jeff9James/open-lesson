@@ -1,0 +1,135 @@
+{
+  "id": "4L0i_l3dPSE",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-6-ncf/x04ca845a9a148c80:perimeter-and-area/x04ca845a9a148c80:decompose-figures-to-find-area/v/decomposing-shapes-to-find-area-subtract-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/4L0i_l3dPSE.mp4/4L0i_l3dPSE.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-27T05:27:43.608557+00:00",
+  "audioDuration": 158.6155,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60372,
+      "text": "What is the area of the shaded figure? So, down here we have this green shaded figure. And it looks like a rectangle, except it has a square cut out in the middle. So, when we find its area, we can think of it exactly like that. We want to know how much space it covers. It covers this rectangle's amount of area with this square cut out. So, what we can do is find the area of the larger rectangle. And then cut out or subtract the area of the square. To see what's left in this shaded area. So, let's start by finding the area of this larger rectangle. And to do that, we can look at the side lengths. It has side lengths of 9 and 8. To find the area of a rectangle, we can multiply the side lengths. So, 9 times 8 is 72. So, that means that this rectangle covers 72 square centimeters. this entire rectangular area covers 72 square centimeters."
+    },
+    {
+      "startTime": 60372,
+      "endTime": 120084,
+      "text": "But now, we need to cut out or subtract the area of the square because that's not part of our shaded figure. We need to cut that part out. So, to do that, we know the side lengths are 4 on the square. So, we can think of this as, this is 4 cm across. So, we can divide it into 4 equal sections. And, same going this way. And then, if we connect these lines, what it will show us is that we have, it's not drawn perfect, but we have 4 rows of 4 cm\u00b2. 4 times we see 4 cm\u00b2. This top row, 1, 2, 3, 4 and so on, 4 rows. So, there's 16 cm\u00b2 we need to cut out of. The 72 of this entire rectangular area, we need to cut out or subtract 16 of these cm\u00b2. So, let's do that. We have 72 as the entire area."
+    },
+    {
+      "startTime": 120084,
+      "endTime": 158615,
+      "text": "and then let's start subtracting out we subtract out 10 of them just for me like subtracting tens because they're simpler so 4 8 10 of the square centimeters now we're down an area of 62 left and then let's subtract those two more will get us to subtract two more will get us to 60 and then there's four left to subtract in order to subtract all 16 so 60 minus 4 gets us to 56 so the entire area of 72 we subtracted out these 16 square centimeters leaves us with the final area of 56 square centimeters"
+    }
+  ],
+  "manifestSha256": "4a4d2edb9c81a31be10ef46bf996bee77e890416002e4d56c37e344b1fc5d664",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "9e39cb8aea6be164fc30f828df13f70897f464ff7b31c18a216369fe746f3b74",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "cc8fd5dd578399a75e4efb53791f3a3448ec9733ca1b0b97a506169be8614d80",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "44985ad27356fa2819c769b91940f33f2ecd8f2c17b08eb414e5dcfccf1fbc0f",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "0d87cd06fb324a20143c150147c93b320a43b072a1b05d3fc2b9ddbc0a8d3511",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "de37c79a48dfa2f30f92d5ba8f55a05cf0c9b8081ed99663e9e2048fca089c6d",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "5b659cd2840355343a57d29f162d0861e886daeeb78b6c418d28444d3e41f1ed",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "427ebc3d7f44683475aa72654c4ff5f7df7c5954d2564d7a6d1335d5edbdca3b",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "4L0i_l3dPSE",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/4L0i_l3dPSE.mp4/4L0i_l3dPSE.mp4",
+    "sourceVideoSha256": "19670485f901fa9efda44ebe6afd2cc6730fac52b6fbf53430782041747830e6",
+    "checkedAt": "2026-11-27T05:27:43.607189+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "cc8fd5dd578399a75e4efb53791f3a3448ec9733ca1b0b97a506169be8614d80",
+      "medium-chunk-001.json": "0d87cd06fb324a20143c150147c93b320a43b072a1b05d3fc2b9ddbc0a8d3511",
+      "medium-chunk-002.json": "5b659cd2840355343a57d29f162d0861e886daeeb78b6c418d28444d3e41f1ed"
+    },
+    "retainedTextSha256": "f00e35ab6dfc1786a94f8b0f9e194dda158faf35f7c2efe1710e330cf389c75d",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-001.png",
+        "sha256": "1416a5b85d879e169cfd163325ee6fe4711dc6633c74d846ed3bd2d71f511ff5"
+      },
+      {
+        "second": 19,
+        "file": "review-019.png",
+        "sha256": "a808c91974081758434b6ff9ba9a7cfb9252be9e8323f7863b0822e689097a20"
+      },
+      {
+        "second": 38,
+        "file": "review-038.png",
+        "sha256": "df863cb9ee467b8f4bc1bafe923809f15865b3c577438ef99c6134fc696c939c"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "c4eb6d5f18afd0126dbd0a753f9a6816e8aa56f40da5024c929c21c01dd63312"
+      },
+      {
+        "second": 76,
+        "file": "review-076.png",
+        "sha256": "327f2af71c03a7af6fc60986f98f64742a2870a31a86f5dd6b7bd83257b542cd"
+      },
+      {
+        "second": 95,
+        "file": "review-095.png",
+        "sha256": "69f54fd8989138a0fb25ce0984485f77a975789d7e9bd5d393c37ec665ffa589"
+      },
+      {
+        "second": 114,
+        "file": "review-114.png",
+        "sha256": "a774b884bb245682fffdb0a6648a1cc1ef47e306ba9fe84acef59709f2057a13"
+      },
+      {
+        "second": 133,
+        "file": "review-133.png",
+        "sha256": "0ddf03e6ead60b475fd1b9409b3b9d1ba435f071c99e958d1a9caa23dad4dcd0"
+      },
+      {
+        "second": 157,
+        "file": "review-157.png",
+        "sha256": "8471a31d09fc4358446852729ab6393ee3220f30e32c37ede1be7b105b44e328"
+      }
+    ],
+    "reason": "Full independent audio000001002 and nine source frames including final157 reviewed. All medium windows match the full spoken rectangle minus square explanation, including source disfluencies. Board confirms 9x8=72,4x4=16,72-10=62,62-2=60,60-4=56 square centimeters. Whole raw windows unchanged, no patches or omissions."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "f00e35ab6dfc1786a94f8b0f9e194dda158faf35f7c2efe1710e330cf389c75d"
+  }
+}

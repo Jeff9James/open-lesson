@@ -1,0 +1,131 @@
+{
+  "id": "vvDG0jwjY8s",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/tg-math-class-12-board-exam-revision-with-pyqs/xc31c139d76ecd0b3:integral-calculus/xc31c139d76ecd0b3:definite-integrals/v/definite-integral-properties-example-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/vvDG0jwjY8s.mp4/vvDG0jwjY8s.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-23T21:24:24.835081+00:00",
+  "audioDuration": 238.208,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 61255,
+      "text": "We're given the definite integral from 1 to 4 of f of x, dx is equal to 6. And the definite integral from 1 to 7 of f of x, dx is equal to 11. And we want to figure out the definite integral from 4 to 7 of f of x, dx. So at least in my brain, I'm visualizing these as areas between the curve y equals f of x and the x-axis. So let's just draw that. We don't know exactly what f of x is, but we can draw an arbitrary f of x just to help us visualize things. So let me draw. So that is, draw it in a bolder color. So that's our y-axis and this is our x-axis. And let's see, all the action is happening between x from x from 1 to 7. So we can go 1, we can go 1, 2, 3, 4, 5, 6, 7, and we can even go to 8 if we like. But the important numbers, let's see, we're dealing with 1, 2,"
+    },
+    {
+      "startTime": 61255,
+      "endTime": 119145,
+      "text": "3, 4, 5, 6, 7 and then we go to 8. And let me just draw the graph y equals f of x and I'm just going to draw something arbitrary here. So let's say the graph of y equals f of x looks like that. Y is equal to f of x and of course I put it on my axis. That's the x-axis, that is the y-axis. And let's think about what each of these integrals represent. So the integral, the definite integral from 1 to 4, well that's going to be, we're going to be going from 1 to 4 right over here. So this is the definite integral from 1 to 4. This area under the curve, between the curve of the x-axis, dx which is equal to 6. And now let's see, we also have the region that goes from 4 to 7. We have this region right over here and that area is represented by this definite integral, the one that we need to figure out the definite integral from 4 to 7"
+    },
+    {
+      "startTime": 119145,
+      "endTime": 179107,
+      "text": "of f of x dx. We need to figure that out. And they also, what else do we have? So let me underline this. So that's that, this is the area of the region between x equals 4 and x equals 7 under y equals f of x above the x-axis. And then they also gave us this last piece of information, which is, let me do this in another color, the definite integral from 1 to 7. Well, that's going from 1, 1 all the way to 7. So that's the sum of these two regions right over here. So we could rewrite this as the definite integral from 1 to 4 of f of x dx plus the definite integral from 4 to 7 of f of x dx is equal to the definite integral from 1 to 7, 1 to 7 of f of x dx. And notice what's going on here. The first one just goes to the area from 1 to 4. Then we go from four to seven. So if you add those together,"
+    },
+    {
+      "startTime": 179107,
+      "endTime": 238208,
+      "text": "that's going to be the area from 1 to 7, from 1 to 7. And so they gave us a lot of this information. They tell us that this right over here is 6. Let me do that same color. They tell us that this is 6. They tell us that this is 11. And so we have 6 plus this is equal to 11. Well, 6 plus 1 is equal to 11. Well, this thing right over here must be equal to this thing, right? The definite integral from 4 to 7 must be equal to 5. This must be equal to 5. Another way to think about it, if this region right over having trouble switching colors, if this region right over here is 6, so that has an area of 6 and the whole region if everything has an area of 11. So if that plus that has an area of 11, well, then the stuff that we don't know, this orange region is going to be 11 minus 6. So this region right over here is going to have an area of 5."
+    }
+  ],
+  "manifestSha256": "2562d549924685caa1126c2a9a1a6a9f1a75bafbcec8ae856751afe7507a142b",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "6693bfdfb0da7c8d56c57cb94f49b7e7515862566a8d649f2017b5dff6e60db1",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "a3735693aeb1f858385704b1ba5806f586aa3c2921ee37da6209e01618b12174",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "e682c87f12ee2c239619e2402ece345ceefaa935c55ec625c0ddc628868fd8ca"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "049a92101d3cfcbadb40d11620d9b3bf13ccaa51507552c04830cf148480bcc0",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "4f35678811632c6de04d36400a16a33ceda9f60b6e7bb38bb4593cd94d989fe2"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "62ab85a32fc1255ec890aefd5744a11bcf25239309003d60707430ef3ec46e39",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "8db8798c01935ae8261dd8f3cd14b9b0e313623a1149ebade05b1bf92910e9ec"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "639b7c36c8a42679380cb8994a11cd8647254e4424e4d5cf69d3d79b44fb1808",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "2517146d44a1cd1e1de0442c3b8447de28098f2336fd159a13e8b1b8e6ceba5d"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "vvDG0jwjY8s",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/vvDG0jwjY8s.mp4/vvDG0jwjY8s.mp4",
+    "sourceVideoSha256": "603a89fea8782cd3e40c8d6171f79060f665771166835ce7871d3f739b3b9e6c",
+    "checkedAt": "2026-11-23T21:24:24.825714+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "a3735693aeb1f858385704b1ba5806f586aa3c2921ee37da6209e01618b12174",
+      "local-chunk-001.json": "049a92101d3cfcbadb40d11620d9b3bf13ccaa51507552c04830cf148480bcc0",
+      "local-chunk-002.json": "62ab85a32fc1255ec890aefd5744a11bcf25239309003d60707430ef3ec46e39",
+      "local-chunk-003.json": "639b7c36c8a42679380cb8994a11cd8647254e4424e4d5cf69d3d79b44fb1808"
+    },
+    "retainedTextSha256": "448fd729cb1753c20bf7a8ab5283796f7eee07dfb6b346a3fbaa9c3589fbba51",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "4ff920a31e5f996f5071817f57e54d6abe7381f217546e5329794d0fdb493c14"
+      },
+      {
+        "second": 55,
+        "file": "review-55.png",
+        "sha256": "9e1c83f84c3ed5ce7a562c4e656e5131bd589c041e90c1497edcf3142b12dad1"
+      },
+      {
+        "second": 110,
+        "file": "review-110.png",
+        "sha256": "1e95336ab6f6b84a5d2223dc718f405ce190dce403b72b3cb2cce80dd1bf7683"
+      },
+      {
+        "second": 170,
+        "file": "review-170.png",
+        "sha256": "c9e56233368bd06ec0ae76fd391732c17bf6854c39057d3ec26da43083d760b9"
+      },
+      {
+        "second": 235,
+        "file": "review-235.png",
+        "sha256": "0d0aac75fc85dff04ddc177de6dcc7499e222c625b06110a676585b17b4922d8"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 235,
+        "text": "At 3:55 the source board shows \u222b\u2081\u2074 f(x) dx = 6 and \u222b\u2081\u2077 f(x) dx = 11. It displays \u222b\u2081\u2074 f(x) dx + \u222b\u2084\u2077 f(x) dx = \u222b\u2081\u2077 f(x) dx and fills the requested \u222b\u2084\u2077 f(x) dx with 5. The same board labels the two shaded regions 6 and 5, with their combined region labelled 11. These are the visible quantities and relation, not a verbatim audio correction. The raw generated sentence that reads six plus one equals eleven is left unchanged."
+      }
+    ],
+    "reason": "Read all four complete English outputs covering238.208seconds. Inspected five spread source frames and enlarged235second final board. A raw sentence reads six plus one equals eleven; a distinct frame-cited board note records the visible6,5,11quantities and integral relation. Every raw word and window boundary remains unchanged; no added reasoning."
+  },
+  "boardCorrections": [
+    {
+      "second": 235,
+      "text": "At 3:55 the source board shows \u222b\u2081\u2074 f(x) dx = 6 and \u222b\u2081\u2077 f(x) dx = 11. It displays \u222b\u2081\u2074 f(x) dx + \u222b\u2084\u2077 f(x) dx = \u222b\u2081\u2077 f(x) dx and fills the requested \u222b\u2084\u2077 f(x) dx with 5. The same board labels the two shaded regions 6 and 5, with their combined region labelled 11. These are the visible quantities and relation, not a verbatim audio correction. The raw generated sentence that reads six plus one equals eleven is left unchanged."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "448fd729cb1753c20bf7a8ab5283796f7eee07dfb6b346a3fbaa9c3589fbba51"
+  }
+}

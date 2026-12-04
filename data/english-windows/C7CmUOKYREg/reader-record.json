@@ -1,0 +1,144 @@
+{
+  "id": "C7CmUOKYREg",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/revision-term-1-ncert-math-class-12/x6a634f0b79812b7f:week-1/x6a634f0b79812b7f:relations-and-functions/v/determining-if-a-function-is-invertible-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/C7CmUOKYREg.mp4/C7CmUOKYREg.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-23T21:56:22.860383+00:00",
+  "audioDuration": 241.534,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59410,
+      "text": "F is a finite function whose domain is the letters A to E. The following table lists the output for each input in F's domain. So if x is equal to A then\u2026 so if we input A into our function then we output -6. F of A is -6. We input B, we get 3. We input C, we get -6. We input D, we get 2. We input E, we get -6. Build the mapping diagram for F by dragging the endpoints of the segments in the graph below so that they pair each domain element with its correct range element. Then determine if F is invertible. Alright? So let's see what's going on over here. Let me scroll down a little bit more. So in this purple oval, this is representing the domain of our function F and this is the range. So the function is going to\u2026 if you give it a member of the domain, it's going to map app."
+    },
+    {
+      "startTime": 59410,
+      "endTime": 118924,
+      "text": "from that member of domain to a member of the range. So for example, you input A into the function, it goes to negative 6. So A goes to negative 6. So I drag that right over there. B goes to 3. C goes to negative 6. So it's already interesting that we have multiple values that point to negative 6. So this is okay for F to be a function, but we'll see. It might make it a little bit tricky for F to be invertible. So let's see. D is points to 2 or maps to 2. So you input D into our function. You're going to output 2. And then finally, E maps to negative 6 as well. E maps to negative 6 as well. So that's a visualization of how this function F maps from A through E to members of the range. But also ask ourselves, is this function invertible? And I already hinted at it a little bit. Well, in order for it to be invertible, you need a function that could go from each of these points to then"
+    },
+    {
+      "startTime": 118924,
+      "endTime": 180366,
+      "text": "they can do the inverse mapping but it has to be a function. So if you input 3 into this inverse function, it should give you b. If you input 2 into this inverse function, it should output d. If you input -6 into this inverse function, well, this hypothetical inverse function, what should it do? Well, you can't have a function that if you input 1, if you input a number, it could have three possible values, ac or e. You can only map to one value. You actually can't set up an inverse function that does this because it wouldn't be a function. You can't go from input -6 into that inverse function and get three different values. So this is not invertible. Let's do another example. So here, so this is the same drill. We have our members of our domain, members of our range. We can build our mapping diagram. A maps to -36, B maps to 9, C maps to -4, D maps to 49 and then finally,"
+    },
+    {
+      "startTime": 180366,
+      "endTime": 241534,
+      "text": "emaps to 25. emaps to 25. Now, is this function invertible? Well, let's think about it. The inverse, whoops, was it demaps to 49. So, let's think about what the inverse, this hypothetical inverse function would have to do. It would have to take each of these members of the range and do the inverse mapping. So, if you input 49 into our inverse function, it should give you D. Input 25, it should give you E. Input 9, it gives you B. You input negative 4, it gives you C. You input negative 36, it gives you A. So, you could easily construct an inverse function here. So, this is very much invertible. One way to think about it is these are a, this is a one-to-one mapping. Each of the members of the domain correspond to a unique member of the range. You don't have two members of the domain pointing to the same member of the range. Anyway, hopefully you found that interesting."
+    }
+  ],
+  "manifestSha256": "70ba726f814b350c60dcc912ceae7d3c72b711eb355d6b6668f4307e5978f2c8",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "547ae2a70a40d856326bac84da545e170e0d627c7fd775be106718e4e1ca382b",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "4d6e85329e970127f277ed3745ef3663ec207f38a909b3b00805b7b014712195",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "8cbdb312a96c6a40e50ac7eeb228513c88c921b8b936052034b47280a1f4ae15"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "b132cdf19a7c1faff0d4141fcc74342c878c855f9b8b7dad2af159088c16dc58",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "bd4f12f34aa55b96eb2afec865e8927f0763481378e443ba5568ce946f669080"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "6e6cd067b39ca9d4085a80cb058f723440a6ea408dbef811b8550ac1dab06781",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "59088a39b5d0366b43f391b475e3f642a41f3deccf4f1f8643a6be59cbf609ab"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "ba54b848fc41f17169de21a1a3349aed86339f3a7d8b0ee054d90fa6cd652957",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "8a5ef1695febba5c357e3886c1866c66e512bfc4adae0e73bfb724895814c53a"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "C7CmUOKYREg",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/C7CmUOKYREg.mp4/C7CmUOKYREg.mp4",
+    "sourceVideoSha256": "0c5b4ce0b515be99c6d0d8638183fc899437d528952cc6f92a9d3897169e5e78",
+    "checkedAt": "2026-11-23T21:56:22.852141+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "4d6e85329e970127f277ed3745ef3663ec207f38a909b3b00805b7b014712195",
+      "local-chunk-001.json": "b132cdf19a7c1faff0d4141fcc74342c878c855f9b8b7dad2af159088c16dc58",
+      "local-chunk-002.json": "6e6cd067b39ca9d4085a80cb058f723440a6ea408dbef811b8550ac1dab06781",
+      "local-chunk-003.json": "ba54b848fc41f17169de21a1a3349aed86339f3a7d8b0ee054d90fa6cd652957"
+    },
+    "retainedTextSha256": "22d422b81fce9132f44184db50ea54768281c3a0ad6835ef213d899991478d73",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "07cf44c38d8b2a410fd7c79346ff1575b9f222817cbb012f8fd2876de2627cad"
+      },
+      {
+        "second": 55,
+        "file": "review-55.png",
+        "sha256": "a43c2c05977815a7a4128b9a01ccbadebbcebf57842f6a9a459f8234f7126e78"
+      },
+      {
+        "second": 115,
+        "file": "review-115.png",
+        "sha256": "8cb39659af308d62644997e7d3065b9eb081adf791f3058b953071052cd1123b"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "486c06437aac39a01d433c45c36d54521ea450a02dcdc5e443a0ccf59b39f9e7"
+      },
+      {
+        "second": 175,
+        "file": "review-175.png",
+        "sha256": "328ef59f8bacff28a7bee9f65695735121071c577f07aa7b79a2f4c0f3f43582"
+      },
+      {
+        "second": 239,
+        "file": "review-239.png",
+        "sha256": "d6bd473f801f35f74c24433374019a9bced5ca315e5e1573f4b74b9837f23d17"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 150,
+        "text": "The source mapping diagram shows lowercase a \u2192 \u22126, b \u2192 3, c \u2192 \u22126, d \u2192 2 and e \u2192 \u22126. The three inputs pointing to \u22126 are a, c and e, written as separate letters here to clarify the raw generated ac wording. This note records only the visible labels and arrows."
+      },
+      {
+        "second": 239,
+        "text": "The second source diagram shows a \u2192 \u221236, b \u2192 9, c \u2192 \u22124, d \u2192 49 and e \u2192 25. The selected option reads f is invertible. These lowercase labels and arrows are the visible source notation, separate from and not a rewrite of the raw audio text."
+      }
+    ],
+    "reason": "Read all four complete English outputs covering241.534seconds. Inspected five spread source frames plus150second first complete mapping and enlarged239second final mapping. Separate notes record only visible lowercase labels, arrows and selected final option; preserve every raw word including ac and emaps forms."
+  },
+  "boardCorrections": [
+    {
+      "second": 150,
+      "text": "The source mapping diagram shows lowercase a \u2192 \u22126, b \u2192 3, c \u2192 \u22126, d \u2192 2 and e \u2192 \u22126. The three inputs pointing to \u22126 are a, c and e, written as separate letters here to clarify the raw generated ac wording. This note records only the visible labels and arrows."
+    },
+    {
+      "second": 239,
+      "text": "The second source diagram shows a \u2192 \u221236, b \u2192 9, c \u2192 \u22124, d \u2192 49 and e \u2192 25. The selected option reads f is invertible. These lowercase labels and arrows are the visible source notation, separate from and not a rewrite of the raw audio text."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "22d422b81fce9132f44184db50ea54768281c3a0ad6835ef213d899991478d73"
+  }
+}

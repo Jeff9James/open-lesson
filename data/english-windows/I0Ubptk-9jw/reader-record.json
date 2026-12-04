@@ -1,0 +1,117 @@
+{
+  "id": "I0Ubptk-9jw",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/revision-term-1-mh-math-class-1/x2c8a15931e20a0cf:week-2/x2c8a15931e20a0cf:making-10/v/count-objects-in-pictures",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/I0Ubptk-9jw.mp4/I0Ubptk-9jw.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T21:13:04.636551+00:00",
+  "audioDuration": 109.087375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60823,
+      "text": "let's go counting come with me point and count point and see how many butterflies can there be one two three four five that's how many butterflies we can see point and count point and see how many flowers can there be one two three four five six seven that's how many flowers we can see point and count point and see how many kites can there be one two and three that's how many kites we can see"
+    },
+    {
+      "startTime": 60823,
+      "endTime": 109087,
+      "text": "point and count, point and see how many balls can there be. 1, 2, 3, 4, 5, 6. That is how many balls we can see. Point and count, point and see how many trees can there be. 1, 2, 3, 4. That is how many trees we can see. Now you know the counting song. You can try it all day long. Look around what you can see. Count the things just like me."
+    }
+  ],
+  "manifestSha256": "31f5e5dec06b6912754d2d6142d8f20ffc5e588a6f3664c7066a40609c0a4ef2",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "b9f73eb22694902a6783ad39d79e733525825fbc5ed4cd4b29a59ae3744e7f40",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "c8eec2fe947abe3b1f6900c7fc3583af4c6d968ed65cac2bee3f3c2baf34317d",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "5815ec8332f7eb148285beed3888a549972a11447574b00ed11f60a35a871e91"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "660b8efbcc1dc8f3256dad96960c052635326a1d3b51e368592fbcddd38001d9",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "c2218b94252ed082ed1ebe7e3201299eb1d81e3ea62a931518a8be3b3deaf1a9"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "I0Ubptk-9jw",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/I0Ubptk-9jw.mp4/I0Ubptk-9jw.mp4",
+    "sourceVideoSha256": "ba470e94ac2d2a54967189c98acbe2e343a1708ff5cfefccb52517bfd6a612f6",
+    "checkedAt": "2026-11-26T21:13:04.631757+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "c8eec2fe947abe3b1f6900c7fc3583af4c6d968ed65cac2bee3f3c2baf34317d",
+      "medium-chunk-001.json": "660b8efbcc1dc8f3256dad96960c052635326a1d3b51e368592fbcddd38001d9"
+    },
+    "retainedTextSha256": "f6075303c5e2c43d071f6d449c9fa16d6e0d1841199aed10dc9b0418204a28f4",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "04435f07d80769373c8b1abd20a385c554b78619eeee8cd0b37c7ef90f929ec7"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "50f88d66d0a73c33903318eeb66eafb4ce4342d2e62cd6637325f15cce875074"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "96921d4bf21dd4651d736bc28bdae78efee788174fff897b8273ae088453bf3c"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "a2a5cfb1a62c6949d68cb26713aa727d0641c1996a1b1c16a5ebb92a8221072d"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "bb78809ed72635457ec30b787533a20baadc7a0f630e9563e50b531e3dedf152"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "cd373ff3becd547b44f03bd8ce3e6bf09f7b2ecfda7cca94bd8f255d1fe21aec"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "502ebc351bdd29039f75dfcbcd6ba2b5662d750144109952c23e97f9e930df43"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "2407c12195c988aca4802ba7212be8b213738ad6b49ce555962d30b4210a8be8"
+      },
+      {
+        "second": 108,
+        "file": "review-108.png",
+        "sha256": "d675fa65dad1a4cd9d9c4777290098c54dff6ca8cd2cd208d33fa89ff8ca1f10"
+      }
+    ],
+    "reason": "Both full first-choice medium windows checked against complete independent overlapping0to62 and60to109.088 audio and nine sourceframes. Counting song complete:five butterflies,sevenflowers,threekites,sixballs,fourtrees,closing invitation to count things retained. Secondwindow renders contraction thats as that is,identical meaning,no omittedinstruction or changed number. Source pictures and counted object sets match. No raw patches or invented explanation."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "f6075303c5e2c43d071f6d449c9fa16d6e0d1841199aed10dc9b0418204a28f4"
+  }
+}

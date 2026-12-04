@@ -1,0 +1,117 @@
+{
+  "id": "sN9az4LcmWc",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-6-ncf/x04ca845a9a148c80:fractions/x04ca845a9a148c80:fractional-units-and-equal-shares/v/identifying-unit-fractions-word-problem-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/sN9az4LcmWc.mp4/sN9az4LcmWc.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T16:29:16.084839+00:00",
+  "audioDuration": 77.485,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59869,
+      "text": "This question says Vira's dinner plate is divided into three equal size sections. Vira puts all her broccoli in one section. And then we're asked what fraction of Vira's plate has broccoli. Okay, so we have a plate with three equal size sections. And we know that Vira puts broccoli in one section. And we're asked to figure out what fraction of the plate that is. So we can draw Vira's plate. Try to represent this with a picture. Maybe Vira's plate is a rectangle. We don't really know. But a rectangle will work as long as it has three equal size sections. So let's try to draw that. This may not be perfect. We can probably do that second one a little better. But this should represent three equal size sections on a plate. And then we know she puts broccoli in one of those sections. So let's use green and draw some broccoli. Broccoli, broccoli, broccoli. And then look at this picture and ask ourselves what fraction of Veera's plate has broccoli?"
+    },
+    {
+      "startTime": 59869,
+      "endTime": 77485,
+      "text": "Well, our fraction is going to have a numerator. On top will be how many sections have broccoli, which is one. And then our denominator will be out of the total number of equal sections. And we know there are three equal sized sections. So one by three or one of the three sections has broccoli."
+    }
+  ],
+  "manifestSha256": "b2971da01c71cc5e4a8f52596e2db8340337fe59be6bdbb199c9256fb78c9792",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "214da95a81c52c67d2d03af5b99cb507451c78b6f22bdb0b7a772c4c9c18ddf0",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "73e64bd5e58a3ab1f9d3c35a64e69157baf4c1297e652b528e5314e5274d3521",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "0bcefd39dd61aa38847ffc2877b59e31340621aca5fb22038dd41265319c8ac9"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "46b6b4ab3a9f9f8771d9bef6f5fe8465a0b5b8c510f115bd3c337b0b13d3f566",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "166c8629e072b4d29a1e8e4da9f7c1ae2f60a7a84ad8b06b5fd474e4e821697a"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "sN9az4LcmWc",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/sN9az4LcmWc.mp4/sN9az4LcmWc.mp4",
+    "sourceVideoSha256": "ce387ed68efb0b34e72d6e253b58e4004dedec6875bff607dd4e081e9a8ee49b",
+    "checkedAt": "2026-11-26T16:29:16.074754+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "73e64bd5e58a3ab1f9d3c35a64e69157baf4c1297e652b528e5314e5274d3521",
+      "medium-chunk-001.json": "46b6b4ab3a9f9f8771d9bef6f5fe8465a0b5b8c510f115bd3c337b0b13d3f566"
+    },
+    "retainedTextSha256": "bcda995e8cf5763586f3471ee3d47e869787b74a890ad275aef30fdbff299179",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "51a5519fcae56c4481ccc16c81229df448bd53048bfda107b04caeab5a8da5fd"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "6a1d1ce30f053799c3e920f17c579a897b98fc8f92223c55cba2059170c4de3a"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "02fed059545ff8a25b63b4c934c1a998751582685e5b873c6cc56771ee6c79bb"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "fa28256eaa3fb0d6d82144539fe2a502f9fe62c49cc546e5e26d8611882561f1"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "c4e5878fca0df1ec0f3827e240e6ddcf5cbff727eced46c31786a6752b690c79"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "edb0c318bd52eb49218a27026d7a26c9f3b85a4b6de9a845be7f202b376dd2fb"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "9208817fb5a1f24ff479a7ef9f8f086ec62fd29b139dc8f39aae7135bfce5916"
+      },
+      {
+        "second": 70,
+        "file": "review-70.png",
+        "sha256": "acd0710a6c7cab3debbf9789726242c073356a242024a41a337ddfab62b8d444"
+      },
+      {
+        "second": 76,
+        "file": "review-76.png",
+        "sha256": "6820e2448352c01170d5c6a6a08903cbd19120643c24fc1c738c6ea8371c4669"
+      }
+    ],
+    "reason": "Both whole first-choice medium.en outputs read. Independent opening40sec and ending38\u201377sec cover fullrecording including silencecut59.869. Nine spreadframes inspected; source spells Vera,rawASR varies Vira/Veera and remains unchanged. Numerator1 denominator3 agrees with finalboard. No replacement explanation or source-error claim."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "bcda995e8cf5763586f3471ee3d47e869787b74a890ad275aef30fdbff299179"
+  }
+}

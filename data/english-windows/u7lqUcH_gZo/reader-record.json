@@ -1,0 +1,157 @@
+{
+  "id": "u7lqUcH_gZo",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/electromagnetism/x4352f0cb3cc997f5:how-are-sparks-created-and-how-do-we-shield-ourselves-from-them/x4352f0cb3cc997f5:introduction-how-are-sparks-created/v/how-are-sparks-created-and-how-do-we-shield-ourselves-from-them",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/u7lqUcH_gZo.mp4/u7lqUcH_gZo.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T12:28:21.890077+00:00",
+  "audioDuration": 55.6456875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 55646,
+      "text": "- What happens to an airplane when lightning hits it? Nothing. Because the plane's body shields all the passengers inside. But wait, how does that work? That's what we'll find out in this unit. We'll first explore what creates these lightning or sparks in the first place. And to do that, we will connect the two main ideas that we've learned so far. The idea of electric field and electric potentials. Then, we will look at what happens to a conductor when we bring charges close to it. Or when we put charges on it. Or we put charges inside of it. All sorts of stuff. We'll understand the electrostatics of conductor. And then finally, we'll connect all the dots to see how a conductor, like an airplane, electrically shields everything inside. Making passengers immune to lightning strikes. Most of the time. I'll see you inside."
+    }
+  ],
+  "manifestSha256": "d2f16f7b9ba32565b3f8f90cd3bdc55a06799a643018067f940827d939e18754",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "0c5a22da7fdff06536294f70c0e0126e871ce863d22d78b9178fb4b3879746b3",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "d5a0b2656bb7f6814ee8556ad5ceb60d71d720ab3d7066920071e1fc36d0eab9",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "0c5a22da7fdff06536294f70c0e0126e871ce863d22d78b9178fb4b3879746b3",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "u7lqUcH_gZo",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/u7lqUcH_gZo.mp4/u7lqUcH_gZo.mp4",
+    "sourceVideoSha256": "9153cb1c8125e4b8a2a60f204bfdeded07b186b5c4870650a1b9427ad4709dff",
+    "checkedAt": "2026-11-28T12:28:21.890077+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "d5a0b2656bb7f6814ee8556ad5ceb60d71d720ab3d7066920071e1fc36d0eab9"
+    },
+    "retainedTextSha256": "1bc0a8adf23eab56f2b0de9891b71c6dcd959a7ba52cb94193c1ed88df0e9519",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "45e321ee37015fe18ef3fe5207e0a15a005fdc12be75d4ab7ee56e6ddce405e8"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "190bb3bbefb4ca3ae3a8b96e598fe2afbca22163b3a45e261703e9aa094581af"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "4e454cd9ecfb651bb84660507d4a8ed2ea0a0852affe5352e932122f8b0bb0b1"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "5f11bd789e116c5b40b4212441a37457bcfa32211163247c82fc56170fe0436d"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "fd49d5022725dfdd3e993af50997c87c0bccf76f3d71fe7d1cc5ed1cb6a5bea5"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "76ab90569c518b76e9d7302b0104f0d39e4546b516070573dab9fd27b6509230"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "e31999ee4fe8fd92e18ebf7d0cec7f79d42215b6760717df867103a1d156d292"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "8228c61598ed6533676837f4437c864eee90370c094dda58431fa3e43aee2241"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "220eb07be1e11b0b6db8f93e170f46fa72b2af6282517cc4dd88f64454fc5cae"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "2d997bab0c529ececf174018e651bc4e96b085254ffaad70863ba0fe0be9cdff"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "4272f596d9b7b83deaeb147a125252dd4edf850043b6f7dace5e13ab737dda7d"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "849d335d3743798fdc291dc7271fd50ab412ccb13aabd47c9e1484d2f14a3a85"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "ca03236c54b4a5d16289b85876a7aa42d6139eb45e3dec7e5372cf054986ccb2"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "f543f15f2433c346ef7f621c7d45940d58f64ddf9e0ff7a7afd72bedd9981be2"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "756bed6e09ee0d469ceef97670606794db267939225416e0050147aa2e9d915d"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "1009200bc7694a4c423e6f50db63848edff19410b9f745af3f45ab83f0a5c616"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "a5b2f2e2b652e1d654e09ca59d47786541774c9b50c0ade3b1790ffa60353045"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "47d419b556955cee646371fd41dd60c7d486ae9b0775648a1d0c5081eebf97ee"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "28ae103b1ed318bfa730c9c48a07db7d14611b9b22ea4403a65f0bc8e5e001a3"
+      }
+    ],
+    "reason": "Full 55.646-second source audio independently rendered and compared against complete unchanged turbo window. All spoken explanation, electrostatics terms and limiting most-of-the-time qualification match, with conventional contraction rendering. No patches. Nineteen source frames inspected showing lightning-airplane illustration, course overview and conductor/Faraday-cage diagrams. Images illustrate the unit, no lightning experiment is instructed. First-choice decoder, no alternative needed."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "1bc0a8adf23eab56f2b0de9891b71c6dcd959a7ba52cb94193c1ed88df0e9519"
+  }
+}

@@ -1,0 +1,321 @@
+{
+  "id": "Gmur3Q9M0PA",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/revision-term-1-ka-science-class-7/x05832cca8e86a1ef:week-2/x05832cca8e86a1ef:physical-and-chemical-changes/v/deformation-vs-food-spoilage",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/Gmur3Q9M0PA.mp4/Gmur3Q9M0PA.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-29T23:22:55.760952+00:00",
+  "audioDuration": 148.75775,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 75000,
+      "text": "I have this container of really warm water and I'll take this ping pong ball and squeeze it from one side. And when I do that, what kind of change do you think this is? Well, we have changed the shape of the object and we haven't really changed the material in any way. The ball is still made up of plastic. So this really is a physical change. Now when we keep this deformed plastic ping pong ball in the warm water below, let's see what happens. Well, immediately it regains its shape. The first question is why did that happen? Well, the water was really hot. So because of the hot water, it heated the air inside the ball, which upon heating got expanded and that's how the ball regained its shape. So we see that physical changes are mostly reversible. We started with a normal ball, then we squeezed it, changed its shape. That's a physical change. And we can again come back to the normal ball when we kept this deformed ball in the warm water. So the change is reversible and it's physical because no new substance is really formed. Only the shape was changed. Now let's look at one more example. Here we see photos of food."
+    },
+    {
+      "startTime": 75000,
+      "endTime": 148758,
+      "text": "that is spoiled. Now when food spoils it means that it has gone bad and cannot be eaten anymore. This happens when tiny living things called microorganisms such as bacteria or mold when they grow on the food and these microorganisms they break down the food into different substances that give the food a bad smell, taste or texture. And this process is called spoilage and it is an example of a chemical change because the food has changed into a new substance with different properties now. Unlike physical changes which can be reversed by a simple action such as heating or cooling we just saw how we can reverse a physical change by heating. Here the chemical change that has happened it cannot be reversed and the spoiled food cannot be restored to its original state to the fresh fruit that it was. And it's also important to note that not all chemical changes are bad. For example when you cook food the heat causes a chemical change that makes it taste better and easier to digest but when food spoils it's not safe to eat and should be thrown away."
+    }
+  ],
+  "manifestSha256": "3099f5c4fce845cf008a9ecec7c510af1003097b3e3580ba9c79f68390c24cdf",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "38f5e5276b11db3c838edc0d1346ca662a6d51bbe1da6517ae6b033e643481fb",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "2767f87cb84dfe178e25dce94c622179f7b761817bccdc718042517e856a32f5",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "7a4d52edf0e28f35dce768eefdd6ee646acd383f5ca364e747048fae84a98f03",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "c7a7abda487662d3c2fbe2470209918cc9a4244e6775964d0e6c409c307b6a59",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "e18c00da4b2bd3166d95e7d773f73a3596767ac321f1fdb9b85e33c6c32c787c",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": false,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "Gmur3Q9M0PA",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/Gmur3Q9M0PA.mp4/Gmur3Q9M0PA.mp4",
+    "sourceVideoSha256": "b3d91e70fbdd3fcec4226cee6a60b7027e08efaab080402d368278fbc7b0f23c",
+    "checkedAt": "2026-11-29T23:22:55.760952+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "2767f87cb84dfe178e25dce94c622179f7b761817bccdc718042517e856a32f5",
+      "medium-chunk-001.json": "c7a7abda487662d3c2fbe2470209918cc9a4244e6775964d0e6c409c307b6a59"
+    },
+    "retainedTextSha256": "68319bd0a3e1e2b9f0483cba0c3c6b9b43469c30311178af93336f8dee7bbe64",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "630acb3450a230839729a40c54760d27f91ab2c034e036a021f3160f70e17f99"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "1c3bc2de0dfd2ffd1d3c19aefacd8db60b9050d95c236715fa4e410316a755bc"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "8e8ec605945d6a5486b80b4e6df2709070db643a74efd84401bbeb720134ed38"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "b5e9aa573f9ffa8205ad79036fdcd6927520f85f5157c4faaaf45d7c807e0706"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "c831221a293a89c04300b17a72a5479395ff3998dd0e05b18edcfe51715a8a09"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "b3154f1f31e05754dba3aeecc0e198328d7673c7236d80e2d8bad1471c83eddb"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "15145a5f2ef03d3580344e1e9244cdfa9e4bc2ec57634437d8b68b78d02f5ef9"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "dd3320daba2ca3d13f56bd703de371ec0ef273afa3e27757a16cbef0f3d8a7aa"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "a882443c63ef3167185e0bff81ea45fcd636d72c39b55b072f97f0c2ebc78229"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "65d0588ba16ecfd17bab71e3864b3156bf72ccbb277751c6d4bc684e7c911b5f"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "5d3c5aad54386e02fe7ba4b460a0057e69b3dde7b3266647276951c90d9f3061"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "c16f70974edf03b3e1088971b877b9a040554fa6e75cfe6f10c71a835cb868ac"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "2e67ab8406f9d77b43c0c5838cbdcade1e2163c190aa967b9263878b2b16dc45"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "1eb869be0769aad9846dd07e8e1a7a5ef0281a77f3fb63efa924bb9367114256"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "1c5b8f88007b2d09dc49d618b7f466205a3cd70a1946a11c38ce0bc96ebc2c6f"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "bab0b8c2abddf3c3947d8598199a5f3b1d7e750ee586f9d76be12b3342b241d4"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "b59399e73b099e165e224aa49e153a4b6344b9736da67b06d057ced4d5877398"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "b81b682286e66c512f9147a250bbc9ca9af30c22c86f8447010d09f39f3df24c"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "5f241d9836f7615b22095982f828efad4d86c32bda05afa233d7f2f19960d255"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "e08768bafc12e209fe085d6026ad91dd98e129b092c36cfefaedc9b1febd37c5"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "b6233d666e3fba38a5ffbbea37af96ab16a3b6dacc67cc08aea80e7d8f5c2613"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "3f60be5d0e1bcb407abf3e9d32fd7e328fb5b8291925fb1b04fd2226e447349a"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "1ea5e5fc7c1a9d30695c039d458164158830016d99e660413cb8a27a729236fa"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "4c2c52138fa2af5fe9434df4175234eaf47a97ac3212ad96f1ef60bf2110fe17"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "968f6f530c270b05e0ede727a76f72bb925ab432e85de004c6343914392456d0"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "81999f418108e3161451640365badd76287edf595550834b0037e983f6affada"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "edaae1946a76cd8105ae5cd90e1479d7e8809e0880c75c899bbe48b802cf6a93"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "a618a57ecdc8a61614877de93c6f173a1870575e6548ac659d8a662d8a15d67e"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "2536350d08829201bf1e924cc357fb6092065e9db5a78bbef82180569c58c379"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "5338655fd0347aa7749b69fa558d051dd11c5d92525abc650987100a7825f58e"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "f364eac1ebd99cc43b8d6e6ea1edcb1f5368947f4f856f681ad44f2d3a60ee78"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "edaae1946a76cd8105ae5cd90e1479d7e8809e0880c75c899bbe48b802cf6a93"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "e2ce1b47904ce31a93f79b6055c279fedf6c6c180b06ae3845f339dec01ad27e"
+      },
+      {
+        "second": 99,
+        "file": "review-099.png",
+        "sha256": "a618a57ecdc8a61614877de93c6f173a1870575e6548ac659d8a662d8a15d67e"
+      },
+      {
+        "second": 102,
+        "file": "review-102.png",
+        "sha256": "3f7f33c8debf1b62ec27c4cc1196ed43cc7cc6a60a3af8e2091119828eb25545"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "2e17fd7cb44285cc3f3ea7254ffb43d8140a881b324687dc0c515ab412d94e94"
+      },
+      {
+        "second": 108,
+        "file": "review-108.png",
+        "sha256": "e787fdc6d895c1fcbe22fc638ea9a7bf219fc60f47d8456705f65f7ae0004d9a"
+      },
+      {
+        "second": 111,
+        "file": "review-111.png",
+        "sha256": "ae38b17f12c9325e3200a83279a949120cd71fcda35894f35f9e56171c3a81e1"
+      },
+      {
+        "second": 114,
+        "file": "review-114.png",
+        "sha256": "6f048ba7de2fcf26f5cf1e88fa04a0a92682b7e47580b249e472225c90db7d63"
+      },
+      {
+        "second": 117,
+        "file": "review-117.png",
+        "sha256": "1c2c27b52c2059b0c7d6c67bf205fb83bb2108d12c01d42fd7339a5d7d06ab06"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "cbe8aa588aa144a07f41cadb2495e0763a31ef270e455a591ac04501500cda76"
+      },
+      {
+        "second": 123,
+        "file": "review-123.png",
+        "sha256": "56b07bbccd9cb43baf7571a821dc62422ed506e1b174bee44b813a1bf579e94b"
+      },
+      {
+        "second": 126,
+        "file": "review-126.png",
+        "sha256": "7b455c95fd036b375c70a827e8bb6ae274fa60d7c2155477682bdede631a5ce0"
+      },
+      {
+        "second": 129,
+        "file": "review-129.png",
+        "sha256": "47697edb13a50f4d12e7acc5ccfd20d720f1772c9613687927dcb8b166af721f"
+      },
+      {
+        "second": 132,
+        "file": "review-132.png",
+        "sha256": "c65c69be74a03d047cdeab2d4b48ec30dd2dba41d0a88d8ad84b6d3e141e72e9"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "7b455c95fd036b375c70a827e8bb6ae274fa60d7c2155477682bdede631a5ce0"
+      },
+      {
+        "second": 138,
+        "file": "review-138.png",
+        "sha256": "7b455c95fd036b375c70a827e8bb6ae274fa60d7c2155477682bdede631a5ce0"
+      },
+      {
+        "second": 141,
+        "file": "review-141.png",
+        "sha256": "6efdedc7085677c9e1ed8405c54b0dc74ac0cf04e40f17914cde498aa8261873"
+      },
+      {
+        "second": 144,
+        "file": "review-144.png",
+        "sha256": "53f167e67e7090de4d5022000249a8ac0e71f5d740796b2498b2b60e05df0f06"
+      }
+    ],
+    "reason": "Independent full148.75775second audio checked against both complete unchanged medium windows; all49sourceframes0-144 visually inspected. Wholewindows join food / that is spoiled exactly. Explanation and every instructional term match: deformation, plastic, warm/hotwater air expansion, reversible physical change, no new substance, microorganisms bacteria mold, changed smell taste texture, chemical change and irreversible spoilage, cooking vs spoiledfood. Only non-instructional repetitions/false starts omitted: repeated this and it in firstwindow, So we restart before So the change, and to it/to the repeated false starts before fresh fruit in secondwindow. No replacement content or text patches."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "68319bd0a3e1e2b9f0483cba0c3c6b9b43469c30311178af93336f8dee7bbe64"
+  }
+}

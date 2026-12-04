@@ -1,0 +1,119 @@
+{
+  "id": "8EACg3xRS4Y",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/up-class-11-physics/x3a9a44f124d01cf7:integration-for-physics-prerequisite/x3a9a44f124d01cf7:definite-integral-as-area/v/evaluating-definite-integral-from-graph-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/8EACg3xRS4Y.mp4/8EACg3xRS4Y.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-23T18:25:19.912294+00:00",
+  "audioDuration": 181.742625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59936,
+      "text": "What I want to do in this video is see if we can evaluate the definite integral from negative 3 to 3 of the square root of 9 minus x squared dx. I encourage you to pause this video and try it on your own. I'll give you a hint, you can do this purely by looking at the graph of this function. Alright, I'm assuming you've had a go at it. So let's just think about it. I just told you that you could do this by using the graph of the function. Let's graph this function. Let's get a y-axis here. This is my y-axis. This is my x-axis. You might be saying, \"Oh well, what is the graph of this thing?\" It might not jump out at you. It's been a little while of a hint since you've done conic sections, maybe in your algebra class. Let's just remind ourselves, if this function, if we said y is equal to some function of x, which we see is the square root of 9 minus x squared. Then we could say, well, that means that y squared must be equal to this thing squared, which is 9 minus x squared."
+    },
+    {
+      "startTime": 59936,
+      "endTime": 120180,
+      "text": "Then we could say y^2 + x^2 = 9. And you might recognize this as a circle centered at origin with radius equal to 3. The square root of 9. So radius is equal to 3 centered at the origin. Now the graph of this is not going to be a circle. This is a function. It would be a circle and it would not be a function anymore if you said the positive and negative square roots of here. When we took the squares of both sides, we got the bottom back, I guess you could say. But up here, we're only talking about the principal root. When you're talking about the principal root, you're really talking about the top. This is the top of a circle centered at the origin with radius 3. So this is top of circle because it's the positive square root. So let's draw that. It's going to have a radius of 3 centered at the origin. This is going to be negative 3. This is going to be 3."
+    },
+    {
+      "startTime": 120180,
+      "endTime": 181743,
+      "text": "This is going to be 3 right over here. So this function is going to look like this. It's actually only defined between negative 3 and 3. The absolute value of x is greater than 3, then you're going to get a negative value in here. Then you can't take the principal root as we're defining it over a positive or non-negative values, I should say. So this is the graph. What is the definite integral from negative 3 to 3? Well it's just the area under the curve and above the x-axis. It's the stuff that I'm shading in in green. Well, what's that? We don't need calculus to figure that out. You can do this with just traditional geometry. The area of the entire circle, if there were an entire circle, would just be pi r squared. So it would be pi times 3 squared, which is equal to 9pi. Now this is only half of the entire circle. So we're going to divide that by 2. The area is 9pi over 2. So this thing is 9pi over 2. Thank you."
+    }
+  ],
+  "manifestSha256": "1234d6aa39414037ac69ea55f29cccd424baad4bfc97f2fad636216bf864a1fd",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "2529787e59df3ff8d265ef07dd80112baa6a2feeb8e7e9e1e712ec9c37cb50bc",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "f33fa02ad2a8132abd3365926076fbc5cb6bd01b630b268ee61ac1c0db82cb2d",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "a2ccfcdb6f36270a0e87f8a141ddefbcba741c6c23b9372591a0187ae77e291f"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "fb1763f616657fd910c3328a940712bdc14588a93529c3d28dee6c7ea1ef9d50",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "1ab4e1f781ecec0bdb966ab4a1e21beef60a877145d2b636153cfeb2ddc7cf5e"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "6a150670bebd30e5d43b50064730c809ba84455e9afd06b6813a28b2316eaee2",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "49780a38954a83b90e4ba9a2fed265bcc853adfd10e092cb93b2556423a7f18e"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "8EACg3xRS4Y",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/8EACg3xRS4Y.mp4/8EACg3xRS4Y.mp4",
+    "sourceVideoSha256": "109d918b05a716227fa91e2099904a57fd81dbd12c9125bfc454b6d4c807a162",
+    "checkedAt": "2026-11-23T18:25:19.906307+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "f33fa02ad2a8132abd3365926076fbc5cb6bd01b630b268ee61ac1c0db82cb2d",
+      "local-chunk-001.json": "fb1763f616657fd910c3328a940712bdc14588a93529c3d28dee6c7ea1ef9d50",
+      "local-chunk-002.json": "6a150670bebd30e5d43b50064730c809ba84455e9afd06b6813a28b2316eaee2"
+    },
+    "retainedTextSha256": "06fe97cec5d9ed7f5f91a79edc161fd6bf8506bcecc17fff51f3eb6a0103e247",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "c37c2f0f00a0f5f7ae56f743907fca6e2c210b1edbe2dbf154b4ba6cd7047ed7"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "f61e3c1305de9e7bfaae173bc497eddf2b2ddfe11f44fa5e57ad10127956d4f9"
+      },
+      {
+        "second": 80,
+        "file": "review-80.png",
+        "sha256": "77757d755375ead82440d1f9903e9c38a984c37af044cd06d6838e3233900ed6"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "c17bc4c118b2a1deb247a16d4d987043676b445f209db9e0e005617e471a9b75"
+      },
+      {
+        "second": 178,
+        "file": "review-178.png",
+        "sha256": "89bcf595ae2b8f0c176f66e20a778be9060f68af904b66f31ef9c680173a5eef"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 178,
+        "text": "The source board displays y = f(x) = +\u221a(9 \u2212 x\u00b2), y\u00b2 = 9 \u2212 x\u00b2 and y\u00b2 + x\u00b2 = 9. The graph is the upper semicircle with endpoints at x = \u22123 and x = 3, top at y = 3, and a green-shaded region above the x-axis. The displayed area calculation is \u03c0\u00b73\u00b2/2 = 9\u03c0/2. This note records the visible notation and graph only; it does not change the raw generated wording."
+      }
+    ],
+    "reason": "Read all three complete English outputs covering181.742625seconds. Inspected five spread source frames and enlarged178second final board. Retain every raw word and boundary, including uncertain phrasing about the principal root. Separate board note records only displayed formulas, graph and area result."
+  },
+  "boardCorrections": [
+    {
+      "second": 178,
+      "text": "The source board displays y = f(x) = +\u221a(9 \u2212 x\u00b2), y\u00b2 = 9 \u2212 x\u00b2 and y\u00b2 + x\u00b2 = 9. The graph is the upper semicircle with endpoints at x = \u22123 and x = 3, top at y = 3, and a green-shaded region above the x-axis. The displayed area calculation is \u03c0\u00b73\u00b2/2 = 9\u03c0/2. This note records the visible notation and graph only; it does not change the raw generated wording."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "06fe97cec5d9ed7f5f91a79edc161fd6bf8506bcecc17fff51f3eb6a0103e247"
+  }
+}

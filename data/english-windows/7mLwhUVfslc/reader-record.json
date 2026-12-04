@@ -1,0 +1,147 @@
+{
+  "id": "7mLwhUVfslc",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/mr-class-7/x5270c9989b1e59e6:expansion-of-squares/x5270c9989b1e59e6:polynomials-word-problems/v/polynomial-word-problem-total-value-of-bills-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/7mLwhUVfslc.mp4/7mLwhUVfslc.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T16:39:02.136533+00:00",
+  "audioDuration": 78.25125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59646,
+      "text": "Write a polynomial to express the total value of P, 20 dollar bills, Q, 10 dollar bills and R, 5 dollar bills. So, what's the value of P, 20 dollar bills? Well, if I have P, 20 dollar bills, the value of each of those dollar bills is going to be 20 dollars. So, the value all P of them is going to be 20 P. If I have one 20 dollar bill, it's 20 dollars. If I have three 20 dollar bills, if P is 3, it's going to be 60 dollars. Actually, let me do that in the same color as I underlined it. I underlined it in yellow. So, let me do the P, 20 dollar bills. So, 20 P is the P, 20 dollar bills. Then you have your Q, 10 dollar bills. So, what's the value of those? Well, it's going to be 10 Q. If I have one 10 dollar bill, it's worth 10 dollars. If I have 10 10 dollar bills, if Q is 10, this is going to be worth 10 times 10, 100 dollars. And then finally, you have your R, 5 dollar bills which are going to be worth 5 R dollars."
+    },
+    {
+      "startTime": 59646,
+      "endTime": 78251,
+      "text": "One $5 bill worth $5, two $5 bills worth $10. And we're done. We've expressed it as a polynomial. Polynomial just means that we have multiple terms here and this is three terms. We could even call it a trinomial. Polynomial is a more general term for more than one term."
+    }
+  ],
+  "manifestSha256": "6048122c53cb8da01ceb2022f4dadeb9faface2e72fdc2e2010c924d98a77231",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "ec452eb5e61d7f7e720349ed00e82aa755e25cd4833a7ba73f69606bf45450d3",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "e99653773e1439dff282f2534593b2a5b710e1b8d220e490b714e333a5533861",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "ed93e9304a9a2fb7046f16d75171a35293b5497145c39c5d6a57fd110652383d"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "4ecac9665020aef7e6670cbb7f2125f90cc065c1726e1d6b1632026b232dc636",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "08edfaa5d222810f86fb8fccbf15728252ff2f7196b73cd23a8bee00a54b7fa9"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "7mLwhUVfslc",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/7mLwhUVfslc.mp4/7mLwhUVfslc.mp4",
+    "sourceVideoSha256": "60b1d07e50f5eeb6be6aa0b5e3222d4f63d0b0d9a39cf84563f6707624b9e32a",
+    "checkedAt": "2026-11-26T16:39:02.135877+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "e99653773e1439dff282f2534593b2a5b710e1b8d220e490b714e333a5533861",
+      "medium-chunk-001.json": "4ecac9665020aef7e6670cbb7f2125f90cc065c1726e1d6b1632026b232dc636"
+    },
+    "retainedTextSha256": "209b17035be3f26ddc05aa6153da43caf4e02101edf13f3f880f0315e1d57a40",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "6f91212940bc393c36e2681fe37427512b32d1f3b7a8b22d0b8df0dd0c74ffcf"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "cc111f0635c55bf4b9a05f8d9b7b1f6d934cae26d4f067db7e068eac53c3dfc6"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "49680b5c08d1983392d9713fb6b18da96e65d58a631020983ac53204a2f862de"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "6f814aa101a925a609d7ad6ac0159e5289ee27d72f18bbba7cf1d8f0565f5262"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "585194ffd1bdc5ee2ed5c16feeac9714ce57ceae8da8ebeb3d6ed61ccffb245d"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "6bee26d0f5c9b835b87fe1d6941b738c2da53a8b481fd0283831e47b12bbfcfb"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "c46d41722c2f3a4b5bebf1801cb4c352a7422854f59f44b8aba16b35c2322949"
+      },
+      {
+        "second": 70,
+        "file": "review-70.png",
+        "sha256": "7e4455237a53a6bd69622063bda1f4976869b42a7b3f76c93c4420389103c040"
+      },
+      {
+        "second": 77,
+        "file": "review-77.png",
+        "sha256": "3051e7e7e5ffaf478f0bc343a2b8d35db94a2cd3bc6419d550e875643718d9a0"
+      }
+    ],
+    "sourceConflictNote": {
+      "attributionOnly": true,
+      "noChoiceMade": true,
+      "summary": "This source-attribution note is separate from the unchanged automatic audio text. It supplies no replacement definition.",
+      "statements": [
+        {
+          "second": 77,
+          "text": "At the end of this recording, the lecturer describes polynomial as a general term for more than one term. That definition wording is attributed to the recording, not independently supplied or validated by the library."
+        },
+        {
+          "second": 70,
+          "text": "The lecturer calls the displayed expression a trinomial. This note records that source wording only, without a replacement explanation."
+        }
+      ]
+    },
+    "reason": "Both whole first-choice medium.en outputs read. Independent overlapping audio covers full78.25sec including59.646silencecut. Nine spreadframes and full77 inspected, final20p+10q+5r agrees with worked audio. Closing definition kept verbatim with narrow attribution-only note per editorial direction22:07:26; no error verdict or replacement definition."
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "noChoiceMade": true,
+    "summary": "This source-attribution note is separate from the unchanged automatic audio text. It supplies no replacement definition.",
+    "statements": [
+      {
+        "second": 77,
+        "text": "At the end of this recording, the lecturer describes polynomial as a general term for more than one term. That definition wording is attributed to the recording, not independently supplied or validated by the library."
+      },
+      {
+        "second": 70,
+        "text": "The lecturer calls the displayed expression a trinomial. This note records that source wording only, without a replacement explanation."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "209b17035be3f26ddc05aa6153da43caf4e02101edf13f3f880f0315e1d57a40"
+  }
+}

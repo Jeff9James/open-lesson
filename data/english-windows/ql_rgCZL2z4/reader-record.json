@@ -1,0 +1,255 @@
+{
+  "id": "ql_rgCZL2z4",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/tg-math-class-12-board-exam-revision-with-pyqs/xc31c139d76ecd0b3:integral-calculus/xc31c139d76ecd0b3:integration/v/antiderivative-of-hairier-expression-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/ql_rgCZL2z4.mp4/ql_rgCZL2z4.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T13:16:57.193220+00:00",
+  "audioDuration": 357.6746875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 30883,
+      "text": "So our goal in this video is to take the antiderivative of this fairly crazy looking expression. Or another way of saying it is to find the indefinite integral of this crazy looking expression. And the key realization right over here is that this expression is made up of a bunch of terms. And the indefinite integral of the entire expression is going to be equal to the indefinite integral of each of the term. So this is going to be equal to, we could look at this term right over here."
+    },
+    {
+      "startTime": 30883,
+      "endTime": 61075,
+      "text": "And just take the indefinite that. 7x to the third dx. And then from that, we can subtract the indefinite integral of this thing. So we could say this is, and then minus the indefinite integral of 5 times the square root of x dx. And then we can look at this one right over here. So then we could say, plus the indefinite integral of 18 square root of x over x to the third dx. And then finally, I'm running out of colors here."
+    },
+    {
+      "startTime": 61075,
+      "endTime": 90636,
+      "text": "Finally, I need more colors in my thing. We can take the antiderivative of this. So plus the antiderivative of x to the negative 40th power dx. So I've just rewritten this and color coded things. So let's take the antiderivative of each of these. And you'll see that we'll be able to do it using our whatever we want to call it. The inverse of the power rule or the anti-power rule, whatever you might want to call it. So let's look at the first one."
+    },
+    {
+      "startTime": 90636,
+      "endTime": 120376,
+      "text": "So we have, what I'm going to do is, I'm just going to find the antiderivative without the constant and just add the constant at the end for the sake of this one, just to make sure we get the most general antiderivative. So here the exponent is a 3, so we can increase it by 1. So it's going to be x to the 4th. Let me do that same purple color or pink color. It's going to be x to the 4th or we're going to divide by 4. you"
+    },
+    {
+      "startTime": 120376,
+      "endTime": 151329,
+      "text": "So it's x to the fourth over 4 is the antiderivative of x to the third. And you just had this scaling quantity, the 7 out front. So we can still just have the 7 out front. So we get 7x to the fourth over 4. Fair enough. From that, we're going to subtract the antiderivative of this. Now at first, this might not be obvious that you could use our inverse power rule or antipower rule here. But then you just need to realize that"
+    },
+    {
+      "startTime": 151329,
+      "endTime": 180754,
+      "text": "5 times the principal root of x is the same thing as 5 times x to the 1 half power. And so once again, the exponent here is 1 half. We can increment it by 1. So it's going to be x to the 3 halves and then divide by the incremented exponent. So divide by 3 halves. And of course, we had this 5 out front. So we still want to have the 5 out front. Now this next expression is"
+    },
+    {
+      "startTime": 180754,
+      "endTime": 209466,
+      "text": "looks even wackier. But once again, we can simplify a little bit. This is the same thing. Let me do it right over here. This is the same thing as 18 times x to the one half times x to the negative third power. x to the third in the denominator is the same thing as x to the negative third. We have the same base, we could just add the exponents. So this is going to be equal to 18 times x to the two and one half power. Or another way of thinking about it,"
+    },
+    {
+      "startTime": 209466,
+      "endTime": 240601,
+      "text": "This is the same thing as 18 times x to the 5 halves power. Did I do that right? Yeah, negative 3. Oh sorry, this is negative 2 and 1 half. Let me make this very clear. And this is going to be the negative 5 halves power. x to the negative 3 is the same thing as x to the negative 6 halves. Negative 6 halves plus 1 half is negative 5 halves. So once again, we just have to increment this exponent. So negative 5 halves plus 1 is going to be negative 3 halves."
+    },
+    {
+      "startTime": 240601,
+      "endTime": 270528,
+      "text": "So you're going to have x to the negative 3 halves. And then you divide by what your exponent is when you increment it. So divide it by negative 3 halves. And then you had the 18 out front. And we obviously are going to have to simplify this. And then finally, our exponent in this term, let me not use that purple anymore. The exponent in this term right over here is negative 40. If we increment it, we get x to the negative 39th power. All of that over negative 39."
+    },
+    {
+      "startTime": 270528,
+      "endTime": 300631,
+      "text": "And now we can add our constant c. And all we need to do is simplify all of this craziness. So the first one is fairly simplified. We can write it as 7 fourths x to the fourth. Now this term right over here is essentially negative 5 divided by 3 halves. So 5 over 3 halves is equal to 5 times 2 thirds, which is equal to 10 over 3. So this thing right over here simplifies to negative 10 thirds x to the 3 halves."
+    },
+    {
+      "startTime": 300631,
+      "endTime": 329832,
+      "text": "And then we have all of this craziness. Now 18 divided by negative 3 halves is equal to 18 times negative 2 thirds, which is equal to, well, we can simplify this a little bit. This is the same thing as 6 times negative 2, which is equal to negative 12. So this expression right over here is negative 12x to the negative 3 halves. And then finally, this one right over here, we can just rewrite it as you"
+    },
+    {
+      "startTime": 329832,
+      "endTime": 357675,
+      "text": "If we want, we could just write negative 1 over 39x to the negative 39th plus c and we're done. We found the indefinite integral of all this craziness and I encourage you to take the derivative of this and you can do it using really just the power rule to take the derivative of this and verify that it does indeed equal this expression that we took the anti-derivative of."
+    }
+  ],
+  "manifestSha256": "ffd01b412deccf8608c3ec98377a545b6ec45d8d7de85a804293ff23202f177e",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "df691dd454d470b97a211286a295591dc8476300161c114bfb1af5755a90a776",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "48c290f4da146fc5d3a9e1d5aaee7aed44ad5f2ef4d0e81ad166cc9a13b53055",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "f21496869764375920333ae212247e96a9929bde1cde210c8d09c454f9655c99"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "f2e1b6894df93ccf284d2a6c03877686596eaab3d9d1d31fe569d64bdec7f356",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "10a436721b70126dbf30c66cd50dedd5bdba8735831b554235d13303f8e8bf45"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "b4d4592fcf09d50ccb42d94fc049eb8665ce6cc2c53fa458c042633e071c3809",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "f5b7cb03f648ebae37b57e0801b37c0c59b4f9396e84af3eef6821eed23445a8"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "178df859457dd7fcfe2581fcc1c836e6b33a90997ca7c0adc8f1ed68bdc01dd1",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "74752afa284d090faba966cbb5597f919e8f3714e7741d0b0833fdbc42472fec"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "06cecf3d30e82de89ec0296f2f6da81e9fc82186e7f8b7e3a57c159cd53c9883",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "b51c5441786bdd89c89f3c8dac2bbdedc92d753605f62ccaaaf82147a1f4cffc"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "dbd5bff2fa2ccadbe1a92ef19afc215168bcbac21f612f93f620107eae60d5ce",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "c5521b603ad750f3eba5d61a577f685b11490e8f6e401b03dc0b1eb9190cdd5a"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "56a78cdd52568911e8098dcdea6bcef72eeaf897b8368a51bcca60441458bd68",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "ae2cc2b2d9f8e28c1825e79e4ad8ef03a5c5ba5522ca6c6ae7f0fe86fc2b0ca8"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "18537d97b3cc6384fd19ff03ded54016c32132bdc965150dae9de4a3a3ccf553",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "b00ddaa6bc3b23e5eb04a648a988d53e6d592aba848885dbf0feba1e951a5b43"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "cddc3eadc0dcdb8382a78bc43f3baf76ef61e903ea8d1d8c9004efd4c18d75d6",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "3295ab76cf30998ea315e02e44b71ca9ee475decab1e380707a88d3598ef4e7a"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "70a4dded9637c68fef0bd32f8741810a58c1759ab63a8ee31006e0c652bb54fb",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "566d5c1e6c0e22bcc94968cdefdfadfb3ef6057720ea779a197486213c3d14a6"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "d9c664915db38bc50a5b8d0814039d5f63c88e5e5dc66877a3c5cfed2a5ff2c0",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "e0130754b9911d555b9a064fdaea087e5f422431cdb410f4f03eabc16b5afc8e"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "b2689384f7c5380572f44c43f1401805bdd8f86bf3fd2b31aff81bc6cf9d63b5",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "8f18b4f119e0178a5f725d014524323ca2bac8267c9522338753a7cd4705f90e"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "ql_rgCZL2z4",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/ql_rgCZL2z4.mp4/ql_rgCZL2z4.mp4",
+    "sourceVideoSha256": "44557d78f3e04d365e4dc5911f4da3d9386a9578b51b932803d7fb7a1e7372cf",
+    "checkedAt": "2026-11-24T13:16:57.181389+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "48c290f4da146fc5d3a9e1d5aaee7aed44ad5f2ef4d0e81ad166cc9a13b53055",
+      "local-chunk-001.json": "f2e1b6894df93ccf284d2a6c03877686596eaab3d9d1d31fe569d64bdec7f356",
+      "local-chunk-002.json": "b4d4592fcf09d50ccb42d94fc049eb8665ce6cc2c53fa458c042633e071c3809",
+      "local-chunk-003.json": "178df859457dd7fcfe2581fcc1c836e6b33a90997ca7c0adc8f1ed68bdc01dd1",
+      "local-chunk-004.json": "06cecf3d30e82de89ec0296f2f6da81e9fc82186e7f8b7e3a57c159cd53c9883",
+      "local-chunk-005.json": "dbd5bff2fa2ccadbe1a92ef19afc215168bcbac21f612f93f620107eae60d5ce",
+      "local-chunk-006.json": "56a78cdd52568911e8098dcdea6bcef72eeaf897b8368a51bcca60441458bd68",
+      "local-chunk-007.json": "18537d97b3cc6384fd19ff03ded54016c32132bdc965150dae9de4a3a3ccf553",
+      "local-chunk-008.json": "cddc3eadc0dcdb8382a78bc43f3baf76ef61e903ea8d1d8c9004efd4c18d75d6",
+      "local-chunk-009.json": "70a4dded9637c68fef0bd32f8741810a58c1759ab63a8ee31006e0c652bb54fb",
+      "local-chunk-010.json": "d9c664915db38bc50a5b8d0814039d5f63c88e5e5dc66877a3c5cfed2a5ff2c0",
+      "local-chunk-011.json": "b2689384f7c5380572f44c43f1401805bdd8f86bf3fd2b31aff81bc6cf9d63b5"
+    },
+    "retainedTextSha256": "27123e1ec66bc8389015747a683565ec4c018099b2d58e074ad7332202201102",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "b1860c05270593d50a1e4868f9a2e160b487f14b0b22fb5a9a1922c16024ff29"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "eb957e8ee99758425dcfef658c90cafdb25f2dd74439e100ac54f18147526c5e"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "faf84abe0533e53d93234a1eb95085c59d378980c56375df68166f478daf4c60"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "6a4acc506b8be834e65430a8547e54c3a56a06fadc45357ad42e7a336ed290c1"
+      },
+      {
+        "second": 210,
+        "file": "review-210.png",
+        "sha256": "8a6220d1455cb49e133eb5da417f9bf0cc873114996581789f359efd20ebe18b"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "f8b7dded7e630179bba227a1507172576c52f2b3982f330066b5aed34dd0cecc"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "e53fe36332c4551e3f84a8d95002052467a4c2767b551f58ea00425219da27fe"
+      },
+      {
+        "second": 357,
+        "file": "review-357.png",
+        "sha256": "32029a41f32d6432057c9609ea38512cf8fa82b226c35fe1598161f23efb89a1"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 240,
+        "text": "The board separates the original integral into four terms: \u222b7x^3 dx \u2212 \u222b5\u221ax dx + \u222b(18\u221ax/x^3) dx + \u222bx^(\u221240) dx. It rewrites 5\u221ax as 5x^(1/2). At the upper right, the exponent calculation now reads 18x^(1/2)x^(\u22123) = 18x^(\u22122 1/2) = 18x^(\u22125/2). The negative signs shown here matter: the earlier positive-exponent wording in the raw recognition is followed by the speaker correcting it. This note records the later displayed result, without rewriting that spoken sequence."
+      },
+      {
+        "second": 357,
+        "text": "The final board displays 7x^4/4 \u2212 [5x^(3/2)]/(3/2) + [18x^(\u22123/2)]/(\u22123/2) + x^(\u221239)/(\u221239) + C. The side calculations show 5/(3/2) = 5\u00b7(2/3) = 10/3 and 18/(\u22123/2) = 18\u00b7(\u22122/3) = \u221212. The boxed expression is (7/4)x^4 \u2212 (10/3)x^(3/2) \u2212 12x^(\u22123/2) \u2212 (1/39)x^(\u221239) + C. In the final term, \u22121/39 is the coefficient multiplying x^(\u221239); it is not a claim that x^(\u221239) belongs inside the coefficient denominator. This separate note preserves the fractions, negative exponents and final constant visible on the board. Raw recognition remains unchanged."
+      }
+    ],
+    "reason": "Read all twelve complete English outputs covering 357.6746875 seconds. Independently checked the opening source audio as English. Inspected eight spread frames and full 210/240/357 second boards. Separate notes preserve fractional exponents, the explicit exponent sign correction and final coefficient grouping. Raw recognition unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 240,
+      "text": "The board separates the original integral into four terms: \u222b7x^3 dx \u2212 \u222b5\u221ax dx + \u222b(18\u221ax/x^3) dx + \u222bx^(\u221240) dx. It rewrites 5\u221ax as 5x^(1/2). At the upper right, the exponent calculation now reads 18x^(1/2)x^(\u22123) = 18x^(\u22122 1/2) = 18x^(\u22125/2). The negative signs shown here matter: the earlier positive-exponent wording in the raw recognition is followed by the speaker correcting it. This note records the later displayed result, without rewriting that spoken sequence."
+    },
+    {
+      "second": 357,
+      "text": "The final board displays 7x^4/4 \u2212 [5x^(3/2)]/(3/2) + [18x^(\u22123/2)]/(\u22123/2) + x^(\u221239)/(\u221239) + C. The side calculations show 5/(3/2) = 5\u00b7(2/3) = 10/3 and 18/(\u22123/2) = 18\u00b7(\u22122/3) = \u221212. The boxed expression is (7/4)x^4 \u2212 (10/3)x^(3/2) \u2212 12x^(\u22123/2) \u2212 (1/39)x^(\u221239) + C. In the final term, \u22121/39 is the coefficient multiplying x^(\u221239); it is not a claim that x^(\u221239) belongs inside the coefficient denominator. This separate note preserves the fractions, negative exponents and final constant visible on the board. Raw recognition remains unchanged."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "27123e1ec66bc8389015747a683565ec4c018099b2d58e074ad7332202201102"
+  }
+}

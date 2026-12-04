@@ -1,0 +1,122 @@
+{
+  "id": "zs7mLUcatCI",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/7th-grade-illustrative-math/unit-7-angles-triangles-and-prisms/x16db28654a9632d7:triangles-with-3-common-measures/v/identifying-identical-triangle-copies",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/zs7mLUcatCI.mp4/zs7mLUcatCI.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T19:53:11.439904+00:00",
+  "audioDuration": 106.5813125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60444,
+      "text": "We're told that Diego drew, we're told that Diego drew this triangle, and then we're asked which triangles are identical copies of Diego's triangle. Pause this video, have a go at that. All right, now let's do this together. So they give us two of the angles and a side. And I think what we want to do is see that this side that has length seven is between the 40 degree angle and the 60 degree angle. So this side right over here. Now in A, the side of length seven isn't between the 60 degree angle and the 40 degree angle. It's out here. And we can actually figure out what this third angle is in all of these scenarios because we know the interior angles have to add up to 180. These two are 100. So this is an 80 degree angle. It's actually an 80 degree angle in every scenario. We didn't have to calculate that, but this helps us think about it. 'cause another way to think about it is the seven."
+    },
+    {
+      "startTime": 60444,
+      "endTime": 106581,
+      "text": "length is opposite the 80 degrees in Diego's triangle. So that doesn't happen in choice A. Opposite 80 degrees is some other side. The seven is opposite the 40 degree angle. So I don't like choice A. Choice B, the seven does indeed look like it is opposite the 80 degree angle. It's between the 40 and the 60 degree angle. That's also happening in choice C. So based on what I'm seeing, I like B and C. And in future videos, or in other videos, I should say, we're actually gonna show that if you at least have this much information about two different triangles, that you can say that they are copies of each other. We'll prove it."
+    }
+  ],
+  "manifestSha256": "3e6379ed71393af0ca6c590e4d56105eec078d4f09a4be7a525e7fb63351e6cf",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "5f884d51db5d1cd016ec8afda75594a75f05d6c6f0450a0017df7871fcaa3ee5",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "f45ed72508c599d9900b74f843b41c3660aa49280e17222987a7f8f212f87d1b",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "980773f4578b319d40f4266a00d15e2bc60bc56dd56291ee89760532b9dec543"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "366d335e536cd2ca95f6b689b43a322630d4e261d9aeab94aa410a7a5ce1ae7d",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "20df587144a55b9c7bba43bcfc3e8701ab4ee453d698ac44abbf13cd80c919be"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "720a0c5f2338f5d3b6b1c74dd22a379e89fd386040708c301fcc87b60be018b3"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "zs7mLUcatCI",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/zs7mLUcatCI.mp4/zs7mLUcatCI.mp4",
+    "sourceVideoSha256": "f88c0659922ab5d05efea99f6d5fd3a7115a2578d34e93078a15f5f92ead42dc",
+    "checkedAt": "2026-11-26T19:53:11.431932+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "f45ed72508c599d9900b74f843b41c3660aa49280e17222987a7f8f212f87d1b",
+      "medium-chunk-001.json": "366d335e536cd2ca95f6b689b43a322630d4e261d9aeab94aa410a7a5ce1ae7d"
+    },
+    "retainedTextSha256": "ed620461508614adf5ff3fe72e2c7227697adf6a69942c2c767b8f7532284472",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "badfe71f926068da653166aa47ba7090fa1d0fa46aa59b8039a3c8e45490fb22"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "f06ec9d72e82298b5506516b13bb3f0f5166ab6a72682fe331977b9b109da357"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "3cbef51752f8d2e2f6f0fcb15549192bf5c472ffd185af3171c9a748bd6e78af"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "0c9ba8a6a060b770d2bb8df9d6ad27f1622169b9ceca6ccbf5af29b47edecabd"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "11e57fe1926a10c9c156955ecd1d37154771af6650e510d45398478e84059c65"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "e02eb092d988c48ffb5945379c5b440780e5925dd329d2d2d7efe8d269d0b67d"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "2fb47c5ab854bc2300a8707d1dcae8c651755d41fd362cad1cc019789ed2665f"
+      },
+      {
+        "second": 80,
+        "file": "review-80.png",
+        "sha256": "464d68c833d9c50cc866c8b66fe4b7fab29d8677c9a312003e4834299ec74101"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "e5992915406338589d31f5ae2c0ea409779658567e3a63f5a6d228f49b9a43cd"
+      }
+    ],
+    "reason": "Both complete first-choice medium outputs read. Full independent overlapping0to55 and53to106.582 audio, focused7to14 phrase and nine frames checked. All math and instructional words match:side7 between40and60,thirdangle80,Anotidentical,BandCidentical. Caveat: non-instructional repeated this before side, in every before scenario and if before you are reduced. Initial Diego false start retained. Raw windows not patched. Turbo alternative first window retained unused."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "ed620461508614adf5ff3fe72e2c7227697adf6a69942c2c767b8f7532284472"
+  }
+}

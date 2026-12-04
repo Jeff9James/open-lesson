@@ -1,0 +1,140 @@
+{
+  "id": "J2fAxchdPLg",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/mh-grade-8-science/x0f256b8de9c7cf34:current-electricity-and-magnetism/x0f256b8de9c7cf34:current-electricity/v/zinc-copper-cell",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/J2fAxchdPLg.mp4/J2fAxchdPLg.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-27T00:17:56.762794+00:00",
+  "audioDuration": 128.08125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 61163,
+      "text": "In this video we'll discuss the working of a zinc-copper cell. Well, let's first understand how a zinc-copper cell is constructed. We take a vessel with vinegar, this is the electrolyte of the cell. We take two electrodes for the cell, one of zinc and one of copper. Now, the moment the zinc electrode is dipped into vinegar, it starts reacting with vinegar producing hydrogen gas and electrons. Now, copper as of now is not yet reacting with vinegar. But if we connect a wire from the zinc electrode to the copper electrode, these electrons will find their way to the copper electrode. And now, because of this excess of electrons here, what's going to happen is copper and vinegar will now start reacting and hydrogen gas will be produced and then this process kind of repeats itself again and again causing a current to develop in the wire. Let's see this in action now."
+    },
+    {
+      "startTime": 61163,
+      "endTime": 118352,
+      "text": "so to begin with we take a glass container we're going to fill it up with vinegar we take a glass container so that the vinegar does not corrode the container great next we take a copper wire and a zinc nail these are going to act as electrodes for this experiment we connect wires to both of these these are different wires by the way so we have two separate wires we connect them to the zinc nail and the copper wire and we dip both of these into the vinegar now the moment we do this you'll notice that bubbles are formed at the zinc nail or at the zinc electrode bubbles are formed but no bubbles on the copper what's happening is hydrogen gas is being produced at the zinc nail but not at the copper wire the moment we connect both the wires together connect both the electrodes together now we notice that bubbles are formed on the copper"
+    },
+    {
+      "startTime": 118352,
+      "endTime": 128081,
+      "text": "And now hydrogen gas is being produced at the copper wire too. That's it for this video. Thanks for watching!"
+    }
+  ],
+  "manifestSha256": "e8ab02e1726df6abe93f9ca45074cee253503e27868ac9668f67b1e72a7f3193",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "d30be824fa1331d05136cb038242cd863caaf2c2a947cb5c9a2cb658df23ee2b",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "bd759b7ef5a6597e73de7a5fcd9e68ebe39759a9cd08b7f5d500368f17e8297f",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "d209df35661568a161662b67e51612a148f05b748f196d54a33ee5170efeae22",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "e05482112a0e28db4d6be209dacb2d9dc7e5b3fcd18d81c21dfd7023fcea429e",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "0b02fb6d02ed41e48512239047f8271f3922d53a0e930b6bff5dbcff904ebaf8",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "226d816413d343817dcbc015bb250962326012d2a22e74b7f99d4dd9b6d152cf",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "6c01d62a070ebbff96ac3c7ad1fe5f3930f5eb1acf792e32dda9125da8130a63",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "72b285f735a51c896d71b06488434841d1f29cc1dfe8759f20a693244afac7fd"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "J2fAxchdPLg",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/J2fAxchdPLg.mp4/J2fAxchdPLg.mp4",
+    "sourceVideoSha256": "0c32263aa51951f7437a83fa418cc7b3f1ef3818489f8d3b1d3ca1528b916e3d",
+    "checkedAt": "2026-11-27T00:17:56.759921+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "bd759b7ef5a6597e73de7a5fcd9e68ebe39759a9cd08b7f5d500368f17e8297f",
+      "turbo-chunk-001.json": "e05482112a0e28db4d6be209dacb2d9dc7e5b3fcd18d81c21dfd7023fcea429e",
+      "medium-chunk-002.json": "226d816413d343817dcbc015bb250962326012d2a22e74b7f99d4dd9b6d152cf"
+    },
+    "retainedTextSha256": "c2bfb7a29c7c6bef2393db6c5a6c20db56a6d724bf344e88edc96577bb5f2902",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "a125718c48893ccf1582e4a6a4cfbc10170d1ff4ac241749df3da1eed54df779"
+      },
+      {
+        "second": 16,
+        "file": "review-16.png",
+        "sha256": "c3ea77a58fec1313108c32acb9e514b915a630d9825cb8da82b98d596f2281b7"
+      },
+      {
+        "second": 32,
+        "file": "review-32.png",
+        "sha256": "506ea83c68d558641bdfb330fed15383eb81f68134bfd6eb6eb8085205aaf307"
+      },
+      {
+        "second": 48,
+        "file": "review-48.png",
+        "sha256": "7284fa70f6367a55e5391bc412d3dcbe48c29c03256117c3e6a4cc313ff3e774"
+      },
+      {
+        "second": 64,
+        "file": "review-64.png",
+        "sha256": "24ae5636e02ca1c515024739babf528be68a3bb58cafa63a9ebd497fe84b1bcf"
+      },
+      {
+        "second": 80,
+        "file": "review-80.png",
+        "sha256": "43abb5464b430dd9263d76c7e2924629e91f5a12af04b9cb2fd95785e0b931ff"
+      },
+      {
+        "second": 96,
+        "file": "review-96.png",
+        "sha256": "1e072286b7708100f6ca5c3e767a15d79e60ae491473e1c22b67ee3052fe7771"
+      },
+      {
+        "second": 112,
+        "file": "review-112.png",
+        "sha256": "dbd9c08afd2e6f4bef4ba332b50517285f8b90b2ef653e711326d880dc6e760d"
+      },
+      {
+        "second": 127,
+        "file": "review-127.png",
+        "sha256": "f57a56711b94bdafa122b130df39f89742d420f889353daa3a9ae37b5da5b09f"
+      }
+    ],
+    "reason": "Full independent audio and nineframes plus final127 reviewed. Medium000/002 and turbo001 preserve complete zinc copper cell construction,electrolyte,hydrogen/electron source explanation,glasscontainer,wires,separate and connected bubbles experiment. Medium001 drops Great;unusedretained. No textpatches. This records source explanation and observations without independently validating its chemistry."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "c2bfb7a29c7c6bef2393db6c5a6c20db56a6d724bf344e88edc96577bb5f2902"
+  }
+}

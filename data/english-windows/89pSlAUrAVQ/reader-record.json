@@ -1,0 +1,140 @@
+{
+  "id": "89pSlAUrAVQ",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/uk-math-class-8/x40384ea0c3a0cfc9:data-handling-ncert-new/x40384ea0c3a0cfc9:looking-for-information/v/reading-pictographs--indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/89pSlAUrAVQ.mp4/89pSlAUrAVQ.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-27T03:41:02.630577+00:00",
+  "audioDuration": 140.1556875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59830,
+      "text": "According to the pictograph below, how many survey respondents have type O+ blood? How many have O- blood? So a pictograph is really just a way of representing data with pictures that are somehow related to the data. So in this case, they give us little pictures of, I'm assuming blood drops right over here, and then they tell us that each blood drop in this pictograph represents 8 people. So you could kind of view that as a scale of these graphs. Each of these say 8 people. So for example, if you say how many people have A+, it would be 1,2,3,4,5,6,7 blood drops. But each of those blood drops would represent 8 people. So it would be 56 people have type A+. But let's answer the actual question that they are asking us. How many survey respondents have type O+? So this is O and then we care about O+. So, we have one blood drop."
+    },
+    {
+      "startTime": 59830,
+      "endTime": 119896,
+      "text": "2, 3, I am going to do this in a new, different colour. We have 1, 2, 3, 4, 5, 6, 7, 8, so we have 8 drops. I'll put those in quotes because they are pictures of drops. And then the scale is 8 people. Let me write it this way. Times 8 people per drop. 8 people per drop. And so 8 times 8, and actually even the drops, you could view them as cancelling out, if you view them as units, so drops, drops. 8 times 8 is equal to 64 people. So they could have written literally the number 64 right over here. 64 people have type O positive blood. Now let's think about the O negative case. O negative blood. Well this is O, and then within the blood group O, this is O negative. And we have 1 drops, 2 drops, so we have 2 drops. times eight people per drop"
+    },
+    {
+      "startTime": 119896,
+      "endTime": 140156,
+      "text": "and so 2 times 8 each of these represent 8 so 8 and then 16 or 2 times 8 is equal to 16 people so 16 of the survey respondents 16 have type o negative 64 have type o positive"
+    }
+  ],
+  "manifestSha256": "d91892212fc295f205a998b0cb57e8bf3848959f32a12e02fd7810650a2f9fb0",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "ea6fcb68f69d74361761d1f7e3d112761a49bc64d66b0db84eee416a69fac880",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "c53c28152f24539fa4ac04c5d66e6037bdc65ead925801a9c4ebaacabd266c8e",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "9a8a01a78d78a952c96833a5be8a9d6ca45786503eeb7055b0596818905ef803",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "2b011a7c0b9df9f9125510406edf06ab8e8ae5d887c6ed1eecb48c735ec9b030",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "2dfb6a7a8c3c7cd691b36c5ddeef01e8544e85c9ffdaf23090a94cbe8f832f4d",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "turbo-chunk-002.json",
+        "rawSha256": "d989ff9e7e97810f2b5033eb149dc8222f0090bacf3412dbefbbe4601d85c561",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "9c3b6cc976b4e0bba330a247d46d2803fcafb1087776503cde929ab48e7dce13",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "ca20f6b2adc4099f56a289994566c64b9e3020c7dea4b3caa639b6bd33d16a89"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "89pSlAUrAVQ",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/89pSlAUrAVQ.mp4/89pSlAUrAVQ.mp4",
+    "sourceVideoSha256": "d2feee55d4b5b36941fed82243a064d6ac5837cd105651b88c0e48ebfdf3e9e8",
+    "checkedAt": "2026-11-27T03:41:02.628313+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "c53c28152f24539fa4ac04c5d66e6037bdc65ead925801a9c4ebaacabd266c8e",
+      "medium-chunk-001.json": "2b011a7c0b9df9f9125510406edf06ab8e8ae5d887c6ed1eecb48c735ec9b030",
+      "turbo-chunk-002.json": "d989ff9e7e97810f2b5033eb149dc8222f0090bacf3412dbefbbe4601d85c561"
+    },
+    "retainedTextSha256": "191e30896673763fcbd5dd8f7f8c43c2aaf9e0735ee36ef4a6d877dcd224737d",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "aa2fdb98afc66b6f261a3df2b9784565b1bb8f9f6475874c0b729daa2f6fee0f"
+      },
+      {
+        "second": 17,
+        "file": "review-17.png",
+        "sha256": "891b70c851a56ae2d9222d9c07a66c4d692f005b7164b1654b02c496e6eeae2d"
+      },
+      {
+        "second": 34,
+        "file": "review-34.png",
+        "sha256": "d5668782865a02d87e51d8151e8954c469a74bb1ccb687893924654fbf47e15e"
+      },
+      {
+        "second": 51,
+        "file": "review-51.png",
+        "sha256": "5da209f729012a13b87df713b20240bd0885cbfc75738f319be65211226aea4d"
+      },
+      {
+        "second": 68,
+        "file": "review-68.png",
+        "sha256": "a22d3f7b0855d5b56b1bdd57bed84cd06e84ecd788db328daba56ae9e85dd3b1"
+      },
+      {
+        "second": 85,
+        "file": "review-85.png",
+        "sha256": "d7bbf0e78c8a800fd799d57210fdf624ac3d569c6ce3f9c29d51a9040cc3bcae"
+      },
+      {
+        "second": 102,
+        "file": "review-102.png",
+        "sha256": "dab27e12b27e16b4bd707938b653c3d53dd539d8810eda4f1017e9c059492b55"
+      },
+      {
+        "second": 119,
+        "file": "review-119.png",
+        "sha256": "e4556eeeff4a9906a9c658dfa2ad84fdc874bc9e49e2b463b2b6eb6276661c4e"
+      },
+      {
+        "second": 139,
+        "file": "review-139.png",
+        "sha256": "a0452842d017ce992c24e5b67f904d0611cd3e5ea04b35394bb15cad13564397"
+      }
+    ],
+    "reason": "Full independent audio000001002 and nine source frames including fullsize139 and1 reviewed. Complete medium000001 and turbo002 preserve pictograph explanation, eightpeople perdrop, Apositive7drops56people, Opositive8drops64people and Onegative2drops16people. Board confirms all counts and multiplication. Medium002 omits opening And; retained unused. Opositive/O+ notation represents spoken bloodtype labels as confirmed by board, no text patches."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "191e30896673763fcbd5dd8f7f8c43c2aaf9e0735ee36ef4a6d877dcd224737d"
+  }
+}

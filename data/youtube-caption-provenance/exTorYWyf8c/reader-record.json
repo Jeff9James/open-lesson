@@ -1,0 +1,537 @@
+{
+  "id": "exTorYWyf8c",
+  "sourceMode": "youtube-automatic-caption-panel",
+  "sourceUrl": "https://www.khanacademy.org/math/revision-ncert-for-up-math-class-11/x1531ba9a59cc8097:sets/x1531ba9a59cc8097:relations-and-functions/v/what-are-relations",
+  "captionUrl": "https://www.youtube.com/watch?v=exTorYWyf8c",
+  "license": "cc-by-nc-sa",
+  "captureFile": "exTorYWyf8c-youtube-ui-captions.json",
+  "captureSha256": "b2309edc26d105515be3b4093d05358ee15e602217d199fed6e3684f9c5daa88",
+  "audioDuration": 527,
+  "captionLanguage": "hi",
+  "originalLanguage": "Hindi/English mixed",
+  "translationLanguage": "English",
+  "translationMethod": "AI translation of retained YouTube automatic captions, not audio",
+  "translationReview": "All 65 source segments read and translated; recognition errors and incomplete phrases retained; not audio-verified",
+  "lastCueEndEstimated": true,
+  "createdAt": "2026-11-23T09:37:37.870904+00:00",
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 6000,
+      "original": "यहां पर हमारे सामने दो सेट थे इसके एलिमेंट्स है 12 और 3 और सेट भी",
+      "translation": "Here in front of us are two sets. Its elements are 12 and 3, and set B"
+    },
+    {
+      "startTime": 6000,
+      "endTime": 15000,
+      "original": "जिसके एलिमेंट्स है 1234 और 9 इनको हमने यहां पर विजुअल भी रिप्रेजेंट किया हुआ है हमने पिछली वीडियो में देखा था की अगर मैं",
+      "translation": "whose elements are 1234 and 9. We have also represented these visually here. In the previous video we saw that if I"
+    },
+    {
+      "startTime": 15000,
+      "endTime": 24000,
+      "original": "सेट ए के हर एलिमेंट को सेट बी के हर एलिमेंट के साथ मैप करूं तो मुझे एक सेट मिलता है जिससे हम बोलते हैं कैटरसियन",
+      "translation": "map every element of set A to every element of set B, I get a set that we call the Cartesian"
+    },
+    {
+      "startTime": 24000,
+      "endTime": 31000,
+      "original": "प्रोडक्ट यहां पर हमने वह सेट लिखा हुआ है अगर मैं सेट एक एलिमेंट वन को बी के हर",
+      "translation": "product. Here we have written that set. If I take element one of set A and, with every"
+    },
+    {
+      "startTime": 31000,
+      "endTime": 39000,
+      "original": "एलिमेंट के साथ मैं आप करूं तो मुझे यहां पर यह पहले रो मिलेगी वन को वन के साथ में आप किया फिर तू फिर थ्री फिर नाइन",
+      "translation": "element of B, map it, I get this first row here. One was mapped to one, then two, then three, then nine."
+    },
+    {
+      "startTime": 39000,
+      "endTime": 47000,
+      "original": "सिमिलरली अगर मैं एक एलिमेंट तू को हर एलिमेंट के साथ मैं आप करूं तो मुझे ये सेकंड लाइन मिल जाएगी तू और वन तू और तू",
+      "translation": "Similarly, if I map element two to every element, I get this second line. Two and one, two and two,"
+    },
+    {
+      "startTime": 47000,
+      "endTime": 57000,
+      "original": "तू और थ्री तू वन नाइन ये ऑर्डर",
+      "translation": "two and three, two one nine, these ordered [incomplete phrase]"
+    },
+    {
+      "startTime": 57000,
+      "endTime": 66000,
+      "original": "मिलेगी यह 66 इसको हम बोलते हैं कैटरसियन प्रोडक्ट अब अगर इस पूरे सेट का में कोई",
+      "translation": "will be obtained. This 66, we call this the Cartesian product. Now if from this entire set I take a"
+    },
+    {
+      "startTime": 66000,
+      "endTime": 75000,
+      "original": "सब्जेक्ट लूं तो उसे सबसेट को हम बोलते हैं रिलेशन पर एग्जांपल लेट से मैंने यह कर एलिमेंट कस कर ली अपना सबसे बनाने के",
+      "translation": "subject [caption wording], we call that subset a relation. For example, let's say I selected these four elements to make my subset."
+    },
+    {
+      "startTime": 75000,
+      "endTime": 84000,
+      "original": "लिए तो इन चारों को मिलकर रिलेशन है फ्रॉम ए तू बी तो रिलेशन फ्रॉम",
+      "translation": "Then these four together are a relation from A to B. So a relation from"
+    },
+    {
+      "startTime": 84000,
+      "endTime": 92000,
+      "original": "ए तू बी इस एन सबसेट ऑफ डी कैटरसियन प्रोडक्ट बिटवीन ए और बी",
+      "translation": "A to B is a subset of the Cartesian product between A and B."
+    },
+    {
+      "startTime": 92000,
+      "endTime": 99000,
+      "original": "इस सबसेट में हो सकता है एक एलिमेंट हो सकता है कर एलिमेंट हो जैसे की मेरे एग्जांपल में है हो सकता है सारे के सारे",
+      "translation": "There may be one element in this subset, there may be four elements as in my example, or there may be all the"
+    },
+    {
+      "startTime": 99000,
+      "endTime": 108000,
+      "original": "एलिमेंट्स हो बट जितने भी एलिमेंट हो इसे हम कहेंगे रिलेशन अगर हम विजुअल देखें तो इस सबसेट का या इस रिलेशन का आखिर मतलब",
+      "translation": "elements. But however many elements there are, we call it a relation. If we look visually, what does this subset or this relation actually"
+    },
+    {
+      "startTime": 108000,
+      "endTime": 117000,
+      "original": "क्या है इसका मतलब है की हम सेट ए के हर एलिमेंट को सेट बी के हर एलिमेंट के साथ मैप नहीं कर रहे हैं हम सेट एलिमेंट्स को",
+      "translation": "mean? It means we are not mapping every element of set A to every element of set B. We are mapping elements of the set to"
+    },
+    {
+      "startTime": 117000,
+      "endTime": 125000,
+      "original": "सेट भी कुछ एलिमेंट्स के साथ मैप कर रहे हैं अगर मैं इसको विजुअल रिप्रेजेंट करूं यहां पर तो देखो कैसा दिखेगा पहले मैं इन",
+      "translation": "some elements of set B. If I represent this visually here, see what it looks like. First I"
+    },
+    {
+      "startTime": 125000,
+      "endTime": 134000,
+      "original": "सबको हटा देता हूं तो यहां पर हमें दिखे रहा है की यह रिलेशन",
+      "translation": "remove all of these. Here we can see how this relation"
+    },
+    {
+      "startTime": 134000,
+      "endTime": 140000,
+      "original": "विजुअल कैसा दिखता है मैंने वन को वन के साथ मैप किया हुआ है तू को फोर के साथ फिर",
+      "translation": "looks visually. I have mapped one to one, two to four, then"
+    },
+    {
+      "startTime": 140000,
+      "endTime": 149000,
+      "original": "तू को नाइन के साथ और फिर 3 को 2 के साथ सो विजुअल एन रिलेशनशिप फ्रॉम ए तू बी इसे एन मैपिंग ऑफ सम एलिमेंट ऑफ ए तू सम",
+      "translation": "two to nine, and then three to two. So visually a relationship from A to B is a mapping of some elements of A to some"
+    },
+    {
+      "startTime": 149000,
+      "endTime": 159000,
+      "original": "एलिमेंट्स ऑफ बी विच गिव्स स एन सेट ऑफ ऑर्डर्स अब जब हम रिलेशंस की बात करते हैं तो गेम में दो नए शब्द आते हैं उनका मतलब",
+      "translation": "elements of B, which gives us a set of orders [caption wording]. Now when we talk about relations, two new words enter the picture. Let us understand their meaning."
+    },
+    {
+      "startTime": 159000,
+      "endTime": 165000,
+      "original": "समझते हैं पहले शब्द आता है डोमेन व्हाट इसे डी डोमेन ऑफ एन रिलेशन",
+      "translation": "The first word is domain. What is the domain of a relation?"
+    },
+    {
+      "startTime": 165000,
+      "endTime": 172000,
+      "original": "होता है जिसमें हम सारे ऑर्डर पर इसके पहले एलिमेंट्स को डालते हैं तो पर",
+      "translation": "It is [incomplete phrase] in which we put the first elements of all the ordered pairs. So for"
+    },
+    {
+      "startTime": 172000,
+      "endTime": 184000,
+      "original": "एग्जांपल यहां पर अगर मैं वन तू और थ्री सेट बना लो",
+      "translation": "example here, if I make a set of one, two and three,"
+    },
+    {
+      "startTime": 184000,
+      "endTime": 192000,
+      "original": "इसको हम कहते हैं तो वह सारे एलिमेंट्स जिनका कोई एलिमेंट",
+      "translation": "we call this [incomplete phrase]. So all those elements which have some element"
+    },
+    {
+      "startTime": 192000,
+      "endTime": 201000,
+      "original": "के साथ पेयरिंग है राइट साइड में वो एलिमेंट्स हमारे डोमेन में आते हैं और रेंज क्या है रेंज के लिए",
+      "translation": "paired with them on the right side, those elements come in our domain. And what is range? For the range,"
+    },
+    {
+      "startTime": 201000,
+      "endTime": 208000,
+      "original": "मैं उन एलिमेंट्स का सेट बनाऊंगा जो की ऑर्डर पैड्स में राइट में आते हैं तो यहां",
+      "translation": "I make the set of those elements that appear on the right in the ordered pairs. So here,"
+    },
+    {
+      "startTime": 208000,
+      "endTime": 217000,
+      "original": "पे वन फोर नाइन और तू 14",
+      "translation": "one, four, nine and two. 14 [caption wording]."
+    },
+    {
+      "startTime": 217000,
+      "endTime": 224000,
+      "original": "एलिमेंट्स विच कम ऑन डी लेफ्ट ऑफ डी ऑर्डर प्लेयर्स यानी इन डी फर्स्ट एलिमेंट ऑफ डी ऑर्डर प्लेयर्स इस कॉल्ड डी डोमेन और डी",
+      "translation": "The elements which come on the left of the ordered pairs, meaning the first element of the ordered pairs, are called the domain. And the"
+    },
+    {
+      "startTime": 224000,
+      "endTime": 231000,
+      "original": "सेट ऑफ एलिमेंट्स विच कम एस डी सेकंड एलिमेंट ऑफ डी ऑर्डर पीडीएस इस कॉल्ड डी रेंज और रेंज को विजुअल कैसे देख सकते हैं",
+      "translation": "set of elements which come as the second element of the ordered pairs is called the range. And how can we see the range visually?"
+    },
+    {
+      "startTime": 231000,
+      "endTime": 239000,
+      "original": "ये वो एलिमेंट्स है राइट में जिनका कोई ना कोई मैपिंग है लेफ्ट वाली एलिमेंट्स के साथ तो पर एग्जांपल यहां पे थ्री की कोई",
+      "translation": "These are the elements on the right which have some mapping with the elements on the left. For example, here three has no"
+    },
+    {
+      "startTime": 239000,
+      "endTime": 246000,
+      "original": "मैपिंग नहीं है लेफ्ट के साथ इसलिए थ्री मेरा रेंज में नहीं ए रहा है है तो अगर ऐसे रोस्टर फॉर्म में हमें",
+      "translation": "mapping with the left, so three is not coming into my range. So if in roster form we are given a"
+    },
+    {
+      "startTime": 246000,
+      "endTime": 253000,
+      "original": "रिलेशन जिवन हो तो डोमेन और रेंज आईडेंटिफाई करने में ज्यादा प्रॉब्लम नहीं आई है डोमेन हमारा फर्स्ट एलिमेंट का सेट",
+      "translation": "relation, there is not much trouble identifying domain and range. Our domain is the set of first elements,"
+    },
+    {
+      "startTime": 253000,
+      "endTime": 260000,
+      "original": "होता है और रेंज सेकंड एलिमेंट्स का बट अगर विजुअल फॉर्म में होता है तो क्योंकि कुछ एलिमेंट्स डोमेन और रेंज में इंक्लूड",
+      "translation": "and the range is the second elements. But if it is in visual form, because some elements can be included in the domain and range"
+    },
+    {
+      "startTime": 260000,
+      "endTime": 267000,
+      "original": "हो सकते हैं और नहीं हो सकते हैं तो कभी-कभी कन्फ्यूजन ए शक्ति है चलो एक क्वेश्चन की प्रैक्टिस कर लेते हैं",
+      "translation": "or not included, sometimes there can be confusion. Let us practise a question."
+    },
+    {
+      "startTime": 267000,
+      "endTime": 276000,
+      "original": "लेट से हमें यह दोनों सेट्स जिवन है और हमें इस कैसे में इनका रेंज और डोमेन",
+      "translation": "Let's say we are given these two sets, and in this case we have to find their range and domain."
+    },
+    {
+      "startTime": 276000,
+      "endTime": 284000,
+      "original": "फाइंड करना है तो डोमेन फाइंड करने के लिए हम लेफ्ट में देखेंगे रिमेंबर डोमेन इसे डी सेट ऑफ डी फर्स्ट एलिमेंट ऑफ फर्स्ट",
+      "translation": "To find the domain, we look on the left. Remember, the domain is the set of first elements. The first"
+    },
+    {
+      "startTime": 284000,
+      "endTime": 292000,
+      "original": "एलिमेंट हम लोग लेफ्ट से उठाते हैं तो लेफ्ट वाले सेट में से हम वो एलिमेंट्स को पिक करेंगे जिनकी राइट में किसी भी",
+      "translation": "elements are taken from the left. So from the set on the left we pick those elements that have a mapping to any"
+    },
+    {
+      "startTime": 292000,
+      "endTime": 302000,
+      "original": "एलिमेंट के साथ मैपिंग है तो यहां पर वह एलिमेंट्स है 27 और 12 ये हमारा डोमेन है",
+      "translation": "element on the right. Here those elements are 27 and 12. This is our domain."
+    },
+    {
+      "startTime": 302000,
+      "endTime": 312000,
+      "original": "है और अगर हमें रेंज फाइंड करनी हो तो रेंज क्या होगी इस कैसे में रेंज की किसके लिए हम सेकंड सेट को देखेंगे रिमेंबर",
+      "translation": "And if we want to find the range, what will the range be in this case? For the range we look at the second set. Remember,"
+    },
+    {
+      "startTime": 312000,
+      "endTime": 320000,
+      "original": "एलिमेंट्स था कम आगे डी सेकंड एलिमेंट इन डी ऑर्डर पेयर्स और सेकंड एलिमेंट हम राइट वाले सीट से उठाते हैं तो यहां पर हमारे",
+      "translation": "elements that come as the second element in the ordered pairs. And we take the second element from the set on the right, so here we"
+    },
+    {
+      "startTime": 320000,
+      "endTime": 330000,
+      "original": "पास ए जाएगी 38 और 11 अच्छा है तो 14 सो दिस इसे मी रेंज हमने वो",
+      "translation": "get 38 and 11. All right, so 14. So this is my range. We picked those"
+    },
+    {
+      "startTime": 330000,
+      "endTime": 339000,
+      "original": "एलिमेंट्स उठा जिनकी किसी ना किसी एलिमेंट के साथ लेफ्ट में मैपिंग है अच्छा तो अगर डोमेन और रेंज ऑफ क्लियर है तो हम वापस",
+      "translation": "elements which have a mapping with some element on the left. All right, if domain and range are clear, let us go back"
+    },
+    {
+      "startTime": 339000,
+      "endTime": 347000,
+      "original": "चलते हैं अपने ओरिजिनल सेट्स के पास और बात करते हैं की जो हमने रिलेशंस की बात अभी की है उनको रिलेशन आखिर कहते ही क्यों",
+      "translation": "to our original sets and discuss why the relations we have just talked about are actually called relations."
+    },
+    {
+      "startTime": 347000,
+      "endTime": 355000,
+      "original": "है क्यों अगर मैं इस सेट के कुछ एलिमेंट्स को इस सेट के कुछ एलिमेंट्स के साथ मैप कर डन तो हम उसे रिलेशन कहते हैं इसको रिलेशन",
+      "translation": "Why, if I map some elements of this set to some elements of this set, do we call it a relation? The reason for calling this a relation"
+    },
+    {
+      "startTime": 355000,
+      "endTime": 362000,
+      "original": "खाने का रीजन यह है क्योंकि यह जो सेट्स बनाते हैं हम रिलेशन वाले",
+      "translation": "is that these sets we make, the relation sets,"
+    },
+    {
+      "startTime": 362000,
+      "endTime": 370000,
+      "original": "करने के लिए बनाते हैं एग्जांपल से समझते हैं इन सेट बिल्डर फॉर्म अब तक हमने",
+      "translation": "we make them to do [incomplete phrase]. Let us understand with an example in set-builder form. Until now we have"
+    },
+    {
+      "startTime": 370000,
+      "endTime": 379000,
+      "original": "रिलेशंस रोस्टर फॉर्म में और विजुअल फॉर्म में देखें थे यह रिलेशन हमारा लिखा हुआ है सेट बिल्डर फॉर्म में चलो इससे हम रोस्टर",
+      "translation": "seen relations in roster form and visual form. This relation is written in set-builder form. Let us use this to make the relation in roster"
+    },
+    {
+      "startTime": 379000,
+      "endTime": 384000,
+      "original": "फॉर्म वाले रिलेशन को बनाते हैं तो यहां पर हमें जिवन है डी रिलेशन आर इस डी सेट",
+      "translation": "form. Here we are given: the relation R is the set"
+    },
+    {
+      "startTime": 384000,
+      "endTime": 394000,
+      "original": "ऑफ ऑर्डर पेयर्स एक्सी सच डेट ए = x² एक्स बिलॉन्गस तू ए और ए बिलॉन्गस तू बी यानी",
+      "translation": "of ordered pairs 'xy' such that a = x squared, x belongs to A and a belongs to B. That is,"
+    },
+    {
+      "startTime": 394000,
+      "endTime": 403000,
+      "original": "की हमें वो ऑर्डर पेयर्स बनाने हैं जो की इस कंडीशन को सेटिस्फाई करें ए = x²",
+      "translation": "we have to make those ordered pairs which satisfy this condition, a = x squared."
+    },
+    {
+      "startTime": 403000,
+      "endTime": 410000,
+      "original": "करें इससे हमें रिलेशन का सेट बनाना है तो चलो देखते हैं कैसे करेंगे ये करने के लिए",
+      "translation": "Do [incomplete phrase]. From this we have to make the set of the relation. Let us see how to do it. To do this,"
+    },
+    {
+      "startTime": 410000,
+      "endTime": 419000,
+      "original": "हम ए के एलिमेंट्स को स्क्वायर करेंगे और देखेंगे की क्या हमें ए के एलिमेंट्स मिल रहे हैं या नहीं अगर मिल रहे हैं तो हम",
+      "translation": "we square the elements of A and see whether we are getting the elements of A or not. If we are, then we"
+    },
+    {
+      "startTime": 419000,
+      "endTime": 426000,
+      "original": "उनको एक ऑर्डर पर दाल देंगे देखो मुझे यह कंडीशन सेटिस्फाई करनी है ए = x²",
+      "translation": "put them into an ordered pair. See, I have to satisfy this condition, a = x squared,"
+    },
+    {
+      "startTime": 426000,
+      "endTime": 434000,
+      "original": "बिलॉन्ग तू बी तो मैं एक्स से स्टार्ट करूंगा एक्स के हर एलिमेंट को लूंगा उसको स्क्वायर करूंगा उसको स्क्वायर करके मुझे",
+      "translation": "belongs to B. So I will start with x. I will take every element of x and square it. By squaring it I should get"
+    },
+    {
+      "startTime": 434000,
+      "endTime": 443000,
+      "original": "ए मिलन चाहिए बट वही शुड अलसो बिलॉन्ग तू बी तो ये दोनों कंडीशन बाई को सेटिस्फाई करनी है तो इसको स्क्वायर करने पे जो मुझे",
+      "translation": "a, but y should also belong to B. So y has to satisfy both these conditions. The number I am getting by squaring this,"
+    },
+    {
+      "startTime": 443000,
+      "endTime": 451000,
+      "original": "नंबर मिल रहा है अगर वो वे में एक्जिस्ट करता है यानी अगर वो इस सेट बी में एक्जिस्ट करता है तो मैं उसका ऑर्डर पर",
+      "translation": "if it exists in B, meaning if it exists in this set B, then I will make its ordered pair,"
+    },
+    {
+      "startTime": 451000,
+      "endTime": 458000,
+      "original": "बनाऊंगा और वो इस रिलेशन का पार्ट होगा इस सेट का पार्ट होगा चलो करते हैं",
+      "translation": "and it will be part of this relation, part of this set. Let us do it."
+    },
+    {
+      "startTime": 458000,
+      "endTime": 466000,
+      "original": "स्टार्ट करते हैं वन से वन को अगर मैं ल वन का स्क्वायर करूं तो वन आता है तो क्या वह इस सेट में है बिल्कुल है तो पहले",
+      "translation": "Let us start with one. If I take one, square one, I get one. Is that in this set? It certainly is. So the first"
+    },
+    {
+      "startTime": 466000,
+      "endTime": 473000,
+      "original": "रिलेशन हो जाएगा मेरा 1 अब मैं तू को लेट हूं तू का स्क्वायर करता हूं वह",
+      "translation": "relation will be my 1. Now I take two and square two. That"
+    },
+    {
+      "startTime": 473000,
+      "endTime": 480000,
+      "original": "सेट में है जी हां वह भी सेट में है तो यह मेरा बन जाएगा 2",
+      "translation": "is in the set? Yes, that is also in the set. So this becomes my 2."
+    },
+    {
+      "startTime": 480000,
+      "endTime": 491000,
+      "original": "फाइनली मैं थ्री का स्क्वायर करता हूं और देखा हूं क्या वो इस सेट में है की नहीं थ्री का स्क्वायर",
+      "translation": "Finally I square three and see whether it is in this set or not. Three squared,"
+    },
+    {
+      "startTime": 491000,
+      "endTime": 498000,
+      "original": "9 ये मेरा तीसरा एलिमेंट हो गया सो डीज थ्री तू गिव डी गिव मी डी रिलेशन और अगर",
+      "translation": "nine. This is my third element. So these three give me the relation. And if"
+    },
+    {
+      "startTime": 498000,
+      "endTime": 507000,
+      "original": "आपसे पूछा जाए की इस रिलेशन का डोमेन और इसका रेंज क्या है तो क्या आप लिख पाओगे इसका डोमेन होगा 1 2 और 3 फर्स्ट",
+      "translation": "you are asked what the domain and the range of this relation are, can you write them? Its domain will be one, two and three, the first"
+    },
+    {
+      "startTime": 507000,
+      "endTime": 515000,
+      "original": "एलिमेंट्स और रेंज होगा 14 और 9 सेकंड एलिमेंट्स वह एलिमेंट्स जिनका लेफ्ट वाले",
+      "translation": "elements, and its range will be 14 and 9, the second elements, those elements which have a mapping with the elements on the left."
+    },
+    {
+      "startTime": 515000,
+      "endTime": 524000,
+      "original": "एलिमेंट्स के साथ मैपिंग है तो इस तरीके से सेट बिल्डर फॉर्म से हम रोस्टर फॉर्म में रिलेशन लिख सकते हैं और हमने देखा की",
+      "translation": "So in this way we can write a relation in roster form from set-builder form, and we saw that"
+    },
+    {
+      "startTime": 524000,
+      "endTime": 527000,
+      "original": "ये सेट एक रिलेशनशिप को सेटिस्फाई कर सकता है",
+      "translation": "this set can satisfy a relationship."
+    }
+  ],
+  "boardCorrections": [
+    {
+      "second": 15,
+      "text": "The opening sets on the board are A = {1, 2, 3} and B = {1, 2, 3, 4, 9}. The automatic captions concatenate some of these entries as 12 and 1234."
+    },
+    {
+      "second": 60,
+      "text": "The Cartesian product shown has three rows of five ordered pairs: (1,1), (1,2), (1,3), (1,4), (1,9); (2,1), (2,2), (2,3), (2,4), (2,9); (3,1), (3,2), (3,3), (3,4), (3,9). The raw caption sequence does not preserve every pair clearly."
+    },
+    {
+      "second": 145,
+      "text": "The selected relation is R = {(1,1), (2,4), (2,9), (3,2)}. These four pairs are boxed below and linked by arrows above."
+    },
+    {
+      "second": 300,
+      "text": "The practice diagram gives Domain = {2, 7, 12}, not the concatenated caption entry 27 and 12."
+    },
+    {
+      "second": 330,
+      "text": "The practice diagram gives Range = {3, 8, 11, 14}. The automatic captions merge 3 and 8 into 38."
+    },
+    {
+      "second": 395,
+      "text": "The set-builder rule on the board is R = {(x, y): y = x², x ∈ A, y ∈ B}. Several automatic-caption phrases replace y with a or the Hindi letter ए; those substitutions remain in the raw text and its translation."
+    },
+    {
+      "second": 523,
+      "text": "The final roster is {(1,1), (2,4), (3,9)}, with domain {1, 2, 3} and range {1, 4, 9}. This resolves the incomplete pair entries and the concatenated 14 in the raw captions, in this separate board-checked layer only."
+    }
+  ],
+  "comparisonReview": {
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoSha256": "46debd4505881aa97521b64cda73ec730c88ffd34acc2f2f4801b6b15302d399",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/exTorYWyf8c.mp4-low-ios/exTorYWyf8c-low-ios.mp4",
+    "captionCaptureSha256": "b2309edc26d105515be3b4093d05358ee15e602217d199fed6e3684f9c5daa88",
+    "frames": [
+      {
+        "second": 15,
+        "file": "board-15.jpg",
+        "sha256": "bf77b6dfd2bccafda3ebe0b38b85151a5e5d508df4e4b7d4fc2bf8d75371c7c5"
+      },
+      {
+        "second": 60,
+        "file": "board-60.jpg",
+        "sha256": "e7310b02434533f3ae5c92a9ad87a9651f9728f59259552151a72325a8dd5a92"
+      },
+      {
+        "second": 90,
+        "file": "board-90.jpg",
+        "sha256": "de9cddfa5c770b257cc77a10c5084a439dcf690e1e214fb6c2e047acfba79b3e"
+      },
+      {
+        "second": 145,
+        "file": "board-145.jpg",
+        "sha256": "800155343bd81e0b32ffd53eefb653b2c422320c2f7a6bdb49fc71b189f33d52"
+      },
+      {
+        "second": 210,
+        "file": "board-210.jpg",
+        "sha256": "6fad1b25ea1df4dcdb97c7da14e075c9960dc64065596bc03f7a6357f21fa77a"
+      },
+      {
+        "second": 300,
+        "file": "board-300.jpg",
+        "sha256": "95a9da258fda85684189431a36cc1d549958670d15da5e54a6dd58507576967c"
+      },
+      {
+        "second": 330,
+        "file": "board-330.jpg",
+        "sha256": "09d0416b60bea4b9e57adeb216b8f2fbbaaab15f61d6714ee118073047df2554"
+      },
+      {
+        "second": 395,
+        "file": "board-395.jpg",
+        "sha256": "c73731cd08a10f467a2c8e22f575ad8a1c9c995ca43fdc1a4aa6349eacaa3c97"
+      },
+      {
+        "second": 460,
+        "file": "board-460.jpg",
+        "sha256": "1ffa551c97a3ac5b7575f2b0e8b06983d5336ee257cf3cae2895038c1b155d3a"
+      },
+      {
+        "second": 510,
+        "file": "board-510.jpg",
+        "sha256": "6dd06d771b640c2ae627a54d6ecbfa330f0946eea3bf81acd4784aecdae06b16"
+      },
+      {
+        "second": 523,
+        "file": "board-523.jpg",
+        "sha256": "248a29c2536ba7c2dfad11d328aba9dc23860e37c358735347e6ab4a0a0854e5"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 15,
+        "text": "The opening sets on the board are A = {1, 2, 3} and B = {1, 2, 3, 4, 9}. The automatic captions concatenate some of these entries as 12 and 1234."
+      },
+      {
+        "second": 60,
+        "text": "The Cartesian product shown has three rows of five ordered pairs: (1,1), (1,2), (1,3), (1,4), (1,9); (2,1), (2,2), (2,3), (2,4), (2,9); (3,1), (3,2), (3,3), (3,4), (3,9). The raw caption sequence does not preserve every pair clearly."
+      },
+      {
+        "second": 145,
+        "text": "The selected relation is R = {(1,1), (2,4), (2,9), (3,2)}. These four pairs are boxed below and linked by arrows above."
+      },
+      {
+        "second": 300,
+        "text": "The practice diagram gives Domain = {2, 7, 12}, not the concatenated caption entry 27 and 12."
+      },
+      {
+        "second": 330,
+        "text": "The practice diagram gives Range = {3, 8, 11, 14}. The automatic captions merge 3 and 8 into 38."
+      },
+      {
+        "second": 395,
+        "text": "The set-builder rule on the board is R = {(x, y): y = x², x ∈ A, y ∈ B}. Several automatic-caption phrases replace y with a or the Hindi letter ए; those substitutions remain in the raw text and its translation."
+      },
+      {
+        "second": 523,
+        "text": "The final roster is {(1,1), (2,4), (3,9)}, with domain {1, 2, 3} and range {1, 4, 9}. This resolves the incomplete pair entries and the concatenated 14 in the raw captions, in this separate board-checked layer only."
+      }
+    ],
+    "alignmentReview": "YouTube transcript board at opening inspected against Khan visual; sampled board states at 15, 60, 90, 145, 210, 300, 330, 395, 460, 510 and 523 seconds match the caption topics. Khan source video has no audio stream; captions come independently from YouTube."
+  },
+  "checks": {
+    "originalSha256": "f229d3549337a3e504aae1da34290833b5be631c7e5228b1c6d78e5a5bb9722e",
+    "translationSha256": "0c1d385aa241dccced10b4942a0cd69a90a6ffe47f662595d085a4de12bc3a27"
+  }
+}

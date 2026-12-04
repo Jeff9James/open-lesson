@@ -1,0 +1,351 @@
+{
+  "id": "mDUw8iGGWlc",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/grade-4-science-pakistan-national-curriculum/xd6642c7f392cd435:life-processes-of-plants-and-animals/xd6642c7f392cd435:needs-of-plants/v/what-do-plants-need-for-life-and-growth",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/mDUw8iGGWlc.mp4/mDUw8iGGWlc.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T15:30:19.159732+00:00",
+  "audioDuration": 134.9079375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59662,
+      "text": "What plants need to live and grow. Hello everyone. Have you ever kept a plant at home or in class? Some plants grow well, while others don't. Today we'll learn what plants need to stay alive and grow strong. Let's see how plants have needs. Just like animals and humans, plants have needs. Plants need air, light, water, nutrients from the soil and room to grow. Without these, a plant cannot stay healthy. So a question. What do you think plants need to grow well? Correct. Air, light, water, nutrients and space. If you guessed even one of these, that's also correct. Let's look at air and light. Plants need air to breathe. They take in carbon dioxide and give out oxygen."
+    },
+    {
+      "startTime": 59662,
+      "endTime": 120461,
+      "text": "Plants also need light, mostly sunlight, to make their food. Without enough light, plants become weak and cannot grow properly. Let's look at water and nutrients. Plants need water to stay alive. Water carry nutrients from the soil into the plant. Soil nutrients act like vitamins that help the plant stay healthy and strong. So a question, why do you think water and soil nutrients are important for a plant? Correct! They help plants stay healthy and grow. If you guess, they give the plant strength. That's also correct. Now let's look at how plants need room to grow. Plants also need enough space. Their roots spread out in the soil and their stems and leaves need space above the ground. Now if a plant does not have room to grow, it becomes crowded and unhealthy. Now let's do a quick recap. Plants need air."
+    },
+    {
+      "startTime": 120461,
+      "endTime": 134908,
+      "text": "light, water, nutrients from the soil and room to grow. All these things help a plant stay alive, make food and grow big and strong."
+    }
+  ],
+  "manifestSha256": "34aeba93cd82d2b296d87f0914c1d1ba0ff294c95df648b29fd329a95a793f67",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "0433be7cb67028762e7c9d39a022c90dcbbfdedf2f6f6f563a9209efbefd8ddf",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "b0823b3da8dac87ae20f328fe670bd49dceb0366c2044ade48a0aebb62e7790a",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "d5c8a6df3be11deb7ae7f6921417e95d1b8f474d4708ea424fd0dc5641045a92",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "61e66fedfe048aa4aa45771998b4da0f57e4077be03856903c4bbffa8bcce09a",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "7bbc11b6a5e336ee4e54ef7c653f669038dd95a7c6851080de1ec9ea2979366c",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "turbo-chunk-002.json",
+        "rawSha256": "3a2bb05c959b835febd5042f98311c4ab374820637f91b3e2e2212ccff908bef",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "3ba60e7b190f194b6ffac04ea6af2127cfb2ad7a305a9f99f0e4892a20d9d4f6",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": false,
+    "unusedAttempts": [
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "a3a64e3b7ee140d261b31c2fd11417a36597567e93da0ecd98792b331a449b20",
+        "reason": "Turbo001 gives plant in the answer where medium001 preserves plants, matching full audio comparison."
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "mDUw8iGGWlc",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/mDUw8iGGWlc.mp4/mDUw8iGGWlc.mp4",
+    "sourceVideoSha256": "ba6b66f073f2bf788ef9e1d4f13e54e3feb5d732514d1538a4c9768e0d3e9c90",
+    "checkedAt": "2026-11-28T15:30:19.159732+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "b0823b3da8dac87ae20f328fe670bd49dceb0366c2044ade48a0aebb62e7790a",
+      "medium-chunk-001.json": "61e66fedfe048aa4aa45771998b4da0f57e4077be03856903c4bbffa8bcce09a",
+      "turbo-chunk-002.json": "3a2bb05c959b835febd5042f98311c4ab374820637f91b3e2e2212ccff908bef"
+    },
+    "retainedTextSha256": "8be8a6fafdb0700deee0a314a3f1149c2d7e8ccb72ebdba4a30494fb38095c1c",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "7a4c8c0e03c7c45631734130734da7f5d3cceaf6c856752f973a3f7168f47fc8"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "ef50f45a753db2d346fb21a6cd969af6bd5f9ef9ba81572482aae6e405a5c0b1"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "bd1b948eccac87effeead208b5bdb7e6fb3d0e8e7d4285e0a20db6beddc89454"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "cda4ecaac3a486e87e21c6bc8b8f1d2ab0a771ed6d95cf070546d1b6ae6bc534"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "7ca8344dbb606cc9cd95e31646f45ab68af1bda3441ede2fdc4b5fc7f3ee0c75"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "89d13b8cef95ba0236b3e5c52375be13ae46703f4c33e55faf014675613918c3"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "71a6ef7c64dadca034cc2678f974ee072730dd625be4147cfcf9cfa63cff16ed"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "803173e38e430a41a1c73ff66ff8129cb3e60044af35fd0351c3b4e75a610e0e"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "c9ec17a280dce45dc1c41f64e2afe45ca663018f2f77d1a1671408fd4198bbb1"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "c98a06806e174b1bef6e3bf2aa461a63f205c71e497dbaaba17cea48ab7ebb4c"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "b467f6dee036b31bdb160c4b479add7709c308dd043a7a52ab78be5ba32698db"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "ca2de6dbc273b70a1ba18bb3dde0d16cf4bd648626712d76a988b6ec1d0fadce"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "c6e25b67b03002e4e210cd082f95b68676199e8df264efe4df6aaacb9a6fe90b"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "a64a28a79fd0d50011d40f5678d158f022084c7ca258b504279c544734c6cccf"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "77b49384443f60ce28fa9bc75fa968c86514994ae4ac89fd7f41bc7b00145a24"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "12e5d4edd0f914786793b4092548d1cd763b292f754c3bac799ab63a21ccf8e1"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "12e5d4edd0f914786793b4092548d1cd763b292f754c3bac799ab63a21ccf8e1"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "fbf03e626ba9c7895c7e7c24e4e110ee8afd52f9b691fa7392edb8f4b0ddb753"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "cea3b9192700b2ed3a41e34aa5449a2993cf046ab59381a1a8a17e2ca5f8c1a9"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "67e31ebc70bdde4821f95dfa8a5bcb517db6be29d4bd8c779c7f3953c3edf1cd"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "c572f53c70a1eae8f7e73fbf548f8080cfe87f8bfb1472dd9b9ebd425e290d1d"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "9cde96ce18171a4c4b9683f07a45281049c2eb2a0c7889cdbe15bc45bf168901"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "c3e69b68c116d2929580f64c2a5f5626ead7ca057bf46c47cdc8aee44089d57d"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "702147c621c0fb254b711133dd139bc8cb3d7665d03b71f8732d9061d037209c"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "70204e73fb78edd7718f5066136ae146de472676d7eb54fec44be822d5884df9"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "35eeda0098cda17a1f1180474a98aeb176484cb0706b84c5ef8929e7470cbab3"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "f3fd72f22cb3c908bc9829d145b255e5c9245151874159cbb2c43bbf58d13882"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "85abe719fa49d38eed31e51ad553d2c47804abfff61b0a79272b418d32a16151"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "86cd851c5c59addb06b3ddb61e0e9eea26357c83676b319845992f02e3b8b7b7"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "d0fc251e9d9ef221b3fb50d927dc78fcabdcfa6da2fb56c8f21a35b1a76fdfbf"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "f6060bbd909b49e680d01abfe6eb5c623373a5ae00bb30fdb60ce6df49a6c83e"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "0c7c08285c3d48e75f1939ff304b337dccffeccde85a30598aca122fbc628c8b"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "ab633cf95fdbc07ad1c55fcf95945b06b83feaa3c72c289dae317addc12319e3"
+      },
+      {
+        "second": 99,
+        "file": "review-099.png",
+        "sha256": "db2a07d23defe803e7b679e949c51f670a35ae0a605342edffe072f29665111a"
+      },
+      {
+        "second": 102,
+        "file": "review-102.png",
+        "sha256": "249bc9b4231418b67268f4b90460f5bbb39ac935521da487cb4c96f257dae356"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "c265dc3e12ff8fd9961ca24a27608d9d203cdf600d7c6d69dfa9a371be8dbdd9"
+      },
+      {
+        "second": 108,
+        "file": "review-108.png",
+        "sha256": "8a9b00d0f3c14219ee84c8e70e1e6011ba01b6b4d1917d0d50d38ae721a21d5a"
+      },
+      {
+        "second": 111,
+        "file": "review-111.png",
+        "sha256": "bef448df622b366486ce8895f613e7148b27b2a545a889a2790080ea080cf409"
+      },
+      {
+        "second": 114,
+        "file": "review-114.png",
+        "sha256": "a0181efa9bc76d9bbb3ea3e10982a6c3e14f7e655e40b3d755a15d0b2767c5a0"
+      },
+      {
+        "second": 117,
+        "file": "review-117.png",
+        "sha256": "a25a99a7a388916f2c5420b604572062adb46c97c64876a659e2bb8d8148b2a7"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "db72a5d865b279cdcbab861c0f093ed921c1c256c366e34d6e4afc63f61699f3"
+      },
+      {
+        "second": 123,
+        "file": "review-123.png",
+        "sha256": "02f042e937278927820e755a69f644ccf10b5965f097d05f7ddcb7095994cd40"
+      },
+      {
+        "second": 126,
+        "file": "review-126.png",
+        "sha256": "ca52fd337da9794902228b6f1501073b4dab9423edb4e9f6833a88da8bd6afd9"
+      },
+      {
+        "second": 129,
+        "file": "review-129.png",
+        "sha256": "a3cf296f0b469495f9d4e2758bbb6734e6bb658a056e0d052a4a3b77059226f5"
+      },
+      {
+        "second": 132,
+        "file": "review-132.png",
+        "sha256": "e96a308c185c633ede473e7d669865413c2f4c8f263d5f95be8e244dc659fe90"
+      }
+    ],
+    "reason": "Full 134.908-second source audio independently rendered and compared against turbo000, medium001 and turbo002 whole unchanged windows. Every spoken explanation and term matches. Turbo001 gives plant instead of plants in the answer; medium001 preserves plants. All four raw outputs retained unchanged. Forty-five source frames inspected showing the needs list, air, light, water and nutrients, roots, space above and below ground, questions and recap. Separate attributed note keeps the source air-and-gas-exchange wording distinct from independent scientific endorsement. No math or unsafe procedure. No text patches.",
+    "sourceConflictNote": {
+      "noChoiceMade": true,
+      "attributionOnly": true,
+      "summary": "Source context, separate from the recording: this elementary lesson groups air, light, water, soil nutrients and room to grow. Its air section says plants need air to breathe, then describes taking in carbon dioxide and giving out oxygen. That wording is retained as spoken and attributed to the source, not independently validated as a complete account of plant respiration and gas exchange.",
+      "statements": [
+        {
+          "second": 27,
+          "text": "The source introduces five needs together: air, light, water, nutrients and room to grow."
+        },
+        {
+          "second": 54,
+          "text": "The source places its air-to-breathe statement beside its carbon-dioxide and oxygen statement. The unchanged text below preserves that presentation without a scientific repair. Source: https://www.khanacademy.org/science/grade-4-science-pakistan-national-curriculum/xd6642c7f392cd435:life-processes-of-plants-and-animals/xd6642c7f392cd435:needs-of-plants/v/what-do-plants-need-for-life-and-growth"
+        }
+      ]
+    }
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "8be8a6fafdb0700deee0a314a3f1149c2d7e8ccb72ebdba4a30494fb38095c1c"
+  },
+  "sourceConflictNote": {
+    "noChoiceMade": true,
+    "attributionOnly": true,
+    "summary": "Source context, separate from the recording: this elementary lesson groups air, light, water, soil nutrients and room to grow. Its air section says plants need air to breathe, then describes taking in carbon dioxide and giving out oxygen. That wording is retained as spoken and attributed to the source, not independently validated as a complete account of plant respiration and gas exchange.",
+    "statements": [
+      {
+        "second": 27,
+        "text": "The source introduces five needs together: air, light, water, nutrients and room to grow."
+      },
+      {
+        "second": 54,
+        "text": "The source places its air-to-breathe statement beside its carbon-dioxide and oxygen statement. The unchanged text below preserves that presentation without a scientific repair. Source: https://www.khanacademy.org/science/grade-4-science-pakistan-national-curriculum/xd6642c7f392cd435:life-processes-of-plants-and-animals/xd6642c7f392cd435:needs-of-plants/v/what-do-plants-need-for-life-and-growth"
+      }
+    ]
+  }
+}

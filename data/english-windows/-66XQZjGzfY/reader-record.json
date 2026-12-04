@@ -1,0 +1,238 @@
+{
+  "id": "-66XQZjGzfY",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/mh-grade-9-bridge-course-science/x109ad1e366099af5:sound/x109ad1e366099af5:sound-production-and-propogation/v/production-of-sound-in",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-66XQZjGzfY.mp4/-66XQZjGzfY.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T08:45:28.913570+00:00",
+  "audioDuration": 217.7103125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 31785,
+      "text": "Check out the speaker. If we plug it in, it makes sound. The way the speaker creates sound is by moving the front of the speaker, which is called the diaphragm, back and forth rapidly. Scientists often use the word \"oscillation\" to refer to the back and forth motion of an object. This speaker is oscillating too fast for the human eye to see. But if I put a piece of paper on the speaker, we see that because the diaphragm is oscillating, it's bumping into this piece of paper and causing it to dance."
+    },
+    {
+      "startTime": 31785,
+      "endTime": 60816,
+      "text": "The oscillation of the diaphragm will also cause the air in front of the diaphragm to move back and forth. But here's the interesting thing. The air in front of the diaphragm doesn't actually travel away from the speaker. The air molecules in front of the speaker just oscillate back and forth. So how can you hear the sound from a speaker if the air next to the speaker doesn't actually make it to your ear? Well, the reason is that the oscillating air in front of the speaker causes the air in front of it to also oscillate."
+    },
+    {
+      "startTime": 60816,
+      "endTime": 89373,
+      "text": "This causes the air in front of that air to start oscillating, which causes the air in front of it to start to oscillate until finally the air that's actually next to your ear and your eardrum starts to oscillate back and forth. This oscillating air that's next to your ear is moving, so it has kinetic energy. So it can transfer energy into your eardrum, which you can perceive as sound. So this speaker was able to transport energy through the air without actually having to transport the air itself."
+    },
+    {
+      "startTime": 89373,
+      "endTime": 120216,
+      "text": "This is an important enough fact for me to state again. Energy is traveling across the room here, but air itself is not traveling across the room. Only the disturbance within the air is traveling across the room. If air were being transported across the room, it would be better characterized not as sound but as wind. So this is why we call sound a sound wave because it shares the defining feature of waves, which is being able to transport energy through a medium without having to transport the medium itself."
+    },
+    {
+      "startTime": 120216,
+      "endTime": 147203,
+      "text": "Medium is a fancy word for the material or substance through which a wave is traveling. Air is typically the medium for situations involving sound waves, but sound waves can travel through all kinds of different materials like water, metal or even human flesh and bone. And the fact that sound can travel through human flesh and bone explains something you might have always wondered about, which is why do our voices sound so different on audio and video recordings?"
+    },
+    {
+      "startTime": 147203,
+      "endTime": 179348,
+      "text": "The reason for this is that when we are speaking to someone, we actually hear two contributions from our voice. We hear the sound wave traveling out of our mouth, through the air, and into our ear. But we also hear the vibration of the sound wave traveling through our flesh and bone, through our skull, and into our eardrum. But on an audio or video recording, the only part that's recorded is the sound that travels through the air. So when you hear your voice played back on an audio recording, you only hear what other people hear when they listen to you. So the bad news is that yes."
+    },
+    {
+      "startTime": 179348,
+      "endTime": 217710,
+      "text": "What you hear on audio recordings is actually what you sound like to other people. But the good news is that most of your friends probably don't think it sounds weird, since that's the only voice they've ever heard you use. Unless you do actually have a weird voice. In which case, I'll risk sounding pretentious by reminding you that you shouldn't waste a lot of time worrying about what other people think of you anyways. I'll see you next time."
+    }
+  ],
+  "manifestSha256": "8cf2bf1cd0521b7f7d3307af5c54169a75d05bdb92dcc75978a7ea6d4562f07e",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "c8fe5fe48622de2413c4e22e746aa00b4a11763c710d0967a5b9f9e7a5425b62",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "d9cfcac05a98a75d355ddf2cf1947d9feffdc9e906c8ba2a7486e9494fc1ab6d",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "75198e92031821968bbbc7d10a6a8c65a76ca1e391798be2fac3e5e28cca37f4"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "ca4f4de0686852b3fdceea24252a848e2966434a8eed48e550f511cdf57043cf",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "73c7798ffb4956085ecad1e0b0c1493df6d9e8e9640e80174ef728fc985a29af"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "a7c52ff038de7c938e880663b80a881b3d71f2a57e1f7c26a3d835388d73c5ad",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "63e89434e3677a83f9e3ee07219c9b7131ba237c75d6058a73f6f2c32cf90991"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "e5ca485f32a40e7b00909f75eb85d16775ff4d02fe8ec379d78ef3fd9b6d8eba",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "3aec1b3cf8f5520da115d44fcac468270d082f53a1376b4642291ca43ed00c4e"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "7bb00600e8fc7bf3e39832ef8ca5391070dc591ede396d7b9cc40aa1e805a95a",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "2ec2fb739c5e559a5de908c47024bae40299e2a3ebc91663bacb720e527659af"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "41b4c9061c649778c103d432639e5584a159403d35eaaa4c55a959d097a3f4fe",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "2ccebb996161cc4dd8d0f94ce223cee9412d8c96cb03fa95b9a0aee9ade9ca5f"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "0d56d9838ba991a22d9444db652f459cc8352b995c6d2e9c14fc48d0d699818a",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "6d349fbe162329155173577d25d45b38eccff0aaefed69b52a6376f15757b093"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-66XQZjGzfY",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-66XQZjGzfY.mp4/-66XQZjGzfY.mp4",
+    "sourceVideoSha256": "b2e8938960b8a973e42440cf4acd60511f8ae10e8ce99766db4b1b7b7398a980",
+    "checkedAt": "2026-11-25T08:45:28.908413+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "d9cfcac05a98a75d355ddf2cf1947d9feffdc9e906c8ba2a7486e9494fc1ab6d",
+      "local-chunk-001.json": "ca4f4de0686852b3fdceea24252a848e2966434a8eed48e550f511cdf57043cf",
+      "local-chunk-002.json": "a7c52ff038de7c938e880663b80a881b3d71f2a57e1f7c26a3d835388d73c5ad",
+      "local-chunk-003.json": "e5ca485f32a40e7b00909f75eb85d16775ff4d02fe8ec379d78ef3fd9b6d8eba",
+      "local-chunk-004.json": "7bb00600e8fc7bf3e39832ef8ca5391070dc591ede396d7b9cc40aa1e805a95a",
+      "local-chunk-005.json": "41b4c9061c649778c103d432639e5584a159403d35eaaa4c55a959d097a3f4fe",
+      "local-chunk-006.json": "0d56d9838ba991a22d9444db652f459cc8352b995c6d2e9c14fc48d0d699818a"
+    },
+    "retainedTextSha256": "f3d4c5457559df455a7e62b521a2e6b6349e50c4be7152d08deb80c05db5adfb",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "177500a3ce4aa09ecae089b973d6fd71351defa9ddf51d5a2a651ff0c6ac6a1f"
+      },
+      {
+        "second": 15,
+        "file": "review-15.png",
+        "sha256": "ecd54fa73b1a49d8475ee63e81dc2458dc9326997217d51d2e71c3bf7b80882f"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "203d10c8bc6b79692a97ee7967fdd5463d255513b159c765a8e94008261d5371"
+      },
+      {
+        "second": 45,
+        "file": "review-45.png",
+        "sha256": "e728b247bfb633616d5d3a9720ab06a766269c521731f6bf35b39d5505767b38"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "9d3127600ef273029e0d5d22d5576c2ff513c7f94d9f62b1861a81adf4362aed"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "b5ef7e9686e9dbdfc44af5417edd45241cdbbaf0e9b0778fdb4188ded80bf083"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "7bef1c44b5c12c4eed3c5c18e986c53cc2c22234c1a3daac456631e17c391e5a"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "2fc4eed87ce3a1ad4c7178936e57b16aa5ca98288e10d0cd89edc84f5d525e12"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "e2834013f4dd654d53114d1860b2e7fa4eb7c2c68998486ce5bea74d818945e3"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "800bc7faa9fcb0d70bf801f5d1a58882ba9d41d5e5db9cac26a50f9a59404b68"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "8ef40f60643114d740bb3627bfe8d87c27abcf012b2f1f7376597509ea46dd00"
+      },
+      {
+        "second": 165,
+        "file": "review-165.png",
+        "sha256": "0aceda3aacfad742f9d710455c12e9a59f7c1b21f999599837c9f646d64e2949"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "d0bdacd3ab45f47b1f5c944749f3bd60704e5b97c0faed94ba263d13bbf78423"
+      },
+      {
+        "second": 195,
+        "file": "review-195.png",
+        "sha256": "75bba60989c58089adcb86f1ac75c7d9b818bb465bd36875efb9ab1c133982de"
+      },
+      {
+        "second": 210,
+        "file": "review-210.png",
+        "sha256": "5fcc2d718c71c5dbe557c248c9a13cc95427fa52a86a6ac39eb33a269f61bea5"
+      },
+      {
+        "second": 217,
+        "file": "review-217.png",
+        "sha256": "ccc760586cfabd47a5c3e83a7fb524ee168a64a4325b846f48361df79380cc23"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 30,
+        "text": "The source demonstrates the speaker diaphragm with a small piece of paper resting against its front. The paper makes the rapid motion visible."
+      },
+      {
+        "second": 105,
+        "text": "The source labels the illustrated bulk movement of air away from the speaker as not sound. The distinction in this recording is between air moving across the room and a disturbance passing through air."
+      },
+      {
+        "second": 165,
+        "text": "The source draws two routes toward the ear while explaining how a person hears their own voice: through the surrounding air and through their head. These drawings accompany the recording comparison."
+      }
+    ],
+    "reason": "All7complete unchanged English decoder windows read. Independent opening auto-language confirms English p0.999845.16spread source frames inspected. Unsupported210secondcutremovedbymergingfinaltwointervals,oldpreparationretainedunused. Existing frame-cited source-board notes explain visual references without raw edits."
+  },
+  "boardCorrections": [
+    {
+      "second": 30,
+      "text": "The source demonstrates the speaker diaphragm with a small piece of paper resting against its front. The paper makes the rapid motion visible."
+    },
+    {
+      "second": 105,
+      "text": "The source labels the illustrated bulk movement of air away from the speaker as not sound. The distinction in this recording is between air moving across the room and a disturbance passing through air."
+    },
+    {
+      "second": 165,
+      "text": "The source draws two routes toward the ear while explaining how a person hears their own voice: through the surrounding air and through their head. These drawings accompany the recording comparison."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "f3d4c5457559df455a7e62b521a2e6b6349e50c4be7152d08deb80c05db5adfb"
+  }
+}

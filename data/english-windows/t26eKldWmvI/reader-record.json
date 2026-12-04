@@ -1,0 +1,315 @@
+{
+  "id": "t26eKldWmvI",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/grade-4-science-pakistan-national-curriculum/xd6642c7f392cd435:solar-system-and-our-earth/xd6642c7f392cd435:earth/v/day-and-night-and-earths-rotation-introductory",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/t26eKldWmvI.mp4/t26eKldWmvI.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T15:41:44.839317+00:00",
+  "audioDuration": 133.6540625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60349,
+      "text": "Day and Night and the Earth's Rotation Hello everyone. Have you noticed that daytime turns into night and then back into day again? This happens every day because earth is always moving. Today we will learn how earth's rotation causes day and night and how shadows give us proof of this movement. Let's first look at the earth's rotation. The earth spins around the imaginary line called the axis. The spinning movement is called rotation. The earth takes about 24 hours to complete one full rotation. So a quick question. What do you think happens when the earth keeps spinning? Correct. Day and night occur. If you guessed anything similar, that's also correct. Now let's look at how rotation causes day and night. The side of earth facing the sun"
+    },
+    {
+      "startTime": 60349,
+      "endTime": 119939,
+      "text": "has day the side facing away from the sun has night as the earth rotates different parts face the sun causing day and night to change let's see how shadows show earth is rotating shadows change in length and direction during the day in the morning shadows are long and point one way at noon shadows are short in the evening shadows become long again but point in different direction this change in shadows is evidence that earth is rotating so another question why do you think shadows move during the day correct because earth is rotating and the sun's position appears to change if you guessed anything similar that's also correct let's do a fun recap the earth rotates on its axis once every 24 hours"
+    },
+    {
+      "startTime": 119939,
+      "endTime": 133654,
+      "text": "This rotation causes day and night. The changing length and direction of shadows during the day provide evidence of earth's rotation. Good job on learning how day and night are caused by the earth's rotation."
+    }
+  ],
+  "manifestSha256": "31d9edae0327ce5274a8bda5c7d3c4f4849d4a3ac654d1e79007767aa093d936",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "04b3d62c880d532de56b466451d1e6e28bb0cbdc384b082267f56a07f6fd5cd5",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "7fc6d179a7c676970125df9c4f80d4e7c5f37baf0af4d8be95513794c11fb529",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "fe4c7eb853ab0e5018a7ae487b8744c1030a97cdde7a4c55d1aaf14a66c4773d",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "9cada71180828ff7c4caae697337faace54ea049df11a14aa4f5b398fb1eed8d",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "a2a63b9f2963239da430776bcada39c92c6ca7c91d8654c3d8942353556dfe4b",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-002.json",
+        "rawSha256": "bee057f22b33b162ffcaf74d167783b43765f53eaa9cebc2b0b242dbe7e99325",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "65f758bd7efcd245c2f3d8a55185627a6af19389794cb3ae46a89ea0b54867bd",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "t26eKldWmvI",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/t26eKldWmvI.mp4/t26eKldWmvI.mp4",
+    "sourceVideoSha256": "04f613a7ecb5bf43ccb5f57abdec7bc40ef1a6bbccab66b01fd5c9a3366c32af",
+    "checkedAt": "2026-11-28T15:41:44.839317+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "7fc6d179a7c676970125df9c4f80d4e7c5f37baf0af4d8be95513794c11fb529",
+      "turbo-chunk-001.json": "9cada71180828ff7c4caae697337faace54ea049df11a14aa4f5b398fb1eed8d",
+      "turbo-chunk-002.json": "bee057f22b33b162ffcaf74d167783b43765f53eaa9cebc2b0b242dbe7e99325"
+    },
+    "retainedTextSha256": "36ab3d3ae572cf73c0fee8a99d88175e31e54397760c4514a15d4b282389df6f",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "a00036e57bd8820238bfd5ff9fcf9c5752b4a42147ac6739de1c62a56b526ffa"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "63fe20ab6c22dd312a49013390a670c5e5bd3023398efa592952955f583e40ab"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "7465f491788c1e84b1891b49fad809dc28286d111814483daec5a8ba1e6c5565"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "96c2898656d3a7608fe99a1e296a0ca664f9455c4a5b81750bb4e82527690119"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "df3c1ed6ba23a499261e09bb02645c65cbe1ebda1800a1d9204240b81a6742bd"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "14b71ea6acd4d9fd2371323a87eb21ba3acdd52c92ff0583cb429ac938ca9993"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "09c33188195476f15f54ea5f3ee0bd18b1e585e69b53807d07fb2faaa37d2cb7"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "9fd52ebb7f11651540580922d4ea22c5081fa649332c6a0db08624bae01d14dd"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "11b1c0f768ad8d0658717ff3a80da83093a43f4a56ce6857dc5488c1defcd6dc"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "ea762d810f758e8f821504aa9ac55390d20b5ae1b4c25506ab0cb17a99feac7c"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "1889f656ba149e772a6a43b0ab50996a6ca3a448ea40153e41e2b4dc0a4f3021"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "1cf3aaa7a344dd14ddbb9747c4c942a6a12bea399fbb5d0bb7169b669c635991"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "92e320ba1b8061f3268ce51b9407bca2d090f4566b5ef05eba7cbdea9d326d56"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "865030c7e1de898259912a2d131d505bdf68094bae1ae172b5cacac615916dd4"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "c5a867aac6ce770dfa4cc057e615eb19c04be02fb810676ffd79992b18ed7808"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "13376f309dfb03efb521f97c2c1b9fd074ecb411c0677226b17e6f13f15ae8d3"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "e09fe83313ba98b0dcc3994d936a0b609a4a062dd69f31788bb38f507131bbe0"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "f617e1641c85d1b93517724d79b95d374aa31100c730a933469bd0b66ea9526d"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "3b1bccde02b84dd1a4209878e7b50438c6201fbeaacb1c82bed29d7956241f98"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "19eacad126555416634239a3a84106da85c21aa49f13621b4bc034918664b63e"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "6bf19f7cf3b9c87c1eccb7a9417b9ad13f7d786095528701c9b4d11ea3aea75e"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "64ec40b2a4443aeb49514b3e8dafe8ef5b3fa69a414a56c01e6a9e5e557c4396"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "495e2b6846934a1c501264f4580936d20c173feaae21a13681eb5c7580c881b9"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "f59f2ac43023edb1464bf933d033dfc5eda95876dc65e519647869ed5356b401"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "6c38f20b3d2b1a148e05845c63730214ba7fa8d16dd46705d331e77a3a63f9c5"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "7bc8b0f776c23e91e6d38293a740b293807c74d77ba4acc954f1d6b615d18c39"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "8e5a63814c4eb4cc5c463e30723667805cf88d1be4942425b4e6865171e73c12"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "6789859002e5f799645d2d538ea20935db0951f3b5015e02a5dd8d25aa334e73"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "767ba5ec4d94764bc30ba2f76ec281c142b8522bcebeb882d6edf15c4114b24d"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "b5064cb0565691a348e069ca1e6b4907dea03cc850b05b73aa6d35313d54bba6"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "0f1bef83aec2f2f3de53c9f564043ab6f3752d47ae6c9407f911d66ec1e6935b"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "e2a2a6621f4f0996694df800216c1c07401a7328fd0aba55daf55809b9048bc8"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "8fd2c7e21487df60de4f452398db066250ab2819bfae50460acfb8da2f6f7cae"
+      },
+      {
+        "second": 99,
+        "file": "review-099.png",
+        "sha256": "6d8df132de6a144785fe24a72fe2f821db1e9140e72bd4c68bd0cd926d03abf0"
+      },
+      {
+        "second": 102,
+        "file": "review-102.png",
+        "sha256": "b2b151fb14c8df4601d7413582ad4fff83d54ed10511cca2d5ab9ec62e948282"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "11efbafa633d28b49d5cb1905e64fdb762fdd2df4fa88b5e8f092f408d7b17d2"
+      },
+      {
+        "second": 108,
+        "file": "review-108.png",
+        "sha256": "e9b80dabe7f3ac850cea4ce225d5f3419e9c14c762e69c5a2c56f4a198afc552"
+      },
+      {
+        "second": 111,
+        "file": "review-111.png",
+        "sha256": "8f274d3f46bd837ab0d49b01619d8e56d39ee4780401e4351985c62cfc9f7779"
+      },
+      {
+        "second": 114,
+        "file": "review-114.png",
+        "sha256": "7689726253e0892e55481bd5a713ac150e22a1267046a81b2c98051d55523623"
+      },
+      {
+        "second": 117,
+        "file": "review-117.png",
+        "sha256": "cdbec1a6ce4f998ecb55491f9b8c79650c7d72f027c93b1e168ad9968dd889de"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "23a82b0ecf2328671c32890c1c7f0dde0d35ed82d3126b14280411c62efb0560"
+      },
+      {
+        "second": 123,
+        "file": "review-123.png",
+        "sha256": "e37940268a4c8104029581781302a1e62f2a8a720cc1668a1d14c0fde0d7bd49"
+      },
+      {
+        "second": 126,
+        "file": "review-126.png",
+        "sha256": "c0b196a3aa013555f7b704e0d07d111545b5f10b36042085a3fad1035f8b2563"
+      },
+      {
+        "second": 129,
+        "file": "review-129.png",
+        "sha256": "2533cef8f2454c25885bbca34ecfb0150504c0c46f8e259488c400c415b54923"
+      },
+      {
+        "second": 132,
+        "file": "review-132.png",
+        "sha256": "76480f48c3bc99120301fe56548ce4823f488dd2d3c6b9998b609f511a0918a9"
+      }
+    ],
+    "reason": "Full 133.654-second source audio independently rendered and compared against all three whole unchanged turbo windows. Every explanation, term and number matches; we will expands the spoken contraction. Forty-five source frames inspected showing rotation axis, 24-hour cycle, sunlight and shadow diagrams, questions and recap. No text patches, math discrepancies or unsafe procedure."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "36ab3d3ae572cf73c0fee8a99d88175e31e54397760c4514a15d4b282389df6f"
+  }
+}

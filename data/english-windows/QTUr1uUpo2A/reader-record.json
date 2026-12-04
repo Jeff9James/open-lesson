@@ -1,0 +1,330 @@
+{
+  "id": "QTUr1uUpo2A",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/grade-4-science-pakistan-national-curriculum/xd6642c7f392cd435:matter-and-its-characteristics/xd6642c7f392cd435:changes-in-matter/v/conditions-that-cause-matter-to-change-states-heating-or-cooling",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/QTUr1uUpo2A.mp4/QTUr1uUpo2A.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-29T03:51:17.704477+00:00",
+  "audioDuration": 138.5535,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 47000,
+      "text": "how matter changes states melting freezing and boiling. Hello everyone, have you ever watched an ice cube melt or seen water turn into steam? These are examples of matter changing its state. Today we'll learn what causes these changes and what each process is called. Let's look at why matter changes states. Matter can change from solid to liquid to gas. These changes happen when matter is heated or cooled. Heating adds energy and cooling removes energy. So a quick question, have you seen something melt, freeze or boil at home?"
+    },
+    {
+      "startTime": 47000,
+      "endTime": 94000,
+      "text": "You must have seen ice melting, water boiling or juice freezing. All these are good examples of changes. Let's look at melting, solid to liquid. When a solid is heated, it melts. For example, an ice cube turns into liquid water when it gets warm. Melting happens because heat makes the particles move faster and break free from their fixed positions. Now let's look at freezing, liquid to solid. When a liquid is cooled, it freezes and becomes a solid. For example, water turns into ice in the freezer. Cooling slows down the particles, making them stick together and form a solid shape. So a question, why do you think water turns into"
+    },
+    {
+      "startTime": 94000,
+      "endTime": 138554,
+      "text": "ice in the freezer. You got it right because cooling removes heat and slows the particles. Let's look at boiling liquid to gas. When a liquid is heated strongly it boils and becomes a gas. For example, water boils and produces steam. Boiling happens when the particles move so fast that they escape into the air as gas. Let's do a recap. Heating and cooling cause matter to change states. Melting changes solid into liquid. Freezing turns liquid into a solid and boiling changes a liquid into a gas. These processes explain how matter transforms around us every day."
+    }
+  ],
+  "manifestSha256": "28ea1ae04ba9cd9dc0ae57281ce693a4230bbb25df8396865602199b45eb4cb8",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "0ee297476c5a24afc22ba668c18f6f60f73b1dba6bc98ef542991a47bd2aba17",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "eddea38deba339be21a2a339b67768efb4d6be5ce7d4ab7b635d89368597d20f",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "35799a6fb98caa89330fdcd51a2d352e16c76594251fd6af7cff60b2c2eaeadc",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "a96a16b906cce76661cfde56558535f407b7e67486241e78cf90b5435fb1fbd7",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "69db4c7ee83aa0edf85d57b00ef9056f8cf2ef1dae0d6e55ae517e669e856072",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-002.json",
+        "rawSha256": "181d06cc783780fb8565883e6c1095e80b03bd183b3f074d360276c6e8f909ef",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "6c64264bc1c52050f4f35d004451a254afd93b565d8d6f3c884b7ad4cd06df1f",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": false,
+    "unusedAttempts": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "08f417844ec63c1c89907634a5435ba23c1ecd0bf2744af4cf043e7c0a141cc5"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "QTUr1uUpo2A",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/QTUr1uUpo2A.mp4/QTUr1uUpo2A.mp4",
+    "sourceVideoSha256": "a43461c63b0b11e967a616427f82a240ede167bf2a3f9a3f72ddf26a91c8fa1c",
+    "checkedAt": "2026-11-29T03:51:17.704477+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "eddea38deba339be21a2a339b67768efb4d6be5ce7d4ab7b635d89368597d20f",
+      "turbo-chunk-001.json": "a96a16b906cce76661cfde56558535f407b7e67486241e78cf90b5435fb1fbd7",
+      "turbo-chunk-002.json": "181d06cc783780fb8565883e6c1095e80b03bd183b3f074d360276c6e8f909ef"
+    },
+    "retainedTextSha256": "c5766e7ee793c0d81982d5fb1403340ad496feb49ffa85693094d879f8fa32d8",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "7a4c8c0e03c7c45631734130734da7f5d3cceaf6c856752f973a3f7168f47fc8"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "c4a1352f2b8af0c69f426db7778f5dee6509d3095e7c5e1dad03473499fa436e"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "ceb54a01165c220975c0ee2495ef44ea31974c2f1141e44ad7ed1f0872a67f4a"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "10c6198384d12f9267677071fbe5996322665eee708d7f04f566201c21c4e24d"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "eabce2f8f8c79014191fd7eedfea84931fa30550279bf350ad838be9ae3969d6"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "608d98dbfbc6600af30a25643d5744108439d53c73acf92e4c291a87782a65d1"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "34003d90e06189fd7c83c6be5f410f4cdf22df93c1d2df68b5a6076ec3c59fd1"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "01e2933ff74892b47fc6faf219b2acfdad11d1eaa99b85a7ed3bca1610332c0e"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "4e62bb639240680c1831909039de89453a6d2b3266f27d9fc1ddb4ae71844450"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "5747b7690361f59d1b200d6d1c249644400f2007cac220c84e9c2a6e71ef2e17"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "61124284123ccef273ceeb2499c1b8952e914d74c193bc41eb6fc955e0bcd61b"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "279e1eb85f30b59988a655e143fd7da5d57afe002617b6ae8e9c5a82d5f1c63f"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "bcaa56433fca89d7110884cba2a4b45e0dadb045a08218e33cda80b6bde5bc44"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "514ba183174d5dcb12317cc4e8101276a23141701d3cd44a13deeac9eabeec3f"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "d5761d59c2ddd2027ee06cbdddad4b62244df58093a6cd92322a218a801f3524"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "63b50ffdcc57f6e488247539046a2317d782d780afaecab72f942df40694c15b"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "906484d9e7fc64d444539204d652257e66eb77b48f17b674e699278176561e76"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "1d172f1eae9f42223349cf939f78ffe4988d2c585c36491b387ec037f37e7733"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "6b02c8aa7dc457468f2f7669a3de29501eca4ea488dc85d3b0a0ae3bd38acedf"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "3944701fc84362da158e23c9e385f6fb8b1ad5f15d2c276870b9b973fddd7138"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "6573ebf56aa7d2c40eb9fef36320f8af77bc9663fb7c7fa3da036d2889d1088f"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "0cb296177764f2fd9e25cd65eac0864eb6d8d8e8571c47c0a29317520266110c"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "7a13dd76bd0e552c2691a98ece7e78b033ef410136f82072c84a00573e8e1d1e"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "c59a5c5392d38a6c9bd394a1148f549a484cabd18447506fa3d8d6b43448610e"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "b02e81092dfc85a950c706f5461a67462d39f0cfb61962de0e14a1c4ff3c15ea"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "78baf0722c4e88e91dd5c8ab0540e6d8327e5410ce4e94fd17733a93db3abba4"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "628b3f11b744491abb2f264abf16a88f8603519dbbefad8c242435f19bba50ca"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "fcfcad3cbc127f2289528a23b1d21464c4347ec514174e0230574b511f9eac8d"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "cfff9ea4d06331d9df770ccdce217d1632e035ceffc2089ca33ce1fa16f085bb"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "1836178623321520d2395a8b721efd71587217172d5aa96853ee833ee8213908"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "50f9a62dbb78e0b0b32a4753b730d91fdba61d346af21edb9323bcd1b17960ee"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "6ead50dd1befda5c3637cce3f9867854ee027bba4fd9fcb4a20764ca030e9afe"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "d2ecba55f8fbeeb5713d52ec72aaee233a2669438ac54ac5a7d67f9e71a958c2"
+      },
+      {
+        "second": 99,
+        "file": "review-099.png",
+        "sha256": "89ee14de611642426191e04a0b710ba0aa529cbb9d187466e3a6195670fd6058"
+      },
+      {
+        "second": 102,
+        "file": "review-102.png",
+        "sha256": "d97ddb7d6b0009091f47080b94af09614219feb467bd41ebb98e335b1aecbd76"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "5fd9b7b751b5b70bc86bdd11dce104ae2c5d93d27adb6eaeee4ba55d8d8bf14c"
+      },
+      {
+        "second": 108,
+        "file": "review-108.png",
+        "sha256": "bce04170940dc7c6b0ee0d39d9661f32879a6ca14d94248e05e51925388cee1a"
+      },
+      {
+        "second": 111,
+        "file": "review-111.png",
+        "sha256": "67cb44f40782cff2a4e374b64a08488d7750259381add1b097bdc847922a1647"
+      },
+      {
+        "second": 114,
+        "file": "review-114.png",
+        "sha256": "516577f9eebe92f147ee72af3db60dec1a0dca41df3479460ea058019cbeddc1"
+      },
+      {
+        "second": 117,
+        "file": "review-117.png",
+        "sha256": "b41b36dabd11ea071637326439302a229ac6b66204addc5101fee23516e10c02"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "e6d9223b3396f612f12915050a5584896904f43854d118ac733e150ad10c95af"
+      },
+      {
+        "second": 123,
+        "file": "review-123.png",
+        "sha256": "35efb8b4e45e342922ce899475c71603f4535275712ec3ea69659c9b7952c27c"
+      },
+      {
+        "second": 126,
+        "file": "review-126.png",
+        "sha256": "5bb6c01e02adeebc8dc81719d7950da5b3bb783e8a7faf2874e13881acdb5537"
+      },
+      {
+        "second": 129,
+        "file": "review-129.png",
+        "sha256": "06d4180793092da00240f17bdd6bc85ed6f5c24f19b41e4bc77b77652e856924"
+      },
+      {
+        "second": 132,
+        "file": "review-132.png",
+        "sha256": "fc46db61b1bdc488479955560a9c0939e910f8003e55a1b374e42db109521138"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "e5a56beb858f446dd54e74da6a6c039ba46aafc5d75679af3aa937c25bccbdfb"
+      },
+      {
+        "second": 138,
+        "file": "review-138.png",
+        "sha256": "8d636899fba57f9c22957554e5c1d513f6514607a695d6f7fcddd33db94d2a55"
+      }
+    ],
+    "reason": "Full 138.5535-second audio independently rendered and compared with all three selected complete unchanged windows, medium.en first and turbo second/third. Entire explanation, heating adds energy/cooling removes energy, melting/freezing/boiling definitions, particle descriptions, questions, examples and recap match. No instructional omissions or term changes and no text patches. Unused turbo first window retained, which expands well to we will. Forty-seven source frames at three-second intervals inspected, including solid/liquid/gas sequence, particle diagrams, melting/freezing/boiling examples and recap."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "c5766e7ee793c0d81982d5fb1403340ad496feb49ffa85693094d879f8fa32d8"
+  }
+}

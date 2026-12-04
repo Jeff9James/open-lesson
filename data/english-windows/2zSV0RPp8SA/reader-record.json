@@ -1,0 +1,139 @@
+{
+  "id": "2zSV0RPp8SA",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/grade-4-science-pakistan-national-curriculum/xd6642c7f392cd435:ecosystems/xd6642c7f392cd435:effect-of-human-activities-on-habitats/v/effect-of-changes-in-habitat-on-organisms-living-in-it",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/2zSV0RPp8SA.mp4/2zSV0RPp8SA.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T14:09:19.510140+00:00",
+  "audioDuration": 148.5845,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59156,
+      "text": "Changing Habitats \u2013 How living things are affected Hello everyone, imagine your home suddenly had no water, no food or no safe place to sleep. How would you feel? Today we'll learn what happens to plants and animals when their habitat changes. Let's look at what is a habitat. A habitat is a natural home of living thing. It provides food, water, shelter and space. If any of these things change, life in the habitat changes too. So a question, what do you think living things need from their habitat? Correct, food, water, shelter and space. If you guessed a safe place to live, that's also correct. Let's look at natural changes. Some changes happen naturally."
+    },
+    {
+      "startTime": 59156,
+      "endTime": 120352,
+      "text": "Floods can wash away shelters of animals that include nest of birds, houses of humans and living spaces of other organisms. These changes make it hard for living things to survive. Now let's look at human-made changes. Human activities also can change habitats. Cutting trees, building roads or polluting water can remove food or shelter. Animals may have to move away or may not survive. Let's look at how organisms are affected. When habitat changes, animals may lose their homes. Plants may not get enough water or sunlight. Some organisms move to a new place. Some may not survive the change. So let's take a question. Why do organisms struggle when a habitat changes? Because their needs are no longer met. Now let's look at examples. If a pond dries up"
+    },
+    {
+      "startTime": 120352,
+      "endTime": 148584,
+      "text": "Fish and frogs lose their home. If a forest is cut, birds and insects lose their nests. Even a small change can affect the whole ecosystem. Let's do a recap. When a habitat changes, the living things inside it are affected. They may lose food, water or shelter. Some move away while others cannot survive. Healthy habitats are important for all living things."
+    }
+  ],
+  "manifestSha256": "43805801c3bac9f57fc578e92848efd2ee277b7cd72a5c39f6a286515a56a9e3",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "aaa1ff35a1135dc360fa2d1439f8f722da6599a454d2ee139f98a2a6ea715331",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "afb607f5424cfb6dbd00d9b46ce2adf38f3c406215678eab73d02a0b32b3ca6c",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "621b49e57efad9356db86ae1defad70c6a35b692f11484e0dabf995f3d0ae654"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "80c3a2356f9357e82ea05599b8878c62d3014e8adab9c19078d113fa4ea5a5d7",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "bfcd01199fc9a56b77a4ed5628fa18f55bb2836d2d29a007bedfd0551d9cc411"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "3695b218effb84d1525ba1a75be6230d183cd6d6521da2a7fc3d2a2c002c075a",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "033698d068b0b70d50fb721e0f1017c72014923ffd702928beea6eae3f93c58a"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "2zSV0RPp8SA",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/2zSV0RPp8SA.mp4/2zSV0RPp8SA.mp4",
+    "sourceVideoSha256": "1f2df9afda76e6408adca2d49fb19e93976b97fbd765c88e21a27dae84f60363",
+    "checkedAt": "2026-11-26T14:09:19.501892+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "afb607f5424cfb6dbd00d9b46ce2adf38f3c406215678eab73d02a0b32b3ca6c",
+      "medium-chunk-001.json": "80c3a2356f9357e82ea05599b8878c62d3014e8adab9c19078d113fa4ea5a5d7",
+      "medium-chunk-002.json": "3695b218effb84d1525ba1a75be6230d183cd6d6521da2a7fc3d2a2c002c075a"
+    },
+    "retainedTextSha256": "733d06e6a4ff0f6484787ef7345cde5038de4f3a951a197f63b126ebe8c44fa3",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "2f0ca9fa6670587a426bed71bf68ab56a1dd34159f42e379df3d8d47b03cbd3d"
+      },
+      {
+        "second": 15,
+        "file": "review-15.png",
+        "sha256": "982981f551305747f71f4b77ba9381a06c2f6ca48b012b4e141a5d3e914f4f22"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "e99c941198692ae63f257ed78bac6ebe67f17cff85fbe125af5bbf1142ea6ba7"
+      },
+      {
+        "second": 45,
+        "file": "review-45.png",
+        "sha256": "1ecd5c66bc950a5278694334b4d21302f18cca9107fabd287f654caea7c67b62"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "9e8f5c47e4980b49ff624d24cee134ac7f68dc5563d60b7062bbdc34b839785f"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "8b502482c879ddfad65990f85ab923ae52f2885641d1e96e33c23b589334486a"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "662a11b50e4a6e2aaccc14772ded06ecc3d29ca1891845564c9d100a7a67591c"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "45297c0dd451d55a9c0f03b3bcbd38081ab632ddddd26c0c3f5306f0888f18c4"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "e64889d640209f0d891c864623b8754f2a907893838cb84f4ae08ca1929690a6"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "123de04bd834f83759cbd94025782411b3e01e97ab01d7ef655b17b1186cb82f"
+      },
+      {
+        "second": 148,
+        "file": "review-148.png",
+        "sha256": "180182b79a8bb481cd8444c8d5c9b26b21ecf7b828f99b811062b89e9e634b37"
+      }
+    ],
+    "reason": "All three whole medium.en outputs read. First-choice medium.en, no prior attempts. Fresh English/source license/no captions checked. Independent30secopening,46\u201376boundary,108\u2013149ending including120boundary checked. Bothcuts detected silence. Eleven spreadframes inspected. Plain prose and source images;no replacement explanations or source-error claims."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "733d06e6a4ff0f6484787ef7345cde5038de4f3a951a197f63b126ebe8c44fa3"
+  }
+}

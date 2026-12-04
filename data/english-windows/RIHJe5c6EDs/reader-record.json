@@ -1,0 +1,248 @@
+{
+  "id": "RIHJe5c6EDs",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/revision-term-1-ncert-math-class-12/x6a634f0b79812b7f:week-2/x6a634f0b79812b7f:inverse-trigonometric-functions/v/evaluating-itf-expressions",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/RIHJe5c6EDs.mp4/RIHJe5c6EDs.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T07:18:32.126520+00:00",
+  "audioDuration": 319.1350625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 31272,
+      "text": "Tan inverse 1 + cos inverse -1/2 + sin inverse -1/2 Pause the video. Try evaluating this expression. Okay, let's do this together. Now to solve this, we need to find the principal value for each of these inverse functions. For that, I use this visual. On top left we have the second quadrant. This is where sin is positive. Bottom right is where cos is positive. And this is where all ratios are positive. So to get the principal value for these inverse functions,"
+    },
+    {
+      "startTime": 31272,
+      "endTime": 58440,
+      "text": "we take two quadrants. For sine, we take the first one and the fourth one. Positive values set in the first quadrant and negative values set in the fourth quadrant. For cos, we have the first and second quadrant. Positive values in the first one and negative values in the second one. We have the first and the fourth for tan and cosec and we have the first and second for sec and cot. Now with this visual, let's tackle this problem. Tan inverse one"
+    },
+    {
+      "startTime": 58440,
+      "endTime": 88726,
+      "text": "Let's write these three inverse functions, tan inverse 1, cos inverse minus half, and sin inverse minus half. Let's look at tan inverse 1. We're looking for an angle that has tan equal to 1, and that sits either in the first or the fourth quadrant. 1 is positive. This means our angle is positive. This sits in the first quadrant. What about cos inverse minus half? The range for cos inverse is first and second quadrant. This value is negative."
+    },
+    {
+      "startTime": 88726,
+      "endTime": 119922,
+      "text": "which means we are looking for an angle that is in second quadrant. Let's look at sin inverse minus half. Again the value is negative. This means we are looking at an angle that is in the fourth quadrant. So now we have the quadrants. We need to figure out the angles. Which angle in the first quadrant has tan equal to 1? Tan of theta equals to 1. What's the value of theta? Now that's equal to pi by 4 because tan pi by 4 or 45 degrees that's equal to 1. So theta is pi by 4. This is in first quadrant tan inverse one."
+    },
+    {
+      "startTime": 119922,
+      "endTime": 150572,
+      "text": "is equal to \u03c0/4. Next one, cos inverse -1/2. Which angle \u03b8 in the second quadrant has cos equal to -1/2. Now cos \u03b8 is 1/2 at 60 degrees which is \u03c0/3. So this means cos \u03b8 equals to -cos of \u03c0/3. Now we can apply trig over here. We can take this negative sign inside. cos of \u03c0-\u03c0/3 is same as -cos \u03c0/3. So if we compare, we can see that \u03b8 is equal to to pi minus pi by 3 or 2 pi by 3."
+    },
+    {
+      "startTime": 150572,
+      "endTime": 181058,
+      "text": "This angle is in the second quadrant. cos = -1/2 So, principal value for cos -1/2 = 2pi/3 Third one, sin -1/2 We need an angle \u03b8 in the fourth quadrant for which sin = -1/2 Now sin = 1/2 for 30 degrees which is pi/6 which means it's -30 degrees or -pi/6 for -1/2 sin theta is equal to -sin pi/6"
+    },
+    {
+      "startTime": 181058,
+      "endTime": 210037,
+      "text": "Or we can say that sin theta equals to sin minus pi/6. Comparing we can see that theta is equal to minus pi/6. So the principal value for sin inverse minus half, that's minus pi/6. So we have these three values, we have to just plug in and add. So tan inverse 1 plus cos inverse minus half plus sin inverse minus half, that's equal to pi/4 plus 2pi/3 plus minus pi/6. Now we can take the LCM, 4 and 3, 12."
+    },
+    {
+      "startTime": 210037,
+      "endTime": 239296,
+      "text": "So, this is 12, the LCM is 12, 4 times 3 is 12, so this is 3pi. 3 times 4 is 12, so 2 times 4 is 8, 8pi. Minus 6 times 2 is 12, minus 2pi. Taking pi common, we have 3 plus 8 minus 2, that's 11 minus 2. So we have 9pi by 12, cancelling by 3, we have 3pi by 4, that's the answer. Let's solve another one. tan inverse root 3 minus sec inverse minus 2."
+    },
+    {
+      "startTime": 239296,
+      "endTime": 270650,
+      "text": "Pause the video, give this a try. Okay, let's write the inverse functions tan inverse root 3 and sec inverse -2. Let's find the quadrants first. Tan inverse root 3, so this is positive which means we are looking for an angle in the first quadrant. Sec inverse -2, this is negative which means we are looking for an angle in the second quadrant. Alright, now for which angle theta do we have tan theta equals to root 3? This theta should be in first quadrant. That's pi/3, 60 degrees."
+    },
+    {
+      "startTime": 270650,
+      "endTime": 299890,
+      "text": "tan 60 is root 3. So tan theta is tan pi/3 which means theta equals to pi/3. So the principal value for tan inverse root 3 is equal to pi/3. Again for which value theta in the second quadrant do we have sec theta as -2. Sec is the reciprocal for cos. So cos theta is -1/2. Cos is 1/2 at pi/3. This means this is sec theta equals to -sec of pi/3. Again applying trigger we can take the negative sign inside."
+    },
+    {
+      "startTime": 299890,
+      "endTime": 319135,
+      "text": "sec theta = sec of pi - pi/3. This is 2pi/3, which is in the second quadrant. So the principal value for this inverse function is 2pi/3. Now we need to subtract. This - this is equal to pi/3 - 2pi/3. That's going to be equal to -pi/3."
+    }
+  ],
+  "manifestSha256": "60a6f975c8f9cdec220295836f5a540b7c93e37320075d00b75b56bfdaf3200e",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "d86c0a3e096f4e7e4845b45147e6fb25f380c0d88add3cdc9185010c2db2f371",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "a74bec3e480ab98237e6c6bc5df6981cfca5a3c468fc85b70ad703821455ea23",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "161931205eadf1addc4df5ce58dfc05f66483153f504cc3bba70b678d830599d"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "972cdc48aba4eeb4fe544f2e558631f14b36927b88c497e4d11f50af27d14f90",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "4a39592b50349cb78cc787ca7a67fe0c3c120ea4c5b9437f8991f7e141e4791b"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "7558fb8cf40b02145dcde64400ce44ae4cbf64bf78ed539b7b2f6f5cd26f5ce6",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "8fa422cedf5a808116befffdfcee77fbb4dd0fabf0ea410defebaf44ee61b527"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "90756f212a02318c691ad3dc83591d10037cc9e57949e09d8d18833150320ade",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "8c03f945dba91c089b7885c7fae2818ef950992d52a9ca0d69df93b4148f0e86"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "2a756cadf907643fb25ed31d60287888a898dc46d7828e09ef0f39fc1d94867f",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "fed9987faa6be447a837f81c59127385fbb27b12789872c1ff866cc7013086d2"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "bdfb9cbe0223d088ae3e367adc969e2c9eda64ebdf5fc1f8b8a488e14bdc86ea",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "ee850b6667ed1f88b070e3e68510d712a98e47b49d611838e22f6959c6f15c85"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "6eed9874c9b324300a8fdd88f8049f34b294af424b4afdf738bc6cc0b4f949b0",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "083e115071fdba7a85e01f31fd7a82b87e06a61d31ebc671f6eff91a38ab33d5"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "5ab324e5680cfab9f841a66839313b5391dbf66c549e321d3d244efe91e9ce96",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "67fa751c7d03724c9ae930529b28396d4c8bbe49340bf456ef00613cc5451ee1"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "871f267bcf9929347f23b2b8ace37b03175409076702100066c6f257d1b1ada4",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "dbd850016c3a6dd45950c3a5e24ee8ae422a2e361d847dc57f8c64828887a09d"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "ea39662216f864098aa6781e4f2c372655d999617c4b8789a95b4daac7aae9ca",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "13ef2101089a85a5e186b3b8c6471da77642e2fc952fb0b1efca4a2892b4fd3f"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "ca4c07e2ef8e4686ff3059c851897667c5c99529c7b62a265bec25214cba8dfc",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "1b5dbd05d81d467c20063dad6f27201df9d03a7d65b485f234b369bf003419bb"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "RIHJe5c6EDs",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/RIHJe5c6EDs.mp4/RIHJe5c6EDs.mp4",
+    "sourceVideoSha256": "a97f7c7edb790d1ab46ae6ab5daa09d5fb701aa020d3438cc1eae2211a517a5c",
+    "checkedAt": "2026-11-24T07:18:32.115340+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "a74bec3e480ab98237e6c6bc5df6981cfca5a3c468fc85b70ad703821455ea23",
+      "local-chunk-001.json": "972cdc48aba4eeb4fe544f2e558631f14b36927b88c497e4d11f50af27d14f90",
+      "local-chunk-002.json": "7558fb8cf40b02145dcde64400ce44ae4cbf64bf78ed539b7b2f6f5cd26f5ce6",
+      "local-chunk-003.json": "90756f212a02318c691ad3dc83591d10037cc9e57949e09d8d18833150320ade",
+      "local-chunk-004.json": "2a756cadf907643fb25ed31d60287888a898dc46d7828e09ef0f39fc1d94867f",
+      "local-chunk-005.json": "bdfb9cbe0223d088ae3e367adc969e2c9eda64ebdf5fc1f8b8a488e14bdc86ea",
+      "local-chunk-006.json": "6eed9874c9b324300a8fdd88f8049f34b294af424b4afdf738bc6cc0b4f949b0",
+      "local-chunk-007.json": "5ab324e5680cfab9f841a66839313b5391dbf66c549e321d3d244efe91e9ce96",
+      "local-chunk-008.json": "871f267bcf9929347f23b2b8ace37b03175409076702100066c6f257d1b1ada4",
+      "local-chunk-009.json": "ea39662216f864098aa6781e4f2c372655d999617c4b8789a95b4daac7aae9ca",
+      "local-chunk-010.json": "ca4c07e2ef8e4686ff3059c851897667c5c99529c7b62a265bec25214cba8dfc"
+    },
+    "retainedTextSha256": "b65840d04d46ca10e0f0d742d799b9bcbab5aea88d17528a7fa7ab306438e280",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "4a69905b39fb4ebec0b80d4b5e5de5457b44bf938e738979ff58be38a4580859"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "81ba02e536b027c58f13abcd29144fed230826402cf30ca1bc1c8a4d03bc059a"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "491cc7c0e9d5501a7c1667d4a7b0c1035e54098dc36976b7b445b659da46375e"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "30228a10c64fad6515cc31f356dcfed6fc4eff80b1df69e1dd21c318f0be74e4"
+      },
+      {
+        "second": 220,
+        "file": "review-220.png",
+        "sha256": "9c20866e6abf3889a7aa088ec37c2c00d921f98f872019e4d1ee2f95975166ab"
+      },
+      {
+        "second": 230,
+        "file": "review-230.png",
+        "sha256": "89f8f71b8a5964f09d3b123865caa1260463cf04b1c76e99591ac779809a5192"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "8496022373b73d4190e8dc21c59d46f0c5fcd037512e188e6beaadabac579f77"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "fe9602d0ad97484f2ec0dbca72a33e454b88c1ba8bf7b5a05cec85235ede8bbf"
+      },
+      {
+        "second": 318,
+        "file": "review-318.png",
+        "sha256": "64283df43c29f31c2a127ec432b7c52fa25abc4a1f923bb413fc2018a37f6878"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 230,
+        "text": "The source writes tan\u207b\u00b9(1) + cos\u207b\u00b9(\u22121/2) + sin\u207b\u00b9(\u22121/2). Its three principal-angle lines give \u03c0/4, 2\u03c0/3, and \u2212\u03c0/6. The cos and sin lines retain the inverse-function notation on the left, even where the generated words omit inverse. The displayed sum is \u03c0/4 + 2\u03c0/3 + (\u2212\u03c0/6) = (3 + 8 \u2212 2)\u03c0/12 = 9\u03c0/12. This note records visible signs, inverse-function labels and fraction grouping separately from the raw generated text."
+      },
+      {
+        "second": 318,
+        "text": "The second source expression is tan\u207b\u00b9(\u221a3) \u2212 sec\u207b\u00b9(\u22122). The board shows tan \u03b8 = \u221a3, tan \u03b8 = tan(\u03c0/3), and \u03b8 = \u03c0/3. Its second row shows sec \u03b8 = \u22122, sec \u03b8 = \u2212sec(\u03c0/3), sec \u03b8 = sec(\u03c0 \u2212 \u03c0/3), and \u03b8 = 2\u03c0/3. The final line is \u03c0/3 \u2212 2\u03c0/3 = \u2212\u03c0/3. This is a separate transcription of visible notation, not verbatim audio or a change to the raw recognition."
+      }
+    ],
+    "reason": "Read all eleven complete English outputs covering319.1350625seconds. Full opening independently checked as English. Inspected seven spread frames and full220/230/318sec boards. Separate notes record inverse-function labels, negative signs and fraction grouping; raw recognition unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 230,
+      "text": "The source writes tan\u207b\u00b9(1) + cos\u207b\u00b9(\u22121/2) + sin\u207b\u00b9(\u22121/2). Its three principal-angle lines give \u03c0/4, 2\u03c0/3, and \u2212\u03c0/6. The cos and sin lines retain the inverse-function notation on the left, even where the generated words omit inverse. The displayed sum is \u03c0/4 + 2\u03c0/3 + (\u2212\u03c0/6) = (3 + 8 \u2212 2)\u03c0/12 = 9\u03c0/12. This note records visible signs, inverse-function labels and fraction grouping separately from the raw generated text."
+    },
+    {
+      "second": 318,
+      "text": "The second source expression is tan\u207b\u00b9(\u221a3) \u2212 sec\u207b\u00b9(\u22122). The board shows tan \u03b8 = \u221a3, tan \u03b8 = tan(\u03c0/3), and \u03b8 = \u03c0/3. Its second row shows sec \u03b8 = \u22122, sec \u03b8 = \u2212sec(\u03c0/3), sec \u03b8 = sec(\u03c0 \u2212 \u03c0/3), and \u03b8 = 2\u03c0/3. The final line is \u03c0/3 \u2212 2\u03c0/3 = \u2212\u03c0/3. This is a separate transcription of visible notation, not verbatim audio or a change to the raw recognition."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "b65840d04d46ca10e0f0d742d799b9bcbab5aea88d17528a7fa7ab306438e280"
+  }
+}

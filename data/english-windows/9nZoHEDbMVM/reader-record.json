@@ -1,0 +1,272 @@
+{
+  "id": "9nZoHEDbMVM",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/tg-math-class-12-board-exam-revision-with-pyqs/xc31c139d76ecd0b3:statistics-and-probability/xc31c139d76ecd0b3:probability/v/multiplication-rule-for-more-than-2-events",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/9nZoHEDbMVM.mp4/9nZoHEDbMVM.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T15:14:04.389064+00:00",
+  "audioDuration": 369.150875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 30130,
+      "text": "3 cards are drawn successively without replacement from a pack of 52 well shuffled cards. What is the probability that the first 2 cards are king and the third card drawn is an ace? Pause the video, give this a try. Okay, let's do this together. Let's first figure out the probability for the first card being king. If there are 52 cards, there are 4 kings in those 52 cards. So the probability that the first card is King is going to be four by 52."
+    },
+    {
+      "startTime": 30130,
+      "endTime": 58875,
+      "text": "four Kings and 52 total cards favorable by total. Now let's look at another event. Let's look at this event that the second card is King given that the first card is King. So how do you find the probability of this? Let's imagine that we have drawn the King first. Now we're left with 51 cards of these 51 cards. We have three Kings because we've already drawn one King out that can be written as probability of King given King."
+    },
+    {
+      "startTime": 58875,
+      "endTime": 91314,
+      "text": "This is a shorthand for king as a second card, given that we have king as the first card. So that's going to be 3 divided by 51. Next, we have the third card drawn as an ace. Let's find the probability for the third card as an ace, given that the first two cards are king. So let's imagine that you have a deck and you've drawn two kings out. So because you've drawn two cards, you're left with 50 cards. How many of those 50 cards are ace? Well, there are four aces left because we haven't drawn any ace out."
+    },
+    {
+      "startTime": 91314,
+      "endTime": 119398,
+      "text": "So the probability of an ace in the third draw, given that we have two Kings drawn in the first two is going to be four divided by 50. We have four aces divided by, we have total 50 cards left. So that's the probability for each step. This is the probability that we have the first card as King. And these two are conditional probabilities. This is a conditional probability that we have the second card as King, given that the first card is King, and this is the probability."
+    },
+    {
+      "startTime": 119398,
+      "endTime": 149837,
+      "text": "that the third card is an ace, given that the first two are king. And we want all three of them to happen. We want this event, and this event, and this event. So the probability that we have king, king, and ace in this order, first two as king and the third as ace, is given as probability of a king, times probability of king given king, times probability of an ace given two kings. This means to find this probability, we'll multiply these three probabilities. Yes."
+    },
+    {
+      "startTime": 149837,
+      "endTime": 180704,
+      "text": "So this is going to be 4/52 times 3/51 times 4/50. So that's going to be, if we simplify it, that's going to be 2/5525. This is the probability that the first two cards are kings and the third card drawn is an ace. Let's try one more. A box of oranges is inspected by examining three randomly selected oranges drawn without replacement. If all three oranges are good, the box is approved for sale. Otherwise it is rejected."
+    },
+    {
+      "startTime": 180704,
+      "endTime": 210094,
+      "text": "Find the probability that a box containing 15 oranges, out of which 12 are good and three are bad, will be approved for sale. Pause the video, try this out. Okay, let's do this together. Let's think about it. So we have a box and this box contains 15 oranges. Out of these 15 oranges, 12 are good and three are bad. And we're inspecting this box. And the way we're inspecting it is we're picking out three oranges without replacement. If all three of them are good,"
+    },
+    {
+      "startTime": 210094,
+      "endTime": 239822,
+      "text": "then the box is approved. If any one of them is bad, then we reject the box. So we need to find the probability that the box containing 12 good and three bad ones will be actually approved. So what's going to happen if we are approving this box? When we pick the first orange, it's going to be a good one. And then we pick the second one. It's also going to be a good one. And then we'll pick the third one. And that's also going to be a good one. All three of them will be good. Only then we're going to approve this box."
+    },
+    {
+      "startTime": 239822,
+      "endTime": 269541,
+      "text": "So this means three events are happening. The first event is, let's call this A, probability of A, that a good orange is picked in the first draw. How many oranges do we have? We have 15. And how many good ones are there? There are 12. So the probability that in the first draw we pick a good orange, that's going to be 12 by 15. Now imagine that we have picked a good orange. Now we are talking about conditional probabilities. Let's talk about probability of B given A. This is the probability that a good orange is picked in the second draw,"
+    },
+    {
+      "startTime": 269541,
+      "endTime": 300126,
+      "text": "Given that a good orange is picked in the first draw. So this is a conditional probability that the second draw is also a good orange. What's the probability here? Well, if you've picked one good orange, we're left with 12-1, 11 good oranges. And total oranges are 15-1, that's 14. So the probability here is going to be 11 by 14. Again, note that this is a conditional probability. And now that we've picked two good oranges, the probability that we've picked a third good orange, Given that we've already picked two good oranges"
+    },
+    {
+      "startTime": 300126,
+      "endTime": 329377,
+      "text": "is going to be probability of C given A intersection B. Given this has happened and this has happened. So probability of a good orange in third draw given good oranges in the first two. What's that going to be? Let's calculate. We have 12 minus two, 10 good oranges out of a total of 15 minus two, 13 total oranges. So the probability here is going to be 10 by 13. Now we want a good orange in the first draw and the second draw and the third draw."
+    },
+    {
+      "startTime": 329377,
+      "endTime": 359030,
+      "text": "So the probability of A intersection B intersection C is going to be the product of all three of them. Probability of A times probability of B given A times probability of C given A intersection B. So we'll multiply these three probabilities. That's going to be 12 by 15 times 11 by 14 times 10 by 13. That's going to be 44 by 91. So this is the probability that the box that we have of 15 oranges out of which 12 are good and three are bad will be actually approved for sale."
+    },
+    {
+      "startTime": 359030,
+      "endTime": 369151,
+      "text": "And it's kind of interesting that this probability is approximately 50%. There's a 50% chance that this box, which has 12 good and 3 bad, is actually approved."
+    }
+  ],
+  "manifestSha256": "89453ce5604c0480a2b3b360178ea3883faa3dd6fba663437ea0f3189abb3097",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "091c18e3d6f11ab2fe35cf092c1dc4b2914c9a48bc0d1ba37c94c24e16543a25",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "685ed4570521a89209aac2e9da5dbd3cd37782e70c29733ec207e82d575d39ea",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "3e3a302883cd0072df2ca4a1bf1eaabef34073a9c066566e8bdf7b61cef35c83"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "cc4b19b2767c49c311c6162a3b1179ab3aea428bb961b2a30dff969872a86f85",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "ee67c8e72bbace90a39c30446dae9d02b42272c48dc75c3b26b4f8a3165646ff"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "97d7c78c600e0138a7c024d62c8b13b870cab798448be95d187bb10251680b2e",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "a8c7ca21619e3e76631c79bb16c7cfc33b07fe72a5fea449c93c0535f708c44a"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "83a5ee99f25105427299f931ce1f9ced46fc4ce894ad215cd41a1455ca1da478",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "0157b6ee30d8cfd7fd7d9704b5fa230caa5d85f2fa3d16d1bbbe26a047023353"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "c9626ed456588a66d8856c54f9b2650a5c8dcb886def28a225363fd346a3a05e",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "e4d8317d15623bd4ef7d70116d53346b00e2b35b03283146dc4d738a7376dd54"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "f0e6681fc57e308d438fc42b05c6b575301ef13c0d53e560852c571f587f50d1",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "93417b59a2992e914c481e19993fac331a47672c8ca36c4fdaf9d9c299f2403d"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "7501922b0623e80eb884fdebfe5629eabfd70b59a5a07df9184553cb209ecc7f",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "9496367557d7e6763f69b615257f89c5f8d39d0790d2a69a8c9d38728d271384"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "922c688eacf84cec522042ff5390656bbcf40caa94ce27c096424419ff1dfa18",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "24a4cdbdba4846441e8e339f42f6ac6ae33caea8aba1f6eba55e2d808487e063"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "3f9bd66b877dfb8349ff5bc177926d30e0902b7fdd0b8020d92063c7d8fac906",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "d00481a495f39d3198c3b5e8b15d8e2946b3529768670febac5ecf30e6dee5e0"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "0656f8e2021e2b3d00fb8bcf8dd509f7a433ccc028856ede6c35f5ddcb02bf32",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "fbb75641eaf95a1b94da5cee829a45c18639d971bf4d1cc7a5bf2bcd752c9909"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "1b11f3ca7112fd546e2f4e6c991f99bba5062cdaf92a51e7973bb4392cfccd6b",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "ac7e74032cc731f1b0654bc8bd8c78ba7e8199bd8d7ec09f945153a8b9e06b44"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "0d20812f5ef7b0eb36798dbb2ec7a7066febd555029545544a9530045f02d4f0",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "ccc3a3f55d5bc60ec1aa24db5e6365e9b63ce21d7e725711608c238084081c82"
+      },
+      {
+        "rawFile": "local-chunk-012.json",
+        "rawSha256": "ab84dff2a14bcac67fbcba76bd282a8c8a1a8e1f278d3738acf080b3f96b76e9",
+        "audioFile": "chunk-012.wav",
+        "audioSha256": "0e9af0fe5d3386a6aa7423afab4a32ece4a12866fa2d855915df398028473d4c"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "9nZoHEDbMVM",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/9nZoHEDbMVM.mp4/9nZoHEDbMVM.mp4",
+    "sourceVideoSha256": "721958360aea3d072ba24df60dbbb2e48c1481fd3e0baef054bc6bfa452c69df",
+    "checkedAt": "2026-11-24T15:14:04.368298+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "685ed4570521a89209aac2e9da5dbd3cd37782e70c29733ec207e82d575d39ea",
+      "local-chunk-001.json": "cc4b19b2767c49c311c6162a3b1179ab3aea428bb961b2a30dff969872a86f85",
+      "local-chunk-002.json": "97d7c78c600e0138a7c024d62c8b13b870cab798448be95d187bb10251680b2e",
+      "local-chunk-003.json": "83a5ee99f25105427299f931ce1f9ced46fc4ce894ad215cd41a1455ca1da478",
+      "local-chunk-004.json": "c9626ed456588a66d8856c54f9b2650a5c8dcb886def28a225363fd346a3a05e",
+      "local-chunk-005.json": "f0e6681fc57e308d438fc42b05c6b575301ef13c0d53e560852c571f587f50d1",
+      "local-chunk-006.json": "7501922b0623e80eb884fdebfe5629eabfd70b59a5a07df9184553cb209ecc7f",
+      "local-chunk-007.json": "922c688eacf84cec522042ff5390656bbcf40caa94ce27c096424419ff1dfa18",
+      "local-chunk-008.json": "3f9bd66b877dfb8349ff5bc177926d30e0902b7fdd0b8020d92063c7d8fac906",
+      "local-chunk-009.json": "0656f8e2021e2b3d00fb8bcf8dd509f7a433ccc028856ede6c35f5ddcb02bf32",
+      "local-chunk-010.json": "1b11f3ca7112fd546e2f4e6c991f99bba5062cdaf92a51e7973bb4392cfccd6b",
+      "local-chunk-011.json": "0d20812f5ef7b0eb36798dbb2ec7a7066febd555029545544a9530045f02d4f0",
+      "local-chunk-012.json": "ab84dff2a14bcac67fbcba76bd282a8c8a1a8e1f278d3738acf080b3f96b76e9"
+    },
+    "retainedTextSha256": "eeaf1331f85903502b8b2f1abb7617c778bd0cbbb17c07a353bc1147044353b8",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "2a7e2c75db5894e8bd786c3a68c60fc634ebab178b84e33a787482f66eb32a71"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "74d3e2037bbe2a9e84e1c94dd5093dad034e493aef8ee695d51fc28a829011bc"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "242935b8af931414911f93c73d31b25311e200ae4648d5b13bbfa15f7775f748"
+      },
+      {
+        "second": 160,
+        "file": "review-160.png",
+        "sha256": "415eb004942d9b2d758f8b4bd042ab90d985ca2105d95986927c795d5fb270ed"
+      },
+      {
+        "second": 175,
+        "file": "review-175.png",
+        "sha256": "d18d5d0f99d0c437ed93065e3ff875c72515a2a70495df56a04fcc3e60013412"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "721758f7b3453a299571e34e72d3e0c43d15de8bfd88fafdacdaf1d926897457"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "ab1a7e368b40e6deaff0e18834657eaeed18954f3df367fcb8d84b7531e31019"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "b239527921ff0c182265799d1d4215ff8e945d8b2a5f1c58e2e1f7d3af742408"
+      },
+      {
+        "second": 368,
+        "file": "review-368.png",
+        "sha256": "ed0e22fb72a3017bb3d0d5e9ece64f9308babb2272132c0639de630b7933507a"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 160,
+        "text": "The board uses the shorthand KKA for the ordered sequence king, king, ace. It shows P(K)=4/52, P(K|K)=3/51 and P(A|KK)=4/50, where the vertical bar means given the earlier draw or draws. The combined probability on the board is P(KKA)=P(K)\u00b7P(K|K)\u00b7P(A|KK)=(4/52)\u00d7(3/51)\u00d7(4/50)=2/5525. The decreasing denominators reflect drawing without replacement."
+      },
+      {
+        "second": 368,
+        "text": "For the oranges, the board defines A as a good first draw, B as a good second draw, and C as a good third draw. It shows P(A)=12/15, P(B|A)=11/14 and P(C|A\u2229B)=10/13. The displayed multiplication rule is P(A\u2229B\u2229C)=P(A)\u00d7P(B|A)\u00d7P(C|A\u2229B)=(12/15)\u00d7(11/14)\u00d7(10/13)=44/91. The intersection symbols in the condition mean both earlier draws were good. This separate board reading preserves the conditions and fractions without changing the raw recognition."
+      }
+    ],
+    "reason": "Read all thirteen complete English window outputs covering 369.150875 seconds. Independently checked opening source audio as English. Inspected spread frames and full 160/368 second final boards for both examples. Separate board notes preserve conditional probability bars, intersections, ordered draws and fractions. Raw recognition unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 160,
+      "text": "The board uses the shorthand KKA for the ordered sequence king, king, ace. It shows P(K)=4/52, P(K|K)=3/51 and P(A|KK)=4/50, where the vertical bar means given the earlier draw or draws. The combined probability on the board is P(KKA)=P(K)\u00b7P(K|K)\u00b7P(A|KK)=(4/52)\u00d7(3/51)\u00d7(4/50)=2/5525. The decreasing denominators reflect drawing without replacement."
+    },
+    {
+      "second": 368,
+      "text": "For the oranges, the board defines A as a good first draw, B as a good second draw, and C as a good third draw. It shows P(A)=12/15, P(B|A)=11/14 and P(C|A\u2229B)=10/13. The displayed multiplication rule is P(A\u2229B\u2229C)=P(A)\u00d7P(B|A)\u00d7P(C|A\u2229B)=(12/15)\u00d7(11/14)\u00d7(10/13)=44/91. The intersection symbols in the condition mean both earlier draws were good. This separate board reading preserves the conditions and fractions without changing the raw recognition."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "eeaf1331f85903502b8b2f1abb7617c778bd0cbbb17c07a353bc1147044353b8"
+  }
+}

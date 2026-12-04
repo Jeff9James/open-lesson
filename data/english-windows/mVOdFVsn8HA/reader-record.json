@@ -1,0 +1,251 @@
+{
+  "id": "mVOdFVsn8HA",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:inverse-trigonometric-functions-ncert-new/x6f66cbee9a2f805b:basic-concepts/v/principal-value-of-inverse-functions",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/mVOdFVsn8HA.mp4/mVOdFVsn8HA.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T05:37:25.699319+00:00",
+  "audioDuration": 307.8501875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 29566,
+      "text": "In this video we talk about the principal values of inverse trigonometric functions. Before we do that, here is a quick refresher of the domain and range of inverse functions. This is the list. We have these six inverse functions. Their domain are the range of the corresponding trigonometric functions. And the range is the set of two quadrants where we have positive values and negative values. The way I remember this is through this unit circle. Sine is positive in q2, the second quadrant."
+    },
+    {
+      "startTime": 29566,
+      "endTime": 59537,
+      "text": "Cos is positive in the fourth quadrant and all ratios are positive in the first quadrant. So if you have to pick two quadrants for sine, one positive and one negative, we pick the first and fourth quadrant. This is the range for sine inverse, -pi/2 to pi/2. In fact the first quadrant works for all six ratios because all ratios are positive in the first quadrant. For cos inverse we pick the first and second quadrant. For tan we pick the first and fourth quadrant. For cot we pick the first and second quadrant."
+    },
+    {
+      "startTime": 59537,
+      "endTime": 89495,
+      "text": "Cossack goes with sine, so Cossack inverse goes with sine inverse, these two quadrants first and fourth, and sec inverse goes with cos inverse, so first and second quadrant. Values in this range are called the principal values for these inverse functions. Let's look at a few examples. Find the principal value of sine inverse 1/\u221a2. Now the input is 1/\u221a2 and we want to figure out the sine inverse of it. So if we are looking for the principal value, we are looking for an output that's in this"
+    },
+    {
+      "startTime": 89495,
+      "endTime": 119017,
+      "text": "- \u03c0/2 These two quadrants, the first one and the fourth one. Now pause the video, figure out for which angle theta, sin of theta is 1/\u221a2. Alright, let's do this together. The value is positive, the output is 1/\u221a2, which means we are looking for an angle that's in the first quadrant. Which angle in the first quadrant gives sin as 1/\u221a2? That's \u03c0/4. Sine of \u03c0/4 is 1/\u221a2. So this is our answer."
+    },
+    {
+      "startTime": 119017,
+      "endTime": 148691,
+      "text": "Pi/4 is the principal value for sin inverse 1/\u221a2. What about this one? What's the principal value of cot inverse -1/\u221a3? Pause the video. Give this a try. The range is 0 to pi, but because this value is negative, we're looking for an angle that's in the second quadrant. So which angle gives cot as -1/\u221a3? Let's figure this out. cot inverse -1/\u221a3 is theta. This means cot theta is -1/\u221a3."
+    },
+    {
+      "startTime": 148691,
+      "endTime": 179869,
+      "text": "Provided that this theta is in this range, 0 to pi. So cot theta is -1/\u221a3. So let's ignore the negative sign for a while. We have 1/\u221a3 as the cot, which means tan is \u221a3. That's 60 degrees or pi/3. So we can write this as cot theta = - cot of pi/3. We can use Trigo to put this negative sign inside. cot of theta = cot of pi - pi/3. Because cot of pi - theta is the same as - cot theta. So we can write this instead of this."
+    },
+    {
+      "startTime": 179869,
+      "endTime": 211223,
+      "text": "Now, pi minus pi by 3, that's equal to 2pi by 3, and that's an angle that's in the second quadrant. So, this gives theta is equal to 2pi by 3. This is the principal value of cot inverse minus 1 by root 3. Let's try a few more. Pause the video. Try to find the principal value for all of these inverse functions. Okay. Let's do this together. Let's first figure out the quadrant in which these values will lie. Sin inverse minus 1 by 2. It's a negative value. For negative value of sine, we have the fourth quadrant."
+    },
+    {
+      "startTime": 211223,
+      "endTime": 240980,
+      "text": "So, the answer to this will lie in the fourth quadrant. Here we have a positive input, we are sitting in the first quadrant. A negative input for tan inverse, which means we are sitting in the fourth quadrant. And a negative input for sec inverse, which means we are in the second quadrant. Alright, now let's find the angles. Which angle theta in the fourth quadrant gives sin theta equals to -1/2. Sin theta is 1/2 for 30 degrees, which is pi/6. So we'll take -pi/6 as the answer."
+    },
+    {
+      "startTime": 240980,
+      "endTime": 268651,
+      "text": "Theta = -pi/6, that's the principal value for this inverse function, sin inverse -1/2. Here we have root 3/2. So which angle theta in the first quadrant has cos theta = root 3/2? This is also pi/6. Here theta = pi/6. That's the principal value. Now let's move on. Which angle in the fourth quadrant gives tan theta as - root 3? So we can rearrange this."
+    },
+    {
+      "startTime": 268651,
+      "endTime": 300886,
+      "text": "tan theta is root 3 at pi by 3. So we can say that theta is equal to minus pi by 3. That's the answer here. Now which angle in the second quadrant gives sec as minus root 2. Sec theta equals to minus root 2. So sec is the reciprocal of cos. Cos of 1 by root 2 is at pi by 4, 45 degrees. Minus means we'll take pi minus pi by 4. That's 3 pi by 4. So sec theta equals to sec 3 pi by 4 which means theta is equal to 3 pi by 4. So, this angle is in the second quadrant and"
+    },
+    {
+      "startTime": 300886,
+      "endTime": 307850,
+      "text": "at this angle sec is -\u221a2 so the principal value for this is 3\u03c0/4"
+    }
+  ],
+  "manifestSha256": "348075f480e7ab822e6226f3d714baa33c188f7dcd701bde16a23cb5d9b1e87d",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "3ff17d3dbeb0e520ee5a632032a15ec0a1f48b2bd7cce4691c7e2832dafade7b",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "b98ffede34b09a73d97050c17ec4a26b6c724a0dec0c7fa2c410880f150e8639",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "61005fb35ad9f5e6174aa93049aac2cb3be7dba15279af2dd072d4f120aede5e"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "74b774b07518279b808e00e4285752d357377cfc33c871e6ba300f4e80ef0564",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "e02d61633135202b562aaa2bec9f6cfe475f0dd0a453c793719beaec57ec433d"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "2977b8ab075810aff4d77f892d7498b4b77b37e8a7e5e926e0f85c1cf873aa0d",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "806ba22cc665ce299e2989c25d24d840a86f827e8f5c0b782ebf9bc6eb9a99a0"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "6a3d0d9b0fd40b3f314d3658eb84b3a933ada8806e4bbb5d35db5405da72cf0d",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "66d642e8024d40c81382f9fb9286bc20f2071e7866b01704a8391b7769544582"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "984462d5eac42f905f2005d557d88da0b6ac67b91ed6d38dcd93e9049e1da9f9",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "d7be9f60fc129ee7d09b6a53f65c46d8cb9756226ee921c59f6c2cad6eadb437"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "bb655d4ca7313eeda7a319134f2f56eeaebbf66d1234fbee435b79d857251406",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "d4dce07357d3971f16b790a0eb9506b43f84664d73dd8172f12672fa89449a02"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "f9707bc3c578708101d4d67e9b1b356f2913508790a7d6dfe67cdf5f8e2f9f09",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "1f9789158fddacdc5e4c5dfb043dfb9e133dfbb0e503054cb2f51d75d1696097"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "b387a01bb27d04166b569ece9d91aedf5b19fea927bf2d94ca8a1d0b74495a55",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "f812a381820ac0b5419a88a905cd8972c245be48054c4f8a8aca694d137d9d12"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "b25adb8d385149ca6e2f159433b0e4597f713ad6c481d5beb74f3a82579c8725",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "0c5dee11af3bfcf5455d52893b121ee2aad7a393a596f3b0a0cc86a2c239f8f3"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "a49e5a011e8bd922af53a56ff97121a69e12fea475281674b04fef3915e3e6bd",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "91b55a01c511bf8cb6d66be542b58067d21155b5e8f7947ba8b9f6af1f1a60a9"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "c85ca5da9ec5bd72c959a8af4e315210920b0068c9300429e05f00b95c0b79e5",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "2c43e4acf110829f954af77f489e1897283a20007e6ef25d3f790213e6c0b2ad"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "mVOdFVsn8HA",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/mVOdFVsn8HA.mp4/mVOdFVsn8HA.mp4",
+    "sourceVideoSha256": "707049c705375665a7b3f180885c6aee487d023f70c35479fecffbaf9219ab69",
+    "checkedAt": "2026-11-24T05:37:25.688500+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "b98ffede34b09a73d97050c17ec4a26b6c724a0dec0c7fa2c410880f150e8639",
+      "local-chunk-001.json": "74b774b07518279b808e00e4285752d357377cfc33c871e6ba300f4e80ef0564",
+      "local-chunk-002.json": "2977b8ab075810aff4d77f892d7498b4b77b37e8a7e5e926e0f85c1cf873aa0d",
+      "local-chunk-003.json": "6a3d0d9b0fd40b3f314d3658eb84b3a933ada8806e4bbb5d35db5405da72cf0d",
+      "local-chunk-004.json": "984462d5eac42f905f2005d557d88da0b6ac67b91ed6d38dcd93e9049e1da9f9",
+      "local-chunk-005.json": "bb655d4ca7313eeda7a319134f2f56eeaebbf66d1234fbee435b79d857251406",
+      "local-chunk-006.json": "f9707bc3c578708101d4d67e9b1b356f2913508790a7d6dfe67cdf5f8e2f9f09",
+      "local-chunk-007.json": "b387a01bb27d04166b569ece9d91aedf5b19fea927bf2d94ca8a1d0b74495a55",
+      "local-chunk-008.json": "b25adb8d385149ca6e2f159433b0e4597f713ad6c481d5beb74f3a82579c8725",
+      "local-chunk-009.json": "a49e5a011e8bd922af53a56ff97121a69e12fea475281674b04fef3915e3e6bd",
+      "local-chunk-010.json": "c85ca5da9ec5bd72c959a8af4e315210920b0068c9300429e05f00b95c0b79e5"
+    },
+    "retainedTextSha256": "de4804d985a795e88983dd4558ab2f3ec1cc6ede4d9e1fd397dd51f485f50db9",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "b741b7b33336f3914c1604bc6cef00221cc816d9fcf6f07d06658b86af970ed7"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "2813ffc667471a1edcdb48758cc7c3f105fe648bb1fe8e5d820be20f8a0e2034"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "97059382b436e9b07365a13fdbb8537da3430f234eec27671b7d5989f5303a92"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "4f554cecd22b1c5620ffe9a70751616564473c28e34dc1e552665febe34a879a"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "74a559445c9a1f1f982b66f02f32a1dcc63c2f57607ac207e535328f9d2245fc"
+      },
+      {
+        "second": 306,
+        "file": "review-306.png",
+        "sha256": "f14c26bf6cf668ce691aaf9a068a4fe52bbb0d66ac1998e044189fd018cae4ce"
+      }
+    ],
+    "corrections": [],
+    "reason": "Read all eleven complete English windows covering307.8501875seconds. Full opening independently checked as English. Inspected six spread frames and enlarged60,180,306sec boards. Range table at60sec uses open cot-inverse endpoints while180sec worked example uses closed endpoints. Record both without choosing; raw output unchanged including Cossack recognition and notation ambiguities.",
+    "sourceConflictNote": {
+      "noChoiceMade": true,
+      "summary": "The source board gives different endpoint notation for the cot-inverse range in its table and worked example. This note records both without choosing between them. It also records visible function names and final expressions so the unchanged generated words can be checked against the board.",
+      "statements": [
+        {
+          "second": 60,
+          "text": "The range table writes cot\u207b\u00b9 with range (0, \u03c0), using open endpoints. It writes csc\u207b\u00b9 with domain R \u2212 (\u22121, 1) and range [\u2212\u03c0/2, \u03c0/2] \u2212 {0}. The board function name is csc\u207b\u00b9, separate from the unchanged recognition wording."
+        },
+        {
+          "second": 180,
+          "text": "For the cot\u207b\u00b9(\u22121/\u221a3) worked example, the same source instead writes the range [0, \u03c0], with closed endpoints. This differs from the open endpoints in the earlier table. This note does not choose which endpoint notation was intended. The displayed equation is cot \u03b8 = cot(\u03c0 \u2212 \u03c0/3)."
+        },
+        {
+          "second": 306,
+          "text": "The final board displays sin\u207b\u00b9(\u22121/2): sin \u03b8 = \u22121/2, \u03b8 = \u2212\u03c0/6; cos\u207b\u00b9(\u221a3/2): cos \u03b8 = \u221a3/2, \u03b8 = \u03c0/6; tan\u207b\u00b9(\u2212\u221a3): tan \u03b8 = \u2212\u221a3, \u03b8 = \u2212\u03c0/3; sec\u207b\u00b9(\u2212\u221a2): sec \u03b8 = \u2212\u221a2, \u03b8 = 3\u03c0/4. These expressions record the visible board, not repaired audio text."
+        }
+      ]
+    }
+  },
+  "boardCorrections": [],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "de4804d985a795e88983dd4558ab2f3ec1cc6ede4d9e1fd397dd51f485f50db9"
+  },
+  "sourceConflictNote": {
+    "noChoiceMade": true,
+    "summary": "The source board gives different endpoint notation for the cot-inverse range in its table and worked example. This note records both without choosing between them. It also records visible function names and final expressions so the unchanged generated words can be checked against the board.",
+    "statements": [
+      {
+        "second": 60,
+        "text": "The range table writes cot\u207b\u00b9 with range (0, \u03c0), using open endpoints. It writes csc\u207b\u00b9 with domain R \u2212 (\u22121, 1) and range [\u2212\u03c0/2, \u03c0/2] \u2212 {0}. The board function name is csc\u207b\u00b9, separate from the unchanged recognition wording."
+      },
+      {
+        "second": 180,
+        "text": "For the cot\u207b\u00b9(\u22121/\u221a3) worked example, the same source instead writes the range [0, \u03c0], with closed endpoints. This differs from the open endpoints in the earlier table. This note does not choose which endpoint notation was intended. The displayed equation is cot \u03b8 = cot(\u03c0 \u2212 \u03c0/3)."
+      },
+      {
+        "second": 306,
+        "text": "The final board displays sin\u207b\u00b9(\u22121/2): sin \u03b8 = \u22121/2, \u03b8 = \u2212\u03c0/6; cos\u207b\u00b9(\u221a3/2): cos \u03b8 = \u221a3/2, \u03b8 = \u03c0/6; tan\u207b\u00b9(\u2212\u221a3): tan \u03b8 = \u2212\u221a3, \u03b8 = \u2212\u03c0/3; sec\u207b\u00b9(\u2212\u221a2): sec \u03b8 = \u2212\u221a2, \u03b8 = 3\u03c0/4. These expressions record the visible board, not repaired audio text."
+      }
+    ]
+  }
+}

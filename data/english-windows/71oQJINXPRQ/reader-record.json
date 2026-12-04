@@ -1,0 +1,142 @@
+{
+  "id": "71oQJINXPRQ",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-6-ncf/x04ca845a9a148c80:perimeter-and-area/x04ca845a9a148c80:decompose-figures-to-find-area/v/decomposing-shapes-to-find-area-grids-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/71oQJINXPRQ.mp4/71oQJINXPRQ.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T22:24:28.928654+00:00",
+  "audioDuration": 127.3614375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59550,
+      "text": "Each small square in the diagram has a side length of 1cm. So what is the area of the figure? So we have this figure down here in blue and we want to know its area. Area is the total space it covers and we're also told that each of these little squares has a side length of 1cm. So that means that each of these squares is 1cm2. So we can find the area by seeing how many square centimeters does this figure cover. One way would be to just try to draw the little square centimeters and count them. There's one square centimeter, there's two and so on and keep counting them all the way through. Or what we could do is we could look at this and try to break it into two shapes. So we can say down here into two rectangles. Down here we have one rectangle and up here we have a second rectangle. And then we can find the area of each rectangle and add it together to find the total area"
+    },
+    {
+      "startTime": 59550,
+      "endTime": 120752,
+      "text": "that the figure covers. Down here on the bottom, we have two rows of unit squares and each of those has 1, 2, 3, 4, 5, 6, 7. So 1, 2, 3, 4, 5, 6, 7. So there's two rows of seven unit squares or seven square centimeters. So the bottom rectangle is made up of 14 square centimeters. It covers 14 square centimeters and the top rectangle, let's see, we have one row, two, three, four, five rows and each of those rows has one, two square centimeters. So we have five rows of two square centimeters or 10. So this top rectangle here that we have in blue covers 10 square centimeters plus the bottom rectangle that we outlined in green covers 14 square centimeters. So in total, the entire figure covers 24 square centimeters. So 24 square centimeters is our area."
+    },
+    {
+      "startTime": 120752,
+      "endTime": 127361,
+      "text": "Because area is how much space does it cover. And we figured out that it covered 24 square centimeters."
+    }
+  ],
+  "manifestSha256": "12dd7b941acc270c70b7757bdf02e69f3c39e3c4d91c40cde09ed972533d2adb",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "1531bb931eeadceb9840b1b5e96e5b6068fe687c50dbf7fe3f37c918fc719a99",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "017b57426539ba80915525fc67cae2ae2c420f5a46e02745cdbcdd12b70c2ddf",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "be2671086bca8b05a2e963b706381cd648d8d2d1a5ce3a171d686a36a89d7731"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "fd9d6bd70958fa4f3e2c7729532fc41dc5038fcbe0a41466658d0a3ee35d73ca",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "31f3a0920469455997cda45ff5d39691ca89a227764b74e0d4ebda2023548f3a"
+      },
+      {
+        "rawFile": "turbo-chunk-002.json",
+        "rawSha256": "eb31b6c73ce182dc91bb2a3b1d0f6912d80436fca843b1848fe94c21155e41ef",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "0f3fd5b87618fb8b24bdc8fdc745e3ef155b45c9d26d3b9851def6948d2e9042"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "788f34f04aaf0c4f3cef5ff958b5046f8d942286493cabcab2e3dc42e26face4"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "086715cd1e36d84f243f2c8d6ff68d355e4053be3b36bc242fe883d6a22eb4c2"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "02d77ddb587fafa20066802717cfaf842d840333d1c9a298338df07d0af9aed9"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "71oQJINXPRQ",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/71oQJINXPRQ.mp4/71oQJINXPRQ.mp4",
+    "sourceVideoSha256": "91fb546164a91a339d6cacba899032ffe033406c5b96cb01411bffdbf06ad850",
+    "checkedAt": "2026-11-26T22:24:28.922309+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "017b57426539ba80915525fc67cae2ae2c420f5a46e02745cdbcdd12b70c2ddf",
+      "turbo-chunk-001.json": "fd9d6bd70958fa4f3e2c7729532fc41dc5038fcbe0a41466658d0a3ee35d73ca",
+      "turbo-chunk-002.json": "eb31b6c73ce182dc91bb2a3b1d0f6912d80436fca843b1848fe94c21155e41ef"
+    },
+    "retainedTextSha256": "a857c3493107c41dea364101db69def1a65d6012ff511663f732f9765955c708",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "96e9dae8d1800d64437f45b8c7928a6c6613a2ef02731691f44fffa8a2114b02"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "1f49d20a19527944dd403a4265f0361a0981dd814cfdb80256951be0b833a077"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "bbc9781a0454da0acb86dc76ceb509b8ecb7d501cb7078ed241af15d3e63e539"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "f525198e52821eb82c765dcebbca9f3a5be3c330e7bb41ec19f3b76f4ad3b760"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "87a8b9724dbb363687b1ebbb046c16b5cee8f5f23438ec6087ff196f3966531a"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "138dbef459219a4aa7abae1ecccd8d0f3985f958d03b9a250bef494ce829ffbb"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "50ca6974dd6e97c3f74e7e49212e2875e3a5b144e55c56474651f7314477066c"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "76276eb39984f669492ffdf471306c5cf70b2c3ae33d2148803f428d84e6d1d9"
+      },
+      {
+        "second": 126,
+        "file": "review-126.png",
+        "sha256": "dba230265125d8825c50b7c99e5d70bf370db35574f13b166ae401a44b133b25"
+      }
+    ],
+    "reason": "All three whole turbo windows match complete overlapping independent audio0to63 and58to127.362 and nine sourceframes plus finalfull126. Unit square is one square centimeter, lower rectangle2by7=14,upper5by2=10,total24. Medium adds This near final boundary,retained unused. Raw turbo renders spoken one square centimeter as 1cm2. Plain cm2 means square centimeters,as confirmed by audio and board. Parent editorial direction Nov27 03:52:57 permits this unchanged notation with this caveat. No patches or missing explanation."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "a857c3493107c41dea364101db69def1a65d6012ff511663f732f9765955c708"
+  }
+}

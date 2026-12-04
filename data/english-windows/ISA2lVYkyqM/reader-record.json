@@ -1,0 +1,288 @@
+{
+  "id": "ISA2lVYkyqM",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/mh-grade-8-science/x0f256b8de9c7cf34:force-and-pressure/x0f256b8de9c7cf34:pressure/v/liquid-exerts-pressure-in-all-the-directions",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/ISA2lVYkyqM.mp4/ISA2lVYkyqM.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-29T21:35:11.793738+00:00",
+  "audioDuration": 114.6940625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 57000,
+      "text": "I have a half cut plastic bottle with a balloon sheet attached at its end. I also have a water bottle. And now what I'll do is I will pour some water in this half cut plastic bottle. I want you to see what happens. Well, do we see the balloon sheet bulging? Why does this happen? We can say that this happens because we are pouring water from the top, right? But let's use some scientific words to explain this. We can say that the pressure from the water causes the balloon sheet to bulge. And as we pour more water, more bulging is seen. So the amount of pressure at the bottom also depends on the amount of water added. Let's take one more case."
+    },
+    {
+      "startTime": 57000,
+      "endTime": 114694,
+      "text": "Here I have a plastic bottle with two holes on its sides. These holes are, they are at the same height. And now I will pour, I will pour some water from the top and I want you to think about what will happen. Alright, we see two streams of water come out from the sides right. We also see that they cover almost the same horizontal distance. Well almost the same. Maybe the holes were not at the exact same height. So this tells us that the water not only exerts pressure at the bottom but also on the sides. And since the stream of water cover almost the same horizontal distance, this shows that the pressure exerted on its sides which are at the same height is also the same."
+    }
+  ],
+  "manifestSha256": "527d0d189038ddd9b3e793b38a3308c127c6c1e351764dc12898aeb2f93ce7ad",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "ef4f381886fb1b06bb13aee3e843948ad9747c65445ca79e2596541fe70193c6",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "f81de1d510ea723f0f98a61a01249ed2621485e649490d7a3fc2ccae2b7914fa",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "808c9d3ae707b05e49a58345994f7928358203891a22e194ea7736860a51c1ba",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "d9e7c8a5a0744f88bd5742b3b687c65f0515cb1809b416245e67e567e7bc5a9b",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "a295aafab16fd8d91c229f1cb7a4e51f81366f97575015a705e0705853d8f2d1",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": false,
+    "unusedAttempts": [
+      {
+        "rawFile": "original60-medium-chunk-000.json",
+        "rawSha256": "d16d2c79cbe30a3dc644c36d3702530883017061caeb8e0c62bd3829cf170de2"
+      },
+      {
+        "rawFile": "original60-medium-chunk-001.json",
+        "rawSha256": "6ba9bad8a0978c2e3869652a3bc7574a9f965cd85e51d74c2c22b5e69fbf1765"
+      },
+      {
+        "rawFile": "original60-turbo-chunk-000.json",
+        "rawSha256": "cfb240b909116075c4e266c485cffce83f7947493221f4cf81a2b0f80e36f2f4"
+      },
+      {
+        "rawFile": "original60-turbo-chunk-001.json",
+        "rawSha256": "d7a07f581f7ba43a28822c9c3a2e47b86f7df856c6b0562b2690611485a7fb69"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "ISA2lVYkyqM",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/ISA2lVYkyqM.mp4/ISA2lVYkyqM.mp4",
+    "sourceVideoSha256": "5198792704c49ecb7507a06b2d31011ec953269c27711466830630b09f5f35a8",
+    "checkedAt": "2026-11-29T21:35:11.793738+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "f81de1d510ea723f0f98a61a01249ed2621485e649490d7a3fc2ccae2b7914fa",
+      "medium-chunk-001.json": "d9e7c8a5a0744f88bd5742b3b687c65f0515cb1809b416245e67e567e7bc5a9b"
+    },
+    "retainedTextSha256": "6044ca4c4b542216e6c5546eacb367828a3f90ba5971e301ae1762893ad3898e",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "630acb3450a230839729a40c54760d27f91ab2c034e036a021f3160f70e17f99"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "f4d6181cb50782cdfb4f1dfe68462b5ee8d827a6a900f8172499fa4b47b268c0"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "033e76d187510ef6cc2663e8f161adc5cad97c2e7bd22846c28af127944e615f"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "869146aed16f5dc0d2030f9330e3216eee7d5e8e1033344a8a7fa2f691b48d62"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "d18228a02efaad70b544d4d0ba726ec29f4bbe79b63c794596f5fca952e1f3f7"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "7105f1e85605234321b15cf2223f2ad294536dc7dfee14c55a317fffc706a295"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "6051b9ead7fb82f7e432a01e2fa5748050cfa102e664c324426e553c4d482ac6"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "34e3ee25319adf1754dda733b1169497e7c0665a3a3eac47a2ebb3c24a0525de"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "da1c5fb44da33262a03be9f3f61051458daa1b24e437d665f6776ca52dc21bec"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "4aaedf944d0108fd199734051905849b545beb8399494530de83c3846a486b41"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "ce175f5696fbbdf549eb9a9e9089d6ccd089fc4f739c791de3308602949def90"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "4338d482578b02c7ddfeef561d184a262d63f60e9ed0a3d400f5c4576d9fc193"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "5060b7485b1ff52c0e8830a4077e18f7bde5bd8cb0176d4c537c81ceee5452c9"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "22063a73682b4a0456b442273917d88c885c738ccaa8f039a4e5f5e8ef435963"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "6a62fb97e4f3eae325ecc09c35d04a7ef787710cd924462f0c392556330faaa0"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "6a62fb97e4f3eae325ecc09c35d04a7ef787710cd924462f0c392556330faaa0"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "ac5fde86de3beaf69809d6cdf57a51c6f47548b97a36e50f049ecf92f9f47c2e"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "6431795cd7ff78045034da00f1d680e6acdcc9b5110b080d76a9a42abda400d3"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "1b3ea434859d2502828233b5d2ed1ab5035ca8148b92f28c5e47d2d4102cb303"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "8fdeb390491a54efb7a9ea378d23b9152990c694bbf30bcb9a7945123f08c63f"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "1300728498feb8c2db342961f3bde657a196e88c40757ea1c32efc6be4a06468"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "72e855dd5b5b60e289e1e5a6016ace61b7981dbeaa1f2c48e6a0e08523c6dea9"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "253e6603b6be332fc90fae2ad5302d613940b14f61392c658ec74133de76b618"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "851615bd946700c97ceff44b2ad75205a8b602c4647c1cad7f56aa66b164484b"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "9fe08eaec54636c1c2ec11908f6ac01b692a42ec48d4f713b6ae3047b4539774"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "8eb925e613b527ee6e57d9b5c43057cd6e0c2b2af5d1aa7637b07dc71b598813"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "b040bb31473ec3077ef85e5c1218f291597c30caa0611a75d753785668a844ba"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "2215d713b2a613ae082eb43a3baf5c411c7bcda3fc148090b4b86eebfb3a54b6"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "0783f444209652a679d45eba1c53edde3d023d69ec988bda6bfd8ca4acfe6bcd"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "eb99d1fdcfb69d8dcb2ca23d7a691f3aab000084c85f387712430b93eb1af1ae"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "387482fce3834246b948fa783389329f03507fb015180720e30f626668e1f3c4"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "03911eed6e4aad9f9a541beb3a8ae62903a99b8f25320a0afb40719c5d365b47"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "a4f9092e0c8fd96f7f779f5b32614376048fe6d1d5fb610a7eaf8409540dab2f"
+      },
+      {
+        "second": 99,
+        "file": "review-099.png",
+        "sha256": "d53368cd5a5fac762b5a324bf92bde219f031c2a2e356cb47a4cbaa3799b8b08"
+      },
+      {
+        "second": 102,
+        "file": "review-102.png",
+        "sha256": "466dd408d8ee0dff5ec436ea898be3ccdf70470b972061835f37eb494c4f0a96"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "8531dc3fc134a838a6b60a1b34152cb7fb7350ff3e4d73c1659ad76b9cd9cd2c"
+      },
+      {
+        "second": 108,
+        "file": "review-108.png",
+        "sha256": "466dd408d8ee0dff5ec436ea898be3ccdf70470b972061835f37eb494c4f0a96"
+      },
+      {
+        "second": 111,
+        "file": "review-111.png",
+        "sha256": "3e5b017dedf21100f002d9beb4aacd0e486b92cc04c90da564e100f0add29fa7"
+      },
+      {
+        "second": 114,
+        "file": "review-114.png",
+        "sha256": "95535ab2edae1954160540d382cffaab0f1c9f00f2ff5c1d14979ab768e189c0"
+      }
+    ],
+    "reason": "Full114.6940625secondaudio independently read, all39frames at3second intervals0-114 inspected. New complete0-57 and57-114.6940625second partition avoids splitting single spoken holes term; original60second partition including manifest/audio/all outputs retained in original-60s-partition and raw alternatives copied into unusedAttempts. Both new whole unchanged medium windows independently compared against their exact audio. All pressure explanation, prediction, equal-height qualification, negative not, bottom/side comparison and equal horizontal-distance reasoning match. Only non-instructional repetitions differ: lets and lets take in first window; repeated are and maybe and werent in second window. Expanded were not conveys the same negative contraction. No text patches, clipping or inserted explanation; both full source intervals cover recording. Earlier original guess/case, omitted negative and duplicated boundary holds resolved by fresh unchanged decoding, not editing."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "6044ca4c4b542216e6c5546eacb367828a3f90ba5971e301ae1762893ad3898e"
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "id": "1Pa2GUdKGB0",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/revision-term-1-mh-math-class-3/x2f9bcc7dfc24d68b:week-1/x2f9bcc7dfc24d68b:introduction-to-geometrical-figures/v/nets-of-3d-objects",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/1Pa2GUdKGB0.mp4/1Pa2GUdKGB0.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T04:57:17.780423+00:00",
+  "audioDuration": 181.7813125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60187,
+      "text": "Let me ask you a question. Have you ever opened a box and flattened it completely? When the box is opened and spread flat, it looks very different from the box you started with. Today, we are going to learn about the nets of 3D objects. So what is a net? A net is a flat shape. When we fold this flat shape along its edges, it forms a 3-dimensional object. So a net is a 2-dimensional object but when folded, it becomes 3-dimensional. Now you may ask why nets are important? Nets help us understand how the faces of a solid object will fit together. By looking at a net, we can imagine how a shape will look when it's folded. Let's start with the cube net. So you can see that there are 6 faces and all faces are square. square. Now when we fold the squares along the edges,"
+    },
+    {
+      "startTime": 60187,
+      "endTime": 119564,
+      "text": "Each square will become one face of the cube. You can see that all faces of a cube are of same size and they are all squares. And when they close neatly, they become a cube. Now let's look at a cuboid net. In this net, there are some rectangles that form the side faces and the remaining rectangles form the top and bottom. When the side faces fold up, they form the walls of the cuboid. And when the top and bottom faces close, then they form the solid cuboid. A cuboid has rectangular faces. Some faces are equal in size, but not all faces are the same. Now we will look at the net of a pyramid. One face forms the base here and the other faces form the sides. When the triangular paces are folded upward, they meet at the top."
+    },
+    {
+      "startTime": 119564,
+      "endTime": 181781,
+      "text": "this closes the shape and forms a pyramid. So this is the top view of the pyramid and when we rotate it, this is the side view of a pyramid. So a pyramid has one base and the side faces fold inward and meet at a single point. Now let's look at a shape that is made up of five squares. This is called a five square net or a pentomino. Let's try to fold this shape. So when we fold this shape completely, we notice that one base is still missing. So the shape stays open. So here is an important observation. Not every flat shape can form a solid object. To make a closed 3D object, the net must have the correct number of faces and the correct arrangement. Always observe the net carefully and imagine how it will fold. That's how you can understand the nets of 3D objects."
+    }
+  ],
+  "manifestSha256": "f18945e35da430a13f3ab27cdbdedd07058494eeea87f62040a154842f5dc85b",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "fb53ece6453ced7043cc76068cd5c16e8c7bab26429695a23a40f265960b2195",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "c74b3cb570769873421b52c73b8e8e975867d4bf67fc04314d86fc2da76aa4e7",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "b577693bcb35eda3e2a0841458ca550044f3fe49806b7e338c729015572abc68"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "adf0c638e9fbe21f053494a006682535881703600395f2b7f9c14b464b123e90",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "41cf0f317fa4e18a23d5c4d707aeb3f3ea2eb4e23c3aae904a486772f767f3d9"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "2c6683247be2b42c1b90aad9d83f2757f5470783ddab60bebb392abe8ee69f6f",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "520fa77193ae6fa9a0cf6057cdd3538a5f3592627a86c542dbdf2992ec70e110"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "1Pa2GUdKGB0",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/1Pa2GUdKGB0.mp4/1Pa2GUdKGB0.mp4",
+    "sourceVideoSha256": "58db6410f8a88ca738566dc9b3f0026170ca42acdaa2eba955d7089aedca5f5b",
+    "checkedAt": "2026-11-26T04:57:17.778241+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "c74b3cb570769873421b52c73b8e8e975867d4bf67fc04314d86fc2da76aa4e7",
+      "local-chunk-001.json": "adf0c638e9fbe21f053494a006682535881703600395f2b7f9c14b464b123e90",
+      "local-chunk-002.json": "2c6683247be2b42c1b90aad9d83f2757f5470783ddab60bebb392abe8ee69f6f"
+    },
+    "retainedTextSha256": "5494e25f59381916329a9a13acf41ce235117717851902fa748529c7b85d95c9",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "40815d3066335457df213bdb2bef9fbee50522f9b4ee75d26270dbb890df6ea5"
+      },
+      {
+        "second": 15,
+        "file": "review-15.png",
+        "sha256": "4bf09d689f1dbb6843b139e555138ce55739fd4144d2901d7e436a350ed51a26"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "b8c1098f07431343c1d5e6f91131b610aafdaaea0f3f9a699fe80ad37e98153c"
+      },
+      {
+        "second": 45,
+        "file": "review-45.png",
+        "sha256": "ee6bf350a1c55e0f44f6877315c8e9ab57308c9d23d5802bb060d04d562ceb00"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "5cc91f282eb22c33800ab6566a52c0246950a2500afaeb0e589ea30db54ea339"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "9b00e0756e1e295c5456a8fa1c569d24c3bd6200ce166fc3b297798d9020c1e4"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "ae2b32ca8fd4e2f4eec1b7206a0a02018cdb225ffcf9d7bfe5942fd584a93f8c"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "38a999b0d493083fda361e7209177cfcfc6b27d45fd92463a636abb74a740a09"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "9e07a9163c0fd560c424ca8e2a0f85e5669779b4969f16b1e80d144fcb0f5a4c"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "48cce91ccc06131c2bde88032c4da1b0b32de67621a42f19cc7004cc549f0a46"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "bcc873cd5f04af734ef4ec6cc9e2b0c002fd7a82613af8b54453ad6aea4739a8"
+      },
+      {
+        "second": 165,
+        "file": "review-165.png",
+        "sha256": "b664dcfef45d8bcf87f57434036b1fd02fd32535697fa3128f400d0a7f4516e1"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "866487e51837ce9939116989d59e658ea66d37a33ebfaa6cd30f95c38c72218a"
+      },
+      {
+        "second": 181,
+        "file": "review-181.png",
+        "sha256": "4847c7a129d950005c04398a5ebe67db8e6dcce23814c9ba7a152c7c9743c792"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 75,
+        "text": "The source cube net has six squares. A yellow central square is surrounded by pink squares, with one additional pink square extending to the right. The source labels the six squares and equal faces, then shows the folded cube above."
+      },
+      {
+        "second": 105,
+        "text": "The source cuboid net shows four blue rectangular side faces in a row and green top and bottom rectangles attached to one of them. The labels identify rectangular faces and note that some, rather than all, faces have the same size."
+      },
+      {
+        "second": 135,
+        "text": "The source pyramid net has a green square base and four purple triangular side faces. The folded drawing beside it shows the triangular faces meeting at the top point. These are the faces pictured in this example."
+      },
+      {
+        "second": 165,
+        "text": "The final orange example is open at the top. Its source labels call for the correct number of faces and the correct arrangement to form a closed 3D object. The arrows point to the opening. The generated narration is retained unchanged; this note describes the displayed shape."
+      }
+    ],
+    "reason": "All three complete unchanged raw outputs read. Independent opening source audio confirms English. Independent110180audio confirms pyramid and five-square closing example. Both cuts in detected silence. Fourteen spread source frames and full75135165 inspected. Frame-cited source-board notes describe the displayed nets, face arrangement, square pyramid and open final figure without raw edits or source error claims."
+  },
+  "boardCorrections": [
+    {
+      "second": 75,
+      "text": "The source cube net has six squares. A yellow central square is surrounded by pink squares, with one additional pink square extending to the right. The source labels the six squares and equal faces, then shows the folded cube above."
+    },
+    {
+      "second": 105,
+      "text": "The source cuboid net shows four blue rectangular side faces in a row and green top and bottom rectangles attached to one of them. The labels identify rectangular faces and note that some, rather than all, faces have the same size."
+    },
+    {
+      "second": 135,
+      "text": "The source pyramid net has a green square base and four purple triangular side faces. The folded drawing beside it shows the triangular faces meeting at the top point. These are the faces pictured in this example."
+    },
+    {
+      "second": 165,
+      "text": "The final orange example is open at the top. Its source labels call for the correct number of faces and the correct arrangement to form a closed 3D object. The arrows point to the opening. The generated narration is retained unchanged; this note describes the displayed shape."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "5494e25f59381916329a9a13acf41ce235117717851902fa748529c7b85d95c9"
+  }
+}

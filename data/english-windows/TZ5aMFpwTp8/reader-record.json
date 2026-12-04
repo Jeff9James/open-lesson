@@ -1,0 +1,168 @@
+{
+  "id": "TZ5aMFpwTp8",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/partner-content/nasa/searchingforlife/mars-science-lab/v/mars-landing",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/TZ5aMFpwTp8.mp4/TZ5aMFpwTp8.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T11:28:27.051888+00:00",
+  "audioDuration": 60.1396875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60140,
+      "text": "How hard is it to land Curiosity on Mars? On a scale from 1 to 10, landing on Mars is a 20. Curiosity is the biggest, most capable Mars rover yet and needs a new type of landing to reach the ground safely. In this seven-minute trip to the surface of Mars, we have to slow down from over 13,000 miles an hour down to zero. Hundreds of things have to go just right. Curiosity must hit the atmosphere at just the right angle, endure extreme heat from friction as it descends through the atmosphere, open its parachute at just the right time, use radar to know exactly how high it is, free itself from the parachute, perfectly fire eight rocket engines to slow final descent, drop down dangling on four cables, lock its wheels into place just before landing, and cut the cables right at the moment of touchdown. And even if we do everything right, Mars can always surprise us. It's a big challenge, but a big opportunity, to help unlock the mysteries of Mars. (upbeat music)"
+    }
+  ],
+  "manifestSha256": "c7becc7fd2e9555233b9a9d42343411e85b0db04dcac2ed2c2feebadd941a734",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "25e6836b6cfb0b03b4b29541aff01d5383789f0b16c2efd16460110b18d88d64",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "72205fa24631aba0c69bd0675f82f764c4f0a09e41d5afb8e70d42c4073fb61f",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "25e6836b6cfb0b03b4b29541aff01d5383789f0b16c2efd16460110b18d88d64",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "65eec0e04e41d86cb2c2a6328bdb87a830d3b6960fb47d9863042847727122b5",
+        "reason": "Complete turbo alternative retained unchanged; adds unsupported closing you."
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "TZ5aMFpwTp8",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/TZ5aMFpwTp8.mp4/TZ5aMFpwTp8.mp4",
+    "sourceVideoSha256": "e70fbe2943984dc1372fe05ad6a37f5a03dde6bb2e58455401144bff0e8e982a",
+    "checkedAt": "2026-11-28T11:28:27.051888+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "72205fa24631aba0c69bd0675f82f764c4f0a09e41d5afb8e70d42c4073fb61f"
+    },
+    "retainedTextSha256": "30a6f303583c6033f3431823b2175604a769125c11e07c11170f1db084921339",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "0c45dae6898adceb86a693d50311ae4be72882a432425d4b839b8f6b45d7c365"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "f4f865d443f02630315d6451e15fa80769725670eb905ed00248b4adb526b656"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "8d051724755e65d2fc8c575ff1e016417f83a339d7a6cf9aab0be8b202daa51d"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "f582e501ddfc104e09c1872c480f23ceb639385ec8b0866268f5886aedd873c7"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "74d7ebc16b9d7d54e6c03331b6accacf6a74d0abcb11b42b87b9799adb91ebf5"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "fe014f966b1830ae19088d169cf13a2969f1f11866a1a76b1e20e25ebefa8b26"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "61088a4198aa3a6007a8407b4844bd8486fbcf76c7dc6cfd845fbaf61e0e9a8e"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "6f77c94fcfc2694de4f765bbffd0c525e340c822b51475db67c782bbe25cd74e"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "b635df6013d26767142aaa38f5ea7c91815de6ef67f2f785c6f365b60d2f1883"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "c76c4d54f11ce832b8c4bd7429dec56c9c65fe36f89216bc15601be02ac29743"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "8fbead8629518292615d27d00323fdc915975e899de65618d46f62e951732438"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "d53dc49c8c61dd8ae44e792d86855b9c3e2c89d4ab4eeb0e136d73f5d9ec3f3b"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "4720810da4ef63b2f3878171ec6ce471dad2bd41ee9230cf3e78775d7f7e6ea3"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "05d19b0c6835d71495fedf87a85031903b55564bbe814eb1d12275fd1480a588"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "184f4bc88e949732c60c8ea3d42a8a86bc7fe615ea10c91df5237c7b587b0bd4"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "e1d5a73114209461dbc0e6b45b1e984eeaf53b768510701b13135a65cae1d298"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "c3b92c21d7b1681459b04c8a11ae75a3ef8b08a8fc3e3d0d93b6de7838023dae"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "cd1ada1ea6eea306cd8290aa9961d9d8626b1d9c9a87618d6204dfa574911766"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "7434b9526e01e2cf9643c9828f072073a4c9bc9c0a4b3647f8682eff99b5d625"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "66eff31b56470f91c4fb74361b4877a5b966a01cf3e3030101006d30deafccd8"
+      }
+    ],
+    "reason": "Full 60.140-second source audio independently rendered and compared against complete unchanged medium window. Every spoken word matches including thirteen thousand miles an hour, eight rocket engines, four cables and every descent step. Raw non-speech upbeat music annotation retained visibly without repair. Twenty source frames inspected showing descent sequence, speeds, parachute and rover matching the explanation. No math or technical-term patches; no safety issue. Complete turbo alternative retained unchanged."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "30a6f303583c6033f3431823b2175604a769125c11e07c11170f1db084921339"
+  }
+}

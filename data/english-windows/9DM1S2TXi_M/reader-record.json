@@ -1,0 +1,122 @@
+{
+  "id": "9DM1S2TXi_M",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/partner-content/exploratorium-ddp/exploratorium-chemistry/ocean-acidification/v/ocean-acidification-challenge",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/9DM1S2TXi_M.mp4/9DM1S2TXi_M.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T10:34:38.046253+00:00",
+  "audioDuration": 33.4831875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 33483,
+      "text": "So we know diffusion happens in both directions. From the atmosphere into the ocean, or in our case into our bromothymol blue, and from the ocean into the atmosphere. Although right now, because of the added carbon dioxide in the atmosphere, we know the net gain is into the ocean, which is causing ocean acidification. I have a cup of acidified bromothymol blue. Can you think of an experiment that will show that diffusion is also occurring from this liquid into the atmosphere, try it."
+    }
+  ],
+  "manifestSha256": "537f3056487390adf3bdb9d3734dd153b5984c22b3acedc34adff389201ec60b",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "1d4f9ae8ef4f1e2500da57dda15127a8e1bc12db77423e4d79d9c69ae32288d0",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "557e237646bb26f3de78cc31127af63c773b43471d5392b173bbdd6a55fc0da8",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "e9af3f47968d671327df612664450f9915c0208a1ae148f04b7f8ff9ca94ee1c",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "9DM1S2TXi_M",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/9DM1S2TXi_M.mp4/9DM1S2TXi_M.mp4",
+    "sourceVideoSha256": "21eee1d56c916877ecb83614a0244d79c9337b7d8bd6c9bd28005339e12d9bd7",
+    "checkedAt": "2026-11-28T10:34:38.046253+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "557e237646bb26f3de78cc31127af63c773b43471d5392b173bbdd6a55fc0da8"
+    },
+    "retainedTextSha256": "b9c3666cec3310fb28971f5906b100b79b486d223c74ec45dc376f552836a43d",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "46b180570c66841b4a05f4505b3bc06ef1e1c137502a609661f5c03d8510bbef"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "df387c372bb629b5baef952fee73854157b98221e1bd1cc08f272d3516ebfb6f"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "5dc16d50a2d13b95c6bd2dfc7ce9e2e7721132a0314bd1bf75ef4ddbe087d4a7"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "83a0bbc58b2d18da054229b8390ca03c4fbd45c4757dff0d11e2585542d7f26b"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "48419f736b9b6e3d611166206643c986e252a1578af8333f566a6e30664ba615"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "d0596b4e6010c7b80b4d78e3d97dc340934bf3fb91eb4bb730c8b0d2a5fea43a"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "c10b464fb946cd543a8ebb002889f20c4e955adf07601f66a4fda946a936c544"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "c3bc11298d6d969ccdf59de0eeedfa2a66f02335d866efaed3137df929f2e2a8"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "935f7e88df73d309f5d2cb7e66bdb0931a3abae456fe8b201fe157b643f06095"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "953403df772c45fd214d174d6a3db464b804e10209f3651f527f688bfb346c74"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "d4e4adae9cc932419b451881538ce91f90434de58478b030a7e565d63916cb0a"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "1dde04aec253d86c1f685892db43c9edc4977a023655a6dd58b96ffda817ca5a"
+      }
+    ],
+    "reason": "Full 33.483-second source audio independently rendered and compared against complete unchanged turbo window. Every spoken word matches, including bromothymol blue, carbon dioxide, ocean acidification and the complete two-way diffusion challenge. Twelve source frames visually inspected showing indicator solutions and the presenter holding the acidified solution. All instruction and terms retained; no math or text patches. First-choice decoder; no alternatives needed."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "b9c3666cec3310fb28971f5906b100b79b486d223c74ec45dc376f552836a43d"
+  }
+}

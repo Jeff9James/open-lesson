@@ -1,0 +1,186 @@
+{
+  "id": "Y5jIO9f_8zU",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:probability-ncert-new/x6f66cbee9a2f805b:independent-events/v/independent-events-dice-thrown-and-balls-picked",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/Y5jIO9f_8zU.mp4/Y5jIO9f_8zU.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T01:17:09.173646+00:00",
+  "audioDuration": 275.4815625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 30675,
+      "text": "A die is tossed thrice, find the probability of getting an odd number at least once. Pause the video, try this out. Okay, let's do this together. If we toss the die once, the sample space is going to be 1, 2, 3, 4, 5, and 6. Half of these numbers are odd, 1, 3, and 5, and the other half is even, 2, 4, and 6. Let A be the event that we get an odd number. So probability of A getting an odd number is going to be 3/6, that's half. Similarly, let b with the event getting an event number."
+    },
+    {
+      "startTime": 30675,
+      "endTime": 59613,
+      "text": "So probability of B, probability of getting an even number, that's also going to be half. Now, we want to figure out the probability of getting an odd number at least once. Let's find the opposite. Let's find the probability of getting an even number three times. What's that going to be? This is going to be the probability of getting an even number in the first throw, in the second throw, and the third throw. And because all three throws are independent, their intersection is going to be the product of individual probabilities."
+    },
+    {
+      "startTime": 59613,
+      "endTime": 90406,
+      "text": "That's going to be half times half times half. That's going to be 1 by 8. So there's 1 by 8 chance that all three throws will give us an even number. Now, what is the probability that we get an odd number at least once? That's 1 minus whatever this is. 1 minus probability of getting an odd number zero times. Or we can say that it's 1 minus probability of getting an even number in all three throws. Because either of these two can happen. Either we can have at least one odd or we can have all three even."
+    },
+    {
+      "startTime": 90406,
+      "endTime": 118505,
+      "text": "So, this plus this is 1. These two are complementary events. Finding the probability for this is same as finding 1 minus probability of this. So that's 1 by 8. So probability of getting an odd number at least once is going to be 1 minus 1 by 8. That's going to be 7 by 8. So the probability of getting an odd number at least once when we toss a die thrice is going to be 7 by 8. Let's try another one. Two balls are drawn at random with replacement."
+    },
+    {
+      "startTime": 118505,
+      "endTime": 150701,
+      "text": "from a box containing 10 black and 8 red balls. Find the probability that both balls are red. First ball is black and second is red. One of them is black and the other is red. Pause the video. Try finding the probability for all three scenarios. Alright, let's solve this together. Total balls are 18. 10 + 8 = 18. And we're drawing the balls at random with replacement. Let's solve the first case. Both balls are red. What's the probability that the first draw will give us a red ball?"
+    },
+    {
+      "startTime": 150701,
+      "endTime": 178560,
+      "text": "We have eight red balls and total 18 balls. So that's going to be eight by 18. That's four by nine. And what's the probability that we get a red ball in the second row? Because we're drawing balls with a replacement, we're putting back this red ball. This means again, we'll have eight red balls and a total of 18 balls. So that's going to be eight by 18 again. That's four by nine. So what's the probability that both walls are red because these two are independent."
+    },
+    {
+      "startTime": 178560,
+      "endTime": 208552,
+      "text": "The probability of their intersection is going to be the product of these two. So probability that both balls are red is going to be 4 by 9 times 4 by 9. Probability that we get a red ball in the first draw times the probability that we get a red ball in the second draw. That's 4 by 9 square. That's 16 by 81. Let's try the next case. First ball is black and the second is red. What's the probability that we get a black ball in the first draw? We have 10 black balls out of 18. That's 10 by 18 or 5 by 9."
+    },
+    {
+      "startTime": 208552,
+      "endTime": 240125,
+      "text": "What's the probability that we get a red ball in the second row? Well, that's going to be 4/9. We just calculated that. So what's the probability that we get the first ball as black and the second ball as red, which means the probability that this happens and this happens again, these two are independent. So we can multiply these two. That's 5/9 times 4/9. That's 20/81. Let's take the third case. One of them is black and the other is red. So what's the probability that one of them is black and the other is red. Well, there are two cases."
+    },
+    {
+      "startTime": 240125,
+      "endTime": 275482,
+      "text": "Either we can have the first ball black and second red, or we can have the first ball red and the second black. So we'll add the probabilities for these two cases. For the first one, if the first ball is black, the probability is going to be 5 by 9. And second red, the probability is 4 by 9. So this becomes 5 by 9 times 4 by 9. The second case is similar. First ball red, that's 4 by 9. And second black, that's 5 by 9. So it's 4 by 9 times 5 by 9. Both of these are the same values. That's 20 by 81. This is 20 by 81 plus 20 by 81. That's going to be 40 by 81."
+    }
+  ],
+  "manifestSha256": "0b7bc37e2ba3f0391aac847270b157deefea03d8445fabdebf1116795d14a47f",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "0e8db85df395d8e57a2b9cf71e3a00bd63d673ad269c14003cd782a86deae469",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "8aa6514e67b71e3a3b2d2218795389f103ed47d51a2a3512dd9e10b43ddbad61",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "bd54b830abe87bf8e068633511807eca2c81a81780d2c5af4c0badf14e4de43a"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "faa40755fcf18114dd46bde16237411ebd553078d31563af36b6e84196aaabca",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "8341bde7f60ef912fba2e11fc9dbd4f816ac3078458d053fb02964b5c788a795"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "1cb214645341740e7bc3ad06ef77ee0821f8b34c60705145041b082e660d94ea",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "5bd7349b9261d35bd184626cbe8e2c2ae321b58e4324a88c30e62c2c6299b63c"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "4326dd4edcca8d65891c1b11fb8ee56f44412be89e8e3ad41fbfd88068e71ee6",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "2449278a2df9fb8997756742f8278d6e8c0b0377ae9b30584a41d8bd3f363ec3"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "3231cdddf3720c4d70ec7d2906d7583579424e9044eb8abdcae0d2dc44d28477",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "46f4ab95b3066d37aea05666eb5aecc33c53ce3a9540702aa3828f2ecf743ecd"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "179ac039971ac2262b78c30faa87d4ad0da81b75cfd97f040d6ed97a07860727",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "3dddc04d7fd909e4724c6c01ac339f14c7206e0e3125d0e0c96bc7c7d756fd17"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "781a213350f3d9804ac0a533875d795f491a35f4b169300de85c18d41c7b9f61",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "8ef3d27b670d599d478a3c86e4427a36fcff6f89c041c7f013003a3eb1856392"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "9f16d780cd6624e65e354edc81b62bf79e9ea0609a2a4f7439cbf603e87fc328",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "fba9c51707a05616de3f500571b9a88bc9fd4fd7bba0a4af83dfaddc55bada4c"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "b9644b3b7f349db3387ea45796ae092a01b399ba657cf7769b3db59b2d875264",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "5052989143121410edec8f3f93fd8790cdb4e137593c63517de6ae8ae94cfd24"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "Y5jIO9f_8zU",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/Y5jIO9f_8zU.mp4/Y5jIO9f_8zU.mp4",
+    "sourceVideoSha256": "e99c6e72dfc7212d8888269fc69f10118c18cbcdb4e7265ce31fa8a7dc61da39",
+    "checkedAt": "2026-11-24T01:17:09.164801+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "8aa6514e67b71e3a3b2d2218795389f103ed47d51a2a3512dd9e10b43ddbad61",
+      "local-chunk-001.json": "faa40755fcf18114dd46bde16237411ebd553078d31563af36b6e84196aaabca",
+      "local-chunk-002.json": "1cb214645341740e7bc3ad06ef77ee0821f8b34c60705145041b082e660d94ea",
+      "local-chunk-003.json": "4326dd4edcca8d65891c1b11fb8ee56f44412be89e8e3ad41fbfd88068e71ee6",
+      "local-chunk-004.json": "3231cdddf3720c4d70ec7d2906d7583579424e9044eb8abdcae0d2dc44d28477",
+      "local-chunk-005.json": "179ac039971ac2262b78c30faa87d4ad0da81b75cfd97f040d6ed97a07860727",
+      "local-chunk-006.json": "781a213350f3d9804ac0a533875d795f491a35f4b169300de85c18d41c7b9f61",
+      "local-chunk-007.json": "9f16d780cd6624e65e354edc81b62bf79e9ea0609a2a4f7439cbf603e87fc328",
+      "local-chunk-008.json": "b9644b3b7f349db3387ea45796ae092a01b399ba657cf7769b3db59b2d875264"
+    },
+    "retainedTextSha256": "ff55a8665ae64544d6665db08f23ae982639a5d9f4bf79d21e696ad95996a3f0",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "3844b7fd3037389c2cad64ecd0c98a403ddb083db79b0a5642383965a1cfdeb6"
+      },
+      {
+        "second": 55,
+        "file": "review-55.png",
+        "sha256": "0965f8b432dc2ad3a61faf35ef6e506c6a4bedc97f8f7659ba3c107a622498f6"
+      },
+      {
+        "second": 115,
+        "file": "review-115.png",
+        "sha256": "6653ef4bdcd6db8f22d0efa8b9407e4b53fd91d2e59ba5b4d05e774fb3e27952"
+      },
+      {
+        "second": 175,
+        "file": "review-175.png",
+        "sha256": "7878b56ab054d23042d4110598e9cba71375c713da413aee628312c2113e4d84"
+      },
+      {
+        "second": 235,
+        "file": "review-235.png",
+        "sha256": "8b4abecdee44bfa2e953138d1d973fd32b2aca7312faf2f9ff5c116d546492fb"
+      },
+      {
+        "second": 273,
+        "file": "review-273.png",
+        "sha256": "5c7e8d7e63219b52f338862a92af44bb419d927554d25d15b3985fec393d4a7c"
+      }
+    ],
+    "corrections": [],
+    "reason": "Read all nine complete English outputs covering275.4815625seconds. Inspected six spread source frames and enlarged273second final board. Source demonstrates complementary dice events and independent ball draws with replacement. Raw repetitions, walls versus balls and second row wording remain unchanged. No separate notation correction added."
+  },
+  "boardCorrections": [],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "ff55a8665ae64544d6665db08f23ae982639a5d9f4bf79d21e696ad95996a3f0"
+  }
+}

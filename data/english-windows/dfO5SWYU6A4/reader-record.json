@@ -1,0 +1,117 @@
+{
+  "id": "dfO5SWYU6A4",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/partner-content/nature-conservancy/ccss-ideal-student-experience/sscc-student-experience-overview/v/sscc-blended-seintro",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/dfO5SWYU6A4.mp4/dfO5SWYU6A4.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T10:51:41.169148+00:00",
+  "audioDuration": 29.860875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 29861,
+      "text": "So it would be easy to think blended learning is about learning the three models, discussing which software works, and calling it a day. But education is a very complicated and beautiful beast. And we think that to really understand blended learning, you need to first start with the desired student experience, what you want students to learn in your setting, and that with that clearly in mind, people can be more experimental and creative and create bolder new models of schools."
+    }
+  ],
+  "manifestSha256": "1b37fb541d29b7d774255d7f9ae6766a872cd73b2ab85990fd0c6b690f1dfb9e",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "8ef4ce43d1431f7defd1fbb33b9641bdc41c690d269bf39f3932cdf5207904f1",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "ceb7eb972d39b95e4b1d3246f53edda1df800d2838ea59d722f365cdade9e99a",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "8ef4ce43d1431f7defd1fbb33b9641bdc41c690d269bf39f3932cdf5207904f1",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "dfO5SWYU6A4",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/dfO5SWYU6A4.mp4/dfO5SWYU6A4.mp4",
+    "sourceVideoSha256": "11252ef7296d6c9079a9eda2fdb9b24db617e974882359a7b2bea001a6dbb1ad",
+    "checkedAt": "2026-11-28T10:51:41.169148+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "ceb7eb972d39b95e4b1d3246f53edda1df800d2838ea59d722f365cdade9e99a"
+    },
+    "retainedTextSha256": "df57514e1f57cbb09c1065740cb37c4a7b9acb03338ee8ae5d64095f99240daa",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "38f3a4845ed6091b51e9bcb597258cc5531ef95d4de86bbe3a09d3a0982cbcc0"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "2925d09bed3f5db8bc384f0ef3562267847cb526e456dbf5c6e203727967596f"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "e267f9cc6c94d3f01be0e9f6c6e70519dfc1bb573fe0e41da9f7eae0d24bcbcc"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "8c44b2e99cb3d9e0366fa4f5d038645a7d560d1340cbd70709c1f669f38c90a2"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "9c94cdcb7d8d90e364f04bcdd485be58410d045a42764be20b115ccec00e7f0d"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "1b855b171b55bb5c1714e21cf6de414a48606d01d3a3f732c201c8ea46d23e88"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "6ac5f27f0cc9efe00c17753b72934c40f4f7215af85293862e24ba8186934402"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "35043c67ad53d354448afcd86a5795dd331c918049f8773b11a9357de4055ae0"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "5e974fd910f73ffe9723b5f1bb9922daffd95f4114ab16e052a550237d747c18"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "e624a5e76df04501033662acff0e5da2db9a2fbdcdefea916229d1e8bfcc1504"
+      },
+      {
+        "second": 29,
+        "file": "review-029.png",
+        "sha256": "e69b063972724acc47e03a05a0ecd251f184cccb9cc6eedcdda37ef45cdc86ea"
+      }
+    ],
+    "reason": "Full 29.861-second source audio independently rendered and compared against complete unchanged turbo window. Every spoken word matches, including the complete desired-student-experience explanation and relationship to blended learning models. Eleven source frames inspected showing the two interview speakers. No diagrams, math or text repairs; no safety issue. First-choice decoder, no alternative needed."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "df57514e1f57cbb09c1065740cb37c4a7b9acb03338ee8ae5d64095f99240daa"
+  }
+}

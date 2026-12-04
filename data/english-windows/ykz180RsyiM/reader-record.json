@@ -1,0 +1,221 @@
+{
+  "id": "ykz180RsyiM",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/bridge-course-class-10th-science/x37589313f9a4c197:metals-and-non-metals/x37589313f9a4c197:metals/v/reaction-of-magnesium-with-warm-water",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/ykz180RsyiM.mp4/ykz180RsyiM.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T19:51:00.383160+00:00",
+  "audioDuration": 84.6241875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60881,
+      "text": "i have some warm water in this beaker and a magnesium ribbon i'll i'll place this magnesium ribbon inside the water and i want to see what happens okay let's look closely so do we see a reaction happening how can we how can we say well if we look closely on the magnesium ribbon we can see some bubbles being formed on the ribbon itself right and if you look closer you will also see some bubbles rising up so we do see some reaction happening and what do these bubbles indicate well they show that there is a gas which is forming turns out when magnesium reacts with hot or warm water there is a reaction there is a chemical reaction which happens the gas that is released is hydrogen gas and"
+    },
+    {
+      "startTime": 60881,
+      "endTime": 84624,
+      "text": "also magnesium hydroxide forms so this shows that metals can react with water and some metals react with hot water some can even react with normal water like sodium or lithium and some can react with steam like iron but there are also some metals which do not react with water at all that is copper and gold"
+    }
+  ],
+  "manifestSha256": "743630faae9041704ea2b307279ba6fa3d2005ebbcce901da033683b8e2fe328",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "706251b34838d9294543376d73463cd1955d55dd63aaf727cdf75517dea799f1",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "9b03b95381af9e5080814f13c0c04627f403ee6ca3638392a6f9889fa1fdeb24",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "54546c5d9a2eeafe24b4b588ec8e1e171da8f3c196f1df0e85705b72c62b89d7",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "a387e2e8c439eb6084f7d95c4a314c082097aaa70002ef38ab305dad20390400",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "d8085e427b8b069e0ee1f3d3b2a2fa8e8c8bb8832eec260535255fca2209372b",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "ykz180RsyiM",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/ykz180RsyiM.mp4/ykz180RsyiM.mp4",
+    "sourceVideoSha256": "64d9d8aa4d55144ee76ba25458022169306270d0702bf1bc382df04843b460e5",
+    "checkedAt": "2026-11-28T19:51:00.383160+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "9b03b95381af9e5080814f13c0c04627f403ee6ca3638392a6f9889fa1fdeb24",
+      "turbo-chunk-001.json": "a387e2e8c439eb6084f7d95c4a314c082097aaa70002ef38ab305dad20390400"
+    },
+    "retainedTextSha256": "89d542116eb07bad8e201b64223eff331a325a77fc770b177f2b0340bc0a181e",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "4288150bfec414011343c7902204e390177ac7898849c51e1b10bdd7b9db8b57"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "04e9c2ba651459f01e3e6a4290987b635ee37778d60a42c4b2925585ffc051a5"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "b837f7ca534367baf1e18c90585dfe56ec2a145c9fe9283a6f3323f5167584a9"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "78ebdd918bdbc11feda6e7afcc3a41a01d90f24533edc44a1208f8ec8ac825df"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "f9ef62ed644aff60711ec19c1268878fd98c554e45cacc8ad6cd18684d35cae0"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "1c7354f9492d76986f68f07c75c00d9ca974055d611a117708a5232227965d27"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "9304c5992e7a4d570f779612ae9bc4ac0b5d5bc98ceda75e2bc5c8e488e4556c"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "21fdf0803b344c1e4fd437ab72fadb2015b14fe884a085bf12367df7026e3438"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "bb4346c23ade3acba33ca062b0215392ee207f1719f44ff8992c9e04506408a7"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "1531c61998c2e0faeae009fed784034c24b10acc438b909042f722f453b3f3aa"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "7a92914ee8560f29766da495a0c28676bb853e7f31a8a20a19412b54aaf9639b"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "d3b1ba98de2bfd3af8afd813b7ad89553d58d8db52f32857e10912146af44b66"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "0ea71a5b8ad689da6c48b8b03fc5cc6ca3f4f0b052e43837e16fb5a2c2e4e503"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "73f1ea9bbddcd9fd850180efc85fe66b93013124f58ccc4b42934be1e08495d7"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "a5011335ed9ac5806cca6c02baaf926c312cda00504efba65278f117a7c521ad"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "e64f630d9344b7c7a9b5dd21e224c241f26e355eaa3612a27eef9ab28c897231"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "b21c80368ad4d48bc23140355ae87c77fefacd545817416892b71f0fb16ada20"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "4a5413bd5d87d51c110878743208e1a40d58a6bc7bfefbf4338abf74fa1c6270"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "88700e123ce525d5a043fb407311529f5ac81418a62d222266532f7c88102d3a"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "b21daa655821008cc1dd0e0ffaf1d3d1584708cf4c20f3846da797e445f7b8fa"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "a97715307eb0332f82983a15fbb2ec29463c25fa05ec030e69dcc09c8d141ea6"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "2fe1f63986b8b902ce4291ba78b9b1331354be6ba7ba3e2238450b5072506434"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "8cd5ba4a6a4cc75e51b3b00973d90214624c14f4ea518ed4cb59f1b6b8802c6d"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "101db821ac61539e5a58d92b7527f42940093a423211aac8020ccc2022e3bb74"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "33349f867532a828b638768c665ef24d23e159d11eaa0a3cabc893db9902d533"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "d626cd4875688b64c87d1474dc0fb56782ef83fc81a1249d1e05543710b16ab9"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "e8c1278592304b16f36df845de56b7043ad58ac2c3b8e23c7f442f6fe4154658"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "4ea82d0835086e860b7cabacfbdb52de31babccab3eca93b5da8a2f9797e8227"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "a9be0841637e3b158b4e90fab5ae279320ce62412bffa4db00860284e3782013"
+      }
+    ],
+    "reason": "Full 84.624-second source audio independently rendered and compared with both complete unchanged turbo windows. All spoken explanations, quantities and technical terms match, including magnesium, hydrogen, hydroxide and the example metals. Twenty-nine source frames inspected showing ribbon placement, bubble closeups and the written magnesium plus hot water reaction with hydrogen gas and magnesium hydroxide. The reaction demonstration and closing comparisons are retained as source claims, not independent experimental guidance. No text patches or scientific repairs. First-choice decoder, no alternative needed."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "89d542116eb07bad8e201b64223eff331a325a77fc770b177f2b0340bc0a181e"
+  }
+}

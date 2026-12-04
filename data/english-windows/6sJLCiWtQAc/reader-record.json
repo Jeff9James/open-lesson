@@ -1,0 +1,140 @@
+{
+  "id": "6sJLCiWtQAc",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-6-ncf/x04ca845a9a148c80:patterns-in-mathematics-india/x04ca845a9a148c80:patterns-in-numbers-india/v/recognizing-number-patterns-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/6sJLCiWtQAc.mp4/6sJLCiWtQAc.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-27T03:18:01.854394+00:00",
+  "audioDuration": 146.9823125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 61114,
+      "text": "We are asked which expression can we use to find the missing number in the pattern. So pause this video and see if you can try this before we do this together. Alright. Now let's try this together and the way I would tackle it is, I'll try to see, hey, can I figure out the pattern between these numbers and then I could try to figure out the missing one. So to go from 36 to 45, it looks like I'm increasing by 9. So I add 9 and it looks like to go from 63 to 72, we're adding 9. It's good to make sure that the pattern that you think is happening is happening across all of the numbers that you're seeing. And to go from 72 to 81, it looks like you're adding 9. So I'm pretty confident that to go from 45 to this blank number, I have to add 9. And we see here indeed choice B is 45 plus 9. This number here, you don't even have to figure out what it is. Some of you might realize it's 54, but this is just going to be this number plus 9 is going to go in the blank."
+    },
+    {
+      "startTime": 61114,
+      "endTime": 122511,
+      "text": "So, 45 plus 9. Let's do another example. So, here's, it's a little bit different. It says if the pattern continues, what will be the sixth number in the pattern? Pause this video and try to figure that out. Alright, so first let's figure out the pattern. To go from 2 to 6, it looks like we added 4. Then we are adding 4 again to go from 6 to 10. Then we're adding 4 again to go from 10 to 14. So, it seems like we're adding 4 every time. And this is the first 1, 2, 3, 4 numbers in the pattern. So, the fifth number in the pattern is going to be 14 plus 4, which is going to be 18. And then the sixth number in the pattern is going to be 18 plus 4, which is 22. And that's what they want. They want the sixth number in the pattern. So, 22 is choice D. Let's do another example. Here we're told the table below shows the number of laps Carly ran around the track each day. Which rule describes the pattern shown by the number of laps Carly ran?"
+    },
+    {
+      "startTime": 122511,
+      "endTime": 146982,
+      "text": "So, like always, pause this video and see if you can work on this. Alright, it seems like every time a day goes by, the number of laps are going up by 3. So if you wanted to figure out the next day, let's say day 6, you would add 3 from day 5. So the pattern here is to add 3."
+    }
+  ],
+  "manifestSha256": "a899b9284539cffcb06f6d8f76d6f91df41a2fd5797b78d9442a9bebdbe1c30b",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "f5d8db1ee3068a1625fd933b59294ad47a28b3a9b19355c111cb3c79ec462f6f",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "8bdf535adeba0ad15b97d717c4d2935ecbd7a6a63f567d04676594bf9913d956",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "d8a7d834aac703928475f759b3970f230397a03f647ca9374165b40ea5559c6a",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "eb81d46d0c0dae850d68b482f83b26e000d2173c1e26d92bcc8ec2e33b956f2b",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "1c4b08e812e18d4de08043101f689a60f007a6c471f168c5af6bb57dffceacf5",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "b9aa13f76a812340d3a9852de45a087a156689ad3223a5ddaa622957e40ec497",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "c10d4fe8bfc6887f134a2ad77436fd9ab5f6505e572166f89a43a383ef4afe5f",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "360be0d1067230c0db0d327ec24099c48fec45fb2aae32b618c5689481739c83"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "6sJLCiWtQAc",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/6sJLCiWtQAc.mp4/6sJLCiWtQAc.mp4",
+    "sourceVideoSha256": "707c3df1934cc2778e0ecc308d66a2a82fb2a74ac44379e61fb87d4ccb598894",
+    "checkedAt": "2026-11-27T03:18:01.853633+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "8bdf535adeba0ad15b97d717c4d2935ecbd7a6a63f567d04676594bf9913d956",
+      "turbo-chunk-001.json": "eb81d46d0c0dae850d68b482f83b26e000d2173c1e26d92bcc8ec2e33b956f2b",
+      "medium-chunk-002.json": "b9aa13f76a812340d3a9852de45a087a156689ad3223a5ddaa622957e40ec497"
+    },
+    "retainedTextSha256": "7c8aa0bd862e6f94d8af615ad69c30ed8d9f7b2233cf8a1649abd536394e5d0b",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "ffbaf30681b135ee954ee8dd9c7c39d719c95059ec284bacc82aa75549890a76"
+      },
+      {
+        "second": 18,
+        "file": "review-18.png",
+        "sha256": "8ae3e7968e79dc1ae91817e80a0e984b46b386720cef44f394da6671f88adcfe"
+      },
+      {
+        "second": 36,
+        "file": "review-36.png",
+        "sha256": "bae45c51c624a2079a9ea090636583f25882688447e7299b6356ce4f16bac27d"
+      },
+      {
+        "second": 54,
+        "file": "review-54.png",
+        "sha256": "1292143ab93410e9abafbba3b2debc665b1d18db179988d093f47813eef459aa"
+      },
+      {
+        "second": 72,
+        "file": "review-72.png",
+        "sha256": "1a4c8623464bd0a5ffc22da8122160dbed172d093e8380e8467c11cf7f22670c"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "5082da3d32e0f79614c6087773795c49a338ea309b8dc494bde91f07eb365403"
+      },
+      {
+        "second": 108,
+        "file": "review-108.png",
+        "sha256": "d796deaf73e05faaeb3856c7eed693d0c919976c09de178ab07be84c0a0e7f82"
+      },
+      {
+        "second": 126,
+        "file": "review-126.png",
+        "sha256": "9f347fe6b6afe6c0cfb679424ea59184766e212d55ac59dc0052add81ee8c021"
+      },
+      {
+        "second": 146,
+        "file": "review-146.png",
+        "sha256": "3bb572ee22ca02936bc426ac530111413da273cd2bf84938bfa49c843419d94f"
+      }
+    ],
+    "reason": "Full independent audio000001002 and nine source frames through146 reviewed. Complete medium000002 and turbo001 preserve all spoken numbers, operations, pattern reasoning and examples. Board confirms plus9 sequence and choiceB45plus9, sixthterm22 choiceD, Carly laps6/9/12/15 add3 choiceB. Medium001 changes Which into Each and Carly into Kali, retained unused. All selected raw windows unchanged, no text patches."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "7c8aa0bd862e6f94d8af615ad69c30ed8d9f7b2233cf8a1649abd536394e5d0b"
+  }
+}

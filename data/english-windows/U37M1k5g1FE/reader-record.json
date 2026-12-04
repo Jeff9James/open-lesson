@@ -1,0 +1,117 @@
+{
+  "id": "U37M1k5g1FE",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/up-math-cbse-class-9-2026/x1de5b396323586ee:measuring-space-perimeter-and-area/x1de5b396323586ee:area-of-a-parallelogram/v/finding-height-of-a-parallelogram_indian_accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/U37M1k5g1FE.mp4/U37M1k5g1FE.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T17:15:57.580141+00:00",
+  "audioDuration": 84.2884375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59050,
+      "text": "The parallelogram shown below has an area of 24 square units or units squared. Find the missing height. So here's the parallelogram. This side has length 6. This side has length 5. And we want to find the missing height and they gave us the area. So pause this video and see if you can figure it out on your own. Well, the key to solving this is to realize how the area relates to a base in height. The area of a parallelogram is going to be equal to the base times the height. Now, what's the base in this scenario? Well, you could view this length right over here as the base, which is also going to be the same as that length. In a parallelogram, opposite sides have the same length. The parallel sides have the same length. So this is going to be 6. So our base is going to be 6 and our height is what we want to figure out. So that..."
+    },
+    {
+      "startTime": 59050,
+      "endTime": 84288,
+      "text": "I will just write as, this is the h that we're trying to figure out. And we know the area. The area is 24 square units. So, there we go. We have 24 is equal to 6 times the height. So, 6 times what is equal to 24? Well, 6 times 4 is equal to 24. So, we know that h is going to be equal to 4 units. h is equal to 4 units."
+    }
+  ],
+  "manifestSha256": "055f09726e9516290cee120703e5df5c4c71b08ec85e7057e89f97bb2b80c120",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "47ab5edbc35885ff0e623a284aff0d016b3567787bbee8d33a1e5d88d681a3af",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "cb06edff33613154a0ed06e48beb9c80d49d7bc68415daece550c692ff40e569",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "82d8e3403bf20e9613d40ca9464262f50a206a52d20ab1c9665dce571add91ac"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "cc02bbad91ac6a82afec6ba60326045fc05f18765f832d4fd07a30990afa781a",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "cfb1d4e5350ccb2f273f46896096d789ceeac00e058e80042e371f837063f60c"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "U37M1k5g1FE",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/U37M1k5g1FE.mp4/U37M1k5g1FE.mp4",
+    "sourceVideoSha256": "2e0c9e7f1025282079950d38e4b374012aa00191e2570b3f0db6e4f974e5a985",
+    "checkedAt": "2026-11-26T17:15:57.579475+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "cb06edff33613154a0ed06e48beb9c80d49d7bc68415daece550c692ff40e569",
+      "medium-chunk-001.json": "cc02bbad91ac6a82afec6ba60326045fc05f18765f832d4fd07a30990afa781a"
+    },
+    "retainedTextSha256": "caf70e4d66567c81218c45b9cce35d983105c03edbf885b3a71f1b5d7de48209",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "ff6d9c67ea97a5067109dd805930163bd2f31e782c1c1a6abbce5eb7ed23655b"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "4f042edf04fdc98ff4c785cec641f399d3701796d2ca31109e510e305ac5c312"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "e31409705a271ba454726bb9095458df3fccb73fb7401df1dc4df4f2bea1f6fa"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "20a0a197da5486781589270b2bee2e1f9018caadcdc3b1a28139e87debc26c09"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "ebed9e8fd703a3d76a689d47f7d63ae7cf680551ccfb48edc20a019e8735f198"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "7469aa284a0a5a729b7ad3dcaa3bf1e2f0137636d5b55f94771d07568e335ac4"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "e2879522617ac32cbac77e40b1e8394048a11edc52bddee20efc6b43bda3af7e"
+      },
+      {
+        "second": 70,
+        "file": "review-70.png",
+        "sha256": "a6eacafe5ba0c47b50dfde26e8be92d582097bc0b0a510f3b921f393e7eb8b0a"
+      },
+      {
+        "second": 83,
+        "file": "review-83.png",
+        "sha256": "a55227333e10a312f9b61e91786e7de23006338da1250fe2fcc8c9190c8fcd79"
+      }
+    ],
+    "reason": "Both whole first-choice medium.en outputs read. Independent overlapping0\u201344 and42\u201384 audio covers fullrecording and59.05silenceboundary. Nine spreadframes and full83 inspected. Area24squareunits,base6,slantedside5 and height4 agree with board. No replacement explanation or source-error claim."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "caf70e4d66567c81218c45b9cce35d983105c03edbf885b3a71f1b5d7de48209"
+  }
+}

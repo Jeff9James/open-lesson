@@ -1,0 +1,330 @@
+{
+  "id": "qhbdqKUwk0w",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/ka-science-grade-6/x12c13c153ec99496:mindful-eating-a-path-to-healthy-body/x12c13c153ec99496:why-is-food-important/v/what-is-food-why-is-food-important",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/qhbdqKUwk0w.mp4/qhbdqKUwk0w.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T18:16:02.210167+00:00",
+  "audioDuration": 143.9173125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59499,
+      "text": "have you ever wondered what is food and why is it important why is food important let us explore in this video what is food and why is food important okay let us start with the basic question what is food take a moment to think you must have had food today you're having food every day you will have food tomorrow as well so what is this food food is any substance that we consume for the nutritional support of the body nutritional support nutrient what does this word nutrient mean nutrient is an essential substance that is required by our body to function properly we'll see about nutrients we'll see more about nutrients in the upcoming videos or later so whether It be rice, vegetables..."
+    },
+    {
+      "startTime": 59499,
+      "endTime": 119653,
+      "text": "or fruits these are some of the examples of food which are the source of life or which is considered as the source of life and fulfills nutritional requirement so what is food food is any substance that we consume for nutritional support of the body which is considered as the source of life and fulfills the nutritional requirement of the body so why is food important food gives us the energy that we need to grow play and learn food helps our bodies grow stronger food repairs damages and protects us from falling sick therefore we can say food is an important source of essential component called nutrients and takes care of overall well-being and proper functioning of body and mind."
+    },
+    {
+      "startTime": 119653,
+      "endTime": 143917,
+      "text": "So why is food important? Food is important because it gives us energy that we need, it helps our body grow stronger, it repairs damage, it maintains body from falling sick and it is an important source of nutrient and it takes care of overall well-being and proper functioning of body and mind."
+    }
+  ],
+  "manifestSha256": "3d1cbe86d7032566c05f23903a626c721871dbe56872d57b16d5b41975332dc0",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "8dc59655d98b4d31e493d4a53f0136407900a0301fdcb54177090dde0afcaad0",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "3ecfca72ff0fd683b7aea1ddb5ad4166a2c4a907ee828d70f9fb6f73beb7f24c",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "aa75e044a193057a6140d21c7d8b96267512666569102cd37b68baae09f3f28a",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "a2a2845a9c0dd2fed7b22c31eae9c035bbcfddc036f33e5c88f80a574577f279",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "e5a95b8880153d61a7dc3724576dc2aa24cf2227202675ccaa1a225e82e0fd4e",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-002.json",
+        "rawSha256": "66467f082f6ee93d2cd2d893b45a224ce5014fff56ccf2dfd57a49cd950df8d9",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "d8b36b50cad52d7468bcd4e6358aba3ee468dd1f6786e9af3bfc391785e31a4a",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "qhbdqKUwk0w",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/qhbdqKUwk0w.mp4/qhbdqKUwk0w.mp4",
+    "sourceVideoSha256": "14077a0b337e2654a57fd7e1a4ac0c8d3cb384c98401f68a0484a49bc465921f",
+    "checkedAt": "2026-11-28T18:16:02.210167+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "3ecfca72ff0fd683b7aea1ddb5ad4166a2c4a907ee828d70f9fb6f73beb7f24c",
+      "turbo-chunk-001.json": "a2a2845a9c0dd2fed7b22c31eae9c035bbcfddc036f33e5c88f80a574577f279",
+      "turbo-chunk-002.json": "66467f082f6ee93d2cd2d893b45a224ce5014fff56ccf2dfd57a49cd950df8d9"
+    },
+    "retainedTextSha256": "a400147de2b22e4659e10e561b31af6d0513642cbd1296d4a45c5f8fc22b3359",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "ab9fd87b9c8234e1f81ed68fed78ab4b6501ce5b6026e24f55c6b0e9b7758674"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "01283e9b62eb01110b1dfc58beb8c92766a172c0006fed4a8533f63502095b4b"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "09aa5271daec97942d75829b4950e596a197ce808566ea433487b23fa1c752c2"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "ae119c1dfdaece4fc6afd8c9e3398b4424f139b286599b33ffd9a36540e49540"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "ff3ebb7c615482b34e4d2d9cefb9dabf55acb191a86b78727ad5667d736adedc"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "43d87ca7a46a8fc3633e32db3f3f472ffa14005953e6468c7fc2f4fbaa9256b5"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "76fc2b890a142d2ddec9669ddbcfbb74f12919c7598408f813d5cbfabdd93c12"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "3a9583a162968022b97d139a768db4f348a88e0a30b319266bcb11dfb52bb37e"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "2a0872e7231d38e63851e6c26574f53d4b280274ad0d15bf3cf6b93d17baf7a7"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "7ef04b7e8c961b912ec0369cf014ba879689f273f271384b931df44a8423d831"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "2984f47cdab369ef52b00f1cb833d05a9cf91cd0dc72aa9dc05e8d111758399f"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "151b1c5113477be6165605697af1ce2f50e9a1089e01b32eaf318d9bbb696978"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "4513a58a4c2505630eb7299ea1a6bbf9a5092f129c8ab81dbec707c65488c03d"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "9f4f3f8928efcf3d73f9ea396f23ae55dcac93aeb2d3bdb5cfe96ff86481ee60"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "0e017a924d59a4ff2fd1bee0b397308a8827776557e4ec7bc6bc29b0859cae93"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "a8db155df1ae1ec93438c9d843552d63e50444a45f99904efbb9605f88616e50"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "5a5231bce3b1fedbbf10c5642bd96a2fc8f70e9c89faf46584d712515d1d4954"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "de5291e4612353d4046254c59cdb9b35a5d4ffc662ab002a427fb5ef8489404f"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "694b3eecfdfce22a1045cd89efb4c45cdb88c77b44787462a03bcaf69818333d"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "e58e0f73188f61ca4a2802bce884a1a00ad322d1ef638ef105b106fb8b042f63"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "c5774151f45520a6b26a6bcc8a9f2e4694fd869d5e96a3182a0c74393f9bfcf9"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "81bc34041d8d10d0f363c9d36b668d51d652f3b4fdc991da365e1cf393b89c47"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "a3b5e5b0ce0d7ef4aa3f16bc35c4562ff8ed4e8cd2b6f31673d58bd4b5a564c5"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "a2382216229fe30ed6c4104d39f23971c3bc084dc124151c6ee892f49f913284"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "9276c5ace73498a4271834940222ea6b30453d79f37d7d498b30e11720910a21"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "af4ae39e34d3b527b06024505362e9e47c5535ac3d04d8796d1cf5238683f861"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "2f2bd0955274eaa6246129496a76437dc8ab1e7857557991cbcc3d65e3182f38"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "041360891cf068521cfeaad687b61b1fd8b2a904ff634b64c40c3ed0e00d3fbc"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "11f67dbf3be586ad1e2e84eae992ed540328f6d1ec81647c976cc3a079298597"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "b1af95b3fde21634c3d11c01c92aec7cac20522114fc4106b90aa87f7ea9dc0b"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "4cb7f83c1e8c326d563f05ace5057df2ec9e2d43a368e45fe36e1b33a1f5e22f"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "80e72a57dc560b3eaf0352b74b08544b36c2cfa4f428ac488dc8ec0dd032daa7"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "5598ae4ace877721d11cbddc10def4aa32c439c5cd2c628978689fdb9d95c060"
+      },
+      {
+        "second": 99,
+        "file": "review-099.png",
+        "sha256": "17e37f8369b4655aaf38b06004612e44b371788eeb42c85562d7abdc5037f39c"
+      },
+      {
+        "second": 102,
+        "file": "review-102.png",
+        "sha256": "6b55002661e0b1934b84434fdfe7375acf7a5c11d4647d76fae9744ade1e8c8c"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "50e8bda8b51463915c96bbd254abe51b4b277084bf2d550479ceb1f17bd219b9"
+      },
+      {
+        "second": 108,
+        "file": "review-108.png",
+        "sha256": "15f5ef82f81e7e08419a0415ddca469d0649fc9f367bef3426e59bcbe6086cbb"
+      },
+      {
+        "second": 111,
+        "file": "review-111.png",
+        "sha256": "5663b27430b8c95114095f2c9441b0373a36f698c0b802a79eabca761b291e0c"
+      },
+      {
+        "second": 114,
+        "file": "review-114.png",
+        "sha256": "b0d55c4f4734f1a31aebc41e1eb9b4b02ca42fd54b0452c8782d040f3d087f38"
+      },
+      {
+        "second": 117,
+        "file": "review-117.png",
+        "sha256": "34a38f68bf611571464e858d615d791a83ce6210e5461f9010a525f73a0158e2"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "67fa848e0293a580834023f4b5a3f8f200300f6d0c8f1eceb435e29d0c0a870a"
+      },
+      {
+        "second": 123,
+        "file": "review-123.png",
+        "sha256": "f2a35fc815aea3f6c6616a7f3554fb09f0a38d1a049599102a1b1dd68fe30260"
+      },
+      {
+        "second": 126,
+        "file": "review-126.png",
+        "sha256": "1233408e58e612933402d28dc27eed264a1fe8ec7c07189209cd0b7ad88cb40c"
+      },
+      {
+        "second": 129,
+        "file": "review-129.png",
+        "sha256": "1740a183c0e704a24a264041cdf196431d18c90a519dce8f6ebbad834a7d877e"
+      },
+      {
+        "second": 132,
+        "file": "review-132.png",
+        "sha256": "96004685edbd0a64d535a3aadfe60eb717aae2e50a1b399b664fb361d3586164"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "59494a0c59490560be8de1310358b3dc162d1873176f9beeb478a1dba4c243ed"
+      },
+      {
+        "second": 138,
+        "file": "review-138.png",
+        "sha256": "614270bef2cc137be9f2967f9a8d67f66a0139483359b9c1e7a5c4f3b896e37c"
+      },
+      {
+        "second": 141,
+        "file": "review-141.png",
+        "sha256": "63638eccac3d87f11784119652428a20016da43e609fbb72ea8c5f78cbce3cd1"
+      }
+    ],
+    "reason": "Full 143.917-second source audio independently rendered and compared with three unchanged complete turbo windows. All spoken explanations and technical terms match, including the source grammar and final maintains body wording. Forty-eight source frames inspected showing food definition, nutrient definition, source-of-life note, growth, strength, repair and concluding body/mind board. No text patches or scientific repairs. First-choice decoder, no alternate needed."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "a400147de2b22e4659e10e561b31af6d0513642cbd1296d4a45c5f8fc22b3359"
+  }
+}

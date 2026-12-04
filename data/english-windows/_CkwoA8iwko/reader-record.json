@@ -1,0 +1,246 @@
+{
+  "id": "_CkwoA8iwko",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/bridge-course-class-10th-science/x37589313f9a4c197:week-5/x37589313f9a4c197:electricity/v/explanation-fun-with-plastic-straws",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/_CkwoA8iwko.mp4/_CkwoA8iwko.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T13:45:07.494432+00:00",
+  "audioDuration": 99.6475,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 61768,
+      "text": "So we saw that after rubbing both of these plastic straws, when we brought them closer, they repelled each other, but the cloth and the straws were attracting each other. Why did that happen? We know that all the objects are made up of atoms and then those atoms are made up of protons, neutrons and electrons. Turns out these electrons, they move around around protons and neutrons, protons and neutrons are in between and electrons move around them in an atom. So these electrons can be very easily lost or gained by an atom. An atom can very easily lose of electrons. And when you rub, when you rub two materials like this, electrons from the cloth move to the straw and you are rubbing both of the straws in a similar manner. The cloth is the same and even the straw is of the same material. So electrons from the cloth move to the straws and now both the straws are negatively charged. And now when these two straws come close to each other."
+    },
+    {
+      "startTime": 61768,
+      "endTime": 99647,
+      "text": "Both of them are negatively charged and they repel, they move away from each other. So this tells that like charges, charges which are same, they repel or they move away from each other. But when we rubbed this straw with the cloth, the electrons left the cloth. So that means the cloth is positively charged. And now when the cloth is brought closer to the straw, you can see the straw moving slightly. It's coming closer to the cloth, it's getting attracted. That is because the charge on the cloth is positive. The charge on the straw is negative and opposite charges attract. And that's it. Why don't you try this activity now?"
+    }
+  ],
+  "manifestSha256": "c0764ff0dd38a02c790f036b257aeaeb7ce7e7e619cc5d1a347ad3f4449340d4",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "2ba5fc1ecc32b7e40de2790d8c447dd06665f66d88a18a72553569a2e3ba4ea5",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "47664de73b2a95f0c95e39e1477424a5845ff2e58abf494b39b8c3adc20e6619",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "fdb6e4dfa1ca1ff0caee0960340593bdc81703e517cafc5888ddd3266c5cc04d",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "ec2b50a70cf543887b1fd480a50e722c5b70c00d70f6cb3f05a7a251198e0c63",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "ca106f69ae1f986860fd99f6431e73392ad469302513a35b681c19df159d7584",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "_CkwoA8iwko",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/_CkwoA8iwko.mp4/_CkwoA8iwko.mp4",
+    "sourceVideoSha256": "c81b26e4e8dad30a875e328c3a7955a8a4d92f886a833d9cc6b99cbecb7e5dd7",
+    "checkedAt": "2026-11-28T13:45:07.494432+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "47664de73b2a95f0c95e39e1477424a5845ff2e58abf494b39b8c3adc20e6619",
+      "turbo-chunk-001.json": "ec2b50a70cf543887b1fd480a50e722c5b70c00d70f6cb3f05a7a251198e0c63"
+    },
+    "retainedTextSha256": "bb9c26983e5d7c1905f314afa095251e4adc054cd02c867da77c0267796733a3",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "83d652214f2b13d5f305b8d38d362ee620a675c45d334befb664c2bbcd37ef69"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "1a4e8cabc37aad6af67e10c0a9a8ddd16a8590974b2ac8c9941ef8c4150821cd"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "8d27ef43b632d62ad4519c949dfd4ed7a546482b3628d9edebc172b49fdb1a53"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "f8bd5394c893382e9129c37a90f50a72634faa1d8e6eec7b3ccdfcc7a4a1ec6d"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "a6d34219dfc98d3e595d0db8ac1c2f091edd5f03d7a998f4caea64bdbcfe4570"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "3743a28332138fc18a8dc417f54336065e3c7034762dcef2019713643c96ae5b"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "3e90d1a64834d2c24c3011f14ad49df411f24765f9a4cb76d1f7c11ac3940feb"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "558a06e1cbf75d8b276d9e725e39b61e4a45f956d18f169b86e35ac10b6d2f52"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "ca70093eef96a3400a033462d0630b88009710dedc995e53f684e6058516cd9c"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "1adfc0e934b190b6f835763a0251e32ecc364f00b8c4a87eaad9c548ae26fa0d"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "1adfc0e934b190b6f835763a0251e32ecc364f00b8c4a87eaad9c548ae26fa0d"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "0377209f45d72f3242a0969283aa8a8d2e3b5b062f70f74be057ed57ffd219e1"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "0ce293eed56f02566bf455673a46ad7bb36ef2f1ee2c38fee1b8388d28eb4734"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "db8b645ecff581deb5e4b4d98c7946f1d950b31692b0da89f88f4753bda6e4f8"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "f6cbdfb748b914ff5408a27460ff45c49b3b04c56436c158868e92cb394ad1c1"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "4a4acef1f4f6a6bbde882f048491fa0c143217e50715e7544dc349afdef6ca3c"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "91a4c8db7210c9bb71b803d3328ab0dd2a8602863b6140f03cbe2e194317dbd8"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "abf8b267cdd2a0c205c8b8220e12fccfac3699571fb217cb73ec486dc39ab8e8"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "40d6d9a1ef94ac7b4a433621f12b3c36cc2ca2907ab9464c27a721700a3ccb4a"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "6db70d59c50bfe39644687386ec0f04dc0f6cc35587bf3b7c27d11d2a722b2df"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "1a1ccf2570f303ac60d19dbb34ffc88f5a314749ea2a0e7ea06d35809ee16c16"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "6f39949105cc3146ae4083f585b7735d1a07098d72d885e71f05b52f18be9b35"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "339b8a661ceecbf55da7b6139f07452c492d69dd69d4db22523d9100f68b742e"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "ddfc08c6255f7144584fea7bdce8135b2df120775de1bbf08a2db870cd4bf673"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "ea0e87907f6b96d6f0ee63299195e28f030b3f2cfe589a980c6a2942d4ed27b5"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "313e48fe6f9d1aabae056c444432d44ffd2ac7253ec1399bfb2b7fa67e98cd98"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "cdb4510148821830a1b16d31e34ea6aabf9d1280920696202076d1e9acd1068d"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "02b7823ae8a15453046db38c0b542e71860c146ab3d27b1715c2c0e98cfc6c78"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "a06d38c047675d91b0745bca7763ad334a7b91e75879723ece8d73ed18f28c65"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "aaa12620fa3299288c605b4c867751f13656dc95697b7bc9801698c86f8f9bf2"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "8e17a883dab4982e039b8fbaeecb5fd0f7865f4cb4192cad71e2aa085590b35b"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "5eb37484cd90b7d0c3776bfd69ef9412630a67ec18ce47d7486828423c0389ee"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "5d3a3c8773cbffff3df3fbb6ad06e3fca85d2a4e668d9d3a74c5a046b105f95a"
+      },
+      {
+        "second": 99,
+        "file": "review-099.png",
+        "sha256": "cc89d488988f988cbb92eb525cf832aa50d90b58ae54726b837b9f0cf7de6983"
+      }
+    ],
+    "reason": "Full 99.648-second source audio independently rendered and compared against both complete unchanged turbo windows. All explanation and technical terms match: electrons, protons, neutrons, electron transfer, charge signs, like-charge repulsion and opposite-charge attraction. Only non-instructional repetitions and false starts differ: repeated when, they they are before they move, they can before an atom can, and repeated it is before coming closer are omitted. The repeated around and when you rub are retained. This is inside the approved narrow repetition/false-start gate. No patches. Thirty-four source frames inspected showing straws rubbed with cloth, atom illustration, negative charge marks and cloth attraction. No mathematical calculation, heat, mains electricity or other unsafe procedure. First-choice decoder, no alternative needed."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "bb9c26983e5d7c1905f314afa095251e4adc054cd02c867da77c0267796733a3"
+  }
+}

@@ -1,0 +1,365 @@
+{
+  "id": "ibafsy5gKHc",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/grade-5-science-pakistan-national-curriculum/x5132c0690d5e9b7d:microorganisms-and-diseases/x5132c0690d5e9b7d:microorganisms-causing-diseases/v/diseases-caused-by-microorganisms-bacteria-virus-and-fungi",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/ibafsy5gKHc.mp4/ibafsy5gKHc.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-29T09:48:12.690852+00:00",
+  "audioDuration": 160.54275,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 55000,
+      "text": "Common Diseases Caused by Micro-organisms Micro-organisms are tiny living things and sometimes they cause diseases. Today we'll learn about some common illnesses caused by bacteria, viruses and fungi. But don't worry, we'll show visuals that are safe and simple for you to understand. Tuberculosis Cholera Typhoid Bacteria can sometimes make us sick. For example, tuberculosis affects the lungs, cholera can cause stomach illness and typhoid affects the digestive system. Good hygiene, clean water and vaccines can help prevent these diseases. Quick Question Can you name one disease caused by bacteria? Good Job! Tuberculosis If you guessed"
+    },
+    {
+      "startTime": 55000,
+      "endTime": 110000,
+      "text": "cholera or typhoid those are also correct. Viral diseases. Flu, polio, covid-19. Viruses are even smaller than bacteria and they can also cause illness. For instance, the flu makes you feel tired and sneezy. Polio can affect movement and covid-19 can affect breathing. Vaccines and healthy habits help us protect from viral diseases. Question. Which one viral disease do you remember? Good job. Flu. If you guessed polio or covid-19, those are also correct. Fungal diseases. Athlete's foot, ringworm, yeast infection. Fungi can cause some skin problems. Athlete's foot and ringworm are common fungal infections. You might see on skin or feet. while yeast"
+    },
+    {
+      "startTime": 110000,
+      "endTime": 160543,
+      "text": "infections can happen in different parts of the body keeping your skin clean and dry helps prevent fungal diseases question can you name one disease caused by fungi right ringworm if you guessed athlete's foot or yeast infection those are also correct now let's do a quick recap microorganisms can sometimes cause diseases bacteria can cause tuberculosis cholera and typhoid viruses can cause flu polio and COVID-19 fungi can cause skin infections like athlete's foot or ringworm remember good hygiene healthy habits and vaccines help keep you safe"
+    }
+  ],
+  "manifestSha256": "f84242f2b3c9551eeafda878bc88e1ca83ae9b46aab8353db2c860f580bcbfe3",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "33b44a3fc5a28676324e0372e7c3f70c32c9777ad9efa7595d159c8ff27b193a",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "c9b7cc572071b1238334f6c7796fc13d7f34e0d196513889090fff5a5a30c759",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "bdef53e61414c48d10555994c6bfdc356802987c41e09560d4a210a2629ea128",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "8f4b4c5f913d8515106704517edcee634d46eb391e53b29a8038d502acaa1264",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "91ee8501a2d1ce7523cf1ccbc428496f0268ed9ac1b851d61e1f215496542958",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-002.json",
+        "rawSha256": "52b387a49475761d749ff0f81e3888c24d7c3b58a4f0bd1725fc0a4a3eff6fd3",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "17ace91a112349f5b1be71e664ddb35e8c4331e209ad1b6e3b4799d4fa0e3642",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": false,
+    "unusedAttempts": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "1cf67d7a975622c15b504f38c9fb73c42787cb37bb0aa7c506929e0247c9613f"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "ibafsy5gKHc",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/ibafsy5gKHc.mp4/ibafsy5gKHc.mp4",
+    "sourceVideoSha256": "1be8d24e2df74762ec07408e4574e822159e20fb10c1b74fd37af5c134aaa14c",
+    "checkedAt": "2026-11-29T09:48:12.690852+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "c9b7cc572071b1238334f6c7796fc13d7f34e0d196513889090fff5a5a30c759",
+      "turbo-chunk-001.json": "8f4b4c5f913d8515106704517edcee634d46eb391e53b29a8038d502acaa1264",
+      "turbo-chunk-002.json": "52b387a49475761d749ff0f81e3888c24d7c3b58a4f0bd1725fc0a4a3eff6fd3"
+    },
+    "retainedTextSha256": "4fc205f4157a0c8559a103ee0b4fe4682a64a21d9606485ad1d37951c0151741",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "7a4c8c0e03c7c45631734130734da7f5d3cceaf6c856752f973a3f7168f47fc8"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "903e5229267eede82ce1b6751399b871699bbccb4944daccc0cf7bc8ecab2ee6"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "3fb6cec249a7d1df3e6203e0cceaee88303cbb65d8423f615846284350442c21"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "00e2abe28449f8d295cb9006dc1657c9d7339b5516d95d01880e3b9a49457dbd"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "fdcf7660b50f30de90f39e4221b89d2026b19941ab525e6dd2bc9fe1fd5f83a2"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "a0172ac5a200a1db2cd30eae27177ec086b8effce0d6ddffc9627afb624d9236"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "511807c925ab8fba12a6bf8050506d3d6e100931adc2b3c503f422778d318587"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "87786a0655144775166929e71fdd6a875dbb006368f3181158713ca6481400e2"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "ae51ee98d8d20be60ba2cf1937e84099feb7fdf1944bbd882a8bb536ec2f517d"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "cc9665ecff681cd7aad6bbdd493380342653eb23a37e4185a171481382335a75"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "4cd1eb1b3eb9c07ef579bb66dc61bfc89c44f34dfe2a999e27887b2c9ad18cf7"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "0ef07411686b53ac42e97ccd783b99782c5ad9a7340de5a5c3a3951324d76d0e"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "f880366a5965fe36da05f550095ef83277a4ff234999a27a13698629b11e1e7b"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "378093003d9ec6a41f2c564b11054690eee4bfb7c28774bf3de26ce234474497"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "694fbc73bee1a12ce3c75fb4a922ca02725a43146a42d277732939b3fbb2a9f3"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "f88426c36ac66258a6b1f4d97d393f150d9a3068cc23f224bb3ec1851488d6d1"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "ffd049c97d305768a0df924b4d783ce7b0a3a7ea40dda4514dc0b55b5cd3ecf4"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "cd275f5e2ea51f925c3b3a44c845de4162948a1b903ad9c6dde5ed950355e98c"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "b882fd7e3ffae5a1a911d77bbdab701b8463d39415c7dac26954db1dc8f3dd3e"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "6d581e8148e6403c60eecc625249eeb7a311340e0a263c9fd95a9e349b60718c"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "0fbc85cd47296ff76483be36e1513d0290b4190b982e132ee205a433b90a136e"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "cc6d6db5db14339f2098f3acfe3c5897460e28395852ca4e0ba1ec47f3269465"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "b1ce6a8704f269fd965d4aeced830c97d16c808539f8d35bb10d162e334e57f6"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "bb1437a67f669d52f0b4c7e02602673652c9d029feef5488b1b7db74658902f7"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "522624f5f7c5db896d4299ab44da67a4f0e9f96112e3be109ef932278c215f8d"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "154e9a58899aeea8ed7fffbd959abfc7decc0399d5d08909618a8863465ee13b"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "f319c0890f12716ef1eee3b280d1a8e27cb25ac9651543403338638597979c24"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "1a0114e5b02b2c7b39983a0d6b97a817eea92dffecec37c186e6b3b776aeddf4"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "c01567dad7174a01d096ac69d2a9ffd9d1d296cdaa71d701b1b8f01d38d1cf42"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "b1ba4937661a88d1f78d10f937f61b67073b239a5561b06db00a46e53dcf6ae3"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "fb75afa2722812e8726efa601eab5df3fd85707aac98c6cc06a7a6da745dc558"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "973fb8eb73dfae6ba06e422598b7bed081f3b8f07a2eab3ef1d9e3b4d09c0d89"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "ee14952df9aea23720796223350d5a68c99fa69ec267eaa780f5da592f06533c"
+      },
+      {
+        "second": 99,
+        "file": "review-099.png",
+        "sha256": "80d457fc72afbb13ecd7c99cecc45830da239c942c85a9e075f844571e49d9db"
+      },
+      {
+        "second": 102,
+        "file": "review-102.png",
+        "sha256": "3d05efdcc149818c524988ff662a4ba62d679be3204caf2c54db585df3c30a6e"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "24a537cb41af2b2e3a30c717df8367ada30197ffef8e31acad2ba7726538b869"
+      },
+      {
+        "second": 108,
+        "file": "review-108.png",
+        "sha256": "d2a1b599069af21535a4ee6c26bbc4424cacc9711e75a1cf995f12e502167e75"
+      },
+      {
+        "second": 111,
+        "file": "review-111.png",
+        "sha256": "03b0523b4c189f28be502091bf03832b8503817f753f7002eb4384d26536183b"
+      },
+      {
+        "second": 114,
+        "file": "review-114.png",
+        "sha256": "b6af27b25c51ce8d4043ae227d340cc70241fcf0b2cfc75abd88300198d360c1"
+      },
+      {
+        "second": 117,
+        "file": "review-117.png",
+        "sha256": "1ed9e5f19a1faae646b35ca30485ebf22878578d44e792afe6d14c3d972baa2c"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "104dbc766cc6cd9b89e42fe6d6c453d4d93aac6545f09db596b3bec03f8ae4cf"
+      },
+      {
+        "second": 123,
+        "file": "review-123.png",
+        "sha256": "ce7d15fd878ecd9f78ac5499952a81d2b4e4dea242784d17948b9d38bb7c487d"
+      },
+      {
+        "second": 126,
+        "file": "review-126.png",
+        "sha256": "8a58141f9c0f88bcfcb9f38e7c391f68dcad9689bc235c1445528761f1886f9b"
+      },
+      {
+        "second": 129,
+        "file": "review-129.png",
+        "sha256": "9c985d1b021c0f963464ab00a995274d20353774ea14ea17e30b4b49055ad3b0"
+      },
+      {
+        "second": 132,
+        "file": "review-132.png",
+        "sha256": "956ed006d44f3d9da9a869e574bcb06d3e6b9b6874ecfc7724b59c7351a71aaf"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "0ce66bfbbac5af9217327f518b7b20cfce243dea562fe868e17eaaf978a94d7b"
+      },
+      {
+        "second": 138,
+        "file": "review-138.png",
+        "sha256": "4c98c31c77000a5c49c89a46ddd10eab23310f8245b4813bee963eb3a9a1a74a"
+      },
+      {
+        "second": 141,
+        "file": "review-141.png",
+        "sha256": "904cad6564879fb8be63bc5b4d12deab81246614ec3dc9ef3caaedeb4b67e13a"
+      },
+      {
+        "second": 144,
+        "file": "review-144.png",
+        "sha256": "e8643aa79910f4546205a282c5b42c114a2ad7fe87280f92bbce9bf29a66ed64"
+      },
+      {
+        "second": 147,
+        "file": "review-147.png",
+        "sha256": "d34e1cb758efdaf17755317c40d96bde174a5f07bad7d1b4f3fd6ea006fe2a68"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "49aa9183551af77794c94aa1db38a65a14cf1f0076b98fe2be61784f0932dc50"
+      },
+      {
+        "second": 153,
+        "file": "review-153.png",
+        "sha256": "af04bcc88c4cde87f023ad106605bfba7705b57906d1089e43d2a64d122d2e8e"
+      },
+      {
+        "second": 156,
+        "file": "review-156.png",
+        "sha256": "e561462fbb329d825577cd1e88516175cfea3e48e6f0b0414e952836ac7d6660"
+      },
+      {
+        "second": 159,
+        "file": "review-159.png",
+        "sha256": "64650c2eb48b5ed6b5985e09a7bdc3deca37571d461d4ffdfb7c291647bd1887"
+      }
+    ],
+    "reason": "Full 160.54275-second source and all three windows independently rendered and compared. Medium first and turbo second/final preserve all explanation, questions, disease names and prevention guidance beyond punctuation/case, including hyphenated Micro-organisms spelling. No omissions, patches, or source note. Fifty-four source frames at three-second intervals inspected, covering bacterial/viral/fungal examples, questions and recap. First turbo wrong Antiphoid and repeated boundary tuberculosis retained unused."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "4fc205f4157a0c8559a103ee0b4fe4682a64a21d9606485ad1d37951c0151741"
+  }
+}

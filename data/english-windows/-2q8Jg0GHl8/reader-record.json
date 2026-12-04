@@ -1,0 +1,240 @@
+{
+  "id": "-2q8Jg0GHl8",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/od-math-class-10-board-exam-revision-with-pyqs/xc18c8757a190655f:geometry/xc18c8757a190655f:circle/v/congruence-arcs-and-chords",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-2q8Jg0GHl8.mp4/-2q8Jg0GHl8.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T14:04:18.724201+00:00",
+  "audioDuration": 515.9253125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59568,
+      "text": "Hey there, here we have the same sized arcs. Does that mean we get the same size of chords as well? Let's see. What we already know is that in a circle, we have a central angle subtended by an arc. Any arc will subtend a central angle. When we join the two points of the arc, we get a chord. And this is of course the arc. So every chord has an arc and every arc has a central angle. But what if two central angles are equal? When we have two equal central angles, that can only happen when the arcs are also equal. The same arc will subtend the same central angle. And at the same time, we get two triangles. So as you can see, this angle and these two lines"
+    },
+    {
+      "startTime": 59568,
+      "endTime": 119920,
+      "text": "inherently create a triangle and these two lines create another triangle this is one triangle and this is another triangle so whenever you have an arc you can always imagine it creating a triangle so now let's look at an example let's say the radius is five centimeters and let's assume that both angles are 60 degrees now let's see why the sizes of the cards must be equal there's no way they cannot be so if you take out this triangle this is how it would look right so we have triangle a ob and this is what we're looking for so we know that a o is five centimeters right it's the radius and we also know that ob is also five centimeters similarly if we take this other triangle over here and that can be written in this way so you just imagine that this is being rotated this is rotated this way this is rotated this way and then we can show it in this format"
+    },
+    {
+      "startTime": 119920,
+      "endTime": 179792,
+      "text": "So, triangle COD. So, again, OC is also 5 cm, correct? It's also a radius, right? So, this is also a radius. OC is also a radius. And OD is the same. It's also a radius. So, this is also 5 cm. So, what can we observe from this? So, we can see that OA equals OC is 5, right? So, OA equals to OC. Similarly, OB is equal to OD. And that's also 5. So, we can actually say that it's the same line. Basically, they're all equal. But just for the sake of differentiation, I'm putting it as a different line. Now, we can say we also know that angle A over B is equal to angle COD, right? It's 60 degrees. We know that central angles are equal because we assume that the arcs are the same. We assume that the central angles are equal. So, now, this is giving us the SAS congruence, the side angle side. So, the sides OA and OC are equal. The sides OB and OD are equal. And the two angles are equal. And that gives us the SAS congruence. So this means,"
+    },
+    {
+      "startTime": 179792,
+      "endTime": 239215,
+      "text": "the triangle OAB is congruent to triangle OCD. Now that will mean that if the triangles are congruent, then the third side is also equal. So which makes the cords equal in size. So these two triangles, since they are congruent, we say that the cords that they have as the base are also equal in size. So AB will be equal to CD. Equal arcs create equal cords. So we have proved that. So let's try a different number just to make sure, right? So here we have the radius of 6, OA is equal to OC. This is O over here. So here we have OA is equal to OC. So OA is equal to OC and OB is equal to OD. Although all of them are equal to 6, but anyway."
+    },
+    {
+      "startTime": 239215,
+      "endTime": 300334,
+      "text": "angle aob is equal to angle cod which we assumed are equal in 1990 so now again by the sas congruence we know that triangle oab is congruent to triangle ocd and by that we also know that ab equals cd so the two chords are equal so the two chords are equal so we can clearly say that if two arcs are equal then the chords will be equal but did you notice that equal arcs create equal central angles that's the first equal central angles help us prove the congruency of triangles because that's when we get the sas congruence because radius is always going to be equal if the arcs were not equal then you cannot have this and that will break the entire cycle so the arcs being equal is the first step so then that creates equal chords so arc angle triangle and chord so equal arcs"
+    },
+    {
+      "startTime": 300334,
+      "endTime": 360101,
+      "text": "give you equal chords. If the two arcs of a circle are congruent or equal, then their chords are equal. So, if arc AXB is congruent to arc CYD, then AB will be equal to CD. Now, let's flip it around. What if the chords are equal? Will that make the arcs congruent or equal in this case? So, we assume that the chords are equal already. So, will that make the arcs also equal? Let's see. So, we start with equal chords now. So, we know that AB and CD are 8 cm. We will assume that. So, we already know that OA equals OC, which is 5 cm, which is the radius. So, OA equals OC. And we know that OB equals OD. So, OB equals OD. Right? And we also know AB equals CD, which is what is given to us in this current situation. So now we get that."
+    },
+    {
+      "startTime": 360101,
+      "endTime": 419887,
+      "text": "SSS congruence so again this proves the triangle OAB is congruent to triangle triangle OAB is congruent to triangle OCD now yet again we can say that this is the SSS congruence so that makes it such a way that the central angle is the same so this makes it such a way that these two angles will become the same correct so since these two triangles congruent we can say that angle OAB angle AOB is equal to angle COD so which means we have the same central angles so if we have the same central angles what does that mean you get the same arcs so this is the theorem which we learned before the same arcs subtract the same angles at the center and the reverse is also true if you have the same angles you'll get the same arcs so in this case since angle AOB is equal to angle COD then the arc AB will be"
+    },
+    {
+      "startTime": 419887,
+      "endTime": 480094,
+      "text": "congruent to the arc CD. So, minor arcs AXB will be congruent to CYD and major arcs will also be congruent. AYB will also be congruent to CXD. Both will be true. So, angle AOB is equal to angle COD. Both arc pairs will match. So, the central angle being equal is what makes the arcs also equal. So, if AB equals CD, this also implies arc AB will be equal to arc CD. So, that brings us to theorem 2. If two chords of a circle are equal, then their arcs are congruent. If AB equals CD, then arc AXB is congruent to arc CYD and arc AYB is congruent to arc CXD. But this does not apply to different circles. If the circles are different, then you will not be able to say that the arcs will be the same. It is within the same circle that you can say that the same arcs will create the same chords or the same chords will have the same sized arcs."
+    },
+    {
+      "startTime": 480094,
+      "endTime": 515925,
+      "text": "only works in one circle or congruent circles congruent, not similar so congruent arcs create equal chords which we proved using SAS on radii and equal chords create congruent arcs which we proved using SSS so same circle of congruent circles only perfect, now it's your turn so look at this diagram if pq=rs=12cm what can you say about pq and rs and what can you say about pq and rs and which theorem is that let me know in the comments I'll see you next time"
+    }
+  ],
+  "manifestSha256": "e3ef7a2b847575e4a70f18c7e6aed0abe054094af8e5d69852db6c394786cbcd",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "3e19485364a97ba84cee7619e0d4dc9af22f2266d42e563bb4ee27ba84a85975",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "95e0bb1d25a1d3b91d37cc0b5ba906205e557c4399e236756a9852cbee6d1e77",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "b866502cb831f06b3cbe6ad55929f900d1e9f1bac51fc06e31bd753b99c5ad2d"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "e3e192a92781f1e4579eb5a7c4467b056715ec3bc1899b5b89dd69124ca8a018",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "fe4832c950ccb0d3632050392dc09dda1e9ec35fbc1c74783b966ee5fc35da59"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "6cf1935acb49e97fe9d5d82c1243a4c6ac0d8e103014b0e672c1e814a30f160f",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "21b190e83bd934b50f8e851201c64d03cc5dc6aaec9f26becf5330b7c8547bb7"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "2cdb4c4fbbcd2c9efb585490a15d774c31d0292131cb9ac88b9ffe8f7d87e8a0",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "b3bc931d6f5f58bc0e0d85520313ebb8858b4a4bcb74e751618c618c96ab8f8b"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "9f72c6d7457b5eeaaa08da84280d3744ea206fa2c491c2112df54870742513ec",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "02dd21f250bcd75839a542eaaa056449e5c35aee05d4063c9434bf713752c2f8"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "f23dc532afa58342b475682aab4d6bd35dc2705e1dafc339a88d46ee1f5dfc93",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "5088e069736552ced23df07ab6d82bd3a87268a5cbfb23be7354c30ff47f2c67"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "434b1a65cf34b16889dc5d52e4eeb2f12028c2c82f0f6b3a0ef2749314497dda",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "89b71d629a4221133e3105e1e18dca415803c31125bf8b6c47d5ab9cca35ea65"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "1442a067370f9b71500f606354c081df86af161b9bc4a81ed38b2df6bfd09bc6",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "8a9d87feb2d9a9092caa01e1c462433f30fc00f3014036b9523b2ae03f6b1f73"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "5b40dc63a8c6e044c96c28df34e724820432dae5b5dfb94d4c6acc7a1fc75eee",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "4167f58343e19e0056cdf915c7d9025de99f58df50c5354f2362958ea56e7315"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-2q8Jg0GHl8",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-2q8Jg0GHl8.mp4/-2q8Jg0GHl8.mp4",
+    "sourceVideoSha256": "8f712be0683b53ba8c3ef4b17b5c042fb2c099342292f83cbef862e699de62bf",
+    "checkedAt": "2026-11-25T14:04:18.722104+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "95e0bb1d25a1d3b91d37cc0b5ba906205e557c4399e236756a9852cbee6d1e77",
+      "local-chunk-001.json": "e3e192a92781f1e4579eb5a7c4467b056715ec3bc1899b5b89dd69124ca8a018",
+      "local-chunk-002.json": "6cf1935acb49e97fe9d5d82c1243a4c6ac0d8e103014b0e672c1e814a30f160f",
+      "local-chunk-003.json": "2cdb4c4fbbcd2c9efb585490a15d774c31d0292131cb9ac88b9ffe8f7d87e8a0",
+      "local-chunk-004.json": "9f72c6d7457b5eeaaa08da84280d3744ea206fa2c491c2112df54870742513ec",
+      "local-chunk-005.json": "f23dc532afa58342b475682aab4d6bd35dc2705e1dafc339a88d46ee1f5dfc93",
+      "local-chunk-006.json": "434b1a65cf34b16889dc5d52e4eeb2f12028c2c82f0f6b3a0ef2749314497dda",
+      "local-chunk-007.json": "1442a067370f9b71500f606354c081df86af161b9bc4a81ed38b2df6bfd09bc6",
+      "local-chunk-008.json": "5b40dc63a8c6e044c96c28df34e724820432dae5b5dfb94d4c6acc7a1fc75eee"
+    },
+    "retainedTextSha256": "260376aa5407802ca225620bc68693ef7d20ec2ba9967059a6c2d8ff3338e6be",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "95d475e68a5d434a4c5797ebea00bccbb50664559d67975692f7691f7862bf6f"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "f211f44151503374b052da706d5a4ba1cadc511a14438ef5222740c821788da4"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "12bbdf2df3de424b2a39e33d4cf0b5e6d287ce0972fdc094a0265de3710740c1"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "41332c06aaa91aa078a19791dae13ac9f5720fc96d2f476dfc6e24e2878d15b7"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "8244a75baf465392ff0b5dbe220c9e7dc2e595fd765997e8b733bf28eacd111d"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "58c32b3ae856bb0899cc83c261ccb507be08ba6531f4776736956fbade64b7ff"
+      },
+      {
+        "second": 360,
+        "file": "review-360.png",
+        "sha256": "d6aea5f2772e403e795fc5adafb39f449b4b577cf058df038cd568e0598cd044"
+      },
+      {
+        "second": 420,
+        "file": "review-420.png",
+        "sha256": "cc78f5f05d462e19dccb52e1b3aa29ff8b8116e0e821192c6d95ef6e19b35d94"
+      },
+      {
+        "second": 480,
+        "file": "review-480.png",
+        "sha256": "356f9186d8f011b8df213e74f93838b42c6ab0e0fbbd4df600622f3fa346ead1"
+      },
+      {
+        "second": 514,
+        "file": "review-514.png",
+        "sha256": "2c9c5b278f71a64339cf4ad1ae7e80f5bd22ff0f09b57299e23b6af08b773cf9"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 180,
+        "text": "The source writes OA = OC = 5 and OB = OD = 5 as radii, angle AOB = angle COD = 60 degrees, and triangle OAB congruent to triangle OCD by SAS. This preserves the written angle labels separately from raw recognition."
+      },
+      {
+        "second": 240,
+        "text": "The second source example has radii OA = OC = 6 and OB = OD = 6, with angle AOB = angle COD = 90 degrees. The raw recognition 1990 is unchanged; the displayed angles are 90 degrees each."
+      },
+      {
+        "second": 480,
+        "text": "The source explicitly limits the arc-and-chord results to one circle or congruent circles, not arbitrary circles of different sizes."
+      },
+      {
+        "second": 514,
+        "text": "The final source prompt gives PQ = RS = 12 cm. Its questions ask about the orange PQ and RS arcs, angle POQ and angle ROS, and which theorem applies. This note records the visible prompt without supplying an answer the source did not give."
+      }
+    ],
+    "reason": "All9complete unchanged English windows read. Independent language enp0.999776.10spreadsourceframes inspected and fullsize180240480514. All8internal boundaries detected source silence. Ordinary source-angle/notation/scope/finalpromptnotes only;rawunchanged,no added exerciseanswers."
+  },
+  "boardCorrections": [
+    {
+      "second": 180,
+      "text": "The source writes OA = OC = 5 and OB = OD = 5 as radii, angle AOB = angle COD = 60 degrees, and triangle OAB congruent to triangle OCD by SAS. This preserves the written angle labels separately from raw recognition."
+    },
+    {
+      "second": 240,
+      "text": "The second source example has radii OA = OC = 6 and OB = OD = 6, with angle AOB = angle COD = 90 degrees. The raw recognition 1990 is unchanged; the displayed angles are 90 degrees each."
+    },
+    {
+      "second": 480,
+      "text": "The source explicitly limits the arc-and-chord results to one circle or congruent circles, not arbitrary circles of different sizes."
+    },
+    {
+      "second": 514,
+      "text": "The final source prompt gives PQ = RS = 12 cm. Its questions ask about the orange PQ and RS arcs, angle POQ and angle ROS, and which theorem applies. This note records the visible prompt without supplying an answer the source did not give."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "260376aa5407802ca225620bc68693ef7d20ec2ba9967059a6c2d8ff3338e6be"
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "id": "-tm8cfwWMuE",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/college-careers-more/bjc/2019-challenge/2019-challenge-regional-champions/v/glucose-metabolism",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-tm8cfwWMuE.mp4/-tm8cfwWMuE.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T03:43:37.567335+00:00",
+  "audioDuration": 179.0490625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 61845,
+      "text": "oh hi I didn't expect you to be here and I was having a small break as you can see before going back to work on fixing my nanobot ejector that thing takes a lot of energy to fix and I do need some energy to keep me up and going this makes me wonder what would happen if I didn't eat this biscuit well of course other than having a more balanced diet what I'm trying to say is what does my body do to keep up the sugar levels in the blood above a certain limit even without consuming any more carbs well let's take a deeper look using my recently invented shrinking machine oh give me one second come on work hmm I can get used to that back to our topic glucose is the smallest basic unit of sugar that the human body utilizes directly in respiration for energy purposes."
+    },
+    {
+      "startTime": 61845,
+      "endTime": 120000,
+      "text": "Glucose is water-soluble and is therefore transported in the watery solution of the blood, also known as plasma. If the concentration of glucose in the blood decreases significantly, vital organs will not be able to release enough energy to keep going. Therefore, a biochemical control process exists to prevent the glucose levels from going too low. The lead role in the control process is played by alphysals in the pancreas, which release a hormone known as glucagon when the levels of glucose go below a set limit. Glucagon hitches a free ride through the blood until it reaches its destination, the liver. In the liver, glucagon binds to receptor molecules in the cell membrane of liver cells. Those receptors are a bit shy and change their shape when glucagon binds. A protein unit called G-protein gets activated when the shape of receptor molecule changes, leading to one of the subunits getting catapulted towards an enzyme called adenylacyclase. This enzyme gets activated and catalyzes the production of a secondary messenger called cyclic AMP."
+    },
+    {
+      "startTime": 120000,
+      "endTime": 179049,
+      "text": "cyclic AMP activates a cascade of kinase enzyme reactions which amplify the signal of the glucagon molecule by a series of activation steps you can think of the cascade in a similar way as how news spread in a community 1% tells a group of 10 each of which tell another group of 10 people the number of people hearing the news increases exponentially on each level the only difference though is that the signal stays accurate in cells unlike in real life at the end of the cascade an enzyme called glycogen phosphorylase gets activated glycogen which is made of many glucose molecules gets broken down into its basic glucose units by this enzyme those glucose molecules find their way to the blood by diffusion resulting in an increase in glucose concentration of the blood I'm back to my normal body yes finally oh no it's really late well I have to go See you later."
+    }
+  ],
+  "manifestSha256": "e279fb11c0483093421e351e103747f84030c9377dca9b1745e4b68a2a01d46c",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "e4903857f2338e83d6a7fc6047f2ad8ac574432276b067829be9ff0fef190465",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "33b6cfec64c88df0f27c47bdb09e87c5fd2313c0bb65341adae11e9341439dd7",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "780f440d2919539b0cb68b0146bafdecb494e18c30cca39f9c41dbab08bf261f"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "269839223b0291cca9182340b11fd73a10151f71bc4146dc895b386aa533fc3f",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "8bbff0e0c285cc94ec91b03ad65e2fd514dfc0f3359c081c492336cdcaa5e000"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "c637f92d6e8f5946fa48bf72700010a38a1c2a6bf69511244315d708f4a08067",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "ea55196593312b615b6dcb601a3d902d700c094477ff5b1c621d67201a7fd2d3"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-tm8cfwWMuE",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-tm8cfwWMuE.mp4/-tm8cfwWMuE.mp4",
+    "sourceVideoSha256": "4eefb0510cd4c73bc3023759de08c58468d7454eac758cb06a3006a298dd7bdf",
+    "checkedAt": "2026-11-26T03:43:37.558315+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "33b6cfec64c88df0f27c47bdb09e87c5fd2313c0bb65341adae11e9341439dd7",
+      "local-chunk-001.json": "269839223b0291cca9182340b11fd73a10151f71bc4146dc895b386aa533fc3f",
+      "local-chunk-002.json": "c637f92d6e8f5946fa48bf72700010a38a1c2a6bf69511244315d708f4a08067"
+    },
+    "retainedTextSha256": "a6be014da7c29d95367b4363589c16cbc14f84f8d5cc7d0d37e1c47d0e6f6213",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "c6d5b4a5363ae686174d362a1b7aa128f344d6150d56f9b95bbe84ca28f94667"
+      },
+      {
+        "second": 15,
+        "file": "review-15.png",
+        "sha256": "65fbe9404e3cee378739cbd4d625f7b35e79aed90dfc9cad8c345f14bdf3abb9"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "5ae342f9d71a33bf53033ba99970febf90e512792305fe4e86340e13563b6daf"
+      },
+      {
+        "second": 45,
+        "file": "review-45.png",
+        "sha256": "ee210560b2c9b34237dbaf2a4f7a3055120b10635b537101e041fe25e20ec42e"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "dba67ea8cacd68c07842c67e2ddd7e21ffd3699310ac6eb8665bf049f8872eaa"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "a31b580855fe1122b3b173567284ddbaf4b91b799f2b585bc7b758f266c418ad"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "b970a91297617863db7971132553fd901abe58d9747e29b3b775a0511ccc7ed2"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "4fced45d061776c115a4a5f7bc4b856a12c79dec5dca2bb939429dfa2f9d3183"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "049c90a0601ed44b963812fbafb52788517c41d03e9943b3032e2de83c825a10"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "877feedcaebf3cc8363f65bf7378a1c1c900807ac3fd1448faffb03ea62210af"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "e3d02d93dc0a489cef6a47016aaa8cb108fab85352fd686f48aef58fcf5a01c8"
+      },
+      {
+        "second": 165,
+        "file": "review-165.png",
+        "sha256": "8ce60a71555408d2ced13bea856d695621f90820b43861be8469f15839524394"
+      },
+      {
+        "second": 178,
+        "file": "review-178.png",
+        "sha256": "d19c5aa3d58b2ec5751a6a2c7ea0ce0660c78f15bb14f21d92471b62a6568b0c"
+      },
+      {
+        "second": 85,
+        "file": "review-85.png",
+        "sha256": "427fb692d033248cf19393671d9f83d050408b53c87b4e28faa0278f51de2112"
+      },
+      {
+        "second": 115,
+        "file": "review-115.png",
+        "sha256": "194c76da14193f661a7a5dc2280e31e69b11b5fcc4a094fb9f2fa95de7f6fe12"
+      },
+      {
+        "second": 130,
+        "file": "review-130.png",
+        "sha256": "b06b3cef0df72a51565f515eedd4fa95bed3a4965adc0a8608f86c7daab1b551"
+      },
+      {
+        "second": 179,
+        "file": "review-179.png",
+        "sha256": "47499c09db8f29409149bd3637f354cbfb021f48f67db29325292399308bb02e"
+      }
+    ],
+    "sourceConflictNote": {
+      "attributionOnly": true,
+      "noChoiceMade": true,
+      "summary": "These notes describe this student recording and its animation. They do not independently validate its biological claims. The generated audio text remains unchanged; independent source-audio checks clarify recognition errors separately.",
+      "statements": [
+        {
+          "second": 85,
+          "text": "The source animation shows pancreatic cells as the narrator describes alpha cells releasing glucagon. An independent listen to 1:12\u20131:29 confirms alpha cells in the source audio; the unchanged generated text renders this term as alphysals. The same audio includes a reference to the brain that the generated window omits."
+        },
+        {
+          "second": 115,
+          "text": "The membrane animation labels GLUCAGON RECEPTOR MOLECULE, G PROTEIN and ADENYLYL CYCLASE. These visible spellings identify the source labels where the generated text renders the enzyme name differently. An independent audio check across 1:50\u20132:10 confirms that the cyclic AMP explanation continues across the 2:00 window boundary; the third window starts its next sentence there."
+        },
+        {
+          "second": 135,
+          "text": "The source uses a community-news analogy for amplification. An independent listen to 2:04\u20132:24 confirms one person telling a group of ten, not the generated text's 1%. The people shown in this animation illustrate the analogy, not a literal cell diagram."
+        },
+        {
+          "second": 150,
+          "text": "The source labels GLYCOGEN PHOSPHORYLASE beside a branching signal diagram. The narration attributes glycogen breakdown and the resulting blood-glucose increase to the illustrated control process. This note attributes the explanation to the recording rather than treating its simplified pathway as independently validated biology."
+        }
+      ]
+    },
+    "reason": "All three unchanged complete outputs read. English source en and independent p0.999754. Thirteen spread frames plus full10515085115179 inspected. Independent source audio72129110210124244164end checked for source terminology, non-silent120 boundary, analogy and closing words. Separate attribution-only notes clarify recognized errors and missing phrase without editing raw or independently validating biology. Final source card is student name/challenge credit, not separate mixed-rights material."
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "noChoiceMade": true,
+    "summary": "These notes describe this student recording and its animation. They do not independently validate its biological claims. The generated audio text remains unchanged; independent source-audio checks clarify recognition errors separately.",
+    "statements": [
+      {
+        "second": 85,
+        "text": "The source animation shows pancreatic cells as the narrator describes alpha cells releasing glucagon. An independent listen to 1:12\u20131:29 confirms alpha cells in the source audio; the unchanged generated text renders this term as alphysals. The same audio includes a reference to the brain that the generated window omits."
+      },
+      {
+        "second": 115,
+        "text": "The membrane animation labels GLUCAGON RECEPTOR MOLECULE, G PROTEIN and ADENYLYL CYCLASE. These visible spellings identify the source labels where the generated text renders the enzyme name differently. An independent audio check across 1:50\u20132:10 confirms that the cyclic AMP explanation continues across the 2:00 window boundary; the third window starts its next sentence there."
+      },
+      {
+        "second": 135,
+        "text": "The source uses a community-news analogy for amplification. An independent listen to 2:04\u20132:24 confirms one person telling a group of ten, not the generated text's 1%. The people shown in this animation illustrate the analogy, not a literal cell diagram."
+      },
+      {
+        "second": 150,
+        "text": "The source labels GLYCOGEN PHOSPHORYLASE beside a branching signal diagram. The narration attributes glycogen breakdown and the resulting blood-glucose increase to the illustrated control process. This note attributes the explanation to the recording rather than treating its simplified pathway as independently validated biology."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "a6be014da7c29d95367b4363589c16cbc14f84f8d5cc7d0d37e1c47d0e6f6213"
+  }
+}

@@ -1,0 +1,302 @@
+{
+  "id": "cspdQ5OrfK4",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:linear-programming-ncert-new/x6f66cbee9a2f805b:linear-prgramming-problems-and-its-mathematical-formulation/v/corner-point-method",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/cspdQ5OrfK4.mp4/cspdQ5OrfK4.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T19:47:02.580017+00:00",
+  "audioDuration": 406.024125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 31395,
+      "text": "In the last few videos, we have come a long way. We have converted our LPP problems into math. We have learned how to formulate them. We have learned how to draw the graph of these inequalities, how to graph these constraints. Using the graph, figure out what the bounded feasible region is. And looking at that region, figure out what the corner points are. Now in the last video, we mentioned a crucial idea about LPP. If an LPP has an optimal solution, then that solution must occur at one of these corner points."
+    },
+    {
+      "startTime": 31395,
+      "endTime": 61222,
+      "text": "Now, this is a very promising idea and it helps us get a method to solve these LPP problems. It's called the corner point method. But before we get to the corner point method, it's good to pause and reflect on the two theorems that help us reach to that method. We have theorem 1 and theorem 2 of LPP. Now I've simplified both of these theorems. Theorem 1 says if a linear programming problem has an optimal solution, then this best value must occur."
+    },
+    {
+      "startTime": 61222,
+      "endTime": 89869,
+      "text": "at one of the corner points of the feasible region, which is a huge shortcut because we don't have to look at all the points in the feasible region. And theorem 2 talks about the bounded regions. It says if a feasible region R is bounded, then our objective function Z will definitely have both a maximum value and a minimum value on R. And more importantly, each of these optimal values, the maximum and the minimum, will occur at a corner point. So no matter what you're trying to do, if you want to maximize"
+    },
+    {
+      "startTime": 89869,
+      "endTime": 119396,
+      "text": "or you want to minimize, if you have a bounded region, then your optimal solution will always lie on one of the corner points. Now here's what theorem 1 and theorem 2 look like in textbooks. These are the formal ways of writing them. You can pause the video and have a look at them. Alright, we can move on. Using these two theorems, we come up with the corner point method. It's a simple three-step process. The first step is to figure out the corners of the feasible region."
+    },
+    {
+      "startTime": 119396,
+      "endTime": 150659,
+      "text": "find Z at all the corners or objective function. And looking at all of these values, figure out which of these we want to take, which of these is our optimal solution. Now let's apply this method to our furniture dealer problem and finally get to the answer of how many chairs and how many tables to buy. So this is the graph with our feasible region. It has four corner points. We have 20, 0, 0, 0, 60. And the fourth corner point is 10,50."
+    },
+    {
+      "startTime": 150659,
+      "endTime": 180635,
+      "text": "Now let's maximize Z. That's 250x plus 75y. These are our corner points. This means our step one is done. We have figured out all the corner points. Let's mark them A, B, C, and D. Now instead of finding Z at all of these points, all of these values, we only have to take care of these four corners. So let's find Z at A, B, C, and D and compare. One of these will give us the maximum value of Z. So what's Z of A?"
+    },
+    {
+      "startTime": 180635,
+      "endTime": 208440,
+      "text": "That's 0, 0. Plugging in X as 0 and Y as 0, we get 250 times 0 plus 75 times 0. That's 0. So, A will definitely not maximize. Similarly, we can find it for B, C, and D. Pause the video. Try this on your own. Okay. So, let's find all four of them. ZA, ZB, ZC, and ZD. This one's 0. What's Z of B? So, X is 20 here and Y is 0."
+    },
+    {
+      "startTime": 208440,
+      "endTime": 240878,
+      "text": "20 times 250, that's going to be 500 times 10, that's 5000. ZC, 0 and 60. So plugging in X as 0 and Y as 60. 75 times 6, that's 150 times 3, that's 450 times 10, that's going to be 4500. So clearly B is better than C. So it's better to buy and sell 20 tables than to buy and sell 60 chairs. But what's D going to give us? D says x is 10 and y is 50."
+    },
+    {
+      "startTime": 240878,
+      "endTime": 269619,
+      "text": "So let's plug this here. 250 into 10, that's 2500. 50 into 75, that's 37.5 times 100. That's 3750. Adding both of them will give us 6,250, which is the maximum of the profit that we're getting for all of these corner points. This means the maximum profit we get is 6250. And finally, we have our answer. Our dealer should buy 10 tables and 50 chairs. Beautiful."
+    },
+    {
+      "startTime": 269619,
+      "endTime": 299073,
+      "text": "Now before we wrap up this video, let's practice using corner point method on a few more LPPs. Here's one. We have to maximize Z. That's 4X plus Y. And the corner points are 0, 0, 30, 0, 20, 30, and 0, 50. Pause the video. Try this out. Okay. So this is A, B, C, and D. Let's figure out ZA, ZB, ZC, and ZD. Plugging in 0, 0, we have 0 plus 0. That's 0."
+    },
+    {
+      "startTime": 299073,
+      "endTime": 330292,
+      "text": "Plugging in 30, 0, we have 4 times 30, that's 120, plus 0, that's 120. Plugging in X as 20 and Y as 30, we have 20 times 4, that's 80, plus 30, that's 110. Plugging in 0, 50, we have 0 plus 50, that's just 50. Of these four values, 120 is the maximum. So this is the maximum. Let's try one more. Maximize Z equals to 3X plus 9Y, and these are our four corner points. 0, 10"
+    },
+    {
+      "startTime": 330292,
+      "endTime": 359090,
+      "text": "5, 5, 15, 15 and 0, 20. Pause the video. Try this out. Okay. A, B, C and D. What's ZA, ZB, ZC and ZD? So if you plug in X as 0 and Y as 10, we have 0 plus 90. That's 90. Plugging in 5, 5. We have 15 plus 45. That's 60. Plugging in 15, 15. So 3 times 15 is 45. 9 times 15 is 135."
+    },
+    {
+      "startTime": 359090,
+      "endTime": 389707,
+      "text": "Adding these two is 180. Zd, that's 0,20. So 0 times 3 is 0. 9 times 20 is 180. So this is 180. And interestingly, we have more than one point where we have a maximum value. This is also maximum. And this is also maximum. And this is important for us to note. Our corner point method tells us that we have our solution on one of the corner points. It doesn't say that we have the solution on only one point. We could have it on more than one points as well."
+    },
+    {
+      "startTime": 389707,
+      "endTime": 406024,
+      "text": "Just like in this scenario, we have two points C and D where our objective function is maximized. So we can have XS15 and YS15 or we can have XS0 and YS20. In both of these scenarios, this function Z will be maximum."
+    }
+  ],
+  "manifestSha256": "267bd2081557a2a736828f56fec327e4e763d1d7b46ed03e1ea7186e11ca9aaf",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "ccfe7380298752cb3f8a426665e9d483c1686de3076797209178374f52e9c905",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "33d25f0c71327a28a1de0a01cd330ec2fd51a8ad153f2673ba3969932f77247a",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "d38285ffd131c37789c7840735fb91619bb8e53cca42b855da85818fa6ebf2b3"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "ce6eeff4e9fed162cf67fd62d39acd8753fcb687f8d621479ba7e394341918d1",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "b6535265437054b832b3a0fc4d4100fa1434575d97e712206a74a5d48dc6e067"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "e3fdb84246bfdc8fd328e6f7b48e1659e65af7627e938f39f53b86ff2ce77c42",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "68715d28c97d52e2d4316f3572bb3405603bd625b8ad4feba31c9034d1bdf48f"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "1165b3e57cc6f15449dcf0324318121c6bde0b68fa9042a47293096fa0a9b444",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "a7fa46ca70c81a9ffecbf127517cfef1b1b01033b097f286431dfb9c291f4d3c"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "2a8bcb2ba2805f1826b4576f7fe8f7ad7dab0cd20b95a6da6dc61b6b58094416",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "5ddb7f38a5a9e3ba68b06e188f5ba91bfaf2716d37b3b0c344715e0534cb7712"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "20a6b1ff663fc5096a69c0dfc6fbaf5baafb63cdd151a6c31b1e5ef0dd2db483",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "bf123a5378a92d50246dd7d70b8671671c1df6ed5e2e1540c7833173f56a52c7"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "fc4e2a8cc69b14db68dd2c10f114403f85d904d4d39f7153821b89196156c9e5",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "c14ad465de190bec1ac9c6a697d3138254930655968dc91ea3a0118a651d248c"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "43a618e9a289cae1899f46d9a923fb6a15bde1c05a64c5e954bfb2df0ce4ac8e",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "274cd388f97424e526262e1cc292efe829fbb78a4f8bdea5498e7541116e52d0"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "447c6bb5f9b7d98099b7c6371cee57c420fa725aa2ce6e6925e462e892ad50ec",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "1ffa21808b59a77e34e72038836c79e6702cac3dd5ccee5cebb12ee63133d19d"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "8e66cd162d12efd1cd511344cfa69dcdb02d0cf857b9a4988d275b66e7581a4e",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "5827c6dc9ce88773116177ad41a9b6ec8420698499bfd67256c2b12836f4bf0f"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "5bf69ad964726125e316bb301d9fc09eb083b32fe2a0695ba510c9b97573411c",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "626beff58b5256d18269f75289a4782479f1f608116f7039aad13c3ba6c47d10"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "0c2e74786643a736ee1a5b58efc2edc37ba0122ab7ad294d93a3a3e31258276f",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "9932df7fca8ddb7172bae55246a7f70b6c45fecc75dde46552663753f4219901"
+      },
+      {
+        "rawFile": "local-chunk-012.json",
+        "rawSha256": "25a2d66dfe0cdbc94b50566faba441c36f81cdde7a4eb95596f69e1db2cd2536",
+        "audioFile": "chunk-012.wav",
+        "audioSha256": "88fd6a0b0d276ce0d190431cc625f9f30a9347050795c0dac1a62a0ad2db0a8a"
+      },
+      {
+        "rawFile": "local-chunk-013.json",
+        "rawSha256": "7e668ce9ed4e4d5b638d6f08a2d87c6088f711d7fb3c6f7804c9471c7b919aaa",
+        "audioFile": "chunk-013.wav",
+        "audioSha256": "b98732d1e64469336a944b58863d826a5435bbaffe0fbc36295d4c04f30b2ffd"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "cspdQ5OrfK4",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/cspdQ5OrfK4.mp4/cspdQ5OrfK4.mp4",
+    "sourceVideoSha256": "1fda8d4aa110fa2ab4a158851e01aeafba7f486eb00041c3cd089ad034b3fa33",
+    "checkedAt": "2026-11-24T19:47:02.561262+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "33d25f0c71327a28a1de0a01cd330ec2fd51a8ad153f2673ba3969932f77247a",
+      "local-chunk-001.json": "ce6eeff4e9fed162cf67fd62d39acd8753fcb687f8d621479ba7e394341918d1",
+      "local-chunk-002.json": "e3fdb84246bfdc8fd328e6f7b48e1659e65af7627e938f39f53b86ff2ce77c42",
+      "local-chunk-003.json": "1165b3e57cc6f15449dcf0324318121c6bde0b68fa9042a47293096fa0a9b444",
+      "local-chunk-004.json": "2a8bcb2ba2805f1826b4576f7fe8f7ad7dab0cd20b95a6da6dc61b6b58094416",
+      "local-chunk-005.json": "20a6b1ff663fc5096a69c0dfc6fbaf5baafb63cdd151a6c31b1e5ef0dd2db483",
+      "local-chunk-006.json": "fc4e2a8cc69b14db68dd2c10f114403f85d904d4d39f7153821b89196156c9e5",
+      "local-chunk-007.json": "43a618e9a289cae1899f46d9a923fb6a15bde1c05a64c5e954bfb2df0ce4ac8e",
+      "local-chunk-008.json": "447c6bb5f9b7d98099b7c6371cee57c420fa725aa2ce6e6925e462e892ad50ec",
+      "local-chunk-009.json": "8e66cd162d12efd1cd511344cfa69dcdb02d0cf857b9a4988d275b66e7581a4e",
+      "local-chunk-010.json": "5bf69ad964726125e316bb301d9fc09eb083b32fe2a0695ba510c9b97573411c",
+      "local-chunk-011.json": "0c2e74786643a736ee1a5b58efc2edc37ba0122ab7ad294d93a3a3e31258276f",
+      "local-chunk-012.json": "25a2d66dfe0cdbc94b50566faba441c36f81cdde7a4eb95596f69e1db2cd2536",
+      "local-chunk-013.json": "7e668ce9ed4e4d5b638d6f08a2d87c6088f711d7fb3c6f7804c9471c7b919aaa"
+    },
+    "retainedTextSha256": "61b5d3b54a5ec7e46f12189715066922aeb38f7efe3c60bc0630a733532233c3",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "700573ed0c0f06a83c8f81b8ecec4b5acd02f18aef7e82ef43bff082da973103"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "591d79f3de065547f0a12e4358174c511a851b847b01dae5a491314a5c5da948"
+      },
+      {
+        "second": 85,
+        "file": "review-85.png",
+        "sha256": "995a814fb8fc50a8b2dbd8b575ec554d2bd71d2b2851762b5d0d952f76e44a2c"
+      },
+      {
+        "second": 100,
+        "file": "review-100.png",
+        "sha256": "09ae7e94cfaf7a698d51a9600d218fd89c3b917bde8aa2577cd2283322e63adb"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "497b6d7a6b6e50037ae2599de9e65dd77d03375fb82fcf188f528d74e0350092"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "fd735c09e739f6ba1636d33fa5250ae07929188dd3ef6b26eea50626ec15f2e8"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "882c8a9a4bdcd1ec1a0491dba56b03ec8dbcbfe1179c228a3a311f6c5694edf3"
+      },
+      {
+        "second": 260,
+        "file": "review-260.png",
+        "sha256": "08cd5ad2ab9f186c404143196f759d9b9402f35a90801a91f92e5b82356535d4"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "b81c7bec3e5ea71f7f3255b3c9adef25f7859b46f94732eb29be76a963212130"
+      },
+      {
+        "second": 360,
+        "file": "review-360.png",
+        "sha256": "579a7854c798d28b25ffbdc55780b2bb031a3eb7baeb02d61aba3080aeee37ff"
+      },
+      {
+        "second": 405,
+        "file": "review-405.png",
+        "sha256": "643ee7b54cae9a4e13a0661f9d70af5e632b7a640f98cb4e04f945e68efa3e8c"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 100,
+        "text": "The source distinguishes a feasible region R, corner points (vertices), and an objective function Z=ax+by. Its formal Theorem 1 describes R as a convex polygon and says that when Z has an optimal value, that value occurs at a corner point. Its formal Theorem 2 states that if R is bounded, Z has a maximum and a minimum on R, each attained at a corner point. These notes preserve the source wording and conditions rather than supplying a separate theorem or proof."
+      },
+      {
+        "second": 260,
+        "text": "For the furniture problem, the objective is to maximize Z=250x+75y. The source lists the corners in this order: A=(0,0), B=(20,0), C=(0,60), D=(10,50). Their displayed objective values are Z(A)=0, Z(B)=5000, Z(C)=4500 and Z(D)=2500+3750=6250. The source concludes that the dealer should buy 10 tables and 50 chairs. The coordinate pairs here separate numbers that run together in the raw text."
+      },
+      {
+        "second": 405,
+        "text": "First practice: maximize Z=4x+y at A=(0,0), B=(30,0), C=(20,30), D=(0,50). The displayed values are 0,120,110,50 respectively, with B marked maximum. Second practice: maximize Z=3x+9y at A=(0,10), B=(5,5), C=(15,15), D=(0,20). The displayed values are 90,60,180,180 respectively; C and D are both marked maximum. The final raw text rendered as XS15 and YS15 means x=15 and y=15; the other displayed choice is x=0 and y=20. This records the corner-point comparisons on the source board and does not assert that the two listed corners are the only maximizers."
+      }
+    ],
+    "reason": "Read all fourteen complete unchanged English recognition windows covering the full audio. Independently checked opening source audio as English. Inspected spread frames and full85/100/260/405 boards. Separate notes preserve theorem notation, coordinate pair groupings, objective functions and all displayed corner comparisons. Raw words unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 100,
+      "text": "The source distinguishes a feasible region R, corner points (vertices), and an objective function Z=ax+by. Its formal Theorem 1 describes R as a convex polygon and says that when Z has an optimal value, that value occurs at a corner point. Its formal Theorem 2 states that if R is bounded, Z has a maximum and a minimum on R, each attained at a corner point. These notes preserve the source wording and conditions rather than supplying a separate theorem or proof."
+    },
+    {
+      "second": 260,
+      "text": "For the furniture problem, the objective is to maximize Z=250x+75y. The source lists the corners in this order: A=(0,0), B=(20,0), C=(0,60), D=(10,50). Their displayed objective values are Z(A)=0, Z(B)=5000, Z(C)=4500 and Z(D)=2500+3750=6250. The source concludes that the dealer should buy 10 tables and 50 chairs. The coordinate pairs here separate numbers that run together in the raw text."
+    },
+    {
+      "second": 405,
+      "text": "First practice: maximize Z=4x+y at A=(0,0), B=(30,0), C=(20,30), D=(0,50). The displayed values are 0,120,110,50 respectively, with B marked maximum. Second practice: maximize Z=3x+9y at A=(0,10), B=(5,5), C=(15,15), D=(0,20). The displayed values are 90,60,180,180 respectively; C and D are both marked maximum. The final raw text rendered as XS15 and YS15 means x=15 and y=15; the other displayed choice is x=0 and y=20. This records the corner-point comparisons on the source board and does not assert that the two listed corners are the only maximizers."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "61b5d3b54a5ec7e46f12189715066922aeb38f7efe3c60bc0630a733532233c3"
+  }
+}

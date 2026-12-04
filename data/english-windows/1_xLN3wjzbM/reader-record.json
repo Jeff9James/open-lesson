@@ -1,0 +1,185 @@
+{
+  "id": "1_xLN3wjzbM",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/college-careers-more/bjc/2019-challenge/2019-challenge-regional-champions/v/entropy-and-spontaneity",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/1_xLN3wjzbM.mp4/1_xLN3wjzbM.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T08:09:38.163307+00:00",
+  "audioDuration": 179.7224375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60000,
+      "text": "Nicholas Leonard Salicano. Does his name ring a bell? I'll give you a clue. Ice melting, hot pans cooling down, any ideas? It's a concept that's crucial in chemistry and helps explain why physical processes go one way and not the other. Why warm drinks get colder and not hotter. Well the second law of thermodynamics can help us understand how reactions can be spontaneous. Stating any spontaneous process increases the disorder of the universe. In terms applicable to chemistry. This is known as entropy. Entropy is a measure of molecular randomness or disorder. Think of it like this. Entropy is the number of ways each energy configuration can be arranged within a system. There are many ways that energy can be distributed within a system and still have the same total energy. These different configurations are known as microstates. If a single configuration has more microstates then there's a higher probability of it occurring. Within these arrangements the configuration with the energy most dispersed has the highest entropy. So think of entropy as the"
+    },
+    {
+      "startTime": 60000,
+      "endTime": 120000,
+      "text": "measurement of energy spread. So is it even useful? Yes! Entropy tells you about the feasibility of a reaction and how the energy is being degraded. Whenever entropy is generated there's a deviation from the ideal process, representing a degradation in the quality of the energy. This shows us the loss in the potential to extract useful work out of some of the energy. So whenever we carry out processes we try to limit the entropy generation, although this can never be avoided. Tying in well with thermodynamics are spontaneous reactions. But what does it mean for a reaction to be spontaneous? In chemistry, spontaneous doesn't refer to how fast something happens, but means a process that doesn't require external energy to keep going. And that's exactly what a spontaneous reaction is. Gibbs's free energy relates enthalpy, entropy and temperature. For spontaneous reactions, delta G must be negative. The change in standard Gibbs free energy for a reaction is equal to the change in standard enthalpy minus the product of"
+    },
+    {
+      "startTime": 120000,
+      "endTime": 179722,
+      "text": "the temperature and change in standard entropy. In spontaneous reactions entropy has to be positive, however enthalpy can be negative or positive. This demonstration shows just that. You can calculate the spontaneity and the increase in entropy. Here you can see barium hydroxide and ammonium chloride being mixed without external energy. The reaction is endothermic as energy was sucked from the surroundings and therefore froze the wooden block to the beaker. Using Gibbs's free energy calculation we can see that delta G is negative, showing the reaction to be spontaneous. The ratio of the moles change and increase and the products include a liquid and a gas in which particles can move around more freely, showing a larger increase in entropy. Using all of this newfound knowledge we can now see why ice melts, why hot pans cool down and why warm drinks get colder. As Karno said, any spontaneous process increases the disorder of the universe, hence entropy is the arrow of time."
+    }
+  ],
+  "manifestSha256": "50b16fcaad33b85b1b2c8a6de129d1a1353a64d62a9ffe7892ab8374425d496c",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "79be45e4e4e4da8b8295ce35021cfcd6852f5a232b3ae66627b596bb79209652",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "9139fce70ca558ae026184ca2eb1893414de2f86927db97ed5633a22c479896e",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "04a1682c0a7de73134ca50ff247a50ec27ac1400c6e1dea5876accd6afa7dc3a"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "3638ecca6d677daca1ad4b269ed3593d16ad6253d1c842c6404a41b5bb72d5f6",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "0284e4654ffed6b4e41d59392238bc43aa0dc26dc825980e36595ba153a0c9d0"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "63b40c82b26da1172bbde945a629e401d9b52150df74e13077058493ef8c6a0f",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "a3f5ede4dff9d08c7657d07cb20c6c29744d7f6b3895281fb4d265f0de5e503b"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "1_xLN3wjzbM",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/1_xLN3wjzbM.mp4/1_xLN3wjzbM.mp4",
+    "sourceVideoSha256": "ff934364a55d3ebb1007c02eeb65fb6abb4b9a58f74d8cab681752e07855211d",
+    "checkedAt": "2026-11-26T08:09:38.134421+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "9139fce70ca558ae026184ca2eb1893414de2f86927db97ed5633a22c479896e",
+      "local-chunk-001.json": "3638ecca6d677daca1ad4b269ed3593d16ad6253d1c842c6404a41b5bb72d5f6",
+      "local-chunk-002.json": "63b40c82b26da1172bbde945a629e401d9b52150df74e13077058493ef8c6a0f"
+    },
+    "retainedTextSha256": "74ef48c223addd4a6df6b1b9dd9d5cfcb4feb9881fb404f5b3b12df5c7698877",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "38fe7e2fc9a425a856a50311c9e2e008e8786f2ac13dd8bde3b45d4857405113"
+      },
+      {
+        "second": 15,
+        "file": "review-15.png",
+        "sha256": "99416c977b8f0e608dd1672b2d2bc475896caa4e9448e4c5f1cf42a669696d03"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "e3d1d93df29aa0d1be898542cc0186ed33fe7272772513374502850d1685a615"
+      },
+      {
+        "second": 45,
+        "file": "review-45.png",
+        "sha256": "3acc989695e29ebadb94a6c49345e1d3b9d1174bb959785e4374b4b61eae0c9e"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "974516a6aeff89a0623698faaef7b0c210f859896126988d721541118f8e047c"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "7b90cff7b576ca9ce65169cef696fe8d953ca5c9f99aef91c6d2d67e90d74635"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "5ccd232d98eab61f06a6ce933117fd8669401d52c6756f389f79924fd5c66349"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "e10e7abf05ef5fd137d8539d71cb464822190f72ee2632f30e19ee1a2894f67b"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "03a049003f0511e270f59bb6c9cb05520c765ed425ad4b50cfa22715e0d89bc6"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "75c95a0e5137d6e44abf508f96425664c76cf0a365f0127ddb1fcc7d50f76ee7"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "150d90aec45ab61a4b1dec324b357681dbd2e512d4f01f2bf8c44ad44cca5384"
+      },
+      {
+        "second": 165,
+        "file": "review-165.png",
+        "sha256": "5de1ba99ffb5a2aa6a8973778c478f7f7d25c5dc35f71cea680ff05b656086d2"
+      },
+      {
+        "second": 179,
+        "file": "review-179.png",
+        "sha256": "b8f5195cb6b5386c47801260daa7e579c3bbc41470c82c6d3dc3425fcf9936a8"
+      }
+    ],
+    "sourceConflictNote": {
+      "attributionOnly": true,
+      "noChoiceMade": true,
+      "summary": "These notes describe this recording and its displayed notation, without independently validating its chemistry claims or calculation. Raw automatic audio text remains unchanged. The demonstration is source material, not lab-safety guidance.",
+      "statements": [
+        {
+          "second": 1,
+          "text": "The opening name card displays Nicolas Leonard Sadi Carnot. This is the name shown by the recording, separate from the automatic audio text."
+        },
+        {
+          "second": 120,
+          "text": "Around this point the narrator says entropy has to be positive for spontaneous reactions, while enthalpy can be negative or positive. The recording then presents mixing barium hydroxide and ammonium chloride as an endothermic example and describes a wooden block freezing to the beaker. These are the recording's claims, not independently validated chemistry or instructions to perform the demonstration."
+        },
+        {
+          "second": 150,
+          "text": "The source slide displays \u0394G\u00b0 = 162 \u2212 (291.15 \u00d7 0.591), followed by \u221210.06965, and calls the reaction spontaneous and entropy driven. It displays T\u0394S\u00b0 > \u0394H\u00b0 and the equation Ba(OH)\u2082\u00b78H\u2082O(s) + 2NH\u2084Cl(s) \u2192 2NH\u2083(g) + 10H\u2082O(l) + BaCl\u2082(s). These values, symbols and state labels are attributed to the slide, not a replacement calculation."
+        }
+      ]
+    },
+    "reason": "Three complete unchanged outputs read. English confirmed independently from opening audio. Both nonsilence cuts checked against independent surrounding audio; sentences continue across raw outputs. Thirteen spread frames inspected, with opening and120150165179 inspected full size. Parent editorial approval13:38IST permits attribution-only notes, no error claim or replacement chemistry. Raw unchanged."
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "noChoiceMade": true,
+    "summary": "These notes describe this recording and its displayed notation, without independently validating its chemistry claims or calculation. Raw automatic audio text remains unchanged. The demonstration is source material, not lab-safety guidance.",
+    "statements": [
+      {
+        "second": 1,
+        "text": "The opening name card displays Nicolas Leonard Sadi Carnot. This is the name shown by the recording, separate from the automatic audio text."
+      },
+      {
+        "second": 120,
+        "text": "Around this point the narrator says entropy has to be positive for spontaneous reactions, while enthalpy can be negative or positive. The recording then presents mixing barium hydroxide and ammonium chloride as an endothermic example and describes a wooden block freezing to the beaker. These are the recording's claims, not independently validated chemistry or instructions to perform the demonstration."
+      },
+      {
+        "second": 150,
+        "text": "The source slide displays \u0394G\u00b0 = 162 \u2212 (291.15 \u00d7 0.591), followed by \u221210.06965, and calls the reaction spontaneous and entropy driven. It displays T\u0394S\u00b0 > \u0394H\u00b0 and the equation Ba(OH)\u2082\u00b78H\u2082O(s) + 2NH\u2084Cl(s) \u2192 2NH\u2083(g) + 10H\u2082O(l) + BaCl\u2082(s). These values, symbols and state labels are attributed to the slide, not a replacement calculation."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "74ef48c223addd4a6df6b1b9dd9d5cfcb4feb9881fb404f5b3b12df5c7698877"
+  }
+}

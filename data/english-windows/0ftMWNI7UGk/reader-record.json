@@ -1,0 +1,212 @@
+{
+  "id": "0ftMWNI7UGk",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/algebra-1-eureka-squared-aligned/x15446f63b23e2a07:expressions-equations-and-inequalities-in-one-variable/x15446f63b23e2a07:solving-linear-equations-in-one-variable/v/equations-with-variables-on-both-sides-20-7x6x-6-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/0ftMWNI7UGk.mp4/0ftMWNI7UGk.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T04:26:11.775465+00:00",
+  "audioDuration": 245.7135625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59541,
+      "text": "We have the equation 20 minus 7x is equal to 6x minus 6 and we need to solve for x. So the way I like to do this is we just like to separate the constant terms which are the 20 and the minus 6 on one side of the equation. I will put them on the right hand side and then we will put all the x terms the minus 7x and the 6x we will put it all on the left hand side. So to get the 20 out of the way from the left hand side let's subtract it. Let's subtract it from the left hand side but this is an equation. Anything you do to the left hand side you also have to do to the right hand side. If that is equal to that in order for them to still be equal anything I do on the left hand side I have to do the same on the right hand side. So I subtracted 20 from the left. Let me also subtract 20 from the right and so the left hand side of the equation 20 minus 20 is just 0. That was the whole point they cancel out don't have to write it down and then i have minus 7x"
+    },
+    {
+      "startTime": 59541,
+      "endTime": 119721,
+      "text": "it just gets carried down minus 7x and then that is equal to the right hand side of the equation I have a 6x I am not adding or subtracting anything to that but then I have a minus 6 minus 20 so if I'm already 6 below 0 on the number line and I go another 20 below that that's at minus 26 now the next thing we want to do is we want to get all the x terms on the left hand side so we don't want this 6x here so maybe we subtract 6x from both sides so let's subtract 6x from the right subtract 6x from the left and what do we get the left hand side the left hand side minus 7x minus 6x that's minus 13x right minus 7 of something minus another 6 of that something is going to be minus 13 of that something and that is going to be equal to 6x minus 6x that cancels out that was the whole point by subtracting minus 6x"
+    },
+    {
+      "startTime": 119721,
+      "endTime": 179991,
+      "text": "And then we have just a negative 26 or minus 26 depending on how you want to view it. So minus 13x is equal to minus 26. Now our whole goal just to remember is to isolate the x. We have a minus 13 times the x here. So the best way to isolate it is if we have something times x. If we divide by that something we will isolate the x. So let's divide by minus 13. Now you know by now anything you do to the left hand side of an equation you have to do to the right hand side. So we are going to have to divide both sides of the equation by minus 13. Now what does the left hand side become? Minus 13x divided by minus 13 that's just going to be x. You multiply something times x divided by something you are just going to be left with an x. So the left hand side just becomes an x. x is equal to minus 26 divided by minus 13. Well that's just plus 2."
+    },
+    {
+      "startTime": 179991,
+      "endTime": 245714,
+      "text": "right a negative divided by a negative is a positive 26 divided by 13 is 2 and that is our answer now let's verify that it really works that's the fun thing about algebra you can always make sure that you got the right answer so let's substitute it back to the original equation so we have 20 minus 7x x is 2 minus 7 times 2 is equal to is equal to 6x we have solved for x it is 2 minus 6 so let's verify that this left hand side really does equal this right hand side so the left hand side simplifies to 20 minus 7 into 2 which is 14 20 minus 14 is 6 that's what the left hand side simplifies to the right hand side we have 6 into 2 which is 12 minus 6 12 minus 6 is 6 so they are indeed equal and we did indeed get the right answer"
+    }
+  ],
+  "manifestSha256": "c547e9eb24d184a8b3c87a466439e35ea47663ccac5e5dfc33d40ffa2a2b9790",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "49effd86ce7534a79def13deb20e07b4ce9c7378a683a311b9908e05148780bf",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "f715dd32e15826d640ada3a0863053d21851d2a9ef9b13966f2991a596c16a76",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "8696e476c8af4868926278e14edceac917c347c1e03549735a212d104cf4f8c3"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "13914090d77bf7dbce516c9f6ee99f80876164062f2110ca6cd8b1cc5bae0f8b",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "edb6eeef5d4133a8299087b46b610b163e427b3f16f7ad21ed33bdf707d6c76e"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "086f82d9137ceced45f07915d836e2647d1326f3288c8578ff8ba91afc0b44b4",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "65e0b2acd557b7650e08aff3ffea725d59bc6229d9298e97a5f6f90fc3dba79e"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "44709a557bef4d7e075c1d7a4c3919efc77271dd11e7c279927e56f75a3d4f9e",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "1033d195b9c54a82b78c9baf22668d6fdbe4116f44284a7f9c07d6e429aef61b"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "0ftMWNI7UGk",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/0ftMWNI7UGk.mp4/0ftMWNI7UGk.mp4",
+    "sourceVideoSha256": "f8f69e8e54edfb043ce7b4ef2257389e8824167299a797091a7cd33ee72d22a0",
+    "checkedAt": "2026-11-26T04:26:11.772884+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "f715dd32e15826d640ada3a0863053d21851d2a9ef9b13966f2991a596c16a76",
+      "local-chunk-001.json": "13914090d77bf7dbce516c9f6ee99f80876164062f2110ca6cd8b1cc5bae0f8b",
+      "local-chunk-002.json": "086f82d9137ceced45f07915d836e2647d1326f3288c8578ff8ba91afc0b44b4",
+      "local-chunk-003.json": "44709a557bef4d7e075c1d7a4c3919efc77271dd11e7c279927e56f75a3d4f9e"
+    },
+    "retainedTextSha256": "c77468c7a1dd457adfb739a866b2ead51375a801952991b2b264b2fb72295d11",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "82364b450867b711b02df89d9c52351e384eafda02d65f86b1643bf89bfae656"
+      },
+      {
+        "second": 15,
+        "file": "review-15.png",
+        "sha256": "2fd1fca526f1a182c271a20320d67c1bce2585b1359e0bb4c8dd4d2b98985bfd"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "c8ef9d023c19f574d30761d16c36c4de830e0b751e4c8c45c8cf0a04f6b74db0"
+      },
+      {
+        "second": 45,
+        "file": "review-45.png",
+        "sha256": "e7d3d75cabeee6d3f8f5d94f56e8e7d891dae4ff2772033ce4acd5f24bb75637"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "0dc2e5f85b0a0eb9a80a7733bcd2436a06eab7f64595f12c2e740268e3fdbe3b"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "4c49f00d7fa7d7cc23d2eccd49e9595326d86c6a3c1749714c4daec203ca8524"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "369cca75d71e42edf2491269a821946d311c5efbdcf596b220ac4a9f7fe91eb1"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "7f35da85557c8ece31103f7c80edde71a4dcf0455d8962190eeb0a43e30a50e3"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "25f62c6795f274e4cf03752d5ab2b74ceb5f0972e6fa6996751c4e48dca31598"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "791b0567093262b20b1b0fb83b38a741510a7355cb7cb21b7b489ee382722f08"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "35f5ca0858946c7e852c88f6d796b76a0b882834f521f4c57f248e37dc2d21c4"
+      },
+      {
+        "second": 165,
+        "file": "review-165.png",
+        "sha256": "809fac145d1274f07e76c66c3b3d2ae928dc889ae6a83a320fd6b6d5940c3325"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "2c7eed25386feefe8ec0c04cc5f8159b583de64c99159a99fb579bb8ca1e2b31"
+      },
+      {
+        "second": 195,
+        "file": "review-195.png",
+        "sha256": "af91e379ffc3c0b5585f0ad9d714b64f4b65b04f8c9e5d4c692cbcfffd795a1c"
+      },
+      {
+        "second": 210,
+        "file": "review-210.png",
+        "sha256": "5f8aafa23468e1b44428568ef223284f6c1429396667902a6b18fde0d7e057c1"
+      },
+      {
+        "second": 225,
+        "file": "review-225.png",
+        "sha256": "ade7c14077297985b72d7a8db148744c2b80b4e4f5292d40a04c38b721bce572"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "9bba33e8c0cc44b686b8af64dce4a465c80d52d3c1ff8cac138fbf846c774124"
+      },
+      {
+        "second": 245,
+        "file": "review-245.png",
+        "sha256": "9af62d6c1911f06560ffdb92dc63bc7570fa31b1a268dcc42d78f7c82f724bd1"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 135,
+        "text": "The source board starts with 20 \u2212 7x = 6x \u2212 6. Blue \u221220 appears under both sides, producing \u22127x = 6x \u2212 26. Magenta \u22126x appears under both sides, producing \u221213x = \u221226. These are the displayed signs and operations; the raw narration remains unchanged."
+      },
+      {
+        "second": 195,
+        "text": "The source board divides both sides of \u221213x = \u221226 by \u221213. It crosses out the matching factors on the left and boxes x = 2 underneath. Keep the negative signs in both numerator and denominator when reading this fraction."
+      },
+      {
+        "second": 245,
+        "text": "The source verification appears to the right of the original work: 20 \u2212 7\u00b72 = 6\u00b72 \u2212 6, then 20 \u2212 14 and 12 \u2212 6, and finally 6 = 6. The centered dots denote multiplication by the substituted value 2."
+      }
+    ],
+    "reason": "All four unchanged English outputs read. Source en and independent p0.999829. All three cuts detected silence. Eighteen spread frames/full135195245 inspected. Source audio105129 independently checked sign wording. Separate frame-cited notes transcribe displayed signs, fractions, substitution and final equality without raw edits or claims of independent source error validation."
+  },
+  "boardCorrections": [
+    {
+      "second": 135,
+      "text": "The source board starts with 20 \u2212 7x = 6x \u2212 6. Blue \u221220 appears under both sides, producing \u22127x = 6x \u2212 26. Magenta \u22126x appears under both sides, producing \u221213x = \u221226. These are the displayed signs and operations; the raw narration remains unchanged."
+    },
+    {
+      "second": 195,
+      "text": "The source board divides both sides of \u221213x = \u221226 by \u221213. It crosses out the matching factors on the left and boxes x = 2 underneath. Keep the negative signs in both numerator and denominator when reading this fraction."
+    },
+    {
+      "second": 245,
+      "text": "The source verification appears to the right of the original work: 20 \u2212 7\u00b72 = 6\u00b72 \u2212 6, then 20 \u2212 14 and 12 \u2212 6, and finally 6 = 6. The centered dots denote multiplication by the substituted value 2."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "c77468c7a1dd457adfb739a866b2ead51375a801952991b2b264b2fb72295d11"
+  }
+}

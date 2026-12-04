@@ -1,0 +1,167 @@
+{
+  "id": "2qNB_yhsiBw",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/mh-math-class-2-new/x2e42dd9b9094559a:let-s-understand-geometrical-shapes-part-2/x2e42dd9b9094559a:trace-and-draw/v/curved-and-straight-lines",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/2qNB_yhsiBw.mp4/2qNB_yhsiBw.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T10:11:22.313725+00:00",
+  "audioDuration": 172.454625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60562,
+      "text": "Hello, we are going to learn about curved and straight lines today. When you stretch a thread tight like this, it makes a straight line. And when you let it go loose, it turns into a curved line. A curved line bends and changes direction. A straight line moves in just one direction. There is no bending. Street lines can be of three different types. Vertical lines that goes up and down like this, we also call them standing lines. Horizontal lines are the lines that goes side to side. They are also called sleeping lines. There are slanting lines which are tilted like a slide. Now let's play a spotting game. Look at this picture carefully."
+    },
+    {
+      "startTime": 60562,
+      "endTime": 119891,
+      "text": "do you see the blue lines that goes up and down those are vertical lines or standing lines now look at the green lines that go side by side these are horizontal lines or sleeping lines and the red color lines that you see that are tilted like a slide those are slanting lines let's try drawing them together you can use anything that is straight like a ruler or edge of a book or even your pencil let's start with the vertical line vertical lines are standing lines that go up and down here is your vertical line let's draw horizontal line now horizontal line goes side to side like this"
+    },
+    {
+      "startTime": 119891,
+      "endTime": 172455,
+      "text": "They are also called sleeping lines. And here is our horizontal line. Now for slanting line, we will draw a line that looks like a slide. And here is our slanting line. Let's do a quick recap. We learned about curved lines and straight lines. Curved lines are the lines that bend. And straight lines are the lines that goes in one direction without bending. Straight lines can be vertical lines or standing lines. Horizontal lines or sleeping lines. And slanting lines like a slide."
+    }
+  ],
+  "manifestSha256": "c3fb960f0dca9cfc583e6900c786cd89c694ce6770acd77697b2816ee0ffc572",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "05fb4b8fff179261d4324d3b994c1b09256d4d09bcb2b56a1ae3fd429aee1351",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "10a662b8b8159ea7d265726107260f9672e5aafcf88a9dd16ac486af84db29df",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "de76748396cb4359209b32beb5aa18760f945ee905c9203ad428f88d28e76dc9"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "e2022016048391e41c0461e41a0307664ae8cb517c415b3c745ad03cbf66dcda",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "1447fe2b97e9d7eaa6c862e372e17e6a6d8db6be5bcbe6c99bcbe6c99551f3a2"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "a8b41436a257dab4afb66553afd4cc12568d539c8c66f34f2cd330f0251cf583",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "1bbfced4adf0c268d58fd07a40b9ac789f914417cfbae3c7151dee781b391d8d"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "2qNB_yhsiBw",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/2qNB_yhsiBw.mp4/2qNB_yhsiBw.mp4",
+    "sourceVideoSha256": "7b6967fcdaa845904ec5d715b0497b4897c414d61829a79c95c7c2bf908490af",
+    "checkedAt": "2026-11-26T10:11:22.309812+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "10a662b8b8159ea7d265726107260f9672e5aafcf88a9dd16ac486af84db29df",
+      "local-chunk-001.json": "e2022016048391e41c0461e41a0307664ae8cb517c415b3c745ad03cbf66dcda",
+      "local-chunk-002.json": "a8b41436a257dab4afb66553afd4cc12568d539c8c66f34f2cd330f0251cf583"
+    },
+    "retainedTextSha256": "cfee7b2aa39115ed8354d0803ccae4cba051ab83148bb65bed453f8ece8cac39",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "a735c50e72474ad754b2748922c1eb293735c9df09c3d1bf62066fdcdefc6caf"
+      },
+      {
+        "second": 15,
+        "file": "review-15.png",
+        "sha256": "d76c91365a8505a4a442c4d3c0770b35f72c5d75d352d6693139c4be61bb29ab"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "cab159f3ac0e85e0e2901797f4568d37b3f0060d21f08419cbc8a5dbd6bb73ae"
+      },
+      {
+        "second": 45,
+        "file": "review-45.png",
+        "sha256": "975fb72675833b180e1dee31717ad25146e3e25c5dad89888b6ded9f6a7abb75"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "04ba2adc51242add4498e79acc86980867a0cb7456734d368fee981588e0dcbd"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "9c333c5772e3da3d9bf3dfb536a8b4226a2b344c504aaa00e979a30d30c7139d"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "ddc5a6c58ff45486d8b010dacc50cd15da66d183d04c28418b6e061cd415a6a8"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "fa470347c3e7148f85d8a2c841c6135669c6c0b1fc052b5613cec0347dd55bb4"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "24934d4c291c0ba973ea382b42c5b1cc42ce4ccd4ef09c8b1f1f6c80fc3c1b5a"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "b23c6480538b1988a9426c0c42ee59000c9c6c95323598761c8f3682b34465c3"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "77c88ec9476956efa5c03681919e3ce77dcfe1ae3f90cef98c161168a4995003"
+      },
+      {
+        "second": 165,
+        "file": "review-165.png",
+        "sha256": "2598ffea2ea51f612acc3485f2f10a93890e0392a7f874ad2ba6eb36c3230613"
+      },
+      {
+        "second": 172,
+        "file": "review-172.png",
+        "sha256": "943eed1e5b6fe20b63ca19fc7c48180582b9dfc7830effea5e17f20f10c53ff9"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 90,
+        "text": "In the source house diagram, blue marks the vertical sides and doorway sides, green marks the horizontal base and doorway top, and red marks the two slanting roof edges. The displayed labels are Vertical, Horizontal and Slanting. The raw first-window word \u201cStreet\u201d is retained unchanged; the source lesson is about straight lines."
+      },
+      {
+        "second": 135,
+        "text": "The source demonstration places the ruler diagonally across the paper and draws along its edge to make the slanting line. This follows the separate vertical and horizontal ruler demonstrations."
+      }
+    ],
+    "reason": "All three complete unchanged English outputs read. Independent opening confirms English and topic. Both cuts detected silence;adjacent outputs complete. Thirteen spread frames and full90135 inspected. Separate frame-cited notes preserve spatial color labels and ruler demonstration;raw unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 90,
+      "text": "In the source house diagram, blue marks the vertical sides and doorway sides, green marks the horizontal base and doorway top, and red marks the two slanting roof edges. The displayed labels are Vertical, Horizontal and Slanting. The raw first-window word \u201cStreet\u201d is retained unchanged; the source lesson is about straight lines."
+    },
+    {
+      "second": 135,
+      "text": "The source demonstration places the ruler diagonally across the paper and draws along its edge to make the slanting line. This follows the separate vertical and horizontal ruler demonstrations."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "cfee7b2aa39115ed8354d0803ccae4cba051ab83148bb65bed453f8ece8cac39"
+  }
+}

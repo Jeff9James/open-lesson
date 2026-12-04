@@ -1,0 +1,183 @@
+{
+  "id": "0DiZFBhPj5Q",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/humanities/art-asia/south-asia/x97ec695a:1850-present-hinduism/v/interview-with-waqas-khan",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/0DiZFBhPj5Q.mp4/0DiZFBhPj5Q.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T04:51:23.422825+00:00",
+  "audioDuration": 146.192875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 30000,
+      "text": "[ Silence ] >> Each dot or mark or line, you know, when they come together, it's just -- it is like making us some kind"
+    },
+    {
+      "startTime": 30000,
+      "endTime": 60185,
+      "text": "organic forms, like the, it's like cells. I'm using an architecture tool that's called Rapido Graph and I'm using permanent ink and the paper which is, there is a Bosley, it's a traditional miniature painting paper. The reason of using that paper is because that paper is thick and..."
+    },
+    {
+      "startTime": 60185,
+      "endTime": 90000,
+      "text": "the archival quality of that paper and that paper can bear the pressure of my both hands. So I have to hold the pen with two hands and I have to go exactly at the same mark because I'm using permanent ink. It cannot be moved. It cannot be removed. My viewer is very important for me. They should be surprised. They should have some inquiries like..."
+    },
+    {
+      "startTime": 90000,
+      "endTime": 120000,
+      "text": "You know, they wanted to see it, they wanted to go close to it. Through my work, I want them to be peaceful for some time. Their head and their heart, like, their whole body should be peaceful for some time. And they should remember it."
+    },
+    {
+      "startTime": 120000,
+      "endTime": 146193,
+      "text": "[BLANK_AUDIO]"
+    }
+  ],
+  "manifestSha256": "6058cde2d422ade9f154ab93924464cfdeb6c031014f576c39ba8c963d9534ce",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "a597cdab30dea17254735cb95707f58a79d565422efe0376986d36a71c032c81",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "c327217bf28ed7f2629e211f55f9598a062d9df58570d9937503039b07e41b61",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "e6221083bd448f4b7bed5de4efa3936f78a0fc619a4bd1823ede3b21cb0cc516"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "deb24053531b1788af0c85b21af8b5d49a9268e3daf3e5d4585a7c38eb9c39c2",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "fada6b7706970e6fe18d3bac5ce7f64114c760de1cba580c568e4eedc4f0a502"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "e577119d6a180c110bf4a4a216a743753bf0af35e343406c813ea92f687a00ef",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "978e8d861ebc929d88b67d375a5faf1c516a9557fefee9683568a701a8accc9b"
+      },
+      {
+        "rawFile": "medium-chunk-003.json",
+        "rawSha256": "13d9f0ddd3154fe09422d2ccebb47d004d12e09a98cb1abcb231a5ff64f75095",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "0883725ff8ce1f0a7c9f0b7e0790ba1b4cf5848c3e26acdd56049569ba144c46"
+      },
+      {
+        "rawFile": "medium-chunk-004.json",
+        "rawSha256": "3b50dc3ae40ad3ffa84c0b93f4b2826eba9f7dc0aacb2303d4a14adb75c7197e",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "9e659bf4838430e751e47791135c9978c6d99e1e567a690a494fa04c8b991573"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "experiment-small-en-001.json",
+        "rawSha256": "7bb832cd4996395f1500525d28f353c6e689d2eaf865fbd2f16605fcbef451cc",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      },
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "eefc3aff4f3ff00b22decb479707eaeca4c0b42f557d3c5e15375887c6ba7e90",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "d160c9898d42db41d17d347a8d9876abad7821a52634683daaea4e43b8d09d3d",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "0DiZFBhPj5Q",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/0DiZFBhPj5Q.mp4/0DiZFBhPj5Q.mp4",
+    "sourceVideoSha256": "1ee4f3b06252ba67569b9cc31b46a476858835006804923b93dd4b0748310658",
+    "checkedAt": "2026-11-25T04:51:23.420550+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "c327217bf28ed7f2629e211f55f9598a062d9df58570d9937503039b07e41b61",
+      "medium-chunk-001.json": "deb24053531b1788af0c85b21af8b5d49a9268e3daf3e5d4585a7c38eb9c39c2",
+      "medium-chunk-002.json": "e577119d6a180c110bf4a4a216a743753bf0af35e343406c813ea92f687a00ef",
+      "medium-chunk-003.json": "13d9f0ddd3154fe09422d2ccebb47d004d12e09a98cb1abcb231a5ff64f75095",
+      "medium-chunk-004.json": "3b50dc3ae40ad3ffa84c0b93f4b2826eba9f7dc0aacb2303d4a14adb75c7197e"
+    },
+    "retainedTextSha256": "79f6cb1b195b3e62176421d54e8152b5676160c1348e83b5955645503ddda4d5",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "aa3e34695856483ae4a4b5adb6f74ae4116b8d8849884ce525549188b7bc7164"
+      },
+      {
+        "second": 15,
+        "file": "review-15.png",
+        "sha256": "480839b59734940e0be5906c475ae354afae123f88a38fee0b1ccac2a5c9ef9d"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "acc91c638ee8c852619689f603907a959cbd4dcb8e621eaf899bce6205ab955a"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "3c4efd3382b454153f6ac468616bf75b282c0629d324be318e8648c3dcc681c2"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "c6aa7993d81e2fe3fb400bf0acd7bc1983b2c1085cb486f5847c98ae9466e7ca"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "9840b13dd34c46a82a59718b4810bcdba7cedda433c8e0b620543175b1cbf3e6"
+      },
+      {
+        "second": 140,
+        "file": "review-140.png",
+        "sha256": "28a2e6b06144a4688817706c2be27a98a0b8f22c11788019f7319b943bed2e54"
+      },
+      {
+        "second": 146,
+        "file": "review-146.png",
+        "sha256": "da8ca05ef68b44af9c10ffccf67e5aacbc4c03e772bcd85b2b7eef32097e5b30"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 140,
+        "text": "The final complete audio interval has no detected speech in an independent full-window check. The source frames show closing credits. Its literal decoder blank-audio marker remains unchanged; no closing narration has been invented."
+      },
+      {
+        "second": 15,
+        "text": "The opening decoder silence marker remains unchanged before the interview speech. The source begins with an introduction and title sequence. Decoder markers are not words spoken by the interviewee."
+      }
+    ],
+    "reason": "All five unchanged medium.en windows read. Independent opening verifies English interview speech and independent final full-window check detects no speech. Eight spread source frames inspected including title, close-up marks, tools, paper, drawing process and credits. Literal non-speech decoder markers retained per parent editorial direction; earlier raw attempts retained unused. No tool-name or paper-name spelling repair. Three boundaries without detected silence remain approximate."
+  },
+  "boardCorrections": [
+    {
+      "second": 140,
+      "text": "The final complete audio interval has no detected speech in an independent full-window check. The source frames show closing credits. Its literal decoder blank-audio marker remains unchanged; no closing narration has been invented."
+    },
+    {
+      "second": 15,
+      "text": "The opening decoder silence marker remains unchanged before the interview speech. The source begins with an introduction and title sequence. Decoder markers are not words spoken by the interviewee."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "79f6cb1b195b3e62176421d54e8152b5676160c1348e83b5955645503ddda4d5"
+  }
+}

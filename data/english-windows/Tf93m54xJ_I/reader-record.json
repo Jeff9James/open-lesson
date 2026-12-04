@@ -1,0 +1,149 @@
+{
+  "id": "Tf93m54xJ_I",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/bmc-grade-10-science/x4e98504963be64d8:heredity-and-evolution/x4e98504963be64d8:what-drives-evolution/v/natural-selection-in-peppered-moths-in",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/Tf93m54xJ_I.mp4/Tf93m54xJ_I.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-27T21:39:13.871601+00:00",
+  "audioDuration": 191.7271875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 61836,
+      "text": "You might be familiar with the idea of evolution. That species change over time. And you can see that if you look at old bones, old fossils, how they change through the fossil record. But the obvious question is how do these species actually do that? What is the mechanism? Well, one of the major mechanisms is natural selection. So natural selection is all based on at any given point in time, there is variation in a species. There are different traits that are expressed in different ways. And many times, a lot of those variations are fine. But then you can have environmental factors which make some of those traits more favorable than others. And if those traits are more favorable to be able to survive, to be able to get food or to be able to reproduce, well then the genes that code for those traits are more likely to be passed on generation after generation. And to make this very tangible, I will give you the example of the peppered moth, which is probably the most common example when people show evidence of natural selection."
+    },
+    {
+      "startTime": 61836,
+      "endTime": 120325,
+      "text": "If you were to go to the mid 1800s in London, most of the peppered moths were the white peppered moths. There were very few black peppered moths, but there was variation. There would be some lighter ones, there would be some darker ones, and in between. Now what's interesting is between the mid 1800s and the late 1800s, you have the Industrial Revolution in London really hitting full gear. And so there was a lot of pollution in the air. And so a lot of the surfaces that the moths might rest on, like trees or the wall of a building, became darker and darker. So as where these moths could rest became darker and darker, what do you think might have happened? Well, some of you might guess. In this different environment now, as the environment has gradually changed, all of a sudden, having the traits that make you darker will be more favorable than they were even 30 or 40 or 50 years ago."
+    },
+    {
+      "startTime": 120325,
+      "endTime": 181379,
+      "text": "and the white trait, which might have been okay in the mid 1800s, now all of a sudden makes these moths very obvious to see. So if there was a bird that was looking for lunch, it would be very easy to pick off the white moths versus the black moths. And what we saw is actually by the 1900s, most of the peppered moths in London were now darker in color. And so what you had happening generation after generation is variation in the moth color. But as the background environment became darker, the ones that were white colored were easier to pick off by predators. And if they're picked off by a predator, they're definitely not reproducing and passing on their genes. And then the ones that were able to survive and pass on their genes were the darker moths. Now it's been interesting over the last 50 or so years as environmental regulations have gone into effect and the air has started to clean up in places like London, you're seeing a return of the white peppered moth. Because once again, the surfaces are no longer covered with soot. And so the variants that are lighter..."
+    },
+    {
+      "startTime": 181379,
+      "endTime": 191727,
+      "text": "in color now have a decent chance of not being spotted. And if anything, now the darker ones might have a better chance of being spotted in this cleaner environment."
+    }
+  ],
+  "manifestSha256": "0f0eddee7ed1282dc4d1cfa53dc5f3ffa4c8dcdf5edf01ea52011f7f862f11cb",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "25ff5a9a684214b5d98daff56b937aca5bf7fb3980590d39908f90da5cdbc105",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "874df0c49ac20f7bbddf2f2c7af22e240f111d0ec20112a1b5eae039466d6f02",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "8a141c6b5f0798b5757d8d6d453f9c86c6eedc356aaadf05e826c0a9a50ba5be",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "cbf7eba0a98d772ffefc7251d8a75649d1309eb90d11c5dc369d715fc8c6568b",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "6850d75876e87cdf2a338224d432c89911c0553c4df4a45cc3cbf023bc643df8",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "c3eed8b076e693047208e6fa17a06d2406bf0147bcdc13de22eea1f94436f06e",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "abd078be88d3f21114b7df6b7a125fc58f4dff79584b6a75d10d5468324e1fdc",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-003.json",
+        "rawSha256": "500d4166afb922d1fe75035ca8b042dbb0f21aa687f997d62cbcc63f79a116bd",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "9ebfd8a1ca61818825bac0cfa18e1403caabb2430e1d7f7778cf0d0802a3280c",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "Tf93m54xJ_I",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/Tf93m54xJ_I.mp4/Tf93m54xJ_I.mp4",
+    "sourceVideoSha256": "9faa54367e7423013c7f8478796b2346e2e3fae3fb4bc346e1d83ee6c66f6c58",
+    "checkedAt": "2026-11-27T21:39:13.868263+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "874df0c49ac20f7bbddf2f2c7af22e240f111d0ec20112a1b5eae039466d6f02",
+      "medium-chunk-001.json": "cbf7eba0a98d772ffefc7251d8a75649d1309eb90d11c5dc369d715fc8c6568b",
+      "medium-chunk-002.json": "c3eed8b076e693047208e6fa17a06d2406bf0147bcdc13de22eea1f94436f06e",
+      "medium-chunk-003.json": "500d4166afb922d1fe75035ca8b042dbb0f21aa687f997d62cbcc63f79a116bd"
+    },
+    "retainedTextSha256": "1771615589e306b03164e3b352ddf69e430e7c619015fddd2bcd1f289661a4c7",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-001.png",
+        "sha256": "decc6e50099f87d43d637b97cee0bc7633c358829802d139840dfd1d213e0468"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "53c55fbe58c135cc9d62a0e98a910ad5ad99524b1a2a147ca1fd7e0ce776dcb5"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "9ed73dc8b8212d7e8b46eb61fe0a0508f394d0a1ac069a5576bddc31352e5d64"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "145bac3656ad7d13e449a151837a83ae7bf030710f27925db47600df583c8205"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "02dd09520e93722ecb00fe3e0d7902a614cb613ea0b08f4e337c12492e9a6ab4"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "7d3634bd73e40f758900897d46f2c2992f4216855be87afa1069102812dc435b"
+      },
+      {
+        "second": 143,
+        "file": "review-143.png",
+        "sha256": "8db138bc983e0f2f6b75f8db04661cab280670be0c3d10f5026cbe162baf4f5a"
+      },
+      {
+        "second": 167,
+        "file": "review-167.png",
+        "sha256": "337ac8011b2cd78a9e3ab927d2357f8745fe0bc1989db5840b2a33598f7f976e"
+      },
+      {
+        "second": 191,
+        "file": "review-191.png",
+        "sha256": "b568ce59454ce8aeb84fa53b01cb5458915886186b7aed42793b663de983d114"
+      }
+    ],
+    "reason": "All four full source audio windows, nine overview frames and fullsize167 reviewed. Each unchanged medium window matches the complete natural-selection explanation, variation, pollution, predation and cleaner-environment reversal. Source wording and grammar retained. All boundaries detected silence. No text patches."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "1771615589e306b03164e3b352ddf69e430e7c619015fddd2bcd1f289661a4c7"
+  }
+}

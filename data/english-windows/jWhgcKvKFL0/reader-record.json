@@ -1,0 +1,206 @@
+{
+  "id": "jWhgcKvKFL0",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/cambridge-o-level-biology-cie/x2a084a90105205d2:transport-in-flowering-plants/x2a084a90105205d2:structure-and-function-of-transport-tissues/v/explanation-xylem-ur",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/jWhgcKvKFL0.mp4/jWhgcKvKFL0.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T22:55:16.188552+00:00",
+  "audioDuration": 75.9060625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 40000,
+      "text": "Alright, so why did the color change? Well, it turns out that plants take up water from the soil through their roots and through their roots, it goes to the stem and then it spread throughout the plant. But how does the water travel inside the plant? Well, it turns out plants have something like pipes and we have seen pipes installed in our homes which help in carrying water throughout the home, right? Similarly, plants also have these hollow pipes which are called xylem and this xylem is present in roots, it's present in leaves and stems and through the roots, water enters into the xylem, it moves up and as it"
+    },
+    {
+      "startTime": 40000,
+      "endTime": 75906,
+      "text": "goes and reaches to the leaves it starts evaporating so now more water can be drawn up from the soil through the roots and when that water reaches the leaves it evaporates so more water can be drawn up and this is how water is transported throughout the body of the plant and when we kept the cabbage leaf in the food colors that's what we saw right the water was spread throughout the leaf so over here xylem is also present in the leaves right and that is why water could be drawn up through the xylem and that's why it spreads throughout the leaf so water is transported to all parts of a plant and a tree through xylem"
+    }
+  ],
+  "manifestSha256": "a98bfb848b1466f7e8896f1d7b694c2d2ed0e80ed1193b9819bd47aeb229c539",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "9697650a9c1b33f2ce5e96a5bcc3fc9a0d3edd7f85efa31ac853fd588a3fa2d4",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "7dc76bb77cbcabf13006771dc7b67b35251c110c325d8feeefc3cbf5c3b4181b",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "56e659aaef931bb340f01a401b074e220ca0a591f8eb8c65473172407add02df",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "3c4c1ace2d43759e197900c08adc2742136531101060928eaebc0a3f7bdbec45",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "24fed74a17aea93d0e4cabc51072a9a86e076d614f1ed375c4e4809156123ff3",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "jWhgcKvKFL0",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/jWhgcKvKFL0.mp4/jWhgcKvKFL0.mp4",
+    "sourceVideoSha256": "3032c274bff03dfb69c9e051d568f897af16b9e5a39dd784b0af22f2835a21cd",
+    "checkedAt": "2026-11-28T22:55:16.188552+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "7dc76bb77cbcabf13006771dc7b67b35251c110c325d8feeefc3cbf5c3b4181b",
+      "turbo-chunk-001.json": "3c4c1ace2d43759e197900c08adc2742136531101060928eaebc0a3f7bdbec45"
+    },
+    "retainedTextSha256": "e03c16907feebbb8b839b0fb8c3a8f9925779721b3a4dfbc43d537a4105a710f",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "db331eb452a64ff65fcd1e83af6aba0f3e5e9fd2339b28095f73315642123d7f"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "f23d71b32c34d4f278a0d9a27f2ac02c1bcd3e1e295368546897ac62479660c6"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "f183c90cace0982ed82031428d89ea0b26cb2dbba31deb8ef67d4e74fa183fd5"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "0b5045a0164c3e6ba4627e16a3ffe9d5f1741bcc2230d9725e8719f0312584c4"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "e51cc76bd3a0c1ca5ce4db17b256bcd932dfae29467521ae643186dd9e8a886b"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "46517bdce40caae61e7ec8459000ce470d953b7c1794cf0f12723fa8fb9aebd1"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "8b35a87536aa5c36dac97186bacf2341d9f0cd1fbc37db283ea0e8f3c311f23b"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "373312666694fa14986b3462781844d2bc34e9042ee8bdded45cf05fac56d3f9"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "b515b2da29e93251c8085fc741a1e8144ae022a57de9364e0cfb32facab3ec0e"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "a48b29e3af105827d2c3fb7cb4f87c6efc93cdc382bebae4984074086bf861fd"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "7756c66c303b875caee75a66f62e7a5e162c05b1f3c2fd2f9a2a3c33373cdd27"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "d758c5edc42c0506d39426b2c4b108d4cbe40003dcca4c88930f7595d42eaf56"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "92907e82f2d58024621f1a18f43e40b2ac4b90118ff0b903697b4a52d583170b"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "97caec6331a64f630f937363885a882fb2666e29c24b66f23a867f6833fbb04b"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "9cd0d85214f429b0bc15baf8f5087d14ca751bd9de1f96be9540bfd126250ec6"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "107d8044946ae7b0c1f90b87d7476f3eec0addea618ab46e68072abdc760bef9"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "86ed6e1664131cdec4ec47aee9f91bdaa44becfe73a65667011ccc7ac648c8d7"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "d5d9b43db498e95f8fce8e5252f8809210c71e726d6f394102cc82e23b695be1"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "7219c03612577605f4ada3479a5c4abe52c47cc313e1de6bc862308f76179c1b"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "d788807ecd333274a2df036fd3c5e241aa1c4c7a7c736a9dedb71f98710f6d1f"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "4a0310187420a4133dfdfcd50e33795187b63294994f7d6aae8679d16bdc5eb4"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "56fd48bd190345422c34f5b76dfc6314337f1318567ab8a62f4b5a1dd2096bb0"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "bd5fc1b2cd459d7cf959254ffdb83a2dc2047f8a657db0b5ee3af6e38326a64f"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "7dfe62bab2de047433732870bd2e05155b11f16b90382242d33de3ed88a57618"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "0846e21876174629cfc5b7a57b758680d01b555694131baecdf905845817654a"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "a9e9fb7379dfcc75fa0db7f59c8b4d0123da513e92f31a3f72cca13bbb2e9e10"
+      }
+    ],
+    "reason": "Full 75.9060625-second source audio independently rendered and compared with both complete unchanged turbo windows. Full explanation, technical term xylem, direction of transport, evaporation cycle and cabbage food-colour demonstration match. Narrow approved caveat: first raw window omits the non-instructional repeated in and which in the household-pipe analogy. No instructional clause or technical term is missing. Twenty-six source frames at three-second intervals inspected, including plant roots/stem, hollow xylem diagram, moving-water animation and coloured cabbage. Raw windows wholly unchanged, no text patches. Both windows use first-choice large-v3-turbo-q5_0; no alternatives attempted."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "e03c16907feebbb8b839b0fb8c3a8f9925779721b3a4dfbc43d537a4105a710f"
+  }
+}

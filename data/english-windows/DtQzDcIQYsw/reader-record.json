@@ -1,0 +1,121 @@
+{
+  "id": "DtQzDcIQYsw",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/statistics-tx/x2d551a71b7f6c307:variability-probability-and-random-variables/x2d551a71b7f6c307:conditional-probability-and-independence/v/independent-events-example-test-taking-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/DtQzDcIQYsw.mp4/DtQzDcIQYsw.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-23T20:34:06.461727+00:00",
+  "audioDuration": 236.0540625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60357,
+      "text": "On a multiple choice test, problem 1 has 4 choices and problem 2 has 3 choices. That should be choices. Each problem has only one correct answer. What is the probability of randomly guessing the correct answer on both problems? Now, the probability of guessing the correct answer on each problem, these are independent events. So let's write this down. The probability of correct on problem number 1 is independent. Or let me write it this way. Probability of correct on number 1 and probability of correct on number 2 on problem 2 are independent. Which means that the outcome of one of the events of guessing on the first problem isn't going to affect the probability of guessing correctly on the second problem. Independent events. So the probability of guessing on both of them, so that means that the probability of being correct on guessing correct on 1 and number 2 is going to be equal to the product of these probabilities."
+    },
+    {
+      "startTime": 60357,
+      "endTime": 119523,
+      "text": "And we're going to see why that is visually in a second. But it's going to be the probability of correct on number 1 times the probability of being correct on number 2. Now, what are each of these probabilities? On number 1, there are 4 choices. There are 4 possible outcomes and only one of them is going to be correct. Each one only has one correct answer. So the probability of being correct on problem 1 is 1 fourth. And then the probability of being correct on problem number 2. Problem number 2 has 3 choices. So there's 3 possible outcomes. And there's only one correct one. So only one of them is correct. So probability of correct on number 2 is 1 third. Probability of guessing correct on number 1 is 1 fourth. The probability of doing it on both of them is going to be its product. So it's going to be equal to 1 fourth times 1 third, which is 1 twelfth. Now, to see kind of visually why this makes sense, let's draw a little chart here. And we did a similar thing for when we thought about rolling two separate dice. So let's"
+    },
+    {
+      "startTime": 119523,
+      "endTime": 178659,
+      "text": "Let's think about problem number one. Problem number one has four choices, only one of which is correct. So it has four choices. So it has incorrect choice one, incorrect choice two, incorrect choice three, and then it has the correct choice over there. So those are the four choices. They're not necessarily going to be in that order on the exam, but we can just list them in this order. Now problem number two has three choices, only one of which is correct. So problem number two has incorrect choice one, incorrect choice two, and then let's say the third choice is correct. It's not necessarily in that order, but we know it has two incorrect and one correct choices. Now, what are all of the different possible outcomes? We can draw a little bit of a grid here, all of these possible outcomes. Let's draw all of the outcomes. Each of these cells or each of these boxes in a grid are a possible outcome. You're just guessing. You're randomly choosing one of these four. You're randomly choosing one of these three."
+    },
+    {
+      "startTime": 178659,
+      "endTime": 236054,
+      "text": "So you might get incorrect choice 1 on problem number 1 and then incorrect choice 1 on problem number 2. That would be that cell right there. Maybe you get problem number 1 correct, but you get incorrect choice number 2 in problem number 2. So these would represent all of the possible outcomes when you guess on each problem. And which of these outcomes represent getting correct on both? Well, getting correct on both is only this one. Correct on choice 1 and correct on problem number 2. And so that's one of the possible outcomes. And how many total outcomes are there? There are 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12. 12 possible outcomes. Or since these are independent events, you can multiply. You see that there are 12 outcomes because there are 4 possible outcomes. For problem number 1 times the 3 possible outcomes for problem number 2. And that's also where you get 12."
+    }
+  ],
+  "manifestSha256": "f21fec35860576e21b3246fc4532eaa34c7086833d7f19ee8c9c76da38c05dd5",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "15f940f559bf0ae5e13b535e7ece48a414bc63caf0b8afc2eaedde1a7e923a2a",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "510c5a2d892cefea6375aa70c20a8b39b462d97addc9fafb1737e9d3a6ca9a69",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "7768aec6e4f316e99d64996f1bc028ef9ab89ab851b504e9ffb25b84a52b78a1"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "7a52489918974c9cb0a109896ad6b72960c9f643166fbcc7433cc48c549bac4c",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "e9e8989be275434740d85bb1520e47c275473fe919cfb96bffe9818d4e5e5afe"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "e4bf629a5223f3301d26383ea968614bb02da9cdc1861b6b20a225cec173a37e",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "d9e05a97cdf5f073c20b745bfde75bd2f40072a86f766ffaf9dad8f6f9fe21c0"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "ccfdcf692b5a383537455df9756b152de7fb710406853e040536795a5d051ae7",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "80702cb6f298591dab5a582519bff307005685ba34e73fdfef135909861c1159"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "DtQzDcIQYsw",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/DtQzDcIQYsw.mp4/DtQzDcIQYsw.mp4",
+    "sourceVideoSha256": "599a71257228285bf1c5de47214ebe3e8069fca5590bd8dd8b84016e245b2a81",
+    "checkedAt": "2026-11-23T20:34:06.453715+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "510c5a2d892cefea6375aa70c20a8b39b462d97addc9fafb1737e9d3a6ca9a69",
+      "local-chunk-001.json": "7a52489918974c9cb0a109896ad6b72960c9f643166fbcc7433cc48c549bac4c",
+      "local-chunk-002.json": "e4bf629a5223f3301d26383ea968614bb02da9cdc1861b6b20a225cec173a37e",
+      "local-chunk-003.json": "ccfdcf692b5a383537455df9756b152de7fb710406853e040536795a5d051ae7"
+    },
+    "retainedTextSha256": "076c56486f27296c313910f3d41924017902f98f7b31b43c86b33ce0cb5e1c62",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "b6ecc82317542c11e45041b108db64aca193c73581a729ab43b7539874595d36"
+      },
+      {
+        "second": 55,
+        "file": "review-55.png",
+        "sha256": "b43eb1030b965fb06797a34f5d1aabad7eade3260f4fb2a9fa90354b97b014a9"
+      },
+      {
+        "second": 110,
+        "file": "review-110.png",
+        "sha256": "5ba938f4cc003a802d754a39c2aa9c3e28c47e02c14b5222f8bdb37b93d1c6b1"
+      },
+      {
+        "second": 170,
+        "file": "review-170.png",
+        "sha256": "ad5a54d94d048c94aa18e50c2373368efa8f836f055aeb1e53faaed18b668d41"
+      },
+      {
+        "second": 233,
+        "file": "review-233.png",
+        "sha256": "ff41effb019f551080d6968517bd52878fce221f04665700d704900e42886e05"
+      }
+    ],
+    "corrections": [],
+    "reason": "Read all four complete English outputs covering236.0540625seconds. Inspected five spread source frames and enlarged233second final board. Retained output describes two independent test guesses, product1/4 times1/3 equal1/12 and a4by3 outcome grid with one both-correct cell, matching the source board. No extra notation correction needed. Every raw word and window boundary remains unchanged."
+  },
+  "boardCorrections": [],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "076c56486f27296c313910f3d41924017902f98f7b31b43c86b33ce0cb5e1c62"
+  }
+}

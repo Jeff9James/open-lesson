@@ -1,0 +1,311 @@
+{
+  "id": "-fn_po6VGm4",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/revision-term-1-mh-math-class-10/x041ca11815640a3a:week-3/x041ca11815640a3a:circle/v/theorem-of-division-of-chords",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-fn_po6VGm4.mp4/-fn_po6VGm4.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T00:34:07.417261+00:00",
+  "audioDuration": 426.6666875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59395,
+      "text": "Look at these two random lines intersecting in a circle. What if I told you no matter how you draw them, they hide a secret geometrical fact. Let us give different colors to these lines for our better understanding. If you take the two pieces of the first line and turn them into the sides of a rectangle and then do the exact same thing with the two pieces of the second line. Both these rectangles will have the exact same area every single time. Yes, that's correct. Let us understand this theorem which is called the theorem of intersecting codes. Now the codes can intersect internally or externally. So let us first look at the theorem of internal division of codes. If we have a circle where two codes"
+    },
+    {
+      "startTime": 59395,
+      "endTime": 120055,
+      "text": "AB and CD intersect internally at point E. Then this theorem says that if two ports of a circle intersect each other in the interior of the circle, then the product of the lengths of the two segments of one code is equal to the product of the lengths of the two segments of the other code. That is AE into EB is equal to CE into ED. Now let us see the proof of this theorem. So what is given to us is ports AB and CD intersect at point E internally. We need to prove that AE into EB is equal to CE into ED. Let us join AC and DB so that we have two triangles here. Now we are going to use the similarity of triangles to prove this theorem. So in triangle ACE and triangle BEB this angle"
+    },
+    {
+      "startTime": 120055,
+      "endTime": 180285,
+      "text": "AEC is equal to this angle DEB. These two angles are congruent because they are vertically opposite angles, right? Also, this angle CAE is equal to angle BDE because these are the angles inscribed in the same arc. This is the arc BC which inscribes both of these angles. So, CAB is equal to CDB. Therefore, these two triangles are similar by AA similarity, angle-angle similarity. Now, as per corresponding sides of similar triangles, we get AE upon DE is equal to CE upon BE. Now, if we cross multiply this, we get AE into BE is equal to CE into DE. That's what we needed to prove. We can also rephrase this theorem in another way as well. So, let us look at that."
+    },
+    {
+      "startTime": 180285,
+      "endTime": 239676,
+      "text": "So, point E divides the code AB into segments AE and EB. Correct. And AE into EB will be the area of the rectangle having sides AE and EB. Similarly, E divides CD into CE and ED. And CE into ED will be the area of the rectangle having sides CE and ED. And we have already proved that AE into EB is equal to CE into ED. So, the theorem of internal division of codes can also be stated like this. If two codes of a circle intersect in the interior of the circle, then the area of rectangle formed by the segments of one code is equal to the area of similar rectangle formed by the other code. Now, let us look at theorem of external division of codes. So, in this circle, codes AB and CD are intersecting in."
+    },
+    {
+      "startTime": 239676,
+      "endTime": 300033,
+      "text": "externally at E. If sequence containing codes AB and CD of a circle intersect outside the circle in point E then AE into BE is equal to CE into BE. So this is what we are given that two ports are intersecting outside the circle at point E and that's what we need to prove. Once again we are going to do some construction we'll join AD and EC. Now we'll look at two triangles triangle ADE and triangle CBE. Here first of all angle AED and angle CEB. This is a common angle so it's equal. Then angle DAE. DAE. This one and angle BCE."
+    },
+    {
+      "startTime": 300033,
+      "endTime": 359869,
+      "text": "this one. These are again equal or congruent because these are angles inscribed in the same arc BD. So once again by angle angle similarity we get that these two triangles are similar and by corresponding sides of similar triangle property we get that AE upon CE is equal to DE upon BE. Now let's cross multiply these we get AE into BE is equal to CE into DE. Let us put these theorems to test with a real problem. So we are given that code AB and CD intersect each other point E. If AE is 6 units, EB is 4 units, CD is 11 units. We need to find DE. By theorem on intersecting codes we know that AE into EB is equal to CE into DE. Now AE into EB is"
+    },
+    {
+      "startTime": 359869,
+      "endTime": 419967,
+      "text": "6 into 4 that is 24 minutes. Let DE be x then since CD is 11 CE will be 11 minus x. Now 24 is equal to x into 11 minus x. Let's multiply this. It will be 11x minus x square minus 24 equal to 0 or x square minus 11x plus 24 equal to 0. Now this is a quadratic equation so we are going to factorize it. We are going to use middle term splitting over here. Negative 8 into negative 3 is 24 positive 24 and negative 8 minus negative 3 gives us negative 11. So we can write it as x square minus 3x minus 8x plus 24 equal to 0. That's x minus 3 x minus 8 equal to 0. Either x minus 3 is equal to 0 or x minus 8 is equal to 0. So x is equal to 3 or 8. Now x is is BE."
+    },
+    {
+      "startTime": 419967,
+      "endTime": 426667,
+      "text": "That is what we needed to find. So, DE is either 3 or 8 L."
+    }
+  ],
+  "manifestSha256": "2a808a9f62d28f2d58b430e150bf80c19b87a6e143a5148b41b5ef7df18dfc7a",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "60cc49b58366d022478cbd30e133803bfbfbadbd197e5773495b53522d82d37a",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "f902f8c3582a79ee0d82b6b7d27c7d15bc0e5a841c433ee4ee0a2f6e687d9a46",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "f1f5cc9f83d72a7c1bebd7aa54300d56d72650ee5a6d2069cf66068ad5bddcde"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "baaa29151eb3e79bf0cce85917403807253fcc7da216c942bcd0ac190deb7de5",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "c6935f4976b870471260f8fba9a24afc902585e58f4c533f522a91ed840dc0b8"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "1028a685a7bbebbefce614a9a4ddd6f1c775d7d74436efa271770a3a7da19caa",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "99579b2ee04fbddd15f95eeb1a6d60fc306632159e1daaf489514775168e14c9"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "f80546fbe5e806356f57aadf03608a466232f65804e04e15d7438c2adde4af88",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "332edab64398e874e7cbb426734f502ca13ce0d2e63309d4c55cc5fb12a70e26"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "6c6ac51b84229019138267cc43ea7e72cc61ec45365a2300ac26a8b33ab57052",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "678b2e1b574a9325cfd1f0ccee495e9cf980f05f4d3a3698f59d12ff71246777"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "ba61260da9672ec34d396b9a03cdb29b8db21b670239ba42b75ddd07ccff8767",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "1d3e750b7ae2f4aa34fae21f0e1457f5002bccb68e4ef3266ab75b8766545808"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "6a27afc1404ce0be729cd84e5660f590a9c3ac37363661f4fd4b6612e28459af",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "3c15ffd5feeb6b6b7e45507742387845ddb37711cd19de21a81e9b2a54eb600d"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "23b2c67b0e447429653f40eb5db09a86a1739187953e58cc6c6d54db540d6667",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "c7c4e5865e794ab4b2f6315f2836f005b451ca482b369ba608745a3cc9eaeb12"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-fn_po6VGm4",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-fn_po6VGm4.mp4/-fn_po6VGm4.mp4",
+    "sourceVideoSha256": "10452b38ac826a8be90548cedea741d664d0afd69c6921adfaaf32c5a53a90ae",
+    "checkedAt": "2026-11-26T00:34:07.404534+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "f902f8c3582a79ee0d82b6b7d27c7d15bc0e5a841c433ee4ee0a2f6e687d9a46",
+      "local-chunk-001.json": "baaa29151eb3e79bf0cce85917403807253fcc7da216c942bcd0ac190deb7de5",
+      "local-chunk-002.json": "1028a685a7bbebbefce614a9a4ddd6f1c775d7d74436efa271770a3a7da19caa",
+      "local-chunk-003.json": "f80546fbe5e806356f57aadf03608a466232f65804e04e15d7438c2adde4af88",
+      "local-chunk-004.json": "6c6ac51b84229019138267cc43ea7e72cc61ec45365a2300ac26a8b33ab57052",
+      "local-chunk-005.json": "ba61260da9672ec34d396b9a03cdb29b8db21b670239ba42b75ddd07ccff8767",
+      "local-chunk-006.json": "6a27afc1404ce0be729cd84e5660f590a9c3ac37363661f4fd4b6612e28459af",
+      "local-chunk-007.json": "23b2c67b0e447429653f40eb5db09a86a1739187953e58cc6c6d54db540d6667"
+    },
+    "retainedTextSha256": "7c791b742e97537d558a5957b506cc39d15f112e2a7e4bd2495ff5c7ba520bf8",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "b0488bcf13d900bb9352a9f16212cb1f074b78f743110dbf0c35b597d0c55749"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "e3ccb771f95168184b4e26ea8f6548ad27d14f087e7e37ae547bbef9a36ea673"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "faed77194841533ce203f33dab834423066c97439ceee423eee30660d83f0874"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "529827d5b8c5c9a27ed553f77022504590b535aec9f3ba00c2791a61e23de477"
+      },
+      {
+        "second": 80,
+        "file": "review-80.png",
+        "sha256": "7b1388241ac149fbd63851fa28a18ba170db95a2bcf16c3e0d6d4a2e0d06aad7"
+      },
+      {
+        "second": 100,
+        "file": "review-100.png",
+        "sha256": "c0cf12ea3a6669099ba67d7c1b42b66caf68cf4b356bfc16ba92f3b073b76b95"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "50a70cf9dbba2f6cfa61815a8a23fd0bd76dc135a7be3ad3d4e80b0a5cb2e2ea"
+      },
+      {
+        "second": 140,
+        "file": "review-140.png",
+        "sha256": "864d735e63a48aa015fcb8156826d93bcc8b4595c927d09a1429fd5826e5bcda"
+      },
+      {
+        "second": 160,
+        "file": "review-160.png",
+        "sha256": "65ed8d65d5f7dbb643ecbdb13afafa40794252dddf628d2e52a651bab38e4198"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "172effa73c81f5b3b1e96e20fc0543553874478586e789f6ea7841f94c64d18d"
+      },
+      {
+        "second": 200,
+        "file": "review-200.png",
+        "sha256": "01e7b02fb9be0391fe147e19728477ed54b1e526907bad4a823b5db2ec419647"
+      },
+      {
+        "second": 220,
+        "file": "review-220.png",
+        "sha256": "144533f22588f1b9b947c007b4d693b56b707e2ba5244e8790335d210de4c4c8"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "dfd1e44482a9b7fa54ead1bbe65d5d984fcae3f8259dfdcea24dd8c9cf231cc5"
+      },
+      {
+        "second": 260,
+        "file": "review-260.png",
+        "sha256": "3facfcf0969bf28ff910e9cba90f2e2b9ce1dc1e62b42f10f5f6319e0d7c648c"
+      },
+      {
+        "second": 280,
+        "file": "review-280.png",
+        "sha256": "c77ad758741290b7e25627e4c15b9b0648faefe370b5a2042ed0619059f9b4cd"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "ebe87b4a00102d740637268ccf5dcf7743e7f799d27b91f8eb50bb4ed75f860b"
+      },
+      {
+        "second": 320,
+        "file": "review-320.png",
+        "sha256": "5593956c6e4c8cea6f8cdf9ed1bee07e433790051cc3c9ae80a9ed0d7431e4b6"
+      },
+      {
+        "second": 340,
+        "file": "review-340.png",
+        "sha256": "5e8dfcf9fce9218e74be4d6e2954944a10ed3c6bd51cd1790fbc085b32bf3f18"
+      },
+      {
+        "second": 360,
+        "file": "review-360.png",
+        "sha256": "286a3029ddf4927c8208b69d423ab986436039a3e2a571a0e90451d4ca3477f6"
+      },
+      {
+        "second": 380,
+        "file": "review-380.png",
+        "sha256": "5e09c112dbb304b40cb1ad1a87cc1fb5824cc96292b49b90d0657014dd9ebd92"
+      },
+      {
+        "second": 400,
+        "file": "review-400.png",
+        "sha256": "20772a3e5c2a4837cea1a3d4880ad53f90f5513ea02ccf363daa4eaab2d95d03"
+      },
+      {
+        "second": 420,
+        "file": "review-420.png",
+        "sha256": "453b642a2ea419a5ce0642399b2b38a74ca1e58f491f8d3aefc703e82b09d8ff"
+      },
+      {
+        "second": 426,
+        "file": "review-426.png",
+        "sha256": "7e428e23aef5629ac12725f204377110a966cd41958dee7108292c49492da858"
+      }
+    ],
+    "sourceConflictNote": {
+      "attributionOnly": true,
+      "noChoiceMade": true,
+      "summary": "These notes preserve the source theorem, diagram labels and written proof separately from the unchanged generated audio text. They are not an independently validated replacement proof. Read the frame-cited symbols where audio recognition gives different words or letters.",
+      "statements": [
+        {
+          "second": 80,
+          "text": "The source title is Theorem of Intersecting Chords. It states the internal-division result for chords AB and CD intersecting at E inside the circle: AE \u00d7 EB = CE \u00d7 ED. The generated text repeatedly recognizes chords as codes or ports; it remains unchanged below."
+        },
+        {
+          "second": 160,
+          "text": "The internal proof joins AC and DB. The board shows angle AEC congruent to DEB as vertically opposite angles, angle CAE congruent to BDE as angles inscribed in the same arc, triangle CAE similar to triangle BDE by AA, and AE / DE = CE / BE. These are the written labels, kept separate from the raw triangle-name recognition."
+        },
+        {
+          "second": 220,
+          "text": "The source restates the products as areas of rectangles whose side lengths are AE and EB, or CE and ED. Its opening animation illustrates these two equal rectangle areas."
+        },
+        {
+          "second": 320,
+          "text": "For the external case, the board specifies secants containing chords AB and CD meeting outside the circle at E, and writes AE \u00d7 BE = CE \u00d7 DE. It joins AD and BC, compares triangles ADE and CBE, and writes AE / CE = DE / BE. These visible symbols differ from some of the raw audio letters, including the external-case product and construction; no raw paragraph has been repaired."
+        },
+        {
+          "second": 426,
+          "text": "The worked example gives AE = 6, EB = 4, CD = 11 and asks for DE. The source computes AE \u00d7 EB = 24, sets DE = x and CE = 11 - x, then writes x(11 - x) = 24, x\u00b2 - 11x + 24 = 0, x\u00b2 - 3x - 8x + 24 = 0, and (x - 3)(x - 8) = 0. Its final written answers are DE = 3 or DE = 8. This preserves the displayed quantity 24 and target DE separately from raw recognition such as minutes and BE; it adds no new answer."
+        }
+      ]
+    },
+    "reason": "All8complete unchanged turbooutputsread. IndependentEnglishp0.999688.23spreadframes/full160320426inspected.7internalcutssourcesilence. Attributiononlynotes preserve sourcechordterm, products, constructions, triangles, ratios, examplepolynomial and finalDEanswers separatefromrawmisrecognitions. No addedanswers or independentvalidation."
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "noChoiceMade": true,
+    "summary": "These notes preserve the source theorem, diagram labels and written proof separately from the unchanged generated audio text. They are not an independently validated replacement proof. Read the frame-cited symbols where audio recognition gives different words or letters.",
+    "statements": [
+      {
+        "second": 80,
+        "text": "The source title is Theorem of Intersecting Chords. It states the internal-division result for chords AB and CD intersecting at E inside the circle: AE \u00d7 EB = CE \u00d7 ED. The generated text repeatedly recognizes chords as codes or ports; it remains unchanged below."
+      },
+      {
+        "second": 160,
+        "text": "The internal proof joins AC and DB. The board shows angle AEC congruent to DEB as vertically opposite angles, angle CAE congruent to BDE as angles inscribed in the same arc, triangle CAE similar to triangle BDE by AA, and AE / DE = CE / BE. These are the written labels, kept separate from the raw triangle-name recognition."
+      },
+      {
+        "second": 220,
+        "text": "The source restates the products as areas of rectangles whose side lengths are AE and EB, or CE and ED. Its opening animation illustrates these two equal rectangle areas."
+      },
+      {
+        "second": 320,
+        "text": "For the external case, the board specifies secants containing chords AB and CD meeting outside the circle at E, and writes AE \u00d7 BE = CE \u00d7 DE. It joins AD and BC, compares triangles ADE and CBE, and writes AE / CE = DE / BE. These visible symbols differ from some of the raw audio letters, including the external-case product and construction; no raw paragraph has been repaired."
+      },
+      {
+        "second": 426,
+        "text": "The worked example gives AE = 6, EB = 4, CD = 11 and asks for DE. The source computes AE \u00d7 EB = 24, sets DE = x and CE = 11 - x, then writes x(11 - x) = 24, x\u00b2 - 11x + 24 = 0, x\u00b2 - 3x - 8x + 24 = 0, and (x - 3)(x - 8) = 0. Its final written answers are DE = 3 or DE = 8. This preserves the displayed quantity 24 and target DE separately from raw recognition such as minutes and BE; it adds no new answer."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "7c791b742e97537d558a5957b506cc39d15f112e2a7e4bd2495ff5c7ba520bf8"
+  }
+}

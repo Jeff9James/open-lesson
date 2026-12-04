@@ -1,0 +1,258 @@
+{
+  "id": "sz5ZNx8csGo",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:matrices-ncert-new/x6f66cbee9a2f805b:multiplication-by-a-matrix/v/associative-property-matrix-multiplication-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/sz5ZNx8csGo.mp4/sz5ZNx8csGo.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T13:42:14.319723+00:00",
+  "audioDuration": 363.0208125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 29448,
+      "text": "What I want to do in this video is show that matrix multiplication is associative. At least I'll show it for 2 by 2 matrices. And what I do in this video, you can extend it to really any dimension of matrices for which of the matrix multiplication is actually defined. So, let's look at three matrices. So, let's say this first matrix is A, B, C, and D. And the second matrix is E, F, G, H. And then finally, this third matrix is I, J,"
+    },
+    {
+      "startTime": 29448,
+      "endTime": 60047,
+      "text": "And that's not the imaginary unit I, just letter I. And this isn't E, this is just the letter E. J, K and L. And I want to look at two scenarios. So let me actually just copy and paste this. So copy and paste. So I want to look at this scenario where first I multiply the orange and the yellow matrix. And I multiply that times the purple matrix. And then another scenario where first I multiply the yellow and the purple and multiply that times the orange."
+    },
+    {
+      "startTime": 60047,
+      "endTime": 90266,
+      "text": "And if these two products are based on which ones I do first, come out the same, then I've just shown that at least for three 2x2 matrices, that matrix multiplication is associative. If we already seen that it's not commutative, let's see whether it's associative. And actually, I'll give you the punchline, it is. But let's work through it. And I encourage you to actually pause the video yourself and try to work through it with these letters and then see if you got the result that I just said that you should be getting. All right."
+    },
+    {
+      "startTime": 90266,
+      "endTime": 119381,
+      "text": "So let's multiply these first two. So this product, I'm going to make it a little bit big. So it's going to be AE plus BG, then AF plus BH, and then it's going to be CE plus DG, and then finally it's going to be CF plus DH. And we're going to multiply it times the matrix, the matrix I, J, K, and L. And what does this give us? And I'll just give us some space to do this with. So this will give us, let me give myself an ample amount of space. So it's going to be this stuff times I. Oh,"
+    },
+    {
+      "startTime": 119381,
+      "endTime": 152228,
+      "text": "So we could write this as, actually, let me just distribute the I. IAE plus IBG plus this stuff times K plus K AF plus KBH. I'm already going to run out of space here. So let me clear this. Let me just keep going. And then we're going to multiply this. Essentially, we're going to consider this row and this column, first row, second column. And so you are going to have JAE plus JBG plus LAF plus LBH. So these matrices are bigger than I expected they would be. and then you're going to have over here, you're going to have this times this plus this times this."
+    },
+    {
+      "startTime": 152228,
+      "endTime": 180721,
+      "text": "So, ICE+IDG+KCF+KDH. And then finally, this times this, plus this plus this, or this times that, plus this times that. So, JCE+JDG+LCF+LDH. Alright? Now see if we can power through this one over here. So, what is this product going to be? This product, if I multiply by these two first, it's going to be EI+FK and EJ,"
+    },
+    {
+      "startTime": 180721,
+      "endTime": 210678,
+      "text": "No, not plus. This is the next entry. EJ plus FL. Then we have GI plus HK. And then finally, we have GJ plus HL. Then it's all going to be multiplied times A, B, C, D. A, B, C and D. And I'm going to need some real estate to do this. So let me do it down here. I'll do it in green. So let me do a little arrow to show... Or actually, I can just scroll over a little bit. That actually might work out better. So what am I going to get? So A..."
+    },
+    {
+      "startTime": 210678,
+      "endTime": 239051,
+      "text": "times this plus b times this. So AEI plus AFK plus BGI plus BHK. Then you're going to have this row and this column. So it's AEJ plus AFL plus BGJ plus BHL. Close the brackets. Now you're going to have C times this plus D times this. So CEI plus C FK plus DGI plus DHK. And then finally home stretch C times that plus D times this. So CEJ plus CFL."
+    },
+    {
+      "startTime": 239051,
+      "endTime": 271785,
+      "text": "And then you're going to have plus D, GJ plus DHL. Now are these two things equivalent? Well, let's look at entry by entry. So IAE, this is equivalent to AEI because we know scalar multiplication is commutative. Now IBJ or IBG, you see it there and you see it there. KAF, you see it there. And this is the same thing as AFK. And then KBH, this is the same thing as BHK. And you can go entry by entry. Actually, let's just do that. I'll do that really fast. So let's do. So I CE is the same thing as CEI."
+    },
+    {
+      "startTime": 271785,
+      "endTime": 298957,
+      "text": "IDG is the same thing as DGI. KCF is the same thing as CFK. KDH is the same thing as DHK. And we go to the second column. JAEAEJ. JBG is the same thing as BGJ. LAF is the same thing as AFL. And LBH is the same thing as BHL. And then finally, JCE is the same thing as CEJ."
+    },
+    {
+      "startTime": 298957,
+      "endTime": 329757,
+      "text": "J D G is the same thing as D G J L E F L E F or is that L C F? Let's see LDH is this right over here. And so this one must be an L C F, which is the same thing as C F L is this one right over here and L C F. Let me make sure because that would throw a major monkey wrench into the whole operation. So this entry right over here is going to be, we get that from multiplying the second row times the second column and we're going to get"
+    },
+    {
+      "startTime": 329757,
+      "endTime": 363021,
+      "text": "We get JCE + JDG and then we have LCF. Yeah, that's LCF + LDH. And so you will see that these two quantities are the same. It doesn't matter if I multiply the first two first and then multiply by the third or multiply the second and third and then multiply by the first. Now once again, this is the associative property. I'm keeping them essentially in the same order. Order matters but as we see, we can associate these. We can do the first two first or we can do the second two first."
+    }
+  ],
+  "manifestSha256": "7ef76fa1711250418c9f1662ce2fc9ff47011f04b895db3fcd4710f1723e63b5",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "26fee59df1d65b2a10572df5be2a1c426e71c8e022f64e2b8d8ec68566cba1ad",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "96a2390c6ff3bba3bb0e129e30fb53816e846ec1f8e4fb5a22c8cf404ec2ba2c",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "d2caa87557c660f41fddcee83959fb394f6b53c60fe93243c13d7db6482773ac"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "93508939d93052a774052dcc35e9861b2ff9965c5ef26f9c9e47ba2cd6c534ae",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "4fbafe34e1c4d1a73f782dd9bf2d52ca82fc76e9d5d73c2fa063ec0c73d1d12a"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "2091c784fc17d4f7e20bbafe0ad02eb3ba5a432e8ad9a6fbdf9bf99707b50f6f",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "da6717e76c1a1e8c0421bca4bdac5f5e151e4b4b847f7471a7732729429c8783"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "8681e18276543c90d4c6f8ca704708755a869d93dd23b45c15089a4652fd9de4",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "2bc860d164642b5d5bc3fdeb9874ae5c39606da063d968a6f33dbcfba96ec151"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "cd4bf536f4eba7cc151fda51d73f6aa13ed03a67a4e8f7d749ba738fb67385f1",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "77ebe2dd93642dad6b3c04db412e89ccf704bbdac110e1ee89e4e61a586d06a9"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "53a8d890ce5c94943f1c6dd48de40b06a087e2dcd90144b290e5805dae601a51",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "91b3302fa1bfe7c53fb2c8b8f495c25dade65a30381222b6efb7c6b642aa9c23"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "4b35719dc0eeaa6de27eaf7335da42edba1b170d5d7d41d8a541f3d39594de57",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "aec5c903e26854cd3854b252e521bd1edef7e19c2b86f28244785a15bbeb0c0a"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "ee5a96bd898d0af74b4de24d680cdf20836c477aa3a69e68ca27874d38b99c06",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "0839819b15f907b3a87094317494c1d688380dc17fd79a7d9c012c3248ce3b81"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "8dac8e8b5ff73895e73ec308718617d53e178699d7a769bec840c3c7c9aba0f2",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "f2500d7ff493ec758b7ac62f197fe63cae719291feeb1c4d5c86cc0b401995f6"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "3d6cd6086b404f648f518e797849b853331b58d6a0db3668f6494cde414bc540",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "61d904a77cb95171b79507dae7160b475b529b5391207497888ae89c5c784fb2"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "ba5f5c8adcb55d0064bf538dbe5402a2aff2c62ae7c7b8fb6f90015a2fcf6ac5",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "4d5f6ef93927b04ef5569af79fbdb58367d08cbafd032d7863d207c1b0765f75"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "6f3cfebba0b2413eb39aef139270509d8e239e23bdf04a0923525a5450bd27a0",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "5c0f71216e77682fd36084082f2bb1f1378da9ca30517faa723c557ce2658158"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "sz5ZNx8csGo",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/sz5ZNx8csGo.mp4/sz5ZNx8csGo.mp4",
+    "sourceVideoSha256": "560b40af6a35a320541338970b38835eba0da0c7f70e183ba5c2c02a386ffe2d",
+    "checkedAt": "2026-11-24T13:42:14.307948+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "96a2390c6ff3bba3bb0e129e30fb53816e846ec1f8e4fb5a22c8cf404ec2ba2c",
+      "local-chunk-001.json": "93508939d93052a774052dcc35e9861b2ff9965c5ef26f9c9e47ba2cd6c534ae",
+      "local-chunk-002.json": "2091c784fc17d4f7e20bbafe0ad02eb3ba5a432e8ad9a6fbdf9bf99707b50f6f",
+      "local-chunk-003.json": "8681e18276543c90d4c6f8ca704708755a869d93dd23b45c15089a4652fd9de4",
+      "local-chunk-004.json": "cd4bf536f4eba7cc151fda51d73f6aa13ed03a67a4e8f7d749ba738fb67385f1",
+      "local-chunk-005.json": "53a8d890ce5c94943f1c6dd48de40b06a087e2dcd90144b290e5805dae601a51",
+      "local-chunk-006.json": "4b35719dc0eeaa6de27eaf7335da42edba1b170d5d7d41d8a541f3d39594de57",
+      "local-chunk-007.json": "ee5a96bd898d0af74b4de24d680cdf20836c477aa3a69e68ca27874d38b99c06",
+      "local-chunk-008.json": "8dac8e8b5ff73895e73ec308718617d53e178699d7a769bec840c3c7c9aba0f2",
+      "local-chunk-009.json": "3d6cd6086b404f648f518e797849b853331b58d6a0db3668f6494cde414bc540",
+      "local-chunk-010.json": "ba5f5c8adcb55d0064bf538dbe5402a2aff2c62ae7c7b8fb6f90015a2fcf6ac5",
+      "local-chunk-011.json": "6f3cfebba0b2413eb39aef139270509d8e239e23bdf04a0923525a5450bd27a0"
+    },
+    "retainedTextSha256": "db33d751103d8de1e7c0be1b523fdd2d7c38c1f97a4c65bee9cb3e929fc5e2ad",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "3bb3b94c8e90885078b3b8f7fff566945d31a3f3324d8d5b7ddc6bcf69a78297"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "237b52ed5c0b4e4344f8913296778496702320cdfc0a4139d1bc7c48212580e1"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "c7204ce9bfa06bf863b532d7fbe8831c5db497ea2233b9e490782562398a89a2"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "e3c44c881229d04195fb0aa21b4f0753dc47dfe2a1891464121377d8dbcc48c9"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "5ddc8c39183302f3020e068bf265ebe4e64926291d0c69aa8503d629b6f7b899"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "f06ca1a26753353fbd8c3c73a4c84f494957248b6cd3e3b36f14521f5e35032e"
+      },
+      {
+        "second": 362,
+        "file": "review-362.png",
+        "sha256": "f68bcc5f18876df4478a55e05d18fffa9fee715e576a2db77977dad3a0cfd233"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 180,
+        "text": "The board uses lowercase scalar entries and keeps the three matrices in their original order. The two groupings are ([[a,b],[c,d]]\u00b7[[e,f],[g,h]])\u00b7[[i,j],[k,l]] and [[a,b],[c,d]]\u00b7([[e,f],[g,h]]\u00b7[[i,j],[k,l]]). The left first product is [[ae+bg,af+bh],[ce+dg,cf+dh]]. Its displayed expanded result is [[iae+ibg+kaf+kbh,jae+jbg+laf+lbh],[ice+idg+kcf+kdh,jce+jdg+lcf+ldh]]. The brackets and commas in this note identify matrix rows and entries; they are not punctuation supplied by the raw recognition."
+      },
+      {
+        "second": 300,
+        "text": "The right grouping first gives [[ei+fk,ej+fl],[gi+hk,gj+hl]]. The complete right-hand result visible here is [[aei+afk+bgi+bhk,aej+afl+bgj+bhl],[cei+cfk+dgi+dhk,cej+cfl+dgj+dhl]]. This frame shows all four entries, including the right column that is partly off-screen in the final frame."
+      },
+      {
+        "second": 362,
+        "text": "The source board circles lcf in the lower-right entry of the left result, jce+jdg+lcf+ldh. It also keeps the two original parenthesized matrix groupings at the top. This note preserves the lowercase letter l followed by c and f, rather than interpreting the recognition variants LEF or LCF as new matrix names. The raw transcript retains the speaker checking that entry and the closing discussion of associativity; the note does not claim matrix multiplication is commutative."
+      }
+    ],
+    "reason": "Read all twelve complete English outputs covering 363.0208125 seconds. Independently checked source opening as English. Inspected seven spread frames and full 180/300/362 second boards. Separate notes preserve matrix entry boundaries, fixed matrix order, scalar letter sequences and the final lcf check. Raw recognition unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 180,
+      "text": "The board uses lowercase scalar entries and keeps the three matrices in their original order. The two groupings are ([[a,b],[c,d]]\u00b7[[e,f],[g,h]])\u00b7[[i,j],[k,l]] and [[a,b],[c,d]]\u00b7([[e,f],[g,h]]\u00b7[[i,j],[k,l]]). The left first product is [[ae+bg,af+bh],[ce+dg,cf+dh]]. Its displayed expanded result is [[iae+ibg+kaf+kbh,jae+jbg+laf+lbh],[ice+idg+kcf+kdh,jce+jdg+lcf+ldh]]. The brackets and commas in this note identify matrix rows and entries; they are not punctuation supplied by the raw recognition."
+    },
+    {
+      "second": 300,
+      "text": "The right grouping first gives [[ei+fk,ej+fl],[gi+hk,gj+hl]]. The complete right-hand result visible here is [[aei+afk+bgi+bhk,aej+afl+bgj+bhl],[cei+cfk+dgi+dhk,cej+cfl+dgj+dhl]]. This frame shows all four entries, including the right column that is partly off-screen in the final frame."
+    },
+    {
+      "second": 362,
+      "text": "The source board circles lcf in the lower-right entry of the left result, jce+jdg+lcf+ldh. It also keeps the two original parenthesized matrix groupings at the top. This note preserves the lowercase letter l followed by c and f, rather than interpreting the recognition variants LEF or LCF as new matrix names. The raw transcript retains the speaker checking that entry and the closing discussion of associativity; the note does not claim matrix multiplication is commutative."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "db33d751103d8de1e7c0be1b523fdd2d7c38c1f97a4c65bee9cb3e929fc5e2ad"
+  }
+}

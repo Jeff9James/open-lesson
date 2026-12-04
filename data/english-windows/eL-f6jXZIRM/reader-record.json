@@ -1,0 +1,243 @@
+{
+  "id": "eL-f6jXZIRM",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/tg-math-class-12-board-exam-revision-with-pyqs/xc31c139d76ecd0b3:statistics-and-probability/xc31c139d76ecd0b3:probability/v/finding-probabilities-given-independence",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/eL-f6jXZIRM.mp4/eL-f6jXZIRM.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T05:19:57.029692+00:00",
+  "audioDuration": 307.96625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 30211,
+      "text": "Let A and B be independent events with probability of A equals to 0.3 and probability of B equals to 0.4. Find these four probabilities. Probability of A intersection B, probability of A union B, probability of A given B and probability of B given A. Pause the video. Give this a try. Okay. Let's do this together. If A and B are independent events, we know that probability of A times probability of B is equal to probability of A intersection B."
+    },
+    {
+      "startTime": 30211,
+      "endTime": 60072,
+      "text": "This helps us figure out this first part. Probability of A intersection B is going to be probability of A times probability of B simply because A and B are independent events. We know these two so we can multiply them and figure out probability of A intersection B. So this will be 0.3 times 0.4 that's going to be 0.12. Alright what else can we figure out? Well if we know A intersection B and A and B we can figure out A union B. The formula that we can use is this one."
+    },
+    {
+      "startTime": 60072,
+      "endTime": 90603,
+      "text": "probability of A union B is equal to probability of A plus probability of B minus probability of A intersection B. So let's plug in some values. This is 0.3 plus 0.4 minus 0.12. That's going to be 0.7 minus 0.12. That's going to be 0.58. All right. Now let's figure out these conditional probabilities. Probability of A given B, the formula for this is probability of A intersection B divided by probability of B. We know these two so we can divide and figure this out."
+    },
+    {
+      "startTime": 90603,
+      "endTime": 120739,
+      "text": "probability of A intersection B is 0.12 so this is 0.12 divided by 0.4 this is 12 by 40 so if you divide by 4 this is 3 by 10 that's 0.3 so probability of A given B is 0.3 let's now figure out probability of B given A we apply the same formula probability of B given A is probability of A intersection B divided by probability of A in this case we have probability of B in the denominator. In this case, we have probability of a. So let's plug in these values."
+    },
+    {
+      "startTime": 120739,
+      "endTime": 150569,
+      "text": "This is 0.12 divided by 0.3. This is 12 by 30, dividing by 3. This is 4 by 10, that's 0.4. So probability of B given A is 0.4 and probability of A given B is 0.3. And this makes sense. We don't have to calculate this because these two are independent. This means that it doesn't matter if B happens or not. Probability of A remains the same. So probability of A given B here is 0.3 is the same as probability of A."
+    },
+    {
+      "startTime": 150569,
+      "endTime": 180185,
+      "text": "Same is the case with B. Probability of B is 0.4 and probability of B given A is also 0.4. And we see this in case of independent events. Let's try one more. Given two independent events A and B such that probability of A is 0.3 and probability of B is 0.6, find these four probabilities. Probability of A and B, probability of A and not B, probability of A nor B, probability of neither A nor B."
+    },
+    {
+      "startTime": 180185,
+      "endTime": 210525,
+      "text": "So let's figure this out. Pause the video. Try it yourself. Okay. Let's start with this one. Probability of A and B. This is probability of A intersection B. Since A and B are independent, we can just multiply probability of A and probability of B to get probability of A intersection B. This is probability of A times probability of B or 0.3 times 0.6. This is 0.18. What else can we figure out? Well, let's try this one. Probability of A and not B. This is probability of a."
+    },
+    {
+      "startTime": 210525,
+      "endTime": 239702,
+      "text": "intersection B dash and means intersection not B means B dash, the complement of B. Now let's think about it. A intersection B dash means intersection of A with whatever's not B, whatever's outside B. That's going to be A minus whatever's common between A and B. So probability of A intersection B dash is probability of A minus probability of whatever's common between A and B. That's"
+    },
+    {
+      "startTime": 239702,
+      "endTime": 269203,
+      "text": "0.3 and probability of A intersection B is 0.18. So plugging in values, this is 0.3 minus 0.18. This is 0.12. So probability of A and not B is 0.12. Now let's try this one. Probability of A or B. So probability of A or B is probability of A union B. We have probability of A, probability of B, and probability of A intersection B. So we can apply this formula. Probability of A plus probability of B minus probability of A intersection B."
+    },
+    {
+      "startTime": 269203,
+      "endTime": 300200,
+      "text": "This is 0.3 plus 0.6 minus 0.18. This is 0.9 minus 0.18. That's going to be 0.72. Now let's try the last one. Probability of neither A nor B. That's going to be probability of A' intersection B'. So we don't want A and we don't want B. This is probability of A union B'. That's the complement of A union B. This is everything outside A or B. This is 1- probability of A union B."
+    },
+    {
+      "startTime": 300200,
+      "endTime": 307966,
+      "text": "And we have the probability of A union B, that's 0.72. So this is 1 minus 0.72. That's going to be 0.28."
+    }
+  ],
+  "manifestSha256": "65119e0b15a2e5bad7198730e8786c7bf68a9c106306cf82271a37f5e2a6b08c",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "a4599622b7921c372833fc9b6a017ab0c66dea0f00a4df97499f9f0fe5ffdc42",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "e9c914c3304feb63fa72dd43bde4ad31268a7c725d84aa46cebf2246290f547e",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "b4809bde514313e73a02c3cde7252470e707e6100071a77547282cdee81079e5"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "1ea040d29c7b3286462201a6cfd449fe1fdc36c3425693a9aed1f63613caa1b4",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "4388dcc9bf89b44dec0a7898bb88084a7d4c7c4dac50d20bfee62ac861557cc0"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "75bfb4fdfe19402c16ecd5b41f74214968daf1f933006fd062d27b9202dbab24",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "dfefe3ddecb3aceff2e7c90bc071b6fff09e2d254c0b54af90400e00c12021e3"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "0428b08f4471834bbc16df76f1ec53ae73806883ed923be2c09145abe6f1581c",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "67c185663ccf856c4059c9790bd84a82df0a006f016bf8bd1cd43cb0ab929537"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "2c08f412bdae17beb64b0c4042eb5681502accbb68fa8ee6f5341fb8627af2ba",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "db75c2a9f4096af5f48b85a02f0285eea4b446d4e45e1c5956e71ad77bf84608"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "e93dc345d7adb91a45e870e26ae4739df3e44c743cc3385720d2204f680876bc",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "6657bde1fe4b525964a6d7c2ce8d3441e4d764392b028a32e093b84b192150e7"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "1057d21d1419c4bf0dde107884ca08004517009d0b7ce5d719f763d76dd7e52e",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "dc0cf485786c45fa7d582004cbab625694fe991aa6c6b45f164104526fa43775"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "38e07f43feae9989b324a6845970ab032daca8edf22f4ca69760717368cde2f9",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "a73e2c8531861d38cfefa88177c5125c32ea9ef968c6025018b934acf69d1da9"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "1d049c3aa3664e74601c0a657c0808ceedcca20fed94f2a8641c24a7866979c3",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "357d4f3ac74eea259c59825b7e11945c895c352de235b8dde9560931815fbe1c"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "b47eb864ab71b46e7c5ad7995fdf0b3afce2a51a038d116469f7d377aeb90f83",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "2230cc7af4494abe804cd92fd8e8aed57cebb265feb832abeb3151963fb1dbb0"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "4f573d1f377322582ca8e7dee7a135bfd6e673a989481f011b53bc7a8c20c9b0",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "68fe3041396a6a50b4568b330cb49870d728ca51c52c8d8fefcf8dd8fbcd3a06"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "eL-f6jXZIRM",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/eL-f6jXZIRM.mp4/eL-f6jXZIRM.mp4",
+    "sourceVideoSha256": "d198ae6c612bbf8559cb958fb4d88dd5543bc159181b4b77962c68a52c7be383",
+    "checkedAt": "2026-11-24T05:19:57.019916+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "e9c914c3304feb63fa72dd43bde4ad31268a7c725d84aa46cebf2246290f547e",
+      "local-chunk-001.json": "1ea040d29c7b3286462201a6cfd449fe1fdc36c3425693a9aed1f63613caa1b4",
+      "local-chunk-002.json": "75bfb4fdfe19402c16ecd5b41f74214968daf1f933006fd062d27b9202dbab24",
+      "local-chunk-003.json": "0428b08f4471834bbc16df76f1ec53ae73806883ed923be2c09145abe6f1581c",
+      "local-chunk-004.json": "2c08f412bdae17beb64b0c4042eb5681502accbb68fa8ee6f5341fb8627af2ba",
+      "local-chunk-005.json": "e93dc345d7adb91a45e870e26ae4739df3e44c743cc3385720d2204f680876bc",
+      "local-chunk-006.json": "1057d21d1419c4bf0dde107884ca08004517009d0b7ce5d719f763d76dd7e52e",
+      "local-chunk-007.json": "38e07f43feae9989b324a6845970ab032daca8edf22f4ca69760717368cde2f9",
+      "local-chunk-008.json": "1d049c3aa3664e74601c0a657c0808ceedcca20fed94f2a8641c24a7866979c3",
+      "local-chunk-009.json": "b47eb864ab71b46e7c5ad7995fdf0b3afce2a51a038d116469f7d377aeb90f83",
+      "local-chunk-010.json": "4f573d1f377322582ca8e7dee7a135bfd6e673a989481f011b53bc7a8c20c9b0"
+    },
+    "retainedTextSha256": "49f5725b8fde68f86859e70af438974f5f404738bf66f1cfdb2f8f6485bbb665",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "1116cdf405077014dcc373df4463f813405d78a11382afff9cf595a11099d241"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "14371adda8ca6e01dce23694e9332262f6ad498dc79261192d847b92f26d36b3"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "7daab74c59009c22c87e9491626fdfd13f400590f23c8c3dff3722ab020271cd"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "69afeae171238a1ff6f57f28a46bb90cbbd0b2bcdc0145741143fb50f155bf4f"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "b87b609bf91d48f79490e05a5336e6678d7b267afa7687a3d0342eb9db713bca"
+      },
+      {
+        "second": 306,
+        "file": "review-306.png",
+        "sha256": "cfbbbdc30206a0a077b8c9d9609cf3f0104ce98ace978c14eb7e5f3225d03540"
+      }
+    ],
+    "corrections": [],
+    "reason": "Read all eleven complete English windows covering307.96625seconds. Full opening independently checked as English. Inspected six spread frames and enlarged306sec final board. Source180sec third prompt says A nor B, but306sec worked third item says A or B. Record both without selecting intended prompt. Raw text unchanged, including complement scope ambiguity.",
+    "sourceConflictNote": {
+      "noChoiceMade": true,
+      "summary": "The source board uses different wording for the third requested probability and its worked solution. Both are recorded here without choosing which wording was intended. The raw generated text below remains unchanged, including its ambiguous spoken-style complement notation.",
+      "statements": [
+        {
+          "second": 180,
+          "text": "The third prompt in the lower-left of the board reads P(A nor B). The fourth prompt separately reads P(neither A nor B)."
+        },
+        {
+          "second": 306,
+          "text": "The worked third item instead reads P(A or B) = P(A \u222a B) = P(A) + P(B) \u2212 P(A \u2229 B) = 0.3 + 0.6 \u2212 0.18 = 0.72. The fourth item reads P(neither A nor B) = P(A\u2032 \u2229 B\u2032) = P(A \u222a B)\u2032 = 1 \u2212 P(A \u222a B) = 1 \u2212 0.72 = 0.28. In this fourth displayed chain, the prime following the parentheses applies to the whole union. This note does not choose between the earlier third-prompt wording and the worked third-item wording."
+        }
+      ]
+    }
+  },
+  "boardCorrections": [],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "49f5725b8fde68f86859e70af438974f5f404738bf66f1cfdb2f8f6485bbb665"
+  },
+  "sourceConflictNote": {
+    "noChoiceMade": true,
+    "summary": "The source board uses different wording for the third requested probability and its worked solution. Both are recorded here without choosing which wording was intended. The raw generated text below remains unchanged, including its ambiguous spoken-style complement notation.",
+    "statements": [
+      {
+        "second": 180,
+        "text": "The third prompt in the lower-left of the board reads P(A nor B). The fourth prompt separately reads P(neither A nor B)."
+      },
+      {
+        "second": 306,
+        "text": "The worked third item instead reads P(A or B) = P(A \u222a B) = P(A) + P(B) \u2212 P(A \u2229 B) = 0.3 + 0.6 \u2212 0.18 = 0.72. The fourth item reads P(neither A nor B) = P(A\u2032 \u2229 B\u2032) = P(A \u222a B)\u2032 = 1 \u2212 P(A \u222a B) = 1 \u2212 0.72 = 0.28. In this fourth displayed chain, the prime following the parentheses applies to the whole union. This note does not choose between the earlier third-prompt wording and the worked third-item wording."
+      }
+    ]
+  }
+}

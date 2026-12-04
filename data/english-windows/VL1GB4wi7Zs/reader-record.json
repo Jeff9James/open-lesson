@@ -1,0 +1,227 @@
+{
+  "id": "VL1GB4wi7Zs",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/class-7-science/x0c8b40bd4b242f0b:heat-and-temperature/x0c8b40bd4b242f0b:methods-of-heat-trasnfer/v/activity-convection",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/VL1GB4wi7Zs.mp4/VL1GB4wi7Zs.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-29T17:50:00.022427+00:00",
+  "audioDuration": 90.1273125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 90127,
+      "text": "I have a container of water balanced on top of a mug which has warm water in it. I also have two droppers, one with blue liquid food color and one with red liquid food color. I will drop the blue liquid food color near the sides of the container like this. And I will drop the red liquid food color in the middle just above the warm water in the mug like this. At this point, can you predict what will happen? How will the liquid food colors move inside the water in the container? Make a prediction. Alright, let's see. Well, we see that the red liquid food color is rising to the top and the blue liquid food color is moving to the bottom in the middle. And notice as the blue liquid food color moves to the middle of the container, it starts rising up. The blue liquid food color now starts rising up. Why did this happen? Can you think of an explanation?"
+    }
+  ],
+  "manifestSha256": "b0e08581b2fdc890b5d02ffd0d182c43d8c6cf2fbd0156be1b9b1c2bd8564f39",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "28e0358f39c2f5b9df2aab4fb097cd477e7cb49b2fb274776d80dc7c05277ae5",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "a2bd27b550572059bf3ff2d83fb076105958af66a17d3e083bdfef336cbe19a1",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "28e0358f39c2f5b9df2aab4fb097cd477e7cb49b2fb274776d80dc7c05277ae5",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "VL1GB4wi7Zs",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/VL1GB4wi7Zs.mp4/VL1GB4wi7Zs.mp4",
+    "sourceVideoSha256": "105083c00b833e343cd2fb775e411e5610833e6de46520d0690ad9b615256d5e",
+    "checkedAt": "2026-11-29T17:50:00.022427+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "a2bd27b550572059bf3ff2d83fb076105958af66a17d3e083bdfef336cbe19a1"
+    },
+    "retainedTextSha256": "9d1bafbe1eb7162a96a78845328de154c900a3acb9838a4118f63791171d008a",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "07ad3cf006d852633c2bab62e9e597419086e01d9f68707e9c2d2fd2ef030370"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "fb069084916e61875bea8bbba2fb64b0a10b09a66a60014e5373dde9129c43b7"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "8eec6a7b9bb8fcf4611fa75b9ad5be31a4c8daa1cd60417e1c20f0b3ff99ba4a"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "13abc5049c11450e122563698ed78ae0fdacb40964796cf04833e5cec141bf90"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "e190a35081adb0323471ebe104ef537847b8d9beb2a0be013617a15f9fa1d395"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "8349179ada18c69833a0653029f8eb006f0d3eb46ec24aa05f2249f2ad78c9e6"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "ea7bf19892397c367038ea2248e6cef35fd642025d6c720d00cbf86f63b3fc76"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "d447a4197407a0708151ba021f137b7c13bb066e69e4bf00a7d8c9b4ca99fba0"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "0de2dc72b2b7a4f6c8402476697302a4aa36dda6174017e90d38d5d5551c04c9"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "a7472a19c6700950325317502efe7cd8b9336faaf7d46dbe23575ff62761f0fb"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "5fc59641e99be3ce473f9f6a18852af73379737f94a957e8555edff2095dbbd8"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "5d15404cc7b304aa5bb2c0b2596d1bd755215c3f8b61d38cede8408624ac6c9d"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "b700f1ce75f68e127f4f443f39665e934a8a0d49c8c3971ad3f17ce378d63be1"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "dc285cf7f4a25ad501b6a3c3761a27231d3ebb3013250036f6c4b05bcfa6e049"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "1da0832f4724f797a2083c44231352184f8ceec016f0d39cf9b32f06a97f438d"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "339ac0320e6082ef94bd8722158f64140606432619ac5e588014c9992e47c781"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "0d012ffadaefbe648de39a71534f1ad316ed5dfa15dfa776c8abc1d8c89be7ca"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "e766571b695e98c29bd01a345cd73d478b1ebea8b6eb30d30ce62fb3f4093808"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "d2ffad011923d9c1870d523499ea9929748470928dcbd77f8cb6cf5a535dbad9"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "f172ad0a9793ef8d02f8b4662504ae8440b68712c685ff1b100061bea1f4f9c3"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "1a775dec8637df5f60cdef56076d60725a0b4563df278a72405013d10ef41f89"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "57fd38e7883e10e79a8f7011099825232513770af501edf6c315b30afab8205c"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "697c2676288fca556f9ea223e9d82dc783ece29aadaa1d4c42a3d9c75362e594"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "925fa4f9e677ebb479d7d80d39b61b3cb48ff425c351e0aa8497ee8fbebb3ac6"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "c0299752f682752298bc2b28891bf10ce233c27f5565a24c30fe41ebb10919ca"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "59e362a479a3a72cf176eea98ba4368f30362902cca69a362385f512b08aa7c9"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "619ffe8aacf3fdd6762f6a21ca7574db830037e5b63517b8251be490dd6959ca"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "eefb5fe12c3cc2b7f7ea1cfe29878c80a8ba6d0c4ca9f206d0633a107d9d5fbb"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "5c134c48e8662441b29d32d3edde9afce4782c1a3b3b7bd06d5126b07e2ef107"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "08eb0a069eaa568198ab5afd224bbd8c32c0479b6133e43a910105bb38a1e565"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "0a82064e0c3c476d79dab3596fa9a526526f2d43da89aaef50751a3f12dc6c0a"
+      }
+    ],
+    "reason": "Complete90.1273125second unchanged turbo output independently compared against full source audio render. Full instruction, liquids/colors, positions and movement observations, questions and ending match. Only noninstructional I will repetition before dropping blue color omitted; exact caveat visible separately under narrow approved gate.31frames every3seconds0-90 inspected confirm sidesblue/middlered, risingred and bottomblue later circulating. No patches."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "9d1bafbe1eb7162a96a78845328de154c900a3acb9838a4118f63791171d008a"
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "summary": "The unchanged generated transcript omits one non-instructional repetition in the recording. The full explanation and observations remain.",
+    "statements": [
+      {
+        "second": 9,
+        "text": "Before dropping the blue food color, the recording repeats the start of the sentence about what the speaker will do. The unchanged generated output says that start once."
+      }
+    ]
+  }
+}

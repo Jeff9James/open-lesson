@@ -1,0 +1,162 @@
+{
+  "id": "2ebRsE8vVS0",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/grade-5-science-pakistan-national-curriculum/x5132c0690d5e9b7d:microorganisms-and-diseases/x5132c0690d5e9b7d:advantages-of-mico-organisms/v/advantages-of-microorganisms-introductory",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/2ebRsE8vVS0.mp4/2ebRsE8vVS0.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T08:25:27.017649+00:00",
+  "audioDuration": 133.5844375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60738,
+      "text": "Benefits of microorganisms Microorganisms are tiny living things But they could do big, helpful jobs Today we will learn how microorganisms are useful in medicine The food industry And the environment Microorganisms in medicine Some microorganisms help make medicines For example, penicillin fungus is used to produce penicillin A type of antibiotic that fights bacterial infections Microbes are also used to make vaccines That protect us from diseases Question Can you name one way microorganisms help medicine? Good job! Penicillin If you guessed vaccines or antibiotics, those are also correct Microorganisms in food industry Microorganisms are used in many foods we eat every day Yeast helps bread rise"
+    },
+    {
+      "startTime": 60738,
+      "endTime": 119593,
+      "text": "bacteria help make yogurt and cheese and fermentation by microbes produces drinks like some traditional foods they make food safe tasty and nutritious question which microorganism is used to make bread rice correct yeast microorganisms in the environment microorganisms help the environment too they act as decomposers breaking down dead plants and animals and returning nutrients to the soil this helps plants grow and keeps ecosystem healthy a quick question what do microorganisms do to help the environment correct decompose if you guessed recycle nutrients that's also correct let's do a quick recap microorganisms are tiny but helpful they are used in medicine to fight germs"
+    },
+    {
+      "startTime": 119593,
+      "endTime": 133584,
+      "text": "in a food to make bread, yogurt and cheese and in the environment as decomposers to recycle nutrients. By understanding their advantages, we can appreciate how important microorganisms are in our daily life."
+    }
+  ],
+  "manifestSha256": "36ac634cad1af4bbb47e741b6745393b2682c7b6174609560ceee50caba6cd2a",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "23189500bc6d91057c15048ee72ea374b1e7a0bbab43fd56039444698fadb213",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "4ee0c8651a6325a26a279d98ff30a897f1f644d91c0820d8b2e06cb04da011f8",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "a26d3f0d11456e0c1bae44c2a3b5c1b7a7b994a5df5c992b494644c20fdceebf"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "54b605f5cbe2a55a8d0e5d65d245898cd513f9ec53de12b1d38f6359895deb5b",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "e7c3df95a25753f6e868b51fc2ca574537227566e90442a3121dc519cd60c747"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "ad65a1c178c42e6647f5feb34efaf4f3c9a1f79f5ba607e42927b02ec7fd712f",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "0ea2c4671e54aca5e9583181a4e0a76cad2acc84079deb5489b0f904a9e0752f"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "2ebRsE8vVS0",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/2ebRsE8vVS0.mp4/2ebRsE8vVS0.mp4",
+    "sourceVideoSha256": "2e106ba886c7a5c8e857807194ed228e0b670825571c4594865e048e6f0770d3",
+    "checkedAt": "2026-11-26T08:25:27.015003+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "4ee0c8651a6325a26a279d98ff30a897f1f644d91c0820d8b2e06cb04da011f8",
+      "local-chunk-001.json": "54b605f5cbe2a55a8d0e5d65d245898cd513f9ec53de12b1d38f6359895deb5b",
+      "local-chunk-002.json": "ad65a1c178c42e6647f5feb34efaf4f3c9a1f79f5ba607e42927b02ec7fd712f"
+    },
+    "retainedTextSha256": "9959aaa972bae0661ba820ac5eda0887a47cdf412394318caabde8fbfcd93007",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "3fafe3af316084223000fd0afbdd2c5b240e95aee2f7b6197e8ade50a57bcfc2"
+      },
+      {
+        "second": 15,
+        "file": "review-15.png",
+        "sha256": "6df6e27f82cb6d45dbf986c31922874c0f240334d0587700f6fa8a7bb4892f1b"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "2e301641af2cef4f9dbfa25e124804973791249646282b7c377d1818a5f6a949"
+      },
+      {
+        "second": 45,
+        "file": "review-45.png",
+        "sha256": "960d4b14595f01fb5cfe65a5fb04961244ad3f8089ecc15965c81bc5c1a93f42"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "0936144a0b2673a849b147cb6b11c3bc7b4a35c1dc17708a4da382498b7e1559"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "fb5aa8b13faf9b8304de34517446cf2755a544f0737585fabf46861c53d16da6"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "c4136b1ecfddaad86b389c0ef70c5566f65cdfbbddacec5f917be21836a39b96"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "0f3ced6a9b16d58dd630e0669600e534fed287f81e3eb17f8c99b58e062846f6"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "f11e85253813d018baaa082852e7c700575167dbc46e8482114028b93c9badb6"
+      },
+      {
+        "second": 133,
+        "file": "review-133.png",
+        "sha256": "07c44f769a73259653386d41f48784f318e65ccfd6eec86a7fb56d425c5f3e3c"
+      }
+    ],
+    "sourceConflictNote": {
+      "attributionOnly": true,
+      "noChoiceMade": true,
+      "summary": "These notes describe source labels and the recording's claims without independently validating the biology. Raw automatic audio text remains unchanged. The food discussion is source material, not food-safety guidance.",
+      "statements": [
+        {
+          "second": 30,
+          "text": "The source image labels the organism Penicillium Fungus. This is the displayed name, separate from the automatic audio text. The recording describes its use in producing penicillin and discusses antibiotics and vaccines."
+        },
+        {
+          "second": 60,
+          "text": "The recording describes yeast helping bread rise, bacteria used in yogurt and cheese, and microbial fermentation used in drinks and traditional foods. It describes these foods as safe, tasty and nutritious. These are the recording's own examples and claims, not independently validated biology or guidance on the safety of a food or fermentation process."
+        }
+      ]
+    },
+    "reason": "Three complete unchanged English outputs read. Independent opening confirms English. Both cuts detected silence. Ten spread frames and full30133 inspected. Independent medicine and food audio confirm source wording. Parent13:55IST approved attribution-only notes, raw unchanged, no error claim or replacement biology."
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "noChoiceMade": true,
+    "summary": "These notes describe source labels and the recording's claims without independently validating the biology. Raw automatic audio text remains unchanged. The food discussion is source material, not food-safety guidance.",
+    "statements": [
+      {
+        "second": 30,
+        "text": "The source image labels the organism Penicillium Fungus. This is the displayed name, separate from the automatic audio text. The recording describes its use in producing penicillin and discusses antibiotics and vaccines."
+      },
+      {
+        "second": 60,
+        "text": "The recording describes yeast helping bread rise, bacteria used in yogurt and cheese, and microbial fermentation used in drinks and traditional foods. It describes these foods as safe, tasty and nutritious. These are the recording's own examples and claims, not independently validated biology or guidance on the safety of a food or fermentation process."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "9959aaa972bae0661ba820ac5eda0887a47cdf412394318caabde8fbfcd93007"
+  }
+}

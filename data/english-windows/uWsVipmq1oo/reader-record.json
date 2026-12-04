@@ -1,0 +1,356 @@
+{
+  "id": "uWsVipmq1oo",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/grade-4-science-pakistan-national-curriculum/xd6642c7f392cd435:forms-of-energy-and-energy-transfer/xd6642c7f392cd435:heat/v/comparing-temperatures",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/uWsVipmq1oo.mp4/uWsVipmq1oo.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T16:07:37.186572+00:00",
+  "audioDuration": 136.6726875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59088,
+      "text": "Comparing Temperatures Warmer objects versus cooler objects Hello everyone! Think about touching a cold metal spoon and then touching a warm cup of milk. They feel different right away. Today we'll learn how to tell which object has a higher temperature. Let's look at warmer objects have higher temperature. Temperature tells us how hot or cold something is. When an object feels warm or hot, it has a higher temperature. When it feels cool or cold, it has a lower temperature. So a question. Which object has higher temperature? A warm cup or an ice cube? Correct! The warm cup. If you guessed, the one that feels hotter, that's also correct. Let's look at demonstrating the difference. You can show this easily. Touch a warm cup of tea."
+    },
+    {
+      "startTime": 59088,
+      "endTime": 120190,
+      "text": "and a cold glass of water. Hold a metal spoon in warm water and another in cold water. The warmer object will always feel hotter because its temperature is higher. Let's look at why this happens. Objects with higher temperature have more heat energy. This is why warm objects feel hot and cold objects feel cool. Your hands sense the difference right away. Let's look at everyday examples. Sunlight is warmer than shade. A fresh roti is warmer than one kept for hours. Hot soup is higher temperature than cold juice. So a question. How can you tell which object is warmer? Correct. By feeling the difference. If you guessed the one that feels hotter, that's also correct. Let's recap. Warmer objects have higher temperature and cooler objects have lower temperature."
+    },
+    {
+      "startTime": 120190,
+      "endTime": 136673,
+      "text": "We can compare them by touching or observing how hot or cold they feel. Temperature helps us understand heat in the world around us. Good job everyone on learning comparing temperatures and warmer objects versus cooler objects."
+    }
+  ],
+  "manifestSha256": "7acaf656ec4012bc81cbfa07b3494ef197dfe8207bf397d5ebe5b3fd6f3c1be2",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "f8b2dacaf6d87e3547bdb798c05161789017116d10489bcd88017eaf0123c5aa",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "bb3d3f4e438de5ac70a088c4d7be1f3e6191bbd0cd212ffa4dc504f1c3706507",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "76e35c559040d700b754ec45ad3076d1489b443d0e8b327f1b74da0e03f96277",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "9fd9ee4f01f5e315eee203999f1ac3b7d5a20f9b2b7adb4959b9650e2b83fa66",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "b3afd2b4d7b87fbc54c17ed7414c87323bf412e4bdf1b6536bc921b0ff9c4e86",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "75942c961d78f4c1d20820e3af64056d989e17ed39b918d3a114382ab626616b",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "e3751173fae1c9dc49d4fc5325fbbad2704ad282043439db7de0462b766dcb87",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": false,
+    "unusedAttempts": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "266107e997b60e42a22e74ed21b7487a3908867bdc8d28c75a2fc162f4c95815",
+        "reason": "Medium000 substitutes Perfect for Correct and omits Touch before the cup example. Turbo000 preserves both."
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "uWsVipmq1oo",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/uWsVipmq1oo.mp4/uWsVipmq1oo.mp4",
+    "sourceVideoSha256": "b46d6c82bdc52b79c62a7ec4bf22544ae34175748f74f905d6409310fafb4569",
+    "checkedAt": "2026-11-28T16:07:37.186572+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "bb3d3f4e438de5ac70a088c4d7be1f3e6191bbd0cd212ffa4dc504f1c3706507",
+      "medium-chunk-001.json": "9fd9ee4f01f5e315eee203999f1ac3b7d5a20f9b2b7adb4959b9650e2b83fa66",
+      "medium-chunk-002.json": "75942c961d78f4c1d20820e3af64056d989e17ed39b918d3a114382ab626616b"
+    },
+    "retainedTextSha256": "e1c71b0d99a3109ffb1e722e03aef9c3a80f9267fd4437c5ca0841b57d17391f",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "7a4c8c0e03c7c45631734130734da7f5d3cceaf6c856752f973a3f7168f47fc8"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "3f76614dfba2bdf3e18c8ec07baa4c3dbd837ab4a40e3885638e800da8184f79"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "5a7f74a7ba2abeaff6292a16af37a5b39d0c54f75e2f58617122032d2569e393"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "f8284c902c04ddbdfcd5414ffa881ead63c131337bd0cfe806897b962c4c9223"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "3ec41a935f5a3e1ad40ecf3e3e35720876650a242a74cf0e2b1df995b8363c87"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "f3be1c374a7cb41befcb0192c550d5d441928851e1dd6ff10a6fcfdaddbcd061"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "cc7ffe460ad4040f9f8986980f6cd8ed760e6a83162f5fa023b7246734c3e92b"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "ef48ac8f222cf0bc83fa85f112879efc4b922b010fdcd383d69f213c24e16311"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "d5fe839a3e272fdf74774c77b1eee11b8ead4a1d6de69bd77b9da14370a4f15f"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "551aee97ef484d9d724441618316643dd32103d42176311db7280f8fc2ea471d"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "f6219142ac120f58e9e9c45fb239f18fa9833a915c3c9d4bf121ddb717e5ec2f"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "03c7dc75df97526759140f25daf5f193faa7756726c732387e4560baf7de2da3"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "f85bdd159edf1821a95335e415af44579f383fb06ccd63e72553f76de47eb883"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "cd9bebdd18da93c3b00aec2988c08cfee021bb826670c19f08016c28cca4fe91"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "8bff2b72018d69eaf8ac5adcccf9af75900229b83e7e28baa5f87a64d72bf3dc"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "7312aa59b6039edb766b0338561c891e09f9fa9bec26d0de6604497f9823a634"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "ab8a6300f641ab3af0829bc4e4149e6922a8a3031743b699b4dd94f2e30a6e68"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "f385ca339c10ed0dd9da4460a81c502377733e41bd9060a3f75baffaaac38b50"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "75ecee9f88bbf9c3b66c7b03b74379e35500d1a4424e2b3f4afaca34a25d8d40"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "88e6044bfdd0dda92eb0c2d2af56ff78187adeda1db01b812a153aec6c91d089"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "8918b37ab3bdfdd8167e49aa7e3993a67418e1dba65f8d703cb5e643a12aa259"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "f4198312c415bf2f3de46acb80bd864a3160d3bf4f6cf99abbdf78b3060cd02c"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "22ec5a84e380936bcc45a7acaee4ad60d67b40f65d56003ed6f94a76665410c9"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "74959dbadb96fd608c26fb8177d939a50bd3e0517399b156efcebb9964afa8b0"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "ed72726de20e2ff6fa758f950ff941a02672eb604ab4b65cf15546c0942e09f2"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "22c045525ef71e0bb2f3ddd72bf38ea5a35aab374c64f54e47ffef82b22ee388"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "2f22ec5b73f497195a102f985076dd4e9159865f5964759c2c1836849bed8ae6"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "dcde0db367399f0eb0f8ed2613b9e390da60ffd6e17c3ac843f2635c458e6276"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "6c2e3930919719706c919d382e0aaaee0deb5461e1cb99c90d2bfd1b8b7e45e6"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "bf6a701e73cdbb38933b950ac0e7101f8260ac9a50b75a35eb94647f9e091b11"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "f711c8067ff91965ce50c9bf736237a1a1e749cb7e51eb771c10e9d777cfac44"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "53ba58bf82199c5c54827128d4d3c99adb0acf9f5fcf2e1fef2119d247f30165"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "cbd0e7cc442faa27b9a088a7008364c797d84047139d27c032cc976d8c4531a7"
+      },
+      {
+        "second": 99,
+        "file": "review-099.png",
+        "sha256": "cf73536b4b37e14a9e3101c07d26d3532587f853df040b8e48314491a0c9b958"
+      },
+      {
+        "second": 102,
+        "file": "review-102.png",
+        "sha256": "f31efdb8bef912257032bb0f25a902d168fc87a698cca3a73f2fe7ee1ad9f310"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "d5c921029a43a4883d08017e6683a3b5bac2d0244a862ca5a442f1a715d99bd8"
+      },
+      {
+        "second": 108,
+        "file": "review-108.png",
+        "sha256": "23741c10413cea6091216dd544c6c984c41cb54e7821e70b0853f853dc84737f"
+      },
+      {
+        "second": 111,
+        "file": "review-111.png",
+        "sha256": "eb246e43f6545637d3ce5d90320c0697a3da5bf117ba56acf165f0d984eaa3e8"
+      },
+      {
+        "second": 114,
+        "file": "review-114.png",
+        "sha256": "6c2a1381474e52003ceba07177e7757988ce6bcc96ac899ade2f4f8b65d449e5"
+      },
+      {
+        "second": 117,
+        "file": "review-117.png",
+        "sha256": "f095a78d3cad277277514e1361b735ef8162edd94b4ce61b4b6fd518539820f7"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "3fb2a890f9099983d0a4688d500d1ce9f9468dafd9b19f42f0fac37fc089b9b6"
+      },
+      {
+        "second": 123,
+        "file": "review-123.png",
+        "sha256": "63580c5faad43210fd2b400bd1a569c321fa2d6a8d6869c59244615bb67c88cd"
+      },
+      {
+        "second": 126,
+        "file": "review-126.png",
+        "sha256": "358f847e9c9a972039612fd85f3490cdcefe8a780e50bcdf41f4929be95715a6"
+      },
+      {
+        "second": 129,
+        "file": "review-129.png",
+        "sha256": "8fe7897fda3e2282c6cf469d36fdcd06b802fa59be723ac2b75a6ae64ae27c9a"
+      },
+      {
+        "second": 132,
+        "file": "review-132.png",
+        "sha256": "1f143f90161f475ab2e89c5cba82ce1a88ab70046f41b9a7c5b4b073396d06e1"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "b56a393a9469312ded4ed9023386f6897d229c81f66b91753a25615429901bc7"
+      }
+    ],
+    "reason": "Full 136.673-second source audio independently rendered and compared against turbo000, medium001 and medium002 whole unchanged windows. Every spoken explanation and term matches. Turbo000 preserves Correct and Touch missing or substituted by unused medium000. All four raw outputs retained unchanged. Forty-six source frames inspected showing warm and cold examples, spoons, thermometers, questions and recap. Separate attributed safety and context note distinguishes source touch examples and its heat-energy claim from recommended activity or independent validation. No text patches.",
+    "sourceConflictNote": {
+      "noChoiceMade": true,
+      "attributionOnly": true,
+      "summary": "Source context and safety, separate from the recording: this elementary lesson compares warm and cool objects through touch examples. Those examples are retained as spoken, not activities to try with hot, very cold or unknown-temperature objects. Its statement that higher-temperature objects have more heat energy is attributed to this lesson, not independently validated as a general comparison between any two objects.",
+      "statements": [
+        {
+          "second": 60,
+          "text": "The source suggests touching a warm cup and comparing spoons in warm and cold water. This is a source example, not an instruction to touch hot, very cold or unknown-temperature objects. Source: https://www.khanacademy.org/science/grade-4-science-pakistan-national-curriculum/xd6642c7f392cd435:forms-of-energy-and-energy-transfer/xd6642c7f392cd435:heat/v/comparing-temperatures"
+        },
+        {
+          "second": 78,
+          "text": "The source states that objects with higher temperature have more heat energy. This note preserves and attributes that wording without adding a scientific repair."
+        }
+      ]
+    }
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "e1c71b0d99a3109ffb1e722e03aef9c3a80f9267fd4437c5ca0841b57d17391f"
+  },
+  "sourceConflictNote": {
+    "noChoiceMade": true,
+    "attributionOnly": true,
+    "summary": "Source context and safety, separate from the recording: this elementary lesson compares warm and cool objects through touch examples. Those examples are retained as spoken, not activities to try with hot, very cold or unknown-temperature objects. Its statement that higher-temperature objects have more heat energy is attributed to this lesson, not independently validated as a general comparison between any two objects.",
+    "statements": [
+      {
+        "second": 60,
+        "text": "The source suggests touching a warm cup and comparing spoons in warm and cold water. This is a source example, not an instruction to touch hot, very cold or unknown-temperature objects. Source: https://www.khanacademy.org/science/grade-4-science-pakistan-national-curriculum/xd6642c7f392cd435:forms-of-energy-and-energy-transfer/xd6642c7f392cd435:heat/v/comparing-temperatures"
+      },
+      {
+        "second": 78,
+        "text": "The source states that objects with higher temperature have more heat energy. This note preserves and attributes that wording without adding a scientific repair."
+      }
+    ]
+  }
+}

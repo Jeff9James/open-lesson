@@ -1,0 +1,98 @@
+{
+  "id": "K-Z6b6gOojg",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-9-tg/x06d55bfa213a79fd:co-ordinate-geometry/x06d55bfa213a79fd:plotting-a-point-on-the-cartesian-plane/v/finding-the-point-not-graphed-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/K-Z6b6gOojg.mp4/K-Z6b6gOojg.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T16:23:09.115012+00:00",
+  "audioDuration": 62.0205,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 62020,
+      "text": "Consider the following coordinate pairs and they give us a bunch right over here which of those pairs is not graphed below so let's see 3, -2 so 3, -2 well actually that looks like that the first one is not graphed so 3, -2 isn't graphed and you can verify that all of these others do seem to be graphed 4, -8 is right there -8, 3 is right over here 4, 6 is right there and -1, 0 is right there so let's do a couple more of these so is -5, 0 graphed yup it's right over there -4, +5 should be there so that's not graphed so let me just select that one let's do one more of these -8, 4 so -8, 4 we got lucky the first one is not graphed -8, 4 and we are done"
+    }
+  ],
+  "manifestSha256": "47dce63b7d8f56ff8fcdc74bea32a980153091dcebf97e75a12185f1469541b5",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "221fe27296572ade148fdafd46656a46bd42151c8c3b8406d20c260b8c3ba137",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "c48412a02bc515be8fbc763cea7e2eb90bad77b41d235c388b42120e77836cbc",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "a78d33eabf21f2266acf083573f3b2b21614a9b3e2692501f23d2414e427f44c"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "87d5045619c22be6bfef5677a22d10054dda2d7507d97a8a28a685df13cfe623"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "K-Z6b6gOojg",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/K-Z6b6gOojg.mp4/K-Z6b6gOojg.mp4",
+    "sourceVideoSha256": "a9f0a793300d539e88309c0a48a7f75404c7614c06ab3aa5f8011d2b6d734bd9",
+    "checkedAt": "2026-11-26T16:23:09.108333+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "c48412a02bc515be8fbc763cea7e2eb90bad77b41d235c388b42120e77836cbc"
+    },
+    "retainedTextSha256": "ed62ae8a7c76e5e5a1700418393ea48050eb93d3bd07d3738e3757d638ec5e4b",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "f7eef3cae7fc8703ae2d1186c5a55376394e1cb0e9c2339d9ebc0fbeb1fb7850"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "65e4cf983ae16c7bbd748042165e6bd055ea4692d027c0ff3a971bdb035ca2d6"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "28f8d1fe5f2ce7cf23137ed64eebb4b4f2c34e0130f21bb02deedc8c08641a4a"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "fd9f0b9b3ffe932b2fc324a2948b5e51cc1f0cf86785df34db2ea63a2a2d40cc"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "4699f8fab75b8bd95c0597a9338b97db873f20840a770c7caee92b31e8048b79"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "d973883c4f6e7b6dd2ba0dd360a329097888476f28ff56d9e31fe78ada3ce3a4"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "a5a47e213b9f3817186726fd2922165ee87d4242c7a6ad2b5413ffa4d19151e4"
+      }
+    ],
+    "reason": "Whole turbo output read, replacing medium attempt that omitted final repeated minus8,4. Unused medium output retained. Independent opening33sec and ending31\u201362sec cover fullsource. Seven spreadframes and full50 inspected. Full50 coordinate is minus8,4, matching speech; contactsheet ambiguity resolved before assembly. No conflict note or replacement explanation needed."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "ed62ae8a7c76e5e5a1700418393ea48050eb93d3bd07d3738e3757d638ec5e4b"
+  }
+}

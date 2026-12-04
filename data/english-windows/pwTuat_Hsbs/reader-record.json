@@ -1,0 +1,135 @@
+{
+  "id": "pwTuat_Hsbs",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/uk-math-class-6/x2779fb3c4322516d:decimals-ncert-new/x2779fb3c4322516d:comparing-decimals/v/ordering-decimals-1",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/pwTuat_Hsbs.mp4/pwTuat_Hsbs.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-27T04:38:02.484044+00:00",
+  "audioDuration": 145.589125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 58395,
+      "text": "We're asked to order the following numbers from least to greatest, and I encourage you to pause this video and try to think of it on your own. Order these numbers from least to greatest. Well, let's work through it together now. So none of these numbers have any places, any value, to the left of the decimal point. They have no one here, 0 ones, 0 ones, 0 ones, 0 ones, 0 ones. So let me then go to the next decimal place to the right. So I'm starting with the largest decimal places, and then I'm going to successively smaller decimal places. So I'll go to the tenths place. So this one right over here has 0 tenths. This has 0 tenths. This has 0 tenths. This one has 0 tenths. This one has 7 tenths. So this one actually has tenths. This has 7 of them, so I'm going to leave this one here as the greatest. We're ordering from least to greatest. Now let's move to the hundredths place."
+    },
+    {
+      "startTime": 58395,
+      "endTime": 119748,
+      "text": "So, this one, this one, this one, this one all have zero tenths. Let's look at the hundredths place. This has seven hundredths, this has seven hundredths, this one has seven hundredths. This has no hundredths as well. This has zero hundredths, so this one has neither tenths nor hundredths. So this one is going to be the smallest. This one has no tenths, no hundredths. This one actually has tenths. All of these, these three in the middle have no tenths, but they have some hundredths. And they all have the same number of hundredths. Seven hundredths, seven hundredths, seven hundredths. So now let's look at the thousandths place. This one has nine thousandths. This one has zero thousandths. And this one has zero thousandths as well. So out of these three, this one is the largest. Because this one actually had some thousandths out of these three. Now let's go look at, we have to pick between these two. Both of these have no tenths. Both of them have exactly seven hundredths. Both of them have no thousandths, but this one has nine..."
+    },
+    {
+      "startTime": 119748,
+      "endTime": 145589,
+      "text": "ten thousandths, while this one has no ten thousandths. So this one is less than that one, and now I'm done. I think I've ordered the numbers from least to greatest. And the key here is, go to the place value that's most significant. I guess you could say, that has the most value. So that was the ones place. Compare them on that. Then go to successively smaller place values. Keep going to the right and keep comparing them, and then you'll be able to order them."
+    }
+  ],
+  "manifestSha256": "04288c0ba224eeab5474f45c9b98a6e371e2a217e5119d3d3cebcdb36e6437f4",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "ea0450b51e98e5444ee22927f8d4514363e11b1d6dbf4258a37e6f82a4cdb468",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "cc88301255b7ae1ae1e7ba7cf75650bda67e0b5b50598775be6ca3f54eedcc97",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "4e530ddb8d166956ff384bb4a2a1dbb81bd6e575b8205fca57d785c9cd2c9713",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "3d171f081c0b0feaf536971d51bb3d5931bccfeef87cc51f864bd0c6e3059202",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "b10bf544a48fcbad0d8058ae1db682b18d7546d3b5d60071b6dd22cfd3c22e5a",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "c210fd8a8d9e855cf2220959b6ab4676da7e5a56095d86562b03b2422d1588a7",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "d53b63995e6c03de069b0a04509eafb6fb8c1b3b16e1e142b46857127c58d7dd",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "pwTuat_Hsbs",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/pwTuat_Hsbs.mp4/pwTuat_Hsbs.mp4",
+    "sourceVideoSha256": "d7e28f4143e10dce1664d6285da8827e8a25a35fd3152f1e9ac6cbf2cd298826",
+    "checkedAt": "2026-11-27T04:38:02.483354+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "cc88301255b7ae1ae1e7ba7cf75650bda67e0b5b50598775be6ca3f54eedcc97",
+      "medium-chunk-001.json": "3d171f081c0b0feaf536971d51bb3d5931bccfeef87cc51f864bd0c6e3059202",
+      "medium-chunk-002.json": "c210fd8a8d9e855cf2220959b6ab4676da7e5a56095d86562b03b2422d1588a7"
+    },
+    "retainedTextSha256": "4e521fc67383c25e106489c1306955c8b60257fc27de582a3659e93477a6b300",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "ea3f9f56219cf790d2287173a385f4a0593098aa206c1082f334a286f54d21b9"
+      },
+      {
+        "second": 17,
+        "file": "review-17.png",
+        "sha256": "197a8eba95af91c09e0be0c7615b6df1eb111e3f5e2ad2753e53d642268a98d1"
+      },
+      {
+        "second": 35,
+        "file": "review-35.png",
+        "sha256": "788c8f4a85356844adb26d33d948f1636c086d04aa1109c7ea7e85800186388a"
+      },
+      {
+        "second": 52,
+        "file": "review-52.png",
+        "sha256": "9ae413a31d2a7e8ca7107b0a6d609206120ab17b36cdd4b713fec6c15be073b3"
+      },
+      {
+        "second": 70,
+        "file": "review-70.png",
+        "sha256": "6f563c8e5ca6a01037475b2a68e567100102133e0e7f2e23a40b23150643a2dc"
+      },
+      {
+        "second": 87,
+        "file": "review-87.png",
+        "sha256": "deb776001cca8eba664f4a400be29a5adced5936bce46f408994561cc2dee362"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "449067e7645bb5b0e8e55499cdd038dd9de3cc16dd4daefcb76c21f552ad4716"
+      },
+      {
+        "second": 122,
+        "file": "review-122.png",
+        "sha256": "78a8af09d9e5e3e7f7ba6e27aced61a7333b7e477f17d00ae2e81bb6bd9d7491"
+      },
+      {
+        "second": 144,
+        "file": "review-144.png",
+        "sha256": "bf347f9c7a62af4e1af42a8fa9824d2eb046fcc3e4e0c61e81fc0819cc39fcf3"
+      }
+    ],
+    "reason": "Full independent audio000001002 and nine board frames reviewed. All medium windows retain complete ordering explanation with exact place-value words ones,tenths,hundredths,thousandths,ten thousandths. Source frame144 confirms order0.0097<0.07<0.0709<0.0790<0.7090, consistent with successive digit comparison. No wrong or unresolved place-value wording. Whole raw windows unchanged, no notation patches or explanation added."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "4e521fc67383c25e106489c1306955c8b60257fc27de582a3659e93477a6b300"
+  }
+}

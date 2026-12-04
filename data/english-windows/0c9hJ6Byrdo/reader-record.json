@@ -1,0 +1,250 @@
+{
+  "id": "0c9hJ6Byrdo",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/revision-term-1-ncert-math-class-12/x6a634f0b79812b7f:week-3/x6a634f0b79812b7f:differential-equations/v/finding-particular-linear-solution-to-differential-equation-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/0c9hJ6Byrdo.mp4/0c9hJ6Byrdo.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T12:55:02.899243+00:00",
+  "audioDuration": 357.2693125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 29605,
+      "text": "So let's get a little bit more comfort in our understanding of what a differential equation even is. So here we have a differential equation. We haven't started exploring how we find the solutions for our differential equations yet. But let's just say you saw this and someone just walked up to you on the street and says, hey, I will give you a clue that there's a solution to this differential equation that is essentially a linear function where y is equal to mx plus b. and you just need to figure out the M's and the B's."
+    },
+    {
+      "startTime": 29605,
+      "endTime": 59111,
+      "text": "or maybe the m and the b that makes this linear function satisfy this differential equation. What I now encourage you to do is pause the video and see if you can do it. So I'm assuming you have paused it and had a go at it. So let's think this through together. If we know that this kind of a solution can be described in this way, we need to figure out some m's and b's here. This is telling us that if we were to take the derivative of this with respect to x, if we take the derivative of mx + b with respect to x,"
+    },
+    {
+      "startTime": 59111,
+      "endTime": 90464,
+      "text": "that that should be equal to negative 2 times x plus 3 times y. Well, we know y is this thing, minus 5. And that should be true for all x's in order for this to be a solution to this differential equation. Remember, the solution to a differential equation is not a value or a set of values. It is a function or a set of functions. So in order for this to satisfy this differential equation, it needs to be true for all of these x's."
+    },
+    {
+      "startTime": 90464,
+      "endTime": 120156,
+      "text": "here so let's work through it let's figure out first what our dy over dx is so dy over dx we'll just take the derivative here with respect to x dy over dx is derivative of mx with respect to x is just going to be m and of course derivative of b with respect to x just a constant so it's just going to be zero so dy over dx is m so we could write m"
+    },
+    {
+      "startTime": 120156,
+      "endTime": 150434,
+      "text": "is equal to negative 2x plus 3 times. And instead of putting y there, I could write mx plus b. Remember, y is equal to mx plus b. And just as a repeated reminder, this has to be true for all x's. mx plus b. And then of course, we have the minus 5. So if you weren't able to solve it the first time, I encourage you to start from here. And now figure out what m and b needs to be in order for this equation right over here. In order for this to be true,"
+    },
+    {
+      "startTime": 150434,
+      "endTime": 179519,
+      "text": "for all x's. In order for this to be true, for all x's. So assuming you have paused again and had a go at it, let's just keep algebraically manipulating this. I'll just switch to one color here. So we have m. m is equal to negative 2x plus. If we distribute this 3, we're going to have 3m x plus 3b. And then of course, we're going to have minus 5. And now we can group the x terms. So if we were to group, if we were to group, let me find a new color here, maybe this blue."
+    },
+    {
+      "startTime": 179519,
+      "endTime": 209995,
+      "text": "So if we were to take these two and add them together, that's going to be negative 2 plus 3m times x or we could write this as 3m minus 2 times x and then you have your constant terms. So you have these terms right over here. So plus 3b minus 5 and of course that's all going to be equal to m. That's going to be equal to m. Now remember, this needs to be true. This needs to be true for all x's. So notice over here I have some coefficient times x on the right hand side. But"
+    },
+    {
+      "startTime": 209995,
+      "endTime": 240485,
+      "text": "on the left hand side, I have no x's. So somehow this thing must disappear. This is a constant. So it's completely reasonable. It's completely reasonable that this constant could be equal to m. But the only way that I get these x's to disappear, so all I'm left with is an m, is if this thing is equal to 0. Let me say that again, because I think it may be a little bit counterintuitive what I'm about to do. We're saying that m, some constant value is equal to some coefficient times x plus some other constant value."
+    },
+    {
+      "startTime": 240485,
+      "endTime": 270951,
+      "text": "Well, in order for a constant value to be equal to a coefficient times x plus some other constant value, the coefficient on x must be equal to 0. Another way to think about it is, this should be, you could rewrite the left hand side here as 0x plus m. So you see, you kind of match the coefficients. So 0 must be equal to 3m minus 2 and m is equal to 3b minus 5. m is equal to 3b-5."
+    },
+    {
+      "startTime": 270951,
+      "endTime": 300774,
+      "text": "So, let's use that knowledge, that information, to solve for m and b. So, we could use this first one. So, 3m-2 must be equal to 0. So, let's write that. 3m-2 is equal to 0, or 3m is equal to 2, or m is equal to 2/3. So, we figured out what m is, then we could use that information. Because we know that m is equal to 3b-5. m is 2/3, so we get 2/3 is equal to 3b-5."
+    },
+    {
+      "startTime": 300774,
+      "endTime": 329966,
+      "text": "We could add 5 to both sides, which is the same thing as adding 15/3 to both sides. Is that... did I do that right? Yeah, adding 5 to both sides is the same thing as adding 15/3 to both sides. So let's do that. 15/3 + 15/3, these cancel out. That's just 5 right over there. On the left hand side we have 17/3 = 3b, or if you divide both sides by 3, you get b = 17/9."
+    },
+    {
+      "startTime": 329966,
+      "endTime": 357269,
+      "text": "b = 17/9 and we're done. We just found a particular solution for this differential equation. The solution is y = 2/3x + 17/9. And I encourage you, after watching this video, to verify that this particular solution indeed does satisfy this differential equation for all x's."
+    }
+  ],
+  "manifestSha256": "2f8b68de76895ae92ff8e753ad55b630a2f192fa617a2eef41666154bf46a4ae",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "73da652e5525d670bcb0a92fa2244d2f82a3619e5801f9462e4e28a18ef247d0",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "10d4df76071020996b3654852bd7f2467fa540b6a775eb55212c4cee8830b077",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "e71b1956f76762d1ee7b64bf979285e541b8283cfc6eb9fd8e90344e74c3289c"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "78b579e83fbd1cc1781e722e976f4abbfdd14fac759af607bfa6a98bbbe36442",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "e2d0197f2cd262afc5f15095b2149302953825075299842197b329cc398cc8c4"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "ea1aed9920586494a8ca236d308bdfa7339935736448a95b4291af181c1f1f4b",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "9319bf3faf0f98ca996f7ac5c82a9b91dcaa8d88f86dc95bdf45f07efbbfe9f7"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "de74e01ea7bad8359d4eb1565f73e039f85a0faf850499b1a1f94e69845d90ed",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "b3a62c39670e78bcd224b55c2129e18151b08ad79a2a9c455d5f54b5fc16bfd7"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "33ff6d5c8f57c65296d9c185574e9f8895367f2c70e1e54323cf1defb42a12b9",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "fca01a4aed3830184a550b918fb393880aea237fdfb1f6172a78e661e07fda24"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "46c9fc4e4ebc0033fd0f5e53ccfdf404ace2884a0794716ee27b095472e4cf27",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "9634b794691d4ffd1f06dd4722401ad94d0e1927ea27e6acd963267e95807c84"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "801f6bfbf5c48bfd17a4eb326ff79ffd0a1b41c62d2782283fc520367db797b6",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "3ab109546df28b6cff3a58ef0a526307a2bdd989c12f77f0c9ed4b1440950845"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "9f74ccc13a801d1ce591318f568adb2b2b4846fd40136c4fe2fca505308782dc",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "dd0d3b381a1a33a5e40221f6dfb8f8e022962f656af2cb6d1492b409c6ec7c67"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "26e76c6c5fc5fde23a529469ebe088d0e19ca5e09dde574b344acec04408647f",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "7eab8a762ec02b0f9b481734b4c84a0b44a68dab2921a09cce0a2e0b5ec09cd6"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "ca1376f85cc8b0ff0af8e972c77c69fa2bf35071f9020019e9fa1f4ee1873ecc",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "968072998939474b09722baf1605a4ce7315326788a838d45421b4b450cffbeb"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "94408dbeccbb12880fa9b4635c3f8905744449301be4928a3a923be0c17fd070",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "f512d4abcfbf7614f2629c1d589feaf2b1043a0a032318c0230386d034be1e88"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "2cf73ecf32c32180a487836789e74c9a44d564b1c805eb91b5e232fbc7c4bdb6",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "a3d5c76083ee6bd7060cf8354b5d2f524c71a3066b8803e6de0999944452e756"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "0c9hJ6Byrdo",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/0c9hJ6Byrdo.mp4/0c9hJ6Byrdo.mp4",
+    "sourceVideoSha256": "7d4873d0fe15e3ebb32c056d93b39ee151b61e6e23654208a0eb778d80bbc10e",
+    "checkedAt": "2026-11-24T12:55:02.887282+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "10d4df76071020996b3654852bd7f2467fa540b6a775eb55212c4cee8830b077",
+      "local-chunk-001.json": "78b579e83fbd1cc1781e722e976f4abbfdd14fac759af607bfa6a98bbbe36442",
+      "local-chunk-002.json": "ea1aed9920586494a8ca236d308bdfa7339935736448a95b4291af181c1f1f4b",
+      "local-chunk-003.json": "de74e01ea7bad8359d4eb1565f73e039f85a0faf850499b1a1f94e69845d90ed",
+      "local-chunk-004.json": "33ff6d5c8f57c65296d9c185574e9f8895367f2c70e1e54323cf1defb42a12b9",
+      "local-chunk-005.json": "46c9fc4e4ebc0033fd0f5e53ccfdf404ace2884a0794716ee27b095472e4cf27",
+      "local-chunk-006.json": "801f6bfbf5c48bfd17a4eb326ff79ffd0a1b41c62d2782283fc520367db797b6",
+      "local-chunk-007.json": "9f74ccc13a801d1ce591318f568adb2b2b4846fd40136c4fe2fca505308782dc",
+      "local-chunk-008.json": "26e76c6c5fc5fde23a529469ebe088d0e19ca5e09dde574b344acec04408647f",
+      "local-chunk-009.json": "ca1376f85cc8b0ff0af8e972c77c69fa2bf35071f9020019e9fa1f4ee1873ecc",
+      "local-chunk-010.json": "94408dbeccbb12880fa9b4635c3f8905744449301be4928a3a923be0c17fd070",
+      "local-chunk-011.json": "2cf73ecf32c32180a487836789e74c9a44d564b1c805eb91b5e232fbc7c4bdb6"
+    },
+    "retainedTextSha256": "74967bd330647790547bcdbad1dfe5e0bdb4d7f2e57848c348f5eb3b6ce453c2",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "cbf4739dfb58029c5eb794bdde2b0f8186fe5b088e1d14de433e1f72bfc4d9d5"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "c8f233e368eb4345a74291815ff5974c7147844281342705f5cd9e591085ac39"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "f9f6012e6c3c58448cda655f80b74fa998d73df1de7d54dbc03734138a444e66"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "b9ab342bc66084174347f93a56ffbe2705aabd096ddb9bd7f819d0432ed51bc3"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "adda724010c12bd9698863414fba284416381404915ad7b958b10d9602645d0e"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "5858951e494edfddc32b675072ac83287374abf6a5817d7d9217f08465c37658"
+      },
+      {
+        "second": 356,
+        "file": "review-356.png",
+        "sha256": "dc4b19f9911adccafa40fa774e55250bc8b1027af63738ac74a005e213306881"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 180,
+        "text": "The board starts with dy/dx = \u22122x + 3y \u2212 5 and the proposed linear form y = mx + b. It writes dy/dx = m, then substitutes to obtain m = \u22122x + 3(mx + b) \u2212 5 and expands this as m = \u22122x + 3mx + 3b \u2212 5. This separate board note preserves the derivative operator, parentheses and minus signs rather than editing the raw recognition."
+      },
+      {
+        "second": 356,
+        "text": "The final board groups the equation as 0x + m = (3m \u2212 2)x + 3b \u2212 5. The coefficient comparison shown is 3m \u2212 2 = 0, then 3m = 2 and m = 2/3. The constant equation is m = 3b \u2212 5; the board adds 15/3 to 2/3, obtains 17/3 = 3b and boxes b = 17/9. The green boxed solution is y = (2/3)x + 17/9. This separate note preserves the fractions and distinguishes the slope m from the intercept b. The raw text remains unchanged."
+      }
+    ],
+    "reason": "Read all twelve complete English outputs covering 357.2693125 seconds. Full opening independently checked as English. Inspected seven spread source frames and full 180/356 second boards. Separate board notes preserve the differential equation, substitution, coefficient comparison and final slope/intercept fractions. Raw recognition unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 180,
+      "text": "The board starts with dy/dx = \u22122x + 3y \u2212 5 and the proposed linear form y = mx + b. It writes dy/dx = m, then substitutes to obtain m = \u22122x + 3(mx + b) \u2212 5 and expands this as m = \u22122x + 3mx + 3b \u2212 5. This separate board note preserves the derivative operator, parentheses and minus signs rather than editing the raw recognition."
+    },
+    {
+      "second": 356,
+      "text": "The final board groups the equation as 0x + m = (3m \u2212 2)x + 3b \u2212 5. The coefficient comparison shown is 3m \u2212 2 = 0, then 3m = 2 and m = 2/3. The constant equation is m = 3b \u2212 5; the board adds 15/3 to 2/3, obtains 17/3 = 3b and boxes b = 17/9. The green boxed solution is y = (2/3)x + 17/9. This separate note preserves the fractions and distinguishes the slope m from the intercept b. The raw text remains unchanged."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "74967bd330647790547bcdbad1dfe5e0bdb4d7f2e57848c348f5eb3b6ce453c2"
+  }
+}

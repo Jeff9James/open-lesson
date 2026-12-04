@@ -1,0 +1,233 @@
+{
+  "id": "J9k3U4nJi38",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:probability-ncert-new/x6f66cbee9a2f805b:applications-of-bayes-theorem/v/finding-probability-in-other-scenarios",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/J9k3U4nJi38.mp4/J9k3U4nJi38.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T05:56:35.476894+00:00",
+  "audioDuration": 309.800625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 30894,
+      "text": "Suppose that 5% of men and 0.25% of women have gray hair. A gray-haired person is selected at random. What is the probability of this person being male? Assume that there are equal number of males and females. Pause the video, try this out. Okay, let's do this together. We're given that 5% of men have gray hair and 0.25% of women have gray hair. So if we start, we can select a person at random. that person could be male or a female and both of them could have gray hair."
+    },
+    {
+      "startTime": 30894,
+      "endTime": 60441,
+      "text": "Let's fill in the probabilities. We're assuming that there are equal number of males and females. This means that when we select a person at random, there's a 50% chance that that person is male and there's a 50% chance that that person is female. And what are the probabilities here? If we have a male, there's a 5% chance that that person has a gray hair. So this is 0.05. And if we have a female, there's a 0.25% chance that that person has a gray hair. So what's 0.25% in decimals?"
+    },
+    {
+      "startTime": 60441,
+      "endTime": 89790,
+      "text": "Let's be careful here. That's 0.0025. That's 0.25 by 100. So that's 0.0025. We have to figure out this probability. Probability that we have a male given that we have a person with gray hair. So how do we figure this out? This is probability of A given B. That's probability of A intersection B divided by probability of B. And if you look at this tree diagram, we have start to finish gray hair. Given that we have moved from here to here, what's the probability that we took this route?"
+    },
+    {
+      "startTime": 89790,
+      "endTime": 119459,
+      "text": "the male root. That's what we have to figure out. So probability that a randomly selected person has gray hair, that's equal to the probability of both of these branches added together. That's 0.5 times 0.05 plus 0.5 times 0.0025. So that's going to be 5 times 5 is 25 by 1000. That's 0.025. And then this is 5 times 25. That's 125 divided by five zeros. That's 1 lakh. So that's 0.00125. If we add both of them, we get"
+    },
+    {
+      "startTime": 119459,
+      "endTime": 149544,
+      "text": "0.02625. That's the probability that a randomly selected person has gray hair. That's 2.6% approximately. All right. So this becomes our denominator. Our numerator is this root. That's 0.5 times 0.05. That's 0.025. So this probability is equal to 0.025 divided by 0.02625. So let's simplify. Let's multiply numerator and denominator by 1, 2, 3. Okay. 1, 2, 3, 4, 5. That's 1 lag."
+    },
+    {
+      "startTime": 149544,
+      "endTime": 179978,
+      "text": "So this becomes 2,500 and this becomes 2,625. 2,500 is 5 times 500. That's 20 times 125. Another 125. So that's 21 times 125. So this is 125 times 20. And this is 125 times 21. 125 cancels out. This is 20 by 21. So given that we have someone with gray hair, the probability that that person is male is 20 by 21, which means there's a very high chance that that person is male. And that makes sense because"
+    },
+    {
+      "startTime": 179978,
+      "endTime": 210255,
+      "text": "5% of men have gray hair and only 0.25% of women have gray hair. Now there's another way to approach this particular problem because both of these are equally likely male and female. We can assume that we're looking at a group of 800 people, 400 male and 400 female. Of these 400, 5% of men have gray hair. 1% is 4, so 5% is 20. And of these 400, 0.25% have gray hair. So 1% is 4, 1 fourth of that is one."
+    },
+    {
+      "startTime": 210255,
+      "endTime": 239956,
+      "text": "So one female with gray hair and 20 male with gray hair. So this gives us an idea in a group of 21, 20 males have gray hair and only one female have gray hair. So given that we have gray hair, the probability that we're looking at a male, that's 20 by 21. And the probability that we're looking at a female, that's one by 21. Let's try one more problem. If a leap year is selected at random, what is the chance that it will contain 53 Tuesdays? Pause the video. Try this out."
+    },
+    {
+      "startTime": 239956,
+      "endTime": 272837,
+      "text": "Okay. So a leap year has 366 days. 364 is 52 times 7. So that's 52 full weeks plus two extra days. A normal year has one extra day. A leap year has two extra days. So 53 Tuesdays. How can that happen? 52 weeks will have 52 Tuesdays. And these two days, if there's a Tuesday here, then we can say that we have 53 Tuesdays. So the probability that the leap year will contain 53 Tuesdays is equal to the probability that the remaining two days will have another Tuesday."
+    },
+    {
+      "startTime": 272837,
+      "endTime": 300010,
+      "text": "So let's consider all possible scenarios. These remaining two days could be Monday and Tuesday. They could be Tuesday and Wednesday. Both of these work for us. They have an extra Tuesday. The remaining ones don't. It could be Wednesday and Thursday, Thursday and Friday, Friday and Saturday, Saturday and Sunday or Sunday and Monday. So these seven combinations of these seven do work for us. So given that we're looking at a leap here, the probability that there's"
+    },
+    {
+      "startTime": 300010,
+      "endTime": 309801,
+      "text": "53 Tuesdays is going to be two divided by seven. Total cases are seven and favorable are two. So the probability is going to be two by seven and that's it."
+    }
+  ],
+  "manifestSha256": "32f9c78982d26e0437ac34ea6581dbd14e72d3d08cf72d6cf33de9131410111f",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "3ce930a3564c9967a9a20c741e876a4f41b62ca85685f8f5dc6d6495379ed5b2",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "cbbaf1e592c596d12361f7efbc1d12a60dc273f0f6a9bf6cac53ad0f2097c6bf",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "4f0e2cdb6033467cb6fbd7d8b4244557e3b9c6227c7ad7a811214750829cf2b5"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "dcb7480440a466bd889124e689ad12b63d41dc489c812541e7bde5722a9835c6",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "28db635c67e22c72e51c8c7e80c9d80d324beec9f26484b6e0dd07d44215908a"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "407d33d46e16e5c2d7931ee951e51654b88b30edf7a332813757affd6d7e7ccd",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "57e46d31b685ed5e712519ab455965adc8bdbe70b0294ae2eba35d1f387b0766"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "fe561430a74ebd866dadd0a8d72df2cb4383909521c5b656acb7b40bef1e554c",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "e89d45e0c61b29c8aacdcf406031cf4ef5cb57c6fbade877fe7f54e1631a0219"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "1ade4a09f441a0532069204df40d50d3a024b29eb0343cf587bd68bdbb770d2d",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "05310c6320374f08d789f41ae1bc76e1c4b5d805caafcf7aeaad33ccc6aacd81"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "d0b287987ac8c89b668e0e7e1361c85bfb3c32ed384ee488b43e7ad6cb8ce79e",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "6a94245e494ce6b76e1d8b2a9a7202ca00cb86dd480cb3bbfa5559b7e5ed998c"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "fe170ff55b10eb35eb00567ae06fb3ed71f15f7d0f3da7ff2c594a15081524b6",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "aebd9c9873d4a3168f3980b066b8889317cd6eb9f267fa0313169aa8aa0b8fc3"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "fd29cefaec40c5f7a4e8b37e73a658cd775a09a1e4a1c4e0ee2e6c014a106382",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "84bea16c876e55828d0423fdec2e88d42510d4bd980b4bcf5e13899024314d1e"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "049b4d042e608a98f287eb9acc11732026b65f146cbeaf81bdcffbfda6f6feef",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "cf3cc5d6cc4c79366f0f9fd46f34df823a47c82767c2678e2cdfe0b197051a4f"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "7b99e34a8720534a3ea3982dcf9569b0472dff81fcbf5249b5fe464408757177",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "f4a71c9762778c1f9d2e49776c5b3745ddd88c860b79605965aa6c017842883a"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "e7bfdd7a1007fdd17e9394acc3c475ba268f71af783e4577a012675e9e3e53e9",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "6714b78abbad61d27ae9284d57a256a19a909d7f6ca4e4e49cdcbf6064c978d7"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "J9k3U4nJi38",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/J9k3U4nJi38.mp4/J9k3U4nJi38.mp4",
+    "sourceVideoSha256": "486941092343a4796cb686acad0e46649bca861d131eeb555efae089e8682a98",
+    "checkedAt": "2026-11-24T05:56:35.465850+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "cbbaf1e592c596d12361f7efbc1d12a60dc273f0f6a9bf6cac53ad0f2097c6bf",
+      "local-chunk-001.json": "dcb7480440a466bd889124e689ad12b63d41dc489c812541e7bde5722a9835c6",
+      "local-chunk-002.json": "407d33d46e16e5c2d7931ee951e51654b88b30edf7a332813757affd6d7e7ccd",
+      "local-chunk-003.json": "fe561430a74ebd866dadd0a8d72df2cb4383909521c5b656acb7b40bef1e554c",
+      "local-chunk-004.json": "1ade4a09f441a0532069204df40d50d3a024b29eb0343cf587bd68bdbb770d2d",
+      "local-chunk-005.json": "d0b287987ac8c89b668e0e7e1361c85bfb3c32ed384ee488b43e7ad6cb8ce79e",
+      "local-chunk-006.json": "fe170ff55b10eb35eb00567ae06fb3ed71f15f7d0f3da7ff2c594a15081524b6",
+      "local-chunk-007.json": "fd29cefaec40c5f7a4e8b37e73a658cd775a09a1e4a1c4e0ee2e6c014a106382",
+      "local-chunk-008.json": "049b4d042e608a98f287eb9acc11732026b65f146cbeaf81bdcffbfda6f6feef",
+      "local-chunk-009.json": "7b99e34a8720534a3ea3982dcf9569b0472dff81fcbf5249b5fe464408757177",
+      "local-chunk-010.json": "e7bfdd7a1007fdd17e9394acc3c475ba268f71af783e4577a012675e9e3e53e9"
+    },
+    "retainedTextSha256": "b36512a5258e8dab9141ca7752e32ba15ae110ac43446b8817a5a3ec4ee63a65",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "9d61ec03094168faca33a22a3fe338337e276f0e8c3b4a3479c8ebd3aa6eb2f5"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "3abc1b2815fcdabb734eae88e76d17bfe5ffb8d6f9fd3ba241514b3fb77705d8"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "9772726e5fa794bb8c992fea1f8ada9819abe701e6d5e2d0c4842f91826adece"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "fee2bc0b635976be84bb8ab891c2922b550a0ffc9e8c5d864a46848adcbcc336"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "9b4f13c8f0121c683220dd2167b985c3b0716d86b5cb12f42b870a7dd82e5b47"
+      },
+      {
+        "second": 308,
+        "file": "review-308.png",
+        "sha256": "1bad95d5348891fa9ce17372dd3274c2e97b03cead95f824363a86b5c04fc066"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 180,
+        "text": "The board labels the two initial branches 0.5 each and the following grey-hair branches 0.05 and 0.0025. It writes P(Grey hair) = 0.5 \u00d7 0.05 + 0.5 \u00d7 0.0025 = 0.025 + 0.00125 = 0.02625, and P(Male | Grey hair) = 0.025 \u00f7 0.02625 = 2500/2625 = (125 \u00d7 20)/(125 \u00d7 21) = 20/21. This records the visible decimal places and fraction grouping separately from raw recognition."
+      },
+      {
+        "second": 308,
+        "text": "The final board lists seven consecutive-day pairs: Monday and Tuesday; Tuesday and Wednesday; Wednesday and Thursday; Thursday and Friday; Friday and Saturday; Saturday and Sunday; Sunday and Monday. Only the first two pairs are green. The board explicitly writes total cases = 7, cases in which Tuesday can come = 2, and probability = 2/7. This visible count is separate from the unchanged generated sentence about seven combinations."
+      }
+    ],
+    "reason": "Read all eleven complete English outputs covering309.800625seconds. Full opening independently checked as English. Inspected six spread frames plus enlarged180 and308sec boards. Separate notes record decimal/fraction placement at180sec and explicit two favorable of seven cases at308sec; raw contradictory seven-combinations phrase remains unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 180,
+      "text": "The board labels the two initial branches 0.5 each and the following grey-hair branches 0.05 and 0.0025. It writes P(Grey hair) = 0.5 \u00d7 0.05 + 0.5 \u00d7 0.0025 = 0.025 + 0.00125 = 0.02625, and P(Male | Grey hair) = 0.025 \u00f7 0.02625 = 2500/2625 = (125 \u00d7 20)/(125 \u00d7 21) = 20/21. This records the visible decimal places and fraction grouping separately from raw recognition."
+    },
+    {
+      "second": 308,
+      "text": "The final board lists seven consecutive-day pairs: Monday and Tuesday; Tuesday and Wednesday; Wednesday and Thursday; Thursday and Friday; Friday and Saturday; Saturday and Sunday; Sunday and Monday. Only the first two pairs are green. The board explicitly writes total cases = 7, cases in which Tuesday can come = 2, and probability = 2/7. This visible count is separate from the unchanged generated sentence about seven combinations."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "b36512a5258e8dab9141ca7752e32ba15ae110ac43446b8817a5a3ec4ee63a65"
+  }
+}

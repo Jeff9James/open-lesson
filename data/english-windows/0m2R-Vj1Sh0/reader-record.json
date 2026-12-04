@@ -1,0 +1,203 @@
+{
+  "id": "0m2R-Vj1Sh0",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/tesda-foundational-skills-bridge-program/x322e07246fdeb08b:literacy-2b/x322e07246fdeb08b:l9-complete-workplace-forms-and-records/v/completing-workplace-forms-and-records",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/0m2R-Vj1Sh0.mp4/0m2R-Vj1Sh0.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T04:44:44.905289+00:00",
+  "audioDuration": 182.2933125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60649,
+      "text": "For this lesson, we will learn how to complete workplace forms and records. Corazon sits down at her call center desk in Iloilo. Her shift starts at 10 p.m., but the wall clock says 9:56 p.m., which time goes in the time-in box. By the end of this video, you can put the right information in every field of a form or record. Right entries protect your pay, your stock, and your workplace. A field is a labeled blank space on the form. The label tells you exactly what goes in there. Now, let's use four steps to do this. Step 1: Read the label. Step 2: Find the exact information. Step 3: Write it in that field. And step four, check your work."
+    },
+    {
+      "startTime": 60649,
+      "endTime": 119532,
+      "text": "Now back to Corazon. The label says time in. Time in means the actual time she arrived. A common trap is writing the shift time you expect. 10 p.m. That is a rusty habit, not a failure. The clock is the fact. So Corazon writes 9.56 p.m. Now a delivery at Danilo's Sarisari store in Naga. 4 cases of sardines at 620 pesos per case. Danilo counts the cases himself. 1, 2, 3, 4. Quantity received? 4. The number he counted. Total amount is quantity times the price. Remember the price per case is 620 pesos. 4 times 620 pesos"
+    },
+    {
+      "startTime": 119532,
+      "endTime": 182293,
+      "text": "Equals 2,480 pesos. He writes it, then checks it. Now your turn. The delivery note says 10 bags of sugar. However, you count 9. What goes in quantity received? 9. The number you counted. Not the number on the note. Then you report the missing bag. In this video, we learned to follow these steps. Step 1. Read the label. Step 2. Find the exact information. Step 3. Write it in that field. And Step 4. Check your work. Remember, read the exact words, match the exact information, and check before you write or act. Accurate records keep your pay and your source money correct."
+    }
+  ],
+  "manifestSha256": "2e9aff3712c3a94e4a6a6ca2b30e8b83e9e88acde7a1ebd34a94196b4d68d6ae",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "2d30dde5f31c8351943e8274bba34ea40a324ee3f2a89e49c4596be5f52ca37d",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "40ca56036d9a9181b1366c9d7824202194b3cb1fff7d197f33ee1474bec940a0",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "e93e276e531158ae6e8008e15e46bbabfdaea8af3cac4df9a4e3cdd9e293046c"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "d9982fff1d02469c6f44c6dcf30b704b70ed0a2d7611d93659fc6d97f29fff1f",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "7144520f236ef23864dd8f2000c24204a03815fb0ad26d5198cd8ab7121755ca"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "7e0c92a0a61431e39de7ea4b688b255920fa26b607ac2fc6db0d8d51ab73b511",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "4626d92f098da0d32f1a65b6aac7aa7e9309c876630862683a3907ef70ba5efc"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "0m2R-Vj1Sh0",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/0m2R-Vj1Sh0.mp4/0m2R-Vj1Sh0.mp4",
+    "sourceVideoSha256": "e7745140aaff124d6e1eb1a55d50e92b94281194ff26b8c90bfd9433f9404ccb",
+    "checkedAt": "2026-11-26T04:44:44.894604+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "40ca56036d9a9181b1366c9d7824202194b3cb1fff7d197f33ee1474bec940a0",
+      "local-chunk-001.json": "d9982fff1d02469c6f44c6dcf30b704b70ed0a2d7611d93659fc6d97f29fff1f",
+      "local-chunk-002.json": "7e0c92a0a61431e39de7ea4b688b255920fa26b607ac2fc6db0d8d51ab73b511"
+    },
+    "retainedTextSha256": "755fcee346e187dbaa9d41bd9a5c9be8e8174a97ce1531bb48192508d415ff09",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "ede56ae0d913fe23cfa8e0e7477011d8d20c4cae61d30b82deb2ee66d68cc63b"
+      },
+      {
+        "second": 15,
+        "file": "review-15.png",
+        "sha256": "2e1be21e6c2187b896f25d956eac42f263b1db6ab774182fab2b6e85f3dddc21"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "e5d522192f2fffdd33b1486b00d9a50c2153f37da194458838cbe3fd27c3984d"
+      },
+      {
+        "second": 45,
+        "file": "review-45.png",
+        "sha256": "8dda9ee3696f66d5909d86e449863092a9b7be2ff87afb765a7697f55618b318"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "1b1f9ae32880d924eb63d572ea0d391d69a359465aafb68ed1159be42d8c696e"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "76cb85c9061c5c546e9ee13f6ee5fab832de65dd3e7641e7cabf159fb47ac432"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "27cf70963f0501274324af7746db9e19ec3b8f35ac8252498d0f19b2748cafe0"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "d18c3be4d1ed2334d7280237944f3442aa1e7c23e3c81626114a5b87d63ff9f9"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "219a96c626e639eab7579c09d90a64ac175ba8b9c0a28a804fee2431df949db2"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "0dbaf638bd2cb7c7b1464a1d5bc34bd4aac106246e61f692967dfa051ae96d44"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "c010480e10204f970ee0148dfb36cbc2ba5040984d417782eb583fa7d4838866"
+      },
+      {
+        "second": 165,
+        "file": "review-165.png",
+        "sha256": "b71d73ffc6cac00eae45d9c10ee8d550f0d47932c9f927efaad278c7c33712c0"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "eaeb7f9bc9b3b5d0d924541defaa76a58fe77ffa3ae02b65c1812a023e39d3f7"
+      },
+      {
+        "second": 182,
+        "file": "review-182.png",
+        "sha256": "56c0a4dce18fd926635f02f5ab7320f462f48102528c9d97c937b27970870abd"
+      },
+      {
+        "second": 65,
+        "file": "review-65.png",
+        "sha256": "7dae8b78f0618dd5a92fff4befb3463b19acf2a94c1bd36d2169484f6f50f0b8"
+      },
+      {
+        "second": 85,
+        "file": "review-85.png",
+        "sha256": "008c8568d9ab050815ce40636b7e5ce0ab632a15d35f36ea66a64de7c3734cbd"
+      },
+      {
+        "second": 125,
+        "file": "review-125.png",
+        "sha256": "22c7eb8c719470625d4f208b9ef15aadd5d16f83912ffea34eeaf11e48579cc8"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 60,
+        "text": "The source table labels the fields Name, Time In and Time Out. Beside it, four steps are displayed: read the label, find the exact information, write it in that field, and check your work."
+      },
+      {
+        "second": 85,
+        "text": "In the source example, the schedule card displays 10:00 PM while the completed Time In field displays 9:56 PM with a check mark. The narration uses the actual arrival time for this field. The generated audio text is unchanged."
+      },
+      {
+        "second": 125,
+        "text": "The displayed delivery receipt records quantity received 4, price per case \u20b1620, and total \u20b12,480. The four counted cases appear beside the receipt. These are separate quantity, per-case price and total fields."
+      },
+      {
+        "second": 150,
+        "text": "The source delivery note says 10 bags of sugar. The quantity-received field is filled with 9, beside a check mark. The narration says to use the count and report the missing bag."
+      }
+    ],
+    "reason": "All three unchanged raw English outputs read. Independent opening audio confirms English, ending and time example audio independently checked. Both cuts fall in detected silence. Fourteen spread frames plus full6585125 inspected. Frame-cited notes preserve source labels, four steps, arrival-versus-schedule example, price notation and quantity-versus-note example without new source error claims."
+  },
+  "boardCorrections": [
+    {
+      "second": 60,
+      "text": "The source table labels the fields Name, Time In and Time Out. Beside it, four steps are displayed: read the label, find the exact information, write it in that field, and check your work."
+    },
+    {
+      "second": 85,
+      "text": "In the source example, the schedule card displays 10:00 PM while the completed Time In field displays 9:56 PM with a check mark. The narration uses the actual arrival time for this field. The generated audio text is unchanged."
+    },
+    {
+      "second": 125,
+      "text": "The displayed delivery receipt records quantity received 4, price per case \u20b1620, and total \u20b12,480. The four counted cases appear beside the receipt. These are separate quantity, per-case price and total fields."
+    },
+    {
+      "second": 150,
+      "text": "The source delivery note says 10 bags of sugar. The quantity-received field is filled with 9, beside a check mark. The narration says to use the count and report the missing bag."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "755fcee346e187dbaa9d41bd9a5c9be8e8174a97ce1531bb48192508d415ff09"
+  }
+}

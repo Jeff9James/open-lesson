@@ -1,0 +1,117 @@
+{
+  "id": "x2nFVwpYefc",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/4th-grade-illustrative-mathematics/xa755074f458c4b7e:multiplicative-comparison-and-measurement/xa755074f458c4b7e:more-perimeter-problems/v/finding-the-side-length-of-a-parallelogram-given-perimeter",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/x2nFVwpYefc.mp4/x2nFVwpYefc.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T17:02:42.509360+00:00",
+  "audioDuration": 82.31475,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 58521,
+      "text": "We're told the perimeter of the parallelogram is 21 meters. What is the length of the missing side? Pause this video, have a go at that. All right, let's just say we knew what the length of this missing side was. Let's call it question mark, the way that they're calling it question mark here. Well then the perimeter is going to be question mark plus six, we're assuming everything is in meters, plus this length would also be question mark. This is a parallelogram, so opposite sides have the same length. So plus question mark plus this side over here is going to be six, plus six. So that would be the perimeter and that's all going to be equal to 21. Or another way to think about it is I have question mark plus question mark plus if I add these two sixes up, plus 12 is going to be equal to 21. So what plus 12 is going to be equal to 21? Well, if we have nine plus 12, that equals 21. So what we know, did I do that right?"
+    },
+    {
+      "startTime": 58521,
+      "endTime": 82315,
+      "text": "nine plus 12 is going to be equal to 21. So we know that this part over here must be equal to nine. So these two question marks, when I add it up, must be equal to nine. They're the same thing. So they must be each half of nine. So each of those question marks is going to be equal to nine halves meters, which is also the same thing as four and a half meters."
+    }
+  ],
+  "manifestSha256": "01964e486ef77e72787c54f9111cf5992cabca324aba0c9708eabb857e45641c",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "bfcd45795a54afd01c8cb044d104d83e2efcdacb3e198532c773442f48ebdeb5",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "acbbe09494e270df6ec8eb5419db034dcc65e10c78c9bd50286f5e19874071ae",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "93ae218c4cbe6aab2fbad1691151eb75b52343284b7a156e5e931f079e5f034e"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "0a74418517dc66f63b4c822f00da4616fbc1c3b1b36dcc25a0bbf26c51215bf0",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "2582eb4b0a3d209604a914f0d7f992f81774a712628c16a02d4300f5edf69993"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "x2nFVwpYefc",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/x2nFVwpYefc.mp4/x2nFVwpYefc.mp4",
+    "sourceVideoSha256": "4aa3d8148418ac9cf2e472ef4c9b23b75c2606e065622a20422700e60d9ac22f",
+    "checkedAt": "2026-11-26T17:02:42.508403+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "acbbe09494e270df6ec8eb5419db034dcc65e10c78c9bd50286f5e19874071ae",
+      "medium-chunk-001.json": "0a74418517dc66f63b4c822f00da4616fbc1c3b1b36dcc25a0bbf26c51215bf0"
+    },
+    "retainedTextSha256": "b81b6c962113ab98f9d870448939fb05930a599f7806b661c733b334bda698e3",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "7203985497c52f5fb909b7663a32871077478283b59632f2c35c01f7c455641a"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "52beebe8d7b9c401d65f10089613e241779378f8294f41c11345b4918a340d19"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "4ba33c19ada5266dd6246acc3219d881b235a709025ba6814101618f990c699a"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "d6cc803c23d93796d09de0697acd3a14e6e7898e38e4bb917f2d2af4e1739808"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "e2bd9ec9cc7df35c9d69195ce053847b1d4d973e6b52b447f2c19e6cdfe1ef24"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "0ba4c727b6cab8d8ed35d2d32af979425302e28cf27ff9ce0341e1364fe77365"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "a7468d06afecb3a1b94ee9fc0a9d50c034db6815880713f68b9d489849dc2dfd"
+      },
+      {
+        "second": 70,
+        "file": "review-70.png",
+        "sha256": "372017df5ccfb1342c4a2e39e39f384fef4fe224d1f189164396d6caea139df1"
+      },
+      {
+        "second": 81,
+        "file": "review-81.png",
+        "sha256": "8658a0f8d728153e591d382e8c13827d415dba980ada7903734ea3f85d4ac321"
+      }
+    ],
+    "reason": "Both whole first-choice medium.en outputs read. Independent overlapping0\u201343 and41\u201382 audio covers fullrecording and58.521silenceboundary including natural nineplus12 repetition. Nine spreadframes and full81 inspected. Perimeter21,oppositesides6 and missing9/2=4.5meters agree with board. No replacement explanation or source-error claim."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "b81b6c962113ab98f9d870448939fb05930a599f7806b661c733b334bda698e3"
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "id": "-AM7L77wbDM",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/kn-class-7-science/x2edacdad2354c760:electric-current-and-its-effects/x2edacdad2354c760:electric-fuse/v/electric-fuse",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-AM7L77wbDM.mp4/-AM7L77wbDM.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T11:34:14.240948+00:00",
+  "audioDuration": 302.6953125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60800,
+      "text": "hi so remember how we ended our last video we said electric current can heat things up but what if a wire gets too hot can it melt can it cause damage let's find out what happens when the heating effect goes out of control here is a setup from your textbook let's take four cells this time instead of two and connect them to a piece of steel wool what's the steel wool you say well it's a scrub that's used to wash the dishes in the kitchen let's connect them and make it a circuit steel wool has a very thin structure and high surface area so it heats up very quickly when current flows through it in just a few seconds the heat causes it to break that's because the current was too high for such a thin wire it is overheated and melted breaking the circuit again I am NOT asking you to conduct this activity on your own just observe this"
+    },
+    {
+      "startTime": 60800,
+      "endTime": 119550,
+      "text": "do not try this yourself even with the batteries overheating can be risky always stay safe around electricity but why this can be a problem if wire inside our walls are overheated like that they could melt which would damage the appliances and in turn that could even cause a fire so how do we protect ourselves from such danger how do we use this to our advantage for our safety well we can build a protection device using this very effect the solution is fuse you can see one of this in your electric supply wire at your home or even in your devices in tiny tube form a fuse is a tiny safety device in your circuit which is made from a thin wire of an alloy these alloys are made from tin and lead and they melt easily whenever they are heated so when extra current flows in the circuit these fuse wires"
+    },
+    {
+      "startTime": 119550,
+      "endTime": 179832,
+      "text": "when they are present in the circuit they heat up melt and they break the circuit before they can damage anything so in a way they act like a bodyguard of your circuit stepping in just in time but what can cause this circuit overheat where there are two big reasons when you plug too many devices into the same socket or when in a series of socket it causes electric overload second reason can be when the insulation on wire wears off and both the wires touch directly this causes what we call short circuit literally meaning that the circuit has been shortened causing too much load on the open point both of these cause too much current and that's where the fuses come in handy well nowadays many home uses mcb which is miniature circuit breakers unlike fuses mcbs don't melt let's see how they are different from the electric fuses there are three main differences in them in terms of how they work and how they are used first"
+    },
+    {
+      "startTime": 179832,
+      "endTime": 239811,
+      "text": "Instead of melting, MCBs trip down due to heating effect, turning off the current like a switch. Electric fuse, as we know, they melt and break. MCBs are reusable, quick to reset unlike electric fuse, and even safer in some cases. MCBs are commonly used in modern homes, whereas electric fuses are still used in some old houses and some old devices. Again, just to remember, they both do the same job, but they work differently depending on how much advanced they are in terms of technology. Even with all these safety bodyguards, you must always be aware and cautious whenever you are dealing with electricity. Never fix fuses yourself. You must also avoid overloading the sockets where you plug in all your chargers in one series of socket or one socket, your phone charger, your laptop charger, your tablet charger, your watch charger. You must take care of this. Always use ISI marked devices."
+    },
+    {
+      "startTime": 239811,
+      "endTime": 302695,
+      "text": "it shows the product meets safety standards from the bureau of indian standards you remember this one from our previous video when we talked about led and cfl right and you must always ask adults for help with the main electricity so what did we learn we learned that too much current causes overheating and this happens due to the short circuits or overloads in the circuit as a bodyguard fuse melts and breaks the circuit which prevents fire and damage by stopping the current flow fuse wires are made from special tin or lead alloys that melt at lower temperatures mcb miniature circuit breaker is used as a modern upgrade instead of melting they trip like a switch and can be reset safely isi mark is equal to safety assured you must always choose isi certified products to ensure the safe performance so next time your lights suddenly go off it might just be the fuse protecting your home like a tiny hero sometimes melting is saving all right enjoy the science bye bye"
+    }
+  ],
+  "manifestSha256": "6f5391c6b6f07d4a5ea0a69d3c10e0d365ce7e295563eb2e42a0acdb7a25b62b",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "681fa843bb561cc1f30f3714c50c80880907d855e08eedb82beee8e3119b9e8a",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "29ba9a6b83a3bb81bf3cc5bba575d11406fd01abf9cbb1692f194e979b451e01",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "f8e32f8984bb260dae412ae6ff6695db6515ad702b41c2174f4690342721e109"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "79c3e00b5df20c583d9b947fb101a8e82a681c94b188d838f2e56b0cea2973e4",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "8dc4121fecc73f38d7fb4b83d9c88d5e53b42eadc0a123d91924da92602a4f91"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "a106a1fc34f083afb5f660f56fc056d6678e784c8f2f8997cbb7ea16e47d1355",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "13818d2024f170391514a1fa1bb26df300ee9b33f4c00ad80845b6fed31faf86"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "674e4ee949c1d516f3046e8f84e940b5839cddb847d3ec17a7fb4bd8396b43e5",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "a06e9be8c00ec4f6ab8c2069146483b4f0c6b74e8a077d715c2f805cb6ae90d7"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "7c9ee18704fb26126d36620d30d5755403fa98f788473e73f2ab447ee382827c",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "17bb9f1f9061ca927526b21d46811253de8b5ea4e78077ee93bbea99210fcd47"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-AM7L77wbDM",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-AM7L77wbDM.mp4/-AM7L77wbDM.mp4",
+    "sourceVideoSha256": "0e097ff4817950cf707fbc8e8b4e30339efb961154fa6f799d10bf452037be8a",
+    "checkedAt": "2026-11-25T11:34:14.234157+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "29ba9a6b83a3bb81bf3cc5bba575d11406fd01abf9cbb1692f194e979b451e01",
+      "local-chunk-001.json": "79c3e00b5df20c583d9b947fb101a8e82a681c94b188d838f2e56b0cea2973e4",
+      "local-chunk-002.json": "a106a1fc34f083afb5f660f56fc056d6678e784c8f2f8997cbb7ea16e47d1355",
+      "local-chunk-003.json": "674e4ee949c1d516f3046e8f84e940b5839cddb847d3ec17a7fb4bd8396b43e5",
+      "local-chunk-004.json": "7c9ee18704fb26126d36620d30d5755403fa98f788473e73f2ab447ee382827c"
+    },
+    "retainedTextSha256": "738e80ef96da74d457e15f14967b71c880f5c7e04316c0d0225ca8f68fb38f99",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "f9a15b6a57c77f8ea2d77a4e51fa3fc0b8056ad646f51977c068f19af51dc6cf"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "e5c9288c1cbc14870f79eef1963b221348fe8ef6d6bc88fa2fe564a31043f082"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "fe3c57ef2ed6b02a83d42e8f519bc6477d22ed5d379eac05e517d7112ee73ded"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "6108ccf2b5fb27a6cdb1106889ea531e287307659bfec5326cc0168d0e53d7a6"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "038c07b96f9d9dbb6818e7931fa37e94a6d8059885a5728b2049a2333817b056"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "234e0e1c396d303d48dbe0a36bd94bcc17004cf1bc3e21d60ef48efa5eaa1986"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "a71c7624140c735ea4a6dfae900b6e2cb17d1ae7611bbaab2faa78d1bf2c8aaf"
+      },
+      {
+        "second": 210,
+        "file": "review-210.png",
+        "sha256": "7bf57dfd1dca27c7b41fb725909f5104d52a9ef4a61f709c78ad1aa52cf81332"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "07d64f5d3e844a1932aa29c2cee57a6850e2144738dc4af1b7b24e714a9b9c64"
+      },
+      {
+        "second": 270,
+        "file": "review-270.png",
+        "sha256": "71a2f30f230ccc62ddab78c8321f71ebc347a9e779c50cd4bc3649bf5757522a"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "7572350a4220a58840464fb9dce1ad920adc5f9ade4a190426a1d4a51e34564d"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 120,
+        "text": "The recording and slide describe the illustrated fuse wire as a tin-lead alloy that melts when current is too high, opening the circuit. This note attributes that explanation to this recording, not to every fuse design."
+      },
+      {
+        "second": 210,
+        "text": "The recording describes MCBs as tripping due to heating and compares a resettable switch with a fuse that melts. This reports its simplified explanation, not a claim covering every MCB trip mechanism."
+      },
+      {
+        "second": 240,
+        "text": "The source safety slide says never to fix fuses yourself, avoid overloading sockets, and use ISI-marked devices. The narration also warns not to try the steel-wool activity, even with batteries, and to ask adults for help with mains electricity."
+      },
+      {
+        "second": 300,
+        "text": "The recording and summary slide equate the ISI mark with safety assured. This note reports that source wording, not a guarantee against electrical hazards."
+      }
+    ],
+    "reason": "All5complete unchanged English windows read. Independent language enp0.999758.11spreadsourceframes inspected and fullsize120240. All4internal boundaries detected source silence. Parent17:04approved source-attribution notes and ordinary safety note;no rawedits or replacementtechnicalclaims."
+  },
+  "boardCorrections": [
+    {
+      "second": 120,
+      "text": "The recording and slide describe the illustrated fuse wire as a tin-lead alloy that melts when current is too high, opening the circuit. This note attributes that explanation to this recording, not to every fuse design."
+    },
+    {
+      "second": 210,
+      "text": "The recording describes MCBs as tripping due to heating and compares a resettable switch with a fuse that melts. This reports its simplified explanation, not a claim covering every MCB trip mechanism."
+    },
+    {
+      "second": 240,
+      "text": "The source safety slide says never to fix fuses yourself, avoid overloading sockets, and use ISI-marked devices. The narration also warns not to try the steel-wool activity, even with batteries, and to ask adults for help with mains electricity."
+    },
+    {
+      "second": 300,
+      "text": "The recording and summary slide equate the ISI mark with safety assured. This note reports that source wording, not a guarantee against electrical hazards."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "738e80ef96da74d457e15f14967b71c880f5c7e04316c0d0225ca8f68fb38f99"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "id": "1UPvlFxZvS4",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-6-ncf/x04ca845a9a148c80:lines-and-angles/x04ca845a9a148c80:angles/v/naming-angles-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/1UPvlFxZvS4.mp4/1UPvlFxZvS4.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T07:21:22.163616+00:00",
+  "audioDuration": 70.12425,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 29383,
+      "text": "what is another name for angle CPA so we have C we have P and we have a so angle CPA is going to be this angle right over here so what's another name for it well I could start off with a and I could call it angle APC so this is the same thing as angle APC now is that any one of my choices yeah That's this choice right over here."
+    },
+    {
+      "startTime": 29383,
+      "endTime": 59566,
+      "text": "If someone said angle P that wouldn't give you a lot of information that kind of says well that's only giving me one point I don't know maybe it's referring to that angle that angle that angle that angle so that's really not giving me enough information to specify this angle right over here angle PAC would be an angle formed if you actually had a line here if you had a line between AC angle PAC would be this angle right over here which is clearly a different angle"
+    },
+    {
+      "startTime": 59566,
+      "endTime": 70124,
+      "text": "Angle FBA would be this angle right over here, which is also clearly a different angle. So the only choice that makes sense is angle APC."
+    }
+  ],
+  "manifestSha256": "15e20b341faa74fe8f9d2e4af0c7dee7baa79c7a03676e5ee993feb3ecbaa5b8",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "ec1e10b2d8c58ae2aea2fb046368bc09df1fec08a457c73884e3c4d282be747f",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "e6e3c5c1685f4275164dada0d55d30451ad281dd80ebd2a13aec30a1ae79d938",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "f89a3507ffed4920f52fa9f2a5bd586bad4e9b8f70d1989be2864a72e45d8586"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "f58e8a5b9405c5b2b50ad30a645141c3928205671afbcecc1edb16cdb3ab96f4",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "3d3a6c1d2369362645a292d4a4f0e754daa592cab4d0da7fdccb1c2549d341c6"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "069a329eb922193b3aad8069585dca7e5ca61226303f25995e2e60b072d83b25",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "bd32106ed5d0e4a01c541b7a4b28896d8c00329402d06f47a6f9ca5b5cd297e7"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "unused-turbo-chunk-000.json",
+        "rawSha256": "45cb7360b58c3c2431f599bfb01575983a0efcb87c8fff6d73cb11515b9810de",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      },
+      {
+        "rawFile": "unused-turbo-chunk-001.json",
+        "rawSha256": "865adebb06fa7d701ec644d50dee00d182c87f120df4124bac20a021402dc009",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      },
+      {
+        "rawFile": "unused-turbo-chunk-002.json",
+        "rawSha256": "36515eceb4efa8b2b25c5be3e3b9b5e912c57952da6b362728d338b9c8f09a52",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "1UPvlFxZvS4",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/1UPvlFxZvS4.mp4/1UPvlFxZvS4.mp4",
+    "sourceVideoSha256": "461c21bcbbeca80f462354dd93e5b2d76735c972c966e4f9dcfb71cd3db82838",
+    "checkedAt": "2026-11-25T07:21:22.161787+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "e6e3c5c1685f4275164dada0d55d30451ad281dd80ebd2a13aec30a1ae79d938",
+      "local-chunk-001.json": "f58e8a5b9405c5b2b50ad30a645141c3928205671afbcecc1edb16cdb3ab96f4",
+      "local-chunk-002.json": "069a329eb922193b3aad8069585dca7e5ca61226303f25995e2e60b072d83b25"
+    },
+    "retainedTextSha256": "a4f3793b6c3bff4277ccd74d6dd756e46fb43126d1fca3684829f6ba27e561d3",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "dad3ddf0f6f1c790d375d5189aefd4090f209d7f1422f0211d125189cf87493a"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "81c9e3f9f40dd258669bc89d59f77f22827bc088fa0eaa10470e98cf7a74d6b5"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "1867b5966e963a2553d1ef705ae47bba8a455352d0235998e19b67e68f81e88c"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "7e92df8ad583d7f076d5dd69651a1834b7d89683aa912bc96ead19c242e7c090"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "2e7f8235cc5e7654647501bea53398ea57c77e846b2c6d31f022ee325740d76e"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "3decc9970a3d29654a7754ce1cc1ec3c5b0fa04c01c34d40dceab0781bd7a699"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "8024f3a320cb19ebc1cf90633ac6e92e1e1a71943876eb6ae847cfbf0d483b4a"
+      },
+      {
+        "second": 69,
+        "file": "review-69.png",
+        "sha256": "ef1129686f20f000e51e6b8f11ec9cf93f09372e0d585821a7874dd7a9e6f43b"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 30,
+        "text": "The source diagram selects angle APC as another name for angle CPA; both use vertex P and the rays PA and PC."
+      },
+      {
+        "second": 60,
+        "text": "The source draws the PAC comparison at A, rather than at P, to show that it is a different angle."
+      },
+      {
+        "second": 69,
+        "text": "The raw final window says FBA. The source answer choice is FPA, with vertex P and rays PF and PA. The marked answer remains APC. Raw text is retained unchanged."
+      }
+    ],
+    "reason": "All three complete unchanged medium.en windows read after an original-model courtesy tail. Independent opening confirms English. Eight spread source frames inspected. Source-board note identifies FPA in the final answer choice while retaining raw FBA unchanged. Old original-model attempts retained unused;valid source-silence boundaries29.383and59.566preserved."
+  },
+  "boardCorrections": [
+    {
+      "second": 30,
+      "text": "The source diagram selects angle APC as another name for angle CPA; both use vertex P and the rays PA and PC."
+    },
+    {
+      "second": 60,
+      "text": "The source draws the PAC comparison at A, rather than at P, to show that it is a different angle."
+    },
+    {
+      "second": 69,
+      "text": "The raw final window says FBA. The source answer choice is FPA, with vertex P and rays PF and PA. The marked answer remains APC. Raw text is retained unchanged."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "a4f3793b6c3bff4277ccd74d6dd756e46fb43126d1fca3684829f6ba27e561d3"
+  }
+}

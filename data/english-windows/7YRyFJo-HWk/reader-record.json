@@ -1,0 +1,238 @@
+{
+  "id": "7YRyFJo-HWk",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:application-of-derivatives-ncert-new/x6f66cbee9a2f805b:maxima-and-minima/v/expression-for-combined-area-of-triangle-and-square-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/7YRyFJo-HWk.mp4/7YRyFJo-HWk.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T08:12:11.711067+00:00",
+  "audioDuration": 326.3565,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 29402,
+      "text": "Let's say that I have a 100 meter long wire. So, that is my wire right over there. And it is 100 meters. And I'm going to make a cut someplace on this wire. And so, let's say I make the cut right over there. With the left section of wire, I'm going to obviously cut it in two. With the left section, I'm going to construct an equilateral triangle. And with the right section, I'm going to construct a square and"
+    },
+    {
+      "startTime": 29402,
+      "endTime": 62272,
+      "text": "My question for you and for me is where do we make this cut in order to minimize the combined areas of this triangle and this square? Well, let's figure out, let's define a variable that we're trying to minimize or that we're trying to optimize with respect to, so let's say that the variable x is the number of meters that we decide to cut from the left. So if we did that, then this length for the triangle would be x meters and the length for the square would be, Well, if we use x up for the left-hand side, we're going to have"
+    },
+    {
+      "startTime": 62272,
+      "endTime": 89992,
+      "text": "100-x for the right hand side. And so what would the dimensions of the triangle and the square be? Well, the triangle sides are going to be x/3, x/3, and x/3 as an equilateral triangle. And the square is going to be 100-x/4 by 100-x/4. Now it's easy to figure out an expression for the area of the square in terms of x. But let's think about what the area of an equilateral triangle"
+    },
+    {
+      "startTime": 89992,
+      "endTime": 120244,
+      "text": "might be as a function of the length of its sides. So let me do a little bit of an aside right over here. So let's say we have an equilateral triangle, just like that, and its sides are length s, s, and s. Now we know that the area of a triangle is one half times the base times the height. So in this case, the height we could consider to be altitude. If we were to drop an altitude, just like this, this length right over here, this is the height."
+    },
+    {
+      "startTime": 120244,
+      "endTime": 149980,
+      "text": "and this would be perpendicular, just like that. So our area is going to be equal to 1/2 times our base is s. 1/2 times s times whatever our height is times our height. Now how can we express h as a function of s? Well, to do that we just have to remind ourselves that what we've drawn over here is a right triangle. It's the left half of this equilateral triangle, and we know what this bottom side of this right triangle is."
+    },
+    {
+      "startTime": 149980,
+      "endTime": 180010,
+      "text": "This altitude splits this side exactly into 2. So this right over here has length s over 2. So to figure out what h is, we could just use the Pythagorean theorem. We would have h squared plus s over 2 squared is going to be equal to the hypotenuse squared is going to be equal to s squared. So you would get h squared plus s squared over 4 is equal to s squared. subtract s squared over 4 from both sides and you get"
+    },
+    {
+      "startTime": 180010,
+      "endTime": 208286,
+      "text": "h^2 is equal s^2 - s^2/4. Now, to do this I could call it s^2, I could call this 4s^2/4, just to be able to have a common denominator. And 4s^2 - s^2/4 is going to be equal to 3s^2/4. So we get h^2 is equal to 3s^2/4. Now we can take the principal root of both sides,"
+    },
+    {
+      "startTime": 208286,
+      "endTime": 239061,
+      "text": "And we get h is equal to the square root of 3 times s over 2. So now we can just substitute back right over here and we get our area. Our area is equal to 1 half times h. Well, h is this business. So it's s times this. So it's 1 half times s times the square root of 3 times s over 2, which is going to be equal to s times s is s squared. So this is going to be square root of 3 s squared. Over."
+    },
+    {
+      "startTime": 239061,
+      "endTime": 269361,
+      "text": "2 times 2 over 4. So this is the area of an equilateral triangle as the function of the length of its sides. So what's the area of this business going to be? So the area of our little equilateral triangle, let me write a combined area and let me do that in a neutral color. So let me do that in white. So the combined area, I'll write it a sub c is going to be equal to the area of my triangle a sub t plus the area of my square. Well, the area of my triangle, we know what it's going to be."
+    },
+    {
+      "startTime": 269361,
+      "endTime": 300488,
+      "text": "It's going to be square root of 3 times the length of a side squared divided by 4. So it's going to be square root of 3. Let me do that in that same yellow color. It's going to be, make sure I switch colors. It's going to be square root of 3 over 4 times a side squared times x over 3 squared. All I did is the length of a side is x over 3. We already know what the area is. It's the square root of 3 over 4 times the length of a side squared. And then"
+    },
+    {
+      "startTime": 300488,
+      "endTime": 326356,
+      "text": "the area of the square right over here, the area of the square is just going to be 100 minus x over 4 squared. So our area, our combined area, and maybe I can write it like this, our combined area as a function of where we make the cut is all of this business right over here, and this is what we need to minimize. So we need to minimize that right over there, and I will do that in the next video."
+    }
+  ],
+  "manifestSha256": "4dc3325b37443635ff610564b86f80021d650c731e551e73668b264963137675",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "eb9aef9c0b4a784220809594cad0b032d207412eb6550f9ea0a4fd324e757c31",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "33407b459088d901ce3d18ece0aaa56a8b6b707d854e405c10b2f712324573c2",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "4fff71eb7e0883308b74e753ef1654c5636d93914ef8973f5224765e2744c3a1"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "46703c9d4226b5fc7a9831bb6b4ea3ae48c0f30798bfe0db57e7beaddc352546",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "3bb2578d14d611ed959298260d10e675f4447d0fc25d635667aeedf5a7916aaa"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "e1665a0cdf2ec3ba307b963d396b187fa44b229679ff19f2ff107feaf2ff643b",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "536e73e878e99b5d95624bc3fb10f84a575b00a89ea6c303fca61f9183797d62"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "d07b20787871f1291978245d64109baea3db290f6ebd81afcd35c2a6c0a4d4fe",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "4ecf4828d073636a8f56363eba5aa0f73d950974a1416fd24765a5975a358344"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "829bd71b353d9deaa84ab6b940f107cbb6115bea5b0c38f0c013873b1ce08b1b",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "c3c809890b06d1cc50a0022f2888e5521151d56a13582212960509c729dd5976"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "0275427a6958aed9224dec57f030bb216fb1780c97c819a81b5ff4d94c0376c6",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "abf8941d00176cbba5f68fdbd767af9026deaf5456cbd9649a481ca298bb8da1"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "9bc913e7edf2cd223988a66f7740fa591bdc791048b1869075e71516115d0a85",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "0fef066760ddc719e613707f883874c9847c24c91757fa4b8e0919d5c932ef04"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "d4b276ddedf6ad0f118bb053c461afaaa03bc410d32d5a9a9150a75ce469719e",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "10967a7f11d73cd3c8e8bb7b05f4dc9086d5f7d16990520100e230bd65bdd98f"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "359c38ddc5171395ed9ba8669ba67cca386a2f7860e635f409baa493f8fc5d88",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "6d39c34f8ac1aba9af321a216300c187b89765fa9bf85b69de2ca8e6adc02bc4"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "1b2cf44b09b4a43a5105e42f1aeb6f019cfbc65e1d620d6eec8c42263bde73ec",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "d43d09101e11526fbf34bd4ad269d1ddc73f0e5eb80115a14a7ef8c5eb018fbc"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "bc9c661f069f6c379c11a74dd45f0c9730060a248bfbb0cf951fdf7df1163fe8",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "c23be35af83363b19cdeba3e01e0a5125690ec06cfcdf83b9acf7f949e3a42e3"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "7YRyFJo-HWk",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/7YRyFJo-HWk.mp4/7YRyFJo-HWk.mp4",
+    "sourceVideoSha256": "a22ac0b254ca6b4967860db340312fc86e0b199b41919bbcd51b7ba9abe9f43a",
+    "checkedAt": "2026-11-24T08:12:11.700227+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "33407b459088d901ce3d18ece0aaa56a8b6b707d854e405c10b2f712324573c2",
+      "local-chunk-001.json": "46703c9d4226b5fc7a9831bb6b4ea3ae48c0f30798bfe0db57e7beaddc352546",
+      "local-chunk-002.json": "e1665a0cdf2ec3ba307b963d396b187fa44b229679ff19f2ff107feaf2ff643b",
+      "local-chunk-003.json": "d07b20787871f1291978245d64109baea3db290f6ebd81afcd35c2a6c0a4d4fe",
+      "local-chunk-004.json": "829bd71b353d9deaa84ab6b940f107cbb6115bea5b0c38f0c013873b1ce08b1b",
+      "local-chunk-005.json": "0275427a6958aed9224dec57f030bb216fb1780c97c819a81b5ff4d94c0376c6",
+      "local-chunk-006.json": "9bc913e7edf2cd223988a66f7740fa591bdc791048b1869075e71516115d0a85",
+      "local-chunk-007.json": "d4b276ddedf6ad0f118bb053c461afaaa03bc410d32d5a9a9150a75ce469719e",
+      "local-chunk-008.json": "359c38ddc5171395ed9ba8669ba67cca386a2f7860e635f409baa493f8fc5d88",
+      "local-chunk-009.json": "1b2cf44b09b4a43a5105e42f1aeb6f019cfbc65e1d620d6eec8c42263bde73ec",
+      "local-chunk-010.json": "bc9c661f069f6c379c11a74dd45f0c9730060a248bfbb0cf951fdf7df1163fe8"
+    },
+    "retainedTextSha256": "ea1573fd90bcbffc9f4f8ea09c8e2509d5185ca51ae77c8f39400f45acd9eb69",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "6502505ea3ab1499ab8417a73666703d28b967e04f63dae6360dce9617658eb4"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "4e463152f69fc3770d5be57462d29cef6daaf86bb7ac4b27a9e2f838e6ce242d"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "a45438dca27f9bb15f60ff022b3c00be314163005868821f284d98115d9b5d94"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "e542cd508c13e364e0df85ada5029a50b8af5d3263250223948488f756b014e8"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "5a3724a86e915a00986577b11aac3fe9edbc6cb5b4745f3ed68479e26db6bac0"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "e6c63659c63b939297da01fc4ec61eabbc258e41377a0fac0e08715b1e188901"
+      },
+      {
+        "second": 325,
+        "file": "review-325.png",
+        "sha256": "0d108a28d5a6a97d976692718bc95e48cd2596ed493a96e0b91216c41a353984"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 180,
+        "text": "The board labels the triangle sides x/3 and square sides (100 - x)/4. In the auxiliary triangle, it writes h\u00b2 + (s/2)\u00b2 = s\u00b2, then h\u00b2 + s\u00b2/4 = s\u00b2. The parentheses preserve the fraction grouping separately from raw recognition."
+      },
+      {
+        "second": 325,
+        "text": "The completed board writes h\u00b2 = 3s\u00b2/4, h = (\u221a3)s/2 and triangle area = (\u221a3)s\u00b2/4. Its combined-area expression is A_c(x) = (\u221a3/4)(x/3)\u00b2 + ((100 - x)/4)\u00b2, with an arrow labelled minimize. This frame supplies the grouping and powers that raw recognition flattens. It does not display a minimizing value of x."
+      }
+    ],
+    "reason": "Read all eleven complete English outputs covering326.3565seconds. Full opening independently checked as English. Inspected seven spread frames and full180/240/325sec boards. Separate notes record side lengths, fraction grouping, powers and the displayed combined-area function, without inventing the solution deferred to Part2. Raw recognition unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 180,
+      "text": "The board labels the triangle sides x/3 and square sides (100 - x)/4. In the auxiliary triangle, it writes h\u00b2 + (s/2)\u00b2 = s\u00b2, then h\u00b2 + s\u00b2/4 = s\u00b2. The parentheses preserve the fraction grouping separately from raw recognition."
+    },
+    {
+      "second": 325,
+      "text": "The completed board writes h\u00b2 = 3s\u00b2/4, h = (\u221a3)s/2 and triangle area = (\u221a3)s\u00b2/4. Its combined-area expression is A_c(x) = (\u221a3/4)(x/3)\u00b2 + ((100 - x)/4)\u00b2, with an arrow labelled minimize. This frame supplies the grouping and powers that raw recognition flattens. It does not display a minimizing value of x."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "ea1573fd90bcbffc9f4f8ea09c8e2509d5185ca51ae77c8f39400f45acd9eb69"
+  }
+}

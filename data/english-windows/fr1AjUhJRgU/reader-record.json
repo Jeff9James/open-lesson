@@ -1,0 +1,135 @@
+{
+  "id": "fr1AjUhJRgU",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/uk-math-class-8/x40384ea0c3a0cfc9:squares-and-square-roots-ncert-new/x40384ea0c3a0cfc9:square-roots-using-long-division/v/square-root-of-decimal-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/fr1AjUhJRgU.mp4/fr1AjUhJRgU.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-27T13:23:50.507460+00:00",
+  "audioDuration": 183.066125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 61253,
+      "text": "Let's see if we can solve the equation p^2 = 0.81 So how could we think about this? Well one thing we could do is we could say look if p^2 = 0.81 another way of expressing this is that well that means that p is going to be equal to the positive or negative square root of 0.81 Remember if we just wrote the square root symbol here that means the principal root or just the positive square root but here p could be positive or negative because if you square it, if you square even a negative number you are still going to get a positive value So we could write that p is equal to the plus or minus square root of 0.81 which kind of helps us it's another way of expressing the same equation but still what could p be? In your brain you might immediately say well okay you know if this was p^2 = 81 I kind of know what's going on but because I know that 9 times 9 is equal to 81 Or we could write that 9^2 ="
+    },
+    {
+      "startTime": 61253,
+      "endTime": 119828,
+      "text": "81 or we could write that 9 is equal to the principal root of 81. These are all I guess saying the same truth about the universe. But what about 0.81? Well, 0.81 has two digits behind to the right of the decimal and so if I were to multiply something that has one digit to the right of the decimal times itself, I'm going to have something with two digits to the right of the decimal. And so what happens if I take instead of 9 squared, what happens if I take 0.9 squared? Let me try that out. 0 I'm going to use a different colour. So let's say I took 0.9 squared. 0.9 squared. Well, that's going to be 0.9 into 0.9 which is going to be equal to, well 9 into 9 is 81 and I have one, two numbers to the right of the decimal so I'm going to have two numbers to the right of the decimal in the product. So one, two. So that indeed is equal to 0.81."
+    },
+    {
+      "startTime": 119828,
+      "endTime": 183066,
+      "text": "In fact, we could write 0.81 as 0.9 squared. So we could write this, we could write that p is equal to the plus or minus the square root of, instead of writing 0.81, I could write that as 0.9 squared. In fact, I could also write that as minus 0.9 squared. Because if you put a minus here and a minus here, it's still not going to change the value. A negative times a negative is going to be a positive. I could actually, I would have put a minus there, which would have implied a minus here and a minus there. So either of those are going to be true. But it's going to work out for us because we are taking the positive and negative square root. So this is going to be, p is going to be equal to plus or minus 0.9, plus or minus 0.9. Or we could write it as p is equal to 0.9 or p could be equal to minus 0.9. And you can verify that. You would square either of these things, you get 0.81."
+    }
+  ],
+  "manifestSha256": "4db186fb82f2a8b5eaf89c2cda6fa1c8f0505d4407aa73dfb0fcaee2b9071631",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "467c5deec6422109f0a7654987f80e824d502c8a89b255e4b867618e38899f4a",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "a207e1e08c95c365cc6b09e99d56ae0b64a0b38ab945a8a806fb8dffb36e9d17",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "b7820e79d74ea7748f6afec4a313e8f8b97305e22fff3879a4ff01f90b160d3b",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "c58c3e28f8f9c2fa83f830b43f2c7c6724a447d2cbcd68a93f14dceb1ca7be2e",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "a48f83199efeb4381939e71ddd55ba8945d265f6193a968e467150d6af5d4cdb",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "9d70d02c0f9b40e6d51909125146ab8dd9cddedcfb3d18e907ed23d66969e850",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "74cef7542f5071ed24eb5787902108e9c36557e9e0d736ddb020c93948e1d9c7",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "fr1AjUhJRgU",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/fr1AjUhJRgU.mp4/fr1AjUhJRgU.mp4",
+    "sourceVideoSha256": "55e32e6119b2696e5b477f88df57f590ace694b4919bef48aa7945ea9541cf01",
+    "checkedAt": "2026-11-27T13:23:50.506795+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "a207e1e08c95c365cc6b09e99d56ae0b64a0b38ab945a8a806fb8dffb36e9d17",
+      "medium-chunk-001.json": "c58c3e28f8f9c2fa83f830b43f2c7c6724a447d2cbcd68a93f14dceb1ca7be2e",
+      "medium-chunk-002.json": "9d70d02c0f9b40e6d51909125146ab8dd9cddedcfb3d18e907ed23d66969e850"
+    },
+    "retainedTextSha256": "63eca95c0935cc5603f7025970c1bdf8285bb8d3a957092d32795d9464b98fe5",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-001.png",
+        "sha256": "ac4a8138075cf24ed6d77b286a867ebe85b948fb452792fcbd3997eec7994fdc"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "838057d2be6bc163d898a7a5ccb92ee5c1f0cafc5d62d2c8ae2335227f958ee5"
+      },
+      {
+        "second": 46,
+        "file": "review-046.png",
+        "sha256": "d5f30275a273d9a3fbfda2e7617056ca0432a63a20538976e5fc58ce014abab0"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "0c37cd5641d31716f45742d53e5196f0594ffdc4d8af6c19c5ac036ef81f251e"
+      },
+      {
+        "second": 92,
+        "file": "review-092.png",
+        "sha256": "190078501cd18c7e5e970c2d28e4c6c525c349c3d24b83d63bb72e0eef45bf4e"
+      },
+      {
+        "second": 115,
+        "file": "review-115.png",
+        "sha256": "b11c7a2c07c475654b39e71688dc46ff0a3be7a1e986327fe84e2b369d2a0e81"
+      },
+      {
+        "second": 137,
+        "file": "review-137.png",
+        "sha256": "99fb65f6157802a4f0820deada75e6acb5b34a5d830101aa49c7d85214ce54ed"
+      },
+      {
+        "second": 160,
+        "file": "review-160.png",
+        "sha256": "87ff02cb27b9bf0c198519146c3dcf150251789347f15b1b8d54e73d40083a95"
+      },
+      {
+        "second": 182,
+        "file": "review-182.png",
+        "sha256": "50ade0d5c434fa837da5c066561078dc3261549e060e28b21206ee9696270fee"
+      }
+    ],
+    "reason": "Independently reviewed all three audio windows, nine source frames and full-size final frame182. Complete instruction, math and terms match the audio and board, including both signs of0.9. Window000 omits only a repeated same. That non-instructional repetition falls within the parent-approved narrow gate. Windows001002 match. Whole raw windows retained without edits."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "63eca95c0935cc5603f7025970c1bdf8285bb8d3a957092d32795d9464b98fe5"
+  }
+}

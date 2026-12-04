@@ -1,0 +1,132 @@
+{
+  "id": "UkJQr4xwpII",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/grade-6-science-snc-aligned/x19bc096754f0b9af:energy/x19bc096754f0b9af:types-of-kinetic-energy/v/activity-heat-is-a-type-of-energy-ur",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/UkJQr4xwpII.mp4/UkJQr4xwpII.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T20:18:53.449540+00:00",
+  "audioDuration": 28.9320625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 28932,
+      "text": "I have some boiling water in front of me and this piece of paper and what I'll do is I'll keep this piece of paper on top of this boiling water and I want you to predict what will happen will you see any kind of movement in the paper think about it all right let's see well we do see the paper moving up and down right all right so now the question is why is the paper really moving"
+    }
+  ],
+  "manifestSha256": "8a21fc8d828a95600dd56aae5dfe915c5be5d9760174d9b7751eda5c9dd0f5c0",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "becbaf3da3f13e28aeeeb430c722c0840914f97f18e0c997d1a0e97a1b1ff883",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "64d101ed0714fe7be2058657ae31ddca7940f57b4b60390721d64516cda31cbb",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "5a9a4dcffa240281db2be205a4d302df2a7607f406466aabc66fb03ad2c3a8f6",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "UkJQr4xwpII",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-reasoning-warning",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/UkJQr4xwpII.mp4/UkJQr4xwpII.mp4",
+    "sourceVideoSha256": "45eb9f274248c3f3fd438a6736ab86a31b4d578b1315718ecf3291bb392cea94",
+    "checkedAt": "2026-11-28T20:18:53.449540+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "64d101ed0714fe7be2058657ae31ddca7940f57b4b60390721d64516cda31cbb"
+    },
+    "retainedTextSha256": "0b528781334708f5608b498cc218ac77388359bcf06e92073c90bb1e5f953e7c",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "abf73fd8f04802a1cfb33e5ff3d048218bd9fbf650c211e5e3e6ca3182627498"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "2986e917372914d66f3bbbceb4bfd938739afb9d3017a96d82e9f844fef74625"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "804017535fbb7be773805d743a3f58c86380921116015b963065764ee10a16fb"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "a15417fcb228c2b1fd72b2accaec9778c99c55f68590ccd725e4840bd3839293"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "36a02a9409c957ae73c2aa8ccc0392e1204a525605de8715b15f54794c15df39"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "c9ebd6eae1856609548667811f8f8f5667ff050858fc5cddab4cf305fa14f55f"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "cf56e09e73c2220d524cac1d2ea52f3fb370554e098554964001ce84df498c7b"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "de5eeaa8adac5a519a413321de26c7ce53d83eb49b25bdbd9b675498d8a755f4"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "f6c1d65fa4417cb85df4ea09dac63bf9055ca91b925dbc0c620e0a42a6b7adf7"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "2d7b1a2a077168f78fd0d423e58671c5a51d82b38af6d78a65853197f1e96605"
+      }
+    ],
+    "reason": "Full 28.932-second source audio independently rendered and compared with the complete unchanged turbo window. All speech, prediction question and moving-paper observations match. Ten source frames inspected showing paper above a pot of boiling water and its movement. The black opening frame is retained faithfully. No patches, omissions or repairs. First-choice decoder, no alternative needed. Separate USFA fire-risk and NHS scald-risk note says not to copy the paper-over-lit-stove setup. Sources rechecked live.",
+    "sourceReasoningWarning": {
+      "noProofRepair": true,
+      "summary": "Safety note, separate from the lecture: do not copy the paper-over-a-lit-stove setup shown here. Keep paper and other flammable materials away from stovetops. Boiling water and steam can scald. Watch the demonstration rather than attempting it.",
+      "issues": [
+        {
+          "second": 15,
+          "text": "The U.S. Fire Administration advises keeping paper towels and other flammable items away from stovetops: https://www.usfa.fema.gov/gallery/pictographs/pictograph33.html. Healthier Together (NHS) describes hot-water and steam scald risks: https://www.healthiertogether.nhs.uk/child-under-5-years/burns-scalds-prevention"
+        }
+      ]
+    }
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "0b528781334708f5608b498cc218ac77388359bcf06e92073c90bb1e5f953e7c"
+  },
+  "sourceReasoningWarning": {
+    "noProofRepair": true,
+    "summary": "Safety note, separate from the lecture: do not copy the paper-over-a-lit-stove setup shown here. Keep paper and other flammable materials away from stovetops. Boiling water and steam can scald. Watch the demonstration rather than attempting it.",
+    "issues": [
+      {
+        "second": 15,
+        "text": "The U.S. Fire Administration advises keeping paper towels and other flammable items away from stovetops: https://www.usfa.fema.gov/gallery/pictographs/pictograph33.html. Healthier Together (NHS) describes hot-water and steam scald risks: https://www.healthiertogether.nhs.uk/child-under-5-years/burns-scalds-prevention"
+      }
+    ]
+  }
+}

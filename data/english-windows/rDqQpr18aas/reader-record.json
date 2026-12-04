@@ -1,0 +1,129 @@
+{
+  "id": "rDqQpr18aas",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/khan-for-parents/khan-for-families/x47d2dcef03b6d5f6:ways-to-use-khan-academy/x47d2dcef03b6d5f6:using-khan-academy/v/using-khan-videos-and-articles-effectively",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/rDqQpr18aas.mp4/rDqQpr18aas.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T23:01:19.761613+00:00",
+  "audioDuration": 127.9651875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59000,
+      "text": "- Hello, parents, I'm Michelle with Khan Academy. Welcome to our quick guide on how to effectively use Khan Academy to support your child's learning journey. Whether your child is struggling with a concept or excelling and looking for more challenges, Khan Academy has something for everyone. Khan Academy offers a wide range of instructional videos, articles, and practice exercises across various subjects. Let's start by choosing a course from our Explore menu. Once you've selected a course, you'll find the units listed to the left and the course contents available in the middle of your screen. We're gonna take a closer look at the instructional videos and articles. One of the great features of Khan Academy is the instructional videos. These videos break down complex topics into manageable parts and often include visual aids, diagrams, and animations that help illustrate concepts. Encourage your child to watch these videos at their own pace. They can pause, rewind, and rewatch as needed. They can also turn on subtitles or adjust the playback speed as needed as well."
+    },
+    {
+      "startTime": 59000,
+      "endTime": 120005,
+      "text": "This flexibility allows them to fully grasp the material. The video transcript is also available for learners to search for and jump straight to specific parts of the video. Alongside videos, Khan Academy offers articles that provide additional explanations and examples. After watching a video, your child can read an article to reinforce what they just learned. Following this, they can practice with exercises that test their understanding. This combination of video, reading, and practice is key to mastering new concepts. Khan Academy's instructional videos and articles serve as an excellent resource for deeper learning, helping to reinforce and expand on what is taught during lessons. As a parent, your support is invaluable. We suggest watching videos or reading articles alongside your child to engage with your child's learning. Ask them what they're studying and discuss concepts together. This can strengthen their understanding and make learning more enjoyable for everyone. Remember, Khan Academy is a tool to support your child's learning, and your involvement can make a huge difference."
+    },
+    {
+      "startTime": 120005,
+      "endTime": 127965,
+      "text": "By using these resources together, you can help your child build confidence and succeed academically. Thank you for watching and happy learning!"
+    }
+  ],
+  "manifestSha256": "a1c738bb04b3a88efe1c1027038206af86d8fce6a693acd4a586c819740a262b",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "298cd1d9991e2ff8dd43d66dbdcc6ffe16dc9fe97dea29313903a8dcffb5be33",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "439229f7ea53ec19047e70e201a44ffcc5a9453e2ba5952454be4b3e7b25e167",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "336db1c18c842d8c0e379a52aa0152d60ed6f52e297d62a16ade8366c213cd7b"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "6fa4431cf19ab0d5f5c6c5c557d34120efa01779742b02f7643722e2362996bb",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "c85458c6eeb993365515354d5b530dadb4b74dfd760f58c1dbcdea00713b2c56"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "c07a7b9e4b4a57918a6c252cc2476ceaa9996191665d9777e484630113fc219e",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "0d77145e279bed2f03039876939b5dc3b2565b64034cfb949d272fc33cccb633"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "rDqQpr18aas",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/rDqQpr18aas.mp4/rDqQpr18aas.mp4",
+    "sourceVideoSha256": "88e1c6e68dd252e0449b1b8301181b1701c48c52cdbc9581a6b9808d620c8257",
+    "checkedAt": "2026-11-26T23:01:19.760225+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "439229f7ea53ec19047e70e201a44ffcc5a9453e2ba5952454be4b3e7b25e167",
+      "medium-chunk-001.json": "6fa4431cf19ab0d5f5c6c5c557d34120efa01779742b02f7643722e2362996bb",
+      "medium-chunk-002.json": "c07a7b9e4b4a57918a6c252cc2476ceaa9996191665d9777e484630113fc219e"
+    },
+    "retainedTextSha256": "22647d26a79534beb9f25e512eb762ca1521e16659181bd2832defaa7f34ccc3",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "b5cc9e1f704ed7e0a62a265ad8125ce54e1180095097348d548396ff86603b69"
+      },
+      {
+        "second": 16,
+        "file": "review-16.png",
+        "sha256": "0761796fe53162ed964fbf761460ffa24807cc81df6973fc1e85f8dedef34eb2"
+      },
+      {
+        "second": 32,
+        "file": "review-32.png",
+        "sha256": "6f93096d999408e45fd7e317416f028c472e8c986418cd31a5bc14369b92fe0c"
+      },
+      {
+        "second": 48,
+        "file": "review-48.png",
+        "sha256": "925fdf19fddaa870d829e1602658b06f944ac20d3112126dddb8455aa90a65e1"
+      },
+      {
+        "second": 64,
+        "file": "review-64.png",
+        "sha256": "146fea46e087b3f43cf436ff433692721af71b0deeb09afa34fdbd5c3693f8b8"
+      },
+      {
+        "second": 80,
+        "file": "review-80.png",
+        "sha256": "b6142230da516b0cc3be0c84e8639a995ac51ee2022814c69cd75aa0d5c695a8"
+      },
+      {
+        "second": 96,
+        "file": "review-96.png",
+        "sha256": "3c6912e5997b0b30cf8bf31a9e1640786af24b6728c5da784d6dde74b8d26b18"
+      },
+      {
+        "second": 112,
+        "file": "review-112.png",
+        "sha256": "ca5804c7f73914948e9a431a825be5090564ca35201932228e52416c4b645b5f"
+      },
+      {
+        "second": 127,
+        "file": "review-127.png",
+        "sha256": "86c37696ed7bfd821cffacd75fe34d98c197fc0de73062669303cd2a065121ee"
+      }
+    ],
+    "reason": "All three complete raw medium windows match independent full audio and nine source frames plus full final127. All navigation steps, video controls, transcript search, articles, exercises, parent participation and closing retained. Spoken going to and gonna differ only in contraction spelling. No missing clause, technical term, or instructional content. No text patches."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "22647d26a79534beb9f25e512eb762ca1521e16659181bd2832defaa7f34ccc3"
+  }
+}

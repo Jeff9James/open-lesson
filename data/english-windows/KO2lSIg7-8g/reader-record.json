@@ -1,0 +1,137 @@
+{
+  "id": "KO2lSIg7-8g",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/cambridge-o-level-physics-cie/x0e04e0cb682fb793:general-properties-of-waves/x0e04e0cb682fb793:refraction-of-light-waves/v/activity-refraction-ur",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/KO2lSIg7-8g.mp4/KO2lSIg7-8g.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T20:36:16.860854+00:00",
+  "audioDuration": 44.3965625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 44397,
+      "text": "I have an empty bowl and some water and I have this coin. I will place this coin at the bottom of this of this bowl and now the coin right now is not visible. I will now pour this water into this bowl. At this point can you predict if you will be able to see the coin after I pour all the water or if you would not be able to see the coin like if you will continue not being able to see the coin if even if I pour the water. Make a prediction. Alright let's see. Well here I pour the water and yes I can see the coin now. Wow that's amazing. Well the coin wasn't visible at first but now we can see the coin. How is that possible? Think about it."
+    }
+  ],
+  "manifestSha256": "27643f16fc4049191e942f154bb520d62a1864fff6550693c66ac172d508c0f4",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "a98b0faaa3ab0b78dfcf650cef6f06d1874c82f7320a3d3b3a3f416a325ca575",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "0dee6be1282b0b61d28533afe2953879a23fec43a8702ff56f9ae956d413268c",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "a98b0faaa3ab0b78dfcf650cef6f06d1874c82f7320a3d3b3a3f416a325ca575",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "KO2lSIg7-8g",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/KO2lSIg7-8g.mp4/KO2lSIg7-8g.mp4",
+    "sourceVideoSha256": "f3df50fe6d841e55e17ada6639a7dfcca224043205d7da4a9a19d1c09ff7598d",
+    "checkedAt": "2026-11-28T20:36:16.860854+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "0dee6be1282b0b61d28533afe2953879a23fec43a8702ff56f9ae956d413268c"
+    },
+    "retainedTextSha256": "7cccfa7e45622d87fa42ba7fd2fb6c43dad62a35f7c204466e548c5087b49801",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "2bfee247a87092b2f470c1f72382a724878c048e8ed9e823b4d06712d5a0bc4f"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "05d8abd14c5d1293f58a2039721ad004c39b06ef18c75afba45f798fe33d4a1f"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "8676c27fed0c40460be3a60b1afef857c3e0193f6dd0d998643e5eaaa7fd46c0"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "fc309e3ac4d096893b10484f8ad5431c1126783eb61a66693fb3573c30a7771b"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "60ab069a63281e2d3f3919897887049e00ea51433b7137a339d1caab8ab2b6ac"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "98aeb7c202e931a53f1bf044e04e7baad0c5ae3c86d73c4d0a53537d70b58e8a"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "a630e190f010842c7e89de7b28bb99b1e8da6e8271f40ce6462a45f7afeee8af"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "a630e190f010842c7e89de7b28bb99b1e8da6e8271f40ce6462a45f7afeee8af"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "a630e190f010842c7e89de7b28bb99b1e8da6e8271f40ce6462a45f7afeee8af"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "a630e190f010842c7e89de7b28bb99b1e8da6e8271f40ce6462a45f7afeee8af"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "b195dd8815298a1e3834808a39de405d7544095ef3cd9f14442d69b02ad588e2"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "df1e2d1b2744a723a402d6ea5398ec9a50e4551f33ebcf41b3127efe59c33948"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "c5080945c0188d311a54375331ffab251104c043923e4f970e5ccca7fbbd36d5"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "86e6cd19cc98a295adcf018f66c86b423bafae64ff72ba7ff627ab9faa676d16"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "0c0699453c7027c13bfd23a26f835be91e6a0810514ddaa799d974636428f23c"
+      }
+    ],
+    "reason": "Full 44.397-second source audio independently rendered and compared with the complete unchanged turbo window. All speech, prediction question and coin visibility observations match, including original repetitions and false starts. Fifteen source frames inspected showing the coin placed in the bowl, water poured and the coin becoming visible. No patches, omissions or repairs. First-choice decoder, no alternative needed."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "7cccfa7e45622d87fa42ba7fd2fb6c43dad62a35f7c204466e548c5087b49801"
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "id": "-9iJ36gyWpI",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/grade-4-science-pakistan-national-curriculum/xd6642c7f392cd435:forms-of-energy-and-energy-transfer/xd6642c7f392cd435:energy/v/basic-forms-of-energy",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-9iJ36gyWpI.mp4/-9iJ36gyWpI.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T11:17:04.447579+00:00",
+  "audioDuration": 198.902125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59390,
+      "text": "forms of energy light sound heat electrical and magnetic energy hello everyone have you ever turned on a light heard music or felt warmth from the Sun all of these involve energy energy is the ability to cause motion or create change today we'll explore the basic forms of energy around us let's first look at what is energy energy helps things move work or change we use energy every day when we walk switch on a fan or warm our food the basic forms of energy are light sound heat electrical and magnetic energy so a question which form of energy"
+    },
+    {
+      "startTime": 59390,
+      "endTime": 120054,
+      "text": "do you use most at home correct light sound heat or electrical any of these are correct let's look at light energy light energy helps us see examples sunlight light bulbs flashlights light can cause changes like helping plants grow or warming surfaces let's look at sound energy sound energy is made when things vibrate examples musical instruments speakers or ringing bell sound can cause things to move slightly like windows shaking during loud music now let's look at heat energy heat energy makes things warm examples the sun stoves fire or heaters"
+    },
+    {
+      "startTime": 120054,
+      "endTime": 179696,
+      "text": "Heat can change matter, like melting ice or boiling water. Let's look at electrical energy. Electrical energy powers lights, fans, TVs and chargers. It can create movement like making a motor spin. So a quick question. Why do you think electricity is important in our daily lives? Correct. Because it powers many devices we use. Let's look at magnetic energy. Magnetic energy is found in magnets. Magnets can attract and repel each other. And they can attract certain metals as well. We use magnets in speakers, fridge doors, toys and many machines. Let's do a fun recap. Energy is the ability to cause motion or create change."
+    },
+    {
+      "startTime": 179696,
+      "endTime": 198902,
+      "text": "The main forms of energy are light, sound, heat, electrical and magnetic energy. We use these energies everyday to see, hear, stay warm and power machines."
+    }
+  ],
+  "manifestSha256": "1e82cd8cc11f14c7bda159abfead662037e62a97a76306fe2281d5d925556f42",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "9cd9a2b0b6fd6e025b8cf55b0e4264563e7396f8b1668d5b4f69620a3c79a8c5",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "f700ebf3bdb2ee81d6688c7cb1926868862751fdb55dc54df817bc05f3313200",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "3bf0cf949b796f52722b2da62db3f850ef2e67f2105a285f89ac9252de4cfcd8"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "f32f1ec41356fe094d5e99b89d586785ca87e7b57360f2f7cfe9ad21fb19de8f",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "be9bacdcbe8863b6a9cbd1183f414158b0888141fe939a50444ad04171e866d5"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "17bef78c45fd08aa0cc3f4881c5f898d9b0b6bb773084ebdd2ac173804a06985",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "e130604b661a3de7adcb256119588ef1c21eb6ef27144ef43ae977a0737179be"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "5c5a26516a68f68d6d64f8b8001c0f921445c24be13f11a2d06dcfb24420f49d",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "1384bb2da9672762371524e205a43fdcf2fe5525dda37cd0bfb20451133a6298"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-9iJ36gyWpI",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-9iJ36gyWpI.mp4/-9iJ36gyWpI.mp4",
+    "sourceVideoSha256": "91e8b100bcd7271264f71df6bb52c6e4cacaed403b615c8ee9daf4520009f7ca",
+    "checkedAt": "2026-11-25T11:17:04.445871+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "f700ebf3bdb2ee81d6688c7cb1926868862751fdb55dc54df817bc05f3313200",
+      "local-chunk-001.json": "f32f1ec41356fe094d5e99b89d586785ca87e7b57360f2f7cfe9ad21fb19de8f",
+      "local-chunk-002.json": "17bef78c45fd08aa0cc3f4881c5f898d9b0b6bb773084ebdd2ac173804a06985",
+      "local-chunk-003.json": "5c5a26516a68f68d6d64f8b8001c0f921445c24be13f11a2d06dcfb24420f49d"
+    },
+    "retainedTextSha256": "4c07ef46984b4ab5017d929b323be9606223691d31acec7c95ff9eb78ce0c01f",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "1f6d63e31a0be48d4577f9850c347be4144706477f5c8a30dac4f3a5dcbe70e5"
+      },
+      {
+        "second": 25,
+        "file": "review-25.png",
+        "sha256": "40f860962d35ac5724df4221a0bab33bb012c5ce06eb1a6c2c2aa3593eba3b1a"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "99222885814025cdb9e270ca07d2ab75e22d164283cd01e0e19952366c9d6ac8"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "f82698d3c7a882cb08edb32a2ab6010b5d7082eee40f4654c7dc11a6436b9aff"
+      },
+      {
+        "second": 100,
+        "file": "review-100.png",
+        "sha256": "f160bf38252fff3ee078ebaad881a829e3e778d5412f9c90c6251a655907ec21"
+      },
+      {
+        "second": 125,
+        "file": "review-125.png",
+        "sha256": "97e8196324b4aae94e64c2b35ebfcf6e09d3248cb8fbd616bfb675a6fc944f8e"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "faa9b3f910ee9ed818a57e51e99e8f8d5877da9e994087abdbab08ca873bd0a3"
+      },
+      {
+        "second": 175,
+        "file": "review-175.png",
+        "sha256": "a7bd781e86fd1d42e84ceffea03df36609f7cd88e62a71d5050232f94a48a450"
+      },
+      {
+        "second": 198,
+        "file": "review-198.png",
+        "sha256": "3d9ce711213c81537097e99de8e26aac8834ed369aed30c69f2656fedaf6962c"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 100,
+        "text": "The source slide labels the ringing bell as an example of sound energy."
+      }
+    ],
+    "reason": "All4complete unchanged English windows read. Independent language enp0.999667.9spreadsourceframes inspected. All3internal boundaries detected source silence. Ordinary source-slide note only;no rawedits."
+  },
+  "boardCorrections": [
+    {
+      "second": 100,
+      "text": "The source slide labels the ringing bell as an example of sound energy."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "4c07ef46984b4ab5017d929b323be9606223691d31acec7c95ff9eb78ce0c01f"
+  }
+}

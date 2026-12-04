@@ -1,0 +1,241 @@
+{
+  "id": "-YDRlDSDPh4",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-9-tg/x06d55bfa213a79fd:surface-areas-and-volumes/x06d55bfa213a79fd:surface-area-of-cuboid-and-cube/v/surface-area-of-cube",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-YDRlDSDPh4.mp4/-YDRlDSDPh4.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T22:19:04.618391+00:00",
+  "audioDuration": 326.728,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59151,
+      "text": "Today we'll discuss the different surface area of cube and that includes both total surface area and the lateral surface area of a cube. So, for that, let's first understand what cube is. So, say we have a cube like this and if it's a cube, we know that it has a property that all sides are equal. So, if our length of cube is a, that means our breadth is also a and our height is also a and the length of every other side is also a. So, let's take a cube here and first, let's discuss what total surface area might mean. So, doing a simple word breakdown, let's see here. First, we have the word surface and we have another word area. So, surface, we can clearly see it means the different faces of a cube which are six in total. We can see one, two, three, four in the back and there is top and bottom. So, there are six total faces and then it is asked"
+    },
+    {
+      "startTime": 59151,
+      "endTime": 119609,
+      "text": "to calculate the area of it. So, somewhere we know that we are calculating the area of all the faces. So, this is area of each face. And finally, the word total is given which means that we are talking something about summation. So, what total surface area means is that we are summing up all the areas of all the faces of a cube. So, our total surface area is equal to sum of area of faces. So, keeping this definition in mind, let's try to figure out what the area of each face might be and then we'll just add it up. So, for that, let's take our cube here and let's try unboxing it or let's try opening it so that this face can be opened like this. The left and the right faces can be opened like this and the behind faces can be opened that side. Now, this would be much clearer with a visual. So, let's take a visual of it unboxing or"
+    },
+    {
+      "startTime": 119609,
+      "endTime": 179609,
+      "text": "opening. So, we have a cube and we'll try to unbox it or we'll try to open it such that you can see it is opening like this and if you want to see it in slow motion, you can see how each of the face has its contribution in the opening and let's take it in a more presentable way where we can calculate the area and now it is very easy to calculate the area of cube because now we just have to calculate the area of each of the faces. So, for that let's take the dimension sin, let's take the length sin of all the sides. So, we have all these sides as a, a, a and all of the sides are really a because this is a cube and now this makes our work easier because we know the area of a square. So, area of a square of sin a is just a squared. So, these are the six spaces of the cube. We'll calculate the area of"
+    },
+    {
+      "startTime": 179609,
+      "endTime": 239820,
+      "text": "each face or each square and we'll add it up and that will give us the total surface area of cube. So for this face the area would be a squared. Primarily for this face of side a again a square the area would be a squared and that would be the area for all the faces because all of them are squares with side a. So we have a square here, a square here, a squared here and also a squared here. So to find the total surface area all we need to do is add them up. So we can take them together and we'll just add it up and this makes sense because if we have a cube of side length a then we can see that this top has the area a squared, this is a squared, the front face has the area a squared and now the back faces also has the area a squared, a squared and a squared. So now we'll add it up to give us 6 a squared. So total surface area of cube of side a"
+    },
+    {
+      "startTime": 239820,
+      "endTime": 299510,
+      "text": "length a is nothing but 6a squared. Now, let's talk about the lateral surface area of Q. Again, let's do a simple word breakdown. We are still talking about the surface area, but this time we're talking about the lateral surface area. So, here, lateral means the sides. What it means is, while in total surface area, we're adding the area of each of the face, in lateral surface area, we'll be adding only the area of the side faces and not the top and the bottom face. So, let's exclude the top and bottom face area. So, let's put a cross here and cross here. We're not including the top and the bottom faces. We're just summing up the area of remaining faces. So, you can clearly see only four faces remain. So, that's the left one, the right one, the front one and the back one. And now, all we need to do is add up the individual area of faces."
+    },
+    {
+      "startTime": 299510,
+      "endTime": 326728,
+      "text": "So the lateral surface area would be a squared plus a squared plus a squared and lastly plus a squared which would be nothing but 4a squared and that is it. We know the total surface area of a cube of side length a is 6a squared and the lateral surface area of a cube of side length a is 4a squared. So that's all about this. Thank you."
+    }
+  ],
+  "manifestSha256": "0bf7b2d866b58a66159228aab979c00a8fc2db8ae75b358f5f1030e92fae2019",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "ce5c0e978441987478e896e7b95948528f0a7df2157acccb79b54643b6a42d7f",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "9528676575e0dc2981512648cd76e7fedf6499b96528d09be95f40c9313ae47d",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "e099cb8435288e171f4ce1c9b1bed23fd4ed054df5e32730e4bacdadf683e112"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "5c5b78e6c32acfc6d973fcef8321501c215a6cd77511a7881022d5915bce4588",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "2e7652751e359686cc6e285c70981cfcb2c95beaf9afb12ef5ff6afee4de9432"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "3c3b3505c188f3bb400ef69fad5179a7840ae9a3997bddbf930aae691daab59e",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "68d96126eb0a3c9b277c3000ec5c9e7076e4e5185c4554dc737c44985915b782"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "004df9d2b21468835ce159aed6845ab5270cd3588b666878d526c052849ade43",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "566110d2c9fb9e41e6723f9111fd273438fbec03c91c32ee159a73f9ab0d95f7"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "062ae6592b17834abf192f9251ac72d06cb634f9da68d54357fad9d4f529d86a",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "252daa92b4413d5ea4b149644891f392dcb3043ffc72bf01cf052f1b9c6e6077"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "b883fdf89925d82bd9992e76f13e0debb9458bd37e79e9c622043774118fc9c5",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "7cafc5cd6ded380fef63ab9a2cf36749cc31b6058bbb506b8b9b82ef8c13d1e2"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-YDRlDSDPh4",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-YDRlDSDPh4.mp4/-YDRlDSDPh4.mp4",
+    "sourceVideoSha256": "a07f339392e8326b331fce66a620752cad53bb78abc87ad3a9ea649975bb71fb",
+    "checkedAt": "2026-11-25T22:19:04.616680+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "9528676575e0dc2981512648cd76e7fedf6499b96528d09be95f40c9313ae47d",
+      "local-chunk-001.json": "5c5b78e6c32acfc6d973fcef8321501c215a6cd77511a7881022d5915bce4588",
+      "local-chunk-002.json": "3c3b3505c188f3bb400ef69fad5179a7840ae9a3997bddbf930aae691daab59e",
+      "local-chunk-003.json": "004df9d2b21468835ce159aed6845ab5270cd3588b666878d526c052849ade43",
+      "local-chunk-004.json": "062ae6592b17834abf192f9251ac72d06cb634f9da68d54357fad9d4f529d86a",
+      "local-chunk-005.json": "b883fdf89925d82bd9992e76f13e0debb9458bd37e79e9c622043774118fc9c5"
+    },
+    "retainedTextSha256": "8e4be6f322919d4a7a17e4ce559230a1306eb868e40bf84554d56fc0b375a53d",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "9a95196ee41c51ac4820b31afb380b7d774cbeca4c3dd6c642cdc83906a5050b"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "9ed6b6f506c2312d874ac724e7fe5e3b046ab1264d1a9182773cba6b1e542820"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "d437b3cbe54c4021e57bbafc4b87676cf5306c501f1a7b61e2ea6b11f1c5f111"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "f1a704097e933f54d5a81b55bc790e3a1d119b83dbbf07bd97afe63814b8aae3"
+      },
+      {
+        "second": 80,
+        "file": "review-80.png",
+        "sha256": "2c85f61b7153acb7ff9283e08163cdbaf25c4010fa9c47a3b13560b50b671a33"
+      },
+      {
+        "second": 100,
+        "file": "review-100.png",
+        "sha256": "d6596a680eb3174cf4168c9b67f37d16bf5ca95f5dcf97f9f74bd13e1b1c77a5"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "6173d0f3aeb950e98bebe9867838630d800f111ff757fb8075ec66bed7077987"
+      },
+      {
+        "second": 140,
+        "file": "review-140.png",
+        "sha256": "725fd0b52c72ed3b0bb5be451e3f6153fe38e16af08a1ee782d5fc6fb818007c"
+      },
+      {
+        "second": 160,
+        "file": "review-160.png",
+        "sha256": "3bfbffa82556cbeffd23760874d04a9a48db4f8a1ae453092c1056f17598ccdc"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "fd55ee9bdc4fa30c9b772bfe09d72ec622cc91d0fb258608bd013cdd8898ebfa"
+      },
+      {
+        "second": 200,
+        "file": "review-200.png",
+        "sha256": "337eae528d5beb72f4d88e73965fadf48d5a8ecedbf772d8773a875b4c2f85a5"
+      },
+      {
+        "second": 220,
+        "file": "review-220.png",
+        "sha256": "4f4cc1b26e6159f3af8cb0c528c6e1425b72c0c98b27cdaf6885a67fb78dd834"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "c437349a9f7aa029ec40eadf9fc5cba962f1278f19f3c7fb6716cc747654dde3"
+      },
+      {
+        "second": 260,
+        "file": "review-260.png",
+        "sha256": "b59163e5385c4fa3bbfa10038fa1dfac2d552af4672653ab315babacbb4d35dc"
+      },
+      {
+        "second": 280,
+        "file": "review-280.png",
+        "sha256": "1ae5e9b4310d0aa921d9ecfd79f47f2786880806b118ca198daa92c3ed4ccc6c"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "15025f89b1d1637341031bb66a0c936cfc2bea453852820e0d6b6c79ca52043c"
+      },
+      {
+        "second": 325,
+        "file": "review-325.png",
+        "sha256": "bdc2de22b44e738cd485a55c5c0ab0dffea9c163452c6a6ca6516330d492acf7"
+      }
+    ],
+    "sourceConflictNote": {
+      "attributionOnly": true,
+      "noChoiceMade": true,
+      "summary": "These notes record the source diagrams and exponent notation separately from the unchanged automatic audio text. All formulas and face counts below are attributed to this recording.",
+      "statements": [
+        {
+          "second": 180,
+          "text": "The source unfolds the cube into a net of six square faces and marks each edge with the letter a. Its square-area reminder writes a squared, displayed as a with superscript 2. Automatic audio recognition renders some nearby words as sin or spaces; the image records the original net and labels without changing that raw text."
+        },
+        {
+          "second": 240,
+          "text": "The source adds six face areas, each written a squared, and displays the total as 6a squared. The 2 is a superscript exponent on a, not an additional factor or an edge label."
+        },
+        {
+          "second": 325,
+          "text": "The final source board displays total surface area = 6a squared and lateral surface area = 4a squared for the pictured cube of side a. The preceding demonstration crosses out the top and bottom and keeps the four side faces for the lateral sum."
+        }
+      ]
+    },
+    "reason": "All6complete unchanged turbo outputs read. Independent English p0.999841.17spreadframes inspected, fullsize180240325. All5internalcuts source-silence. Independent ending317..326.728confirms closing speech. Framecited source net/exponent/facecount notes kept separate from raw."
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "noChoiceMade": true,
+    "summary": "These notes record the source diagrams and exponent notation separately from the unchanged automatic audio text. All formulas and face counts below are attributed to this recording.",
+    "statements": [
+      {
+        "second": 180,
+        "text": "The source unfolds the cube into a net of six square faces and marks each edge with the letter a. Its square-area reminder writes a squared, displayed as a with superscript 2. Automatic audio recognition renders some nearby words as sin or spaces; the image records the original net and labels without changing that raw text."
+      },
+      {
+        "second": 240,
+        "text": "The source adds six face areas, each written a squared, and displays the total as 6a squared. The 2 is a superscript exponent on a, not an additional factor or an edge label."
+      },
+      {
+        "second": 325,
+        "text": "The final source board displays total surface area = 6a squared and lateral surface area = 4a squared for the pictured cube of side a. The preceding demonstration crosses out the top and bottom and keeps the four side faces for the lateral sum."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "8e4be6f322919d4a7a17e4ce559230a1306eb868e40bf84554d56fc0b375a53d"
+  }
+}

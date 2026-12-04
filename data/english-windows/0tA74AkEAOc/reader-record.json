@@ -1,0 +1,121 @@
+{
+  "id": "0tA74AkEAOc",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/exam-preparation-class-6th/x196eb96f0f1caea0:week-3/x196eb96f0f1caea0:air/v/activity-air-exerts-pressure",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/0tA74AkEAOc.mp4/0tA74AkEAOc.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T06:19:29.054358+00:00",
+  "audioDuration": 54.531125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 54531,
+      "text": "now here I have a small beaker and I have filled this beaker with water right at the very top of it right at the brim and I have a piece of paper so now let's see what I'm gonna do with it I will place this piece of paper on the top of the beaker like this press it gently very slightly press it like this and now I will invert this beaker so when I do that this is how it looks like and now when I remove my hand from below can you predict what will happen will the water fall down or will the paper stay still again take five seconds to do that okay let's see whoa that is amazing I'm glad that worked so what's really happening here why is the paper stuck to the beaker"
+    }
+  ],
+  "manifestSha256": "38690cd5fbe654d195779c1d4653208d0a170d5f76c676211c7388155c72b647",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "fd1e7811ffe92f68d967fb0c5bb07b16dd24b1733bf72e8d78a010e6cd1fb5a2",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "d44b1428cb2b5161b0c09f42b8593d31970631886c37eaa01f365b480d8515df",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "ced8b0ad33bc5d0cb439ede951900f44dfd8f93e9051754c34ab9ec912c05738"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "0tA74AkEAOc",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/0tA74AkEAOc.mp4/0tA74AkEAOc.mp4",
+    "sourceVideoSha256": "a631c00bfb10f01f578915aa2a3d1d78fea298fd506cce6b6382fd279ee2e541",
+    "checkedAt": "2026-11-25T06:19:29.052653+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "d44b1428cb2b5161b0c09f42b8593d31970631886c37eaa01f365b480d8515df"
+    },
+    "retainedTextSha256": "49ec2ac5128304b3a49a92d905e7a63a2679ded5ce46163327957f494fd181a6",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "42cd2b7faaef8bb8bcb64f4d4d22de3e75d449f6e2fa91c760582fd688e3a97e"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "fb8f61214b787527d938eefb31fad9f7dda041e905dbb0823b86c5f12bdf6ab9"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "f9c4f1716ac504f034e21b980fae3496a73b8e327ff1fd3ed4c2f4c98d8d09b2"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "5cffe528deb53382e95ef9cef5ae6440c7e38e537e31f50449072b42a2013c6e"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "63445852267daafc88dd8d31727ba3ff7c175a39ea0a59899e462364978779d0"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "66e7c4061e33e1ca666d4394ec2fbc6651e924829c1e1d0a3725f63003aafa9b"
+      },
+      {
+        "second": 54,
+        "file": "review-54.png",
+        "sha256": "1eb156321747658f6524e32f6e85791e81b4f9132d42a33a53f7fe1002eb20c2"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 20,
+        "text": "The demonstrator places paper over the water-filled beaker opening and holds the paper against it before turning the beaker over."
+      },
+      {
+        "second": 50,
+        "text": "After the supporting hand is removed, the paper remains against the inverted opening and the water stays inside in this source demonstration."
+      },
+      {
+        "second": 54,
+        "text": "This recording ends by asking why the paper stays against the beaker. It does not include the spoken answer. The lesson title names air pressure, but no missing explanation is invented in the transcript."
+      }
+    ],
+    "reason": "One complete54.531-second unchanged English decoder window read. Independent opening confirms English. Seven spread source frames inspected,including covered beaker,inversion,supporting hand,hand removed and final question. Original30-second preparation archived unused because its cut lacked silence;whole source decoding avoids an artificial cut. Existing frame-cited source notes describe observed actions and the unanswered source ending without inventing an explanation."
+  },
+  "boardCorrections": [
+    {
+      "second": 20,
+      "text": "The demonstrator places paper over the water-filled beaker opening and holds the paper against it before turning the beaker over."
+    },
+    {
+      "second": 50,
+      "text": "After the supporting hand is removed, the paper remains against the inverted opening and the water stays inside in this source demonstration."
+    },
+    {
+      "second": 54,
+      "text": "This recording ends by asking why the paper stays against the beaker. It does not include the spoken answer. The lesson title names air pressure, but no missing explanation is invented in the transcript."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "49ec2ac5128304b3a49a92d905e7a63a2679ded5ce46163327957f494fd181a6"
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "id": "sjb8EtKDNNg",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/up-class-11-physics/x3a9a44f124d01cf7:integration-for-physics-prerequisite/x3a9a44f124d01cf7:definite-integral-evaluation/v/evaluating-simple-definite-integral-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/sjb8EtKDNNg.mp4/sjb8EtKDNNg.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T14:05:00.611282+00:00",
+  "audioDuration": 363.072,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 29362,
+      "text": "So we've got the function f of x is equal to x squared. And what I'm concerned with is finding the area under the curve. y is equal to f of x. So that's my y axis. This is my x axis. Then let me draw my function. My function looks like this, at least in the first quadrant. That's where I'll graph it for now. I could also graph it, obviously in the second quadrant. But..."
+    },
+    {
+      "startTime": 29362,
+      "endTime": 60500,
+      "text": "What I care about is the area under this curve and above the positive x axis between x equals 1 and x equals 4, x equals 4. And I'm tired of approximating areas, I want to find the exact area under this curve above the x axis. And the way we denote the exact area under the curve, this little brown shaded area is using the definite integral, the definite integral from 1 to 4 of f of x dx."
+    },
+    {
+      "startTime": 60500,
+      "endTime": 90110,
+      "text": "And the way that or the way I conceptualize where this notation comes from is we imagine a bunch of infinite, an infinite number of infinitely thin rectangles that we sum up to find this area. Let me draw one of those infinitely thin rectangles, maybe not so infinitely thin. So let me draw it like this. So that would be one of the rectangles. That would be another rectangle. This should be reminiscent of a Riemann sum. In fact, that's where the Riemann integral comes from. Think of a Riemann sum."
+    },
+    {
+      "startTime": 90110,
+      "endTime": 120065,
+      "text": "where you have an infinite number of these rectangles, where the width of each of the rectangles, this is how I conceptualize it, is dx. And the height of this rectangle is the function evaluated at an x that's within this interval right over here. And so this part right over here is the area of one of those rectangles. And we were summing them all up. And this kind of an elongated s, reminiscent of a sigma for summing, we're summing up the infinite number of those Thank you."
+    },
+    {
+      "startTime": 120065,
+      "endTime": 150983,
+      "text": "infinitely thin rectangles or the areas of those infinitely thin rectangles between 1 and 4. So that's where the notation of the definite integral comes from. But we still haven't done anything. We've just written some notation that says the exact area of the un between 1 and 4 under the curve f of x and above the x-axis. In order to actually do anything really productive with this, we have to turn to the second fundamental theorem of calculus, sometimes called part 2 of the fundamental theorem of calculus."
+    },
+    {
+      "startTime": 150983,
+      "endTime": 179853,
+      "text": "which tells us that if f has an antiderivative, so if we have the antiderivative of f, so f is derivative. Derivative of some function capital f or another way of saying it is, f is the antiderivative. Antiderivative of lowercase f , then I can evaluate this thing and we do a whole video on"
+    },
+    {
+      "startTime": 179853,
+      "endTime": 209268,
+      "text": "conceptually understanding why this makes sense. We could evaluate this by evaluating the antiderivative of f or an antiderivative of f at 4. And from that, subtract the antiderivative evaluated at 1. So let's do it for this particular case right over here. So we are taking, I'll just rewrite this statement. Instead of writing f of x, I'll write x^2. So the definite integral from 1 to 4 of x^2 dx."
+    },
+    {
+      "startTime": 209268,
+      "endTime": 240401,
+      "text": "Well, we're just going to have to figure out what the antiderivative is. So if f = x^2, what is F = ? What is the antiderivative? Well, you might remember from your power rule that if you take the derivative with respect to x of x^3, you are going to get 3x^2, which is pretty darn close to x^2, except for this factor of 3. So let's divide both sides by 3. Let's divide both sides by 3."
+    },
+    {
+      "startTime": 240401,
+      "endTime": 270678,
+      "text": "3. And you get the derivative of x to the third divided by 3 is indeed x squared. Or you can say this is the same thing as the derivative with respect to x of x to the third over 3. Take the derivative of this. It'll be 3 times one third. And then you'll decrement the power. It'll just be x squared. So this right over here once again is x squared. It's just equal to just equal to x So, in this case our F of X"
+    },
+    {
+      "startTime": 270678,
+      "endTime": 301116,
+      "text": "our antiderivative is x to the third, x to the third over three. And so we just have to evaluate that at four and at one. And sometimes the way we would, the notation we would use is, we'll say that the antiderivative is x to the third over three. And we're going to evaluate it. The one I always just like to write the numbers up here at four. And from that subtracted, evaluated at one. Sometimes you'll see people write a little line here too."
+    },
+    {
+      "startTime": 301116,
+      "endTime": 328844,
+      "text": "We'll say we're evaluated at 4 and then at 1. But I'll just do it without the line. If we're going to evaluate this thing at 4 and from that subtract it. Subtract it, evaluate it at 1. So this is going to be equal to 4 to the third power is 64. So it's going to be 64 over 3. Let me color code it. This is... This right over here is this right over there. And then from that, we're going to subtract this business evaluated at 1. Well, when you evaluate it at 1,"
+    },
+    {
+      "startTime": 328844,
+      "endTime": 363072,
+      "text": "You get 1 to the third is 1 over 3, you get 1 third. So just to be clear, this is this right over there. And then we are ready to just subtract these fractions. 64 over 3 minus 1 third is equal to 63 over 3. And 3 goes into 63 exactly, exactly 21 times. So, whatever the units are, the area of this brown area is 21 square units."
+    }
+  ],
+  "manifestSha256": "e49d43e9688d58969f0f7f06c9b787fa435d8a02b74954e691893e89407bc2e0",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "51c3c705be16a548a1f315a881ebf2f79c8b79fdc18b6f6faf7cb9e88103056c",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "8de821ca673bd92ad0fdde86094b84fc2c1afd34d3f1fa7266cb914436863194",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "ba59dac00127b5e663ef3283c4a3b0af0dead50d2a0b2abf557f608fb33c95a3"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "32e70c239d709895f7b43e249886efa57ac3250576cc005f8830d9a2b021eae9",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "59dc9b54d5e7a3548e5322283b701709c4f95b8b95333e473b2f1dc22ee3e81f"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "420b083c11c02c429926c9c12185543ee4637dd9067889a89c0aba0378ef418e",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "9a06d788329b3d0506bdb7f4a68d14f66a7490dce4b3b59e8644d79f8d527a24"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "1be3625cf4c84a48fe5190f842fd5a3bd6a528fa85f360fb6c12db2bb9f7ab72",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "056f810a7108f6f7505735602816862945749523c6e564831a9d0f12f02d07b7"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "8782116ea219b95f04cd80e99d543d48802038cbcc92421aa30dda38fa6effa6",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "db8e000fd4392212720434f861d314a5ac5e9864b24cd2885463a24cbdf41008"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "9bf9a719ba1020a3d259ee7a852a53dba8f373f340e60385237d36d826c7ba2b",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "6700a2e577c008fb538c667394990a4581e156763a06a07527dd279d0ac867be"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "4b0e78ebe2fd63a9cd4319015795416ecce2c9935ce24dfaa3ca7595b9b7bd5d",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "8567e360e71081faa91da787323335642621d6800c2a59cbe0eec4e2d1ce8556"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "b6a6ef28975206760f81ee77c4f40d1a5668ebfbda0bdef28aeeb340371d69cd",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "ee91ebd12e737d067c925d65bca44cad8d0a589f6b5e8d9ef3be1ec4c64fdbf7"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "3bb511d91fb8decfc625bb8ae26265e7e880c9cbb5b6e05b45c06caa11204beb",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "7afad919106c861b4672b6a6c8ab7d294f985414282125c80109eda5f50a2d7d"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "9356d0846072703183967ec2e6d6dc8cfae05286c77a023d0bd02fdcf8f220d5",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "2e684fceeff66cd2c0cb760da651f29688138192e903bc6c9324661736817795"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "3e1537cbf8c2c7da9093e7b03677c737d406bf03da115836de79bf9b980e030d",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "eae46ab91dd5f4f80f10875ed613a27e451fe778dfdce671abd29633f30c42b5"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "445b1db3706985bd927cc06047bc1694dc65f1d39815f90bdf2fe9580c2cfd38",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "212d224431a3b284393081abdb599a771ab11b06491c92cb088f0cd5dca0026e"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "sjb8EtKDNNg",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/sjb8EtKDNNg.mp4/sjb8EtKDNNg.mp4",
+    "sourceVideoSha256": "a70d86636f63bc3f6271deef307068250d3ed0bdb9324a0a12b03757d7ac372a",
+    "checkedAt": "2026-11-24T14:05:00.599078+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "8de821ca673bd92ad0fdde86094b84fc2c1afd34d3f1fa7266cb914436863194",
+      "local-chunk-001.json": "32e70c239d709895f7b43e249886efa57ac3250576cc005f8830d9a2b021eae9",
+      "local-chunk-002.json": "420b083c11c02c429926c9c12185543ee4637dd9067889a89c0aba0378ef418e",
+      "local-chunk-003.json": "1be3625cf4c84a48fe5190f842fd5a3bd6a528fa85f360fb6c12db2bb9f7ab72",
+      "local-chunk-004.json": "8782116ea219b95f04cd80e99d543d48802038cbcc92421aa30dda38fa6effa6",
+      "local-chunk-005.json": "9bf9a719ba1020a3d259ee7a852a53dba8f373f340e60385237d36d826c7ba2b",
+      "local-chunk-006.json": "4b0e78ebe2fd63a9cd4319015795416ecce2c9935ce24dfaa3ca7595b9b7bd5d",
+      "local-chunk-007.json": "b6a6ef28975206760f81ee77c4f40d1a5668ebfbda0bdef28aeeb340371d69cd",
+      "local-chunk-008.json": "3bb511d91fb8decfc625bb8ae26265e7e880c9cbb5b6e05b45c06caa11204beb",
+      "local-chunk-009.json": "9356d0846072703183967ec2e6d6dc8cfae05286c77a023d0bd02fdcf8f220d5",
+      "local-chunk-010.json": "3e1537cbf8c2c7da9093e7b03677c737d406bf03da115836de79bf9b980e030d",
+      "local-chunk-011.json": "445b1db3706985bd927cc06047bc1694dc65f1d39815f90bdf2fe9580c2cfd38"
+    },
+    "retainedTextSha256": "5875fcd78b3dca5b8ff0e29c3d8dc566c1e57c3d4afb42cc6364be3ec84f0d67",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "ce5c40468c900fe54f971886e2d7660c77be662fa2ad28a8c738d5a6faac40be"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "7e41af682642fcb28fca65ddc1d8a08c23a53e18023153cbc0403ebbb5544737"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "021210b548d2a71a8f6463e84c3057f95772617277d89ebbfc4407dff2a5e7c2"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "efc9c20270de4975db0b4f200f5162fd3cb7f7c3368f5c20ba2dde0d15360796"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "531088298ea567838d773de2221fb19bbf324fa340522d1a1f1832385f3c0339"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "e4b3788c4212fd4261e30f92ad52de8178cad33b2cb069d6db7229b91179397d"
+      },
+      {
+        "second": 362,
+        "file": "review-362.png",
+        "sha256": "8159b082995ad9cf69e4f646cfacf6accfd8966d9f80f76a9d1d6b15b2ba4bf7"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 180,
+        "text": "The source board distinguishes lowercase f from capital F: f(x) is the derivative of F(x), and F(x) is an antiderivative of f(x). The curve is f(x)=x^2. Its shaded region is above the x-axis between x=1 and x=4, and the integral shown is \u222b from 1 to 4 of f(x) dx. This separate note preserves the letter case and bounds that automatic prose can blur."
+      },
+      {
+        "second": 362,
+        "text": "The final board gives F(x)=x^3/3 and checks d/dx[x^3/3]=x^2. It displays \u222b from 1 to 4 of f(x) dx = F(4) \u2212 F(1), then \u222b from 1 to 4 of x^2 dx = [x^3/3] from 1 to 4 = 64/3 \u2212 1/3 = 63/3 = 21. The pink box identifies F(4)=64/3 and the blue box identifies F(1)=1/3. This note preserves upper-bound minus lower-bound evaluation and distinguishes the integrand x^2 from its antiderivative x^3/3. Raw recognition is unchanged."
+      }
+    ],
+    "reason": "Read all twelve complete English outputs covering 363.072 seconds. Independently checked opening source audio as English. Inspected seven spread frames and full 180/362 second boards. Separate notes preserve lowercase f/capital F, integral bounds, antiderivative and final evaluation. Raw recognition unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 180,
+      "text": "The source board distinguishes lowercase f from capital F: f(x) is the derivative of F(x), and F(x) is an antiderivative of f(x). The curve is f(x)=x^2. Its shaded region is above the x-axis between x=1 and x=4, and the integral shown is \u222b from 1 to 4 of f(x) dx. This separate note preserves the letter case and bounds that automatic prose can blur."
+    },
+    {
+      "second": 362,
+      "text": "The final board gives F(x)=x^3/3 and checks d/dx[x^3/3]=x^2. It displays \u222b from 1 to 4 of f(x) dx = F(4) \u2212 F(1), then \u222b from 1 to 4 of x^2 dx = [x^3/3] from 1 to 4 = 64/3 \u2212 1/3 = 63/3 = 21. The pink box identifies F(4)=64/3 and the blue box identifies F(1)=1/3. This note preserves upper-bound minus lower-bound evaluation and distinguishes the integrand x^2 from its antiderivative x^3/3. Raw recognition is unchanged."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "5875fcd78b3dca5b8ff0e29c3d8dc566c1e57c3d4afb42cc6364be3ec84f0d67"
+  }
+}

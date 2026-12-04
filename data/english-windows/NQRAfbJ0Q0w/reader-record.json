@@ -1,0 +1,117 @@
+{
+  "id": "NQRAfbJ0Q0w",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/accent-change-videos/xa9f131e32360a53f:math/xa9f131e32360a53f:math-accent-change-videos/v/finding-input-to-given-function-output-formula-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/NQRAfbJ0Q0w.mp4/NQRAfbJ0Q0w.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T18:37:47.856686+00:00",
+  "audioDuration": 95.573375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59020,
+      "text": "The function f is defined as follows f(t) = -2t+5. So whatever we input into this function, we multiply it times -2 and then we add 5. So what is the input value for which f(t) = 13? So if f(t) = 13, that means that -2t+5 = 13 for some t. So we can just solve the equation -2t+5 = 13. So let's do that -2t+5 = 13. Well, we can subtract 5 from both sides. I'm just trying to isolate the t on the left hand side. So subtract 5 from the left, so those disappear. But we have to do it from the right as well. So you have 13 - 5 = 8. And on the left hand side, you still have your -2t. So you have -2t = 8."
+    },
+    {
+      "startTime": 59020,
+      "endTime": 95573,
+      "text": "Now, to just have a t on the left hand side, I want to divide both sides by -2. And I'm left with t is equal to 8 divided by -2 is equal to -4. So you input -4 into this function and it will output 13. Or we could write that f of -4 is equal to 13. But this is what they are looking for. This is the input value. -4 is the input value for which f of t is equal to 13. f of -4 is equal to 13."
+    }
+  ],
+  "manifestSha256": "5fc9e46024bf58dbe07f7b4b90b95f70317d8c08d676638138d4b53b51945eee",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "e1d5e18e5a43f83f17df5d5007880ea1442e7b24be3a9f5bfc8d38b2089446b3",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "5e5e8a1587c929deec5da56d525baef4fe8a27f689a24052c9c4e2a56ffc5fd6",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "0f2d04bc50b89c77f4b80c6ea0c20f21026e845f5ac95e2fe1fc28f11e507009"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "14d032d8ab2f3d9c6ffb3ae13a8029a56d09a82800281714e5118460d8b2a090",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "478fe274012fa4b4c7aaf2fe8a0bfa6cf5cd686442eb7e8f23705bbbf364a82c"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "NQRAfbJ0Q0w",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/NQRAfbJ0Q0w.mp4/NQRAfbJ0Q0w.mp4",
+    "sourceVideoSha256": "4ce5185854b4edda2f4ad467b304bf9ade55c6957bd6fe448e399388eba17005",
+    "checkedAt": "2026-11-26T18:37:47.848466+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "5e5e8a1587c929deec5da56d525baef4fe8a27f689a24052c9c4e2a56ffc5fd6",
+      "medium-chunk-001.json": "14d032d8ab2f3d9c6ffb3ae13a8029a56d09a82800281714e5118460d8b2a090"
+    },
+    "retainedTextSha256": "ed6a804dd15950788d9989c28b031c6d3463b8c2e36c2f9e7cb2c3c738af36ec",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "61ba83536c836baf5252ded2d9214a3fc8de59d9882cf4cdfe7599f14d704b88"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "3f288799a36a332dfb2ae0a479df8815fb4ccfdeb68d4f154b0a5b9966d39fb5"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "f66b06c518da418100639cd2ca9d274abe790d2aada2d8fce0dd55216a1fea5b"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "504581e4a18ab3dca4b93f0b9e3b4cc9debbd76980f5424b5ccbbc9a414e055b"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "a1f680882aed80c238fcc9d46d654897f17e5691ad3ef13d720e6d066187fba3"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "7855788298e7073f06b5cca2948cef00cba84398eb37f4f58ddd1f1cfa41b802"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "f9cc46cbe9dc59cfd645edd8afa4cffb7db9cf3996d89ff7178b7dba59d23935"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "15d710500d033e30260c3e1b3f636cd922ccc8d9df6d56cd9fa6a5a279881fd4"
+      },
+      {
+        "second": 94,
+        "file": "review-94.png",
+        "sha256": "603988c3a35518782eb66f16c5b8699afd5601b322b350802c0990b2d53a6dd0"
+      }
+    ],
+    "reason": "Both complete first-choice medium.en outputs read. Independent overlapping0\u201349 and47\u201395.573 audio covers full recording and silence boundary. Nine spreadframes and full94 inspected. Function minus2tplus5, output13, subtract5 to get8, divide byminus2 and inputminus4 match source board and explanation. Exact fidelity caveat: repeated this is near84s is reduced to one occurrence in raw output. Accepted fidelity scope permits only non-instructional repetition or false-start differences when full explanation, math and technical terms match. No raw patch or replacement explanation."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "ed6a804dd15950788d9989c28b031c6d3463b8c2e36c2f9e7cb2c3c738af36ec"
+  }
+}

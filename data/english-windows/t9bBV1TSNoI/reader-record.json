@@ -1,0 +1,117 @@
+{
+  "id": "t9bBV1TSNoI",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/accent-change-videos/xa9f131e32360a53f:math/xa9f131e32360a53f:math-accent-change-videos/v/different-inputs-giving-same-value-for-a-function-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/t9bBV1TSNoI.mp4/t9bBV1TSNoI.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T19:25:22.333046+00:00",
+  "audioDuration": 103.2126875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59524,
+      "text": "The graph of the function f is shown below. What is the input value other than -5 for which f(x) is equal to f(-5)? So we have our x-axis, we have our y-axis and then in blue, they've graphed y = f(x). So for example, when x is equal to 1, f(x), when y is going to be equal to f(x), that's what this graph is, f(x) is equal to 1. When x is equal to 7, f(7) we see, is equal to 5. When x is equal to 9, we see that f(9) is equal to 6. So what is the input value other than -5 for which f(x) is equal to f(-5)? So let's see, if x is equal to -5, f(-5) is, we move up here to the graph, it is equal to 4. Because this, once again, is the graph y is equal to f(x)."
+    },
+    {
+      "startTime": 59524,
+      "endTime": 103213,
+      "text": "So the y coordinate here, this is what f of negative five is equal to. So f of negative five is equal to four. So where else does that happen? So let's see. Let's just move horizontally to the right. That happens here as well. So what input do we have to give? What's the x coordinate here to get y is equal to f of x or f of x is equal to four right over here? Well, we see the x coordinate is also four. So this tells us that f of four is equal to four, which is the same thing as f of negative five. So when x is four, the function takes on the same value as when x is negative five. So x equals four and we are done."
+    }
+  ],
+  "manifestSha256": "e461486821419ee7579fbedafb20b6c760940d4fb1787f7b2c0609df38971241",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "c6dcb419e8dc50ab2644e3bf6bedea47d619c85814bd1747bb6225fd6d72baee",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "7d2c6258aa4ba60599fabd87da71ca7e247e9d842ed787689b42ee0f728f2e96",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "cdd6e3668c4024dfe91045ea4a15c681edf4f12c2e17c7123d2a38dc1336c79c"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "41e474fa2284f6262ab15d693fb0cb6138f9f95951e63a3f374bd27bd7a71066",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "e4a3183f3be913d849cf2ffd2b7341731616894ef0f97d96886bde994426c7c4"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "t9bBV1TSNoI",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/t9bBV1TSNoI.mp4/t9bBV1TSNoI.mp4",
+    "sourceVideoSha256": "a27cf2d86a32d8d916693a4d629eb1d8f284a56b0dfedbbbc2a33359a48769b0",
+    "checkedAt": "2026-11-26T19:25:22.330482+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "7d2c6258aa4ba60599fabd87da71ca7e247e9d842ed787689b42ee0f728f2e96",
+      "medium-chunk-001.json": "41e474fa2284f6262ab15d693fb0cb6138f9f95951e63a3f374bd27bd7a71066"
+    },
+    "retainedTextSha256": "bd884731e96fb4bec570d66c6b2e74b962ce0f05bcd4dea130c9b1d14958bb39",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "c4a82acf1424369088d5385597dc36124c860bc95f495fee1ad631fd777bb147"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "4ad8833963fb2f72ad6c7e63f092955ae7928d9fed80bfef6cc1f47cd05e6ef1"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "f72c83543bd97d821aa2f8add723371e2e4739ea9911db8aa5ccdc1ac4cfa96e"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "d9ed5335bbdfe2b8c5343f992048f2c731fae11766ee8c1f54778063128e50d7"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "b9cd1d2cc16c3bf389768a3ea88267cf4ccefe29f7465182b1f94f53e87fbdc9"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "be969d8cf6508c517e009489a136cbf7745981f459a478b51d76e960961a3ccf"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "8afa6d84cc3787a74eb8aeeaf45d5dffeee7d531384dadcce4df8da117b7e5cc"
+      },
+      {
+        "second": 80,
+        "file": "review-80.png",
+        "sha256": "5fcc96644c1fab78213c7988c983e42ca111f76ce2205d2bfc6977e05aef3877"
+      },
+      {
+        "second": 101,
+        "file": "review-101.png",
+        "sha256": "965024288023b51534b8aa5613a2e456d1f28a65f7cb667ed51a5ad64551c150"
+      }
+    ],
+    "reason": "Both complete first-choice medium.en outputs read. Independent overlapping0\u201354 and52\u2013103.213 audio covers full recording and silence boundary. Nine spreadframes and full101 inspected. Graph values f1=1,f7=5,f9=6,fminus5=4 and matchinginput4 agree with graph and narration. Horizontal lookup and finalx4 complete. Natural mid-sentence f(x) restart retained. No missing instructional words found; notation kept as raw decoder output. No raw patch or replacement explanation."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "bd884731e96fb4bec570d66c6b2e74b962ce0f05bcd4dea130c9b1d14958bb39"
+  }
+}

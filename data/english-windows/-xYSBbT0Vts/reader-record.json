@@ -1,0 +1,210 @@
+{
+  "id": "-xYSBbT0Vts",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/revision-term-1-tg-math-class-10/x47124403a8d63bf0:week-1/x47124403a8d63bf0:polynomials/v/relation-between-coefficients-and-roots-of-a-quadratic-equation-22-polynomial-math-ka",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-xYSBbT0Vts.mp4/-xYSBbT0Vts.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T02:54:38.965030+00:00",
+  "audioDuration": 211.5105625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60414,
+      "text": "The equation x square plus 2b equal to 0 has two distinct roots. So we are talking about a quadratic equation which is given in the form of x square plus a constant term equal to 0. It has two distinct roots, two different roots. So let's say the roots are mango and parrot. You can name them anything, it won't matter. The product of the roots is negative 1 by 3. So m times p is equal to negative 1 divided by 3. Now we need to find the value of b. So basically, we need to find the value of this constant part 2b. And once we have that, we can divide it by 2 and get the value of p. So there has to be some relation, some connection between the constant part of the quadratic equation and the product of roots. So first of all, let me tell you, what is that relation?"
+    },
+    {
+      "startTime": 60414,
+      "endTime": 120647,
+      "text": "For a standard quadratic equation, ax\u00b2 plus bx plus c, in which all the terms are on one side of the equation, and we write this as decreasing power of x. For this standard equation, product of roots is equal to constant term c, this constant term c divided by coefficient of x\u00b2, that is a, c by a. So the strategy would be to change any given quadratic equation into standard form, and then use this relation to connect the product of roots with its coefficients. And if you are wondering, how did we get this relation? So one of the ways could be to use quadratic formula to find the product of roots. In this case, when you will multiply both the roots, the final expression that you will get would be equal to c by a."
+    },
+    {
+      "startTime": 120647,
+      "endTime": 181371,
+      "text": "And if you want to know more about this process, how did we get this, definitely try to watch previous videos of this unit in which we have clearly explained the entire process. As of now, let's use this expression c by a to find the value of this unknown b. Let's first of all change this into standard form. So we will have x square. Now there is no term with the variable x. So we can write that as 0 times x. This is actually equal to 0. So it won't make any difference. Plus of constant value that is 2b equal to 0. In this case, the coefficient of x square is 1. So this would act as our a. The coefficient of x is 0. So this is b. And this is the constant part, which is c. So the product of roots would be equal to constant part divided by coefficient of x square."
+    },
+    {
+      "startTime": 181371,
+      "endTime": 211511,
+      "text": "that is 2b divided by 1 and this should be equal to negative 1 by 3 product of roots so let me write that down equal to negative 1 upon 3 now we have 2b as equal to negative 1 by 3 and let's divide both sides by 2 now so b would be equal to negative 1 upon 6 hence the value of b that we we are looking for is negative 1 upon 6."
+    }
+  ],
+  "manifestSha256": "83f4285e52920e0db01a73ce366615ba8332bd5f4e6db3d907d3a13eac77e5fa",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "51802b1ae87a6b2034a745352ef86e2621140943824b6efb2b0509cb68a346fe",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "d8b6418a915a727ffb90faa6a996f302bac7784be81284b2a0620564037e90c2",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "e4752d94ef590c09023a4f8e329aeb2f455a2e1e558beaaffa96da4ba0087393"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "073dab37dfe854822b52073053e28b81f3e84e711078e5634b20870e3ac81b8b",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "0657ec99c0cbc92dfed05260e73b3954eecce08b28762b3d6ee96270308ddd94"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "1fd3a25638fd1acd8457822c0801275ae163c5cc9451ebdc10d46e732b7aa979",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "46637946b59dd71666387afd828915468ef67277361abb23069eddfef5e66a9e"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "52f507f94b0f667892c999ee087cabde33527ff179b133ad733fb96d401f26d0",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "060213ac06eb487d7032d662b19e74723d022496657042472dd0b4d36585f2a8"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-xYSBbT0Vts",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-xYSBbT0Vts.mp4/-xYSBbT0Vts.mp4",
+    "sourceVideoSha256": "41b2b5820935cdd18306d95e593dfbde710248333c79fa9fca611825674c2e6d",
+    "checkedAt": "2026-11-26T02:54:38.963027+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "d8b6418a915a727ffb90faa6a996f302bac7784be81284b2a0620564037e90c2",
+      "local-chunk-001.json": "073dab37dfe854822b52073053e28b81f3e84e711078e5634b20870e3ac81b8b",
+      "local-chunk-002.json": "1fd3a25638fd1acd8457822c0801275ae163c5cc9451ebdc10d46e732b7aa979",
+      "local-chunk-003.json": "52f507f94b0f667892c999ee087cabde33527ff179b133ad733fb96d401f26d0"
+    },
+    "retainedTextSha256": "97021cb26249da3012d0f447d0eccaa42617413f0a5d96a5d04d4e60cac2af7c",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "4e07cd068308ba95800c8e33f09b8fde2dec6d9add6f2d612f0260de730d0200"
+      },
+      {
+        "second": 15,
+        "file": "review-15.png",
+        "sha256": "a94b91d5ab2c0dcfd7cb8e1d6706df3891c8224a7c90cc7066a5ae8e604b35d0"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "155520e96b0e1051d22fc0ee327b1f1324fb61d6b73dd04bbc987361469c471b"
+      },
+      {
+        "second": 45,
+        "file": "review-45.png",
+        "sha256": "5bcee346473a3c16b2c2165b4698763b8748a6207d130033cc6da188282a5b19"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "6ca5c09bc1380fb2efa9ab308aef6ddc16d912f8cfe5219cd600343d984aed71"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "00ad0accd58fd6509b6931878ea8ed0f278363f46611c9d6bb620efc980f9dbb"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "c766b8411b47e05a4dfa9e2baefc58f707545296eb82a821bf7362e9b1c6681c"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "a5b55a121e4e2c0ac9b00750b11f961fc8fc0fada2f39d776ff7b628c9bfed85"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "a920367b2bc3bef1e3b1a3cc02282cf0c222803915c8e4d473ed1774df307a8a"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "daf493270f920e3ec5dcc6dc6f17a09897fb377c07db6ce259fc8327df6b5c33"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "4dd60cca6fe5801410951c76a5b3524d271115b54c9dc85245e416e6c480656e"
+      },
+      {
+        "second": 165,
+        "file": "review-165.png",
+        "sha256": "0883e9c128f29f8d936da2d33c2c623e5110466f1e5fcc818efd36836c480eeb"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "7c42717afc91537b0ce8b9ef8de718209b5f4e18a8e2ef1449de6014716b773b"
+      },
+      {
+        "second": 195,
+        "file": "review-195.png",
+        "sha256": "65eba0a504cf6c10ecde2170f0a33493cb6d4d2353023e0fb9c9aaa2d57e8d7c"
+      },
+      {
+        "second": 210,
+        "file": "review-210.png",
+        "sha256": "cd5e3542c85112511057a63ff3cbdfc28953123e586c2a2ec090cb4f98286e9b"
+      },
+      {
+        "second": 211,
+        "file": "review-211.png",
+        "sha256": "1d148c6a18ae669cd395f2b2f42922f75250484f21c4f32b77f476ec2120bda0"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 45,
+        "text": "The source problem is x\u00b2 + 2b = 0 with two distinct roots whose product is -1/3. It names the roots m and p as arbitrary labels. The unknown requested in the printed prompt is b, not the root label p."
+      },
+      {
+        "second": 120,
+        "text": "The board writes the standard form as Ax\u00b2 + Bx + C = 0 and the product of roots as C/A. The inset multiplies (-b + \u221aD)/(2a) by (-b - \u221aD)/(2a), then displays (b\u00b2 - D)/(4a\u00b2) = (b\u00b2 - (b\u00b2 - 4ac))/(4a\u00b2) = 4ac/(4a\u00b2) = c/a. The inset letter case differs from the large standard-form board."
+      },
+      {
+        "second": 180,
+        "text": "The source rewrites this specific equation as 1\u00b7x\u00b2 + 0\u00b7x + 2b = 0 and labels A = 1, B = 0, C = 2b. Here uppercase B names the standard-form coefficient, while lowercase b is the unknown inside the constant term."
+      },
+      {
+        "second": 211,
+        "text": "The displayed substitution is (2b)/1 = -1/3. Dividing both sides by 2 gives the boxed source answer b = -1/6. These frame-cited notes preserve the displayed signs, fraction grouping and letter identities separately from the unchanged generated audio text."
+      }
+    ],
+    "reason": "All four complete unchanged turbo outputs read. Independent English p0.999893, source en, all three cuts detected source silence. Sixteen spread frames/full120211 inspected. Frame-cited source-equation notes preserve standard coefficient case versus unknownb, product c/a, inset derivation, signed substitution and final answer. Raw remains unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 45,
+      "text": "The source problem is x\u00b2 + 2b = 0 with two distinct roots whose product is -1/3. It names the roots m and p as arbitrary labels. The unknown requested in the printed prompt is b, not the root label p."
+    },
+    {
+      "second": 120,
+      "text": "The board writes the standard form as Ax\u00b2 + Bx + C = 0 and the product of roots as C/A. The inset multiplies (-b + \u221aD)/(2a) by (-b - \u221aD)/(2a), then displays (b\u00b2 - D)/(4a\u00b2) = (b\u00b2 - (b\u00b2 - 4ac))/(4a\u00b2) = 4ac/(4a\u00b2) = c/a. The inset letter case differs from the large standard-form board."
+    },
+    {
+      "second": 180,
+      "text": "The source rewrites this specific equation as 1\u00b7x\u00b2 + 0\u00b7x + 2b = 0 and labels A = 1, B = 0, C = 2b. Here uppercase B names the standard-form coefficient, while lowercase b is the unknown inside the constant term."
+    },
+    {
+      "second": 211,
+      "text": "The displayed substitution is (2b)/1 = -1/3. Dividing both sides by 2 gives the boxed source answer b = -1/6. These frame-cited notes preserve the displayed signs, fraction grouping and letter identities separately from the unchanged generated audio text."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "97021cb26249da3012d0f447d0eccaa42617413f0a5d96a5d04d4e60cac2af7c"
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "id": "-Ew-efTvCvE",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/cambridge-o-level-chemistry-cie/x8bc8fb44369617ed:experimental-design/x8bc8fb44369617ed:definitions/v/saturated-solution",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-Ew-efTvCvE.mp4/-Ew-efTvCvE.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T18:45:54.240339+00:00",
+  "audioDuration": 361.2560625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60891,
+      "text": "hey so today's question is pretty simple but tricky can water keep dissolving things forever let's find out what happens when I stir sugar into this glass of water let's look at this video so here I am adding a spoonful of sugar into a glass of water when I stirred it the sugar gets dissolved fully now let's add another spoon of sugar in the same solution do you see that some sugar molecules are still not dissolved no matter how hard you stir and no this is not because I didn't have enough power to stir because the water is now saturated it can't hold any more sugar that's what we call a saturated seduction so if we need to define it."
+    },
+    {
+      "startTime": 60891,
+      "endTime": 119924,
+      "text": "You can say that when no more of a substance can dissolve in a fixed amount of water, we say that the solution is saturated. Let's try to understand this from a perspective of science. So, here water act as the solvent. Sugar act as the solute. And solvent and solute together create the solution. So, from these terms, we can define saturated solution as a mixture where no more solute or in our example, sugar molecules can dissolve in the solvent, which is water. Now, let's think a bit deeper. Can we make the water take more sugar if we help it a little? Let's heat the solution that we prepared of sugar and see what happens. As you can see through this very pretty looking glass kettle here, The same saturated solution of sugar"
+    },
+    {
+      "startTime": 119924,
+      "endTime": 180590,
+      "text": "with some undissolved sugar is heated and in a short while when you try to stir the mixture after heating it you will see that sugar molecules are disappearing again here i am doing this under an expert supervision i am suggesting that you don't do this on your own at home do it on some expert supervision who who can help you deal with the fire and gesture all right so coming to our point here is that as you can see sugar molecules have disappeared again in other word we can say that heating increases the solubility especially when the solutes are solid but this is not the case always most of the gases and some salts like sodium chloride or calcium sulfate they barely change their solubility with the temperature this brings us to the next idea what if the substance doesn't dissolve at all"
+    },
+    {
+      "startTime": 180590,
+      "endTime": 240101,
+      "text": "How does saturation come in picture for them? For that, let's try adding wheat flour in the water. As soon as you add wheat, you can see that instead of dissolving in the water, it is spread throughout the water, not getting dissolved. You can try keep stirring it with all the force you got, but you will see that it is not getting dissolved at all. As you even wait for some time allow it to settle down, you will see that most of the wheat just settles down at the base. It does not get dissolved. What happened here? It is just that wheat flour hardly dissolves. Just a tiny stress slips into the water and that tiny bit reaches to the saturation almost instantly. In other words, dissolving capacity of water for the wheat flour is so low that it reaches the saturation for wheat flour"
+    },
+    {
+      "startTime": 240101,
+      "endTime": 301202,
+      "text": "even with that tiny amount. Now let's try the same experiment with a different item. Salt. And check that do all substances saturate the same way. Let's try adding salt this time. As you add salt in the water and stir, you will see that salt takes longer time to totally dissolve in the water. It stays in the water as suspended particles for long time, as you can see in this video, that the water has become a bit hazy for start. And when you keep spinning it, even after you may see that the water is transparent, but if you look at it closely, you will see some particles enjoying their diving sessions in the water. So basically, salt takes longer time to dissolve and saturate the solution. Which leads us to the fact that different substances dissolve in different amounts and in different time"
+    },
+    {
+      "startTime": 301202,
+      "endTime": 361256,
+      "text": "So, what did we learn today? We learned that a saturated solution holds up as much solute as it can and when I say it, I mean the given amount of solvent can. We also learned that heating usually helps to dissolve more, especially for solids. But remember, gases behave quite oppositely and some salts barely change. We also learned that subsubstances like wheat flour or you can even try chalk powder, they hardly dissolve. Only a trace amount of it does and that trace reaches the solution almost instantly. The rest just settles around in the water or whatever solvent that you are taking. We also learned that different solutes saturate at different points. Now it's the challenge time. Can you think of a way we can use this saturation to separate things? You might have seen it somewhere around you. Comment your idea below or your observations below and keep those science brains buzzing. Thank you."
+    }
+  ],
+  "manifestSha256": "95e031b13b499b8506058a9ad7e1778de3c9112886091c2621542fd8ca8e7ae6",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "f4700a8654f03114e31e95b8d7976ea4dff7f997e2db89f8ab10ef5018a5d047",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "eb19043e66704aab216bb559c9479ce058bb5cd2b380389f5795b3af860e19c1",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "8de537972cfde04662363752a0689f9d1882d836477865373c0eb923a7cda7ab"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "e1706a07eae2b86e2528d0a842cb544cfe83e0ec5c5842e52f8fd626792d8971",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "55c33a7b0c77b12699491766cdb494943bae8cfaf9a1d5c9bb822c5e143c1e48"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "a9b717804daff45f845998e42e4e85b97e7fdd4d7dec032202471f9e28ace980",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "4fb3cf26d356b6fbf7e50e1fa46f31cb18c5a8076e9d2a397fdec95e06415c43"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "5d631064e8f1e9b4b9d615cdfb4374f629aabbc5f2617072b8eaff946d4850c5",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "23eed111dd938f5b85f8ac82bdf3e11edf90ee2d5c2b2ee6641332a235a1101d"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "2e62fbdbac4afc05d8fb39379e24c4d3ecedda38518f3796471ebaf90e842e82",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "f03a95d61800fb4153f1f7fec53efe6b81ee1c4bd73c118f90bdd2a945b4e4d4"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "44c93545754668f7f2baa36e3777de017d39b6579f654075f57cf27988e8223a",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "0ba05024475e779adcec2bfd7b6fece106091498a6d07eecb2bb2574bf391e47"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-Ew-efTvCvE",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-Ew-efTvCvE.mp4/-Ew-efTvCvE.mp4",
+    "sourceVideoSha256": "6a39ae266ae4e8503582c6750497bb87c41dcc33ff1c6ff25ffc6c0ce587a40f",
+    "checkedAt": "2026-11-25T18:45:54.231150+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "eb19043e66704aab216bb559c9479ce058bb5cd2b380389f5795b3af860e19c1",
+      "local-chunk-001.json": "e1706a07eae2b86e2528d0a842cb544cfe83e0ec5c5842e52f8fd626792d8971",
+      "local-chunk-002.json": "a9b717804daff45f845998e42e4e85b97e7fdd4d7dec032202471f9e28ace980",
+      "local-chunk-003.json": "5d631064e8f1e9b4b9d615cdfb4374f629aabbc5f2617072b8eaff946d4850c5",
+      "local-chunk-004.json": "2e62fbdbac4afc05d8fb39379e24c4d3ecedda38518f3796471ebaf90e842e82",
+      "local-chunk-005.json": "44c93545754668f7f2baa36e3777de017d39b6579f654075f57cf27988e8223a"
+    },
+    "retainedTextSha256": "0ea86121d4c3365f12fcc0f7460d229fcbfbe92010e167fcac1d6f4fdc4434a4",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "9eab3c117e489676a71b09722e50cd7f6d1df512dca4e36d63529c793277b873"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "a2a9ee2aa22485812afdf69f34ea93be8eea03009ff40b4e0f3782472701577f"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "6a9afae00483ed80bc47fa017a745516b7dccf6e7c9d134bd3bd40674690be61"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "cdfe8ddd28abb0569066235a22422d67ec875223f5d57beb6b1947296161c249"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "acda730b05a92addec43c57d1b596d4af16c4293aa3cd2be4f39a31f895d9aeb"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "4909844f9b1ff5655721b13fa753eb98b63ad807eaa2116985a07acb2517991d"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "2228b0d35f3bb2bf1ef8eb631c328d62b22213b5338e09b7f65f22de0e193b5d"
+      },
+      {
+        "second": 210,
+        "file": "review-210.png",
+        "sha256": "7353b60f4624ee3bbbbf14857af626753b7d602aeb31a8eda4bde2e52893d11b"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "931cd7ac7a01e6da64e88214457d01bf7ededf3673e4d174e8b2841dfbd52e1a"
+      },
+      {
+        "second": 270,
+        "file": "review-270.png",
+        "sha256": "7cac28ba5108a8bc92fc82ba81054370137efff29c0a7078e832cfb02de93fc5"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "c5c66ae6adc4594372e64ecf25552483e770f48daed98452eaf922dbe018f1f9"
+      },
+      {
+        "second": 330,
+        "file": "review-330.png",
+        "sha256": "4de31a2a0ffd4efaa1a2cc607cd23e35839e4a6d34afc425b3373714807b6bc0"
+      },
+      {
+        "second": 360,
+        "file": "review-360.png",
+        "sha256": "e7335161e2b7324ed1f643b4d1272d2612d1e181279f5396f9a9fa3b1f9ea8ef"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 90,
+        "text": "The source board labels water as solvent and sugar as solute, combining them as solution. It calls the mixture saturated when no more substance dissolves in the fixed amount of water. This note supplies the visible terminology; raw recognition remains unchanged."
+      },
+      {
+        "second": 150,
+        "text": "For the heating demonstration, the narrator says it is being done under expert supervision and asks viewers not to do it alone at home. This source warning is retained here separately because its automatic transcript contains unclear words."
+      },
+      {
+        "second": 240,
+        "text": "The recording describes its wheat-flour demonstration as a tiny dissolved trace reaching saturation while the remaining material settles. This is attribution to the recording, not an independently verified account of the mixture or its components. The raw narration has not been corrected."
+      },
+      {
+        "second": 300,
+        "text": "In its salt demonstration, the recording says salt takes longer to dissolve and links this to different amounts dissolving. This note reports the recording's description of its demonstration, not a universal comparison between salt and sugar or an independently verified explanation."
+      },
+      {
+        "second": 360,
+        "text": "The closing board says heating usually helps dissolve more solids, gases behave oppositely, and some salts barely change. The earlier narration names sodium chloride and calcium sulfate. These statements are retained as the source's account, not independently verified here. No replacement chemistry claim is supplied, and the raw narration remains unchanged."
+      }
+    ],
+    "reason": "All6complete unchanged turbo windows read. English independent p0.999763.13spreadframes inspected;fullsize90,240,300,360. All5internalcuts source-silence. Attribution-only notes and original supervision warning;rawunchanged. Parent approved attribution-only notes Nov26 00:15 IST."
+  },
+  "boardCorrections": [
+    {
+      "second": 90,
+      "text": "The source board labels water as solvent and sugar as solute, combining them as solution. It calls the mixture saturated when no more substance dissolves in the fixed amount of water. This note supplies the visible terminology; raw recognition remains unchanged."
+    },
+    {
+      "second": 150,
+      "text": "For the heating demonstration, the narrator says it is being done under expert supervision and asks viewers not to do it alone at home. This source warning is retained here separately because its automatic transcript contains unclear words."
+    },
+    {
+      "second": 240,
+      "text": "The recording describes its wheat-flour demonstration as a tiny dissolved trace reaching saturation while the remaining material settles. This is attribution to the recording, not an independently verified account of the mixture or its components. The raw narration has not been corrected."
+    },
+    {
+      "second": 300,
+      "text": "In its salt demonstration, the recording says salt takes longer to dissolve and links this to different amounts dissolving. This note reports the recording's description of its demonstration, not a universal comparison between salt and sugar or an independently verified explanation."
+    },
+    {
+      "second": 360,
+      "text": "The closing board says heating usually helps dissolve more solids, gases behave oppositely, and some salts barely change. The earlier narration names sodium chloride and calcium sulfate. These statements are retained as the source's account, not independently verified here. No replacement chemistry claim is supplied, and the raw narration remains unchanged."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "0ea86121d4c3365f12fcc0f7460d229fcbfbe92010e167fcac1d6f4fdc4434a4"
+  }
+}

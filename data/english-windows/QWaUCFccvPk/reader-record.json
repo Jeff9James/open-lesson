@@ -1,0 +1,241 @@
+{
+  "id": "QWaUCFccvPk",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/partner-content/nasa/searchingforlife/curiosity-discoveries/v/curiosity-rover-report-sept-25-2014",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/QWaUCFccvPk.mp4/QWaUCFccvPk.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T12:12:45.464845+00:00",
+  "audioDuration": 79.0175,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 61303,
+      "text": "Hi, I'm Jennifer Trosper, the Deputy Project Manager on the Curiosity rover, and this is your Curiosity rover report. We landed on Mars over one Mars year ago with the purpose of studying Mount Sharp. We've driven six miles to get to the base of this incredible mountain. Exploring the foothills of Mount Sharp is like turning a history book page by page. As we look at each layer, we want to know what formed and deposited these layers and how are they related to each other. We also want to understand the potential for organic preservation in each of these layers. In preparation for drilling, we did some testing here in the Mars yard to understand how changing some of our drill parameters could help us be more effective at drilling softer and more breakable rocks like the ones we see at Pahrump Hills. We perform a mini-drill on an adjacent rock, usually to understand the properties of the material we'll be drilling. Then we do a full drill, and if we confirm the sample won't clog our sample collection system,"
+    },
+    {
+      "startTime": 61303,
+      "endTime": 79017,
+      "text": "The next step is to transfer it to the Instruments for Analysis. Since it's such an interesting location, we expect to spend several weeks here systematically studying the rocks layer by layer. This has been your Curiosity Rover Report. Check back for more updates."
+    }
+  ],
+  "manifestSha256": "be3f867e33489760d8f923479d3fb4e7cdfc120c453e0f8d7f1b0069490c037c",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "1bf3c380ffaec1c749bda6e395857c9db92640d5a7e6afdddf3213abc37a5c0c",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "8d594dd7c6fc2ad1deb57f97bf140d765daf4c8698e4c84f490d3b0d42e3d022",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "ebb26ede805bd2881678784b5c07c13554d0ebfe7c87206cdc48c3e809258d22",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "6d8e5e2721d125a1637d69b60ef80879be08cc899bc24a325bb9c2388e7d2711",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "e3739639007a23e7c56f5f65c1da712b5352040811c5d16dfc10a2cec09ba20c",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "QWaUCFccvPk",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/QWaUCFccvPk.mp4/QWaUCFccvPk.mp4",
+    "sourceVideoSha256": "b28214619102aa656116aaaf4518c0215e4a3e864dbbc4cf17a1461abf2a8d5f",
+    "checkedAt": "2026-11-28T12:12:45.464845+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "8d594dd7c6fc2ad1deb57f97bf140d765daf4c8698e4c84f490d3b0d42e3d022",
+      "turbo-chunk-001.json": "6d8e5e2721d125a1637d69b60ef80879be08cc899bc24a325bb9c2388e7d2711"
+    },
+    "retainedTextSha256": "5d649777d5537b29fdd41833a78de34fbd357faa6d5504b3ad8f510bfb0a7d7b",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "eae9801c293530d2fc5dfccd1d99fda69d04f8c09fd50254ec3a143c8f22232d"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "3a3545df5fb9b069f1c14d384ff57efaaf1d0a20d13a26f2a754d2d97db355ac"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "e014c6193f45d2df6cd90083fc703aadad0e27f37b61d68004214edd315eb015"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "49e1cf6bc290c0f3cde5ec2e98cc3a10bfa657fdab41d29ce89279fb8d2ab355"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "d69af4af9c4c8e49d837f5bedbe7bdc4987c7a8ed8f179453b4e7d2b1db3192e"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "e241f563a79ae726bc9e4af06047452e0d255cc9aa1bd045a0b84968884d2552"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "04a96ddb50c651be9de3c8786a313c4fad92bd05f7b9c41a6b84671a2195b8dd"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "72018e19745c0542ec3c68592b84e4879b29ac33c025ef20ff8723c2acc8fa8c"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "dad08c394824fe02adeaf0c02cf030393c6a24a7a9201b3dcbe3c85b59d61eaa"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "fa8edc741ea7860654cafba9488329cc9925f745e5475e947bc2e2200c94c5aa"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "f5559cea37081efe980cc452dde36645ab4620008ebf312c5dde7ef59fb96c05"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "c8bd02fb90aba9e8e51c4e7bbc896d066275e438b700f5e947f0d1edf6a4c9b2"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "18d7296f7718ddbd0312e2b0e8f8ba73e1efd3870ad6951494b8078e83619042"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "c5560b113187850f16ae83c32762fe5d21c954e3d6c8e8424acbe5d1e8cb45f8"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "f70b8e53bbb2b7cc87c6fc5e355af6e0e70f62d36e0b9220bf164bcf5906e039"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "9606e2d1a4266d5e9550a77f36e8d8e1c8ec7b6b7c1e402329e8046d65b1c568"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "b33d7035de9000b0e43a0bfb509f85a87a14e277e00a5e0ae38be5e93a7023a9"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "8da3e90cbd25ab799b79ac6d3476b4704ceb1392b78cd9d9ba04a86b84b46ca3"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "c34415369594f03b3daec406707ab6e415863b933a005cc5c616e90d196a4476"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "c696de8478c325ec135e9ff8ad8132c56d5bd89a105f99fa9f844f639810c9da"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "494ad47e1e28117da29f9c689df5561b23f1b0d457e2781bb341bfdd147e9564"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "a8fbf4b439aa19a6d00c74eb651381d3debbbb7e5ffac32e1685790d2c4ef6f0"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "55d57886278179c049a54ff7020385288fe36fba7d821f9d57f068088facd7a0"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "f26b1d0ae9d0e2c1d098c6288f8c992244f63b816aab7e4a3ebe7b7c68eeeb2b"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "c0edf5c7438aeab54d6ce4320c6c025e3d214154f1d4d9465723c0cf5855b250"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "19c24c89d7c4ac72facf11b6e0db0e8c9330bb9c86e81df2e411731481413c07"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "6dd463ad8f914fa70b9fbe0f7b852f7628cf3cff15ca8dbb1723e89d27255d57"
+      }
+    ],
+    "sourceConflictNote": {
+      "noChoiceMade": true,
+      "attributionOnly": true,
+      "summary": "Archive context, separate from the original recording: this Curiosity rover report is dated September 25, 2014 on its opening title card. Travel distances, locations, planned work and invitations to return for updates describe that historical report, not the current rover mission.",
+      "statements": [
+        {
+          "second": 3,
+          "text": "The source title card dates this report September 25, 2014 and names First Taste of Mount Sharp."
+        },
+        {
+          "second": 66,
+          "text": "The forecast of several weeks at this location belongs to that 2014 report. Source: https://www.khanacademy.org/partner-content/nasa/searchingforlife/curiosity-discoveries/v/curiosity-rover-report-sept-25-2014"
+        }
+      ]
+    },
+    "reason": "Full 79.018-second source audio independently rendered and compared against both complete unchanged turbo windows. Every spoken word matches, with conventional number and punctuation rendering. Full drilling sequence, sample handling, organic preservation and rock-layer explanation retained. Twenty-seven source frames inspected, including dated title card, narrator name, layered terrain, Earth/Mars drill tests, borehole and sample-inlet animation. No patches. Historical-context note separates 2014 mission status and forecast from the present. First-choice decoder, no alternative needed."
+  },
+  "sourceConflictNote": {
+    "noChoiceMade": true,
+    "attributionOnly": true,
+    "summary": "Archive context, separate from the original recording: this Curiosity rover report is dated September 25, 2014 on its opening title card. Travel distances, locations, planned work and invitations to return for updates describe that historical report, not the current rover mission.",
+    "statements": [
+      {
+        "second": 3,
+        "text": "The source title card dates this report September 25, 2014 and names First Taste of Mount Sharp."
+      },
+      {
+        "second": 66,
+        "text": "The forecast of several weeks at this location belongs to that 2014 report. Source: https://www.khanacademy.org/partner-content/nasa/searchingforlife/curiosity-discoveries/v/curiosity-rover-report-sept-25-2014"
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "5d649777d5537b29fdd41833a78de34fbd357faa6d5504b3ad8f510bfb0a7d7b"
+  }
+}

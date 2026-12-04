@@ -1,0 +1,168 @@
+{
+  "id": "Q7UL8hvlk7k",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/partner-content/nasa/searchingforlife/exploring-mars-ancient/v/mars-in-a-minute-is-mars-really-red",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/Q7UL8hvlk7k.mp4/Q7UL8hvlk7k.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T11:18:59.279089+00:00",
+  "audioDuration": 60.1165,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60117,
+      "text": "[MUSIC PLAYING] Is Mars really red? When you see Mars in the night sky, it definitely has a reddish tint to it. People have been noticing that for a long time. Even the ancient Egyptians called Mars the red one. So where does that redness come from? Well, a lot of rocks on Mars are full of iron. And when they're exposed to the great outdoors, they oxidize and turn reddish, the same way an old bike left out in the yard gets all rusty. When rusty dust from those rocks gets kicked up in the atmosphere, it makes the Martian sky look pink. From a long way away, the whole planet looks kind of reddish. But if you get a close-up view with an orbiter, lander, or rover, you'll see that a lot of Mars is actually more of a butterscotch color. Depending on what minerals are around, some landscapes can be more golden, brown, tan, or even a little greenish. So in fact, there are a lot of different colors on what we call the red planet. [BLANK_AUDIO]"
+    }
+  ],
+  "manifestSha256": "cba25d5db36e67de2199c411edd6d3d48adbf13f3fb19bd9ac8f309a6795b508",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "ccefd4ea8d969a58f389cc06eae0cc5bd0e06c0599db7e4585a5931a8e9a0b03",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "1f4a64390a7b90d239a87f945c7a1803cd5c7f6277f352db38a7059f8393f252",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "ccefd4ea8d969a58f389cc06eae0cc5bd0e06c0599db7e4585a5931a8e9a0b03",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "3eb788ff7d51a918ba894cf727548a612f1f3f2ac08f7ec6fa36c3a3d8078a9f",
+        "reason": "Complete turbo alternative retained unchanged; adds unsupported closing you."
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "Q7UL8hvlk7k",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/Q7UL8hvlk7k.mp4/Q7UL8hvlk7k.mp4",
+    "sourceVideoSha256": "59dad0868f5ad81e54ab87288b1ef99c894a0ea404cb55a29df6ca2d0d64301d",
+    "checkedAt": "2026-11-28T11:18:59.279089+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "1f4a64390a7b90d239a87f945c7a1803cd5c7f6277f352db38a7059f8393f252"
+    },
+    "retainedTextSha256": "a13b066f16882c40687f9bb506e546bbddd798c5eb897329a83766838b0b9a32",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "c9d1e26ea59164bdc6ba93f28d96e31d953fa961de10b6bd7a4020c70c3fec37"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "be3c1ba84f547336b19cd9a42146c0a98801460e7315fc9f0fb50926e3645522"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "a96b8fb92e245c10f8661b18f0c63bbb4ed150df5ee0d3497f2c72253514be93"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "257ac02ce458b00598cef7403897f9fbda9ba9412c8d2f67cc2054e038bf9d1d"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "b7321126662d78eca05bd25103ef040de90e4d3efbd3b4dd67fe233ca2c1f899"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "66b15f86a76f8bce7696072f9e3801da721d0f2016f9583013f1968d5ffeb265"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "ccee0058e436b1b52a53aee970b257434441f8b0febd0179a0f71e60adf1f19e"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "96770191eb1ce6911e295fd95c4005f59ac6b6851b16f3e126b0a61a4a408b04"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "61494d1d048863f6bc9427a4d1236565512a23b72f5a4ee647caab5a29a5173f"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "472df053882fb9f213090d7a9d0bb70fca3202d6444db56e3218dd85a7d93424"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "d8dca1a9784fe1e2c1be599c0d9f1a5635750bd2abe376aa243b06b27ac4dece"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "973c1e643f92de18d41fa1c7e3fc23b0192b713640aec1a50e1adf14d8508342"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "01fe103c6cc18abdee13bc66d1e0c1325836d1e68e61b437bc4b57a56b4c0373"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "a9e4361dba77184ef4206f6ce72d736500c77bd7e45a9b736b58eb6166a1e1ac"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "5fc5f50a936a75024ebeb0d233d485b4acb702e6586bd5faf352b4237cf9904a"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "c9783fee204a385c6ab7c0d2839ac17fbf0ab4721bc2572d4db8447857ef38ca"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "1dc32c54ffc09dccad5302a3c9991c0b12645b85734bc933473c131808328cee"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "b6d421634ccced03ea7a7fa5706d232688f789d7507c91cca1503f2c09dd3036"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "98ce09617a30f9729a2831dca6f02b245342fc3e2078a18b657c9084710bbe97"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "37e0cbdf4d4c216ce1e2a52e662f857435df1eb6ce0dc7ecc91d6dd58de8cb18"
+      }
+    ],
+    "reason": "Full 60.117-second source audio independently rendered and compared against complete unchanged medium window. Every spoken word matches including oxidize, orbiter, lander, rover, butterscotch and the complete color explanation. Raw non-speech MUSIC PLAYING and BLANK_AUDIO annotations retained visibly without repair. Twenty source frames inspected showing color, oxidation and Mars images matching the explanation. No math or technical-term patches; no safety issue. Complete turbo alternative retained unchanged."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "a13b066f16882c40687f9bb506e546bbddd798c5eb897329a83766838b0b9a32"
+  }
+}

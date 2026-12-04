@@ -1,0 +1,199 @@
+{
+  "id": "32ZVNjNT3zs",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/bmc-grade-9-science/x345505a97fc4a662:study-of-sound/x345505a97fc4a662:characteristics-of-sound/v/speed-of-sound-in",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/32ZVNjNT3zs.mp4/32ZVNjNT3zs.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T15:13:25.401309+00:00",
+  "audioDuration": 224.0725625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59219,
+      "text": "If we let a speaker make one short burst, we will create a pulse wave. We can find the speed of sound by looking at the speed of this compressed region as it travels through the medium. In non-humid air at 20 degrees Celsius, the speed of sound is about 343 meters per second or 767 miles per hour. We can observe the speed of sound in a repeating harmonic wave. The speed of a wave is determined by how fast compressed regions travel through the medium. Note that the speed of sound is not the speed of air molecules moving back and forth. The air molecules are moving with a speed, but by the speed of sound, we mean the speed of the disturbance as it moves through the air molecules. We call sound a longitudinal wave because the wave is traveling parallel to the line traced out by the oscillations of the medium. The other type of wave is a transverse wave. Transverse waves..."
+    },
+    {
+      "startTime": 59219,
+      "endTime": 121744,
+      "text": "occur when wave velocity is perpendicular to the medium's oscillations. Examples include waves on a string or the surface of water. If we look at a graph of the air displacement versus position of the air, we can see that as the shape of this wave travels to the right, the speed of a sound wave is determined by measuring the speed of its peaks, valleys, or any single point on the wave. To figure out a formula for the velocity of a sound wave, let's look closely at what's happening here. Watch one of the air molecules. It takes one period for this molecule to move back and forth through a full cycle. During this time, the wave shape has moved forward one complete wavelength. This is because the wave has to overlap with its initial shape after one period because the molecule has to be back where it started after one period. Since speed is defined to be the distance per time, the speed of a sound wave has to be the wavelength of the wave divided by the period of the wave."
+    },
+    {
+      "startTime": 121744,
+      "endTime": 180545,
+      "text": "Since the wave is traveling forwards one wavelength per period, or since the frequency is defined to be one over the period, we can rewrite this formula as speed equals wavelength times frequency. This formula is accurate for all kinds of waves, not just sound waves, because a wave has to move one wavelength for every period. Be careful when looking at this equation, you might think that increasing your speaker's frequency also increases the sound waves speed, but that's not what happens. If you increase the frequency, the wavelength will decrease by that same factor and the speed of the sound wave will remain the same. In fact, there's nothing you can do to the speaker that would increase the speed of sound. So how can we change the speed of sound? The only way to change the speed of sound is by altering the medium or its properties. So to change the speed of sound in air, you can change things like the temperature of the air."
+    },
+    {
+      "startTime": 180545,
+      "endTime": 224073,
+      "text": "or the humidity of the air or the density of the air or you can swap out the air entirely for another material like water or helium or metal. All of these changes to the medium would affect the speed of sound. Many believe increasing amplitude changes a sound wave speed but it doesn't. If we create a sound pulse with a large amplitude it won't travel any faster than a sound pulse with a small amplitude in the same medium. It will just be louder. Yelling won't make anyone hear you faster only louder when the sound wave reaches them. So remember the speed of a sound wave is determined entirely by the properties of the medium through which it's traveling."
+    }
+  ],
+  "manifestSha256": "aa3440b11500892882098bf229710e55eba754fa505fb08dfe37fde31333306f",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "38d3a7a2f33b2f3e0024d745125647a741880cb94657cbf62ce941a0fc911796",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "5cc3a8f74143339a5e04f3587516cd3787e371425b3d7d747011b2476c459890",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "9f3b340933d725d2caf781649091df5d75f83dbb6b922d486da93932acb5527e"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "4d6fd31af57c5158093f84246f945e150d3dd77a9ce849f69648297ce9df47d9",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "3fd653470234feeb3f2d9859a5ec3e593f837e272e8e9e14a1eb344124da1d3f"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "3ae2f2fbf2cbab68cef7b8ed15c581f369d1d4194c3aac7f5feba2c1817a9b64",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "3d7a22eac8da9f981d1a86376412be0ccbc831574018e90a54f791d3ab20d27e"
+      },
+      {
+        "rawFile": "medium-chunk-003.json",
+        "rawSha256": "6aaab36cb198b37e01f0ae5f774e1093f95efe275d979f9992af819880d17472",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "dac60ce819028537d7f923bc8f06e3f2f10f9eb42873734ca8e2f15288e67e1c"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "32ZVNjNT3zs",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/32ZVNjNT3zs.mp4/32ZVNjNT3zs.mp4",
+    "sourceVideoSha256": "a380d689b9a1a4571b958d02ce92ee22a8e5cc2b4e9108f3e48771b4a235b8d6",
+    "checkedAt": "2026-11-26T15:13:25.396503+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "5cc3a8f74143339a5e04f3587516cd3787e371425b3d7d747011b2476c459890",
+      "medium-chunk-001.json": "4d6fd31af57c5158093f84246f945e150d3dd77a9ce849f69648297ce9df47d9",
+      "medium-chunk-002.json": "3ae2f2fbf2cbab68cef7b8ed15c581f369d1d4194c3aac7f5feba2c1817a9b64",
+      "medium-chunk-003.json": "6aaab36cb198b37e01f0ae5f774e1093f95efe275d979f9992af819880d17472"
+    },
+    "retainedTextSha256": "0b7104ac0f79f5a187b9f8b81659f07f347223f8e28bc86bcf645782a765caf2",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "19fcc6922497c9b9e6d0d6db9b9163d6219c001343c3eaa999c8a0411a085640"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "6e62b50d97a64656e80fb461d5bdd66b98fd1111c6c881fc569aa59f6c3ae2db"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "89de010027eae1aef15e2c340c4c6587b22329646c8ce59908ef4d709043d8b4"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "b537965dde2abf28a1d10afdb9b1349590120aa8e3da6bf88f5e20765fbfa1e2"
+      },
+      {
+        "second": 80,
+        "file": "review-80.png",
+        "sha256": "7b3b1b3bf030077d394346366bdf03bfc1bb6b13a08235460506f93646c8950c"
+      },
+      {
+        "second": 100,
+        "file": "review-100.png",
+        "sha256": "37c1e5546a46897c2ae0feb5661c56c2980f29b8d820997121be9cda628f1edd"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "f3421a4e8784267f97bb15c583f83edf91167abe992c7933bf88ad35d14be6ff"
+      },
+      {
+        "second": 140,
+        "file": "review-140.png",
+        "sha256": "6632a3c4e4eddcd254a169e272eb44b4990c2d69d7b4df77702010bfa39762d0"
+      },
+      {
+        "second": 160,
+        "file": "review-160.png",
+        "sha256": "c35afe9e24d520203329da5172f2406f8bebc08548774dd8461e3713e729b814"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "23fe323016e0453baf53c43282502850fc5b6bff0da9c370c4b4e2b3bf94f3f5"
+      },
+      {
+        "second": 200,
+        "file": "review-200.png",
+        "sha256": "ccdbdfb7419519919c708235e073e82e530640df4b8c20d169c76bbed3a1f5f8"
+      },
+      {
+        "second": 220,
+        "file": "review-220.png",
+        "sha256": "3225a72db5c9ff62e78408ed1920edbc3ca99c84f0d0d391a326d23cc23b2f5d"
+      },
+      {
+        "second": 224,
+        "file": "review-224.png",
+        "sha256": "de4752f1cbe5dd4a70ab95527b1a28015defbcf38135c0823dd669eaec5bb78d"
+      }
+    ],
+    "sourceConflictNote": {
+      "attributionOnly": true,
+      "noChoiceMade": true,
+      "summary": "These are frame-cited reading notes attributed to the recording, separate from its unchanged automatic audio windows. They preserve the source notation and stated conditions, without an independent physics validation or error verdict.",
+      "statements": [
+        {
+          "second": 20,
+          "text": "The source states that sound travels at about 343 m/s, or 767 miles per hour, in non-humid air at 20\u00b0C. It distinguishes the moving disturbance from the back-and-forth motion of individual air molecules. The value and conditions are the example used in the recording."
+        },
+        {
+          "second": 140,
+          "text": "The source displays speed = \u03bb/T = \u03bbf and f = 1/T. Its explanation identifies \u03bb as wavelength, T as period and f as frequency. The diagram follows a repeating wave shape through one wavelength during one period."
+        },
+        {
+          "second": 220,
+          "text": "The recording states that changing frequency changes wavelength while speed stays the same in the same medium, and that changing amplitude alone does not make the sound pulse arrive faster. It attributes speed changes to the medium or its properties, naming temperature, humidity and material. These are statements made in the recording, not independently validated claims added to the transcript."
+        }
+      ]
+    },
+    "reason": "Allfourwholemedium.enoutputsread.Firstchoicemedium,nopriorattempts.Independentopening30sec,all3boundaries,final36sec checked.All3cutsindetectedsilence.13spreadframes/full140inspected.Parent20:42editorialdirectionapprovesattributiononly,noerrorverdict/noreplacementphysics/rawunchanged."
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "noChoiceMade": true,
+    "summary": "These are frame-cited reading notes attributed to the recording, separate from its unchanged automatic audio windows. They preserve the source notation and stated conditions, without an independent physics validation or error verdict.",
+    "statements": [
+      {
+        "second": 20,
+        "text": "The source states that sound travels at about 343 m/s, or 767 miles per hour, in non-humid air at 20\u00b0C. It distinguishes the moving disturbance from the back-and-forth motion of individual air molecules. The value and conditions are the example used in the recording."
+      },
+      {
+        "second": 140,
+        "text": "The source displays speed = \u03bb/T = \u03bbf and f = 1/T. Its explanation identifies \u03bb as wavelength, T as period and f as frequency. The diagram follows a repeating wave shape through one wavelength during one period."
+      },
+      {
+        "second": 220,
+        "text": "The recording states that changing frequency changes wavelength while speed stays the same in the same medium, and that changing amplitude alone does not make the sound pulse arrive faster. It attributes speed changes to the medium or its properties, naming temperature, humidity and material. These are statements made in the recording, not independently validated claims added to the transcript."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "0b7104ac0f79f5a187b9f8b81659f07f347223f8e28bc86bcf645782a765caf2"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "id": "x3feH-6BFeE",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/tg-math-class-12-board-exam-revision-with-pyqs/xc31c139d76ecd0b3:integral-calculus/xc31c139d76ecd0b3:integration/v/antiderivatives-and-indefinite-integrals-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/x3feH-6BFeE.mp4/x3feH-6BFeE.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-23T18:41:59.731129+00:00",
+  "audioDuration": 202.944,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 58919,
+      "text": "We know how to take derivatives of functions. If I apply the derivative operator to x^2, I get 2x. Now if I also apply the derivative operator to x^2 + 1, I also get 2x. If I apply the derivative operator to x^2 + \u03c0, I also get 2x. The derivative of x^2 is 2x. Derivative with respect to x of \u03c0 of a constant is just 0. So once again, this is just going to be equal to 2x. In general, the derivative with respect to x of x^2 + any constant is going to be equal to 2x. The derivative of x^2 with respect to x is 2x. Derivative of a constant with respect to x, a constant does not change with respect to x."
+    },
+    {
+      "startTime": 58919,
+      "endTime": 121018,
+      "text": "So it's just equal to zero. So you apply the derivative operator to any of these expressions and you get 2x. Now let's go the other way around. Let's think about the anti-derivative. And one way to think about it is we're doing the opposite of the derivative operator. The derivative operator, you get an expression and you find its derivative. Now what we want to do is given some expression, we want to find what it could be the derivative of. So if someone were to tell or give you 2x, if someone were to say 2x, let me write this. So if someone were to ask you what is 2x the derivative of? They're essentially asking you for the anti-derivative. And so you could say, well, 2x is the derivative of x squared. But you could also say 2x is the derivative of x squared plus 1. You could also say that 2x is the derivative of x squared plus pi. I think you get the general idea."
+    },
+    {
+      "startTime": 121018,
+      "endTime": 179591,
+      "text": "So if you wanted to write it in the most general sense, you would write that 2x is the derivative of x squared plus some constant. So this is what you would consider the anti-derivative of 2x. Now that's all nice, but this is kind of clumsy to have to write a sentence like this. So let's come up with some notation for the anti-derivative. And the convention here is to use kind of a strange looking notation is to use a big elongated s looking thing like that, and a dx around the function that you're trying to take the anti-derivative of. So in this case, it would look something like this. This is just saying this is equal to the anti-derivative of 2x. And the anti-derivative of 2x we have already seen is x squared plus c. Now you might be saying, why do we use this type of crazy notation? It'll become more obvious when we study the definite integral and areas"
+    },
+    {
+      "startTime": 179591,
+      "endTime": 202944,
+      "text": "under curves and taking sums of rectangles in order to approximate the area of the curve. Here, it really should just be viewed as a notation for antiderivative. And this notation right over here, this whole expression is called the indefinite integral of 2x, which is another way of just saying the antiderivative of 2x."
+    }
+  ],
+  "manifestSha256": "34426e5b81dc705c27337ad844be993b5105c1f61b93ed932b5af9af0f270d7d",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "6fd6ac1d3dc6a0f66e903f318bdee1931adeb9798dcb7b701654b62fe670d198",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "cb483d5c6c1c9704b56736ad6bce66bf99053721d2ef3403dba73c28cb7f90cf",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "e6a4abf41b7a9400d855f57c3468664f2879cfe8f680fc141acdcdfb7098b248"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "2adb6e9ca35f480b2a00e1f51baa8a2e6db4151fd23f293f68268c7472460f5c",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "b1414d3abaabb6b033ebda27eb4a1a03ef9ebce1dd45219aadbbc4e75de781af"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "c875ebf0b21dd32509d729a3fc248845eec23113665bf0cea81be732a137c32a",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "7edea52ca43a356f54a508849a3d2e26772e801b165bb9922d083931f4d4a7d1"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "463956e059eefbb1abe21081005daf185fd625a546d065935e983f3235853a07",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "c8487c011d1937580cbc407df60a823f0fcc36df2594ac1262fcb8b0ebd25a5c"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "x3feH-6BFeE",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/x3feH-6BFeE.mp4/x3feH-6BFeE.mp4",
+    "sourceVideoSha256": "a5c9a4d4265ed23e7e8b1bf5ddf44a792a626e28b0d1bd71ecfe5975db9bc9e5",
+    "checkedAt": "2026-11-23T18:41:59.724000+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "cb483d5c6c1c9704b56736ad6bce66bf99053721d2ef3403dba73c28cb7f90cf",
+      "local-chunk-001.json": "2adb6e9ca35f480b2a00e1f51baa8a2e6db4151fd23f293f68268c7472460f5c",
+      "local-chunk-002.json": "c875ebf0b21dd32509d729a3fc248845eec23113665bf0cea81be732a137c32a",
+      "local-chunk-003.json": "463956e059eefbb1abe21081005daf185fd625a546d065935e983f3235853a07"
+    },
+    "retainedTextSha256": "7eab9ad215c933348f5bcadbda0652fb7f7b57287934ec05c2c91da168acdd05",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "607165297280277f1d5893578c31bc655e44c7246ebc5f45d58edbeba0b1d58b"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "557f5b354ef60bd03f5074b2e2cdf0bdb931ff44465c2380edce4a4d63b7b4d2"
+      },
+      {
+        "second": 100,
+        "file": "review-100.png",
+        "sha256": "532870800d1e610081e741adc794750e31856dcd9a953580223b0657ebd099aa"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "0e1c64f014375d88545e25095b1be5ddffc7db17a05e5510728b0a0df2e20e9c"
+      },
+      {
+        "second": 200,
+        "file": "review-200.png",
+        "sha256": "b5be20ae23d79f4e1a8ac14a8765f3decc0542ccfe899af0a91938841d776bc2"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 200,
+        "text": "The source board lists d/dx[x\u00b2] = 2x, d/dx[x\u00b2 + 1] = 2x, d/dx[x\u00b2 + \u03c0] = 2x and d/dx[x\u00b2 + C] = 2x. On the right it displays x\u00b2 + C and the boxed equation \u222b2x dx = x\u00b2 + C, labelled indefinite integral of 2x. This note records the displayed notation only, not a repair of the raw generated wording."
+      }
+    ],
+    "reason": "Read all four complete English decoder outputs covering202.944seconds and inspected five spread source frames plus the enlarged200second final board. Every raw word and boundary remains unchanged, including awkward derivative phrasing. The separate source-board note records only the displayed derivative examples and indefinite-integral equation."
+  },
+  "boardCorrections": [
+    {
+      "second": 200,
+      "text": "The source board lists d/dx[x\u00b2] = 2x, d/dx[x\u00b2 + 1] = 2x, d/dx[x\u00b2 + \u03c0] = 2x and d/dx[x\u00b2 + C] = 2x. On the right it displays x\u00b2 + C and the boxed equation \u222b2x dx = x\u00b2 + C, labelled indefinite integral of 2x. This note records the displayed notation only, not a repair of the raw generated wording."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "7eab9ad215c933348f5bcadbda0652fb7f7b57287934ec05c2c91da168acdd05"
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "id": "0c0omE8x5ts",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/revision-mr-class-7-term-2/x34b615b2e8bb343d:week-2-revision-mr-class-7-term-2-math/x34b615b2e8bb343d:perimeter-and-area/v/comparing-areas-word-problem-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/0c0omE8x5ts.mp4/0c0omE8x5ts.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T09:14:08.212853+00:00",
+  "audioDuration": 135.46525,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 31192,
+      "text": "Mary's rectangular poster is 36 inches by 20 inches. Susan's rectangular poster is 26 inches by 30 inches. Which poster has a larger area and by how many square inches? So let's think about these. So this is Mary's poster. Mary's poster is 36 inches by 20 inches. So it's 36 inches by 20 inches. It might look something like that."
+    },
+    {
+      "startTime": 31192,
+      "endTime": 58427,
+      "text": "So, the area is going to be 36 times 20 square inches, 36 times 2 is 72, so 36 times 20 is going to be 720 square inches. Now let's think about Susan's situation. So let's draw Susan's poster. Susan's poster is 26 inches by 30 inches, so 26 inches by 30 inches."
+    },
+    {
+      "startTime": 58427,
+      "endTime": 90984,
+      "text": "So, Susan's poster might look something like that. That's Susan's poster. My best attempt to draw a rectangle. What's the area here? The area is 26 times 30 square inches, which is equal to, let's actually multiply this one out, 26 times 30. We could do 26 times 3 and essentially add a zero there. So 3 times 6 is 18. 3 times 2 is 6 plus 1 is 7, 8."
+    },
+    {
+      "startTime": 90984,
+      "endTime": 120495,
+      "text": "And actually, I could have probably done that in my head. 3 times 20 is 60, plus 3 times 6 is 18, gets us 78. But this isn't 3 times 26, 3 times 26 would be 78, 30 times 26 is 780. So it's 780 square inches. So whose poster, which poster has a larger area? Susan's. Susan's poster has a larger area, and by how many square inches?"
+    },
+    {
+      "startTime": 120495,
+      "endTime": 135465,
+      "text": "Well, hers is 780 square inches while Mary's is 720 square inches. So it's by 60 square inches. 780-720 would be 60."
+    }
+  ],
+  "manifestSha256": "7df6fd5e761d4f492cef06a13214c371a4acfd75aea772867b4d93b4515d77d4",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "a82c75cd146cf373feffabb2fb6be0d24d95ca9f714f5ed87c453988ba635b6e",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "98bbad7f0809d1760fbf96cd7be2cfc41a8cd64a2b7abd1d19fae8ab3123f532",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "ff929dbed46907c366d6ba69dd7a4074f6fc8e8bb40f25eada4b541a404680f8"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "7407e12e45e0af84a3817a9e5ef213dbb24d6c87838e55de324b1fd4489027af",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "a7e781b162c33cde5d2e4843d73eecbf870a63fc5bc8e910278694e7f3e48a07"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "19f6e11473fef482a23162bb2669a163f6dd7e12e3fd8fdb4549c7ff73d6b498",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "cf1b8a477a7625b2863b889d2228985e9a7714c46ea2b457e99486dc3ab63572"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "6a21324310762a6205925b29db5762278ce414883084ff209f66222c8725f5bb",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "58cd0ac10f0f1383e08156ad04a519795fa1d2a088484cc876410d8fd6f2ab3b"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "a72f1ad4a2aad772bf99abba77d498ca45e10d8f41234aaae8ba33d75f672dc2",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "742aaf1777ee6a602bc629f25adb1fe79e1ed6d2d700f39bfba33297856debfa"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "0c0omE8x5ts",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/0c0omE8x5ts.mp4/0c0omE8x5ts.mp4",
+    "sourceVideoSha256": "422315216cf7e33d2bf208e18c0df923cb014f4e945503ca8c81de779c394438",
+    "checkedAt": "2026-11-25T09:14:08.209478+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "98bbad7f0809d1760fbf96cd7be2cfc41a8cd64a2b7abd1d19fae8ab3123f532",
+      "local-chunk-001.json": "7407e12e45e0af84a3817a9e5ef213dbb24d6c87838e55de324b1fd4489027af",
+      "local-chunk-002.json": "19f6e11473fef482a23162bb2669a163f6dd7e12e3fd8fdb4549c7ff73d6b498",
+      "local-chunk-003.json": "6a21324310762a6205925b29db5762278ce414883084ff209f66222c8725f5bb",
+      "local-chunk-004.json": "a72f1ad4a2aad772bf99abba77d498ca45e10d8f41234aaae8ba33d75f672dc2"
+    },
+    "retainedTextSha256": "589c43207046fd18f07221c5c37af50d869f5bcdb149db093710b07c50f720a9",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "b8bb6d3074170e7b02aab56edaee9112e63b842f814f5aac26ff149c097b9a3b"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "264ce69b78c0dc088e41b5fbd63eb49e9a3a5289d66d93746819c1b42e3d5659"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "d212a5d9e9f8ccef82e6849169de15f4c3260dcf9bde766a38c70628c1814653"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "8887c84ee5c0a7aa578ac02aa693c30d7ed05cafc0aa53d654b8553a3fc356de"
+      },
+      {
+        "second": 45,
+        "file": "review-45.png",
+        "sha256": "220ed458a4738438f769b24ce45ae27338e5eea4fbc9cb03e82bb84a425dcb1f"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "5a840c2cace70b2b1b380daf8e28839c4fb30e75a495a5168493d42d03bfe5a6"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "e1b816cbb6f929afedaa4af39f9bfee896eb0fd389e7a04061ddb8a592b8f57c"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "556dc82d63d14b75d3d5d919e25ca651f7e77d613ced1dd869617e4aa6bc4cb7"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "e89566d840062ceda403177437b2b5d8b53b6a03c0d188e8a6f30db57e9dccf5"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "ab075d8145ab08a77e45eaedb1d364c6a3717d00a20490c15a71dc42d35af021"
+      },
+      {
+        "second": 130,
+        "file": "review-130.png",
+        "sha256": "87d1dda3ae14efe6c6ed49d257545c72e901679d99d8e04657f3380ca1515e34"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "18389db35337fb4827d23f5dc5ded881144edba7028ac586c214210ba23f7f8d"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 45,
+        "text": "The source labels Mary\u2019s rectangle 36 by 20 inches and writes its area as 36 x 20 = 720 square inches."
+      },
+      {
+        "second": 90,
+        "text": "The source is working through 26 x 30 beside Susan\u2019s rectangle. The raw phrase ending 7, 8 is retained unchanged; the written partial working is still in progress at this frame."
+      },
+      {
+        "second": 130,
+        "text": "The source completes 26 x 30 = 780 square inches and identifies Susan\u2019s poster as larger by 60 square inches. Mary\u2019s 720-square-inch area remains visible for comparison."
+      }
+    ],
+    "reason": "All5complete unchanged decoder windows read. Independent opening auto-detection confirms English p0.999923.12spread sourceframes inspected with fullsize90and130. All4internal boundaries detected silence. Existing frame-cited source-board notes clarify displayed areas and partial multiplication without raw edits."
+  },
+  "boardCorrections": [
+    {
+      "second": 45,
+      "text": "The source labels Mary\u2019s rectangle 36 by 20 inches and writes its area as 36 x 20 = 720 square inches."
+    },
+    {
+      "second": 90,
+      "text": "The source is working through 26 x 30 beside Susan\u2019s rectangle. The raw phrase ending 7, 8 is retained unchanged; the written partial working is still in progress at this frame."
+    },
+    {
+      "second": 130,
+      "text": "The source completes 26 x 30 = 780 square inches and identifies Susan\u2019s poster as larger by 60 square inches. Mary\u2019s 720-square-inch area remains visible for comparison."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "589c43207046fd18f07221c5c37af50d869f5bcdb149db093710b07c50f720a9"
+  }
+}

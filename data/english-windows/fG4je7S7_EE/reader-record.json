@@ -1,0 +1,187 @@
+{
+  "id": "fG4je7S7_EE",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/up-class-11-physics/x3a9a44f124d01cf7:basic-math-concepts-for-physics-prerequisite/x3a9a44f124d01cf7:intervals-where-a-function-is-positive-negative-increasing-or-decreasing/v/when-a-function-is-positive-or-negative-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/fG4je7S7_EE.mp4/fG4je7S7_EE.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-29T14:30:16.627331+00:00",
+  "audioDuration": 74.5360625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 74536,
+      "text": "A function, f of x is plotted below, highlight an interval where f of x is less than 0, so f of x, which is really being plotted on the vertical axis right over here, x is the horizontal axis. f of x being less than 0 really means that the graph is below the x axis, so the function is negative in this interval right over here, and this interval over here, so I could put this anywhere right over here, or I could stick it anywhere right over here, let me stick it right over here, there we go, got it right, let's do a couple more. So the function is plotted below, highlight an interval where f of x is greater than 0, so I could do this area right over here where the function is above the x axis, or I could do this area right over here where the function goes way above the x axis, well it even goes off the page. So let's stick it right over here, let's do one more. So highlight an interval where f of x is greater than 0, once again I can do this region right over here where the function is above the x axis, or over here where it's above the x axis. I'll do it here just for fun, there we go."
+    }
+  ],
+  "manifestSha256": "3d593d490946c21839c6d0bd3de4912fb73dbdd4e2078b45b40a85ae29fdc0af",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "092eb0dd5f49908c7486799af827dd85145d803afbac331b504b64a329c4078f",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "551271f0138e499dbe5e689b4d7018ce4175c1c939226f968463c3c05876c09f",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "092eb0dd5f49908c7486799af827dd85145d803afbac331b504b64a329c4078f",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "fG4je7S7_EE",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/fG4je7S7_EE.mp4/fG4je7S7_EE.mp4",
+    "sourceVideoSha256": "126ffb0f76a084246d63444936da74768e5ee83d507f0473a3ddcb7cb3e43e4d",
+    "checkedAt": "2026-11-29T14:30:16.627331+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "551271f0138e499dbe5e689b4d7018ce4175c1c939226f968463c3c05876c09f"
+    },
+    "retainedTextSha256": "d8ed00921dd9a4b7babca1280957f5e38a0c68c2f39af499285f382bdd013b2b",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "481bd31eae2683e382945f4151b35a8cb2fe9f9ef020ddc4141471623ded13e4"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "fc0492d875a9345e8b453cb48d1ae3cc33a0e102a1116d8082f418430031a620"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "779426590577f0866d00064d6554a3b0833f81c292da9629ec60f7ac96d27223"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "235a8f31218806461edf9cf1d638762159ad14956ae9987ab729bedebfad59f5"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "643f13a2684d9c1e103a2a099f6a884386d8df7b5c726dff21ba5745b1f06e3c"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "33a90a7f2f3c3bc36da8b695b57ae2ec7b12a1f9602dc20d4eecca29d6c12511"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "b8e7b336d05479e0887216b593cee155c92ded1af5564c083fc0ca33493dbf65"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "0ba6733ee11c69754f370d5a92c1986dfacff13022b630a31307dc2766ccfcdd"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "f49548c244227f3852bbf527239ea01c956a8091658ba6397b94917dc6ce3a25"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "a378ac5d364219c0bcd2ff162828811f56fef016410b1343f022a33517905b9b"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "c75392ceb7c14b0841bc99cb52dd24f733d42d13d402c790748655612634c8fa"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "fba8bdac468b2c70736d25d585c684834ab78defebcac238c8960530196c142c"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "c1e32b68d7169f1ad035040a1818e8bbf7f208a5ac714d71c544de31aa19658a"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "220a5159fb38aea93ee70587fb804a869b72881fd40eebc11fbe668d82c40041"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "5cce0b8ab076892d94f589ac0f8c4c7c8fa494dd879e9de1e263dca189aa883f"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "95013aec571aae27ed9db39988e542353ab1143c712d9fd8b4b56a9da4c3eef0"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "3f7825bac1d530c6a713cf4ee1dee64b2d7f53cdaa83f61a9acf09e905e40fc4"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "2f0156ee5a4c67a68cb2b123b26655b40b288344b8a7b4df372d0675b0c3af2c"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "9ea99b84b18634fd59106de5595f0d7d7d3128de069f2b22db715df1c18c6e73"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "13237eb0b5515e1ec3d0e75c57c5a3ea329c7be70c853942c0dc976c3b2232a9"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "2eb103387eb14282f413db1b6d10823499e2cdb53a98d6e74f410e72553e9abf"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "b9f3349c1b9476f23e0171abefa0cbc7cc0d8f12690478ec754c0fb9f80c40e5"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "d66a7f64bbf69259cf609e6a4134b5a24318c8dc3ca1af9bba1277a1de3ed486"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "0d5d7148e619866cff96d88704c0fc4cb104d2abd6974b913987dc2b272468d2"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "8e1f67098c611e2f5271ed6cb349ee82be06876d0249f2275c96e305d09e4525"
+      }
+    ],
+    "reason": "Full 74.5360625-second source and complete turbo window independently rendered and compared. All function-sign definitions, negative/positive interval examples, x-axis and vertical/horizontal axis references and closing retained unchanged beyond punctuation/case and numeric zero notation. Twenty-five frames at three-second intervals through72 inspected, confirming first below-axis selection and remaining above-axis selections, including moves between valid intervals. No patches or source notes required."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "d8ed00921dd9a4b7babca1280957f5e38a0c68c2f39af499285f382bdd013b2b"
+  }
+}

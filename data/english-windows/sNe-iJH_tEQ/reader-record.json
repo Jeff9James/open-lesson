@@ -1,0 +1,307 @@
+{
+  "id": "sNe-iJH_tEQ",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:matrices-ncert-new/x6f66cbee9a2f805b:transpose-of-matrix/v/linear-algebra-transpose-of-a-matrix-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/sNe-iJH_tEQ.mp4/sNe-iJH_tEQ.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T22:26:26.366531+00:00",
+  "audioDuration": 416.5333125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 29945,
+      "text": "I've got a matrix A and it's an M by N matrix. It has M rows and N columns. So I can write it in fairly general terms like this. The first row would be A11. First row, first column, A12. First row, second column, all the way to\u2026 I have N columns. So A1N, first row, N column. And then the second row would look like this. A second row, first column. A second row, second column. all the way to a second row."
+    },
+    {
+      "startTime": 29945,
+      "endTime": 59901,
+      "text": "n column. And we'll just keep doing that all the way down until you get to the m row. The m row would look like this. Each of these are the entries in each of the rows or columns, depending on how you want to look at it. So this is going to be a sub m1, m row first column, a sub m2. And you go all the way to a sub mn. This is our matrix right here. That is my matrix A. Now I'm going to define the transpose of this matrix as A with this superscript T."
+    },
+    {
+      "startTime": 59901,
+      "endTime": 88515,
+      "text": "And this is going to be my definition. It is essentially the matrix A with all the rows and the columns swapped. So my matrix A transpose is going to be a n by m matrix. Notice I said m rows and n columns. Now this is going to have n rows and m columns. So what is this guy going to look like? What is he going to look like? Well, I'm going to swap my rows and my columns. So my first row becomes my first column. So I'm going to have A11."
+    },
+    {
+      "startTime": 88515,
+      "endTime": 120388,
+      "text": "that entry is still going to be in that position. But now this entry is not going to be right here. A1, 2. And my second row, I have what I used to have in my second row, first column. I'm now going to have what I had in my second column, first row. I'm just going to go down all the way to A1N. And that makes, not AIN, A1N. And that makes sense because I'll now have N columns. Sorry, I now have N rows. I had N columns before. Now I have N rows. Now this row, when I transpose it, is going..."
+    },
+    {
+      "startTime": 120388,
+      "endTime": 149493,
+      "text": "look like this. A21, A22, all the way down to A2N. It might be a little confusing for you right now to have this notation right there because everything we've done so far, we've always said, hey, this first number is the row and the second number is the column. That's what we did up here. What I'm doing here, you can ignore that reference to the rows and columns. You can just say whatever we had here in my first row, second column, I now have here."
+    },
+    {
+      "startTime": 149493,
+      "endTime": 179568,
+      "text": "When you look at this transpose, don't take these subscripts too literally, or now you can kind of reverse your interpretation. This is now the first column, second row. This was the second row, first column. I don't want you to get too confused with these subscripts. Just keep in mind, we're taking all the rows and turning them into the columns to get the transpose. And then you just keep doing this. And then this M row will now become the M column, AM1, AM2, all the way down to AMN. So, this entry is now that entry."
+    },
+    {
+      "startTime": 179568,
+      "endTime": 209809,
+      "text": "If you know, this entry is now that entry. That entry is now at that entry. I think you get the idea. This is what a transpose is. And sometimes when you do in the abstract, it can be a little confusing. And we'll especially appreciate that once we do some of the proofs involving the transpose. But actually taking the transpose of an actual matrix with actual numbers shouldn't be too difficult. So let's start with the 2x2 case. I'll try to color code it as best as I can. So let's say I have the matrix. Thank you."
+    },
+    {
+      "startTime": 209809,
+      "endTime": 239855,
+      "text": "Let's say I defined A. Let's do B now. I already defined A. Let's say B. B is equal to the matrix 1, 2, 3, 4. Those colors are pretty close. But what is B transpose going to look like? B transpose is going to be equal to, you switch the rows and columns. So the first row will now become the first column, 1, 2. And the second row will now become the second column, 3, 4. Or you could view it the other way. The first column now became the first row."
+    },
+    {
+      "startTime": 239855,
+      "endTime": 270870,
+      "text": "And the second column now became the second row. Let's do an example. Instead of even doing a 2 by 3 or a 3 by 3, let me do one that might be a little bit more challenging. I think this will make things clear. So let's say I have the matrix C. Let me make it a pretty big matrix. Let's say it is a 4 by 3 matrix right here. Let me just throw some numbers in there. 1, 0, minus 1, 2, 7. Oh, I want to do it in different colors. Let me do that in a different color. So then I get 2, 7, Then I get 4-3, 2."
+    },
+    {
+      "startTime": 270870,
+      "endTime": 299972,
+      "text": "I have to do one more row here, so let me just make that -1, 3 and 0. That is my matrix C. So what is let me do that? And I like to be aesthetically pleasing. So let me close the bracket in the same color. So what is C transpose going to be? So C transpose, let me do that in a different color. C transpose is now going to be a 3 by 4 matrix."
+    },
+    {
+      "startTime": 299972,
+      "endTime": 329582,
+      "text": "And essentially it's going to be the matrix C with all the rows swapped for the columns or all the columns swapped for the rows. It's now going to be a 3 by 4 matrix. And that first row there is now going to become the first column, 1, 0, minus 1. The second row here is now going to become the second column, 2, 7, minus 5. I didn't use the exact same green. But you get the idea. This third row will become the third column."
+    },
+    {
+      "startTime": 329582,
+      "endTime": 359704,
+      "text": "4, -3, 2. And then finally the fourth row will become the fourth column. -1, 3 and 0. All we did is this guy was in the second row, third column. Now that same guy is in the what? He is in the second column and the third row. All we did is switch the rows and the columns. We could do it with another. Let's see. Let's do it with this one right here. This guy right here is in the third row, 1, 2, 3 and the second column"
+    },
+    {
+      "startTime": 359704,
+      "endTime": 389902,
+      "text": "And when you go down here, this guy is now in the third column and the second row. That's all a transpose is. And just as a little interesting thing, what happens if we take the transpose of the transpose? So what happens if we take C transpose and then transpose that? What is that going to be equal to? Well, to go from C to C transpose, we switched all the rows and the columns, all the entries, the rows and columns. When you take the transpose again, remember, let's just focus on this guy. This was second row, third column."
+    },
+    {
+      "startTime": 389902,
+      "endTime": 416533,
+      "text": "You took the transpose, it becomes second column and third row. If you were to take the transpose again of that, he would then become the second row and third column again. So C transpose, the transpose of C transpose is just equal to C. You're swapping all the columns when you take the transpose. And when you take the transpose again, you swap them all back. That's all that means. Anyway, hope you found that useful."
+    }
+  ],
+  "manifestSha256": "f4608dcd4b2701c510663e48042c6207acde63ea351e4d3c183026e8825088b2",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "a4ecb142419e9c421c5ec1dd27e9c0a4710a9d41804a00d587a1eb9c55537747",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "bbdf9da9f07434139d9006b20a91db2a73595c0d138e423eab01045c547e8064",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "e4772d934749d8b712c919d6ffe1560e537b23a440bae7c74f8cec9d623ae1cb"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "808ebd4e10bd45ac9ab1dad53696e6bcc0b5c71783efd85763f81fea6c96a3ca",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "1823d91ff72903bd9eceffd5c58a0247819ddf506e61b26e34abb45da8e54172"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "c3a07e51f343c14446dcb6b8f7e007c90e23582d84b3810ae688730c513ce5c4",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "2466bbdf6f1da9964495df19c07540d50d400fef098ed2d2df17e80084e6e304"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "d5fdb6a0c0af6d7f84ad71c694be4e1f1509cd4a1b3da31ea23a53e274c1481b",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "88e5a89f27cbb71e469eb185221a41ff202e05e222ad46f117e5e48316e5598e"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "f739007878be3766c46291ebad1de0ad48e69f2dfecbcf075c3df9ee8194799b",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "099ea1c72a1c820d04320bb2cc96e33157e84eb65599c07b7217d05cb4e65043"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "88ad1779e35fc83a4d947d57cc6d7c2aed04e389cddbeab6b7b74959018aa21e",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "31270cb11b399384eb14b74e1bf6d0abbe348ec316298b4a17bfd5981b6cb4c8"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "b1af158b90d306b065fef75d4f37a56dd5db69a15d61bd7953878e8a16b121f3",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "b03666ddaf397f05186ce4b754a08287529b59f17b4076ccd20d9f01f657385c"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "84ee660bfde93516bb2b67ad286b70d38c5068cbc4130e61af3261dfd19a5fe3",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "6ccbe205fc446ac566d2f3d82c5a70a2dce7be0bdb6481b35232a4e0e00ee34c"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "9e8cc7a3c42d41faa51747ed29e3443d703483284f63a5bd300f9c86e3c98404",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "b1eb0c211c9f5c6014e79be4ac31407c0a707cae5212cd20f36d53c8288f8341"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "4d5a9816ca47e56272d053b09003d7b3c098c54fe40abcd4ae6be47a9b563339",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "8af5a7d251652a303302f89a6aac2df95df6ea8f556bba51fe6b43373272618d"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "00d5b4198718fb454d81423af5342635bd93154e3ea2a13ee9668bbb1de0e55b",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "2bfe76127cf080adf0c4fd6617151a160150de9a07ebcc558439ec452cbf9e2f"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "29b3f7189ee0ee23fd9ee9c8947189ff49d05c4ac4fce7f2d583611234078b11",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "6202eed41e69f3b316e9d0b981f1c6b196ab8ff99e09ed34f3ba53b84d1c99dd"
+      },
+      {
+        "rawFile": "local-chunk-012.json",
+        "rawSha256": "d13b7b2ea61a6e4f74b13fa3a6fe017ffdb90f01946c060bc31854d1d2e6873c",
+        "audioFile": "chunk-012.wav",
+        "audioSha256": "65a95dfcf8aec3a2e3f440c839b154855f98fc3d775d443ec1dd6d39f25b53b3"
+      },
+      {
+        "rawFile": "local-chunk-013.json",
+        "rawSha256": "643edcd4bcecb1840504306ddabf1c9eb04e399926ba4607f198bc2a9220ea32",
+        "audioFile": "chunk-013.wav",
+        "audioSha256": "323afe40d9e27b90da96b372fc3d6ab12d5aff42308306afd5b17ba3fb9f1973"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "sNe-iJH_tEQ",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/sNe-iJH_tEQ.mp4/sNe-iJH_tEQ.mp4",
+    "sourceVideoSha256": "003f869f385be572fe575e169f8b45b6513941f28e4d077af674348f312376c1",
+    "checkedAt": "2026-11-24T22:26:26.346145+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "bbdf9da9f07434139d9006b20a91db2a73595c0d138e423eab01045c547e8064",
+      "local-chunk-001.json": "808ebd4e10bd45ac9ab1dad53696e6bcc0b5c71783efd85763f81fea6c96a3ca",
+      "local-chunk-002.json": "c3a07e51f343c14446dcb6b8f7e007c90e23582d84b3810ae688730c513ce5c4",
+      "local-chunk-003.json": "d5fdb6a0c0af6d7f84ad71c694be4e1f1509cd4a1b3da31ea23a53e274c1481b",
+      "local-chunk-004.json": "f739007878be3766c46291ebad1de0ad48e69f2dfecbcf075c3df9ee8194799b",
+      "local-chunk-005.json": "88ad1779e35fc83a4d947d57cc6d7c2aed04e389cddbeab6b7b74959018aa21e",
+      "local-chunk-006.json": "b1af158b90d306b065fef75d4f37a56dd5db69a15d61bd7953878e8a16b121f3",
+      "local-chunk-007.json": "84ee660bfde93516bb2b67ad286b70d38c5068cbc4130e61af3261dfd19a5fe3",
+      "local-chunk-008.json": "9e8cc7a3c42d41faa51747ed29e3443d703483284f63a5bd300f9c86e3c98404",
+      "local-chunk-009.json": "4d5a9816ca47e56272d053b09003d7b3c098c54fe40abcd4ae6be47a9b563339",
+      "local-chunk-010.json": "00d5b4198718fb454d81423af5342635bd93154e3ea2a13ee9668bbb1de0e55b",
+      "local-chunk-011.json": "29b3f7189ee0ee23fd9ee9c8947189ff49d05c4ac4fce7f2d583611234078b11",
+      "local-chunk-012.json": "d13b7b2ea61a6e4f74b13fa3a6fe017ffdb90f01946c060bc31854d1d2e6873c",
+      "local-chunk-013.json": "643edcd4bcecb1840504306ddabf1c9eb04e399926ba4607f198bc2a9220ea32"
+    },
+    "retainedTextSha256": "43e3b45b950969586566e37fbbd8f0634e6652eece3c529874010a21b04c6df2",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "8c60f73d51ba825f41c68dd6d60d7b9be49e4c0f830c88c180cb49e23b96b46e"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "c1bcdcfc42e80345b3cee915b15568dd34793ed2364167c3b3a8e2a0c5bc08f6"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "604abf84ccfd8c532c85a26daff2bbcf28c87f8e63c8c6d1928352db8aaf8452"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "72d7e9d4dfc707301cdda92f09bf6f86890ac44e42e7116ec521c2dcc223cfe7"
+      },
+      {
+        "second": 205,
+        "file": "review-205.png",
+        "sha256": "78f6e316a4e8e89d9b1fab1b44c1790daa3a7e68b162e5e472cf64f3592a6c90"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "af8be34b6e4cb7c30ea2f8dbde6ae4c67b251249f9c78f87972772a7ace8457e"
+      },
+      {
+        "second": 245,
+        "file": "review-245.png",
+        "sha256": "abca48c53468d2fd8bf537076117bcdf8d2651ff76ca153f72553be67d88dd20"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "55d1b9081942651fbb208856e76a982f6fa5f5f7acad15ff948780621f9a489a"
+      },
+      {
+        "second": 335,
+        "file": "review-335.png",
+        "sha256": "0f7bf830018344da0443aa207d3f3a108f904c5494298751c04a09a1634cd6c9"
+      },
+      {
+        "second": 360,
+        "file": "review-360.png",
+        "sha256": "381ef005a224093c8397fa0c3598d854b673ecd21ce776b9c715c0308539a634"
+      },
+      {
+        "second": 415,
+        "file": "review-415.png",
+        "sha256": "71190d8b947a7a3158982e4dd5d645d51244a639b61a29f4a705d3b75dc114ae"
+      },
+      {
+        "second": 416,
+        "file": "review-416.png",
+        "sha256": "7946fe7f4961152350bf4cb5632972ed88268e5ae47ff90de94a491a45cf1180"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 205,
+        "text": "The source labels A as m\u00d7n and A\u1d40 as n\u00d7m. The displayed first row of A is (a\u2081\u2081, a\u2081\u2082, \u2026, a\u2081\u2099); it becomes the first column of A\u1d40. The second row (a\u2082\u2081, a\u2082\u2082, \u2026, a\u2082\u2099) becomes the second column, and the last row (a\u2098\u2081, a\u2098\u2082, \u2026, a\u2098\u2099) becomes the last column. The labels a\u1d62\u2c7c retain the original entries of A after they move, rather than becoming newly assigned row-column labels in A\u1d40. In particular, the circled a\u2081\u2082 moves to row 2, column 1."
+      },
+      {
+        "second": 245,
+        "text": "The numerical example has B with rows (1, 2) and (3, 4). Its displayed transpose B\u1d40 has rows (1, 3) and (2, 4). Each entire original row becomes a column. Both matrices happen to be 2\u00d72, so the shape is unchanged although the off-diagonal entries exchange positions."
+      },
+      {
+        "second": 416,
+        "text": "The rectangular example has C with four rows: (1, 0, \u22121), (2, 7, \u22125), (4, \u22123, 2), and (\u22121, 3, 0). Its displayed 3\u00d74 transpose has rows (1, 2, 4, \u22121), (0, 7, \u22123, 3), and (\u22121, \u22125, 2, 0). Keep the minus signs attached to \u22121, \u22125 and \u22123. The annotations track \u22125 from row 2, column 3 to row 3, column 2, and \u22123 from row 3, column 2 to row 2, column 3. The final board poses the double-transpose question beside C; the narration answers that transposing again swaps the entries back and returns C."
+      }
+    ],
+    "reason": "Read all fourteen complete unchanged English windows covering416.5333125seconds. Independently checked opening source audio as English. Inspected spread frames and full205/245/335/415/416 boards. Separate notes preserve original entry labels after moving, swapped dimensions, both numerical examples, signed entries, tracked positions and the final double-transpose question. Raw unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 205,
+      "text": "The source labels A as m\u00d7n and A\u1d40 as n\u00d7m. The displayed first row of A is (a\u2081\u2081, a\u2081\u2082, \u2026, a\u2081\u2099); it becomes the first column of A\u1d40. The second row (a\u2082\u2081, a\u2082\u2082, \u2026, a\u2082\u2099) becomes the second column, and the last row (a\u2098\u2081, a\u2098\u2082, \u2026, a\u2098\u2099) becomes the last column. The labels a\u1d62\u2c7c retain the original entries of A after they move, rather than becoming newly assigned row-column labels in A\u1d40. In particular, the circled a\u2081\u2082 moves to row 2, column 1."
+    },
+    {
+      "second": 245,
+      "text": "The numerical example has B with rows (1, 2) and (3, 4). Its displayed transpose B\u1d40 has rows (1, 3) and (2, 4). Each entire original row becomes a column. Both matrices happen to be 2\u00d72, so the shape is unchanged although the off-diagonal entries exchange positions."
+    },
+    {
+      "second": 416,
+      "text": "The rectangular example has C with four rows: (1, 0, \u22121), (2, 7, \u22125), (4, \u22123, 2), and (\u22121, 3, 0). Its displayed 3\u00d74 transpose has rows (1, 2, 4, \u22121), (0, 7, \u22123, 3), and (\u22121, \u22125, 2, 0). Keep the minus signs attached to \u22121, \u22125 and \u22123. The annotations track \u22125 from row 2, column 3 to row 3, column 2, and \u22123 from row 3, column 2 to row 2, column 3. The final board poses the double-transpose question beside C; the narration answers that transposing again swaps the entries back and returns C."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "43e3b45b950969586566e37fbbd8f0634e6652eece3c529874010a21b04c6df2"
+  }
+}

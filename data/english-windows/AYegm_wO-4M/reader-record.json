@@ -1,0 +1,167 @@
+{
+  "id": "AYegm_wO-4M",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/grade-7-science-cambridge-curriculum/x754b285620daf71e:force-and-motion/x754b285620daf71e:floating-and-sinking/v/floats-and-sinks-ur",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/AYegm_wO-4M.mp4/AYegm_wO-4M.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T20:09:43.978577+00:00",
+  "audioDuration": 62.601,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 62601,
+      "text": "Here I have a container with some water, a table tennis ball, a 5 rupee coin, a rubber band, a leaf and an iron nail and one by one I'm going to place these items in this container of water and I want you to observe what happens. So let's start with the table tennis ball. Okay, there you go. Now let's put this rubber band. Okay, now let's put this 5 rupee coin. The leaf and an iron nail. So what do we observe? We observe that some objects float while some sink in water. The rubber band ball and the leaf are floating and the iron nail and the coin sank. So this is also a way of grouping substances. We can group substances or objects on the basis of whether they float or sink in water."
+    }
+  ],
+  "manifestSha256": "231f7e60318c2526a4e2e6b41d85f81e9c59245baac5717f70f50985a69d5acd",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "a45913c3ffcca83bc6585066f4b7fa133eebedf4ee732d7ea95ab4b7b82b4cf5",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "4ee853c9d75887ebd6c8c02028455d7f9770357b3f4d0ba3fc5e01007e1735e5",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "a45913c3ffcca83bc6585066f4b7fa133eebedf4ee732d7ea95ab4b7b82b4cf5",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "AYegm_wO-4M",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/AYegm_wO-4M.mp4/AYegm_wO-4M.mp4",
+    "sourceVideoSha256": "0028e5a6f0d9d00884ab560fa9d69566b5971eb5259e9106c4d4dfb27c376496",
+    "checkedAt": "2026-11-28T20:09:43.978577+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "4ee853c9d75887ebd6c8c02028455d7f9770357b3f4d0ba3fc5e01007e1735e5"
+    },
+    "retainedTextSha256": "f3c8afbc202e147278b4896673b6894df1ccc4a9f1b4d104321e6a509d129213",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "0deb06d4b75f79732b481a4492995d014153f06c39231cc177ba56120a7b3e51"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "66d3a8048d54faa0c8a90252ce34ec22a165411db123376dc6ad8598f58c5bd2"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "2188e6aaf27e2f280d080cb050b2fe2f1311cb9e28726b0afb66f6b5ec69ba6f"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "08b0be70887bef10cb536da6219601ed20bd70dd9632b40ce180af1b9573a017"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "3d105fd5711534e57cebe40b6eb242d1110bfd3f48f55c3b54bd756b19bfe224"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "6d67812f98c1ae8502adc6ffa6bcd25c66ff658a5120cac60e81aedb17893536"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "b5f0d2ef2011760471a455dddf0ae2795808e7b51cd99bea57d84c0020a695d1"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "f7679986cafeec5fbae79aac3713053b8c1f731752cf34eb40f303aab21ba660"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "6ca2ada34175d2340de515fda00faac6b2576d4b8995faf7443207f09c3d595d"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "b58c0b50a14ad77c3bcbde122005acaff8daa0d148600eaaf2940606924b1f0a"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "c14fdd538d12bb00bc807842867712197a40c186b9c6c1024d66e68ce09e6777"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "bee94b780fc066e1cd25afb2425b376ed58d02013cbfe24d7596b2720b630838"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "aed22462c11089ce2f788b82efd3aeea884818376396b736eeb7400d98dcf8f9"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "64be0e1cf55537eebdec7f2c288492e80c354f02e6ce0b798304c2bb99b2911a"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "cd3681b9e00a6e8ab7f1d598e8218654ae24a76e3bdf123add872f1f412c59f8"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "31b3d414dfc899179ef5b6e0f425af0fbb1eedeb0e6e3d311695579a174611cc"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "8f7fa52fedb206b95a22a278d909448dbfe5f154994fe796efa78af139f48d3a"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "25583f6126bca22a6820fdd4c404ba034cf3a6088d39bfe9dfed5a18958bd677"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "799f13323251e1c01afcd0546a2698058298eac03d0edb1d29c9c99266d83fe8"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "b0111cd46c274e99c5a08903da890866f9f78ee49d844cbc6609ea39676cfef2"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "de2eddc1001f2b04dd83283958b1fdfeb587f7fe77ed4308207396dc868bcad6"
+      }
+    ],
+    "reason": "Full 62.601-second source audio independently rendered and compared with the complete unchanged turbo window. All speech, objects, quantity and grouping explanation match, including the five rupee coin, rubber band, table tennis ball, leaf and iron nail. Twenty-one source frames inspected showing each object being placed into water and the floating and sunken groups. No patches, omissions or repairs. First-choice decoder, no alternative needed."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "f3c8afbc202e147278b4896673b6894df1ccc4a9f1b4d104321e6a509d129213"
+  }
+}

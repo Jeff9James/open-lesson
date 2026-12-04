@@ -1,0 +1,126 @@
+{
+  "id": "TXplIq-JEUw",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/class-7-science/x0c8b40bd4b242f0b:respiration-in-organisms/x0c8b40bd4b242f0b:respiration-in-humans/v/checking-pulse",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/TXplIq-JEUw.mp4/TXplIq-JEUw.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T08:26:20.881219+00:00",
+  "audioDuration": 68.6953125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59094,
+      "text": "in this activity I will show you how to measure pulse rate so you can place two fingers you can place two fingers on your wrist like this and when you do so try to count try to feel the pulse and try to count it for 15 seconds so when you do count it for 15 seconds then what you can do is you can multiply that number whatever your count is multiply that number with 4 so you will get the number of pulses per minute now when you do it sitting normally I also want you to try this after exercising or after doing some physical activity now measure the pulse rate now how many beats per minute are you getting try it once on your own and a question that you can think about is what has happened to the number of beats per minute before exercise and after exercise has that number changed if yes why do you think that number changed what is it"
+    },
+    {
+      "startTime": 59094,
+      "endTime": 68695,
+      "text": "that happened when you exercised that the beats per minute changed after exercising. Think about it. Talk to your friends, talk to your teachers about this."
+    }
+  ],
+  "manifestSha256": "412b35af6c97b402d6210979b2d9d82b64389bc7ccdea5ad7d4c2a64e38367ea",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "077d446c3e28a7fdc10d8bc5aa3178ea2b8d625cda29376d1c830a294cc5f1a8",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "ebc2fe03ef8ae4d14a4568441c30c7d6c4dd32527bdc936af3b38d01a903438e",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "c7301071b32369692f15dea1a02568f69c5956c4a88db3f332479c0fe07fe6d0",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "260abf61839e4a0685f8fbc4033092c94a3129b3203abcd2fc9b9cc166275fec",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "36ba6c3df1cf84eadeeee765a7556376284fe4abf73feabdac463a27e5a5766f",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "TXplIq-JEUw",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/TXplIq-JEUw.mp4/TXplIq-JEUw.mp4",
+    "sourceVideoSha256": "ecf795cbb20d50741c8dde3ca38e4c0f86ae9cc7067ba61ed2689576e4de0a3c",
+    "checkedAt": "2026-11-28T08:26:20.881219+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "ebc2fe03ef8ae4d14a4568441c30c7d6c4dd32527bdc936af3b38d01a903438e",
+      "turbo-chunk-001.json": "260abf61839e4a0685f8fbc4033092c94a3129b3203abcd2fc9b9cc166275fec"
+    },
+    "retainedTextSha256": "1e88e465ad89e3daf0870f0ba8ac7866b04de73778925b0cb85fbd32c4e64823",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "29cf36d70ef3a9d8abef4b4800347387605f6e8040dea3df054736f51e3fcf9d"
+      },
+      {
+        "second": 7,
+        "file": "review-007.png",
+        "sha256": "7f0616cacbadeb5c96a59a3a8e1351151ec8745ca531fb3dff69f67f45a40644"
+      },
+      {
+        "second": 14,
+        "file": "review-014.png",
+        "sha256": "7e9d10058e9dea7b22baf222af4510d156bbc6ef3a8eea48c04a894e64b6db48"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "35efe4e7854f4df23824a3c6a2129fcd7ddc50165133f016241d6de1fe754eb3"
+      },
+      {
+        "second": 28,
+        "file": "review-028.png",
+        "sha256": "693fe817192d2c7145af365753bd53b8cb0cc08fe5bd7fb0e1d8a4cd383a1889"
+      },
+      {
+        "second": 35,
+        "file": "review-035.png",
+        "sha256": "5862fee4884a01b17331fb9f8158c9758fe740be4a1ea980e8dcd2c4990716c4"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "d6106514105267d5b6d3f87e5ec8ecd0cf80b12702d588bf35a06cc7ff70b840"
+      },
+      {
+        "second": 49,
+        "file": "review-049.png",
+        "sha256": "0073e998ebf25d8827c8a9b1c99568289430d08f633e21c84ce7c7d9bd814919"
+      },
+      {
+        "second": 56,
+        "file": "review-056.png",
+        "sha256": "63b29f400ea03d9eb2c26e0b920340d5cba5dc294ed88e7b8705351f3927239a"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "d6106514105267d5b6d3f87e5ec8ecd0cf80b12702d588bf35a06cc7ff70b840"
+      }
+    ],
+    "reason": "Full 68.7-second source audio independently rendered and compared to both complete unchanged turbo windows. Every spoken word matches, including repeated phrases and all numbers. Ten source frames inspected, showing two fingers on inner wrist. Counting for 15 seconds and multiplying by 4 yields a per-minute estimate as stated. No missing clauses, changed instructional terms, mathematical notation repairs or text patches. First-choice decoder, no alternatives needed."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "1e88e465ad89e3daf0870f0ba8ac7866b04de73778925b0cb85fbd32c4e64823"
+  }
+}

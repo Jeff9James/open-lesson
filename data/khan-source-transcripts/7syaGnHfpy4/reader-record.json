@@ -1,0 +1,521 @@
+{
+  "id": "7syaGnHfpy4",
+  "sourceMode": "khan-augmented-transcript",
+  "status": "ready",
+  "sourceUrl": "https://www.khanacademy.org/humanities/constitution-101/x7a03a96a83aa80ff:the-constitutional-convention-and-the-battle-for-ratification/x7a03a96a83aa80ff:the-battle-over-ratification-and-the-importance-of-compromise/v/how-did-the-ratification-process-work",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/7syaGnHfpy4.mp4/7syaGnHfpy4.mp4",
+  "text": "The first thing to remember is that the battle over ratification, in a sense, begins at the Constitutional Convention. So, in the closing days of the convention, there's a push by George Mason to add at least some rights protections into the U.S. Constitution. The convention says no. Ultimately, three delegates – George Mason, Edmund Randolph, and Elbridge Gerry – all say no to the Constitution and refuse to sign it. George Mason writes down his objections, and this becomes a pamphlet that's important for the Anti-Federalists.\n\nBut as we get into the states, what we see is that, as we're pushing towards ratification, we see some early, quick ratifications of the Constitution. The first state to ratify the Constitution is Delaware, and the convention's unanimous. They ratify it on December 7th, 1787. Then Delaware is quickly followed by four other states. So we have Pennsylvania, which is a larger state, and there's a bitter battle there between the Federalists and the Anti-Federalists, but ultimately Pennsylvania votes to ratify the Constitution 46 to 23, and that's on December 12th, 1787. New Jersey follows with a unanimous vote December 18th. Georgia follows with a unanimous vote in the New Year on January 2nd, 1788. And Connecticut ratifies 128 to 40 on January 9th, 1788.\n\nThen the Constitution and supporters run into serious, organized opposition in the key state of Massachusetts. Two of the state's most important voices, Samuel Adams and John Hancock, are skeptical of the new Constitution. And so, as part of the debates in the Massachusetts convention, many Anti-Federalists call for amendments to the new Constitution. They say, \"We should pass this Constitution, but we must demand that there's going to be amendments.\" So, to get to \"yes,\" the Federalists end up brokering a compromise with Samuel Adams and John Hancock. Under this compromise, a majority of the delegates agree to ratify the new Constitution without any amendments, but only if the convention also agreed to formally recommend a set of amendments to Congress following ratification.\n\nSo this, being the big compromise between the Federalists and Anti-Federalists in Massachusetts, Massachusetts ultimately votes in favor of that ratification on February 6th, 1788. But even with this compromise, it's a really, really close vote: it's 187 to 168. But this Massachusetts compromise paved the way for the Constitution's ratification, with later states following Massachusetts's lead and brokering similar compromises to secure the support of many of the critics of the Constitution. With these critical compromises, the ratification debates themselves shaped the future of the Constitution, in part by convincing James Madison to champion the cause of a Bill of Rights in the First Congress.\n\nBut practically speaking, here's the timeline of how we get to the finish line: We have Maryland ratifying the Constitution on April 28, 1788, 63 to 11. We have South Carolina ratifying the Constitution on May 23rd, 1788, 149 to 73. And then the key state comes: it's New Hampshire on June 21st, 1788, a 57 to 47 vote. This is the key ninth state that ratifies. So, under Article 7 of the Constitution, nine states have ratified the Constitution. At this point, it can go into legal effect.\n\nBut there's still the big question: we have two important states still out there, Virginia and New York. A lot of Anti-Federalists in those states. How would they vote? Ultimately, both states vote to ratify. We have Virginia on June 25th, 1788, voting 89 to 79, so a close vote there. And New York is even closer. It's a bitterly close fight, Alexander Hamilton and Robert Livingston leading the charge in the New York Constitutional Convention. And New York votes to ratify on July 26th, 1788, 30 to 27. So by the end of July 1788, 11 states had ratified the new Constitution, including the important states of Pennsylvania, Massachusetts, Virginia, and New York.\n\nSo the American people, ultimately through their ratifying conventions, said no to the Articles of Confederation and yes to the new Constitution. And once ratified, the Bill of Rights itself, approved by the First Congress and ratified in 1791, would calm many of the fears of the Anti-Federalists and so bring many of those Anti-Federalists into the fold of the new Constitution, into the new government. Now, interestingly, if you've been following along, there are two states, North Carolina and Rhode Island, that don't initially ratify the Constitution before we set up a new government. But after we set up our new government, after the new government starts, after George Washington becomes first president, ultimately North Carolina and Rhode Island, they ratify as well.",
+  "sourceResponseSha256": "2ea7e6ea681068b14415110b3c7b3d50f88c513ef702f3e4ffe5b27dc37dc436",
+  "videoSha256": "593d10a42c282729ed1fe82e06b7bee93bb4e7ae46fbba0a3d2d7cda908e10b2",
+  "audioSha256": "91fc9e5817c37556611b308ca0d796a3d0cf4d239ffb10af45778d91db338c36",
+  "audioDuration": 300.0250625,
+  "createdAt": "2026-11-29T19:22:08.078796+00:00",
+  "review": {
+    "fullAudioCompared": true,
+    "framesInspected": true,
+    "sourceTextIsEditedNotVerbatim": true,
+    "reason": "Independent full audio reading compared with complete source and 100 three-second frames 0-297 inspected. Source smooths conjunctions, filler and grammar without changing instruction. All state ratification dates, vote counts, named delegates, Massachusetts compromise, ninth-state legal effect, eleven states by July 1788, Bill of Rights and later North Carolina/Rhode Island retained. Original speaker Constitution and supporters phrasing retained. No fabricated paragraph timing."
+  },
+  "frames": [
+    {
+      "second": 0,
+      "file": "review-000.png",
+      "sha256": "f381f937d977433f8ca922511610cd4aea7eec4fe821555d0f42cf3ad0ee7ddd"
+    },
+    {
+      "second": 3,
+      "file": "review-003.png",
+      "sha256": "b654214149c24636a0eebf86b3eddc410a72139b2d8289ea65a2b7560cf3c880"
+    },
+    {
+      "second": 6,
+      "file": "review-006.png",
+      "sha256": "69699d6174ec3319809ba3581fb10b9507a020832028d58fc9daee02b60eab8a"
+    },
+    {
+      "second": 9,
+      "file": "review-009.png",
+      "sha256": "a3d7bf930b9ce8bbdf2eecb00b26f80c68868a0e96329a1edec36cc3ef88e41f"
+    },
+    {
+      "second": 12,
+      "file": "review-012.png",
+      "sha256": "57382749678a5f6d268cd187012063dd40c3203760ba3a2774d60e00f2425232"
+    },
+    {
+      "second": 15,
+      "file": "review-015.png",
+      "sha256": "fd9ed11e90c541c76943732bdb865b9fe4a8d5ebe15b7b11f50697e1f840d9d1"
+    },
+    {
+      "second": 18,
+      "file": "review-018.png",
+      "sha256": "f83bce099186f4ad8074b8cf2decdc13836619bd19ce8ed375f31b6a15dee97a"
+    },
+    {
+      "second": 21,
+      "file": "review-021.png",
+      "sha256": "1912d9d9507bf9c5cbf34bcca08ead71b2ce755295fd86ec664fec3aa7b9182a"
+    },
+    {
+      "second": 24,
+      "file": "review-024.png",
+      "sha256": "b8fc98a155e5571c1b012b3819efddbcf02ad9f6175b5f74b0ebaebf0a6e709f"
+    },
+    {
+      "second": 27,
+      "file": "review-027.png",
+      "sha256": "53ff002c381171111d1d3593a50204e8bc838343c422a74f0c70b0052ee42f9c"
+    },
+    {
+      "second": 30,
+      "file": "review-030.png",
+      "sha256": "1e5f7888efbdd54d753a0bf1ecfc9916d57c0b35265012a8217f109b99f4abd5"
+    },
+    {
+      "second": 33,
+      "file": "review-033.png",
+      "sha256": "28d0bdff52dd63e5263c654a8e67964d9d5cc9dad44b3631fcbf635b859dd463"
+    },
+    {
+      "second": 36,
+      "file": "review-036.png",
+      "sha256": "ee65592603b83551c50ce6e02ad7de98c2228d4b59f8765b9d28c2e8e508f3b8"
+    },
+    {
+      "second": 39,
+      "file": "review-039.png",
+      "sha256": "87a67c6e7b29ff5c1030a3ec94d500c7b83a97e226548870ee4d4d2f89c26fe7"
+    },
+    {
+      "second": 42,
+      "file": "review-042.png",
+      "sha256": "47a672d61e755ad3ab6f8e13042946762d0d28740c63aad1de54228e7815bca0"
+    },
+    {
+      "second": 45,
+      "file": "review-045.png",
+      "sha256": "e44fe344f46fc80fb0a144e713d481115a3358ed95b74d674ed4c1af63ccb6da"
+    },
+    {
+      "second": 48,
+      "file": "review-048.png",
+      "sha256": "980759ba16b9693417906d776694b74755dd84c4533091fdd08135a51d160fce"
+    },
+    {
+      "second": 51,
+      "file": "review-051.png",
+      "sha256": "21a1e9f9dbe1baf4ad9310acacd8a98b9dd9a65e63056e57cecc520c46d4d705"
+    },
+    {
+      "second": 54,
+      "file": "review-054.png",
+      "sha256": "f74b5155b21a0134335a61c07dd0439a2fdbc50bc72d331f5bdf904c4e32d9cc"
+    },
+    {
+      "second": 57,
+      "file": "review-057.png",
+      "sha256": "068035cb52407518bfaee71f48e413499b6c1f7f72649f23b39c9f7965e6eb03"
+    },
+    {
+      "second": 60,
+      "file": "review-060.png",
+      "sha256": "ba36a24c793f78bb379bd19a00043629916486bff9f512922fb4575c4dd8821c"
+    },
+    {
+      "second": 63,
+      "file": "review-063.png",
+      "sha256": "6290341babd2b88e4fd42dcfdfb37ad017cb8e0e6c8e9f241fac52491cb369cc"
+    },
+    {
+      "second": 66,
+      "file": "review-066.png",
+      "sha256": "5515316f5787a208cfa1bb82ef72f07ec332ddc3814dfb9bb66f4d98bfecb92c"
+    },
+    {
+      "second": 69,
+      "file": "review-069.png",
+      "sha256": "04d451f630a4bd42de912b3ffb9bcf996eeed3588c65976e582f118315b725a6"
+    },
+    {
+      "second": 72,
+      "file": "review-072.png",
+      "sha256": "745ba29b5ce5635583ff37bf9222df07c31604f69236be28bc74261cf80b23b5"
+    },
+    {
+      "second": 75,
+      "file": "review-075.png",
+      "sha256": "1fbf364a095434741087f4a0f09437fbfd643de373836d0b9a0c2e2f44fcf74c"
+    },
+    {
+      "second": 78,
+      "file": "review-078.png",
+      "sha256": "ba6cbce1aa150fdefe75cfc6dcd01d4ecfb4c7bba9e792a9c57eb09c2ee28b52"
+    },
+    {
+      "second": 81,
+      "file": "review-081.png",
+      "sha256": "cf31ea63b688099671ddfaf6c5a37614b8053d87025f12cd6a398bc6048baaaa"
+    },
+    {
+      "second": 84,
+      "file": "review-084.png",
+      "sha256": "a094327671f9b2122f72a415f368e9dee47415eb6bea43b62ed9b5334a250dc0"
+    },
+    {
+      "second": 87,
+      "file": "review-087.png",
+      "sha256": "952c20e50b36777b8334cd52126c8c3f2fbaa2f72b90e7625100a548230fbc54"
+    },
+    {
+      "second": 90,
+      "file": "review-090.png",
+      "sha256": "38f3a0ffcb334badf1c3073ee77df9251a27cf2348bf5c9db5a5f530220d8096"
+    },
+    {
+      "second": 93,
+      "file": "review-093.png",
+      "sha256": "ab78b2bee257dbb2ebc2f84980c6dee704a78445e898dca1acabd4fc474afeed"
+    },
+    {
+      "second": 96,
+      "file": "review-096.png",
+      "sha256": "a19bda769374fe1290c30232e7f6515db818932b2c2156424907fbc4e1f0e520"
+    },
+    {
+      "second": 99,
+      "file": "review-099.png",
+      "sha256": "f9b565f74f696792ac09077197d4c97f3d47747a3503d653f9743216f0bef9f5"
+    },
+    {
+      "second": 102,
+      "file": "review-102.png",
+      "sha256": "9f308d849b41c07c2c81e9c757dbbe54e5a6f6ab1fe25325d7a491e16b4647e3"
+    },
+    {
+      "second": 105,
+      "file": "review-105.png",
+      "sha256": "e9c7ff4b533a03fbb518ce35d44d53794aeab32cf8218c3e6f68fa9192a20e65"
+    },
+    {
+      "second": 108,
+      "file": "review-108.png",
+      "sha256": "540a5a1335f60667ebd5218dbf62696599ab2562d8af4adc5bab869e6eb890e0"
+    },
+    {
+      "second": 111,
+      "file": "review-111.png",
+      "sha256": "2ba164da9b7ca06e4fca52cbf425919ac4f19da6c41b6800718895f10e3f17df"
+    },
+    {
+      "second": 114,
+      "file": "review-114.png",
+      "sha256": "a1890626e2768ec210574ee52f85137876cf9f7dc7097021038cd14ef302c43a"
+    },
+    {
+      "second": 117,
+      "file": "review-117.png",
+      "sha256": "bacf24ae7b22abcae9d4693b68c6223683ff0bb517299c22665726501a8faee4"
+    },
+    {
+      "second": 120,
+      "file": "review-120.png",
+      "sha256": "cbe1cfec99381280e74b415b0c096fbd080988de7564f4af97d2abc7884e3888"
+    },
+    {
+      "second": 123,
+      "file": "review-123.png",
+      "sha256": "f73557e8340c9b3cb69f84bab1a2a039ca826a028db14bc52c126032cd9c89e6"
+    },
+    {
+      "second": 126,
+      "file": "review-126.png",
+      "sha256": "4e2c1cbc8ae1bf6b0ea263c0e5eec3b31c1a0ea7065e36ac51e754a3612912c9"
+    },
+    {
+      "second": 129,
+      "file": "review-129.png",
+      "sha256": "6faa65e961eb449b5b28f66bd9b287a2f30b998ad4c2b9bedc6635e117d6793a"
+    },
+    {
+      "second": 132,
+      "file": "review-132.png",
+      "sha256": "dc50534e8db47a65e6c7410fb093ac27e5ee6dba89fc32206747c67970a161ea"
+    },
+    {
+      "second": 135,
+      "file": "review-135.png",
+      "sha256": "5898170fcdabbcc1b1a26e574ea2bf61b34878d8fdb1a78c3d8233093e08b3e7"
+    },
+    {
+      "second": 138,
+      "file": "review-138.png",
+      "sha256": "8612838d90b976722987c60fd2f4b770cbd7e470d0c7ecabbf81ca208b1670b7"
+    },
+    {
+      "second": 141,
+      "file": "review-141.png",
+      "sha256": "8cc445d25773d4d28c085a5add53c1a88bff7a22d0bda1ec9546c3f32815b6ee"
+    },
+    {
+      "second": 144,
+      "file": "review-144.png",
+      "sha256": "525620f18314e2a3770f35c44f16b466f8a341cea17ec7e1186d2930f14f9cb8"
+    },
+    {
+      "second": 147,
+      "file": "review-147.png",
+      "sha256": "c73a0e214a16271b6bbf37c8d33724634ddeac2f7bec4364e7c425c81e281e17"
+    },
+    {
+      "second": 150,
+      "file": "review-150.png",
+      "sha256": "de64caad429c21e010814c2004a12a585e777ddbf933f138c5ecf3b0e371181e"
+    },
+    {
+      "second": 153,
+      "file": "review-153.png",
+      "sha256": "fe40512e1e33c47711beba676cb34a14387726576394aceeded06ed45a1666a2"
+    },
+    {
+      "second": 156,
+      "file": "review-156.png",
+      "sha256": "7586e0d6a6f9a0ad3da6fa3cbd3e1918ae11a1f111a96819a4380c19c5a385b0"
+    },
+    {
+      "second": 159,
+      "file": "review-159.png",
+      "sha256": "beaefabe5b3b21fc1e6ca34967a3ac9966a6237d6c8a064ed1fd1dd1a98d80ee"
+    },
+    {
+      "second": 162,
+      "file": "review-162.png",
+      "sha256": "9ac20b9d942bf7e25601665fef88e05883143ba4c5cb939b68f20a0b9db52d38"
+    },
+    {
+      "second": 165,
+      "file": "review-165.png",
+      "sha256": "acdd5d539af1e44f3b23477c7c3495b78914f46735de6bdd3560c520778699eb"
+    },
+    {
+      "second": 168,
+      "file": "review-168.png",
+      "sha256": "29c2e00ea37a04874ac4d2cb9a67ca03803d175b65d2e0de8c1c808df27bf95d"
+    },
+    {
+      "second": 171,
+      "file": "review-171.png",
+      "sha256": "12471e800a9537bf783bbf59342a90c2cb93a098dc152e191db5ad13f068119f"
+    },
+    {
+      "second": 174,
+      "file": "review-174.png",
+      "sha256": "340d87f44186aac699ddcabddbf42702cf2c4866ad88f11468758a7c8f0ffd3e"
+    },
+    {
+      "second": 177,
+      "file": "review-177.png",
+      "sha256": "6210061206e1242b3baadeeb35b4747581202375455509bf286881abb77560d1"
+    },
+    {
+      "second": 180,
+      "file": "review-180.png",
+      "sha256": "516cad7322ab87efc8c7ffe990b37fbe62142cc186b7e0f5b25cc774cd261034"
+    },
+    {
+      "second": 183,
+      "file": "review-183.png",
+      "sha256": "982ea8af5454ca6e535b341700e51c4f9b943670360e1bc04a64061bd9fa9692"
+    },
+    {
+      "second": 186,
+      "file": "review-186.png",
+      "sha256": "fb0c639672771f90b4cc1cf9e0518047e6f57c8f304acff817f1e0a160eb46ed"
+    },
+    {
+      "second": 189,
+      "file": "review-189.png",
+      "sha256": "c5e6f97c90f495d3d47d12d828dade3a30a429f9c723cb4847971e8b4956052c"
+    },
+    {
+      "second": 192,
+      "file": "review-192.png",
+      "sha256": "2c9fbff4238978fc3200e687077516a513b695e6d5997f3ce17c6321cd7ca76a"
+    },
+    {
+      "second": 195,
+      "file": "review-195.png",
+      "sha256": "f91a2bf42013dc8f247d73f2a6f77f9be69e2ef4fdefd68b88617b74762876f8"
+    },
+    {
+      "second": 198,
+      "file": "review-198.png",
+      "sha256": "8ac2478a64087b767671e074b98c34c5e75b98aac34bcb99405fdd33e4eb86c5"
+    },
+    {
+      "second": 201,
+      "file": "review-201.png",
+      "sha256": "6599476439f96b7ecaabb953d94b07b325ab902daed76ee2847afc0555e14415"
+    },
+    {
+      "second": 204,
+      "file": "review-204.png",
+      "sha256": "d99c2d0df90d3bc3655d64a312e0c63e502cf79e0b039dd4835d49cab2d2605d"
+    },
+    {
+      "second": 207,
+      "file": "review-207.png",
+      "sha256": "afb003e6ef39a928b9356904c77550c54882a90c608ee453f49deca9dfd22785"
+    },
+    {
+      "second": 210,
+      "file": "review-210.png",
+      "sha256": "255e26ae33d9783b5e0763fbbabd3b1b0237ebd7d37f727b373b117c217b4db3"
+    },
+    {
+      "second": 213,
+      "file": "review-213.png",
+      "sha256": "0ca25595dd873663536b972d9272e3768f032deca4502280a0e5ab0394c0f19f"
+    },
+    {
+      "second": 216,
+      "file": "review-216.png",
+      "sha256": "89580725b625e38a2aeecd4f308a98d8a4f7d9d29b96c7f52fc89e8b8e44e5df"
+    },
+    {
+      "second": 219,
+      "file": "review-219.png",
+      "sha256": "05322c80271f1dbf0c297e682120870c22db74057a8350c5be5d06a4c1b7d293"
+    },
+    {
+      "second": 222,
+      "file": "review-222.png",
+      "sha256": "21104aebfda8323e36438124865e43d5d0e00a298448ebd0a2e33515ae3e002d"
+    },
+    {
+      "second": 225,
+      "file": "review-225.png",
+      "sha256": "d4e696b05d3d0c3eb0a7835bc86f213e4bca59fefc279c2483c6a62a498a1f45"
+    },
+    {
+      "second": 228,
+      "file": "review-228.png",
+      "sha256": "870f30dad406b62cb46f1ae11581497e77daf2a3d801549cb0c29ebc3fc79e91"
+    },
+    {
+      "second": 231,
+      "file": "review-231.png",
+      "sha256": "60398ff357068e32edc0a0de29257fce8d897c125802458815d00faded57bdc7"
+    },
+    {
+      "second": 234,
+      "file": "review-234.png",
+      "sha256": "34b338da6e693dc146d8418d248c14f7d3850c9fe755e692d0ae440352e62f8f"
+    },
+    {
+      "second": 237,
+      "file": "review-237.png",
+      "sha256": "b7df2f86611a3868bdb2990ad32630b48745088c7f56acbb72e18ad5ddbeaffd"
+    },
+    {
+      "second": 240,
+      "file": "review-240.png",
+      "sha256": "a30a7e3de4e3165a9e9f1d80123b34885fba95b81965283e8f65ecfc1f558b90"
+    },
+    {
+      "second": 243,
+      "file": "review-243.png",
+      "sha256": "2669ba234925b1694bc0918bf44f9cdd91c354688d7ab3e117d51fefa151dde6"
+    },
+    {
+      "second": 246,
+      "file": "review-246.png",
+      "sha256": "829b66689a748d596ec1fa9315b3a7d57e62759a257bc40d58127c28d206b369"
+    },
+    {
+      "second": 249,
+      "file": "review-249.png",
+      "sha256": "69c79649ddee2165c870f4c63b9e793d9ece95852fefd61944a67bd9d725f69e"
+    },
+    {
+      "second": 252,
+      "file": "review-252.png",
+      "sha256": "98976c9e31fd250c98e87a5390cbaeae12cce518af9b3352983756a0d2c0eaf4"
+    },
+    {
+      "second": 255,
+      "file": "review-255.png",
+      "sha256": "3cf492974052609ab263e2bffe83e3b69d600b2380bc50de6cc45b20af0c3c6c"
+    },
+    {
+      "second": 258,
+      "file": "review-258.png",
+      "sha256": "7db9400206f84039de1925e694fa1b4074c8625dfc0fdc8ab2ebe88ea3c848a6"
+    },
+    {
+      "second": 261,
+      "file": "review-261.png",
+      "sha256": "c54d79f08b9d84b593615037e84286870f92c082b6f59c6a63d1f9027303addb"
+    },
+    {
+      "second": 264,
+      "file": "review-264.png",
+      "sha256": "397e986a4286eb0a7a2a5d84a1451c299503078549352f7ced085a559560194f"
+    },
+    {
+      "second": 267,
+      "file": "review-267.png",
+      "sha256": "cca56d1b99d908448da57c045a58027ec402241d3a514912444066e601b6fb5d"
+    },
+    {
+      "second": 270,
+      "file": "review-270.png",
+      "sha256": "6ee766b89494bbec7df11b3fdc2c2776b5d430021d90d447ede1d8264973db54"
+    },
+    {
+      "second": 273,
+      "file": "review-273.png",
+      "sha256": "631a2e176321b0593cafddb066e5d816061caab828bdd9bd115a5adc5388d9f1"
+    },
+    {
+      "second": 276,
+      "file": "review-276.png",
+      "sha256": "009dbefd7d1b2947ab996c691115c093352af2ae84868cc659c7434db186613e"
+    },
+    {
+      "second": 279,
+      "file": "review-279.png",
+      "sha256": "4d50cce7c6e586e600eb9d2084ed52e10142254cd9226bcbef1041b3fa306e7d"
+    },
+    {
+      "second": 282,
+      "file": "review-282.png",
+      "sha256": "c34280fedf57d70f31bd5078403e805e84f4fda5eefee86e36d5b568b70b4d11"
+    },
+    {
+      "second": 285,
+      "file": "review-285.png",
+      "sha256": "2f0c95233bd647f198328b63044bb8cd5762dd01cecda53031ae476648978562"
+    },
+    {
+      "second": 288,
+      "file": "review-288.png",
+      "sha256": "70470c777810a9456c546c115a2d843a17d4165b6c01e302b47fe133ed64ef66"
+    },
+    {
+      "second": 291,
+      "file": "review-291.png",
+      "sha256": "537f4ddbf5d61b0e3824c699052bda902a3d4a4906496f2d64aa4cc9297d78f3"
+    },
+    {
+      "second": 294,
+      "file": "review-294.png",
+      "sha256": "59688bde339fb69fe697bc8ac9f4bc3732282e93831374585c05cbad43b55d08"
+    },
+    {
+      "second": 297,
+      "file": "review-297.png",
+      "sha256": "99813be213da4eafef6a6a3c9c9e181f5ababba162aeefe4133342030c9444d4"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "_wubdhWaif4",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/bmc-grade-10-science/x4e98504963be64d8:heredity-and-evolution/x4e98504963be64d8:evolution/v/evidence-of-evolution-embryology-in",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/_wubdhWaif4.mp4/_wubdhWaif4.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-27T15:07:57.947414+00:00",
+  "audioDuration": 184.8540625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 61841,
+      "text": "Do you ever wish that you had a tail? You could swing your way to school, bake pies more efficiently, and carry an umbrella while keeping your hands free. The funny thing is, you did have a tail once, before you were born. Back then, you were an embryo. An embryo is an organism that is in the earliest stages of development, before it is born or hatched. Early on in the growth of a human embryo, the embryo has a tail-like structure. As time goes on, the embryo grows, and eventually the cells that made up the tail structure shift and form the tailbone, which makes up the bottom of the spine. By the time the embryo is eight weeks old, the tail is not visible at all. Humans are not the only species to have tails as embryos. We share this trait with the embryos of many other vertebrates, which are animals with a backbone, such as monkeys, mice, turtles, and chickens. Scientists call features such as embryo tail's homologous features. Structurally similar anatomical features that two species share"
+    },
+    {
+      "startTime": 61841,
+      "endTime": 120537,
+      "text": "that indicate that the species share a common ancestor. Identifying homologous features can help scientists figure out how different species are related to each other and how they evolved. Studying embryos is a helpful way for scientists to find similarities between species. Similarities that might not be visible once the animals are born and grow up. In general, embryos of related species have more obvious homologous features at earlier stages of development before the embryo's anatomy becomes highly specialized. During the stages of an embryo's development, the embryo goes through a lot of physical changes. The embryo of an elephant starts out weighing less than a gram and it eventually grows to its birth weight of about a hundred kilograms. Let's take a closer look at the kinds of changes the elephant embryo goes through as it develops. As an embryo grows, its physical structures change. Some structures become visible and others disappear. For example, towards the beginning of development, an elephant embryo"
+    },
+    {
+      "startTime": 120537,
+      "endTime": 184854,
+      "text": "has structures called pharyngeal arches or gill arches on its neck. As the embryo grows, the pharyngeal arches change structure and help form the ears and jaws of the elephant. And it turns out all vertebrate embryos have pharyngeal arches early in their development. In fish, these arches develop into gill structures. In humans and other mammals, these arches develop into ear and jaw structures just like they did in the elephant. Pharyngeal arches are homologous features, even though we can only see this homologous feature early on in embryo development. Pharyngeal arches provide evidence to scientists that all vertebrates share a common ancestor. More distantly related species tend to share fewer homologous features during both embryo development and after birth. More closely related species tend to share more homologous features during both embryo development and after birth. So even though you don't have a tail, as far as I know, studying homologous features in embryos shows scientists that humans are related to many tail-using creatures because of evolution."
+    }
+  ],
+  "manifestSha256": "4a7d8d47fb1940dac7905279856baf6ca4b35415a7f061cfee6983cf7d390286",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "35016c8bdf27732c305166d0f4edf6e8a58fc9701412b6498027f04fbb9f3e69",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "58e0653e5e6704e28a069e849d1ddf14799d0fa50458979e2a05dd898cba11bc",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "1619483660f86492db930f443a586b5f9576a08759ff0f0651ee6cd4dc4c6d56",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "5d9163c63cc94474dae4bc077a2b20292b49322679a906a6f7090a61ea6718a6",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "61cddd56555fc4cdf71c9f2be01b4716d5b5ded259c1d6ea942f33f64fa2c271",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "62f0cba9daa047017d6fb74a6b1b203ddeb1a43def01179e65526171e7493fb6",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "11fa6829ed8217fa3738d72e6d6a60e94ed265564fffe2dd788a868cb478314d",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "56ee31a455dbc286687e3512a9a73260a1adb966f268334bc392a046810e94ca"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "_wubdhWaif4",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/_wubdhWaif4.mp4/_wubdhWaif4.mp4",
+    "sourceVideoSha256": "8f656ee6249d47d07854f4204e3fdc68f583236cd8c26f22a8c956e571ccda0c",
+    "checkedAt": "2026-11-27T15:07:57.946744+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "58e0653e5e6704e28a069e849d1ddf14799d0fa50458979e2a05dd898cba11bc",
+      "medium-chunk-001.json": "5d9163c63cc94474dae4bc077a2b20292b49322679a906a6f7090a61ea6718a6",
+      "medium-chunk-002.json": "62f0cba9daa047017d6fb74a6b1b203ddeb1a43def01179e65526171e7493fb6"
+    },
+    "retainedTextSha256": "d107bc839cb4552f0acf15eab3c529f50b073fd6512b3f04be70a9754d38af4a",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-001.png",
+        "sha256": "a3b7b1cbd9c172486b2e6b630a852f75cc8b8bc411154561ad82e6ccfea4c54c"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "efdc46c2b76198a630084082bf839079a809f7a2b30a5ef30a3204d63619157f"
+      },
+      {
+        "second": 47,
+        "file": "review-047.png",
+        "sha256": "27b16f0cf3be6db4c627c5f1badaa0a548a373174303e08cbf73ccb749f4b499"
+      },
+      {
+        "second": 70,
+        "file": "review-070.png",
+        "sha256": "0ec562dc09678399e832a0175b58df59eff5fafa537f49bf829298fe3ce0a488"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "e2aab631ed7d9d291760ed301a0c5b801099d23a0a3287c48c2fe6e9c88ea77e"
+      },
+      {
+        "second": 116,
+        "file": "review-116.png",
+        "sha256": "53328ee708b89955b2eca9853d21d13ea5c9e14da2eced293db90c2a9ed38f78"
+      },
+      {
+        "second": 139,
+        "file": "review-139.png",
+        "sha256": "a2a809cff20e4dc1759adebc8341c26c861fe9418c5ca62503bf9190e379acfc"
+      },
+      {
+        "second": 162,
+        "file": "review-162.png",
+        "sha256": "d7be52aabea300d86197f1003ab0638f79caf011128a879e6407354bae324e46"
+      },
+      {
+        "second": 184,
+        "file": "review-184.png",
+        "sha256": "6bb2a308958c0b451b78ae07ddd0468e9b84f6dd7371aad87db91d3be058082b"
+      }
+    ],
+    "reason": "All three full source-audio windows and nine source frames plus fullsize184 independently reviewed. Turbo000 matches instruction and terms; medium000 invents an extra ending clause and is retained unused. Focused original and slowed tail-structure audio confirm the article the in turbo rather than that in medium. Turbo apostrophe in tails is punctuation only. Medium001002 retain complete explanation, technical terms and numbers. No omitted clauses or text patches; every chosen raw window unchanged. All boundaries have detected silence."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "d107bc839cb4552f0acf15eab3c529f50b073fd6512b3f04be70a9754d38af4a"
+  }
+}

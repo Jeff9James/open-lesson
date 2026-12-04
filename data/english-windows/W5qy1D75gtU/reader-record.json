@@ -1,0 +1,317 @@
+{
+  "id": "W5qy1D75gtU",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-12-tg-bridge-course/x3712c6d155b79f17:limits-and-continuity/x3712c6d155b79f17:continuity/v/algebra-of-continuous-functions",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/W5qy1D75gtU.mp4/W5qy1D75gtU.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T01:05:33.951961+00:00",
+  "audioDuration": 426.806,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 30558,
+      "text": "In this video, we'll talk about the algebra of continuous functions. So we have seen in the last few videos that limits dictate continuity. Whenever you have to figure out whether a function is continuous or not, we leverage limits. This means the algebra of limits dictate the algebra of continuity. Whatever works in the world of limits also works in the world of continuity. Just like the case in limits, we can add, subtract, multiply and divide the limits."
+    },
+    {
+      "startTime": 30558,
+      "endTime": 60264,
+      "text": "we can also add, subtract, multiply and divide functions to get their continuity. For example, if fx and gx are continuous at a point C, if for x equals to C, we have these two functions and both of them are continuous, the algebra of continuity says that we can add these functions and whatever we get is still continuous at x equals to C. So, fx plus gx, that's also continuous. This works for subtraction, multiplication,"
+    },
+    {
+      "startTime": 60264,
+      "endTime": 90745,
+      "text": "division, all four of them. So the sum is continuous, the difference is continuous, the product is continuous, and the ratio, the quotient, that's also continuous. There's just one exception for the last part. Just like everywhere else in the math world, you can't divide by zero. So this works, provided g of c is not equal to zero. The denominator is never zero. And we've seen this in the chapter functions. When we add these two functions, we can write this as f plus g. That's a new function, f plus g. - Okay."
+    },
+    {
+      "startTime": 90745,
+      "endTime": 120963,
+      "text": "This is f minus g, this is fg, and this is f by g. These are just notations. So let's prove one of them. Let's prove the first one. Limit x approaching c, f plus gx, what is this equal to? So this is equal to limit x approaching c, fx plus gx. This is by definition. We can split the limit. We can say that this is equal to limit x approaching c, fx, plus x approaching c, gx. And because these two functions are continuous,"
+    },
+    {
+      "startTime": 120963,
+      "endTime": 149537,
+      "text": "We can say that this value should be equal to f of c, and this value should be equal to g of c. So this is equal to f of c plus g of c. Now we can add them, we can say that this is f plus g of c. Let's write the rationales as well. This is equal to this by definition. This is how we have defined f plus g. The same is the case here. This is how we have defined f plus g. This means we are adding these two functions. This part where we spread the limits, we can say this,"
+    },
+    {
+      "startTime": 149537,
+      "endTime": 180347,
+      "text": "by theorem on limits. We have covered this in previous videos. And this part is given in the assumption. We have assumed that these two functions are continuous. This means their limit exists, and that's equal to the value of the function at that point. So we can say this as f and g are continuous functions. And we can prove a lot of interesting things using the algebra of continuity. For example, this statement. Prove that every rational function is continuous. We know that polynomial functions are continuous,"
+    },
+    {
+      "startTime": 180347,
+      "endTime": 210412,
+      "text": "Every rational function is also continuous in its domain of course. So quick refresh on what rational functions are. They're just like rational numbers. So rational numbers are P by Q where P and Q are integers and Q is not equal to zero. Rational functions are Px by Qx where Px and Qx are polynomial functions and Qx is not equal to zero. So can you see how we can use algebra of functions to prove that rational functions are continuous? Okay."
+    },
+    {
+      "startTime": 210412,
+      "endTime": 240998,
+      "text": "Let's do this together. Px by qx, we have a ratio here, we're dividing one function by another. So we can use the fourth point, fx by gx is continuous at x equals to c, if fx and gx are both continuous. But we also have to mention that this is true when gc is not equal to zero, we can't have the denominator zero. Okay, so their ratio is continuous if each of them independently is continuous. That's exactly the case here."
+    },
+    {
+      "startTime": 240998,
+      "endTime": 271269,
+      "text": "Px and Qx are polynomial functions, and because polynomial functions are always continuous, we can say that their ratio, which makes rational functions, is also continuous. So this proves that all rational functions are continuous in their domain. Here's a quick problem. Is fx = x^2 - sinx + 5 continuous at x = pi? Pause the video, think about it. Okay. We can do this the old fashioned way. We can find the left hand limit."
+    },
+    {
+      "startTime": 271269,
+      "endTime": 299931,
+      "text": "and the right hand limit and the value of this function. Or we can use what we have just learned, the algebra of continuous functions. We can split this function into three parts and check the continuity of each of them. So if we split this, we have x square, which is continuous at x equals to pi because it's a polynomial. We have sin x, that's also continuous because this one is also continuous throughout. And we have a constant function, this is also a polynomial, this is continuous at x equals to pi. So all three are independently continuous,"
+    },
+    {
+      "startTime": 299931,
+      "endTime": 329514,
+      "text": "This is a polynomial, this is sine, and this is also a polynomial. So all three are continuous, this means their sum will also be continuous. So we can say that fx, that's the sum of x^2 minus sinx plus 5, this is also continuous at x equals to pi. Here's one more. What if we add/subtract sinx and cosx? sinx plus cosx, sinx minus cosx, let's also multiply and divide them, sinx times cosx and sinx by cosx."
+    },
+    {
+      "startTime": 329514,
+      "endTime": 359900,
+      "text": "So, here are these functions, which of them are continuous, which of them are not, and if they are not, where are they not continuous? Pause the video, think about it. Okay. So, sin and cos are independently continuous throughout. We can say that f+g, their sum, is also continuous. f-g, that's also continuous. fg, this is also continuous. And f by g, this is also continuous, except when the denominator is zero."
+    },
+    {
+      "startTime": 359900,
+      "endTime": 389693,
+      "text": "So this is continuous wherever g is not equal to zero. Let's have a closer look here. What's the denominator? That's cos x. So this is continuous except at places where cos x is zero. And where is cos x zero? Cos x is zero for all odd multiples of pi by two. Think about it. Cos of pi by two is zero. Cos of three pi by two is zero. Cos of minus pi by two is zero, and so on. And it's not zero, it's one or minus one for all even multiples of pi by two. Cos zero is one."
+    },
+    {
+      "startTime": 389693,
+      "endTime": 419898,
+      "text": "Cos pi is minus 1, cos 2 pi is again 1, and so on. So, you have to exclude these values. So let's write that down. So this is continuous forever, except these values. Except when x is the odd multiple of pi by 2. And how do we write odd numbers? We'll write 2n + 1. Here n belongs to the set of integers. So whatever integer we pick, double of that will be even. Adding 1 will give us an odd number. So this ensures that we have an odd multiple of pi by 2. So..."
+    },
+    {
+      "startTime": 419898,
+      "endTime": 426806,
+      "text": "All values of x except these ones will give us a function sin x by cos x which is continuous."
+    }
+  ],
+  "manifestSha256": "e99e93bf59266faa6e13e203e95882ca3e992cb65bab070351a0b285172101ac",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "2c47d68611014937382474be010bf23b7a6564b8ba661b32669a20ff969ad912",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "cd12cd1322f19e7097c3933e5ba03b8e846ab9c758ead2baedec3762bc44bba7",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "3927e6f4711ce5f8380acb7bd6fac16a340e6e09a587f9e60b052ff092e40b46"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "7724be6dfb403b6f3481a388f1f11fb6fd5ab126a045808fe4e75eb8b868add9",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "51120444517dd0f692266118845b0eae7e27f0f0e37b01e36585cf62bead416a"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "6ecf845193fa7d5f50efffc74effaee63465ac2dffd7efa905b0a65af8e0f618",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "422075c5a1e0c8757b08afad67bd7adaf0f551e85493ec62f8c825e4c0995b6e"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "bdcd3ee47ccac7cce4a25b90974fdec0c484c24b6da4e55617dab4c3ed8877df",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "9fa0698e67f564508351559b9b4faa256c0dfafe3082d353dd434be3f55c0712"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "4d1309817e561563659df1ffb10bf6483d2d6897cf3502166aa170c8da3fe0eb",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "022a3509d9aa6e719e9ef9f76eef1b971d69e66d36263e63f8cb5608d6b07c3b"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "dd17a99079444c61099482ef85a3095b437fd90756ab4a4359dfe64a59f934be",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "07e3c72101768ecb225373f602cae60fd2dbe3e7fdb9a808683374b224e8b369"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "6d5dab3f0f913d37b26ad6d89b9d7893ce347835e835e443c00ba373aa28bb1a",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "75e976870bf8b614d209adab820340eab0257c7fdd795d77f25a830352d994d9"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "4f8602d58ba72745e09d2cb0fd110bc3cac6abb334b91b97b2eecebd41233f43",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "e71a7ae2538bd19d7a9eff2d84cd37a02e4ab219f8712d1f4110191badba46e0"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "3d57cb8ba4f8593c1fed5bd988091e70a1f0e593326432a5603847ec60a6e20c",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "2a66c5115502483917e84b657db0c6ba29f0347667757294af1099eb406b2c88"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "a121524e4e1313864d7056a753854b683cb291ec1ccb3f56e0657a4a3183ed02",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "905ff9e88559d6c2e472d6d74d9864d68fb4f18db95571fe4bb3dc8a233d1ff9"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "fc7ca32ce2e6b189926af36a2d339ac3971f6fdbedec20da83f80f2080419ff8",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "e43256c025d53c800c72648347dd14572afb7203e110aed23db68726cd601c3a"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "f4de3255388b06209ccc2a8afcca44fb951ff89b0d841fb79503b6f9e8c04a00",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "249ec9dea33e177addc34dd52e89379dc9f2f5a2265043a6ced7d716cf5aabfd"
+      },
+      {
+        "rawFile": "local-chunk-012.json",
+        "rawSha256": "23455debc9bcac4bf7584e0732a4645b541960ed3b998dc9b597f833279174da",
+        "audioFile": "chunk-012.wav",
+        "audioSha256": "a924b0c28dbbaee3a8a0b0059e226a93f4b47bca0a740a91aae8d6394ffc62f7"
+      },
+      {
+        "rawFile": "local-chunk-013.json",
+        "rawSha256": "fc114aff4d8af1cfa9a9627f0cbf1b6ee09816c00b59e6ea89696dd484c12c44",
+        "audioFile": "chunk-013.wav",
+        "audioSha256": "ea071651570b68fa5dc0aa10c99991502b6cf2e6e0d44ee2ea15f7d53f16c6f1"
+      },
+      {
+        "rawFile": "local-chunk-014.json",
+        "rawSha256": "a52c148f728b17b373ef191c61c15fe4b96becd63552f49a652036a8777e1a3f",
+        "audioFile": "chunk-014.wav",
+        "audioSha256": "7fb435c5875351952af14ff76e751b6a5503ec3f56f717b3231c1f40834f9ae1"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "W5qy1D75gtU",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/W5qy1D75gtU.mp4/W5qy1D75gtU.mp4",
+    "sourceVideoSha256": "f7979b1f231b54d69d469370929442a579c3875187805c795563f5885bc01777",
+    "checkedAt": "2026-11-25T01:05:33.950898+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "cd12cd1322f19e7097c3933e5ba03b8e846ab9c758ead2baedec3762bc44bba7",
+      "local-chunk-001.json": "7724be6dfb403b6f3481a388f1f11fb6fd5ab126a045808fe4e75eb8b868add9",
+      "local-chunk-002.json": "6ecf845193fa7d5f50efffc74effaee63465ac2dffd7efa905b0a65af8e0f618",
+      "local-chunk-003.json": "bdcd3ee47ccac7cce4a25b90974fdec0c484c24b6da4e55617dab4c3ed8877df",
+      "local-chunk-004.json": "4d1309817e561563659df1ffb10bf6483d2d6897cf3502166aa170c8da3fe0eb",
+      "local-chunk-005.json": "dd17a99079444c61099482ef85a3095b437fd90756ab4a4359dfe64a59f934be",
+      "local-chunk-006.json": "6d5dab3f0f913d37b26ad6d89b9d7893ce347835e835e443c00ba373aa28bb1a",
+      "local-chunk-007.json": "4f8602d58ba72745e09d2cb0fd110bc3cac6abb334b91b97b2eecebd41233f43",
+      "local-chunk-008.json": "3d57cb8ba4f8593c1fed5bd988091e70a1f0e593326432a5603847ec60a6e20c",
+      "local-chunk-009.json": "a121524e4e1313864d7056a753854b683cb291ec1ccb3f56e0657a4a3183ed02",
+      "local-chunk-010.json": "fc7ca32ce2e6b189926af36a2d339ac3971f6fdbedec20da83f80f2080419ff8",
+      "local-chunk-011.json": "f4de3255388b06209ccc2a8afcca44fb951ff89b0d841fb79503b6f9e8c04a00",
+      "local-chunk-012.json": "23455debc9bcac4bf7584e0732a4645b541960ed3b998dc9b597f833279174da",
+      "local-chunk-013.json": "fc114aff4d8af1cfa9a9627f0cbf1b6ee09816c00b59e6ea89696dd484c12c44",
+      "local-chunk-014.json": "a52c148f728b17b373ef191c61c15fe4b96becd63552f49a652036a8777e1a3f"
+    },
+    "retainedTextSha256": "0ac9f855aebb34a1d5230d6f738facadc8d3b99134419815c161fb2a4c803a44",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "ce87d77430901c122ed8c3bd2f1e95b996c13b51794c9890363c9e0a4b7a82af"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "a94e89f1c0c373425c5f9d3d7acdd0c5893999ef073906b2ca7a5dfc4e1fc1f3"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "381f9fe46ce836ce20f0bedddb540dd60dcff0c5d3f316701a8ac9234f9cd659"
+      },
+      {
+        "second": 170,
+        "file": "review-170.png",
+        "sha256": "7366819119735496e1e14961785568813ce2461fcb5e27a60579cd2757cda286"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "2fe7edf30e5c8eb5887fba96bdb8e7a65e0f4ba7e07c018129ac32c655a920d2"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "2355f8efd0b15280ec3b1fc5680989e313ec622f0ec2f698c1fa7517cc249a5e"
+      },
+      {
+        "second": 260,
+        "file": "review-260.png",
+        "sha256": "4c7aa3e2ca59e72033d56519de51e7d910f67dc7dff395af54b6ed2966b94972"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "7f4695ad73e8a440fcfa5f3faadaa328ddb94386c3518d63f149df4fb3da4156"
+      },
+      {
+        "second": 315,
+        "file": "review-315.png",
+        "sha256": "dafe3e7f611ec9106e0515adea96a99e2b93c10e706f27e46d71beed9a554dcc"
+      },
+      {
+        "second": 360,
+        "file": "review-360.png",
+        "sha256": "5afe205c17c2aef5b12efc640a352ac10d5043f904690dea5b9239dc8593a3ac"
+      },
+      {
+        "second": 426,
+        "file": "review-426.png",
+        "sha256": "0ce642ff965f038871a2992f4723c704ab2d2c221c0943464bac4dedc25f59bb"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 170,
+        "text": "The source assumes f and g are continuous at x=c. It lists f+g, f\u2212g, fg and f/g as continuous at c, with g(c)\u22600 required for the quotient. Its proof of the sum is lim\u2093\u2192c(f+g)(x) = lim\u2093\u2192c(f(x)+g(x)) = lim\u2093\u2192c f(x) + lim\u2093\u2192c g(x) = f(c)+g(c) = (f+g)(c). The cited reasons are the definition of f+g, the sum theorem for limits, continuity of f and g, and the definition of f+g again. The notation (f+g)(x) means evaluating the sum function, not adding an extra x."
+      },
+      {
+        "second": 240,
+        "text": "The source compares a rational number p/q, with integer p,q and q\u22600, to a rational function p(x)/q(x), where p and q are polynomial functions and q(x)\u22600. The narration explicitly limits continuity of a rational function to its domain. The quotient rule is applied only where the denominator is nonzero; the heading does not remove that restriction."
+      },
+      {
+        "second": 315,
+        "text": "The displayed example is f(x)=x\u00b2\u2212sin(x)+5 at x=\u03c0. The x\u00b2 and constant 5 terms are polynomial functions; sin(x) is continuous throughout. The source concludes the displayed combination is continuous at \u03c0 using the algebra of continuous functions. Keep the square on x, the minus before sin(x), and the plus before 5."
+      },
+      {
+        "second": 426,
+        "text": "The source concludes sin(x)+cos(x), sin(x)\u2212cos(x) and sin(x)\u00b7cos(x) are continuous throughout. For sin(x)/cos(x), it excludes zeros of cos(x): all odd multiples of \u03c0/2, written x=(2n+1)\u03c0/2 with n an integer. The complete factor (2n+1) multiplies \u03c0/2. Examples in the narration include \u03c0/2, 3\u03c0/2 and \u2212\u03c0/2; even multiples have cosine 1 or \u22121 instead of zero."
+      }
+    ],
+    "reason": "All fifteen unchanged English decoder windows read. Independently checked opening source audio as English. Inspected spread contact sheet and full 170/260/315/426 boards. Notes preserve function-evaluation notation, sum-limit proof, nonzero-denominator conditions, rational domain, signed polynomial/trig example and odd-multiple integer exclusions. No added proof or source-reasoning warning."
+  },
+  "boardCorrections": [
+    {
+      "second": 170,
+      "text": "The source assumes f and g are continuous at x=c. It lists f+g, f\u2212g, fg and f/g as continuous at c, with g(c)\u22600 required for the quotient. Its proof of the sum is lim\u2093\u2192c(f+g)(x) = lim\u2093\u2192c(f(x)+g(x)) = lim\u2093\u2192c f(x) + lim\u2093\u2192c g(x) = f(c)+g(c) = (f+g)(c). The cited reasons are the definition of f+g, the sum theorem for limits, continuity of f and g, and the definition of f+g again. The notation (f+g)(x) means evaluating the sum function, not adding an extra x."
+    },
+    {
+      "second": 240,
+      "text": "The source compares a rational number p/q, with integer p,q and q\u22600, to a rational function p(x)/q(x), where p and q are polynomial functions and q(x)\u22600. The narration explicitly limits continuity of a rational function to its domain. The quotient rule is applied only where the denominator is nonzero; the heading does not remove that restriction."
+    },
+    {
+      "second": 315,
+      "text": "The displayed example is f(x)=x\u00b2\u2212sin(x)+5 at x=\u03c0. The x\u00b2 and constant 5 terms are polynomial functions; sin(x) is continuous throughout. The source concludes the displayed combination is continuous at \u03c0 using the algebra of continuous functions. Keep the square on x, the minus before sin(x), and the plus before 5."
+    },
+    {
+      "second": 426,
+      "text": "The source concludes sin(x)+cos(x), sin(x)\u2212cos(x) and sin(x)\u00b7cos(x) are continuous throughout. For sin(x)/cos(x), it excludes zeros of cos(x): all odd multiples of \u03c0/2, written x=(2n+1)\u03c0/2 with n an integer. The complete factor (2n+1) multiplies \u03c0/2. Examples in the narration include \u03c0/2, 3\u03c0/2 and \u2212\u03c0/2; even multiples have cosine 1 or \u22121 instead of zero."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "0ac9f855aebb34a1d5230d6f738facadc8d3b99134419815c161fb2a4c803a44"
+  }
+}

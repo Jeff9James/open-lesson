@@ -1,0 +1,118 @@
+{
+  "id": "k_EK_jiA6fs",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/humanities/oer-project-big-history/xc3079f0f2dd307e4:what-is-big-history/xc3079f0f2dd307e4:welcome-to-big-history-1-1/v/intro-oer-project-big-history",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/k_EK_jiA6fs.mp4/k_EK_jiA6fs.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T07:36:19.304611+00:00",
+  "audioDuration": 51.5250625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 51525,
+      "text": "who are we we're curious creative connected and we're part of a larger story one that's still unfolding to see where it leads we go back to the beginning all the way back to the origins of the universe of life and of us history is more than the slow march of time done right it asks the big questions how did we get here what connects us what's next big history project join us in the search for big answers"
+    }
+  ],
+  "manifestSha256": "8c759e9deb97bf7720f54a9b4590abc6be38095e3d7fe8422f39a97ef38ac638",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "df2afe9db7d91dfc3c5c4bc3e7bb457dbc63d12a741e7f610ed6c2d559fca623",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "37cda781f733230b5db6938f7a779dd9d63195761a5e2122c5431511016c270e",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "ecadf913bb286e5361023f24624ff906cd6f5dfc317c119b1fdbec6297fec5d7",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "a7bc75d01640ca728a486aca5ecde7c2a9dddb4f9efd38a52128efd2b5ac0539",
+        "reason": "Complete alternative retained. Turbo matches all spoken words without the added music annotation."
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "k_EK_jiA6fs",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/k_EK_jiA6fs.mp4/k_EK_jiA6fs.mp4",
+    "sourceVideoSha256": "7900a1f81268c99b23884221ed5cb43f2c4ff41157908e6db9c6fdcb194122d1",
+    "checkedAt": "2026-11-28T07:36:19.304611+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "37cda781f733230b5db6938f7a779dd9d63195761a5e2122c5431511016c270e"
+    },
+    "retainedTextSha256": "f287b6dd0fa0b1421bbe559cd4d9a4c1741fd24735590f17140943a66ae502ae",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "c0c929d007c6b068e40cb8677069cca71298cf1d7aa2e539fe494c0396cb1abe"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "83b0c584bd23712ffb811f2fac18bcab954187d01ade7b5028572adac39c63bb"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "cac77ec41e32a1018deb755962816326d20a4bcf85216fb405ee44653ee69e67"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "d7e7d996ca9cb0b737a7a8142bc95c423a6f7c768f12dcb5d1213499a20db500"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "72d591d5bbb42c047fe49370c3ffee9ca0b87fac51e89b55ecdf619e02a1a10f"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "4d7785706d82429759ca1ea66cd6da90aaa9ba2a31257d884413fcc5a94e8466"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "fc63a1e4a5993b11b7420ba0f906a2ee645c5077c383d8e78fd1a8bc6cd66ae1"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "b27215104104ebd0eefc11b3266b4f39c2bb91e2f2f910ccb78ae4a6cbc6b5a8"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "887f7f9b5917be48e49174d50041199bbe614d94816a2197d394b69af9315f58"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "9f9e440a9080908fef6cedbf462e167081dc0de620a2b7e97627e8a2dbe4f174"
+      }
+    ],
+    "reason": "Full audio independently rendered and all spoken words compared against the complete turbo output. Ten source frames inspected. Introductory film asks who we are, traces universe and life origins, asks how we got here and what connects us, and names Big History Project. All words retained unchanged, no omitted clauses or technical term changes, no patches. Medium complete alternative retained. No mathematical claims or unsafe demonstration."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "f287b6dd0fa0b1421bbe559cd4d9a4c1741fd24735590f17140943a66ae502ae"
+  }
+}

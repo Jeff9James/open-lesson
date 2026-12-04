@@ -1,0 +1,216 @@
+{
+  "id": "D3r9caYUEh4",
+  "sourceMode": "khan-augmented-transcript",
+  "status": "ready",
+  "sourceUrl": "https://www.khanacademy.org/humanities/constitution-101/x7a03a96a83aa80ff:the-bill-of-rights/x7a03a96a83aa80ff:second-amendment-text-and-history/v/what-did-the-founders-mean-by-a-standing-army",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/D3r9caYUEh4.mp4/D3r9caYUEh4.mp4",
+  "text": "The idea of having a standing army simply means a military force that exists even when we're not at war. So, a standing army is an army that is constituted, and then it's what we have today—an army that's there, ready to fight to defend the country.\n\nThe idea of whether or not to have a standing army is something of a dilemma and was something of a dilemma for the founding generation. Because on the one hand, they viewed it as a potential menace. This is a military force that an oppressive government could use to tyrannize the people. They were very concerned about that. On the other hand, if you don't have a standing army, how are you going to fight off foreign powers that might try to come and either take over the United States or just sort of break off chunks of the country?\n\nWe had the Spanish, who had designs and in fact occupied the state of Florida. And then we had the French, of course, before we bought the Louisiana Territory from them. And even the Russians had designs on the Pacific Northwest. So, the idea that we would not have any sort of a military force that could provide protection from foreign powers, I think, was too much to contemplate.\n\nSo, the Constitution specifically empowers the government of the United States to create a standing army, also a Navy. And very early on in our history, those military forces were in fact created. But then the idea was, \"Well, we're going to need some way to sort of offset this potentially tyrannical power of a standing army and a Navy.\"\n\nAnd basically, the body that will provide that offset or that counterbalance will be militias. Now, \"militia\" is an important word here and has a different meaning now than it did then, and certainly something we can discuss. But the idea was that ordinary citizens would be able to take up arms to resist the federal government, including the standing army that it was empowered to create and did create shortly after ratification of the Constitution.",
+  "sourceResponseSha256": "1f1fc98b6c55d8203c7b7dfff99368b7c77ab809423719b9835bf01d65812310",
+  "videoSha256": "34846938622f6f6a74aefb0a6f8c06a7dd39fb1db4efc4aa222df12985627caa",
+  "audioSha256": "6a9349408621d0db2bbf4358b33dcd3a8033cf2bc721b819a5f06fdf554bbfcc",
+  "audioDuration": 114.5208125,
+  "createdAt": "2026-11-29T18:45:52.655959+00:00",
+  "review": {
+    "fullAudioCompared": true,
+    "framesInspected": true,
+    "sourceTextIsEditedNotVerbatim": true,
+    "reason": "Complete 114.5208125 second independent audio comparison. Source edits Spanish connective and a non-instructional sort-of repetition, with full standing-army dilemma, foreign-power examples, constitutional authority and militia counterbalance discussion retained. All 39 frames at 0-114 seconds every 3 seconds inspected, including speaker, illustrative armies/maps, constitutional quotation and militia illustration. Reader ten-second frames include the constitutional quotation near 70 seconds. Unchanged edited source is labeled as such, with no paragraph timing invented."
+  },
+  "frames": [
+    {
+      "second": 0,
+      "file": "review-000.png",
+      "sha256": "a661285312f79d1805d10ccd1ebbf92798154dd64f542b24605d53c785c0e856"
+    },
+    {
+      "second": 3,
+      "file": "review-003.png",
+      "sha256": "fab03bb3b84a579802dcf8b24ffb480f941d8536a0cedc8dafa2051c14faaf2d"
+    },
+    {
+      "second": 6,
+      "file": "review-006.png",
+      "sha256": "1a517a0addd3ebdc50b8ca6754bf7d178d1873755d23b92de150e4061fbda048"
+    },
+    {
+      "second": 9,
+      "file": "review-009.png",
+      "sha256": "4c8fa70f3f03f2f275e5d102f6ec4044101a0914d1db36025e2587b5fd7123ff"
+    },
+    {
+      "second": 12,
+      "file": "review-012.png",
+      "sha256": "e47ec833618e6549b20e8bd7345b6fd3d94696882dcfa915082c1214855a987a"
+    },
+    {
+      "second": 15,
+      "file": "review-015.png",
+      "sha256": "da5b5a18aab9a72a90816d4442cfa1b153543fe0720c286fe88cda489c1999af"
+    },
+    {
+      "second": 18,
+      "file": "review-018.png",
+      "sha256": "e22d5735a1b8358ad6ec9462d1617f0e66c4cd3443be5e8fad886ade5d8cbac9"
+    },
+    {
+      "second": 21,
+      "file": "review-021.png",
+      "sha256": "14a66a796a74188c980a1139cdece676c977a9d9b1790056811973a80fdaa33d"
+    },
+    {
+      "second": 24,
+      "file": "review-024.png",
+      "sha256": "86f94ea44ec6853f228dae8c8bd764c94f4ae20acfcc22844b162a4469736fca"
+    },
+    {
+      "second": 27,
+      "file": "review-027.png",
+      "sha256": "7e1790c4838e4783ec8aed00f001ce30674f335b5577d4293a25c21a0f382793"
+    },
+    {
+      "second": 30,
+      "file": "review-030.png",
+      "sha256": "0fc7d25c30100298b3ae1df226f72c46ed2d6d82af3b40f66db917de3ff1fd96"
+    },
+    {
+      "second": 33,
+      "file": "review-033.png",
+      "sha256": "d3f436ba3efe68d4f7c94e6c0ef123d943e3556ff96f93359a32728479a3c418"
+    },
+    {
+      "second": 36,
+      "file": "review-036.png",
+      "sha256": "79bf8f3502f301506a50f2735b57fa4cb1c21dc4474ad9be4044329f0dac7076"
+    },
+    {
+      "second": 39,
+      "file": "review-039.png",
+      "sha256": "916c09850140895bf995de6ecb28afa37501a8ac8fcbedf50361f6652014e04d"
+    },
+    {
+      "second": 42,
+      "file": "review-042.png",
+      "sha256": "1a0fabe3a7d93a4ea6f48e78800e5e7c953548bdef87930bcd2cd7aa19cb5a5d"
+    },
+    {
+      "second": 45,
+      "file": "review-045.png",
+      "sha256": "2ab02e2f18c12da848eb64cbc84acdf2accddd3dbfee98645d8a20e16cfa5c16"
+    },
+    {
+      "second": 48,
+      "file": "review-048.png",
+      "sha256": "83e26bfd620e9fe8caf40531f10d1c6ebc3fa57442e45cd547f86bc39ce39643"
+    },
+    {
+      "second": 51,
+      "file": "review-051.png",
+      "sha256": "736ebe46ea045e8eee6db66d1a0b8b26b24760618ca304cc3a98dd026e3a83a8"
+    },
+    {
+      "second": 54,
+      "file": "review-054.png",
+      "sha256": "4fe0cc8c97019b909b1616b3131b19081b36861bb0926be61a9d009252d93ab9"
+    },
+    {
+      "second": 57,
+      "file": "review-057.png",
+      "sha256": "e910638a44645fb273bff1ea925702b3ecb6bf945712715f37208873e97b93e7"
+    },
+    {
+      "second": 60,
+      "file": "review-060.png",
+      "sha256": "c0c7578f2d9f6dc48ebb2ca10a717ab741cb32085202ea9801414acca28aa68a"
+    },
+    {
+      "second": 63,
+      "file": "review-063.png",
+      "sha256": "bd7c630c952646ed1c5c4a014b1b15621f45324c79b97ce570b14fe3eb4fb252"
+    },
+    {
+      "second": 66,
+      "file": "review-066.png",
+      "sha256": "46c4102342bbbf5f33277d4f081981643ac54a21135b7574ec2879347fe69990"
+    },
+    {
+      "second": 69,
+      "file": "review-069.png",
+      "sha256": "89ce8b43133487ae0763d7c0b13bb971d78d897376850fbb7b57e3bc64b1f5ed"
+    },
+    {
+      "second": 72,
+      "file": "review-072.png",
+      "sha256": "31e2e25f132353657a84e0bca8451cd51409ad41e62662810c5c8a73e18e62b6"
+    },
+    {
+      "second": 75,
+      "file": "review-075.png",
+      "sha256": "d3f5ed654c377de51038cb3ba4b7714fb1011550da0cf3c356a82fa1d0eb06ed"
+    },
+    {
+      "second": 78,
+      "file": "review-078.png",
+      "sha256": "f42f3606e35c4a296c11aed28ca65d43148843998ebd977bd320072e042e271b"
+    },
+    {
+      "second": 81,
+      "file": "review-081.png",
+      "sha256": "998800dbde606ad71991a37bcddccce58fa7c2e0ea6ff148e9d73b4b106cdfd8"
+    },
+    {
+      "second": 84,
+      "file": "review-084.png",
+      "sha256": "4b020a7f508f987eb9465e8a4a730ae696c776e4a41de58cf9de64fa55cde2fa"
+    },
+    {
+      "second": 87,
+      "file": "review-087.png",
+      "sha256": "9545d9d77f22139a7538d864e69515166f042b4db41387367865e617a146bd02"
+    },
+    {
+      "second": 90,
+      "file": "review-090.png",
+      "sha256": "621e55f8cb7aacda622c74315e3f1c0f20819f717a178b69029b0ba85d7c79ed"
+    },
+    {
+      "second": 93,
+      "file": "review-093.png",
+      "sha256": "851ba4f9f76ec41aa28ff485f06b7f84805c5138915c5a133863e35ea7a50e4f"
+    },
+    {
+      "second": 96,
+      "file": "review-096.png",
+      "sha256": "f6d3d57ae232d0e4099cb09309ecc76b332f65b986b6e51a5a946ffe25491130"
+    },
+    {
+      "second": 99,
+      "file": "review-099.png",
+      "sha256": "21f522e26b98790507cadf11ad304151a911b866990ed8b3cce7f9f32da8d6e4"
+    },
+    {
+      "second": 102,
+      "file": "review-102.png",
+      "sha256": "8ba0efe8c82538a1d20ddff996a3d95956e7132fcd86fb0fa21add654488f831"
+    },
+    {
+      "second": 105,
+      "file": "review-105.png",
+      "sha256": "5b22189c2a0ab409468e5d09b9721cffd595b777f244cf5bcd2353caff902088"
+    },
+    {
+      "second": 108,
+      "file": "review-108.png",
+      "sha256": "686fa66fb289df975cf62001cc76247f46634867bd23d113009008540bc6e6c0"
+    },
+    {
+      "second": 111,
+      "file": "review-111.png",
+      "sha256": "cfaefaf7d639954991b11f428b388e8b7e70c6932edae1670eefba1366304559"
+    },
+    {
+      "second": 114,
+      "file": "review-114.png",
+      "sha256": "b6e261924c76c94524a404cac6c88c54d58c8a6f26eaf13d4f7bbba42745e78e"
+    }
+  ]
+}

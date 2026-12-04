@@ -1,0 +1,119 @@
+{
+  "id": "HjhjPVcZhRU",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/mh-math-class-4-new/x0aa85301e8a9ef71:fractions/x0aa85301e8a9ef71:simple-fractions/v/cutting-shapes-into-equal-parts-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/HjhjPVcZhRU.mp4/HjhjPVcZhRU.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T16:04:19.400086+00:00",
+  "audioDuration": 69.358,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60473,
+      "text": "is each piece equal to one-fourth of the area of the pie. So we have a pie, and it has one, two, three, four pieces. So it does have four pieces. So is one of those pieces equal to one-fourth of the pie? Well, let's talk about what we mean when we have a fraction like one-fourth. The one in the fraction, the numerator, represents a number of pieces. So here, one piece. One piece of pie, and then the four, when we're talking about fractions, is always talking about the number of equal size. Equal size pieces. So in this case, four equal size pieces. So the question is, is each piece one of four equal size pieces? Let's look at the pie. I think it's pretty clear that these pieces on the end are not equal. They are smaller than the two pieces in the middle. If you love cherry pie, you are not happy about getting this end piece because it is smaller. It is not an equal size piece. So yes, each piece is one out of four pieces. But it is not one of four equal size pieces."
+    },
+    {
+      "startTime": 60473,
+      "endTime": 69358,
+      "text": "therefore it is not one-fourth so our answer is no no no no each piece is not one-fourth or an equal share of the pie"
+    }
+  ],
+  "manifestSha256": "3ae062c236710cf4fa8c738d02a175229ead9efd17ffae7bb2d79a55e7cd6d1c",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "f12c74135d2c84d4e2eb818f9d2148d0c8c157963abe9a043fca08d389808ab0",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "f55ad599670e3d45bf3bdbade22dbfa58149f8763bb10b71aee0da323c1dfaeb",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "cb12db82b6225eb504da826c27cb120943c18ab351c210f1bd9b8121dc1f14f9"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "3ccdb81e6ee94e227bb8cdfd593c5c5544a54ce0b5b21ea783695b6921df6227",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "b6c0c83db06ffad124cfe00490086b7b3598c0702b91b5f9a3168c15345997d4"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "d12042d913ae9fb71915fd0bca37c2d91acb9c5e874263c11f3df991fa223f22"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "363a75ffd82d2f25e3931c2ee456e705c05c31ee2174673630f7ac0269fb0540"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "HjhjPVcZhRU",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/HjhjPVcZhRU.mp4/HjhjPVcZhRU.mp4",
+    "sourceVideoSha256": "331106499e132c02c9925841e5f8298be27f7189c3d6eb0165996c470c1bf655",
+    "checkedAt": "2026-11-26T16:04:19.394419+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "f55ad599670e3d45bf3bdbade22dbfa58149f8763bb10b71aee0da323c1dfaeb",
+      "local-chunk-001.json": "3ccdb81e6ee94e227bb8cdfd593c5c5544a54ce0b5b21ea783695b6921df6227"
+    },
+    "retainedTextSha256": "f3a2afda9ddcbe93423355a892d9cda98978a6e598d8f4d2be4f8b32ac2c2e7f",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "98ae11a3c8940713df66a9327f1ff24476422c977a99d94f0c8a2b11613d17d4"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "78f07b6d64f7819ac4fbbf4fa92b43dda52a8a09696c8a46b2452e5698b88f36"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "80c5c7f84f3dfe232aa107719000611c51dcef23aebef718119a1d6c1f7ae90d"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "bb70977a3adebe2f5b8b113d2b2c08daacc6d71b674c245234c6fabbb7c1f87d"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "b000ff5880bd327b672ea91529075b3f8dad541b206f38c5d825fc8be47a8f0e"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "c8c0db74fa9443f167ddd92d20d5a1bf8900dafb6e4875f50a0a00fafb538bbd"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "87acc2f91a37bfa263c8ff8c85c1666c7d0d4f217d2a24512d108389bcac0e46"
+      },
+      {
+        "second": 68,
+        "file": "review-68.png",
+        "sha256": "8b7935b2eb7c6b4890836552f9a67795894fc422cc16f74796adb64d0a6b988b"
+      }
+    ],
+    "reason": "Both complete turbo outputs read, replacing medium attempt that omitted opening Is. Retained both unused medium attempts. Independent opening36sec and ending34\u201369sec cover source including silence boundary60.473. Eight spreadframes inspected; fractions and equal-size-piece board agree with speech. No independent replacement explanation or correction added."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "f3a2afda9ddcbe93423355a892d9cda98978a6e598d8f4d2be4f8b32ac2c2e7f"
+  }
+}

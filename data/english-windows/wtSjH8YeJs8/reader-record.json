@@ -1,0 +1,171 @@
+{
+  "id": "wtSjH8YeJs8",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/revision-term-1-ncert-math-class-12/x6a634f0b79812b7f:week-1/x6a634f0b79812b7f:determinants/v/adjoint-of-a-matrix",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/wtSjH8YeJs8.mp4/wtSjH8YeJs8.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-23T22:14:17.064153+00:00",
+  "audioDuration": 246.8049375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 58670,
+      "text": "In this video, we'll learn how to find the adjoint of a matrix. Let's take an example. Let's say we have this 3 by 3. We have 2 - 3 5 6 0 4 1 5 - 7. To find the adjoint of this matrix, we'll have to figure out its cofactors. And for cofactors, we'll have to figure out its minors. Now this is the same matrix that we've been playing with over the last few videos. So let's just write down its minors and cofactors. Minors M11 to M33 are as follows. M11 is -20. M21 is -4. M31 is -12. M12 is -46. M22 is -19. M32 is -22. M13 is 30. M23 is 13. And M33 is 18. If you want to double check, you can pause the video and find these values for yourself. All right. Now once we have the minors, we can get to cofactors by multiplying them with signs. And."
+    },
+    {
+      "startTime": 58670,
+      "endTime": 120351,
+      "text": "Either we multiply them with +1 or -1 depending on which element that they correspond to. Top left starts with + and then we alternate. + - + - + - + - + - + We do this by the formula -1 to the power i + j. i is your row number and j is your column number. So let's do that. We flip signs of these four minors -46, -4, -22 and 13. These are our cofactors. We change sign for these four. The remaining stay the same. Now that we have our cofactors, we are ready to find the adjoint. We first put them inside a matrix in this order 1 1 2 3 3 and we then take its transpose. And that's it. Taking the transpose of this matrix gives us the adjoint of this matrix. Let's see how we can take the transpose. We have -20 46 and 30. So this becomes -20 46 and 30. First row becomes first column."
+    },
+    {
+      "startTime": 120351,
+      "endTime": 181281,
+      "text": "4-19-30, 4-19-13, -12, 22, 18, -12, 22, 18. So this is it. This is the adjoint of the matrix that we began with. Let's practice. Find the adjoint of this matrix. 1, 3, 3, 1, 4, 3, 1, 3, 4. Pause the video. Try this yourself. Okay. Let's first find its minors and then cofactors and then the adjoint. So the minors will be as follows. For this one, M11, we have 16-9, that's 7. The next one is M21, that's 12-9, that's 3. Then on bottom left, we have M31. So the minor will be 9-12, that's -3. Let's continue. For M12, we have 4-3, that's 1. M22 that's going to be 4 minus 3 again that's also 1"
+    },
+    {
+      "startTime": 181281,
+      "endTime": 239338,
+      "text": "M32 that's going to be 3-3 this is 0. M13 on top right that's going to be 3-4 that's -1. Then we have M23 this will be 3-3 that's 0. And then we have on bottom right M33 that's going to be 4-3 that's going to be 1. So these are our minus let's put them inside a matrix. We have 7-1-1, 3-1-0, -3-0 and -1. Now let's change signs for these 4 then we'll get our cofactors. So we'll have 7-1-1, -3-1, 0 stays 0, -3, 0 stays 0 and then 1. So this is the matrix from our cofactors. Now we just have to take the transpose we'll get our adjoint. So our transpose is 7-1-1 so 7-1-1-3-1-0."
+    },
+    {
+      "startTime": 239338,
+      "endTime": 246805,
+      "text": "-310 -301 -301 so that's how we find the adjoint of the matrix"
+    }
+  ],
+  "manifestSha256": "813e0fdbda2c835a686b8dfc89f34a6f108e7584a64b248f308b88dd8e5a9b24",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "4d759ed92041836b3a7a0e94cddc5ca10309cc4626f1d934195a1d0951002cc4",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "4a3350f0e1bb0cf9a21552273d208c373fd8c714a4ce7c764f40a8d7830da318",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "0028490d92111686d5f73ea255ddbab9c9992432f61c0ae23942198b96faa6f3"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "3ddcdab769c87ac893d0ae3eb4928453aec918bb2d91c90623c255ddea1f3705",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "4ea4f44e5339279488618d79d152578819c6a6b9ad75b1c4f8c598208406bba7"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "e7ccec8c7a18a78edb519281b16831e091e951c4638b936b1b2fdcc3437abb1d",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "9e1412060050bbe161a48ad36ea50688f63a692ea5ad180770745384b06394d7"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "3430bbc43e97a0c81fa13a693bdceaeb591310573f3c7ecf5011164d2fb8ba4f",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "cf1adad9db1d816133948f8c266909fe8d30c631244c6f20c9b79831ed6adf70"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "637c9afebc2436c8556f1b6f811fd5d9dc4b11b3f96d610b5ba3c74c94356c20",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "67a0d73b38b1f042140fb08417e92b009afaa51f7ac9714e2b84c760530a1d74"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "wtSjH8YeJs8",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/wtSjH8YeJs8.mp4/wtSjH8YeJs8.mp4",
+    "sourceVideoSha256": "0e4c9dd92c1d3da41f3e17c89c13dfd7a4e9c913af83319d4ed47c44eb57819f",
+    "checkedAt": "2026-11-23T22:14:17.055595+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "4a3350f0e1bb0cf9a21552273d208c373fd8c714a4ce7c764f40a8d7830da318",
+      "local-chunk-001.json": "3ddcdab769c87ac893d0ae3eb4928453aec918bb2d91c90623c255ddea1f3705",
+      "local-chunk-002.json": "e7ccec8c7a18a78edb519281b16831e091e951c4638b936b1b2fdcc3437abb1d",
+      "local-chunk-003.json": "3430bbc43e97a0c81fa13a693bdceaeb591310573f3c7ecf5011164d2fb8ba4f",
+      "local-chunk-004.json": "637c9afebc2436c8556f1b6f811fd5d9dc4b11b3f96d610b5ba3c74c94356c20"
+    },
+    "retainedTextSha256": "9798e4c9eede4696ff7a837ca46363dd83e4a7a408aff08e07082e358bf87edc",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "5916c8b019ed16739359f9a3d4e4083319ed2573adcbc30e3a0cb3ab7c270d27"
+      },
+      {
+        "second": 55,
+        "file": "review-55.png",
+        "sha256": "aa733d05afd410e78400a254195f1435199a79acafa6b5638656d80d7195df2b"
+      },
+      {
+        "second": 115,
+        "file": "review-115.png",
+        "sha256": "9d734db6cc0e5b8ed9169c235fcfcd487e89ed04edff84a2586864fcb05c471f"
+      },
+      {
+        "second": 125,
+        "file": "review-125.png",
+        "sha256": "70acf4a51c587a2289fe5f076cb30a52dbc28cd2a48c7829b303aabc790f1517"
+      },
+      {
+        "second": 175,
+        "file": "review-175.png",
+        "sha256": "dbf2b7f84b303e55a00c43df5706cd553819a1c6affcf8acf299de6ac28ed1f6"
+      },
+      {
+        "second": 235,
+        "file": "review-235.png",
+        "sha256": "7120ed162df54e049c33b148cd5c62ea98ab69f41b4aa281bfa78ce8b00887f0"
+      },
+      {
+        "second": 245,
+        "file": "review-245.png",
+        "sha256": "f15a2cbb5312feeac04b963a08d848ae562ac334640501fbfb687bf661768af6"
+      }
+    ],
+    "corrections": [],
+    "reason": "Read all five complete English outputs covering246.8049375seconds. Inspected seven source frames and enlarged125second first worked board and245second final board. Source125second minor labels repeat M31 and M32 with distinct values. Record both source statements without choosing or repairing the labels. Every raw word and interval unchanged.",
+    "sourceConflictNote": {
+      "noChoiceMade": true,
+      "summary": "The first worked example uses the same minor subscripts for different values on its source board. Both displayed statements are recorded below without choosing between them. No minor label, matrix entry or raw transcript word has been silently corrected.",
+      "statements": [
+        {
+          "second": 125,
+          "text": "In the left and middle minor columns, the board writes M\u2083\u2081 = \u221212 \u2212 0 = \u221212 and M\u2083\u2082 = 8 \u2212 30 = \u221222."
+        },
+        {
+          "second": 125,
+          "text": "In the right minor column of the same frame, the board also writes M\u2083\u2081 = 30 \u2212 0 = 30 and M\u2083\u2082 = 10 + 3 = 13. These repeat the earlier subscripts with different values. This note does not choose which labels were intended."
+        }
+      ]
+    }
+  },
+  "boardCorrections": [],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "9798e4c9eede4696ff7a837ca46363dd83e4a7a408aff08e07082e358bf87edc"
+  },
+  "sourceConflictNote": {
+    "noChoiceMade": true,
+    "summary": "The first worked example uses the same minor subscripts for different values on its source board. Both displayed statements are recorded below without choosing between them. No minor label, matrix entry or raw transcript word has been silently corrected.",
+    "statements": [
+      {
+        "second": 125,
+        "text": "In the left and middle minor columns, the board writes M\u2083\u2081 = \u221212 \u2212 0 = \u221212 and M\u2083\u2082 = 8 \u2212 30 = \u221222."
+      },
+      {
+        "second": 125,
+        "text": "In the right minor column of the same frame, the board also writes M\u2083\u2081 = 30 \u2212 0 = 30 and M\u2083\u2082 = 10 + 3 = 13. These repeat the earlier subscripts with different values. This note does not choose which labels were intended."
+      }
+    ]
+  }
+}

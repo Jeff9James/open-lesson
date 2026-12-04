@@ -1,0 +1,270 @@
+{
+  "id": "Yb7GF4R4yts",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/tg-math-class-12-board-exam-revision-with-pyqs/xc31c139d76ecd0b3:integral-calculus/xc31c139d76ecd0b3:definite-integrals/v/u-substitution-exponential-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/Yb7GF4R4yts.mp4/Yb7GF4R4yts.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T17:07:13.666787+00:00",
+  "audioDuration": 378.7306875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 30381,
+      "text": "Let's see if we can calculate the definite integral from 0 to 1 of x squared times 2 to the x to the third power, dx. Like always I encourage you to pause this video and see if you can figure this out on your own. I'm assuming you've had a go at it. There's a couple of interesting things here. The first thing, at least that my brain does, it says I'm used to taking derivatives and anti-derivatives of e to the x, not some other base to the x. We know that the derivative with respect to x of e to the x is e to the x."
+    },
+    {
+      "startTime": 30381,
+      "endTime": 59767,
+      "text": "Or we could say that the antiderivative of e to the x is equal to e to the x plus c. Since I'm dealing with something raised to this particular situation, something raised to a function of x, it seems like I might want to put, I might want to change the base here, but how do I do that? The way I would do that is re-express 2 in terms of e. What would be 2 in terms of e? 2 is equal to e is equal to e raised to the power that you need to raise e to to get to 2. What's the power that you have to raise 2 to get to 2?"
+    },
+    {
+      "startTime": 59767,
+      "endTime": 89987,
+      "text": "Well, that's the natural log of 2. Once again, the natural log of 2 is the exponent that you have to raise e to, to get to 2. If you actually raise e to it, you're going to get 2. This is what 2 is. Now, what is 2 to the x to the third? Well, if we raise both sides of this to the x to the third power, we raise both sides to the x to the third power, 2 to the x to the third is equal to, if I raise something to an exponent, and then raise that to an exponent, it's going to be equal to e to the x"
+    },
+    {
+      "startTime": 89987,
+      "endTime": 118493,
+      "text": "to the third times the natural log of 2. Actually, what I'm going to do, let's just focus on the indefinite integral first, see if we can figure that out. Then we can apply, then we can take, we can evaluate the definite ones. Let's just think about this. Let's think about the indefinite integral of x squared times 2 to the x to the third power dx. I really want to find the antiderivative of this. Well, this is going to be the exact same thing as the integral of, I'll write my x squared."
+    },
+    {
+      "startTime": 118493,
+      "endTime": 149213,
+      "text": "still. But instead of 2 to the x to the third, I'm going to write all of this business. Let me just copy and paste that. We already established that this is the same thing as 2 to the x to the third power. Copy and paste, just like that. Then let me close it with a dx. I was able to get it in terms of e as a base. That makes me a little bit more comfortable, but it still seems pretty complicated. You might be saying, okay, look, maybe u substitution could be at play here. Because I have this crazy expression x to the third times the natural log of 2. But what's the derivative of that? Well, that's going to be 3x squared"
+    },
+    {
+      "startTime": 149213,
+      "endTime": 180969,
+      "text": "times the natural log of 2 or 3 times the natural log of 2 times x squared. That's just a constant times x squared. We already have a x squared here so maybe we can engineer this a little bit to have the constant there as well. Let's think about that. If we made this, if we defined this as u, if we said u is equal to x to the third times the natural log of 2, what is du going to be? du is going to be, it's going to be, well natural log of 2 is just a constant so it's going to be 3x squared times the natural log of 2. We could actually just change the order we are multiplying a little bit."
+    },
+    {
+      "startTime": 180969,
+      "endTime": 208094,
+      "text": "We could say that this is the same thing as x squared times 3 natural log of 2, which is the same thing just using logarithm properties, as x squared times the natural log of 2 to the third power. 3 natural log of 2 is the same thing as the natural log of 2 to the third power. This is equal to x squared times the natural log of 8. Let's see, if this is u, where is du? Oh, and of course, we can't forget the dx."
+    },
+    {
+      "startTime": 208094,
+      "endTime": 239775,
+      "text": "This is a dx right over here. dx, dx, dx. Where is the du? Well, we have a dx. Let me circle things. You have a dx here. You have a dx there. You have an x squared here. You have an x squared here. So really, all we need is, all we need here is the natural log of 8. Ideally, we would have the natural log of 8 right over here. And we could put it there as long as we also, we could multiply by the natural log of 8 as long as we also divide by a natural log of 8. We can do it like right over here. we could divide by natural log of 8."
+    },
+    {
+      "startTime": 239775,
+      "endTime": 268519,
+      "text": "But we know that the antiderivative of some constant times a function is the same thing as a constant times the antiderivative of that function. We could just take that on the outside. It's 1 over the natural log of 8. Let's write this in terms of u and du. This simplifies to 1 over the natural log of 8 times the antiderivative e to the u. That's the u du. This times this times that is du du. And this is straightforward. We know what this is going to be."
+    },
+    {
+      "startTime": 268519,
+      "endTime": 299192,
+      "text": "This is going to be equal to, let me just write the 1 over natural log of 8 out here. 1 over natural log of 8 times e to the u. And of course, if we're thinking in terms of just anti-derivative, there would be some constant out there. Then we would just reverse the substitution. We already know what u is. This is going to be equal to the anti-derivative of this expression is 1 over the natural log of 8 times e. Instead of u, we know that u is x to the third times the natural log of 2. And of course, we could put a plus C there."
+    },
+    {
+      "startTime": 299192,
+      "endTime": 329076,
+      "text": "Now, going back to the original problem, we just need to evaluate the antiderivative of this at each of these points. Let's rewrite that. Given what we just figured out, let me copy and paste that. This is just going to be equal to, it's going to be equal to the antiderivative evaluated at 1 minus the antiderivative evaluated at 0. We don't have to worry about the constants because those will cancel out. So we are going to get, we are going to get 1. Let me evaluate it first at 1."
+    },
+    {
+      "startTime": 329076,
+      "endTime": 359586,
+      "text": "you're going to get 1 over the natural log of 8 times e to the 1 to the third power, which is just 1, times the natural log of 2. Natural log of 2, that's evaluated at 1. Then we're going to have minus it evaluated at 0. It's going to be 1 over the natural log of 8 times e to the, well, when x is 0, this whole thing is going to be 0. Well, a to the 0 is just 1, and a to the natural log of 2."
+    },
+    {
+      "startTime": 359586,
+      "endTime": 378731,
+      "text": "Well, that's just going to be 2. We already established that early on. This is just going to be equal to 2. We are left with 2 over the natural log of 8 minus 1 over the natural log of 8, which is just going to be equal to 1 over the natural log of 8. And we are, and we are done."
+    }
+  ],
+  "manifestSha256": "6020c7d8432999436b100455f0dcd0391de54f9a9cc3b1130770d3fd96a21045",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "467b5d621a5a2b437965fad53b029b259ab23d68e8cfafe6cb780e8fb3045d4d",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "23fe90b284ea8eb2f8a92b052914c96356af2ad18de5c38535fae36d70170f5b",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "13d8ee44cc779015bae8406269ff03425c469efaa13b7720416df26c512d4143"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "d9c59c0a92d1bff37986d175762a3e81910830bda6896d9f2043a2c9b34fcd73",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "87f6f8831b59c9c70245b3c3a0e65e951f53762713f0ffceca493149084562f7"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "e433a8982398bcee2968d3ad4e3273c561145c889a450c29d272343de1bb86b7",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "7377ff145b5bfa0b9fb8f2875b1026b39597e5c1747f1a6051ddba1ce492078f"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "b7ec530cddbd7043483140489d65d982e5a2ee2d6a7bccff1110dcb47f611d4c",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "ee069f44c8250a6617643417c9393ecfe034a2705a69f620cbb06be613a809fb"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "66ff4c52bb8d272bc1757d4a3a6ab369fb45c576fbfe0e548bbd4041ab84fbe8",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "da15e1a814dc9b805869b4fe451ad043b0bb5ac59d8015f1b686058b2b2c79c9"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "ebd2a2f144eabb3f7382b13813f0581b3b9754211335331448db74d1fe84d043",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "726a243a81f64f696fc8b1e397e48536701340c47ab82e93acdd68d6981e0a4e"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "891d6924af5d71e203f0d76abacf7402ad0f59d4be8a648e78a0cd3aa35d100f",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "cf3b1ae5084fc3ff50cba6f9942d81cb203c7270fda4e2943b913b75cfdf5f45"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "760b31ed30db48985c04163497e9c32306ef77a927caa505b473b5125abd6717",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "787077749499f2ca7b62467e20352c9a57187ac115c915a0fed254b6dae7cb7b"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "373d7c8953197f7b9784134049d823de59b3ccdfe7c557d545ae5e578189b984",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "11bcb82731bb718ede0e07a8a59d9b44d195ad19347dd07aa73f013dc9abfe63"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "4a46eea276b8210f82668aac2ccfb312d019c82c60977129671bd668e5815940",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "f2f5fe4af31ea4894c9f255c9520e74598a0fafac5cbd9a0d8b222f4c35ae77f"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "35adc4eaffb10dfba6d3d64fae659e39ca17e56b54d236326450deb06c5b9829",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "e0fa004fa8b842b36a626f89fe265c6ffad445e4e3a8082f13d5911ef6cbfcd9"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "9ca5e29d699a676293bc149a8c7014ba8716d337db4e58808488235b1ffbef16",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "57d6ba1298e1f9a6c30eac0c2f6907fce25bc33f025fe5faffd678e89f2802c3"
+      },
+      {
+        "rawFile": "local-chunk-012.json",
+        "rawSha256": "929b2d4c4d3c8f11ec9345be643ce298f48d9cd34323269509337b61dabfe121",
+        "audioFile": "chunk-012.wav",
+        "audioSha256": "96fe89c7f78492c924f21856fe82865f19d9334069260043266e884e1a0d2a4f"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "Yb7GF4R4yts",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/Yb7GF4R4yts.mp4/Yb7GF4R4yts.mp4",
+    "sourceVideoSha256": "965bb83512308bd04447a5577a6cda8997f88aae3ea4e75461b22a9925575b90",
+    "checkedAt": "2026-11-24T17:07:13.651861+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "23fe90b284ea8eb2f8a92b052914c96356af2ad18de5c38535fae36d70170f5b",
+      "local-chunk-001.json": "d9c59c0a92d1bff37986d175762a3e81910830bda6896d9f2043a2c9b34fcd73",
+      "local-chunk-002.json": "e433a8982398bcee2968d3ad4e3273c561145c889a450c29d272343de1bb86b7",
+      "local-chunk-003.json": "b7ec530cddbd7043483140489d65d982e5a2ee2d6a7bccff1110dcb47f611d4c",
+      "local-chunk-004.json": "66ff4c52bb8d272bc1757d4a3a6ab369fb45c576fbfe0e548bbd4041ab84fbe8",
+      "local-chunk-005.json": "ebd2a2f144eabb3f7382b13813f0581b3b9754211335331448db74d1fe84d043",
+      "local-chunk-006.json": "891d6924af5d71e203f0d76abacf7402ad0f59d4be8a648e78a0cd3aa35d100f",
+      "local-chunk-007.json": "760b31ed30db48985c04163497e9c32306ef77a927caa505b473b5125abd6717",
+      "local-chunk-008.json": "373d7c8953197f7b9784134049d823de59b3ccdfe7c557d545ae5e578189b984",
+      "local-chunk-009.json": "4a46eea276b8210f82668aac2ccfb312d019c82c60977129671bd668e5815940",
+      "local-chunk-010.json": "35adc4eaffb10dfba6d3d64fae659e39ca17e56b54d236326450deb06c5b9829",
+      "local-chunk-011.json": "9ca5e29d699a676293bc149a8c7014ba8716d337db4e58808488235b1ffbef16",
+      "local-chunk-012.json": "929b2d4c4d3c8f11ec9345be643ce298f48d9cd34323269509337b61dabfe121"
+    },
+    "retainedTextSha256": "7a0a8c7a408cf18edd843694bdc41cc04262f6b328be536e7585e79288d2a61d",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "4eb107ff2f749ef1e79d2cc245afb30958e7a865a0cc99f2c3ef33c7cb0addac"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "17c020194a0beef2b48279522ff748fa67925f200a85dc761be6c0003397bb74"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "7af5bc8eb88b9424a1b908616c2b0250708029a8b762007e69dfae222c34c886"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "40d287d2918da706287eaa50c4d372677f4d8950ffbfcf940db91ece29f39153"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "2516e5b792115738b33f9801709c1407ee520d159711b6b25a196acb85e9bc25"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "7fcead98f011282ba3fa14d724d2c1329acc40bd97b9eb9bea176a751ff343e4"
+      },
+      {
+        "second": 378,
+        "file": "review-378.png",
+        "sha256": "0150b0d4100eaf541cb02158d5a0283dadc8f3f1e5db1bea671deb2ee8f7a92f"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 120,
+        "text": "The problem is the definite integral from x=0 to x=1 of x\u00b2\u00b72^(x\u00b3) dx. The entire x\u00b3 is the exponent of 2. The board rewrites 2^(x\u00b3)=(e^(ln 2))^(x\u00b3)=e^(x\u00b3 ln 2). This preserves the exponent grouping that is only spoken in words in the raw transcript."
+      },
+      {
+        "second": 240,
+        "text": "The substitution on the board is u=x\u00b3 ln 2, with du=3x\u00b2 ln 2 dx=x\u00b2(3 ln 2)dx=x\u00b2 ln(2\u00b3)dx=x\u00b2 ln 8 dx. The log applies to 2\u00b3 in ln(2\u00b3), not to a cube of ln 2. The integral is multiplied by ln 8 inside and by 1/(ln 8) outside to leave its value unchanged."
+      },
+      {
+        "second": 378,
+        "text": "The completed board gives the indefinite integral as (1/(ln 8))\u222be^u du=e^u/(ln 8)+C=e^(x\u00b3 ln 2)/(ln 8)+C. For the original x bounds 0 and 1, it then evaluates e^(ln 2)/(ln 8)\u2212e\u2070/(ln 8)=2/(ln 8)\u22121/(ln 8)=1/(ln 8), the boxed answer. All denominators are the natural logarithm of 8."
+      }
+    ],
+    "reason": "Read all thirteen complete raw English windows covering 378.7306875 seconds. Independently inspected opening source audio as English. Inspected seven spread frames and full120/240/378 boards. Separate source-board notes preserve exponent grouping, natural-log arguments, differentials and evaluation at original bounds. Raw words unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 120,
+      "text": "The problem is the definite integral from x=0 to x=1 of x\u00b2\u00b72^(x\u00b3) dx. The entire x\u00b3 is the exponent of 2. The board rewrites 2^(x\u00b3)=(e^(ln 2))^(x\u00b3)=e^(x\u00b3 ln 2). This preserves the exponent grouping that is only spoken in words in the raw transcript."
+    },
+    {
+      "second": 240,
+      "text": "The substitution on the board is u=x\u00b3 ln 2, with du=3x\u00b2 ln 2 dx=x\u00b2(3 ln 2)dx=x\u00b2 ln(2\u00b3)dx=x\u00b2 ln 8 dx. The log applies to 2\u00b3 in ln(2\u00b3), not to a cube of ln 2. The integral is multiplied by ln 8 inside and by 1/(ln 8) outside to leave its value unchanged."
+    },
+    {
+      "second": 378,
+      "text": "The completed board gives the indefinite integral as (1/(ln 8))\u222be^u du=e^u/(ln 8)+C=e^(x\u00b3 ln 2)/(ln 8)+C. For the original x bounds 0 and 1, it then evaluates e^(ln 2)/(ln 8)\u2212e\u2070/(ln 8)=2/(ln 8)\u22121/(ln 8)=1/(ln 8), the boxed answer. All denominators are the natural logarithm of 8."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "7a0a8c7a408cf18edd843694bdc41cc04262f6b328be536e7585e79288d2a61d"
+  }
+}

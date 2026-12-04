@@ -1,0 +1,140 @@
+{
+  "id": "A11JvQ0Emnw",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/grade-4-science-pakistan-national-curriculum/xd6642c7f392cd435:plants-structure-and-function/xd6642c7f392cd435:parts-of-plants/v/functions-of-stem-leaf-and-roots-in-transport-of-water-in-plants-introductory",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/A11JvQ0Emnw.mp4/A11JvQ0Emnw.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-27T02:18:50.670586+00:00",
+  "audioDuration": 149.165,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60560,
+      "text": "The Plant Transport System How Roots, Stems and Leaves work together Hello everyone! Have you ever thought about how water and food move inside a plant? Plants have their own transport system that works non-stop. Today we will learn the parts of this system and what each one does. Let's firstly look at the transport system of a plant. A plant's transport system has three main parts. Roots, Stem and Leaves. Together they help move water, nutrients and food throughout the plant. So a question. Can you name any part of the plant that helps move water or food? Correct! Roots, Stems or Leaves. Now let's look at roots taking in water. Roots absorb water and nutrients from the soil. They also anchor the plant firmly"
+    },
+    {
+      "startTime": 60560,
+      "endTime": 119447,
+      "text": "so it doesn't fall. The water collected by roots is the first step in a transport system. Now let's look at the stem carrying water and food. The stem works like a pipeline. It moves water and nutrients from the roots. It also carries food made by the leaves to other parts of the plant. Let's take another question. Why do you think the stem is important for transport? Correct! Because it carries water and food around the plant. Now let's see how leaves make food. Leaves make food for the plant through photosynthesis. They use sunlight, carbon dioxide and water. After making the food, the leaves send it through the stem to the rest of the plant. This makes the leaves an important part of the transport system too. Let's do a fun recap."
+    },
+    {
+      "startTime": 119447,
+      "endTime": 149165,
+      "text": "The plant transport system consists of roots, stem and leaves. Roots absorb water and nutrients. The stem carries water and food throughout the plant. And leaves make food and send it to the other parts. All three work together to keep the plant alive and healthy. Good job everyone on learning the plant transport system."
+    }
+  ],
+  "manifestSha256": "d011ecb74a5404b06f5a4a740442304b3069edfcc200bbb7812937c68ca98724",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "5fdadf2f23de2cf7ff4afb4483c1a447d98bff491e650a2baf30f1f746363177",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "9bf19dceacb18536f67bcf40f17f65ea50100c59faca4e9662cbd0b63996eaef",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "6df33be202f6e97d3e6b408ae6c757e2cd7cb01238b5867c467c86686ba9ced1",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "db87bdf527b19e2b6a488dc624646276eeada75cd4ed798d8bd9155f573ec167",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "88c81de8fb12ab4fe0de1bd28024fa1d58e980c9a31a4307860e423286596915",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "dca69171b6cd1646d9d91d714cff9f8ab81657068484f3faf833c7bc59b268bb",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "1f28bcdd5206c0879ab2b32476386e7ae7a03d3d241d4e378053bbd1e4508b99",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "be50c1261a02939aba9b0ab305a079fe7519518735bce8dbbc848206e69eee18"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "A11JvQ0Emnw",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/A11JvQ0Emnw.mp4/A11JvQ0Emnw.mp4",
+    "sourceVideoSha256": "b2f048d320c1c31d50d93fc29df6f32a6c37ef6d0d85c9e26095beee7d5adf14",
+    "checkedAt": "2026-11-27T02:18:50.668884+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "9bf19dceacb18536f67bcf40f17f65ea50100c59faca4e9662cbd0b63996eaef",
+      "medium-chunk-001.json": "db87bdf527b19e2b6a488dc624646276eeada75cd4ed798d8bd9155f573ec167",
+      "medium-chunk-002.json": "dca69171b6cd1646d9d91d714cff9f8ab81657068484f3faf833c7bc59b268bb"
+    },
+    "retainedTextSha256": "9838c30247b0637a52a50b6373329571d6f196a487f045ff0fa8567e27431288",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "7bca0e5a1058799e2f115c52352b07a57d42d9ef459421a8721f68aefb5d69e9"
+      },
+      {
+        "second": 18,
+        "file": "review-18.png",
+        "sha256": "41a113e3c65a1baedfa6dd857cb8b4b3275fb79e21460679b576b69febe083e0"
+      },
+      {
+        "second": 36,
+        "file": "review-36.png",
+        "sha256": "c91e07d1584efb69242bd294c5a406d33be4415c39dffe8ad1a2e31f87bc36f7"
+      },
+      {
+        "second": 54,
+        "file": "review-54.png",
+        "sha256": "604dc4f71b3c01e36990d4d95482e1cc2b13025ed964dd5a9c4e2035e5142c95"
+      },
+      {
+        "second": 72,
+        "file": "review-72.png",
+        "sha256": "55a723b66ad2f0eef33e077bea4ba68451e18c3d6eb327f5c21c0d1f67181cc5"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "80d9f9e75fa6450a4992d842f577aae4d9a84127efb76f34e46a483fd07244c7"
+      },
+      {
+        "second": 108,
+        "file": "review-108.png",
+        "sha256": "b591280b5bc32eab3eb90b282e4d42d658ac137b607d79ee0c6565786bf7222d"
+      },
+      {
+        "second": 126,
+        "file": "review-126.png",
+        "sha256": "a51382b775eeff14c3417a2a39865eb98bbc6af4fbf3ca100e018d4480670e68"
+      },
+      {
+        "second": 148,
+        "file": "review-148.png",
+        "sha256": "9032de8fb25c417dd17489bba0017619a9b0bd78a67f690033da5bc39fdf9ddd"
+      }
+    ],
+    "reason": "Full independent source audio000001002 reviewed, nine source frames and final148 inspected. Complete turbo000 and medium001002 match source plant transport explanation, roots taking water/nutrients and anchoring, stems carrying water/food, leaves photosynthesis, recap and farewell. Turbo expands contraction only; medium000 drops future tense, retained unused. Source grammar first step in a transport system retained. No text patches. Source explanation attributed, not independently validated."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "9838c30247b0637a52a50b6373329571d6f196a487f045ff0fa8567e27431288"
+  }
+}

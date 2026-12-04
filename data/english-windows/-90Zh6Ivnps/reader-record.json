@@ -1,0 +1,181 @@
+{
+  "id": "-90Zh6Ivnps",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/tesda-foundational-skills-bridge-program/x322e07246fdeb08b:literacy-2b/x322e07246fdeb08b:explain-written-workplace-instructions/v/explain-written-workplace-instructions",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-90Zh6Ivnps.mp4/-90Zh6Ivnps.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T12:04:10.004391+00:00",
+  "audioDuration": 250.2186875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59834,
+      "text": "For this lesson, we will be explaining written workplace instructions so that you can say each step in your own words. Let's assume Loretta cleans the treatment room of a clinic in Lokban. On the wall is a printed procedure with five numbered steps. Reading the words is one thing. Doing them right is the job. That is why, by the end of this video, you can read any written work instruction and say each step in your own words. Now let's use a test that works on any instruction. Can you say it in your own words? Read one step, then say it in your own words. If you can say it plainly, good, you understand it. If you cannot, read the step again, this time, slowly. Now let's assume we are cleaning an examination bed, and these are the steps. One, put on disposable gloves."
+    },
+    {
+      "startTime": 59834,
+      "endTime": 119558,
+      "text": "Two, wipe the bed with warm soapy water. In order for Loretta to remember this step, she tries to say it in her own words. Clean off the dirt with soap first. Three, spray the bed with disinfectant. Then four, keep the surface wet for three minutes. And again, in order for Loretta to remember this, she tries to say it in her own words. Spray, then let it sit wet for three full minutes. Then step five, wipe the bed dry with a clean cloth. Now, if you were to say this in your own words, to remember it, how would you say it? You would probably say something like, dry the bed with a cloth that is clean. Now, the order. Remember from the previous steps that this should be the order. One, gloves."
+    },
+    {
+      "startTime": 119558,
+      "endTime": 179669,
+      "text": "2. Soap, 3. Spray, 4. Wait, then 5. Dry. Now, why does soap come first before the spray in steps 2 and 3? It's because disinfectant kills germs on the clean surface, not on the dirty one. If we try to swap these steps, the cleaning procedure becomes wrong. That's why, once more, we say the correct order out loud. Gloves, soap, spray, wait, then dry. Now, here is the trap. Reading fast and missing a small word. Missing one is rusty reading, not entirely failure. The fix is a slower second read. Words like only, except, before, after, and at least, change the whole step. Remember step 4 from previous examples?"
+    },
+    {
+      "startTime": 179669,
+      "endTime": 240483,
+      "text": "It says, wait for three minutes, which means three full minutes, not a spray and a quick wipe. Now your turn, with new words. A sorry sorry store's closing checklist. One line says, turn off all the lights except the light above the door. Which light stays on? The light above the door. The small word except keeps it on. Now a recap of the words that we have learned for this video. A procedure is a set of steps done in order. A checklist is a task list you tick one by one. Small words like only and at least carry the rule. You learned in this video to say each step in your own words, keep the steps in order."
+    },
+    {
+      "startTime": 240483,
+      "endTime": 250219,
+      "text": "and watch the small words. That is how the words on the wall become a job done right."
+    }
+  ],
+  "manifestSha256": "0ae5b473f9b1e43d00a5963072bea7a7abba335e173d1aed1c5c6ae1efb3de80",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "6c1cd0d8e21f3e74e581009b9da1f576e8487c897f85619f8d4850f95bfb7c61",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "c18f6c36cbf2e5122696b87305f49a293461eb014dc26e343e60a4c61f85a9d3",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "d472983d04bf3a542350db7d279826f70553e90eecea22b449a861b2950ea3e6"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "e91e6b4f0fe55dd68166b49c4b3ebcc1ff25e57e5d5862f272190cd2eb15e08f",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "511a1a6447388eb5d1d7df0453068bc251fc615ad0d8a90b6623044aedce1112"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "6139a00b0c026fe91690d819e78bc3c1361dc81b10710f6edb58e3b1cb1ac37c",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "1fd8304766c829651c99a6c0cc568db3f42b901bb308f94e0f0f6c8116fc4e8f"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "a30b81b3bf2c2d6b53da5d4d4f7ba0bd6cf1b4af37c0f060fa5f443793405310",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "bd6cdda639831d45f18b765ac1162a89836de8a4cae7c84d321cbbb6b62ac786"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "cced93782405ed551329c697111e1ab0fe90c7839c3b6330b776dfe6217dc26e",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "b27e277868e61103c0cc28248174a2580b3843afb6dc56536dbc2129d6f417d1"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-90Zh6Ivnps",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-90Zh6Ivnps.mp4/-90Zh6Ivnps.mp4",
+    "sourceVideoSha256": "a6f4a3f1d559a1912b54b30317682762483e232f492b96ade246e51bff6f6c84",
+    "checkedAt": "2026-11-25T12:04:09.998151+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "c18f6c36cbf2e5122696b87305f49a293461eb014dc26e343e60a4c61f85a9d3",
+      "local-chunk-001.json": "e91e6b4f0fe55dd68166b49c4b3ebcc1ff25e57e5d5862f272190cd2eb15e08f",
+      "local-chunk-002.json": "6139a00b0c026fe91690d819e78bc3c1361dc81b10710f6edb58e3b1cb1ac37c",
+      "local-chunk-003.json": "a30b81b3bf2c2d6b53da5d4d4f7ba0bd6cf1b4af37c0f060fa5f443793405310",
+      "local-chunk-004.json": "cced93782405ed551329c697111e1ab0fe90c7839c3b6330b776dfe6217dc26e"
+    },
+    "retainedTextSha256": "ed16c1b282706ace16f06d4bffe0a32bc6b192e2db97e692294de9d688d7737d",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "919e09fd26308dcac7cf90469002e54572542fd953ffffda134c6007efcc0095"
+      },
+      {
+        "second": 25,
+        "file": "review-25.png",
+        "sha256": "b97b74cee6714e16fbaebf401ea5a7b1a6757ee5c3bc3c31d3269ceefa27c7fd"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "00295d9e9085c40746a7930d72e7955e99e9eb20a474dddee4fc91d7c92f6933"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "087ddd590626b09236c069142706f1b6896ae828621579cce0912246a2422727"
+      },
+      {
+        "second": 100,
+        "file": "review-100.png",
+        "sha256": "5ba4461af6d7eb969538f717e7bed445ee1b7bfbe0792cd5e7737c4ccc05b652"
+      },
+      {
+        "second": 125,
+        "file": "review-125.png",
+        "sha256": "f89b0a17930faf1dd4577749094172887bbfd86e2ebf9fecca799863974ff098"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "c511a8091efeda71535d19e36329ed27c7e730786b8310348de391034b8168ce"
+      },
+      {
+        "second": 175,
+        "file": "review-175.png",
+        "sha256": "c57d10e873317511bd93a397c8d3c80222fdf0e4f32a7eb92167c18f19a14e27"
+      },
+      {
+        "second": 200,
+        "file": "review-200.png",
+        "sha256": "3193c9b7ed671f1c03a494ca0481daf86d12d2953185bbca86a68b9b13a462c4"
+      },
+      {
+        "second": 225,
+        "file": "review-225.png",
+        "sha256": "ebd14e20215de41fbc1ad968f5bf6d7be5f26f6df192810f9e201779fe280491"
+      },
+      {
+        "second": 249,
+        "file": "review-249.png",
+        "sha256": "6e77b9bc85e6fa5b00604d991bf19773b20076d741bd886c1c8a58df94b64b00"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 100,
+        "text": "The clinic-cleaning sequence and three-minute wet time are the fictional reading exercise used in this literacy lesson. The recording contrasts disinfectant action on clean and dirty surfaces to explain its example order. These statements are attributed to that example, not a general clinical-disinfection protocol or a universal contact time."
+      },
+      {
+        "second": 200,
+        "text": "The pictured sign is a sari-sari store closing checklist. Its second item says to turn off all the lights except the light above the door. The exception leaves that light on. The raw recognition sorry sorry remains unchanged."
+      }
+    ],
+    "reason": "All5complete unchanged English windows read. Independent language enp0.998787.11spreadsourceframes inspected and fullsize100200. All4internal boundaries detected source silence. Parent17:33approved attribution100 and ordinary source-text200notes;rawunchanged,no replacementclinicalclaims."
+  },
+  "boardCorrections": [
+    {
+      "second": 100,
+      "text": "The clinic-cleaning sequence and three-minute wet time are the fictional reading exercise used in this literacy lesson. The recording contrasts disinfectant action on clean and dirty surfaces to explain its example order. These statements are attributed to that example, not a general clinical-disinfection protocol or a universal contact time."
+    },
+    {
+      "second": 200,
+      "text": "The pictured sign is a sari-sari store closing checklist. Its second item says to turn off all the lights except the light above the door. The exception leaves that light on. The raw recognition sorry sorry remains unchanged."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "ed16c1b282706ace16f06d4bffe0a32bc6b192e2db97e692294de9d688d7737d"
+  }
+}

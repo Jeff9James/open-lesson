@@ -1,0 +1,229 @@
+{
+  "id": "2xL3WP6CDPU",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/inorganic-chemistry-essentials-class-12/x394d65b18d218904:the-d-block-elements/x394d65b18d218904:the-transition-elements-d-block/v/ionisation-enthalpies-of-transition-elements",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/2xL3WP6CDPU.mp4/2xL3WP6CDPU.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T13:41:55.935440+00:00",
+  "audioDuration": 274.5634375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 61188,
+      "text": "In this video, we will find out the trends in the ionisation enthalpies of transition elements. We know that, in general, ionisation enthalpy increases as we move across the periodic table. Something similar happens in the case of transition elements as well. With increase in nuclear charge and with the electrons getting successfully filled, the ionisation in general for transition metals show an increasing trend, as you can see here. However, there are a few exceptions. For example, vanadium and chromium show slightly lower values than their predecessor. Similarly, towards the end of the series, cobalt, nickel and copper also show slightly decreasing values of ionisation enthalpy. But again, you can see that the variation is not very drastic or as significant as we observe in the case of S or P block elements. So in general, although we can say that the ionisation enthalpy values increase along a period."
+    },
+    {
+      "startTime": 61188,
+      "endTime": 119234,
+      "text": "The trend as such you can see is erratic or irregular. Further, you can see that in the first series, Zinc has the highest ionization enthalpy. And it's not as unique to Zinc. Zinc, Cadmium and Mercury all have highest values of ionization enthalpies in their respective series. And this is because of the completely filled D10 electronic configuration. As we need to provide more energy to break this stable arrangement, the ionization enthalpies of these elements is very high. Let's now look at the trends in the second and third ionization enthalpies. Here again we can notice a couple of interesting things. Firstly, when you compare the first ionization enthalpies with the second and third, you can see that the magnitude of increase in the values of second and third ionization enthalpies is much larger or much higher than the first ionization enthalpies. if you look at the second ionization therapy values."
+    },
+    {
+      "startTime": 119234,
+      "endTime": 180875,
+      "text": "you will see that Chromium and Copper have abnormally higher values than we would normally expect. I mean if you look at the values here you can see that they definitely stand apart from the rest of the elements in the series, right? Similarly if you look at the third ionization enthalpy values, here again we'd note an exceptionally high value in the case of manganese. Now can you figure out the reason behind these exceptions? Well let me give you a clue. All you need to do is simply look at their electronic configurations. Okay? So keeping that in mind pause the video and try to find out the answer. So as I said it all comes down to the electronic configuration. Now if you look at chromium we know that the electronic configuration of chromium is argon 3d5 4s1 and when it loses one electron it gets a very stable electronic configuration which is 3d5. So that means to form Cr2+ ions we need to disturb a highly stable state here and that's not very desirable for chromium."
+    },
+    {
+      "startTime": 180875,
+      "endTime": 237449,
+      "text": "Similarly, in the case of copper, Cu+ gives it a very stable configuration where it has completely filled d10 orbitals. It's not very excited to form Cu2+ ions because that again disturbs this stable arrangement. And this is why we need to provide more energy to break these stable electronic configurations, which is the reason that their second ionization enthalpy values are substantially higher. We can extend the same logic to manganese as well. In the case of manganese, Mn2+ to Mn3+ transition demands a high supply of energy. This is because manganese is forced to move from a highly stable 3d5 electronic configuration to a less stable state which is 3d4. As a result, the third ionization enthalpy value of manganese is very high. So that majorly covers what we need to know about the trend in the ionization enthalpy values."
+    },
+    {
+      "startTime": 237449,
+      "endTime": 274563,
+      "text": "Now, we know that ionization enthalpy values are closely related to the stability of the oxidation states. A high value of ionization enthalpy would mean that that particular oxidation state is not really favored. For example, the third ionization enthalpy value of copper, nickel, and zinc is very high. And this means that it is generally difficult for these elements to form +3 oxidation state. But once again, in d-block elements, it would be wise not to make any generalizations like that. Instead, let's learn more about oxidation states in the next video."
+    }
+  ],
+  "manifestSha256": "cb83d86738cd4de6ff795594b5f43fd7983d66bd436b9a1c960cc0e2c160c38e",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "339a08eb24fed98b4f45f0c74785bc4e12eac33b73e49678edffccf3eb2cd4cc",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "ad74b9b6f419cfd7fff3bfdfcce8f63927239373ed3ff563bd5559cbac750e05",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "3ed9823a96b5c36e8ecbaca31c494a643bd1c060fd116f9682760bd7262fbf28"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "0293cf39c8705bb9d939ccc7dc85f484bc91aa0c6be9ffd3f25fd3afb23202e0",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "7cb08943403e9f12e4ea9ad0d77191894967ee6f9629c6f0a2d54e1c7c8b7511"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "9f00de90d704d55ced6e04b8cb5d625c59395f5a3b25d4b5658854470b5aa064",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "6833b6c3f8aa1cc3f814e81ea449538bde1e369c8b48b2be94e308a69978dbc8"
+      },
+      {
+        "rawFile": "medium-chunk-003.json",
+        "rawSha256": "cabd85841979d11a88b59e10afd2473d16488b5742ebe00130895e4af3597044",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "cf6a28b0376b1da812399676cd5ea31603e22939a10a57ca670d982f77bffbfd"
+      },
+      {
+        "rawFile": "medium-chunk-004.json",
+        "rawSha256": "d8796b5739da47eb8de11a4e5e2906e1db73d4fa3db7fc181aba4f5cc2853baf",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "be764c1707d997e862c67535204d22da6add89ac7dc76c29cf05bc19811a3d77"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "09fa0a80852591e965543c0c4a3c4b84db5132f14165e2ef09fe5f70438b2add"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "8a0cc44ae55a761723e2d1357d147dc5cd5c6faed82ff17e1f63e50c444634da"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "2xL3WP6CDPU",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/2xL3WP6CDPU.mp4/2xL3WP6CDPU.mp4",
+    "sourceVideoSha256": "f5bebe9ca2759d53a97582f235ae5acec7bed477f9bed678b4cd4e919a51eb42",
+    "checkedAt": "2026-11-26T13:41:55.928070+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "ad74b9b6f419cfd7fff3bfdfcce8f63927239373ed3ff563bd5559cbac750e05",
+      "medium-chunk-001.json": "0293cf39c8705bb9d939ccc7dc85f484bc91aa0c6be9ffd3f25fd3afb23202e0",
+      "medium-chunk-002.json": "9f00de90d704d55ced6e04b8cb5d625c59395f5a3b25d4b5658854470b5aa064",
+      "medium-chunk-003.json": "cabd85841979d11a88b59e10afd2473d16488b5742ebe00130895e4af3597044",
+      "medium-chunk-004.json": "d8796b5739da47eb8de11a4e5e2906e1db73d4fa3db7fc181aba4f5cc2853baf"
+    },
+    "retainedTextSha256": "a9055606de2be68ab64dd0291da1ddfb0c9727446be968800c187b9620a34340",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "cfde8cde90e1b555d96730cf243aacf0ca9c318a690221d12d0b0f31f9112898"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "b93792fff478259ef72eb3f0fbd6b3b0892abbb7663e3bc1adbe5c8cb7298106"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "12adb4a69d90e1e6824e7bbb6eba8ba39583fe27e9872f5f6d2d3085a1c46cf0"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "949a2290b205ec14d1ab2a85c59b70c72a9289e14440f282b172c2f66b97b4a9"
+      },
+      {
+        "second": 80,
+        "file": "review-80.png",
+        "sha256": "c71d5ed4b3eea5c9c00b3c7068a612743c8730ab179a0c5983d6383cdfdcd4c7"
+      },
+      {
+        "second": 100,
+        "file": "review-100.png",
+        "sha256": "b311b5557660ccaffb472da0fe96a363e9c424ba36d78daac7f3251bb8f7153d"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "2bdd4f896f34d1741d37d247af2526955b2f6369fb7840d23187a2d401f98c25"
+      },
+      {
+        "second": 140,
+        "file": "review-140.png",
+        "sha256": "9ad88e8506c94ea6d50279c4c77affe91a42f3eb388cef3c24842712b2af5f7d"
+      },
+      {
+        "second": 160,
+        "file": "review-160.png",
+        "sha256": "32756688b1cad9f1d58a86352322a00845c2bc1d19497b4238e18d861c662487"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "c02486915d152c624ee3c79850f2ffeb67966e4f9f2ca29a23141825ef3c5309"
+      },
+      {
+        "second": 200,
+        "file": "review-200.png",
+        "sha256": "15ac865354e91612641afc3faf24dbb50eb322de1ceeaf3bb127d7f2d58a7c47"
+      },
+      {
+        "second": 220,
+        "file": "review-220.png",
+        "sha256": "4670be0135414d89efc5c511640df4b952b31573b92a90505ae449ee65feb5e8"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "eaf887618e3d6bec3e6a421072ea9c05d64aa688be94197a98d4347074512c3d"
+      },
+      {
+        "second": 260,
+        "file": "review-260.png",
+        "sha256": "1bf4fa6814740c7b48f169d0ef762e44b23b34e8b4da2801619a62063649af84"
+      },
+      {
+        "second": 274,
+        "file": "review-274.png",
+        "sha256": "1c08307eefe3fc100ca7192d102eb764008caac93f16fb8ee4e536542b09988c"
+      }
+    ],
+    "sourceConflictNote": {
+      "attributionOnly": true,
+      "noChoiceMade": true,
+      "summary": "These are frame-cited source-board reading notes, not replacement chemistry or an error claim about the lesson. Automatic recognition can mishear technical words: the raw text includes therapy where the source audio says enthalpy, and electrons getting successfully filled where the source says d electrons getting successively filled. Raw outputs remain unchanged.",
+      "statements": [
+        {
+          "second": 200,
+          "text": "The source board is titled Ionisation enthalpy of transition elements. Its table uses first, second and third ionisation rows in kJ/mol. The second row boxes Cr 1592 and Cu 1958; the third row boxes Mn 3260. These are displayed source values, separate from the automatic text."
+        },
+        {
+          "second": 200,
+          "text": "The source writes Cr: [Ar] 3d\u2075 4s\u00b9, Cr\u207a: [Ar] 3d\u2075, Cr\u00b2\u207a: [Ar] 3d\u2074; and Cu: [Ar] 3d\u00b9\u2070 4s\u00b9, Cu\u207a: [Ar] 3d\u00b9\u2070, Cu\u00b2\u207a: [Ar] 3d\u2079. The superscript electron counts and ion charges preserve the source notation. The d\u00b9\u2070 notation means the displayed superscript 10, not the literal characters D10 in the recognition text."
+        },
+        {
+          "second": 260,
+          "text": "The source board writes Mn: [Ar] 3d\u2075 4s\u00b2, Mn\u207a: [Ar] 3d\u2075 4s\u00b9, Mn\u00b2\u207a: [Ar] 3d\u2075 and Mn\u00b3\u207a: [Ar] 3d\u2074. It links the last pair to an increased third ionisation enthalpy. These are the displayed configurations and the recording's connection, not an independent validation of its chemistry."
+        }
+      ]
+    },
+    "reason": "All five complete medium.en outputs read. Two turbo outputs retained unused because000omitted connective independently verified48\u201373sec. Medium retains connective. Independentopening10\u201330sec technicalwording/100\u2013130sec/166\u2013194sec/final50sec checked. Allfourcutsdetected silence;fifteen spreadframes/full200260inspected. Parent19:11approved framecitednotes and visible recognitioncaveats,no replacementchemistry/noerrorclaim/rawunchanged."
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "noChoiceMade": true,
+    "summary": "These are frame-cited source-board reading notes, not replacement chemistry or an error claim about the lesson. Automatic recognition can mishear technical words: the raw text includes therapy where the source audio says enthalpy, and electrons getting successfully filled where the source says d electrons getting successively filled. Raw outputs remain unchanged.",
+    "statements": [
+      {
+        "second": 200,
+        "text": "The source board is titled Ionisation enthalpy of transition elements. Its table uses first, second and third ionisation rows in kJ/mol. The second row boxes Cr 1592 and Cu 1958; the third row boxes Mn 3260. These are displayed source values, separate from the automatic text."
+      },
+      {
+        "second": 200,
+        "text": "The source writes Cr: [Ar] 3d\u2075 4s\u00b9, Cr\u207a: [Ar] 3d\u2075, Cr\u00b2\u207a: [Ar] 3d\u2074; and Cu: [Ar] 3d\u00b9\u2070 4s\u00b9, Cu\u207a: [Ar] 3d\u00b9\u2070, Cu\u00b2\u207a: [Ar] 3d\u2079. The superscript electron counts and ion charges preserve the source notation. The d\u00b9\u2070 notation means the displayed superscript 10, not the literal characters D10 in the recognition text."
+      },
+      {
+        "second": 260,
+        "text": "The source board writes Mn: [Ar] 3d\u2075 4s\u00b2, Mn\u207a: [Ar] 3d\u2075 4s\u00b9, Mn\u00b2\u207a: [Ar] 3d\u2075 and Mn\u00b3\u207a: [Ar] 3d\u2074. It links the last pair to an increased third ionisation enthalpy. These are the displayed configurations and the recording's connection, not an independent validation of its chemistry."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "a9055606de2be68ab64dd0291da1ddfb0c9727446be968800c187b9620a34340"
+  }
+}

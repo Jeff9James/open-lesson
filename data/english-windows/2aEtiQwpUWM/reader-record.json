@@ -1,0 +1,202 @@
+{
+  "id": "2aEtiQwpUWM",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/telangana-class-6-science/x274096cca8bb3cfc:rain-where-does-it-come-from/x274096cca8bb3cfc:3-2-evaporation-and-formation-of-cloud/v/cooling-effect-of-evaporation",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/2aEtiQwpUWM.mp4/2aEtiQwpUWM.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T07:52:22.422627+00:00",
+  "audioDuration": 186.9670625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59348,
+      "text": "Have you ever walked barefoot on the floor right after it's been mopped? How does the floor feel? It feels surprisingly cold, doesn't it? But why would the floor feel cold when all we did was clean it with water? The answer is pretty simple. It's because of the process of evaporation. Now we know that evaporation is the process by which water droplets get converted into water vapor, but only from its surface. Now when we mop the floor, water is in its liquid form. And we see that water molecules are always moving around. Now these molecules are held together by some forces. So sometimes these molecules tend to move so fast that they escape into the air as vapor. But in order to escape, they require some extra energy. So where does this extra energy come from? Well?"
+    },
+    {
+      "startTime": 59348,
+      "endTime": 120370,
+      "text": "they take it from whatever surface they're sitting on. So in this case, when water is on the floor, it is able to evaporate because it absorbs heat energy from the floor. And it uses this heat energy to break the forces that are holding them together and they escape in the form of water vapor. So that is why ultimately the floor ends up feeling cool to our feet. Now this phenomenon is what we understand as the cooling effect of evaporation. So quickly to summarize, we see that in order for water to evaporate, it requires energy. And energy in the form of heat is absorbed by water droplets from the surroundings, as a result of which the surroundings cools down. Now the cooling effect of evaporation has a lot of practical applications. And sweating in the human body is one such example. Now on a hot sunny day when you go out,"
+    },
+    {
+      "startTime": 120370,
+      "endTime": 178093,
+      "text": "you tend to sweat a lot. But when you get back home inside, we feel much cooler. This is because when our body gets hot, it releases sweat. And one of the major components of sweat is water. Now the sweat gains energy and starts to evaporate. And it gains this energy by absorbing heat energy from the skin, as a result of which our skin and the whole body feels cooler. Now another very common example of cooling effect of evaporation that we see is the cooling of water in earthen pots. Now the walls of earthen pots tend to have tiny pores. And through these tiny pores, we see that water escapes and evaporates. But in order to evaporate, it absorbs heat from the water that is stored inside, thereby leaving the water inside cool and refreshing."
+    },
+    {
+      "startTime": 178093,
+      "endTime": 186967,
+      "text": "So with this, I hope that the concepts related to cooling effect of evaporation and its practical applications is now clear to you."
+    }
+  ],
+  "manifestSha256": "72d200f1f1e129aeed3264afb507ed5823497c72ea0d3d5af8ea5a025ff3a3a8",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "8ab2482642200eb614a6e27928f749288d00ddefaf09f7d92602820aa742328d",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "82efea8802af35664b06a1d900eb733d9e144a585b441c564164d37e67edbd18",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "7a4d031c3adeb1b0a63ce49521db13245a5170e6aac5e2be27cf0c280e509085"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "02041da1ba1a8eebd83174d5ef8b5b00fd45b090e89156aaabb7f17696cdb410",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "c5ac5c7fbfd8dbba9240e5883179b64dab333b5288342eb8913306e369e95a49"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "5cd452e8fcfdf2d857bcb633400144b76658055815936ac706f1dfbeca565dd6",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "a1b009158e412c6187983926fa68257438f41a199d02cddcc69490b524e550a4"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "d57f1f3589a01ea90c8821060bbb46f0eb17ba236e5427913dcb8968ec524f06",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "e34f519bbe84f17b54c7f8cb5aedc32c5efe8c1881082eb1d5b41c7ae3d8974f"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "2aEtiQwpUWM",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/2aEtiQwpUWM.mp4/2aEtiQwpUWM.mp4",
+    "sourceVideoSha256": "b5144bda8ed52af6d2279522ec62108187d00b25dc9e0bf7496b2d72c2e76229",
+    "checkedAt": "2026-11-26T07:52:22.416882+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "82efea8802af35664b06a1d900eb733d9e144a585b441c564164d37e67edbd18",
+      "local-chunk-001.json": "02041da1ba1a8eebd83174d5ef8b5b00fd45b090e89156aaabb7f17696cdb410",
+      "local-chunk-002.json": "5cd452e8fcfdf2d857bcb633400144b76658055815936ac706f1dfbeca565dd6",
+      "local-chunk-003.json": "d57f1f3589a01ea90c8821060bbb46f0eb17ba236e5427913dcb8968ec524f06"
+    },
+    "retainedTextSha256": "400fbaa98220cf73227ce2764ac8a204dbd4308f38f4e271c13bfafbaccfd4d5",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "6e8db06ee4941c350509556b2a789832edf485f2e4dbe7be5980d2ffac8e3075"
+      },
+      {
+        "second": 15,
+        "file": "review-15.png",
+        "sha256": "c5410ae9c19189ef6d155dea620b52f63e9b209e863ccb09fea7fd1652cb7fb7"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "192f59574e9297dad0eccbae82e2548cc07dc13f85d910ab48b1d17d0dfd1f48"
+      },
+      {
+        "second": 45,
+        "file": "review-45.png",
+        "sha256": "c7bd751916a37de2c8f9d95783724475e64b47fa705c1a4ea5442e4b5f4041e5"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "33c0bbc654958129fc0545784510be31f0441476d5169a027fb0c79a310e0ec6"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "77e390265255cbda38400d8478d6a7243f1f71cd3088d8ec728ea11b58d72da6"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "2a275c7facd4b0460a6d3e6d66f0022834c7d5b84d85c975d8f2918400200428"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "b892b7596c617f6f53f95d0d1dd6efb5c3e8f33e017f5a364099db7bc3a9de5c"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "54c3c0ab92fdbfe0417670592031b51fdaa33e711489c2c2f1d4428fa3587c11"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "ff08403f91a4c4eb7ae49bd19f9eddc3f0ab3ace70069a35a9a94a50437711da"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "7f902e99b68ad204a9b6a65257aa71219a9ea1e6b7601a4d994ed3404c33b5b5"
+      },
+      {
+        "second": 165,
+        "file": "review-165.png",
+        "sha256": "240df0838ea91090174f561d334374818b0b40aa0a2aba64fede2cffec209081"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "044417024c781abbc4e94f4b7b789823363b559785f6a3434bcc30396c6f7948"
+      },
+      {
+        "second": 186,
+        "file": "review-186.png",
+        "sha256": "40391161326bb481570bed28c4010eb4bb30ebc0a0735894442470559928087c"
+      }
+    ],
+    "sourceConflictNote": {
+      "attributionOnly": true,
+      "noChoiceMade": true,
+      "summary": "These notes describe the source diagrams and application slides. Raw automatic audio text remains unchanged.",
+      "statements": [
+        {
+          "second": 90,
+          "text": "The source illustration labels evaporation from the surface, with blue water particles and arrows rising into the air. Heat-energy arrows are drawn from the floor toward the water. The narration uses this drawing to explain why the wet floor feels cool."
+        },
+        {
+          "second": 150,
+          "text": "The source sweating slide lists water-rich sweat on the skin, evaporation, absorption of heat from the skin, and cooling. These are the steps presented in this recording, alongside the illustration of a person sweating."
+        },
+        {
+          "second": 186,
+          "text": "The source earthen-pot slide labels tiny pores, seepage to the outer surface and evaporation there. Its final line describes heat being absorbed from the water inside the pot. Arrows are drawn outward on the pot illustration."
+        }
+      ]
+    },
+    "reason": "All four complete unchanged English outputs read. Independent opening audio transcript confirms English and the evaporation question. All three cuts detected silence. Fourteen spread source frames and full-size90150186 inspected. Separate attributed notes preserve the diagrams and sequence on the source application slides, without replacement science or source-error claims."
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "noChoiceMade": true,
+    "summary": "These notes describe the source diagrams and application slides. Raw automatic audio text remains unchanged.",
+    "statements": [
+      {
+        "second": 90,
+        "text": "The source illustration labels evaporation from the surface, with blue water particles and arrows rising into the air. Heat-energy arrows are drawn from the floor toward the water. The narration uses this drawing to explain why the wet floor feels cool."
+      },
+      {
+        "second": 150,
+        "text": "The source sweating slide lists water-rich sweat on the skin, evaporation, absorption of heat from the skin, and cooling. These are the steps presented in this recording, alongside the illustration of a person sweating."
+      },
+      {
+        "second": 186,
+        "text": "The source earthen-pot slide labels tiny pores, seepage to the outer surface and evaporation there. Its final line describes heat being absorbed from the water inside the pot. Arrows are drawn outward on the pot illustration."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "400fbaa98220cf73227ce2764ac8a204dbd4308f38f4e271c13bfafbaccfd4d5"
+  }
+}

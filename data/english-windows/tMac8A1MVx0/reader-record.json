@@ -1,0 +1,217 @@
+{
+  "id": "tMac8A1MVx0",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/up-class-11-physics/x3a9a44f124d01cf7:basic-math-concepts-for-physics-prerequisite/x3a9a44f124d01cf7:maximum-and-minimum-points/v/identifying-relative-and-absolute-maxima-and-minima-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/tMac8A1MVx0.mp4/tMac8A1MVx0.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T02:41:50.246618+00:00",
+  "audioDuration": 293.6533125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 29825,
+      "text": "We're asked to mark all the relative extremum points in the graph below. So pause the video and see if you can have a go at that. Just try to maybe look at the screen and in your head, see if you can identify the relative extrema. So now let's do this together. So there's two types of relative extrema. You have your relative maximum points and you have your relative minimum points. And a relative maximum point or relative minimum, they're relatively easy."
+    },
+    {
+      "startTime": 29825,
+      "endTime": 59480,
+      "text": "laughing, to spot out visually. You'll see a relative maximum point as the high point on a hill. And the hill itself doesn't even have to be the highest hill. For example, the curve could go at other parts of the domain of the function, could go to higher values. It could also look like the peak of a mountain. And once again, since we're talking about the relative maximum, this mountain peak doesn't have to be the highest mountain peak. There could be higher mountains. And actually, each of these peaks, each of these peaks would be a relative"
+    },
+    {
+      "startTime": 59480,
+      "endTime": 90000,
+      "text": "maximum point. Now relative minima are the opposite. They would be the bottom of your valleys. So that's a relative minimum point. This right over here is a relative minimum point. Even if there are other parts of the function that are lower, now there's also an edge case for both relative maxima and relative minima. And that's where the graph is flat. So if you have parts of your function where it's just constant, these points would actually be both. For example, if this is our x-axis right over here,"
+    },
+    {
+      "startTime": 90000,
+      "endTime": 119994,
+      "text": "That's our x-axis. If this is our y-axis right over there, and if this is x is equal to c, if you construct an open interval around c, you notice that the value of our function at c, f of c, is at least as large as the values of the function around it. And it is also at least as small as the values of the function around it. So this point would also be considered a relative minimum point."
+    },
+    {
+      "startTime": 119994,
+      "endTime": 150486,
+      "text": "But that's an edge case that you won't encounter as often. So with that primer out of the way, let's identify the relative extrema. So first, the relative maximum points. Well, that's the top of a hill. Right over there, this is the top of a hill. You might be tempted to look at that point and that point. But notice, at this point right over here, if you go to the right, you have values that are higher than it. So it's really not at the top of a hill. And right over, if you go to the left, you have values that are higher than it. So it's also not the top of a hill."
+    },
+    {
+      "startTime": 150486,
+      "endTime": 179281,
+      "text": "And what about the relative minimum points? Well, this one right over here is a relative minimum point. This one right over here is a relative minimum point. And this one over here is a relative minimum point. Now, let's do an example dealing with absolute extrema. So here, we're told to mark the absolute maximum and the absolute minimum points in the graph below. So once again,"
+    },
+    {
+      "startTime": 179281,
+      "endTime": 210000,
+      "text": "pause this video and see if you can have a go at this. So you have an absolute maximum point at, let's say x is equal to c. If and only if. So I'll write iff for if and only if f of c is greater than or equal to f of x for all the x's in the domain of the function. and you have an absolute minimum at x = c if and only if."
+    },
+    {
+      "startTime": 210000,
+      "endTime": 239908,
+      "text": "I ff, f of c is less than or equal to f of x for all the x's over the domain. So another way to think about it is, absolute maximum point is the high point. So over here, that is the absolute maximum point, and then the absolute minimum point is interesting because in this case, it would be actually one of, it would happen at one of the endpoints of our domain. So,"
+    },
+    {
+      "startTime": 239908,
+      "endTime": 270081,
+      "text": "That is our absolute max and this right over here is our absolute min. Now once again, there is an edge case that you will not see too frequently. So for example, if this function did something like this, so if it went up like this and then it just stayed flat like this, then this would no longer be an absolute maximum point. But any of these points in this flat region, because they are at least as high as any other points on our entire curve, Thank you."
+    },
+    {
+      "startTime": 270081,
+      "endTime": 293653,
+      "text": "any of those could be considered absolute maximum points. But we aren't dealing with that edge case in this example, and you're less likely to see that. And so in most problems, it's pretty easy to pick out because the absolute highest point on the curve will often be your absolute maximum, and the absolute lowest point on your curve will be your absolute minimum."
+    }
+  ],
+  "manifestSha256": "a6d14a447f6664152762d9a3973a5da673f42e7b2cb3965eec443fa86963562b",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "8bef36833fdf734f8f641da1d033715b2c039d1d02d37e0ae39dbfb18ec8b403",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "68430d6796d1ea21783c9177ff1ae4fb6a168374efdcff6989aae9f036a5a54b",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "85de51b1687b013faaa6966a9421090b085c037c2857a452e5bcdad935cbe80a"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "98ac6c13a0e12f28704bc0c7c9fd9711df991f532e64a7d7abb30bf6ddf3c8a8",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "abdf96e9e623ba3617507b35e3b8d8d0ea77ad63bed767172a3b1b3ea1e0fda8"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "5aa81bcf775bc6f542aed409c0967f59bfd19e822015a98527079c8c46ab6743",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "e26e582effee882a66bfc4d6906318ad50248f30b95830cf9e5bdee70c4b8d75"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "5a740bf763fecfd40e9cba9f39c681d802354a4df2485e01892f71e886243e2e",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "f4035240f43dd599e417422ceab59628d82a1aaa3a0595510130e8717b2f7267"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "cb936972ffa2e97b7a7551e892af4ae763e11314541d85d3f27f17b2e958304f",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "17faa648b0f0c286f42faa4fd3a853fc173b2d3b9a7ea6f3e9abc031cc30cebd"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "fba668aa96ebf8a85b0ba995cc2eee540f27834099db4912ab0db1989cfc3b66",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "95f8269b2defa873df8dc527b5b854bf763ff5763b652e9747d02529f4889d94"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "bdba1a7830a7853de6deba3690632d29500843291daec1f6ee11b926571bd0f1",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "cfedfcb893ca9cf2ea330d8dd3ae31dd63a58836d89b460541071962f4079c40"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "92cf4fd0806017f8de6f2ba21504d58c5a1828b3ac3c26e5a2bb171739cdbd01",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "67156747950f0598d0e7a5c998acfcc3491be208538174a5bb1a3f1ce1c6c191"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "6f71aae0604d2c6c8fcf3d790431ad98b915096d763d2c5778574014ebb1a37f",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "1aed734dfeac659ac09e489f283b871cd7ae017bb6c0b5ea55501834c607da9c"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "a72cfae07614b39f708ffb9e48a345f02975ad05523828a4ad700fa386271cac",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "efb79c2373a0564c2bd43d253384b83467609f878d969c3d90736735c2482336"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "file": "decode-002.log",
+        "reason": "Interrupted attempt lacked completed JSON. Complete rerun used."
+      },
+      {
+        "file": "decode-003.log",
+        "reason": "Interrupted attempt lacked completed JSON. Complete rerun used."
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "tMac8A1MVx0",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/tMac8A1MVx0.mp4/tMac8A1MVx0.mp4",
+    "sourceVideoSha256": "78462944122bc87ea84b6ece5e6efadfebd662d82d6793f4070df63597afc87c",
+    "checkedAt": "2026-11-24T02:41:50.235822+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "68430d6796d1ea21783c9177ff1ae4fb6a168374efdcff6989aae9f036a5a54b",
+      "local-chunk-001.json": "98ac6c13a0e12f28704bc0c7c9fd9711df991f532e64a7d7abb30bf6ddf3c8a8",
+      "local-chunk-002.json": "5aa81bcf775bc6f542aed409c0967f59bfd19e822015a98527079c8c46ab6743",
+      "local-chunk-003.json": "5a740bf763fecfd40e9cba9f39c681d802354a4df2485e01892f71e886243e2e",
+      "local-chunk-004.json": "cb936972ffa2e97b7a7551e892af4ae763e11314541d85d3f27f17b2e958304f",
+      "local-chunk-005.json": "fba668aa96ebf8a85b0ba995cc2eee540f27834099db4912ab0db1989cfc3b66",
+      "local-chunk-006.json": "bdba1a7830a7853de6deba3690632d29500843291daec1f6ee11b926571bd0f1",
+      "local-chunk-007.json": "92cf4fd0806017f8de6f2ba21504d58c5a1828b3ac3c26e5a2bb171739cdbd01",
+      "local-chunk-008.json": "6f71aae0604d2c6c8fcf3d790431ad98b915096d763d2c5778574014ebb1a37f",
+      "local-chunk-009.json": "a72cfae07614b39f708ffb9e48a345f02975ad05523828a4ad700fa386271cac"
+    },
+    "retainedTextSha256": "947e2d680d9d4c3053112c2b3b0e7ccbcafd067ecd3da8c75c1b56519a890d99",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "51d35bb47d35969e86e02a706375c6df87afc4cf3b59dd396e5b4707401aac2e"
+      },
+      {
+        "second": 55,
+        "file": "review-55.png",
+        "sha256": "b4522b6b4a1a47b334af44d85f3ca5803bbc6940f69d6257eb70ec4f20efdeb6"
+      },
+      {
+        "second": 115,
+        "file": "review-115.png",
+        "sha256": "08214ea0b8ccc5c193a22d4abc68637ee90c90c9c71add2b004fb40d8e269ff3"
+      },
+      {
+        "second": 175,
+        "file": "review-175.png",
+        "sha256": "a106222803e5309ddd9d76c5644d8fbff3a919e8e285392082d88cc91941dd48"
+      },
+      {
+        "second": 235,
+        "file": "review-235.png",
+        "sha256": "09d98dd0ad7b47eed7c440db164ac1f64af7e29b80af298d18199299bae2f068"
+      },
+      {
+        "second": 291,
+        "file": "review-291.png",
+        "sha256": "ad3fb75c5736a3cce5ab5dbd4a08f6480ec688eee4ba371c6ae7580eb85da882"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 291,
+        "text": "The source board writes the absolute-maximum condition at x = c as f(c) \u2265 f(x), and the absolute-minimum condition at x = c as f(c) \u2264 f(x), using iff for if and only if. This note records the visible inequality directions and function notation, separate from the unchanged generated words."
+      }
+    ],
+    "reason": "Read all ten complete English outputs covering293.6533125seconds. Full opening independently confirmed English. Inspected six spread source frames and enlarged291second final board. Separate note records visible absolute-extrema inequalities. Raw recognition artifacts and boundary wording remain unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 291,
+      "text": "The source board writes the absolute-maximum condition at x = c as f(c) \u2265 f(x), and the absolute-minimum condition at x = c as f(c) \u2264 f(x), using iff for if and only if. This note records the visible inequality directions and function notation, separate from the unchanged generated words."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "947e2d680d9d4c3053112c2b3b0e7ccbcafd067ecd3da8c75c1b56519a890d99"
+  }
+}

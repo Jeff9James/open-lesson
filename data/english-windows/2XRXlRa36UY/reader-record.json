@@ -1,0 +1,121 @@
+{
+  "id": "2XRXlRa36UY",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/humanities/constitution-101/x7a03a96a83aa80ff:the-three-branches-of-government/x7a03a96a83aa80ff:overview-of-the-federal-judiciary/v/how-does-a-case-work-its-way-through-the-federal-court-system",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/2XRXlRa36UY.mp4/2XRXlRa36UY.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T04:40:23.471673+00:00",
+  "audioDuration": 105.8365625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59942,
+      "text": "(upbeat music) - There are two systems of courts in America. There's a set of courts in each state, but there's also a federal set of courts. So I'm here in Philadelphia. Let's say someone in Philadelphia gets hit by a US postal service truck. Well, that person would start by filing a lawsuit in a federal district court, a trial court here in Philadelphia, saying the postal truck rear-ended me, I want the US government to pay to repair my car and my medical bills. And so the person might have a civil trial say, yes, the postal service is liable or no, it's not. Yes, he was at fault or no, you were at fault and get a verdict. Well, whichever side loses that can then take an appeal from the trial court up to my court, which is the court of appeals, which is the second of three levels."
+    },
+    {
+      "startTime": 59942,
+      "endTime": 105837,
+      "text": "And so we hear appeals from the trial courts all across Pennsylvania, all across New Jersey, in Delaware, and also the U.S. Virgin Islands. And if litigants don't like our decisions, they can try to take a case up to the U.S. Supreme Court. But the Supreme Court only hears about 1% of the cases that people ask it to hear. So in essence, the federal courts of appeals are the final court for most cases. But anyone who thinks that a trial court got it wrong, a jury got it wrong, or a judge got it wrong, can take a case up to us and we'll review whether they got it right, whether the trial court got it right on the law."
+    }
+  ],
+  "manifestSha256": "22930202538a2d513dfe4f9f47a458d55f0b373eeffdb73c21ebec0ae9fbefc6",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "2c01d04b6a16d491448846941080131d31b5ade7ae16e93f36e303d20556b9f5",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "92c54498a43eba730ff6b04dd3d3f695c7cc7ed01dc17be09ee307019ea78889",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "e941bfb8e97621d63fe70f4791615743194cf1fc7864ef36b7260cdd865ea056",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "97c923cc981d810f7fbcc192a5679f06db5b2df7060e4734570fc1c9a0aa5aec",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "4bd5ea357cc6e5d22a605b8924e4e6ef5232094d9aa69c5d476e54d248da047c",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "2XRXlRa36UY",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/2XRXlRa36UY.mp4/2XRXlRa36UY.mp4",
+    "sourceVideoSha256": "6e25438c4c9204d4c52808d9186a186c08db9bd038ae2ca95294b3db0cf65eee",
+    "checkedAt": "2026-11-28T04:40:23.471673+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "92c54498a43eba730ff6b04dd3d3f695c7cc7ed01dc17be09ee307019ea78889",
+      "medium-chunk-001.json": "97c923cc981d810f7fbcc192a5679f06db5b2df7060e4734570fc1c9a0aa5aec"
+    },
+    "retainedTextSha256": "f1643a960219e8f43958c9bcaa075341edda7caa888a954124ec80876ee502ca",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "06bbb1c77ab41b14ebd36bc307cb5610355ae50f8f9e956624bf1675c3b7b8f7"
+      },
+      {
+        "second": 13,
+        "file": "review-013.png",
+        "sha256": "09b8e1470b950c4fe5d1ebe345cf5f391d88f1abfe26306c95cce779b6c49216"
+      },
+      {
+        "second": 26,
+        "file": "review-026.png",
+        "sha256": "9d35017fee7ec6719c44b261c0a8960e47bb26934cfd14b4306208d8a87a0b8e"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "eed9871336c38614a214d92766b80b2de5bf3eb4260b4f4eb890839132df2315"
+      },
+      {
+        "second": 52,
+        "file": "review-052.png",
+        "sha256": "75c1fc92b7af282278a97a980a89cdbf57ac049a8972fc480de06d94557d44fa"
+      },
+      {
+        "second": 65,
+        "file": "review-065.png",
+        "sha256": "e88d9015bd03d1cfab23d3bbbaa57f450121c7b901669a7a02ee466547dbf569"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "5bfddbf9318746ec401a9ed13020b4b772315a2d2d84cdf236a999c9d1cdd5f7"
+      },
+      {
+        "second": 91,
+        "file": "review-091.png",
+        "sha256": "7f93e3f96f64807e77cd6055ae210fa71686591f58ef407a468e6a3da85c5266"
+      },
+      {
+        "second": 103,
+        "file": "review-103.png",
+        "sha256": "492c99aa6d6b96cd65541cfe22e761d2043dd8bff84b59890cc921ac7d6c1183"
+      }
+    ],
+    "reason": "Both full source-audio windows and nine source frames reviewed. Complete unchanged medium outputs preserve state and federal courts, postal-truck civil trial example, court of appeals, Pennsylvania New Jersey Delaware Virgin Islands, Supreme Court and approximate one-percent statement. Music cue corresponds to audible opening music. No omitted clauses or term changes found. All raw text retained, no repairs or alternative models."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "f1643a960219e8f43958c9bcaa075341edda7caa888a954124ec80876ee502ca"
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "id": "GRF3VtUmN48",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/cambridge-o-level-physics-cie/x0e04e0cb682fb793:thermal-properties-of-matter/x0e04e0cb682fb793:evaporation-and-bioling/v/cooling-effect-of-evaporation-pk",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/GRF3VtUmN48.mp4/GRF3VtUmN48.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-27T18:17:26.980680+00:00",
+  "audioDuration": 187.03675,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59385,
+      "text": "Have you ever walked barefoot on the floor right after it's been mopped? How does the floor feel? It feels surprisingly cold, doesn't it? But why would the floor feel cold when all we did was clean it with water? The answer is pretty simple. It's because of the process of evaporation. Now we know that evaporation is the process by which water droplets get converted into water vapour, but only from its surface. Now when we mop the floor, water is in its liquid form, and we see that water molecules are always moving around. Now these molecules are held together by some forces. So sometimes these molecules tend to move so fast that they escape into the air as vapour. But in order to escape, they require some extra energy. So where does this extra energy come from? Well?"
+    },
+    {
+      "startTime": 59385,
+      "endTime": 120332,
+      "text": "they take it from whatever surface they're sitting on. So in this case, when water is on the floor, it is able to evaporate because it absorbs heat energy from the floor. And it uses this heat energy to break the forces that are holding them together and they escape in the form of water vapor. So that is why ultimately the floor ends up feeling cool to our feet. Now this phenomenon is what we understand as the cooling effect of evaporation. So quickly to summarize, we see that in order for water to evaporate, it requires energy. And energy in the form of heat is absorbed by water droplets from the surroundings as a result of which the surroundings cools down. Now the cooling effect of evaporation has a lot of practical applications and sweating in the human body is one such example. Now on a hot sunny day when you go out"
+    },
+    {
+      "startTime": 120332,
+      "endTime": 178130,
+      "text": "You tend to sweat a lot, but when you get back home inside, we feel much cooler. This is because when our body gets hot, it releases sweat. And one of the major components of sweat is water. Now the sweat gains energy and starts to evaporate. And it gains this energy by absorbing heat energy from the skin. As a result of which our skin and the whole body feels cooler. Now another very common example of cooling effect of evaporation that we see is the cooling of water in earthen pots. Now the walls of earthen pots tend to have tiny pores. And through these tiny pores, we see that water escapes and evaporates. But in order to evaporate, it absorbs heat from the water that is stored inside, thereby leaving the water inside cool and refreshing."
+    },
+    {
+      "startTime": 178130,
+      "endTime": 187037,
+      "text": "So with this, I hope that the concepts related to cooling effect of evaporation and its practical applications is now clear to you."
+    }
+  ],
+  "manifestSha256": "1b029a91490543a3dd8f8d17bdb5a50ec97fb9298c0757625adc8f72351428a9",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "a40ccf993eb5ec839848878c61d5ec52e6d3d8e29244ba9e9bd3c73356ad0881",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "34cb31a886a4a2016c4a47848a6f99c75273569f4382a9669f50d7481b03493a",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "0553de1625c32f3d6de0f6de0f9e182008190d9e99407ddf41be2561bcaab283",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "ffa860bd8c98a87f39898610df430c2ed53948ace97b01416de79506926df2c9",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "90e2f40d809193f09612ac8c292b875aae873a9cd504825552e8dcf6705bb793",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "314b4baa8476c9791c254826b3673e447ce21a7b43fc771db61b5900416bc960",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "9b0670df404e376ff0a1bca8d27cf7d2b5afb5e42ca477136da2aafe3efa8f16",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-003.json",
+        "rawSha256": "fbae3bef2aa6165c0f30c52563474d1c7da4a3fead6fe5ad31b20751a24477d8",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "ce66ee0ed3997cc8c4f49732e1b7835b4382fa57bf73ec56cc182ab0b7aa38d4",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "GRF3VtUmN48",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/GRF3VtUmN48.mp4/GRF3VtUmN48.mp4",
+    "sourceVideoSha256": "a75cbcaaff53785c9b1694ca921aebae7244b6c69e83ce356680b9f407f96df1",
+    "checkedAt": "2026-11-27T18:17:26.978556+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "34cb31a886a4a2016c4a47848a6f99c75273569f4382a9669f50d7481b03493a",
+      "medium-chunk-001.json": "ffa860bd8c98a87f39898610df430c2ed53948ace97b01416de79506926df2c9",
+      "medium-chunk-002.json": "314b4baa8476c9791c254826b3673e447ce21a7b43fc771db61b5900416bc960",
+      "medium-chunk-003.json": "fbae3bef2aa6165c0f30c52563474d1c7da4a3fead6fe5ad31b20751a24477d8"
+    },
+    "retainedTextSha256": "cc2f8e95718833a70d5d4ad5b34d95015e4ac3ee9fe85cefc3cb3e504e271f03",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-001.png",
+        "sha256": "727b4b61f6912249ae67d0d4d61c4656b25ddef8e3f726da74ef081c483470e8"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "c2fd54d3547e7dbf7bde6317701fc477567d28f35b2bec3058d9b07e44ba1fb8"
+      },
+      {
+        "second": 47,
+        "file": "review-047.png",
+        "sha256": "984cb3310fe85aeee9c0963b4595c6cbaf2382d856ad871d76ec62cf9507fcb5"
+      },
+      {
+        "second": 70,
+        "file": "review-070.png",
+        "sha256": "563455605073fa9a8d4708cb2c5d21f3fd544de653e493a3a50221d3427ae6a0"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "3921187d427b2a7b1d3341f2a50ecf0237829cdca7d29117bb424d142f12ddaf"
+      },
+      {
+        "second": 116,
+        "file": "review-116.png",
+        "sha256": "779cd8e6642dbb18dcc69892d123d62485792030869233c16c7c494bac245054"
+      },
+      {
+        "second": 139,
+        "file": "review-139.png",
+        "sha256": "93f2b46f56f973759de7bdd97851665d6b2bd4ae00e2bbf919cd86a8007a8f16"
+      },
+      {
+        "second": 162,
+        "file": "review-162.png",
+        "sha256": "b2856065e8503981efec4bd34c3eaf46928c4978872a107f4d6799444de47716"
+      },
+      {
+        "second": 186,
+        "file": "review-186.png",
+        "sha256": "7be04a24c63a9e3622554eb7d9ba50030bb8e49b19df2c8fb11b2d068f3f56f2"
+      }
+    ],
+    "reason": "All four full source audio windows, nine source frames and fullsize186 reviewed. All four medium raw outputs match full explanation and terms including heat absorption and sweating/earthen-pot examples. Source grammar retained unchanged. All boundaries detected silence. Whole raw outputs unchanged with per-window model/hash provenance; no patches."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "cc2f8e95718833a70d5d4ad5b34d95015e4ac3ee9fe85cefc3cb3e504e271f03"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "id": "_n_mv4022BA",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-6-ncf/x04ca845a9a148c80:data-handling-and-presentation/x04ca845a9a148c80:bar-graphs/v/reading-bar-graphs-bikes-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/_n_mv4022BA.mp4/_n_mv4022BA.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T18:51:04.694064+00:00",
+  "audioDuration": 96.4325,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 58011,
+      "text": "How many more bikes does Bike World have than bikes R us? So let's compare Bike World to bikes R us. So Bike World is right over here. And we see that Bike World, if we just look at this right over here, Bike World has 19 bikes. And they wanted us to compare Bike World to bikes R us. And say, how many more bikes does Bike World have than bikes R us? So Bike World has 19. How many does bikes R us have? This is bikes R us right over here. And bikes R us has 12 bicycles. So how many more does Bike World have than bikes R us? Well, we can just subtract bikes R us's number of bikes from Bike World's 19 minus 12. What is that going to be? Well, if we look at the ones place, nine ones minus two ones is seven ones. And then one 10 minus one 10 is no 10s. I could write no 10s there, But I don't have to write that"
+    },
+    {
+      "startTime": 58011,
+      "endTime": 96433,
+      "text": "So, there's 7 more bikes at Bikeworld than Bikes R Us and you can also see it here. If you start at Bikes R Us, if you were to start at Bikes R Us and you wanted to go and you wanted to see how many more bikes would I have to get to the same number of bikes as Bikeworld, you would see that you would have to go from 12 to 19 or you would have to add 7 bikes. Or that Bikeworld has 7 more bicycles than Bikes R Us, 1, 2, 3, 4, 5, 6, 7. So how many more bikes does Bikeworld have than Bikes R Us? It has 7 more bikes."
+    }
+  ],
+  "manifestSha256": "0ead6cdfa1253b4039b2f6c478b9898dbca6763be3c14bb967e3db40836ace3d",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "8931d828170ec82537f52ca238b872b3bce506e2da7817de84beb33eeeb115d2",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "5f6602cfcbd1c2307af89c386dd8a2df2adb851e8e61bcc99f2e30b8ced7d9a1",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "dc199130609f56786c152aa439e42a3f2c928e0aac23a731871886d55aba6992"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "a5980c769cb220256f98f5c8ffefde9622ad2d17166d6a20813a81cc40b9941d",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "1745c708c6e3ac29188747175005b0ede307bd5010718d125c609042d1bcc5ce"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "_n_mv4022BA",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/_n_mv4022BA.mp4/_n_mv4022BA.mp4",
+    "sourceVideoSha256": "2cc403c81bdd13298d4f5366d2cfd71c41c2d970c1bb264b2811602121426e32",
+    "checkedAt": "2026-11-26T18:51:04.688485+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "5f6602cfcbd1c2307af89c386dd8a2df2adb851e8e61bcc99f2e30b8ced7d9a1",
+      "medium-chunk-001.json": "a5980c769cb220256f98f5c8ffefde9622ad2d17166d6a20813a81cc40b9941d"
+    },
+    "retainedTextSha256": "ee17bf902aeb3d6b9cbec1348012b28aea328e0d56ad706369b608f00d0faa83",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "579e3f5089df952e1c6099d50f4b13fd2f4281e5d1d59a18d9029b8ac74029d1"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "d834478a83f23fcfc28623c59225560819bdaa090795b2b8fb382e5a1b5e7fac"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "dcaddd0c3fa51d855354058f98ced2f7d47ff45757294542e89b3dde0e22fcea"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "51a3a4a27e77230c1131c1d2237d30d35d0d4b32675f20bac03fd4105527c166"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "59a2a2b9dcd986271d57b666f397709b779e80aaded8b0ebd82fec291159eed8"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "c983f0dd329b85c2f2745b7be455d9bf1b07b84fd384b56f8f4748ba93009b9f"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "166dc117733a1ef77449b0d1aa967ab122cd1366fef5ddb486785d6be496f3b4"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "83441c2c4ca06b9c9dba7f965f0cde4caae47f3b5e6d07765fa022e6ccbc1d4c"
+      },
+      {
+        "second": 95,
+        "file": "review-95.png",
+        "sha256": "c16b97001f94924d5edf9ddf436d44e234cafee0df2d38539995db13a9675752"
+      }
+    ],
+    "reason": "Both complete first-choice medium.en outputs read. Independent overlapping0\u201350 and48\u201396.433 audio covers full recording and silence boundary. Nine spreadframes and full95 inspected. BikeWorld19 and BikesRUs12, ones9minus2=7,tens1minus1=0,subtraction19minus12=7 and countingseven between bars match full audio and board. All instructional words retained. Natural repetitions retained, numerals and Bikeworld spacing left as raw decoder output. No raw patch or replacement explanation."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "ee17bf902aeb3d6b9cbec1348012b28aea328e0d56ad706369b608f00d0faa83"
+  }
+}

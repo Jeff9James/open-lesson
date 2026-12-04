@@ -1,0 +1,228 @@
+{
+  "id": "0-KxNLp5BrM",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/grade-5-science-pakistan-national-curriculum/x5132c0690d5e9b7d:space-and-satellites/x5132c0690d5e9b7d:natural-and-artificial-satellites/v/moons-of-the-planets-introductory",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/0-KxNLp5BrM.mp4/0-KxNLp5BrM.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T05:34:59.206527+00:00",
+  "audioDuration": 172.3849375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 29943,
+      "text": "Hello everyone! Do you know that our moon is actually a satellite? And many other planets have their own moons too? Today we will learn exactly what a satellite is and discover which planets have the most moons. So let's see what is a satellite? Any object in the space that keeps going round and round, a much bigger heavenly body because of its gravity, is called a satellite. The moon goes around the earth [BLANK_AUDIO]"
+    },
+    {
+      "startTime": 29943,
+      "endTime": 59245,
+      "text": "And so the moon is the satellite of the earth. Just a quick question. Why does the moon keep moving around the earth? You're right! Because of Earth's gravity. Now let's look at the natural satellite, the moon. The moon was born naturally with the earth, billions of years ago. We call any natural satellite of a planet a moon. So the earth has one moon."
+    },
+    {
+      "startTime": 59245,
+      "endTime": 90063,
+      "text": "beautiful moon. So the question is, is the moon a natural satellite or man-made? Correct! Natural satellite. Now let's look at moons of other planets. Just like the Earth has one moon, other planets have their own moons too. So Mars have two small moons. Jupiter has 79 known moons. The champion!"
+    },
+    {
+      "startTime": 90063,
+      "endTime": 120278,
+      "text": "Saturn has 82 moons, even more. Uranus has 27 moons. And Neptune has 14 moons. Now can you tell me, which planet has the most moons? Correct! Saturn, 82 moons. Now let's do a quick comparison. The Earth versus other planets. Earth, One Moon"
+    },
+    {
+      "startTime": 120278,
+      "endTime": 150336,
+      "text": "Mars - two moons. Jupiter - 79 moons. Saturn - 82 moons. All these moons are natural satellites that orbit their planets just like our moons orbit the Earth. So let's take a question. How many moons does Mars have? You got it right again. There are two! Now let's do a quick recap. A satellite is any object that orbits a bigger body because of gravity. gravity."
+    },
+    {
+      "startTime": 150336,
+      "endTime": 172385,
+      "text": "A moon is a natural satellite of a planet, Earth has one moon, Mars have two, Jupiter and Saturn have dozens. Now when you look at the night sky, you know our moons is Earth's very own natural satellite. Good job everyone! Keep watching the moon and the stars!"
+    }
+  ],
+  "manifestSha256": "d7b4386b68a75d860bc588aadc172ae7202c6efc89c28fbc90a3c02ac6190ef0",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "37a231c0b4623b3ea53d5b488762ae108697579bacbbc95abef59d5bae0defc4",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "d19e2a18bfd59d2c485b9ad4794341b56d251f9285e5f1c023fb7f98a0934b78",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "036e4b3107ef51e8f76fd8f19cab0274fdbc06bd5b743d323b22426bff2f9478"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "f4330456dd53cddd83b9dba6f91ff20a2c8fd8d80ac88e306cec6bf5c4cc5677",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "b902e2a29ee3f1b06e4b07951bad550a26e113bffe4abfb546177ae14ba912a0"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "7b227d47201cd149e5c0859bda7c5a803c5884cc0ca5ea3fa1494a21d970e4f9",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "e125d75157db476061c9b6b059437fd01a15225a09b647b74550e97e01159230"
+      },
+      {
+        "rawFile": "medium-chunk-003.json",
+        "rawSha256": "b9e5af3fb7b6a6c6a097055debc163e8b7257d6ae2622f98c9fa3651b06f5136",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "77e232bd8579dd56dd10a53152ff28a0e13e62b60b3ab5e916c3cd29357b26bf"
+      },
+      {
+        "rawFile": "medium-chunk-004.json",
+        "rawSha256": "15f08dd93187278d751ce699d93555cf02898f5f1f153ececbf88c8ba791fd79",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "9a6e5fc20d2e043e7b77d3684890d6dde54cf32b29261f548ac58627be6da615"
+      },
+      {
+        "rawFile": "medium-chunk-005.json",
+        "rawSha256": "1e3505abfa11f10fae7375293396c364a2abb3246517dffaaa1fdc606a7b9c0b",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "046f431986af675ab8a3e0c6b752d02779853a35f65fe075c8734d762f856461"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "f54ad340da5036471df62ef919e8aa9df5d52657095e8bc6ed9c382c4a130be8",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "71501079942852bb7664b8caaaf3031758dfd0cdd577961722c03f6ac7baa633",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "4a1f9add07a1393d8021c56b08288ad7ca511b345d3d03aad0a12fd405411792",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "0-KxNLp5BrM",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/0-KxNLp5BrM.mp4/0-KxNLp5BrM.mp4",
+    "sourceVideoSha256": "9da2f6c60909a8c13e0189345edf2ba7db3aeea22f12dece5f6a0c155c689628",
+    "checkedAt": "2026-11-25T05:34:59.204581+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "d19e2a18bfd59d2c485b9ad4794341b56d251f9285e5f1c023fb7f98a0934b78",
+      "medium-chunk-001.json": "f4330456dd53cddd83b9dba6f91ff20a2c8fd8d80ac88e306cec6bf5c4cc5677",
+      "medium-chunk-002.json": "7b227d47201cd149e5c0859bda7c5a803c5884cc0ca5ea3fa1494a21d970e4f9",
+      "medium-chunk-003.json": "b9e5af3fb7b6a6c6a097055debc163e8b7257d6ae2622f98c9fa3651b06f5136",
+      "medium-chunk-004.json": "15f08dd93187278d751ce699d93555cf02898f5f1f153ececbf88c8ba791fd79",
+      "medium-chunk-005.json": "1e3505abfa11f10fae7375293396c364a2abb3246517dffaaa1fdc606a7b9c0b"
+    },
+    "retainedTextSha256": "7138440be92f3634b4c872258a3a17f50c79de5d8a5d7ee0def411116f0f42d6",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "7a4c8c0e03c7c45631734130734da7f5d3cceaf6c856752f973a3f7168f47fc8"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "fc4cbdd6bb9ac1957eb548dc5fb46507867859156d03493af6bef94f7f3d848e"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "9b88e1f09b7a951ebf290026353a102163b1b53e03bd2e835d9af0c33043838c"
+      },
+      {
+        "second": 85,
+        "file": "review-85.png",
+        "sha256": "d23b6f4086e34962501030d81dc13e05f6b065b85481c53e3a3fcf086bbbcc2d"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "9cdee648213bbacb1cb0cd60852b571e0f110d0fe99a1501418e1279d1fdcf98"
+      },
+      {
+        "second": 95,
+        "file": "review-95.png",
+        "sha256": "6b2046e70125b7d057de2d1aca2ab664fe895ca604150d361bef7b1155b5d158"
+      },
+      {
+        "second": 100,
+        "file": "review-100.png",
+        "sha256": "31021c316f80eacf5fd33ae802e33b61cad82961a64fc4becf0b7e6f3a55d332"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "387ee7099a4d8877760414b70433fb77d4fc18aeb182e6e91fcc8fd2131b96e0"
+      },
+      {
+        "second": 110,
+        "file": "review-110.png",
+        "sha256": "36eec45dd5a03c0ca11ad967ba2d06f50770196564d004d4472c5636f9d94c65"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "5e2f4b309935a9ccc0d554bc5ce891232d9f7b405947949d67a2b6fcd182a415"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "5e65273412dcac177880e7cc0450ae1405a5f235226124e57fb0ffc33364ff66"
+      },
+      {
+        "second": 170,
+        "file": "review-170.png",
+        "sha256": "a5365f8ed01d52e57f914616a75720ccebbbc53c6d40fc9d2dadf2e8c08c6b0b"
+      },
+      {
+        "second": 172,
+        "file": "review-172.png",
+        "sha256": "b2840c9808cd568f6e1b90d57784b0df28171218f9fb58789f4c7e60968019a8"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 90,
+        "text": "This recording states Mars has two moons and Jupiter has 79 known moons. These are figures taught in this recording, not a verified current moon census."
+      },
+      {
+        "second": 100,
+        "text": "This recording displays Saturn 82 moons, Uranus 27 and Neptune 14, and its following question identifies Saturn as having the most. These source-era figures and ranking are retained as taught, not presented here as a verified current moon census."
+      },
+      {
+        "second": 30,
+        "text": "The literal decoder blank-audio marker following the first window remains unchanged. It is a recognition marker, not part of the spoken satellite definition."
+      }
+    ],
+    "reason": "All six unchanged medium.en windows read after original decoder courtesy-tail discrepancy. Independent opening verifies English and independent original third-window transcription omits the courtesy tail. Thirteen source frames inspected across satellite definition,moon counts,questions and recap. Existing source-board notes attribute the recorded moon census without scientific update or raw cleanup,per parent11:04:35. Earlier attempts retained unused;literal marker retained."
+  },
+  "boardCorrections": [
+    {
+      "second": 90,
+      "text": "This recording states Mars has two moons and Jupiter has 79 known moons. These are figures taught in this recording, not a verified current moon census."
+    },
+    {
+      "second": 100,
+      "text": "This recording displays Saturn 82 moons, Uranus 27 and Neptune 14, and its following question identifies Saturn as having the most. These source-era figures and ranking are retained as taught, not presented here as a verified current moon census."
+    },
+    {
+      "second": 30,
+      "text": "The literal decoder blank-audio marker following the first window remains unchanged. It is a recognition marker, not part of the spoken satellite definition."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "7138440be92f3634b4c872258a3a17f50c79de5d8a5d7ee0def411116f0f42d6"
+  }
+}

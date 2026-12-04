@@ -1,0 +1,137 @@
+{
+  "id": "YfLbbvnjtlY",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/class-7-science/x0c8b40bd4b242f0b:heat-and-temperature/x0c8b40bd4b242f0b:effects-of-heat/v/explanation-thermal-expansion-of-liquids",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/YfLbbvnjtlY.mp4/YfLbbvnjtlY.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T08:48:42.461318+00:00",
+  "audioDuration": 63.51725,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 63517,
+      "text": "all right so why did the water level rise now it turns out when we kept the bottle into the container full of hot water that hot water heated up the glass bottle and the heated glass then heated the water inside the bottle because of which water got heated and it expanded so once the water expanded it needed more space to occupy right so we saw that as the rise of the level inside the bottle because now the water has expanded so it is occupying more space so this activity shows how when you provide some heat energy to liquids even they can expand and you must have seen this when you are using a clinical thermometer when you have a fever or anything when you're measuring the temperature of your body you must have seen the mercury rising here the body temperature is really high so the heat energy is coming from the from the body itself this is also an example of thermal expansion or expansion of liquid when you supply some heat energy to it"
+    }
+  ],
+  "manifestSha256": "fed9f24c3004690bdc7acd2f2e011abe9427ea3a2c7d34618f00e260356f5170",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "db37624ea09d80b302ab434ac0665df29754ab53567d3c2ef2397a600567a344",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "f046e36b1a0239a2fe29e1f883ba2b984e595c132a724557e6a519fd1b44391b",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "3f28770687c721eeaea5d4f4e470d4cfe31b5b750ac63e4b795cceb84b115c1c",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "YfLbbvnjtlY",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-reasoning-warning",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/YfLbbvnjtlY.mp4/YfLbbvnjtlY.mp4",
+    "sourceVideoSha256": "45c149ae3e8ab759509ab4c38ae5697c5374d862d91d07069030360cfcaca138",
+    "checkedAt": "2026-11-28T08:48:42.461318+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "f046e36b1a0239a2fe29e1f883ba2b984e595c132a724557e6a519fd1b44391b"
+    },
+    "retainedTextSha256": "a1107ce0afcc2c992783524c34cfb72515089458da49888d6217ef27c3e0b737",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "f6610877083f163e1b6951e1c2ddba87e80e3f588db2e5ab9f57bd24aa9f6cd3"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "9495cf99c033a05a978545f89fc035ec18f1790269b24520414808a7b335b343"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "ecebabc17dafcfee28891b319ad0447b786b17319f371eb8a7034be18cf54356"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "7238c4d26b1bb936ae05bf95ba246f14ac19fb25a7e74cd487fa4c86d8678304"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "8712600167ccacaf5eb547237706349a7d4555e33103fa3d8477518aa78422a4"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "53e8771cfbd0c93156213fcd8aa0dac5f5917095009c902600a66dde90e8cef7"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "7238c4d26b1bb936ae05bf95ba246f14ac19fb25a7e74cd487fa4c86d8678304"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "d0e7e3a465c90799e4c3853080268318545f8826ca6fd5f6b0e6c69873c39935"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "37fce2cc0809b6ab7a5c0e3504ff0d526537a147cc754443128eb2916539db61"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "6f16ba66207eedf5cce48652ae35f9abf1e9806efc9a83002c02eff4a6726139"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "89ad6fcebc4128f3db4ab33720c47d5123c8bdd438f12de77da2cfc36c2bcd8b"
+      }
+    ],
+    "reason": "Full 63.5-second source audio independently rendered and compared against complete unchanged turbo window. All instruction and terms match; turbo retains non-instructional repeated from the. Eleven source frames inspected: bottle water-level arrows and clinical thermometer. No math or text repairs. Separate EPA-attributed mercury safety note leaves source words unchanged.",
+    "sourceReasoningWarning": {
+      "noProofRepair": true,
+      "summary": "Safety note, separate from the lecture: the source discusses a mercury thermometer. EPA recommends mercury-free thermometers. Use a mercury-free alternative rather than handling mercury. If a mercury thermometer breaks, keep children away and never vacuum the spill; follow EPA guidance and contact local health authorities.",
+      "issues": [
+        {
+          "second": 42,
+          "text": "EPA mercury-free alternatives: https://www.epa.gov/mercury/mercury-thermometers . Broken-thermometer guidance: https://www.epa.gov/mercury/what-do-if-mercury-thermometer-breaks"
+        }
+      ]
+    }
+  },
+  "sourceReasoningWarning": {
+    "noProofRepair": true,
+    "summary": "Safety note, separate from the lecture: the source discusses a mercury thermometer. EPA recommends mercury-free thermometers. Use a mercury-free alternative rather than handling mercury. If a mercury thermometer breaks, keep children away and never vacuum the spill; follow EPA guidance and contact local health authorities.",
+    "issues": [
+      {
+        "second": 42,
+        "text": "EPA mercury-free alternatives: https://www.epa.gov/mercury/mercury-thermometers . Broken-thermometer guidance: https://www.epa.gov/mercury/what-do-if-mercury-thermometer-breaks"
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "a1107ce0afcc2c992783524c34cfb72515089458da49888d6217ef27c3e0b737"
+  }
+}

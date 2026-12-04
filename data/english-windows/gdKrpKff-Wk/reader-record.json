@@ -1,0 +1,117 @@
+{
+  "id": "gdKrpKff-Wk",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-6-ncf/x04ca845a9a148c80:the-other-side-of-zero/x04ca845a9a148c80:subtracting-integers/v/subtracting-a-negative-adding-a-positive-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/gdKrpKff-Wk.mp4/gdKrpKff-Wk.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T17:22:16.369726+00:00",
+  "audioDuration": 84.334875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60130,
+      "text": "This is Steve, and this is Steve's uncle. And Steve is in a bit of a bind, not only does he not have any money, but he also owes Michael, who is not depicted here, he owes Michael $3. So he actually has a negative net worth. Steve has a net worth of negative 3. Steve's uncle cares about Steve and feels bad that he doesn't even have a zero net worth. He has a negative net worth. And so Steve's uncle wants to at least take away some of this pain. He at least wants to get Steve back to a neutral net worth, a zero net worth. So he decides to take away Steve's negative net worth. He wants to take away that negative 3. What happens if you take away that negative 3? Well, that should get you back to zero. If you take away anything, if you have something and you take it away, it should go back to zero. Similarly, if you owe people things and that owing people things is taken away, it also gets back to zero. And another way to think about it is how Steve's uncle"
+    },
+    {
+      "startTime": 60130,
+      "endTime": 84335,
+      "text": "would actually take that liability, take that debt, away from Steve. Well, the easiest way he could do it if Steve is starting at negative 3 net worth is for his uncle to give Steve $3, so that Steve can get back to a net worth of 0. So hopefully that makes it a little bit clearer that this and this are intuitively equivalent."
+    }
+  ],
+  "manifestSha256": "ed77158db04af89dc39951c7349c33a26aeb42455671cab11e087076374196d0",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "7c47d4c096aeebf994061ede9350ae1b5759ce9a5d29cd2a17a5f37dd10ffae6",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "add8e9f309d3864663fc7f6df04f35df9c4c9115c850b1649a0e0e10e05aa427",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "abb9850413dd7173208b4c7f07c9417b04fa01cb480eea9d904c997e00a3ca3a"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "f8feea973b868969456375f89d20d0ae2d2bd9f39e42d37093691bb34c348b8f",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "c9a933e2a9fca892dbb4768357f97e08d452d12b3d92cfa2dc41282ff8243c82"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "gdKrpKff-Wk",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/gdKrpKff-Wk.mp4/gdKrpKff-Wk.mp4",
+    "sourceVideoSha256": "a110ba687cbbb6e28276e54eabbff24482e411ccebe555fac3be447c866f532a",
+    "checkedAt": "2026-11-26T17:22:16.368811+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "add8e9f309d3864663fc7f6df04f35df9c4c9115c850b1649a0e0e10e05aa427",
+      "medium-chunk-001.json": "f8feea973b868969456375f89d20d0ae2d2bd9f39e42d37093691bb34c348b8f"
+    },
+    "retainedTextSha256": "b00e5b95f30fc966d992357013ba00dc76108702c8662c8f002ce9aa32cf9b47",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "a0d843ad0a342ce6d2eb2d1b927d005bd4db894246df40681cad8bb330a0d5ee"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "5ee76b2021ab707624f3c2e49606013d7e9e2fc2bb2e864cde9541006f639745"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "b0434b52bd0bfbaef6a57d54c46f39556696e7d555edfbf1f30bf7b8f2904168"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "8295db76b5ad73888dbee1ff7d5663a2b27a83373b8fe05240dc249a47a355dc"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "7dae28c4d41255897272527283751e7cf24f3313dd2bf653c71c10b8c3d96f7f"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "978f6f07835b33e1050765e64b57f3be0393527367131587d47064c6f934c448"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "c37b088c96d5e466a4c3a4894cd8f432c1caba550ccc9967d9ff892ff9688401"
+      },
+      {
+        "second": 70,
+        "file": "review-70.png",
+        "sha256": "8b98da54d7e5a4de751ce3b81b8242822f1ad5b4e8bd905739f2fa6cec9d1439"
+      },
+      {
+        "second": 83,
+        "file": "review-83.png",
+        "sha256": "e48b3f55b953108ccac6932ef744921d7ffc4e05a344fc7f2213ec1080d52a3b"
+      }
+    ],
+    "reason": "Both whole first-choice medium.en outputs read. Independent overlapping0\u201344 and42\u201384 audio covers fullrecording and60.13silenceboundary. Nine spreadframes and full83 inspected. Steve debt3 example and negative3minusnegative3=0 versus negative3plus3=0 agree with board. No replacement explanation or source-error claim."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "b00e5b95f30fc966d992357013ba00dc76108702c8662c8f002ce9aa32cf9b47"
+  }
+}

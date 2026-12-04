@@ -1,0 +1,241 @@
+{
+  "id": "TIlNUpOcxbs",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/modern-physics-essentials/x1bb01bdec712d446:welcome-to-modern-physics-essentials/x1bb01bdec712d446:welcome-to-modern-physics-essential/v/welcome-to-modern-physics-essentials-course-intro",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/TIlNUpOcxbs.mp4/TIlNUpOcxbs.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T12:55:58.773528+00:00",
+  "audioDuration": 98.022125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60349,
+      "text": "Electrons, protons, neutrons, and photons. These are the fundamental building blocks of everything you see around us, from the tiniest grains of sand to the biggest stars in our cosmos. But they defy Newton's laws. So to understand them, we need to introduce a new set of principles called quantum mechanics, which we will learn in this course, Modern Physics. But why study them, you ask? Because the technology that shapes our very lives is based on these rules. From semiconductors that allow you to store gigabytes of information in your pocket, to fusion reactors that could one day provide us with limitless energy, this Modern Physics course will unlock the secrets behind these all. Are you excited? Let's dive in. This course covers the main topics of Class 12 CBSE Modern Physics sections. But the units are centered on big themes like"
+    },
+    {
+      "startTime": 60349,
+      "endTime": 98022,
+      "text": "Can we consider atoms to be like tiny solar systems? Or how do we determine the age of the fossils? This ensures that everything that you learn inside is used to answer relevant questions of nature. So you don't feel like you're just learning some abstract things only for your exams. And speaking of exams, to give you complete mastery, inside every unit you'll find videos, practice questions, exercises, and practice questions, quizzes, and unit tests. So together let's explore the wonders of these modern physics and get a glimpse of how our technology works. I'll see you inside."
+    }
+  ],
+  "manifestSha256": "3ba7d08a9db19ab435e2afd6a3bbeed250bcc8bf6616b32c050894e0654fa73e",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "d2f8b33f317056111fe5d4f81fe0e427ff6238ba55f1cd9fe6947965880cf760",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "ab380f1f769390adaf0efd65328f19b1867611f7268455218da5a287778756b9",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "5629abd94eaed031f6f00624b9029c012c1655193328dc2675e2f759c6a97af4",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "3014e4f76bac28b4a4bd2af248ac9da0c2c17721e0b6ed655b293b6f1d899898",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "eacad1000cd9c858de0a653456ed6b23c6b1b9609f0dbade4dee52e1ad688182",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "TIlNUpOcxbs",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/TIlNUpOcxbs.mp4/TIlNUpOcxbs.mp4",
+    "sourceVideoSha256": "9d61937f9355efe9477f14acb457b6473af22cd5407473a899963a39642a54af",
+    "checkedAt": "2026-11-28T12:55:58.773528+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "ab380f1f769390adaf0efd65328f19b1867611f7268455218da5a287778756b9",
+      "turbo-chunk-001.json": "3014e4f76bac28b4a4bd2af248ac9da0c2c17721e0b6ed655b293b6f1d899898"
+    },
+    "retainedTextSha256": "12295ca405305d5ccda78b062f7e2c80b8a005a8311ee72813542b213403792e",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "4911b7d732919e3b662fdd36c5e2fcd7cebd9ae4cf78a6d2544153f8942b2e89"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "efa1ee419b1da5586311f3ed0c3abc1f6347939797d6ef0911aa35afe674cc5f"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "e27054b06713042a618263a38333ee955926b2e420055560cce5fcc6ccc5fe20"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "7f8a3c570afc03b8e06b4d0b193d6a37ea88b8706a024ce7b3e658f8b621e2bf"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "9b1d30f4d1f0930bf6279f8fa9569ebea6185e58e02f84e186bfbf53bf946a23"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "e6eafa033cabee607965abc625b6e048df6b290a98a35dbf67fb6788b44ff9fc"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "f446fc3323357eab6451609513c007586e35b4ff979818dd854acd7c298a0922"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "93a97c3654724b5c52dfe473abf3c70aa618432bbbf3eb36df9949071fc17aa0"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "11f28ee231bc0f8289442974fcbd21e35ccb4066659167c7cf9901570c296d6b"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "4f46c5e85b0edd09b1ce97b6b7a5502fa01cba36739e34c72fa4418337f721a7"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "6bca2682c94071666bcd79ee4047d2efc520e4479655e28403dbcaa90272ad84"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "07aafe68dcffe3b69116a58445289c5b233a2ac11ac22565273e17cc91ef5675"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "4444b9b9552db011c0c592a9131bc3bfb693e441b02c86c874b1c03121397852"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "384f6dc2ae546f93f1519c61dd8eb990838120214a3845055c1db28fd3b30450"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "ad8fef91d47d8e956cc359f514aa2e8f1b3d5d04c9faa12e1c57a09c44ff6c26"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "7edd34139aaa6d9325247915ca52351319155b984389f4beabfe5c2d672aa16d"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "bc390b68662eeddda8c083cab531c80496ef097dceb1b9332194840aae4d9598"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "22ad611a0912b04bf42348062f55709533c437d9c14fcf29bcf038dcface0b72"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "f19ce200abb30c1285a2a4a5cf2ac46fd037d9a2e2910334a9266a94d4eb49a8"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "4564027a1a539ac8671255fcc253bbcb5d8281146e0dae944d2cde4213f37224"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "449943e4b3d347c102e5520b88de6dbf921b700696bf8f572aed90fe632c52dc"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "29c770c41f5d851bc5439e50f7e57de96b6568268514dd2280ea101acfaa533e"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "2d564d0791f9dac76f06d5f134a78b3f967ad9bfc3216033c8dc2d7f1ead659d"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "bed1c867c573c706b9194b5667f1769ffe53b2aef04ab2c01212c7157cde7710"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "58b512799c3b261e6bf3bf960a79c66b58fae4a791b3f8f3c31697d4fd8b7d7a"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "1ec1e36ac4f9ac69dc404defe1227fe19418a61560064da0c7535e17ef9cbc90"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "a00e3b62e7f22f2e7b16af620f16053daa43d80054e8a42fcad60be022fdcfbe"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "a727ba304703c219c203d05631739cc255963140a8ccadebb05e06ec4f5a8093"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "ee1d2ded2fe0cd5a9bdb57e2df63b9e4cb1daff9c2483c197578ee5a7c73685f"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "36c55738db174a601587b5ea26de9f3f7fad052c3450f97d3ba46ef4d9fc289d"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "d538f827fb7b0c98eb10c71f6856067765bdffb2340a3a8ce33d37af298cc6c7"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "16c4e897a8dff4a4ea8f6cd13448ea2e70188ec800a71d7dd498f302c3ea8635"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "e7f40855d65f1db06460e4b385b3c38b3342fa26b24fa672d5e37d96110d7be2"
+      }
+    ],
+    "reason": "Full 98.022-second source audio independently rendered and compared against both complete unchanged turbo windows. Every spoken explanation, quantum mechanics and technology term matches, with conventional contraction rendering. Repeated practice-questions phrase is spoken and retained. No patches. Thirty-three source frames inspected showing particles, space, sand, quantum-mechanics title, electronics, energy facility and course outline/practice. These are original illustrative claims and images, not independently verified physics assertions. No math or safety instruction. First-choice decoder, no alternative needed."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "12295ca405305d5ccda78b062f7e2c80b8a005a8311ee72813542b213403792e"
+  }
+}

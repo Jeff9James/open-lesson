@@ -1,0 +1,294 @@
+{
+  "id": "pn48oKqkO1M",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/telangana-class-7-science/x71e9264c5e9276b1:changes-around-us/x71e9264c5e9276b1:what-changes-do-you-notice/v/vinegar-and-baking-soda",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/pn48oKqkO1M.mp4/pn48oKqkO1M.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-29T22:24:04.624983+00:00",
+  "audioDuration": 120.0,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 62000,
+      "text": "Previously we learnt about physical changes, an example of which is when ice cube melts into water. In this video, let's look at an example of a chemical change. Assemble a test tube holder and take a test tube in it. Fill it with vinegar or acetic acid. If you do not have acetic acid, you can even use lime juice. To this, add a spoon of sodium bicarbonate, commonly called as baking soda. As soon as you add the baking soda, you notice that there is bubbling and hissing sound. Quickly assemble another test tube and take lime water or calcium hydroxide in it. Make sure to plug the first test tube and insert a glass tube through it, so that whatever is produced in the first test tube is taken to the second test tube. After sometime you notice that"
+    },
+    {
+      "startTime": 62000,
+      "endTime": 120000,
+      "text": "the clear lime water turns milky. What's happening over here? So the first test tube had acetic acid and you are adding baking soda to it. Here, sodium and the acetate react to form a salt called as sodium acetate. And along with it, carbon dioxide is produced. This is the reason you see the hissing sound and the bubbles. You might have observed the same when you open a can of any carbonated drink. In the second test tube, we take the lime water and the carbon dioxide produced in the first test tube is passed into it. Here, the carbon dioxide and calcium react to produce calcium carbonate and water. The calcium carbonate is what appears as the milky solution. Instead of one chemical change, this reaction has two chemical changes in them."
+    }
+  ],
+  "manifestSha256": "ac54d4e216b29eee087e4b998f069a0e9373cf6f946ed3025f4cf023a2dbc179",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "bdc6a048a3e8ff829bfaef07bf61963559481e1f4cd1d944f976d7567f12e7d5",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "57f95079cef90f88c5493f27b423e1eeb0fd1d67c0c8fb598ece4410030f75c5",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "697a86cda14969d724654df97702253740478a1a905e5fb7ab85ddcd048c9e7f",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "63d770e1bcc9f7bcd7a8ece3ba79605110393c949bc3c6f01e7a2fe3b0dda19e",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "94bca5935cd68e6e57ccba8587f35f95a288c116b143e92946cb915ac06673a2",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": false,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "pn48oKqkO1M",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/pn48oKqkO1M.mp4/pn48oKqkO1M.mp4",
+    "sourceVideoSha256": "bda3d1cacf22a3be21021a8a8a1548faee79d7d0dd8f42f0d52af6cc26f6b045",
+    "checkedAt": "2026-11-29T22:24:04.624983+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "57f95079cef90f88c5493f27b423e1eeb0fd1d67c0c8fb598ece4410030f75c5",
+      "medium-chunk-001.json": "63d770e1bcc9f7bcd7a8ece3ba79605110393c949bc3c6f01e7a2fe3b0dda19e"
+    },
+    "retainedTextSha256": "4f3a4051e1e82acaf992629ac544c47c6847881442d4a008adc80d4fe535d47c",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "6da9d5d35907245f665c3333fe5b5198198e7b7f8acb4e34b467b52651d8ed21"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "8f418e823c1ac10e33a1ce60ce14d40539772effbfefab562ed31abc0a2b0c9f"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "3c00b57ab96d5fc7cf059905c0ca6ee1c11084091d8d80830d2d048fd8adeb3c"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "80ba42aca2171e7a02e7b9316b801d070f001d04ef271470d8e972470d16c1b4"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "7e9fa34d954965cc141eeaaa433b6ee5e99be1da50edf1355b66c53cd9e5d434"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "49ea9e0b65b47f1dcebcabc6e3d5bcbc99132914d8e3840ba121a09d286c0acb"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "1e04260fb0d780e2f2ccf347aa8b4ec04c682eb74b589cd7cbeba4f49d503007"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "3f76ccec510816398283c12a0c6d4d8774e27475649923c9829bad50164e4c75"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "471342ae49f552e0314db96e3c77fd975e6b6fd0200bf6f5e0aac73a84a5c65d"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "f29ee3f3187eb1c97a03c8f304a4a3b6bd3fd5a6537eb7ef3d754fc7428b6cb5"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "8aab8f4a811999361dd21259d293cc6f2938e6680aa9d9a16f7b79a64dedbdcc"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "0ea7909a587838725055ee0e26b94db9e4d9eea3d38daa47efe9b6c8b59aa291"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "7c3b9d86305c6dc27a23fccfd37192cf2eb26396198fab1b5488b34de7e13dd5"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "25ac47de02e52f1d55a2301d227ae457b9054356301c864f0184f2a1c1a240e4"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "87238d368b2de5d046188e0d6de0eada7cd97239b3eb6d5c75276f9b98e62501"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "ca7206eed8bc605a4ded0e3b202f384f87d2ccc4300b8f7dec3e03812df5e4c8"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "a778fb7263e274faeea3ba4aa789eebddc97a76a3729898e3a1ec4e8e45ac7d9"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "1aeb3a3fd8a39736b54c53112bb4179db57cdec981035b11ae3770d9c1823b64"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "66381288383f55c1fd92db1e5823d1c9b12d7e9c8028f8721868c2ab16f1e365"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "7856dedc38c01d9a8b527db1b94f72d12c62fd3ac489d4989202f9f265bf7789"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "0b66589466d754266cae8d182badc7fb88b1bc4dba36dffae8eb7b6836e4ce65"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "e1c6def38ab7b8870214f88520d525049ad4e50d752bd79c73d9e7584b4a5278"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "a5b55b067227e6f520b1916a3cd77fdcea3dd1dbd095c77f8bbc17936c31160b"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "b8bf19b730314072c9906e21ed52c9ca4d922ce1981fbc1fe4cbfce261da5ad0"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "9884a2b0e2366751741a6c6ab4df065bae978ffd6a42b278ea6047341a3f3de7"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "7c547ae2e8f2621af6984e0dc4863bdde9052f0042b90a6bda52baa504cda714"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "2d1563d8b88e67e4ba70e13f1ad7e33c01f4ac423212114b32ab15e9a1ef6769"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "96146274679089326f7ffd386eab1fb79d5874588c5c9c363da0f89f4ca0e284"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "6f487aba43b519fc3828ccc8dd88a178bce3d364554d7fe1a68bc647d5109862"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "9773b3d8000e398c63ea91413d2e0f2a496afde72c54b78f582a1376bce47f0e"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "d4f32cd5e95073c2fda100fa678dabf65a25f10ddca99e48082187795a7b2680"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "32965954397447839b5ad2ca044bf0dc9292d1085d5ed4c5abb3cfaf7bb27008"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "d2b572ab04adf9c011c54a1b54b8bb33c64da09008e133c1f035aef51ac569cd"
+      },
+      {
+        "second": 99,
+        "file": "review-099.png",
+        "sha256": "d52b0bf4d8396c26bb06fe9113082d9aa39012e6b0ce08f465a31693fe78b48e"
+      },
+      {
+        "second": 102,
+        "file": "review-102.png",
+        "sha256": "b18bf424ceaf2a6d88c8f19e17cf9414b9ab39f95083cbcb0c8edd87311d55f2"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "35585cfee70718338fe6d051eeee5a8e1bf1f420edfed9d5200f2951d0dea3da"
+      },
+      {
+        "second": 108,
+        "file": "review-108.png",
+        "sha256": "55798db2118c36e089b548244715f571110f9409b3f0550fad0e9f25b3f7371b"
+      },
+      {
+        "second": 111,
+        "file": "review-111.png",
+        "sha256": "93ce7e7fef7f92e7dc98aa58b5f2d0af485b04b9d5834e8566343715d92318ca"
+      },
+      {
+        "second": 114,
+        "file": "review-114.png",
+        "sha256": "8018a23b5fadc20201b742b2fef222967966a9c0639c22baa6b53586209d8bd6"
+      },
+      {
+        "second": 117,
+        "file": "review-117.png",
+        "sha256": "8b472a31c7cc04aa57575c81e3215ef7e024ab0e0b0dd504ce64d79f80f375eb"
+      }
+    ],
+    "reason": "Full120second audio independently read and all40frames0-117 visually inspected. Both complete unchanged medium windows match every spoken clause, term and number; only punctuation and learnt/learned orthographic spelling differ, no omitted instructional content, no patches. Source board labels baking soda sodium hydroxide while opening audio names sodium bicarbonate; the later reaction explanation is preserved as spoken and attributed in source notes, not silently corrected."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "4f3a4051e1e82acaf992629ac544c47c6847881442d4a008adc80d4fe535d47c"
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "summary": "This transcript preserves the recording, including its spoken reaction explanation. The source board and audio do not use the same name for baking soda. These are descriptions of the recording, not an independently checked reaction guide.",
+    "statements": [
+      {
+        "second": 33,
+        "text": "The opening audio names baking soda sodium bicarbonate, and the source diagram here uses the same name."
+      },
+      {
+        "second": 75,
+        "text": "The later source diagram labels baking soda sodium hydroxide instead. The spoken explanation describes sodium and acetate forming sodium acetate. Both source wording and pictures are retained without a replacement reaction explanation."
+      },
+      {
+        "second": 108,
+        "text": "The recording describes carbon dioxide and calcium reacting to produce calcium carbonate and water. The accompanying source diagram labels the starting liquid calcium hydroxide. This is the recording explanation, not an independently validated equation."
+      }
+    ]
+  }
+}

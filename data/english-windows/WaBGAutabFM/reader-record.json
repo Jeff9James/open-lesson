@@ -1,0 +1,117 @@
+{
+  "id": "WaBGAutabFM",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/accent-change-videos/xa9f131e32360a53f:science/xa9f131e32360a53f:science-accent-change-videos/v/example-identifying-roles-in-a-food-web-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/WaBGAutabFM.mp4/WaBGAutabFM.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T21:42:36.344607+00:00",
+  "audioDuration": 122.688,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 58523,
+      "text": "We are asked who is a secondary consumer in this diagram? So pause this video and see if you can figure that out. All right, now let's work through this together. So let's just make sure we understand this diagram. When we have an arrow from grasses to mouse, it means that the grasses go into the mouse's mouth. It means that the mouse eats the grasses. Similarly, the grasshopper eats the grasses. And then we have these arrows from the mouse to the coyote, the hawk, the snake, the vulture. That means that all of these characters may eat the mouse. Likewise, a hawk eats a grasshopper. So now that we understand this diagram, let's label where these various folks fit in the food chain. So the grasses right over here, they are a primary producer. They are using photosynthesis in order to take light energy from the sun in conjunction with carbon dioxide in the air and water in order to store energy in its bonds."
+    },
+    {
+      "startTime": 58523,
+      "endTime": 122688,
+      "text": "Now, the grasshopper and the mouse eat that grass for that energy and so the grasshopper and the mouse, since they directly eat that primary producer, they would be primary consumers and I think you see where this is going. The folks who then eat the primary consumers, so this would be the hawk, the coyote, the vulture and the snake, these would all be secondary consumers, secondary consumers and we're done. Who is a secondary consumer in this diagram? We could say the coyote is a secondary consumer, the hawk is also a secondary consumer, the vulture is a secondary consumer and so is the snake and as you can see that's okay even in a situation where some secondary consumers eat other secondary consumers. The coyote might eat a hawk or a vulture might eat a snake and a coyote might eat a vulture which eats a snake, which might eat a mouse, which eats the grass but any of these could be considered secondary consumers."
+    }
+  ],
+  "manifestSha256": "f51c928358efadd7d6942534431af91973e7a7163aa1d27659015b0f604d5eef",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "8e58b57c44bc417ce3c8f852a3f92f66d872dc42ce6ec5497a435c4c5a6cfa64",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "9e325cd559b12087696c7747f1576e6888568639f007fde9f3e5aac094383826",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "2f9bb4c1799cf021355b785cf4b3e6f119d91cc4ed69cf2b4c8f15ecedeb2804"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "5092b391903634125bc0183e634db37d0c86bd83f24442d9c2fc3e68c7a406b0",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "b9b852de09f28d9fdf0283839202efcbd48b1fd2e40bc4e364a798669a758fbf"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "WaBGAutabFM",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/WaBGAutabFM.mp4/WaBGAutabFM.mp4",
+    "sourceVideoSha256": "1d1593453d1fb0a7ef74c4386a91ced0b78c3acd57318b3ca943761ee74c8cb5",
+    "checkedAt": "2026-11-26T21:42:36.342953+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "9e325cd559b12087696c7747f1576e6888568639f007fde9f3e5aac094383826",
+      "medium-chunk-001.json": "5092b391903634125bc0183e634db37d0c86bd83f24442d9c2fc3e68c7a406b0"
+    },
+    "retainedTextSha256": "5ce95f313403e56590c3f3f2a9b05eb281e2507cde1a1fd179700fbe2beb1fc8",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "b2d27b6fc1eeea59f771fcb91e351ce16d23020d18718b66173cd20fe08d423d"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "4e0f1640bf456e7bc08a8b349ff8e394d4fc8c39f39d34add1e27325a8cccf82"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "319274856f7b42204d15a360ae9f4cc1166115cfdd882ab40c05420db3920715"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "87a0218f9db81b89fd6e9f42e17e17e54337007288acdd99ae41c76e065f728b"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "2f2e6289008504a6d03bab895a865a257c5fd6730256984c88f58b11ac322030"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "756605156fbabb103d6aa763aeb3181818b40d25aedd6ce3abf035c46f760f70"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "7ed1a1869884c8b6708644adb031f3351dfac60757cd43a2699fd85d229e9c98"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "68674bb62e77e0803570c202dd37b4108a4069670cfc7b6e319a55d1ee8fa42a"
+      },
+      {
+        "second": 122,
+        "file": "review-122.png",
+        "sha256": "208c13dd878d6d40de7f8f71d46ab20136ee6ffb301698871397aade63e3d134"
+      }
+    ],
+    "reason": "Both whole medium firstchoice windows compared with full independent overlapping0to63 and59to122.688 audio and nine sourceframes plus finalfull122. Full explanation and terms match:arrowdirection,photosynthesis,primaryproducergrasses,primaryconsumermouse/grasshopper,secondaryhawkcoyotevulturesnake,secondaryconsumers can alsoeat eachother. Only repeated primary/consumers and secondary in spoken labeling reduced;all instructional statements remain,no rawpatches or replacementexplanation."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "5ce95f313403e56590c3f3f2a9b05eb281e2507cde1a1fd179700fbe2beb1fc8"
+  }
+}

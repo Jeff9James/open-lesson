@@ -1,0 +1,196 @@
+{
+  "id": "HRCLYNcw3e8",
+  "sourceMode": "khan-augmented-transcript",
+  "status": "ready",
+  "sourceUrl": "https://www.khanacademy.org/humanities/constitution-101/x7a03a96a83aa80ff:the-three-branches-of-government/x7a03a96a83aa80ff:presidencyexecutive-orders-and-the-administrative-state/v/what-role-does-the-attorney-general-play-in-the-government",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/HRCLYNcw3e8.mp4/HRCLYNcw3e8.mp4",
+  "text": "The Attorney General is not mentioned in the Constitution, obviously. The Attorney General works within the executive branch and is appointed by the President and confirmed by the Senate. The Attorney General is part of the President's Cabinet, but the Attorney General is unique in that he or she wears two hats.\n\nOn the one hand, he or she is a member of the President's team. The Attorney General has a responsibility and obligation to help the President pursue and obtain the President's law enforcement policies and priorities—those same policies and priorities that the President campaigned on to the American people. So, on that hand, he wears the hat of being a Cabinet member and member of the President's team.\n\nBut he also wears a different hat, unlike any other Cabinet Secretary, in that he is the chief law enforcement officer of the country. In that role, the Attorney General is expected to be objective with respect to investigations and objective with respect to prosecutions, with limited contacts and limited influence from the White House. That's very, very important to promote confidence in the American people, the American public, about the work of the Department of Justice. We want to ensure the American people, the department wants to assure the American people, that the Attorney General is making decisions relating to investigations and prosecutions based solely on objective factors, based solely on the evidence, and not based upon personal objectives by anyone within the Department of Justice or anyone at the White House.",
+  "sourceResponseSha256": "7f43523d42089016540b4420bce8d63c3616446affb74e2e1b5132dbee3d8e83",
+  "videoSha256": "3e6d9706fc387cbd81319e3dc850dd803011b13b30e2c111aa588e0e353370eb",
+  "audioSha256": "31f3af8eee7dcfba73bfa0b62afe65fbf43ce21500a34aa0220dcde9396bf457",
+  "audioDuration": 103.3055625,
+  "createdAt": "2026-11-29T18:41:19.048010+00:00",
+  "review": {
+    "fullAudioCompared": true,
+    "framesInspected": true,
+    "sourceTextIsEditedNotVerbatim": true,
+    "reason": "Full 103.3055625 second audio compared independently with unchanged source transcript. Source edits repeated attorney-general wording, substitutes he or she, removes a later he or she aside and adjusts connectives; complete two-hats and objective-investigations/prosecutions explanation retained. All 35 frames at 0-102 seconds every 3 seconds inspected: title, Constitution, explanatory two-hats and objectivity diagrams, speaker and closing attribution. Diagram text repeats the spoken explanation. Source is visibly labeled edited not verbatim, with no invented timing."
+  },
+  "frames": [
+    {
+      "second": 0,
+      "file": "review-000.png",
+      "sha256": "0e5be72286b289f3090310a8e12a59998fa9bb0b3219abc7a910e0d0d2adffcf"
+    },
+    {
+      "second": 3,
+      "file": "review-003.png",
+      "sha256": "ba99f7863d3c89f1cb25ba4ca64b658bacc454df1cc505844f9a9ccc8d9568c4"
+    },
+    {
+      "second": 6,
+      "file": "review-006.png",
+      "sha256": "787ed654ede3d17527c295a71c155c8eccc3df01c510938b6dc114b297f0aef2"
+    },
+    {
+      "second": 9,
+      "file": "review-009.png",
+      "sha256": "7024a1218af5cf3bdf494c7641bf3a75ec30b52efdbda1079ed04bdb2120932a"
+    },
+    {
+      "second": 12,
+      "file": "review-012.png",
+      "sha256": "fd06fab7b44bd569f2a3252ea67afb5652644169823f20ba2e231fd3845d189e"
+    },
+    {
+      "second": 15,
+      "file": "review-015.png",
+      "sha256": "3246143c6a9c37d0cb07ca20517d0ad97a7b162978f3c4c9562603ac12fe4a42"
+    },
+    {
+      "second": 18,
+      "file": "review-018.png",
+      "sha256": "5b19c0e866fbf98b143a62f4cb9bea7cfcbe5f391b5b0dcc3b81044fdaee2887"
+    },
+    {
+      "second": 21,
+      "file": "review-021.png",
+      "sha256": "1b532fff1305d382693b4803fd277d3ffe09a5e30cebb0ff466cc08f4a590ce5"
+    },
+    {
+      "second": 24,
+      "file": "review-024.png",
+      "sha256": "9a6604b79da6bfddfb61dcd0769a9db1b479a84213f0d0df722c9d0d73e465ca"
+    },
+    {
+      "second": 27,
+      "file": "review-027.png",
+      "sha256": "272fd471cd6123037c43e1cca5d0c345789e2f3ec29cc49c5511c15c15a55ff6"
+    },
+    {
+      "second": 30,
+      "file": "review-030.png",
+      "sha256": "962deacd9c007a679c4b2091f0ae815556a7841bef73ff3a8e778fa18062459e"
+    },
+    {
+      "second": 33,
+      "file": "review-033.png",
+      "sha256": "149c5b10d63dab2d0db4addf117e180b4dd84385ef4b451926b6af6431fc355d"
+    },
+    {
+      "second": 36,
+      "file": "review-036.png",
+      "sha256": "a0486c6c9c64f7968c2ce896da19b1346b639f898792f3ab3c764dfbbf91ae15"
+    },
+    {
+      "second": 39,
+      "file": "review-039.png",
+      "sha256": "5f10cb23aeea3f875f446e555fc1386c3cdac6b7c8ffd2bc0fc960f69a6a6523"
+    },
+    {
+      "second": 42,
+      "file": "review-042.png",
+      "sha256": "a134cbb10a97bc3e293b4996a3119447ee7405237e203b1a58e53d9a994847ae"
+    },
+    {
+      "second": 45,
+      "file": "review-045.png",
+      "sha256": "2d63c192ebeb5abcc0ec4a49baac1bc5cab07b0bde8ad2b9a20e015ec2a84519"
+    },
+    {
+      "second": 48,
+      "file": "review-048.png",
+      "sha256": "a2db3d80bbece3af24decd576c7cd8f2d245f1dc501c6b56246a18e464264390"
+    },
+    {
+      "second": 51,
+      "file": "review-051.png",
+      "sha256": "83a9966b1f08ccb532c452ae7bf43e7506204ce07a75262c68f1c957695a734b"
+    },
+    {
+      "second": 54,
+      "file": "review-054.png",
+      "sha256": "e7be712fd3f8bd8a2c41ee386e212d23f24eafc9e9178a1e3db6ceaa7d1db5c1"
+    },
+    {
+      "second": 57,
+      "file": "review-057.png",
+      "sha256": "437d2daffe043e28beb295cb99551af456f4fc6b17146715bd8d7cf99843ad1b"
+    },
+    {
+      "second": 60,
+      "file": "review-060.png",
+      "sha256": "bd3e977b75334a5823e5f9708d8c2dffff35e61047e6d97ef5559905d38aca23"
+    },
+    {
+      "second": 63,
+      "file": "review-063.png",
+      "sha256": "dfe7d6744b4f675bc4efb52449e5204b6b2dd3bf09c4ec0cd542d82e7f3c6da6"
+    },
+    {
+      "second": 66,
+      "file": "review-066.png",
+      "sha256": "3f373be07f4238a3a2d3150f3dc470fff7e83fdc52d5b280110173e33c006f8e"
+    },
+    {
+      "second": 69,
+      "file": "review-069.png",
+      "sha256": "53b65cfe5c0f24e95b5bbdeff60e1bf685dab43170af5abe84da30704e06b0f4"
+    },
+    {
+      "second": 72,
+      "file": "review-072.png",
+      "sha256": "ac853c7979c9d861f3d6116c7d8e07d2a9327e987dc7316905a7981747d9a92b"
+    },
+    {
+      "second": 75,
+      "file": "review-075.png",
+      "sha256": "f725a356929063290b82aaa15c3537fb205bd17cbca19365e5bff32a31012289"
+    },
+    {
+      "second": 78,
+      "file": "review-078.png",
+      "sha256": "918f45ede02f7eba9ff7989e740d5f1e6f0c8bcdaf619ceec7de43eb9abfdf40"
+    },
+    {
+      "second": 81,
+      "file": "review-081.png",
+      "sha256": "14880b570dac384a12d7e25c21d61236fec8c0e2a0488370a9a2f3658fd0dc51"
+    },
+    {
+      "second": 84,
+      "file": "review-084.png",
+      "sha256": "c7065ef87f7f80aaf7f274c56bc7bf0e293910e02b26cacc9d2fb25a20cf0be0"
+    },
+    {
+      "second": 87,
+      "file": "review-087.png",
+      "sha256": "320d67fbc86286318583475bccccfd65c616e4d49cafef8934996bc6d6ee04f5"
+    },
+    {
+      "second": 90,
+      "file": "review-090.png",
+      "sha256": "ccfd980278fc2fbf3455c88e0c58d2acd3f738bded72479f103aef013c6e40ab"
+    },
+    {
+      "second": 93,
+      "file": "review-093.png",
+      "sha256": "0dfdaa498f434819a834c1ce9cef5e86eb7e3ca4fffc220a09350239a3ce3591"
+    },
+    {
+      "second": 96,
+      "file": "review-096.png",
+      "sha256": "6d467791c6b7b45f1ce4b6b99d48d8ed000e898451e9df53c4f1a91e69460dea"
+    },
+    {
+      "second": 99,
+      "file": "review-099.png",
+      "sha256": "369cf9453965860bd0a156e9d061c3a961f70e52a524bd27e05094b8da14745f"
+    },
+    {
+      "second": 102,
+      "file": "review-102.png",
+      "sha256": "b67093aa00ca1ada023c0a30a3f3675163cdb0b217949db99de3002fda4d4be8"
+    }
+  ]
+}

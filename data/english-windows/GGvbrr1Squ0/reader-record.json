@@ -1,0 +1,132 @@
+{
+  "id": "GGvbrr1Squ0",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/class-7-science/x0c8b40bd4b242f0b:heat-and-temperature/x0c8b40bd4b242f0b:effects-of-heat/v/activity-thermal-expansion-in-gases",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/GGvbrr1Squ0.mp4/GGvbrr1Squ0.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T09:52:46.544597+00:00",
+  "audioDuration": 39.18275,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 39183,
+      "text": "I have an empty glass bottle with me with a balloon attached at the top and I have a container of really hot water. I will place this bottle into this hot water and I want you to predict what will happen. Will you see anything happening to the balloon? Take a prediction. Alright, let's see. Well, it seems that the balloon is inflating. Wow, that is amazing. Look at that, the balloon has almost inflated entirely. That is pretty awesome. But why did it happen? Can you think of an explanation?"
+    }
+  ],
+  "manifestSha256": "9d14836fc4e81d1f2c1606ae1128d511f788b019e2f0ff6174af453a3e61e665",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "8af72d19ad760f745caad125c46093b469611b47421c6f0a04e8f75cef5665a9",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "63193d797d09445a1a752af389a32f691513dfb10feff01ab10077ee2c72e91d",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "8af72d19ad760f745caad125c46093b469611b47421c6f0a04e8f75cef5665a9",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "GGvbrr1Squ0",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-reasoning-warning",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/GGvbrr1Squ0.mp4/GGvbrr1Squ0.mp4",
+    "sourceVideoSha256": "442933c32c8f1e51dd599635c6a828f0ec2768160a22d8845b36a21bbe207dcb",
+    "checkedAt": "2026-11-28T09:52:46.544597+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "63193d797d09445a1a752af389a32f691513dfb10feff01ab10077ee2c72e91d"
+    },
+    "retainedTextSha256": "01189d9547516d08dbb95acb777e654121785288e4c1afcb16e741bf22db8818",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "d7f52263fc6f80bfcfbce118e463c3e398c9660a0e7ce8b5d46fb512c8699fbd"
+      },
+      {
+        "second": 4,
+        "file": "review-004.png",
+        "sha256": "a3ef6c1a2fcdd1362f9ef44ff0e36fd3613aba7ebaca5a06c2177ce09c9ce400"
+      },
+      {
+        "second": 8,
+        "file": "review-008.png",
+        "sha256": "a5dc7d2e518a23c31b0d4ac39d84a6ebb224bc9e25e6a4f0caf4c8957eb0f1ad"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "53cf2debcdd9ca33c54d24d54a31c815b20f9ba6c03af8faef8973639634b5ff"
+      },
+      {
+        "second": 16,
+        "file": "review-016.png",
+        "sha256": "7f5cb72ce44c902dfebd2662ec350885f5557ca566db096d36700a717f4fc0bc"
+      },
+      {
+        "second": 20,
+        "file": "review-020.png",
+        "sha256": "c50d98b9a725822eb168a0d4a3a4acfc1e96bda8c7e9616858689fac92e93fe9"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "f165b003578f6958217a7db320ba45464985945a74996322daa7480822b67f84"
+      },
+      {
+        "second": 28,
+        "file": "review-028.png",
+        "sha256": "2768e209971bf040e0674893f08ca50ba81dc46b8b71699d306241cfbd5e5999"
+      },
+      {
+        "second": 32,
+        "file": "review-032.png",
+        "sha256": "ebdff3dd88e9212c2698e514e4070e3b0719e6248d2e525989e6b054110b312f"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "149bb43a11cae4ddd5a08d37afe28c788cef1bd0c76361e674029add7da7e1f4"
+      }
+    ],
+    "sourceReasoningWarning": {
+      "noProofRepair": true,
+      "summary": "Safety note, separate from the lecture: watch this hot-water demonstration rather than trying it alone. Hot water and steam can scald. This is not a complete safety procedure.",
+      "issues": [
+        {
+          "second": 4,
+          "text": "Healthier Together (NHS) explains the scald risk from hot water and steam: https://www.healthiertogether.nhs.uk/child-under-5-years/burns-scalds-prevention"
+        }
+      ]
+    },
+    "reason": "Full 39.183-second source audio independently rendered and compared against complete unchanged turbo window. Every spoken word matches including the unusual phrase take a prediction. Ten source frames inspected showing the bottle in hot water and the balloon inflating. All instruction and terms retained, no math or text patches. Separate NHS-attributed hot-water and steam scald safety note leaves lecture words unchanged. First-choice decoder, no alternatives needed."
+  },
+  "sourceReasoningWarning": {
+    "noProofRepair": true,
+    "summary": "Safety note, separate from the lecture: watch this hot-water demonstration rather than trying it alone. Hot water and steam can scald. This is not a complete safety procedure.",
+    "issues": [
+      {
+        "second": 4,
+        "text": "Healthier Together (NHS) explains the scald risk from hot water and steam: https://www.healthiertogether.nhs.uk/child-under-5-years/burns-scalds-prevention"
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "01189d9547516d08dbb95acb777e654121785288e4c1afcb16e741bf22db8818"
+  }
+}

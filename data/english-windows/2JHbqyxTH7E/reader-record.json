@@ -1,0 +1,207 @@
+{
+  "id": "2JHbqyxTH7E",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/br-math-class-10/x17b5da332e0084e4:circles-ncert-new/x17b5da332e0084e4:number-of-tangents-from-a-circle-to-a-circle/v/proof-segments-tangent-to-circle-from-outside-point-are-congruent-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/2JHbqyxTH7E.mp4/2JHbqyxTH7E.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T07:28:25.250727+00:00",
+  "audioDuration": 228.484375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59571,
+      "text": "So I have a circle here with a center at point O and let's pick an arbitrary point that sits outside of the circle. So let me just pick this point right over here, point A. And if I have an arbitrary point outside of the circle, I can actually draw two different tangent lines that contain A that are tangent to the circle. Let me draw them. So one of them would look like this. Let me just start right over here. So I make a tangent to the circle. So it could look like that. And then the other one would look like this, would look like, would look like that. Now let's say that the point that the tangent lines intersect the circle, let's say this point right over here is point B. And this point right over here is point C. This is point C right over here. What I want to prove, what I want to prove is that the segment AB is congruent To the segment AC,"
+    },
+    {
+      "startTime": 59571,
+      "endTime": 120235,
+      "text": "or another way of thinking about it. I want to prove, let me do this in a new color that I haven't used yet. I want to prove that this segment right over here is congruent to this segment. It's congruent to that segment. I encourage you to pause the video and try to work it out on your own before I work through it. All right, now let's try to work through this together. And to work through this together, I'm going to actually set up two triangles, two triangles. And they're going to be right triangles as we'll see in a second. So let me draw some lines here to set up our triangles. So I'm going to draw one line just like that. And then we draw that. And then let me draw that. Now what do we know about these triangles? Well, as I mentioned, we're going to be dealing with right triangles. How do I know that? Well, in a previous video, we saw that if we have a radius intersecting a tangent line, that they intersect at right angles. We've proven this."
+    },
+    {
+      "startTime": 120235,
+      "endTime": 179511,
+      "text": "So, that's a radius, that's a tangent line, they're going to intersect at a right angle. So, radius tangent line, they intersect at a right angle. We also know since OBA and OC are both radii, that they're both the length of the radius of the circle. So this side right over here, let me do some new colors here. So this side is going to be congruent to that side. And you can see that the hypotenuse of both triangles is the same side side way. So of course, it is equal to itself. This is equal to itself. So we see triangle ABO and triangle ACO, they're both right triangles that have two sides in common. In particular, they both have a hypotenuse that are equal to each other and they both have a base or a leg. And we know from hypotenuse leg congruence that if you have two right triangles where the hypotenuse are equal and you have a leg that are equal, then the both triangles are going to be congruent."
+    },
+    {
+      "startTime": 179511,
+      "endTime": 228484,
+      "text": "So, triangle ABO is congruent to triangle ACO. And in that proof where we prove it as well, the Pythagorean theorem tells us if you know two sides of a right triangle, that determines what the third side is. So, the third side, so length of AB is going to be the same thing as the length of AC. Once again, it just comes out of, these are both right triangles. If two sides, if two corresponding sides of these two right triangles are congruent, then the third side has to, that comes straight from the Pythagorean theorem. And there you go. We hopefully feel good about the fact that AB is going to be congruent to AC. Or another way to think about it, if I take a point outside of a circle and I construct segments that are tangent to the circle, that those two segments are going to be congruent to each other."
+    }
+  ],
+  "manifestSha256": "eca141eea98658decf00f5161006d58b298a51a90160931ded7e30ed51919090",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "24e009092afe7d025f87e63eda561ec1676a2cec73c0b746ce0894a05e1d6494",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "b4c8134d0e5b9fb52da4749b6e38fa6cf45710a9204a0b0e81137fe49b0ca82e",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "6c710ebe0c1f4b1f9ae8709b8704b82464b2c523531d17c21e8a1396d8a0937d"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "c14d586c90682f69b54c4ddbce95686d1afbcba02cbc3f506d0fac8cbddc22cd",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "a0e5ab496511a17424310a590b01aba5e32c963a48e4b607b29a98bd9e06aea7"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "d07d2518f0eed5028492877b080fdcc54b982b185d37fbdea48f3236ad789b56",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "09349eac7a9b86d389e635b84b67f2e6054b1902633de367aeb67431581efa39"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "04c5cbea4399774599d92174daf1a77fbebde51b916762098be7ecc5d3874bb1",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "e9fda1b3f1e761b9b4c0576cc18f1485d68bb3e4ae8b3b9f605c09cbe685dad6"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "2JHbqyxTH7E",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/2JHbqyxTH7E.mp4/2JHbqyxTH7E.mp4",
+    "sourceVideoSha256": "bd7bb009ec58e7fc13e61b28c952f785fe762328a83a0f94804e03177256a5b9",
+    "checkedAt": "2026-11-26T07:28:25.249003+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "b4c8134d0e5b9fb52da4749b6e38fa6cf45710a9204a0b0e81137fe49b0ca82e",
+      "local-chunk-001.json": "c14d586c90682f69b54c4ddbce95686d1afbcba02cbc3f506d0fac8cbddc22cd",
+      "local-chunk-002.json": "d07d2518f0eed5028492877b080fdcc54b982b185d37fbdea48f3236ad789b56",
+      "local-chunk-003.json": "04c5cbea4399774599d92174daf1a77fbebde51b916762098be7ecc5d3874bb1"
+    },
+    "retainedTextSha256": "a216f9af137f0c4197491b615a390cfce8b78dd7ce78112437ac5ea63d45040b",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "0a0503947011d007cf10b34a5054c8ed35fd99012a39e5f8278aa8995f001c68"
+      },
+      {
+        "second": 15,
+        "file": "review-15.png",
+        "sha256": "5dc09cc733633a1cb66a1d8c84b81a5ddccdd5e69028297c58ac10e220a4c773"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "467b6d7083f84b348302762b5a963f7ea97dc28096f68547875dfd695a4484cd"
+      },
+      {
+        "second": 45,
+        "file": "review-45.png",
+        "sha256": "9fc2ae1d8ed33b41dff5bb64e3d183567a63e2e20b34d29bc52344096ff8db0d"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "93b335ce815d48c7e6e5e478210727ae8040b5fbb3dd4758b45fd1fcdf1724e2"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "8e9e9b55060acea41e2700e64a461878e69846f451785db63482625676cf4959"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "ebb53542ddf067388e0e72de36cc450336338b331fbc2f9df83077300e4246f3"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "de69ee5d9eae6c0458f48506a0cbfa477c6ed7f0d00360aeae2a533ca171382b"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "106e2bd82d9e28ae436e127b0b29af1ace1934e40393ac9cd9c2572c5891b573"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "dd630958b478ed3767b45cd4c7662490bfdcbd385bdac9f5ac7bc3df6a13fb72"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "aa7b347b606411a83dfdafa84d9f9f5e31854c121abe234c2585528be9ee5de1"
+      },
+      {
+        "second": 165,
+        "file": "review-165.png",
+        "sha256": "1bebfe4804272771d4927f4fc5b67f7aed102c52a034608a3d1fd8bc3b6c76c5"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "2cd84b2e5438783207bf3f3f48ea33a954872c9db6e9c2823b21d0e3fcb014c2"
+      },
+      {
+        "second": 195,
+        "file": "review-195.png",
+        "sha256": "cb7eb58b8b83022b22b8106f322c6ac0128c926c8666d30f9af777e8679e147d"
+      },
+      {
+        "second": 210,
+        "file": "review-210.png",
+        "sha256": "5b9680ab49e56068d853e2d2ec811aa24e77c87e2600179e1de5b80aa9e95a47"
+      },
+      {
+        "second": 225,
+        "file": "review-225.png",
+        "sha256": "8e9f7b91aa6f84a699df2a5b4bf358391ea990a264eb6cedf6cb7e906c0b5934"
+      },
+      {
+        "second": 228,
+        "file": "review-228.png",
+        "sha256": "477422a6a07fb2001a3c7fe18b294a4d5eab94cd6b82704f640e2a181932c02e"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 150,
+        "text": "The source diagram labels O as the centre, A as the outside point, and B and C as the two points of tangency. Square marks show right angles at B and C. Matching single tick marks are drawn on OB and OC, the two radii."
+      },
+      {
+        "second": 180,
+        "text": "The two triangles shown in this source are ABO and ACO. Segment OA is their shared hypotenuse, marked with a double tick. The narration applies hypotenuse-leg congruence using this common side and the two marked radii."
+      },
+      {
+        "second": 228,
+        "text": "In the final source diagram, AB and AC have matching triple tick marks. The narration concludes that these two tangent segments from the outside point A are congruent."
+      }
+    ],
+    "reason": "All four complete unchanged English outputs read. Independent opening source audio transcript confirms English and the construction of tangent lines from outside point A. All three cuts detected silence. Seventeen spread source frames and full-size180228 inspected. Frame-cited notes preserve source diagram labels, tick marks, and hypotenuse-leg notation separately from raw automatic text, without new source-error claims."
+  },
+  "boardCorrections": [
+    {
+      "second": 150,
+      "text": "The source diagram labels O as the centre, A as the outside point, and B and C as the two points of tangency. Square marks show right angles at B and C. Matching single tick marks are drawn on OB and OC, the two radii."
+    },
+    {
+      "second": 180,
+      "text": "The two triangles shown in this source are ABO and ACO. Segment OA is their shared hypotenuse, marked with a double tick. The narration applies hypotenuse-leg congruence using this common side and the two marked radii."
+    },
+    {
+      "second": 228,
+      "text": "In the final source diagram, AB and AC have matching triple tick marks. The narration concludes that these two tangent segments from the outside point A are congruent."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "a216f9af137f0c4197491b615a390cfce8b78dd7ce78112437ac5ea63d45040b"
+  }
+}

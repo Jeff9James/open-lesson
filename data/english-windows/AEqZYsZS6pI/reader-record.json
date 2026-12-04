@@ -1,0 +1,208 @@
+{
+  "id": "AEqZYsZS6pI",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/revision-term-1-ncert-math-class-12/x6a634f0b79812b7f:week-1/x6a634f0b79812b7f:matrices/v/matrix-addition-and-subtraction-1-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/AEqZYsZS6pI.mp4/AEqZYsZS6pI.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T04:41:46.272584+00:00",
+  "audioDuration": 302.672125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 28448,
+      "text": "Let's think about how we can define matrix addition. And mathematicians could have chosen any of an arbitrary number of ways to define addition. But they've picked a way to define addition that seems to make sense and it also has nice properties that allow us to do interesting things with matrices later on. So if you were one of these mathematicians who were first defining how matrices should be added, how would you define adding this first matrix over here to the second one?"
+    },
+    {
+      "startTime": 28448,
+      "endTime": 60086,
+      "text": "The most common sense thing that might have jumped out at you, especially because these two matrices have the same dimensions. This is a 2 by 3 matrix. It has two rows and three columns. This is also a 2 by 3 matrix. It also has two rows and three columns. It's to just add the corresponding entries. And if that was your intuition, then you had the same intuition as the mathematical mainstream, that the addition of matrices should literally just be adding the corresponding entries. So in this situation, we would add 1 plus 5 to get the corresponding entry in the sum."
+    },
+    {
+      "startTime": 60086,
+      "endTime": 90025,
+      "text": "which is 6. You can add negative 7 plus 0 to get negative 7. You can add 5 plus 3 to get 8. You can add, and I'm running out of colors here, you could add 0 plus 11 to get 11. You can add 3 to negative 1 to get 2. And you could add negative 10 plus 7 to get negative 3. And if you see this definition of matrix addition, you see that it actually does not matter in what order we actually add these matrices. I could have done this the other way around,"
+    },
+    {
+      "startTime": 90025,
+      "endTime": 119144,
+      "text": "If I did this the other way around, so let me copy and paste this. So if I were to add this matrix, so let me copy, let me paste it. If I were to add that matrix to, let me copy and paste the other one. This matrix, copy and paste, you'll see that the order in which I'm adding the matrices does not matter. So this is just like adding numbers. A+B is just the same thing as B+A. What we'll see is this won't be true for every matrix operation that we study, and in particular,"
+    },
+    {
+      "startTime": 119144,
+      "endTime": 151225,
+      "text": "This will not be true for matrix multiplication. But if you add these two things, using the definition we just came up with, adding corresponding terms, you'll get the exact same result. Up here, we added 1 plus 5 and we got 6. Here we'll add 5 plus 1 and we'll get 6. We get the same result because 1 plus 5 is the same thing as 5 plus 1. Here we have 0 plus negative 7, you get negative 7. So you're going to get the exact same thing as we got up here. So when you're adding matrices. If you were to call this matrix right over here matrix A,"
+    },
+    {
+      "startTime": 151225,
+      "endTime": 179494,
+      "text": "which we normally denote with a capital bolder letter, and you call this matrix right over here, matrix B. Then when we take the sum of A plus B, which is this thing right over here, and we see it's the exact same thing as B, as matrix B plus matrix A. Now let me ask you an interesting question. What if I wanted to subtract matrices? So let's once again think about matrices that have the same dimensions. So let's say I'm going to do then two, two by two matrices. So let's say it's,"
+    },
+    {
+      "startTime": 179494,
+      "endTime": 209526,
+      "text": "0, 1, 3, 2. And from that I want to subtract -1, 3, 0, and 5. So you might say, well, maybe we just subtract corresponding entries. And that indeed is how you can define matrix subtraction. In fact, you don't even have to define matrix subtraction. You can let this fall out of what we did with scalar multiplication and matrix addition. We can view as the exact same thing. This is the exact same thing as taking 0, 1, 3, 2 and to that we add"
+    },
+    {
+      "startTime": 209526,
+      "endTime": 240055,
+      "text": "-1 times -1, 3, 0, 5. And if you work out the math, you're going to get the exact same result as just subtracting the corresponding terms. So this is going to be minus, what is this going to be? 0 minus -1 is positive 1. 1 minus 3 is -2. 3 minus 0 is 3. 2 minus 5 is -3. And you'll see that you get the exact same thing here. When you multiply -1 times -1, you get +1."
+    },
+    {
+      "startTime": 240055,
+      "endTime": 269850,
+      "text": "positive 1 plus 0 is 1. Negative 1 times 3 plus 1 is negative 2. Fair enough. There might be a question that is lingering in your brain right now. Okay, I understand that when I'm adding or subtracting matrices with the same dimensions, I just add or subtract the corresponding terms. But what happens when I have matrices with different dimensions? So for example, what about the scenario where I want to add the matrix 1, 0, 3, 5, 0, 1 to the matrix? So there's a"
+    },
+    {
+      "startTime": 269850,
+      "endTime": 302672,
+      "text": "3 by 2 matrix, and I want to add it to, let's say, a 2 by 2 matrix. 5, 7, negative 1, 0. What would we define this as? Well, it turns out that the mathematical mainstream does not define this. This is undefined. This is undefined. So we do not define matrix addition or matrix subtraction when the matrices have different dimensions. There didn't seem to be any reasonable way to do this that would actually be useful and logically consistent in some nice way."
+    }
+  ],
+  "manifestSha256": "33584e2b4f49f088550601cd9e20e6fbe0819ff3ca7bf4132cc70f4459d11d20",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "f6b57684ceb216eed6fa4f2dffc44b78732fc677aa63aae8399c19a47f3f0eb9",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "d72d550dcbc71769479d889fa2c980eb664d057259beae679609f8d90883cd12",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "8db0d922c61107fa502c1eb1c96baf1675b68f5be29b18c7ec143a3aa7d32c87"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "95f3f6987684c3a60fea6548f24d33520c162527daaea88e48b8512f31f95014",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "6f0f732169e7cdbd27211c7d507dd3d8be7663fade2b6a095004e88380f9524b"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "af9251ac160bdb82c398add274f8dc921e33d4506f45a184aadf61d7dfad017a",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "f452ca3a4c172612a866e3aa0d48726708fe133f3ac70688e0f1d80de861383a"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "28de55f066fc66d911bcc2d7ac6eef639c72c94e335b0de62a161863b0f95109",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "c74f29354ca2b79cec3ce5269a2875e9f930e3b3190587bdb33494fc8d2faafc"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "2f941afb01b47e68992a5a10ca92591a9fea4b4f0dd89067156dbbceded83eb7",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "6d1a5ef9f9f5e7214ea367c4057408a46ac6b01c721846f29563ef9c529c4507"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "4fcf077fc520cb5b6fb0eead386abcb563c3d048887ee4c486e4ca28b8b7709f",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "96df27519a5f3cdae246567fbba7c6835fe729baad1fde51db73563622a04eb3"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "f35ac37e067fa52a4c253565e81bd4648a28e3e0ac6ca7da1db2c25d91737f2b",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "1f9ca71c45c30c28692cabe00a06d65da648b5668887e9a835efa93906796901"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "e0ab79ad2757c10b870f889d8142376cbd68e5df36366ffb4e3e7192f0d18332",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "3c78c8f1c2c796653b48682449003cc9674e56a1af8e9899db53b5622ced0cbf"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "a199f9227d2f636b4a7dfd4dea9d5fb5f0cca546733b540f9997927a5c5fb676",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "e56c89c071b1606a60a767ef36435858c93c85596838eb2936aa95ff01630aa4"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "5a9ab101f1c384ded715efc008dd861f1b6fab90c44f6d9eb2153fedd79776c7",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "4609e3cfa8cc70e24b905b9b07cb6694165045f3f94c8d6b7eb11cee19dfd7f3"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "AEqZYsZS6pI",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/AEqZYsZS6pI.mp4/AEqZYsZS6pI.mp4",
+    "sourceVideoSha256": "222240ba420a74bf49604753f5eee9747720c4dca30e36718f91186b3ce6e399",
+    "checkedAt": "2026-11-24T04:41:46.261073+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "d72d550dcbc71769479d889fa2c980eb664d057259beae679609f8d90883cd12",
+      "local-chunk-001.json": "95f3f6987684c3a60fea6548f24d33520c162527daaea88e48b8512f31f95014",
+      "local-chunk-002.json": "af9251ac160bdb82c398add274f8dc921e33d4506f45a184aadf61d7dfad017a",
+      "local-chunk-003.json": "28de55f066fc66d911bcc2d7ac6eef639c72c94e335b0de62a161863b0f95109",
+      "local-chunk-004.json": "2f941afb01b47e68992a5a10ca92591a9fea4b4f0dd89067156dbbceded83eb7",
+      "local-chunk-005.json": "4fcf077fc520cb5b6fb0eead386abcb563c3d048887ee4c486e4ca28b8b7709f",
+      "local-chunk-006.json": "f35ac37e067fa52a4c253565e81bd4648a28e3e0ac6ca7da1db2c25d91737f2b",
+      "local-chunk-007.json": "e0ab79ad2757c10b870f889d8142376cbd68e5df36366ffb4e3e7192f0d18332",
+      "local-chunk-008.json": "a199f9227d2f636b4a7dfd4dea9d5fb5f0cca546733b540f9997927a5c5fb676",
+      "local-chunk-009.json": "5a9ab101f1c384ded715efc008dd861f1b6fab90c44f6d9eb2153fedd79776c7"
+    },
+    "retainedTextSha256": "f5734cd2a29baef0eae65ee1cd7d159743b878ee492df4522edb1d3d8804825b",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "9601c16b01fa185d34eb8a86590928f79ee91f5b6fbe8c53668b9f259c690d20"
+      },
+      {
+        "second": 55,
+        "file": "review-55.png",
+        "sha256": "d6d35cc769bbc2d31e5db47441baa77b8d4923f3a39b6b01c1804d0c148810dd"
+      },
+      {
+        "second": 115,
+        "file": "review-115.png",
+        "sha256": "5a099d89bbc56063b3e24ff87c4d199f79fc045624454fa25c13365e4967d7b9"
+      },
+      {
+        "second": 175,
+        "file": "review-175.png",
+        "sha256": "f63453aaaf09b2403b79680e870652ee700e02127fe274a2b9977ba1d3af56cb"
+      },
+      {
+        "second": 235,
+        "file": "review-235.png",
+        "sha256": "d5b9e786fe46b5f12db9230c027ca124eb37efb74ef0c36aa77fdd192635d918"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "c385c41044abfc9fce93e76c7d0c40046cc4db8960ed306068e05b592cc8a990"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 300,
+        "text": "Using semicolons to separate rows, the board shows [0, 1; 3, 2] \u2212 [\u22121, 3; 0, 5] = [1, \u22122; 3, \u22123], and writes the subtraction as addition of (\u22121) times the second matrix. The bottom example is [1, 0; 3, 5; 0, 1] + [5, 7; \u22121, 6], labelled 3 \u00d7 2 and 2 \u00d7 2, with the result marked undefined. This note records the visible row placement, signs and entries, including the bottom-right 6, separate from the unchanged generated words."
+      }
+    ],
+    "reason": "Read all ten complete English outputs covering302.672125seconds. Full opening independently confirmed English. Inspected six spread source frames and enlarged300second board. Separate300sec note records visible row placement, signs and matrix entries. Raw final-window bottom-right zero wording remains unchanged; board visibly shows6."
+  },
+  "boardCorrections": [
+    {
+      "second": 300,
+      "text": "Using semicolons to separate rows, the board shows [0, 1; 3, 2] \u2212 [\u22121, 3; 0, 5] = [1, \u22122; 3, \u22123], and writes the subtraction as addition of (\u22121) times the second matrix. The bottom example is [1, 0; 3, 5; 0, 1] + [5, 7; \u22121, 6], labelled 3 \u00d7 2 and 2 \u00d7 2, with the result marked undefined. This note records the visible row placement, signs and entries, including the bottom-right 6, separate from the unchanged generated words."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "f5734cd2a29baef0eae65ee1cd7d159743b878ee492df4522edb1d3d8804825b"
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "id": "2qMIhFZ1kGM",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/jnv-biology-grade-11-revision-course-full-term/x3ed1e7eacb19007a:week-1/x3ed1e7eacb19007a:morphology-of-flowering-plants/v/modifications-of-the-stem",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/2qMIhFZ1kGM.mp4/2qMIhFZ1kGM.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T10:00:35.280981+00:00",
+  "audioDuration": 297.5869375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 58876,
+      "text": "In this video let's look at modifications of the stem. Stems may not always be typically like what they are expected to be. They are modified to perform different functions. In some plants the stem grows into the soil contrary to its growth outside the soil. Such plants show what is called as underground stem modifications. These modifications not only store food materials but these stems act as organs of perination. They hold the ability to grow a plant once the unfavorable conditions are over. Hence they help in vegetative propagation. Some examples of underground stem modifications are the stem tuber of potato, the rhizome of ginger and turmeric, The calm of colocasia or amorphophallus"
+    },
+    {
+      "startTime": 58876,
+      "endTime": 120308,
+      "text": "and the bulb of onion. The aerial stems of several plants have modifications called as stem tendrils and it helps them in climbing. These are slender spirally coiled structures and these can develop either from the axillary buds such as in gourds like cucumber, pumpkins and watermelon or from terminal buds as in grapevine. The buds of many stems may also get modified into woody, straight and pointed thorns. Thorns are found in many plants such as citrus and bougainvillea. They protect the plant from grazing animals. Some plants which are seen in dry regions modify their stem into a fleshy structure. It could be flat as in opanchia or it could be fleshy and cylindrical as seen in euphorbia or they could be needle-like as in cashmereena."
+    },
+    {
+      "startTime": 120308,
+      "endTime": 180764,
+      "text": "These structures are called philoclates. They contain chlorophyll and they carry out photosynthesis as their leaves might be modified to spines or scales. This is done in order to reduce transpiration. In some plants like asparagus, the plants actually do not show any sort of length and if you look at the branches, they show very limited growth. These branches are modified to perform photosynthesis. And such structures are called as cladophylls. In some plants, the buds can store food material. So it could be vegetative bud as in diascorea or the floral bud as in agave. They can detach from the parent plant and can develop advantageous roots and these help in vegetative propagation. These structures are called bulbils. There is another type of modification of the stem where they are"
+    },
+    {
+      "startTime": 180764,
+      "endTime": 237764,
+      "text": "either present on the ground or partially underground. These are called subareal stem modifications and there are different types in them. The first one is called asarana. It's seen in some grasses and in strawberry. Basically what happens is that there is elongation of the basal internode and it runs horizontally over the ground. The runners can spread to new niches and they can form plants when older plants die. In some plants like nerium and jasmine a slender lateral stem called as stolon arises from the base of the main axis and they grow aerially for some time and then they arch downwards and touch the ground where they produce new adventitious roots. This horizontal stem is called as a stolon."
+    },
+    {
+      "startTime": 237764,
+      "endTime": 297587,
+      "text": "The next structure is seen in aquatic plants like Pistia and Iconia. There is a lateral branch of one internode length that is formed and it's called as an offset and it can bear a rosette of leaves at each of these nodes. And in order to balance these leaves, a tuft of roots are produced which is submerged in water. The next modification is seen in banana, pineapple and chrysanthemum. So we have a plant here whose lateral branches, they originate from the underground portion of the main stem. They grow horizontally beneath the soil and then after growing for some time, they come out of the soil in an oblique fashion and they can give rise to leafy shoots. These branches are called as suckers. All of these subarial stem modifications are very useful for vegetative propagation."
+    }
+  ],
+  "manifestSha256": "236bb01739c4acc8e33c46c7799eb1a28ff63a40db86fbbf78c461f576e639a3",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "ea1625ad2946de9b7ed5bf3acf9b27d28dad3f4573de19c1bf2e7cd851407ccb",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "30f9eed5df317787e8c257a644c696d196fe82a19a0f09f4688f9090284a6660",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "a910380df1c78f102e018ddfc1a6b29f1df95fa173cc70f8024b5dd93d4c3b77"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "7e848655ee5a31ec39930369b4e596b3f7fda37d93fa3573e131424e29bc375d",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "5cbe4b24fa70a299d83faaad159b692d717284cd9265585bbfa68226752251e6"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "04aa9383117c72eedc86b740d8fef6c8b039c7989a03217e619c9483d855308c",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "fb461299161381335619e441b58325360813c11cc42ad27e6ce6fb48a8cb3a2d"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "acacdfb2823c11840868c973fa4bcd60d8ed7d1bde42c44554eed662393b7a0c",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "98701018e59d69973918567a02ad3da625c2e06c6a7681bed559d4272de099de"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "fd953ec48dbb1a47f0483f20ec519dafc6debaf8a6b9ddeb1c51c7492e449b79",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "c287da138b45ea4a1afbadfc656a883b2abb3c7becfa54c29d2ab5d96f2aba5d"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "2qMIhFZ1kGM",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/2qMIhFZ1kGM.mp4/2qMIhFZ1kGM.mp4",
+    "sourceVideoSha256": "9f347d9b984713e3df16d0d7b7817f893016d578b6ce291adba1527fe49e02c2",
+    "checkedAt": "2026-11-26T10:00:35.264444+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "30f9eed5df317787e8c257a644c696d196fe82a19a0f09f4688f9090284a6660",
+      "local-chunk-001.json": "7e848655ee5a31ec39930369b4e596b3f7fda37d93fa3573e131424e29bc375d",
+      "local-chunk-002.json": "04aa9383117c72eedc86b740d8fef6c8b039c7989a03217e619c9483d855308c",
+      "local-chunk-003.json": "acacdfb2823c11840868c973fa4bcd60d8ed7d1bde42c44554eed662393b7a0c",
+      "local-chunk-004.json": "fd953ec48dbb1a47f0483f20ec519dafc6debaf8a6b9ddeb1c51c7492e449b79"
+    },
+    "retainedTextSha256": "8006cd50d69d97970588d66db5a945d7fde3897432c64d928f62bbd144cc2941",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "c50b68cb18dc494c4c11c3641ba6363650739365b021f20e77be0682ccfa8913"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "5d41d9f7b2f1d1bd83343b9cb0c22f1664909a46ac75342693a0e8fdb0d19e3e"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "d2a3d300fb86766e55491c469e59e6ffd81112752a2b78afe36c235fa84c85b5"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "170347410e301f266b389af4e98f671ef3da2aaef64d5ab4f05bb8870599f107"
+      },
+      {
+        "second": 80,
+        "file": "review-80.png",
+        "sha256": "45ea5ac0f3651221dbd352850b4a85b7c763da8f9b637ce9adb0d9d5fe1b5028"
+      },
+      {
+        "second": 100,
+        "file": "review-100.png",
+        "sha256": "9d2f6c57ca90d7385457e6cafa4c84f93149f3c305367bbfd79aeb4ae712b4de"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "c8a673bb977f004a242473a426140068b2cbf49152b25887083c2f1078d00ca5"
+      },
+      {
+        "second": 140,
+        "file": "review-140.png",
+        "sha256": "83cc46ee4dd9a9dbd98b979bf6e450e7c1f96eb83c91644f2686676e27226fe8"
+      },
+      {
+        "second": 160,
+        "file": "review-160.png",
+        "sha256": "f02d2e80b7f83077c85d7c3502ad67b199f1cf148756294ceb3d36d24863b57e"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "55a7b715f60d331748b7ab34c3d5dc45b222d46db51b67482f8609e4c760c87f"
+      },
+      {
+        "second": 200,
+        "file": "review-200.png",
+        "sha256": "389a3fd786bcab70479d759083ac18ce3174cdc2c4f7cc7a83fb8cff9cd8fb2b"
+      },
+      {
+        "second": 220,
+        "file": "review-220.png",
+        "sha256": "17251c1802c313b955d6ad514c6e5455fae0511cc069e7d35902c04f4b4f95a9"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "e3772ae553543a60df025dedcdb3c04579338079b5e980f9f3c6fc98f02e73fa"
+      },
+      {
+        "second": 260,
+        "file": "review-260.png",
+        "sha256": "bfbca91cca8c1f4efc9fc7f2649fd967b464f39774581e03f5a60b793fa05f84"
+      },
+      {
+        "second": 280,
+        "file": "review-280.png",
+        "sha256": "2e0079bcf1aeabc1ce384ad1bb1dc83451e3de43b42be74b1f1ffa250ea6acc9"
+      },
+      {
+        "second": 297,
+        "file": "review-297.png",
+        "sha256": "bfd55feef22b4b85f5caaebaaa27e2088cee31af12644173c90f1a09c682c191"
+      }
+    ],
+    "sourceConflictNote": {
+      "attributionOnly": true,
+      "noChoiceMade": true,
+      "summary": "These notes describe source labels and the recording's claims without independently validating the botany. Raw automatic audio text remains unchanged.",
+      "statements": [
+        {
+          "second": 60,
+          "text": "The source slide labels the underground examples Stem tuber / Potato, Rhizome / Turmeric, Corm / Amorphophallus and Bulb / Onion. These are the displayed names, separate from automatic audio recognition."
+        },
+        {
+          "second": 120,
+          "text": "The source images are labeled Opuntia, Euphorbia and Casuarina. The recording presents these dry-region stem forms as photosynthetic structures and discusses reduced transpiration. Those are the recording's examples and claims, not independently validated botany."
+        },
+        {
+          "second": 140,
+          "text": "The source image is labeled Asparagus. The recording describes its branches as showing limited growth and being modified for photosynthesis, using the term cladophylls. This note attributes the description to the recording without replacing or independently validating it."
+        },
+        {
+          "second": 260,
+          "text": "The source slide is headed Offset and the photograph is labeled Eichhornia. This is the displayed name, separate from automatic audio recognition."
+        }
+      ]
+    },
+    "reason": "All five complete unchanged English outputs read. Independent opening confirms English. All four cuts detected silence. Sixteen spread frames and full120260 inspected. Independent125\u2013155sec confirms Asparagus source wording;158\u2013187sec confirms complete180boundary. Parent15:28IST approved attribution-only notes, raw unchanged, no error claim or replacement biology."
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "noChoiceMade": true,
+    "summary": "These notes describe source labels and the recording's claims without independently validating the botany. Raw automatic audio text remains unchanged.",
+    "statements": [
+      {
+        "second": 60,
+        "text": "The source slide labels the underground examples Stem tuber / Potato, Rhizome / Turmeric, Corm / Amorphophallus and Bulb / Onion. These are the displayed names, separate from automatic audio recognition."
+      },
+      {
+        "second": 120,
+        "text": "The source images are labeled Opuntia, Euphorbia and Casuarina. The recording presents these dry-region stem forms as photosynthetic structures and discusses reduced transpiration. Those are the recording's examples and claims, not independently validated botany."
+      },
+      {
+        "second": 140,
+        "text": "The source image is labeled Asparagus. The recording describes its branches as showing limited growth and being modified for photosynthesis, using the term cladophylls. This note attributes the description to the recording without replacing or independently validating it."
+      },
+      {
+        "second": 260,
+        "text": "The source slide is headed Offset and the photograph is labeled Eichhornia. This is the displayed name, separate from automatic audio recognition."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "8006cd50d69d97970588d66db5a945d7fde3897432c64d928f62bbd144cc2941"
+  }
+}

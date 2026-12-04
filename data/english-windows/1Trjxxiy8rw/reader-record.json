@@ -1,0 +1,170 @@
+{
+  "id": "1Trjxxiy8rw",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/br-math-class-10/x17b5da332e0084e4:polynomials-ncert-new/x17b5da332e0084e4:geometrical-meaning-of-zeros-of-a-polynomial/v/polynomial-factors-and-graphs-harder-example-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/1Trjxxiy8rw.mp4/1Trjxxiy8rw.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T05:09:13.076163+00:00",
+  "audioDuration": 156.10775,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59564,
+      "text": "We are asked which of the following could be the equation of the graph above. So pause this video and see if you can work through this before we do it together. Alright, so first of all, let's just think about where the graph intersects the x-axis. We can see it does that at x equals minus 4, it does that at x equals 0 and it does that at x equals positive 3. So we would expect to see an expression that's equal to 0 at these three places. First of all, x equals 0, you could see if x equals 0, all of these will become 0 cause 0 times anything else is 0. So they all meet that one. See, when x equals minus 4, in order for it to become 0 at x equals minus 4, we would want to see an x plus 4 when we factor things out. We see an x plus 4 here, we see an x plus 4 here. These second two, they have x minus 4, so we don't like those. So we can immediately rule those out. And then for x equals 3 to make the entire expression equal to 0, you would need to have an x minus 3."
+    },
+    {
+      "startTime": 59564,
+      "endTime": 119714,
+      "text": "and we can see we have an x-3 and an x-3. So now we have to decide what makes more sense to have a minus x out here or a minus x squared. Well, let's think about what would happen in either case as x increases. As x increases, as x becomes larger and larger positive values, you take the negative of that and it makes sense in this A choice that the value would get more and more negative. That's also the case in choice B. As x increases, you square it, you will get even a more positive value and then you take the negative of that, it should go down. So both choice A and B is consistent with this behavior of as x becomes more positive, y is becoming more and more negative. Now let's look on the other hand. What about when x becomes more and more negative? Well, when x becomes more and more negative in choice A, when you take the negative of a negative, you would expect this part to become more and more positive."
+    },
+    {
+      "startTime": 119714,
+      "endTime": 156108,
+      "text": "So, you would expect for choice A that actually the y values would increase as x becomes more and more negative, which clearly isn't happening. So, we can rule that one out as well, but let's just verify that b works. So, when x becomes more and more negative, you take the square of that, so you are going to get a positive value, but then you take the negative of that, so it's going to become, so y will keep decreasing and becoming more and more negative. Which is exactly what we see in this graph, so we are liking choice b."
+    }
+  ],
+  "manifestSha256": "e6ad3773003a431d614f81e92fba5a92b36eb6c3d73e0c39041915ba26c3ea80",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "97d4ece8c0c46d6a9a870e1b8a50632cf263540d7cdc753960f467822d7bbc87",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "777eca2a66fac4310befb56a35b44ca5e54d3eef83ef6e4c2decf7f0ae3ad6e6",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "6ecc547428b0da8d9f8c7d8f9fe19d20a34cd59a3f19447110c6d304fe6086c5"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "c8d7b434a35bf87df61916af7135f95a86b0f6ad9e97f464f7d539c64388b082",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "8d8b67c42632c486aa0145216b2ed4131cd16af276dc7de51b6cd0d34d560313"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "5bc79b5fe156bc6d67516204b814b2e4a10492607551de92a92a3a035d6f5075",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "786f6b59e3c031eb3531389bb9675a5dd657220e468c0c0d6faf004bceba97e5"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "1Trjxxiy8rw",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/1Trjxxiy8rw.mp4/1Trjxxiy8rw.mp4",
+    "sourceVideoSha256": "c5b9732c182a8ec9df4b2617ee0bea9168c5a35ee588b7c9853507ff3b0af9ec",
+    "checkedAt": "2026-11-26T05:09:13.074599+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "777eca2a66fac4310befb56a35b44ca5e54d3eef83ef6e4c2decf7f0ae3ad6e6",
+      "local-chunk-001.json": "c8d7b434a35bf87df61916af7135f95a86b0f6ad9e97f464f7d539c64388b082",
+      "local-chunk-002.json": "5bc79b5fe156bc6d67516204b814b2e4a10492607551de92a92a3a035d6f5075"
+    },
+    "retainedTextSha256": "3c46b7b3341366952b27ca7327349b8fb57e625dd88573e18bc8c2846fa706b0",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "2fadfcf5ac04759af3db7734f7d6ee664223114f0469ddcef64f0dab21a32388"
+      },
+      {
+        "second": 15,
+        "file": "review-15.png",
+        "sha256": "4c1f0edaefb35e3bd244821a21e1767d0d1e998ef52890307da2eeb388ce0d21"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "b2e4eedcfb5e1be825fcf4e2fa57abd91dba97204f6a2ed2bafbe6840d3a6d35"
+      },
+      {
+        "second": 45,
+        "file": "review-45.png",
+        "sha256": "d3d97032b2317cda755013e42cec64b9429ed23bd2797862ff2e8f1787fd88b1"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "f4436e2560c84cdc11153a3490cdc6ca58b0ec2d553d634263aad77ea849eb59"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "07176984d87e256e12d9592990182060d4b4bae083a270207c4f63de501bd433"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "fad02f4f4b0035ae3518a66d1d3df7ceaffd4d677cd96e9f0de90bb9a6996033"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "212e65ad42cda4b10cf82184431c52ee693165e6efa3440222c9695ca065497f"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "06f42122256b9c66371d80fa254d0307f3a7371e9537b005bec7f85d8f4ef236"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "afbcd8f8858b0ddd7f9616eb670224b358d9b91de82f43437b741c7e7cd5a154"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "a2919d8ef570f376fb6a6ea07664cfd2b1fa49472de50ad2831add4c798e35d4"
+      },
+      {
+        "second": 156,
+        "file": "review-156.png",
+        "sha256": "14c5b05de5385b09aa5ff3a0402702349514e287f01186f4eea6e9ab9f3b75f2"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 30,
+        "text": "The source graph marks x-axis intersections at \u22124, 0 and 3. The displayed choices use products of factors. The plus sign in (x + 4) pairs with the root \u22124; the minus sign in (x \u2212 3) pairs with the root 3. The generated narration is unchanged."
+      },
+      {
+        "second": 60,
+        "text": "The two remaining source choices are A: y = \u2212x(x \u2212 3)(x + 4) and B: y = \u2212x\u00b2(x \u2212 3)(x + 4). Choices C and D instead display (x + 3)(x \u2212 4) and are crossed out. The square on x distinguishes B from A."
+      },
+      {
+        "second": 150,
+        "text": "The final source board crosses out A as well as C and D, leaving B: y = \u2212x\u00b2(x \u2212 3)(x + 4). Blue marks compare the graph at its far left and far right. Read the complete product in the chosen equation, including both parenthesized factors and the exponent 2."
+      }
+    ],
+    "reason": "All three unchanged full English outputs read. Independent opening source audio confirms English. Both cuts detected silence. Twelve spread source frames plus full150 inspected. Frame-cited notes preserve root signs, full factored expressions, exponent, displayed eliminations and selected B without altering narration or making source error claims."
+  },
+  "boardCorrections": [
+    {
+      "second": 30,
+      "text": "The source graph marks x-axis intersections at \u22124, 0 and 3. The displayed choices use products of factors. The plus sign in (x + 4) pairs with the root \u22124; the minus sign in (x \u2212 3) pairs with the root 3. The generated narration is unchanged."
+    },
+    {
+      "second": 60,
+      "text": "The two remaining source choices are A: y = \u2212x(x \u2212 3)(x + 4) and B: y = \u2212x\u00b2(x \u2212 3)(x + 4). Choices C and D instead display (x + 3)(x \u2212 4) and are crossed out. The square on x distinguishes B from A."
+    },
+    {
+      "second": 150,
+      "text": "The final source board crosses out A as well as C and D, leaving B: y = \u2212x\u00b2(x \u2212 3)(x + 4). Blue marks compare the graph at its far left and far right. Read the complete product in the chosen equation, including both parenthesized factors and the exponent 2."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "3c46b7b3341366952b27ca7327349b8fb57e625dd88573e18bc8c2846fa706b0"
+  }
+}

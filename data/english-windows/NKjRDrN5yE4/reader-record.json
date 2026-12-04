@@ -1,0 +1,350 @@
+{
+  "id": "NKjRDrN5yE4",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/grade-4-science-pakistan-national-curriculum/xd6642c7f392cd435:ecosystems/xd6642c7f392cd435:effect-of-human-activities-on-habitats/v/effect-of-human-activities-on-habitats-introductory",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/NKjRDrN5yE4.mp4/NKjRDrN5yE4.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-29T07:14:19.930890+00:00",
+  "audioDuration": 154.110875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 55000,
+      "text": "Human actions and habitats. How our activities change the environment. Hello everyone. Think about cities with tall buildings, crowded roads and fewer trees. Have you ever wondered how human actions can change the places where plants and animals live? Today we'll explore how our activities affect habitats. Let's look at what is a habitat. A habitat is a natural home for living thing. It provides food, water, shelter and space. But human actions can change or damage these homes. So a quick question. What happens if a habitat no longer provides what living things need? Correct. They may struggle to survive. Let's look at urbanization. Urbanization means building cities"
+    },
+    {
+      "startTime": 55000,
+      "endTime": 110000,
+      "text": "and towns. More buildings and roads mean fewer trees and green spaces. This destroys habitats for birds, insects and animals, forcing them to leave. Now let's look at population growth. As the human population grows, more land is needed for houses, farms and factories. Forests are cut down, rivers get polluted and animals lose their homes. Less space means fewer safe places for wildlife. Now let's look at pollution and waste. Factories, vehicles and plastic waste can harm air, water and soil. Polluted rivers affect fish and water plants. Dirty air affects birds and animals living nearby. So another question, how do you think pollution affects habitats?"
+    },
+    {
+      "startTime": 110000,
+      "endTime": 154111,
+      "text": "Correct it makes them unsafe if you guessed it harms living things that's also correct now let's see how humans can help humans can protect habitats by planting trees reducing waste saving water and keeping the environment clean always remember small actions can make a big difference let's recap urbanization population growth and pollution can harm habitats by removing food water and shelter but by making careful choices humans can protect the environment and help plants and animals survive"
+    }
+  ],
+  "manifestSha256": "c232e2ddf71bca2915d8435b71499d8710a72a50a81f81660fe77781d776a424",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "f77db608c1028c5bc5f2686f1329cf61c4a29196720a3200dc23a0e7bea3f4d8",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "2efbf31d77b50ef23587c53905e78876b2a614b65f481266e40e2507945b6e46",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "e352fc4b252956f78b2ce4d7681e19e81e9ef4e53e64d28e97d7bae726507fa5",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "9522d1c2b430c0e829a7b36ffb0d28adf30c31b6a162e0aaa2dced667b7f04f0",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "c776620ff65eb57c64db81cf3356f89eb126b4b7440342ebf412a9c682bbf6d4",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-002.json",
+        "rawSha256": "603770702fbe5ad44a6b090f0bef20b735efc9603301e9e7af7c2b36ae53e137",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "349749861e9247e59855f7bb20666b6fdb8565c09abdcd895c8441d8eb89e34c",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "NKjRDrN5yE4",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/NKjRDrN5yE4.mp4/NKjRDrN5yE4.mp4",
+    "sourceVideoSha256": "48870dc51c96c62c000262bc26b5fb885f9b70481eaf4ca0562e27cc190e3822",
+    "checkedAt": "2026-11-29T07:14:19.930890+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "2efbf31d77b50ef23587c53905e78876b2a614b65f481266e40e2507945b6e46",
+      "turbo-chunk-001.json": "9522d1c2b430c0e829a7b36ffb0d28adf30c31b6a162e0aaa2dced667b7f04f0",
+      "turbo-chunk-002.json": "603770702fbe5ad44a6b090f0bef20b735efc9603301e9e7af7c2b36ae53e137"
+    },
+    "retainedTextSha256": "a0382ba7a3727d8c36427eca899adee1732fd268dd360d3aad91f512a1d8671d",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "7a4c8c0e03c7c45631734130734da7f5d3cceaf6c856752f973a3f7168f47fc8"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "7abf6efbc1f606e683cc8d05710b05c17e60b8ebc0a57aaaa7c4687aa96bf483"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "1fd0ba50fb60a549518c9b00e9c91db3cf8e6f83292b4d7de8689107cff5c81d"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "612cb7b16d60d9e17cc868a935573fe6ce41addcffc66bc0805850681799ca25"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "d96095f455ba6c34493f5c94df643023ee4bbbdb6225930398e4466e94b8dffd"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "e572bb38cd54afc56e09dc5f6bc7883a6318594870565c3362712260f6f5ad21"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "7b9d9fd1aefcc0ba378e161da0e53fbc3a2d0c0ff959152078a854b28c40874e"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "9810cde0b5f95d6b3ff0733bace158ca0637ed2f94da65fd9cd35eee27b41374"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "3a2c76625251cfc1db77cd3c5adbeefe1027bbd6d513dd51107d576383b72568"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "70659d440485db366e7fd845af34e32cf14f093ede2854f5ea2670095320d8fa"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "14f56d57bf28af79aa8dc9f6fc5fdc4fdb9b0f01873a455ce640a08daaedd7d4"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "cef53ac9fba9bafb3532333b5f52b7c264b33b0719451466e02a3ec14f37d2a7"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "daa3d7da425798af430423af922e307b0a828b468686d04581877325f9d3ca59"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "1a2e7e4688589bc2282414fb2533191dffc507a27d682622e27a70eb89cea547"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "c8be75e586340a39cf28c0462bc6630dff3138bbd7fa8de3435397d1da25be80"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "f2bc8c7d6d7d65383375ff8fa928fa37e18734ee75d8b403da65d6b21d3efb3b"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "4bf1c4e90d88e441e1b4d6c8c3af258d41505fde73304dfcefc873c04e20ace0"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "1d9b7819d02c0dd63538a829d3cd8ec66535a2210e1788dc8b6e78d2d41396f9"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "c7b12d7923465c81c8a51ee1cb18e8c03291d35ed9f4d8d1e7bd886f72fd6f8c"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "9ba187d6aa6976a3ebb74c0a4bd25c0d713ed03c301c3603a9171c6bdce1fdaa"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "e73d579048d63a170a0b6b25e25874c2e62f7b3c99d44a615b7173bc9819f408"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "418c05cf386a388faa5deeff44e383ceb9b2c395df1d66c5f69d48c4b59183c5"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "dec0a4c82326746b1661aa2b451e4a59f65bb2aaf9740cf0ff931e13e8d20b29"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "9c0e2fc944645e4a32ae73871b92d37cfda2d676037ab351f0493bf79498be07"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "8acb5a6311e85812e735dd8e95bd05ccc3d336e1e90924f3384ec7454d996d1a"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "f27d086f08bca1be2471053c3b7e939943ff1de3ebe6434d206186be0271eb42"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "a58a48a27f12aa1fbbcc383b2d3eb3900f3c2c2063f96b5137093fcc52b3ecc5"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "b66176ab1945fd7f32a8718210a6f4b52471a011de446e2d39f3ad4db03f2c2b"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "2eb0d5f7d3ce9b0353faf861772cc625620c98c35ac7e5683303a55e821a7e28"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "c4f782ea1eb82ac3efae0422af93a687b1f1ab61d9ece578c6fd3e949827540d"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "34b13a758860805063f355b9b7b617d498b212c2fba4d293761ad869129606ce"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "8537a5e23a7f0b99e1442ba7c14ec5ee2ee2d7ef9c8ff44031cfd7d3d94e0404"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "481f31113b4abcc15a174e9c2077c95642a2d2944349fe94adb2b3ff3cb856a3"
+      },
+      {
+        "second": 99,
+        "file": "review-099.png",
+        "sha256": "841c11f03d5c518c7fe4dd317f110810b35b6879127407dfbce156f21ad1f948"
+      },
+      {
+        "second": 102,
+        "file": "review-102.png",
+        "sha256": "34a631535c00388f184c9aeb15d8a4263862ab2bd4fd356d584209ffdc535ae0"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "d55d85ef83a8ed8650dcb7e781ebf62b18359b5d91b7af5ea2cf42cd55ebb754"
+      },
+      {
+        "second": 108,
+        "file": "review-108.png",
+        "sha256": "0cdd456e4c3db5199a4176d391c7a78251faa2581805f17e8e11764ba0b9317d"
+      },
+      {
+        "second": 111,
+        "file": "review-111.png",
+        "sha256": "4fc156fadce80b7f86acb9f4c159a8ea837437bb4e8723eec1ea12f6a6456ff6"
+      },
+      {
+        "second": 114,
+        "file": "review-114.png",
+        "sha256": "72f78db47794fce09e6bbc0f6be41e67b933c07bb228f13581559961fc32f354"
+      },
+      {
+        "second": 117,
+        "file": "review-117.png",
+        "sha256": "6ab654a1369448b55c8b26f1c5a74782f2538b4e4c2be9114c1dbe55646386c3"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "6717d8d0bc27d131b6f5ab1295ebdef03c2d4cf4e4afa5c77ae5086fbb62e981"
+      },
+      {
+        "second": 123,
+        "file": "review-123.png",
+        "sha256": "aca3242fb989eef877f40219fe2a350cb7883f8eea60cb84241af86701994c6f"
+      },
+      {
+        "second": 126,
+        "file": "review-126.png",
+        "sha256": "7a6b549310b260c9e866d66d4ac0a89429b44ff849175bf870d878bbaa7e6095"
+      },
+      {
+        "second": 129,
+        "file": "review-129.png",
+        "sha256": "9e277e3779914a09c7e791c3cd2de9f33824ed8a5848837e95d5f08b49ce72b3"
+      },
+      {
+        "second": 132,
+        "file": "review-132.png",
+        "sha256": "a009dd3bed0119e0c8cb9d52543ff5bfed14d4588d9740e122652ecd9d537135"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "06cacd0f34e19df29f7698d08ce4a35722390880dc68e7719b4d878eca7db8ae"
+      },
+      {
+        "second": 138,
+        "file": "review-138.png",
+        "sha256": "262c3c8e03b94608a3971fda19b96fb758633c098b9bafd27365707c989453ba"
+      },
+      {
+        "second": 141,
+        "file": "review-141.png",
+        "sha256": "49445d0885d6049c0e70965a7ef47d9206b0f11ba0e90206d9ba7d2c3aa5b28a"
+      },
+      {
+        "second": 144,
+        "file": "review-144.png",
+        "sha256": "797f5c5e8097d838901b64f11481038f6679a4a4a4e160720b2f3f167a08eed3"
+      },
+      {
+        "second": 147,
+        "file": "review-147.png",
+        "sha256": "64ec7fc95db95fa340bf7de917c1aa9daacbd38abd15fcfdf584d65d62942ffe"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "b5f2aebb603cbd0706e65638368b427a4fb9c03cdb33db9cf334e24dd0985a1e"
+      },
+      {
+        "second": 153,
+        "file": "review-153.png",
+        "sha256": "0e167f4ea37afcedcbc806de94ac31ea9f6b83fc7a17a4de70e7c9761e0293fe"
+      }
+    ],
+    "reason": "Full 154.110875-second source and all three windows independently rendered and compared with complete unchanged turbo outputs. Entire habitat definition, urbanization, population growth, pollution, examples, questions, protective actions and recap match beyond punctuation/case. Separate 51-58-second excerpt confirms cities and towns across the first boundary; first window retains cities and second begins and towns, with no missing clause. No patches or alternatives. Fifty-two source frames at three-second intervals inspected, covering food/water/shelter, city/town growth, habitat loss, pollution and protective actions. No correction or source note needed."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "a0382ba7a3727d8c36427eca899adee1732fd268dd360d3aad91f512a1d8671d"
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "id": "6ZtWMLOqg1s",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/grade-4-science-pakistan-national-curriculum/xd6642c7f392cd435:plants-structure-and-function/xd6642c7f392cd435:parts-of-plants/v/transportation-of-water-in-plants-introductory",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/6ZtWMLOqg1s.mp4/6ZtWMLOqg1s.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T14:38:30.165672+00:00",
+  "audioDuration": 117.005375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 58469,
+      "text": "How water moves inside plants Hello, everyone! Have you ever wondered how water from soil reaches all the way to the leaves at the top of the plant? Today, we'll learn how water travels inside a plant. Let's see how water enters through the roots. Plants absorb water from the soil through their roots. Tiny root hairs help them in absorbing water quickly. This water is needed for growth. Making food and keeping the plant alive. So a quick question. Where do you think a plant gets the water from? Correct! From the soil through its roots. If you guessed, roots absorb water, that's also correct. Now, let's see how water travels up the stem. After roots absorb water, it moves upward through the stem. Inside the stem, there are thin tubes like drinking straws."
+    },
+    {
+      "startTime": 58469,
+      "endTime": 117005,
+      "text": "these tubes carry water all the way to the leaves and the other parts of the plant this process keeps every part of the plant hydrated so let's take another question why do you think the stem needs tubes inside it good job to transport water to the leaves and rest of the plant now let's see how water reaches the leaves when water reaches the leaves it helps make food during photosynthesis some of the water also escapes through tiny openings in the leaves this helps pull more water up from the roots let's do a quick recap plants absorb water through their roots then the water travels up the stem through tiny tubes finally it reaches the leaves where it helps the plant make food this movement of water keeps the whole plant healthy great job everyone on learning how water moves inside plants"
+    }
+  ],
+  "manifestSha256": "b0c941e31b04a313e056a2adb621c2a0988450ad3a0acff623cf9c57e9d92411",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "2bcf0b166164cb5b89a0b486c02aea25aadeafbc844db3ec6699d92d26570c0a",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "959ff86e27fcd515b3857d6eb5a4de5cc14018c30a4ea47503ab0aa7a14df2ee",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "afec7eb2502213c58487a37aa18de0cbfb164d54d0a0e14c11611bf7262dd318",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "f650ba08c596fa1aa80854b602efd29ae5d224c53071c391427aafb2f5c244b2",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "181ebbfb9139e4ddae31a49e1db10fe2ff3d8068013f34d3879a1b000ead9cd3",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": false,
+    "unusedAttempts": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "2e4c5be0231d4f9c8ae913bc8b5ddb2497c0caf8e03f874adcb8883a9a07e2f2",
+        "reason": "Turbo000 adds a farewell not in source audio. Medium000 preserves the full instruction without the addition."
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "6ZtWMLOqg1s",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/6ZtWMLOqg1s.mp4/6ZtWMLOqg1s.mp4",
+    "sourceVideoSha256": "871c4ed3d04eb43f3431de3c6b64aa5de186a5a4224ae6a6e75a0fa0814f3731",
+    "checkedAt": "2026-11-28T14:38:30.165672+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "959ff86e27fcd515b3857d6eb5a4de5cc14018c30a4ea47503ab0aa7a14df2ee",
+      "turbo-chunk-001.json": "f650ba08c596fa1aa80854b602efd29ae5d224c53071c391427aafb2f5c244b2"
+    },
+    "retainedTextSha256": "f018dfb8d79eba46c85fab8ff500dc489888908c5b33f484d63ac86ac6a28061",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "a00036e57bd8820238bfd5ff9fcf9c5752b4a42147ac6739de1c62a56b526ffa"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "5bcca579870af35b11708f55f9a62471cf6eedf98d424a896167f98ed0fa3177"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "93ed3ca0d1bc1bcd679c7ed6eab9e02d95d6c7371d6a4afde73674f1e2ed5709"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "37b76370670f3c790b3f1f3e78398cd19624da2a548fdef349295473aa958d91"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "a07fd93256300f7e1a4749197aaf8f9cc1e5a68756cf2b33377d2671f721ec19"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "35c1e7c7f994af78207729bed24341d072f6037d8134ebb8345dc245e476a442"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "f5a4bd814ed0ebe3fcde4ad9adeb62845b242090cd9f25b7c35c4f496709ba07"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "2a43d4bde01d276b5a95c7916ddbf891b44d740062e5dfd4b038cb8256892f91"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "6134ba5ac825c05281ea044cc53bc3e8ba7dc9f74aaf868095613c334d9e118f"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "788683d2c4d7e91b0434d06bc9fb08b122db17ffe5eaabe2dee5ebf892b5370b"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "cfb4a9f7205c6aab1e09f34cdb597a3c92874f286a0aaf81e89fce1d604492ff"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "4ec7b6fb0aff5b0fd3c88f6c474ceaf55ec61a4f76d2eb2332de784274a43cea"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "f52bfd3fc121b1d2120cfa132f56c4b156f2fb14c61734a4e3200aa0586a0551"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "81c3a82f33d9662d21afd8db55a73448bd1a78a38d928fd242a97ea3e8ff196c"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "4d4e9550c7e0b40626026c591db51c1ed11762827a4e0db2efda9b57fa28eb20"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "7d368690836828a3d67d776547fafe920263c5645929e0fa5116ac6525881bdc"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "cbd1b4193e27ead71943cb99e8cfcc256ff43859d627dd354ff1ea04e5c49b4e"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "b883507b3f3f6be046d68669b4f4bff2870d1b99f98fc79a6a34671d79d09a5d"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "c43ef3c21b58e6363ef2d6ae75ca5fb405276d5c578904b77aefc882c42742a0"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "5e3a7f65c6abcd4046388ca0806a6bea03d527dc901b950fd0ad95c2410f982f"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "af1f2ea9ab53e2e8ec760aafdedf5049df0034150419b1f93d8e0952db37886b"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "82f9d1182e963747b664c1b09519957fe866878e36484a6cee92050459129ba5"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "ec58403b4c6a355ab012647ccdd39646fb43d432e7d4b4fa1bf76259f23df4b1"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "9d5b2284333b29e039d3e86e2dcc980989b8171ab6b56b6d4dc24415a0b47dd5"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "23e18847dfbb7f67fb64307c684db3d58c0b5a8b04f1d2c8150e6c6e8827ba07"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "bb7abcd6ec0823a0b3b0e3d41f9a7cfb6a671332efb7908ed909a722cb3a64b6"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "d8938df09088ea8e1ad947ff562db0b1ccc2b5627de0a738eaed53b5e1fc63a0"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "e003a8f6ca980dbca026661661001e6887846d85154c2819288898a42db9f13d"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "610d925f60fbe154e8c51a819aaa0e861186a58f4adef0cb1683645011ff48ee"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "d02e03d83a2c8853645e66a32c197f8ae36b454aa2f47eaf12583bbfb22b26ec"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "41e20c862c5b8a8cb9c4f0e0aee485dbc373a003fba0e02a234d80f9029ff655"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "9715458256356e7f027394bda2892a9b6bc5d9fef8953794840c978e0064a5cb"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "70cb2b68f2f6ef1cfda96a421462def6d5b2c608473350688b6c65a39e87d9e2"
+      },
+      {
+        "second": 99,
+        "file": "review-099.png",
+        "sha256": "d23d11a65580b9a390b9546d4391be32b5037597d978fa8ae40c7c69771ea297"
+      },
+      {
+        "second": 102,
+        "file": "review-102.png",
+        "sha256": "31a434a39979a66739fbf9f170f349a3135aa7b1487d94f1517afa4de7a4ed32"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "9fcfb294c240d0ee634482c5b72def26f35dc1da04d7029e0b8fb7a18b58c61c"
+      },
+      {
+        "second": 108,
+        "file": "review-108.png",
+        "sha256": "c65717597cca7fe54dda4d67526ef8ec5dba3dad47b045fd09bf255579d88af2"
+      },
+      {
+        "second": 111,
+        "file": "review-111.png",
+        "sha256": "331f9a0705d7f2c640a9a5017cfad3b4fc774de955cfd0ece8e541886f5619c7"
+      },
+      {
+        "second": 114,
+        "file": "review-114.png",
+        "sha256": "0d726a3d9ded13384af167711418ef15b3b8a8f79cce1ae574ccd7b658a96602"
+      }
+    ],
+    "reason": "Full 117.005-second source audio independently rendered and compared against medium000 and turbo001 whole unchanged windows. Every spoken explanation and term matches, including soil, roots, root hairs, stem tubes, leaves, photosynthesis and water escaping through openings. Medium000 avoids the hallucinated farewell at the end of turbo000. All three raw outputs retained unchanged. Thirty-nine source frames inspected showing root absorption, stem tube diagrams, water transport, leaf openings, recap and question cards. No math or unsafe procedure. No text patches."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "f018dfb8d79eba46c85fab8ff500dc489888908c5b33f484d63ac86ac6a28061"
+  }
+}

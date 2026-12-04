@@ -1,0 +1,135 @@
+{
+  "id": "iOfh3EtKM-c",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-6-ncf/x04ca845a9a148c80:fractions/x04ca845a9a148c80:measuring-using-unit-fractions/v/identifying-numerators-and-denominators-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/iOfh3EtKM-c.mp4/iOfh3EtKM-c.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-27T05:19:20.805081+00:00",
+  "audioDuration": 151.67275,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59437,
+      "text": "we are asked to identify the numerator and denominator in the fraction 3 over 4 or 3/4 so let's rewrite this just so it's nice and big so let me just write the fraction so we have 3 over 4 or 3/4 now they want us to identify the numerator and the denominator so the numerator is just the number on top so the numerator is the 3 right there and then they want us to find the denominator the denominator is just the number on the bottom it's the 4 so if they say what's the numerator 3 what's the denominator it's 4 just the number on the bottom they could have just called this the number on the bottom they could have just called this the number on top now to think about what this represents what this fraction represents you can think of it as 3 out of 4 pieces of a pie That's how I think about it. So you can imagine."
+    },
+    {
+      "startTime": 59437,
+      "endTime": 119885,
+      "text": "The denominator tells us what are we taking a fraction out of or how many pieces are there. So let's imagine a pie like this. So we could draw like a square pie. So this is what the denominator represents. This is what the number on the bottom represents. And then three says we are representing three of those four pieces. So this three tells us that out of four possible ones, I guess you could think of it, we are using three or maybe we're eating three. So you can imagine if someone says I ate three-fourths of a pie, this would be read as three-fourths. They're eating the blue portion of the pie. If we cut it this way, if we imagine a round pie, it would look like this. Let me draw a round pie. So that is my round pie. Let me cut it into four equal pieces or roughly equal pieces. And if someone says I ate three-fourths of this pie\u2026"
+    },
+    {
+      "startTime": 119885,
+      "endTime": 151673,
+      "text": "Where the 3 is the numerator and then the 4 and you'd read that as 3/4 the 4 is the denominator They would eat this much of the pie They would eat three of the four pieces So this is one piece This is two pieces and this is Three pieces so you could imagine the four the denominator Represents the total number of pieces in the pie and then the three represents how many of those we ate"
+    }
+  ],
+  "manifestSha256": "17ae424d49a12c5186def95051a4a118dfb751b9fad8ddee08e01a1468dda353",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "fe993d408885a4c698183db2500ee5eb8dca464df236bc3a217a8f656bb9f031",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "7c596a1f35b140a626bda578abcd110cefb555c41b282d9a5c8cbddc5731fb97",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "6b02b9a314417b5384ae0dcf753bfb9bf735ce94e300343bda67ba14dd1366cb",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "82675f4735b0693c7e7abbb4056a07787a8c60727242e75afecd15334755b2ea",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "9e581cfc3ba51771beb83dda36b1600f400978b3d18739328deddce898f8c3a7",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "c351a4ed158be59027b95737a0d996c90e680299d062487e34bb01931130c46c",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "a2725a262b32026fa436cf21f84c1f37fbec03965b01107637b5a8632eaddb15",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "iOfh3EtKM-c",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/iOfh3EtKM-c.mp4/iOfh3EtKM-c.mp4",
+    "sourceVideoSha256": "f6e05987b8a42d68d46a7d046fdd380ef7deb5b618d482e459d416dfe791b6c2",
+    "checkedAt": "2026-11-27T05:19:20.804291+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "7c596a1f35b140a626bda578abcd110cefb555c41b282d9a5c8cbddc5731fb97",
+      "medium-chunk-001.json": "82675f4735b0693c7e7abbb4056a07787a8c60727242e75afecd15334755b2ea",
+      "medium-chunk-002.json": "c351a4ed158be59027b95737a0d996c90e680299d062487e34bb01931130c46c"
+    },
+    "retainedTextSha256": "c3513200a8cbc1ca94df7fbc2d3769cc66cf7ae4bd6233f19fd8370cc3d74631",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "8ad0c7411754c8865b85c7d88b98de62bbb6134de2c368fd827a747755f3a202"
+      },
+      {
+        "second": 18,
+        "file": "review-18.png",
+        "sha256": "5039acdcb6bcaabad59e5ef6ffd9dc9b356070a2c21ff613d8b64be9bce9c7fc"
+      },
+      {
+        "second": 36,
+        "file": "review-36.png",
+        "sha256": "b262e812730f9b22bc8af822ac43f33150a4bb193cf00e35e14506b62655fb0b"
+      },
+      {
+        "second": 54,
+        "file": "review-54.png",
+        "sha256": "95d5dfeca114ab909a45834b135d3d6a579a58010ddfc3eb800041b083ba301c"
+      },
+      {
+        "second": 72,
+        "file": "review-72.png",
+        "sha256": "142760b60d9cb9a1b8ad833a8b864f1364c10b89870e568d9a88bd189b2a69e4"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "b753fe9399d53a5aa5d47cc253098c286e9cc24a2140157722695d214629c7b8"
+      },
+      {
+        "second": 108,
+        "file": "review-108.png",
+        "sha256": "f436043a1b9e23e842bcbdf5dc194d086a0ad3500188b8f03614ebea48556877"
+      },
+      {
+        "second": 126,
+        "file": "review-126.png",
+        "sha256": "68dc5d1e2dfde680f870ef80b9212a0f2360bc30629c92ce9fae792405a75f7f"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "35063b563aadfb5271eda974efbc25cf627b1293a711afad8642e6315f5a5f8a"
+      }
+    ],
+    "reason": "Full independent audio000001002 and nine source frames reviewed. All medium windows preserve numerator3 denominator4 explanation and square/roundpieexamples. Board labels numeratorabovefractionbar,denominatorbelow,threeoffourequalpieces shaded. Complete words and instructional terms match; fractionnotation3/4 equivalent to spoken threefourths confirmedboard. Whole rawunchanged,nopatches."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "c3513200a8cbc1ca94df7fbc2d3769cc66cf7ae4bd6233f19fd8370cc3d74631"
+  }
+}

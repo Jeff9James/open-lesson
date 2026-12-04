@@ -1,0 +1,100 @@
+{
+  "id": "gzA8a4YzjqU",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/up-class-11-physics/x3a9a44f124d01cf7:basic-math-concepts-for-physics-prerequisite/x3a9a44f124d01cf7:evaluating-functions/v/understanding-function-notation-example-1-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/gzA8a4YzjqU.mp4/gzA8a4YzjqU.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T18:31:06.195039+00:00",
+  "audioDuration": 53.0111875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 53011,
+      "text": "The function f(x) is defined as f(x) = 49 - x^2. Find the value of f(5). So whenever you're dealing with a function, you take your input. In this case, our input is going to be our 5. We input it into our little function box, and we need to get our output. And they define the function box here as, whatever your input is, take that, square it, and then subtract it from 49. So f(5), every time I see an x here, since f(x) is equal to this, every time I see an x, I would replace it with the input. So f(5) is going to be equal to 49 minus, instead of writing x^2, I would write 5^2. So this is equal to 49 - 25, and 49 - 25 is equal to 24. And we are done."
+    }
+  ],
+  "manifestSha256": "610857f16b27a16032450859eb210bd6e9c2e623f567e5d26218112018a1e060",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "1e423143cf062be0dbd11a335f824b3c1f4cccc1e6e9370c0e73db9139b09dc2",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "c1709c1f0a01edf5f98067d89e585a2d753419ad4b1203ee30a6df2ea56dd6e9",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "42c2e38a85121c14f9f447aba9fe2eb0340b95387d579b87a9857fdf68946f47"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "gzA8a4YzjqU",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/gzA8a4YzjqU.mp4/gzA8a4YzjqU.mp4",
+    "sourceVideoSha256": "e0ee134ebc3327cda4879bffdb240abd09ac8b389e6242647b72196121d30bec",
+    "checkedAt": "2026-11-26T18:31:06.192847+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "c1709c1f0a01edf5f98067d89e585a2d753419ad4b1203ee30a6df2ea56dd6e9"
+    },
+    "retainedTextSha256": "e34b5c9869dd8bd8e707baca7c10eae0fbec7e110063b0e876f6e72289a0d4b3",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "9bb10b35436aac5600bf456e2dc02cb139cd6dcd71593b23e3d6206921bc4565"
+      },
+      {
+        "second": 8,
+        "file": "review-8.png",
+        "sha256": "8b74bcc008579f83fd1ce0db60fc2dab902bd49811d474e2e93f6d1b314afcb0"
+      },
+      {
+        "second": 16,
+        "file": "review-16.png",
+        "sha256": "281693c81ad97af3cead121a554c87cb1b9666651a306d848513736a92201f68"
+      },
+      {
+        "second": 24,
+        "file": "review-24.png",
+        "sha256": "fd907069a8797e5a8e1d1802bac35aa60413f959ad33de4025389da052580961"
+      },
+      {
+        "second": 32,
+        "file": "review-32.png",
+        "sha256": "c025fbe0c2efdfd9c559282de1fffa7ca12c1c4261fc7a1678953f91cc50a2e4"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "46f260b07c74683b5b2fe75f49dcefd59e0079bb63e9339262f30df6acf88384"
+      },
+      {
+        "second": 48,
+        "file": "review-48.png",
+        "sha256": "397834d9fe42be1d999e86ce6ff97c754b933fed340124ee34b4fe12203ce814"
+      },
+      {
+        "second": 52,
+        "file": "review-52.png",
+        "sha256": "81d4d101f7378d71d0de1868e9327018797a1a99baa8e925f70f5cb5aa25eac4"
+      }
+    ],
+    "reason": "Complete first-choice medium.en output read. Independent overlapping0\u201328 and26\u201353.011 audio covers full recording. Eight spreadframes and full52 inspected. Input5,function49minusxsquared,substitution49minus5squared and answer24 match board. Exact fidelity caveat: repeated they near20s is reduced to one they in raw output. Accepted fidelity scope permits only non-instructional repetition or false-start differences when full explanation, math and technical terms match. No raw patch or replacement explanation."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "e34b5c9869dd8bd8e707baca7c10eae0fbec7e110063b0e876f6e72289a0d4b3"
+  }
+}

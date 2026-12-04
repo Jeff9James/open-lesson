@@ -1,0 +1,208 @@
+{
+  "id": "sOWNI5V4N7g",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:relations-and-functions-ncert-new/x6f66cbee9a2f805b:composition-of-functions-and-invertible-function/v/function-composition-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/sOWNI5V4N7g.mp4/sOWNI5V4N7g.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T01:45:15.770809+00:00",
+  "audioDuration": 277.4826875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 27489,
+      "text": "So we have three different function definitions here. This is f in blue, here we map between different values of t and what g would be. So you could use this as a definition of g . And here we map from x to h . So for example, when x = 3, h = 0. When x = 1, h = 2. And actually let me number this 1, 2, 3, just like that."
+    },
+    {
+      "startTime": 27489,
+      "endTime": 58596,
+      "text": "Now, what I want to do in this video is introduce you to the idea of composing functions. Now, what does it mean to compose functions? Well, that means to build up a function by composing one function of other functions, or I guess you could think of nesting them. What do I mean by that? Well, let's think about what it means to evaluate f of, not x, but we're going to evaluate f of... Actually, let's just start with a little warm-up. Let's evaluate f of g of 2."
+    },
+    {
+      "startTime": 58596,
+      "endTime": 90007,
+      "text": "Now what do you think this is going to be? And I encourage you to pause this video and think about it on your own. Well, it seems kind of daunting at first, if you're not very familiar with the notation. But we just have to remember what a function is. A function is just a mapping from one set of numbers to another. So for example, when we're saying g of 2, that means take the number 2, input it into the function g, and then you're going to get an output, which we are going to call G ."
+    },
+    {
+      "startTime": 90007,
+      "endTime": 120184,
+      "text": "Now we're going to use that output g of 2 and then input it into the function f. So we're going to input it into the function f and what we're going to get is f of the thing that we inputted, f of g of 2. So let's just take it step by step. What is g of 2? Well when t is equal to 2, g of 2 is negative 3. So when I put negative 3 into f, what am I going to get? Well I'm going to get negative 3 squared minus 1 which is 9 minus 1 which is going to be equal to 8. So"
+    },
+    {
+      "startTime": 120184,
+      "endTime": 149561,
+      "text": "So this right over here is equal to 8. f of g of 2 is going to be equal to 8. Now, what would, using the same exact logic, what would f of h of 2 be? And once again, I encourage you to pause the video and think about it on your own. Well, let's think about it this way. Instead of doing it using this little diagram, here, everywhere you see the input is x, whatever the input is, you square it, and minus 1. Here, the input is h of 2. And so we're going to"
+    },
+    {
+      "startTime": 149561,
+      "endTime": 178045,
+      "text": "take the input which is h and we're going to square it, and we're going to subtract 1. So f is h . Now what is h ? When x is equal to 2, h is 1. So h is 1, so since h is equal to 1, this simplifies to 1^2-1. Well that's just going to be 1-1, which is equal to 0. We could have done it with the diagram way, we could have said, hey,"
+    },
+    {
+      "startTime": 178045,
+      "endTime": 209950,
+      "text": "We're going to input 2 into h. If you input 2 into h, you get 1. So that is h of 2 right over here. So that is h of 2. And then we're going to input that into f, which is going to give us f of 1. f of 1 is 1 squared minus 1, which is 0. So this right over here is f of h of 2. h of 2 is the input into f. So the output is going to be f of our input, f of h of 2. Now we can go even further. Let's do a composite. Let's compose three of these functions together."
+    },
+    {
+      "startTime": 209950,
+      "endTime": 239667,
+      "text": "Let's take, and I'm doing this on the fly a little bit, so I hope it's a good result. G of f of 2. And let me just think about this for one second. So that's going to be G of f of 2. And let's take H of G of f of 2, just for fun. Now we're really doing a triple composition. So there's a bunch of ways we could do this. One way is to just try to evaluate what is f of 2. Well, f of 2 is going to be equal to 2 squared minus 1. It's going to be 4 minus 1 or 3. So,"
+    },
+    {
+      "startTime": 239667,
+      "endTime": 270543,
+      "text": "So this is going to be equal to 3. Now what is g of 3? g of 3 is when t is equal to 3, g of 3 is 4. So g of 3, this whole thing is 4. f of 2 is 3, 3 of g is 4. What is h of 4? Well we can just look back to our original graph here. When x is 4, h of 4 is negative 1. So h of g of f of 2 is just equal to negative 1. So,"
+    },
+    {
+      "startTime": 270543,
+      "endTime": 277483,
+      "text": "Hopefully, this you're somewhat familiar with how to evaluate the composition of functions."
+    }
+  ],
+  "manifestSha256": "30db589837aa2704d0f0addeeaba2801482ab864502a813f62d39ed5b3103643",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "f416fdc629cd1e66031a80b90c1a74d5c6d23ee745c46f0ef175522d86a0c21e",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "b86e1f4d8ca6f965b11aafeca6f2fe96e7367492afe480772db93e68f8d630c4",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "a444df78b2907a5a4ef321cbf39bc2519e926329e40fcdbe34e6f85cbad6dd46"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "95f043c46a8c4e8dc100030390ffead173c6193c6d588b005363d818ededb11c",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "597c0ed5b7bb7dc37428c2232d4333ad96a95b74f993223276cd4dd011907978"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "37fe84cf29c7db598d19af62c1bd41e0782dcd68c038645a06fa0187dc98d05d",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "af1039f5bfd084c13172cd3e7b282b9901ee57e8d963141f55962a62b7288bfa"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "7ab85cca5e9588b5fed2d039825151f479f7e6076cecf11a27be270c1ca23559",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "ae8426201e4168025e3378269dbbd47431a42943980b420f36aba2430fb62b54"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "1b8e95ab61bc173e5b31a99eab5ecb732d35f832f06d7d8751cd3703c14d1180",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "b2c7d8a72ae74d4a36d51da0dd4f256efcb4daaceb15b58c198d04b891cdc2db"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "1664bad46544ef7e35e247c2cc6a71a0cd4922d430d5dcc630ec621e6e66c0b1",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "d62b26e9293ff221253453da3d4ac840ec64385ba24d34d75b115201f7a2aea9"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "8610ce11ee96b11a2fb79c9e2bcc03eb84f6fa400d2228cad0d22c76a791dd7c",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "01db976bc0e384d50607aea44fe69b2162b1488a706cc2d6cabe4e4af690988d"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "d1d299ea194fb8798cc15aa952a7137cb28e7b15c4c8c84dbe6e7ca42415a23a",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "fb9055365d7a55592524f46bb444ec0539a123de924b4e3417024536df6ef5cf"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "32876a527e0ec4b5852a61b536de2fa8e8a5f54209176c2e03c2f258b816d4f4",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "bb03005e4eecfa27932f196a3cb2dc0e944aa71dbda93ecd75c217a7ea196c49"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "e0e5ef7f69e05e947ad427ce7f74d13b6b0bafdaa53a11f8bf80177057000c58",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "7bb8764e4ad72453ea044b1e2798240f77fd7f0686423c5107d216c188279855"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "sOWNI5V4N7g",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/sOWNI5V4N7g.mp4/sOWNI5V4N7g.mp4",
+    "sourceVideoSha256": "cff909c200c6df3a133a54287eb043f8c0d0f0d46f19828a75d829129986e8ac",
+    "checkedAt": "2026-11-24T01:45:15.761550+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "b86e1f4d8ca6f965b11aafeca6f2fe96e7367492afe480772db93e68f8d630c4",
+      "local-chunk-001.json": "95f043c46a8c4e8dc100030390ffead173c6193c6d588b005363d818ededb11c",
+      "local-chunk-002.json": "37fe84cf29c7db598d19af62c1bd41e0782dcd68c038645a06fa0187dc98d05d",
+      "local-chunk-003.json": "7ab85cca5e9588b5fed2d039825151f479f7e6076cecf11a27be270c1ca23559",
+      "local-chunk-004.json": "1b8e95ab61bc173e5b31a99eab5ecb732d35f832f06d7d8751cd3703c14d1180",
+      "local-chunk-005.json": "1664bad46544ef7e35e247c2cc6a71a0cd4922d430d5dcc630ec621e6e66c0b1",
+      "local-chunk-006.json": "8610ce11ee96b11a2fb79c9e2bcc03eb84f6fa400d2228cad0d22c76a791dd7c",
+      "local-chunk-007.json": "d1d299ea194fb8798cc15aa952a7137cb28e7b15c4c8c84dbe6e7ca42415a23a",
+      "local-chunk-008.json": "32876a527e0ec4b5852a61b536de2fa8e8a5f54209176c2e03c2f258b816d4f4",
+      "local-chunk-009.json": "e0e5ef7f69e05e947ad427ce7f74d13b6b0bafdaa53a11f8bf80177057000c58"
+    },
+    "retainedTextSha256": "d1ebfd2c1cf878f957ffec1603d0737a3f35fe64ec4deb79bed108cc683ba962",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "7fa26e2f827818634c114663c64083fd505cb50588dae5202dedab568373c4ce"
+      },
+      {
+        "second": 55,
+        "file": "review-55.png",
+        "sha256": "e6c81c715c64fd93af4adcfd3f28d0846b68cfa37251fd68cb0132c53e55acd9"
+      },
+      {
+        "second": 115,
+        "file": "review-115.png",
+        "sha256": "69a54108ebbf25b4296221a7bd0adb16b6c3016d058f8899de2a35e99af2afc4"
+      },
+      {
+        "second": 175,
+        "file": "review-175.png",
+        "sha256": "929c23d63b2b32335012a113599211cea9a5d3ea88f0d863043c753489a7bc43"
+      },
+      {
+        "second": 235,
+        "file": "review-235.png",
+        "sha256": "7dbb2ecad319d2afab13095e604b9e5f57cf72bbfe154b32f00c5cbb5ed16cdb"
+      },
+      {
+        "second": 275,
+        "file": "review-275.png",
+        "sha256": "4192e44d1ba80338623380f39224a5dd715cdcf899f91b8c88c023d49205e452"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 275,
+        "text": "The source board writes f(g(2)) = 8 and f(h(2)) = (h(2))\u00b2 \u2212 1 = 0. The two drawn paths are 2 \u2192 g \u2192 \u22123 \u2192 f \u2192 8 and 2 \u2192 h \u2192 1 \u2192 f \u2192 0. At the bottom it writes h(g(f(2))) = \u22121, with f(2) marked 3 and g(f(2)) marked 4. This note records the visible nested parentheses, values and arrows, separate from the unchanged generated text."
+      }
+    ],
+    "reason": "Read all ten complete English outputs covering277.4826875seconds. Full opening audio also checked independently and confirmed English. Inspected six spread source frames and enlarged275second final board. Distinct note records visible nested notation, values and arrows, while raw recognition omissions and repetitions remain unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 275,
+      "text": "The source board writes f(g(2)) = 8 and f(h(2)) = (h(2))\u00b2 \u2212 1 = 0. The two drawn paths are 2 \u2192 g \u2192 \u22123 \u2192 f \u2192 8 and 2 \u2192 h \u2192 1 \u2192 f \u2192 0. At the bottom it writes h(g(f(2))) = \u22121, with f(2) marked 3 and g(f(2)) marked 4. This note records the visible nested parentheses, values and arrows, separate from the unchanged generated text."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "d1ebfd2c1cf878f957ffec1603d0737a3f35fe64ec4deb79bed108cc683ba962"
+  }
+}

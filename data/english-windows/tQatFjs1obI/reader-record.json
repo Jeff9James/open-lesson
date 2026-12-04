@@ -1,0 +1,370 @@
+{
+  "id": "tQatFjs1obI",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/grade-5-science-pakistan-national-curriculum/x5132c0690d5e9b7d:technology-in-everyday-life/x5132c0690d5e9b7d:untitled-32/v/using-spirit-level-1-checking-balance",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/tQatFjs1obI.mp4/tQatFjs1obI.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-29T10:24:40.117928+00:00",
+  "audioDuration": 157.10625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 55000,
+      "text": "using a spirit level part 1 hello everyone have you ever seen a picture frame hanging crooked on the wall or table that wobbles today we are going to learn a simple scientific tool called the spirit level that helps carpenters and even you can make things perfectly level so let's first see what is a spirit level a spirit level is a simple instrument with a glass tube that has liquid and one air bubble inside when the bubble is exactly in the middle the surface is perfectly horizontal or straight so a question what shows us that a surface is perfectly level correct when the bubble is exactly in the middle now let's see how to check any flat surface place the spirit level on the surface"
+    },
+    {
+      "startTime": 55000,
+      "endTime": 110000,
+      "text": "Look at the bubble. If the bubble is in the center, it is then the perfect level. If the bubble moves to one side, the side is higher or lower. So let's take a quick question. If the bubble is on the left side, what does it mean? Correct! The left side is higher. Now let's see how to level a table step by step for a wobbly table. Place the table where you want it. Put the spirit level on top of the table. Check where the bubble goes and if one leg is short, the bubble will not stay in the center. So a question. Why do we first place the spirit level on the tabletop? Good job! To see which side is higher or lower. Let's see how we can make the legs equal. Put a cardboard"
+    },
+    {
+      "startTime": 110000,
+      "endTime": 157106,
+      "text": "paper or wood pieces under the short leg or cut a small piece of wood and glue it to the short leg. Some tables have adjustable legs or screws. Just turn them. So a question. What can we put under the short leg to make the table level quickly? Good job! Cardboard or folded paper. Let's do a quick recap. A spirit level shows us a perfect level where the bubble is in the middle. We can use it on any flat surface. To level a table, we check the bubble, find the short leg and make all legs the same length. In the part 2, we will learn how to hang the picture frames perfectly straight using the same spirit level. See you in the next part."
+    }
+  ],
+  "manifestSha256": "424dd006016b642b440c6a4b80163ab51da63c71be01a9443d17ec4ca4d994ce",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "b7f950e66275108223883b9775c8a55a632e4891d7866a21ebb32ad93fb895df",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "537b7228e792f4559be3e9db3c58b7c2932b490b99314a94e42c4ddfc68d923d",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "7b67f3cc3cf4097bba041d03fb562174becb954281b5db1a04b47d3c9873c55e",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "42f40a97dd713a1d4b61919b1fd57ac1967f47fc7c2fce38fb15bf99d9a51c8e",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "72c8d1d866f5b3485689b1d317bb85a6bba34e4e23de4b28295d856b7433f310",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "turbo-chunk-002.json",
+        "rawSha256": "cb4bb0222382913f982956129053d98a2c1caf9446b760b92afdc67db6803b13",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "40a89a89baf605b8d97aed89830802b8cc518111560aebce16adb52904f086b8",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": false,
+    "unusedAttempts": [
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "51b2f548f55121d87d0fbd6d82e6bb9ef3d26c01f2bbf7a307aa6c1eca701b91"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "tQatFjs1obI",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/tQatFjs1obI.mp4/tQatFjs1obI.mp4",
+    "sourceVideoSha256": "943ed060c4de7f65066d384b8e46371904a743d2341060d83ac2c43b19e67950",
+    "checkedAt": "2026-11-29T10:24:40.117928+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "537b7228e792f4559be3e9db3c58b7c2932b490b99314a94e42c4ddfc68d923d",
+      "medium-chunk-001.json": "42f40a97dd713a1d4b61919b1fd57ac1967f47fc7c2fce38fb15bf99d9a51c8e",
+      "turbo-chunk-002.json": "cb4bb0222382913f982956129053d98a2c1caf9446b760b92afdc67db6803b13"
+    },
+    "retainedTextSha256": "dd777cfb485633875f077d47410d359e6d32028d868f972b7701f630fd9daccc",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "7f336b273dd73044bfe6a90c6bc023c2a6d907d2edbe7503dc781a598ae668d8"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "be198b57bf9b0806e89863b178e3996369a832288b384b49e5b384256d614cc6"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "7287442a53a2992813428dc2c73238bbd3c7729eaf9a8bde5137f333798b68ff"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "bfd0230561bd1b765de2a800e134b24abcc29aa5a8e806e5987e0c121f7eff11"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "5ea76de1ea741aaacb70a7396ddaea812640f897f5743587edba6c8e3440b198"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "f66d41c7f756163a3e7ced86235b85d576d6b56c49db0312c2c63dc7c3f8987a"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "8d313357c983b4f0c9076fa643a4fc4f726edfb9e4fd33d5dbf31eab5d0c78a7"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "5021e68253f1cd5889e5068c542515e3cdecaca0e1943a4caa437e3d25cd1250"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "5b3c0c3c2776e15f1ab028916f689b14a1625fecd07d59b209e4a2a7f9d8d001"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "c3b650e5a4f1f092cf7d84d062f99f6be59d1a247c8cc562f362a1dc64feafa6"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "5159775bb276c13c9ed4c09a1d5ec6dbd01b8b998463e2ada959e0bce62a55d4"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "dfefa0849d8f9fa910470d46d2a86baa194f1ffe0db732f3cecf5ae5c3cafd4e"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "6555d83d4ae40ba150567e52b5fc4e3da1e364d16de3e0edc5e75f588af92312"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "e49ee0bd91d81593cbda42d2086826a54827f2e9b7a355e64359ab304b40354b"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "cbe0cc7f5e0f7bc604da503333d946fd6d873c359252f474cbffaad9966e0b37"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "2701e1c6cd9b0bdf9976a7bc17968e825d05826f382b6b33a02abadf4017227f"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "7f35d69ffda32c4b3394f228490077f5d3fd0577d2b3e9ad75edf2d48289d836"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "46c14498d01eb13469a9acc4c07a17d375e50bc05f8d0dc7ffdc78137a47c27c"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "3e622f4effa2fa4a611a3325fbced1214a9ed83b4b2122313cf15c6080023089"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "f5189b24e9a09b88958ec7c0e3664899054aa52cacf87dd08bc82cc90f590fe8"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "04261e2f518afad71761b96fe109f10cc11d2851f353eaab3ffe4199ad444746"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "d9cb6627b61b07e969f5044569f741f8a08125d42439a104cadc482f94abc491"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "6e658179701641dca556642c31a79f01043ebb983ace003c5c0370426fccd94e"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "afcea6e087ea5ce1f013e51cb7b491eef7fc5f705d21255e3d2ce8bab66501e1"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "8af7ac76099e0a5e28f19b911d4b18d0522461e3c9a8fbc9bc20adc711649a1a"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "e15aebbe1b2fa3919bd3a3265b55d374f4272b38aaffa2b64147fab59330cd2f"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "80e0d1115eb6c50e10ea3bd3e886b887ef54257c690edcdd4ba27f06dd0d8002"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "deee25b2558f03ffff404cac2cb38a3d9eebe7276ecab6a64928c8de5b903ee1"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "51befcb445b2a9ec390e868882d485a1708bff8a063faf4e5398f4fc7f94ed2d"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "f62ec5c3aa334c41ae5e11263fee4ac8380a3ddce707dbdfc626e118cc607db2"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "fde4e921e70b068984d59504b72b76506901ed29ac48d1515645343d107526d4"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "c04d789ba2fe983e79702a64aa87592c2ab81a07514486e7bd1cbff04796997c"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "2c5bf0dad6977dbc20166d195ca7e72f328d116605c626956b9016d526a9e5d4"
+      },
+      {
+        "second": 99,
+        "file": "review-099.png",
+        "sha256": "8737ca50fab314c5a5b0db66f80c6f1983f8fefc31bbc2ad20c8f1325c2563cc"
+      },
+      {
+        "second": 102,
+        "file": "review-102.png",
+        "sha256": "d21cb996a63b6490821b10e4c6e14a63ea4ea88e7b5f56e520014d5f5a87f37c"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "7f71eec0e915477845fd964146ab71b341758676276ab6954dc77b41175acb91"
+      },
+      {
+        "second": 108,
+        "file": "review-108.png",
+        "sha256": "b188c8c8a76976db005b0b63138c045e008a06b23917364cd96bed253f306425"
+      },
+      {
+        "second": 111,
+        "file": "review-111.png",
+        "sha256": "2e3781f6b4fcbd777a8c19e9fe4fb231dcdb95ffc13670c3485a726676bf3195"
+      },
+      {
+        "second": 114,
+        "file": "review-114.png",
+        "sha256": "0864c85e4a2e0b0fe3cd46db93950faf75404713d223ed6407b42ba4feee30e6"
+      },
+      {
+        "second": 117,
+        "file": "review-117.png",
+        "sha256": "bcfd28e21c46c88ec1b6a36a97dd1095110d26219d936c83d4fd098d2bbef576"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "542d1918867a227dd4500880adc9791ffb195b5a86178f6c1b02c1c1d73729b6"
+      },
+      {
+        "second": 123,
+        "file": "review-123.png",
+        "sha256": "1c8986cd09d405d061d846bb982dfbdb3553ad5499f556966fada5d4f4478cc8"
+      },
+      {
+        "second": 126,
+        "file": "review-126.png",
+        "sha256": "e76edbec125820d6b8d3bac634278395b00a6bf78e621b9c87f47b5af8c1729f"
+      },
+      {
+        "second": 129,
+        "file": "review-129.png",
+        "sha256": "6b31dc64fd791fe349ec32dd1ae256939495b9c90fc955befcb367c395db75d2"
+      },
+      {
+        "second": 132,
+        "file": "review-132.png",
+        "sha256": "8427e0f7a0b59667f8459fed1f75a72ebf7f7133051f1b0e9b5cdb59a21fc50b"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "654701b269f2f047fa8bb21f74006d8c3056e34d383c586a53bbb5bc93fb72f0"
+      },
+      {
+        "second": 138,
+        "file": "review-138.png",
+        "sha256": "5812e86687027331f674bf348b540366d0ba45e44e4a850b7d894a5c4c7f4ad4"
+      },
+      {
+        "second": 141,
+        "file": "review-141.png",
+        "sha256": "1ca6d3b3af497022dce4a68de195bdeed5e46899a8a312029b20f68d2fb6e3bb"
+      },
+      {
+        "second": 144,
+        "file": "review-144.png",
+        "sha256": "7ccf27c6af30e20d94d42b1df163e91b8342caa6fa0758d45d9891d54b31c856"
+      },
+      {
+        "second": 147,
+        "file": "review-147.png",
+        "sha256": "cc412d1acc4c2911f2545e22c7073b6b57cb9aa1934f3e4fec64c30bf62bdd4e"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "6ec681af547376a9e2dd07f1eaf33060bde3b9eac211e2568f0145b5e310fbed"
+      },
+      {
+        "second": 153,
+        "file": "review-153.png",
+        "sha256": "0f40673ceda296a44109da2d8085985e093b0ee135b0db305d4f93796a0846c1"
+      },
+      {
+        "second": 156,
+        "file": "review-156.png",
+        "sha256": "d392cb3be6570ddf3c3cb9f47bc3e34387f6e48d3adf597abcc29cc27a005f72"
+      }
+    ],
+    "reason": "Full 157.10625-second source and all three windows independently rendered and compared. Turbo first/final and medium middle preserve all definitions, directions, questions, table leveling steps and recap beyond punctuation/case; part one/two numeric spelling only. Medium middle retains tabletop as one word. Unused middle turbo with split table top retained. Fifty-three source frames at three-second intervals inspected, covering bubble position, table steps, questions and recap. No patches. Attributed source note records the instruction involving cutting/gluing wood as a source demonstration, not an unsupervised activity."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "dd777cfb485633875f077d47410d359e6d32028d868f972b7701f630fd9daccc"
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "summary": "The raw transcript keeps the recording\u2019s repair demonstration unchanged. The cutting/gluing example is attributed to the recording, not an instruction to try without adult supervision.",
+    "statements": [
+      {
+        "second": 114,
+        "text": "The recording lists paper or wood pieces, cutting and gluing a piece of wood, and adjustable table legs or screws as ways to adjust a short table leg. This is the source demonstration. Children should not try cutting wood or repairing furniture without adult supervision."
+      }
+    ]
+  }
+}

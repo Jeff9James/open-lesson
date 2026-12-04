@@ -1,0 +1,140 @@
+{
+  "id": "pGBfHtUtpmc",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/5th-grade-math-eureka-squared-aligned/xaf06646de8e27a4f:addition-and-multiplication-with-area-and-volume/xaf06646de8e27a4f:identify-attributes-and-properties-of-right-rectangular-prisms/v/recognizing-common-3d-shapes-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/pGBfHtUtpmc.mp4/pGBfHtUtpmc.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-27T09:44:43.681065+00:00",
+  "audioDuration": 176.6574375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59631,
+      "text": "So I have five three-dimensional shapes over here and I also have five names for them. And what I want you to do is pause this video and think about which of these shapes is a square pyramid, which of these is a rectangular prism, which one is a triangular prism, which one is a sphere, and which one is a cylinder. All right, now let's just work through this together. And really, this is just something to know because some people in various subjects will sometimes throw out these words. So first, let's start. Let's think about which one is the square pyramid. So this shape here on the right clearly looks like a pyramid. And the thing that makes it a square pyramid is the idea that its base is a square. Let me see if I can shade this in. So the base of this right over here is a square. So that's where the square pyramid comes from. If it's a triangular pyramid, then the base would only have three sides, but this is a square pyramid. So let me move this over there. So that is a square pyramid. All right."
+    },
+    {
+      "startTime": 59631,
+      "endTime": 118715,
+      "text": "Let's do the next one. Which one is a rectangular prism? A prism you can view as a three dimensional object. And since it's saying rectangular prism, well, the best one here that is rectangular, notice this shape right over here is rectangular on every side. And it's three dimensions. It is a prism. And so this is the rectangular prism. So let's move that over. So that is our rectangular prism. Now triangular prism, so this one is interesting. If you look at this shape right over here, it has sides that are triangles. You see this up here is a triangle. And you see this down here is a triangle, although they're connected by these rectangular sides. And this is actually what's called a triangular prism. In a square pyramid, the faces which are triangles all meet at a point. In a triangular prism, you have two opposite facing sides that are triangles."
+    },
+    {
+      "startTime": 118715,
+      "endTime": 176657,
+      "text": "And you'll see all of these in different orientations. In different, you know, sometimes it'll be resting like this, sometimes it'll be on its side. But this is a triangular prism. Let me... So that is a triangular prism. And so we have two left. You might be able to figure these out. Which one is a sphere? Well, when I think sphere, I think of like a globe. And so this choice right over here is clearly a sphere. So let me move that over. Let me move it over. Okay, so that one is a sphere. And then last but not least, a thing that looks like a can is a cylinder. So let me move that over. So that is a cylinder and we're all done. And so these are just useful names to know for shapes. Cylinder is you're connecting, you have these two faces that are circular and then they're opposite each other. It's kind of like a triangular prism. But instead of having these hard edges, because you have a triangle, you have a base that is a circle and a top that is a circle."
+    }
+  ],
+  "manifestSha256": "89d4454a02554b5f6848a6659ba87d0c6dbe7498f4230b7bf9b966d9b2d671ec",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "bafa54b25c3f0f4787c3c7a1baa2fc6abc358cbe5572585f27b189e1645809ec",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "5bc2e168bdafc0fab17bbcf6163552f052890a2b8b6595a80baf24e54864dc94",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "62786b9a85be1dfd336fb8b1276fd304e25979ea81703e1f40c462b5769eaf7b",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "62708f93abafcaa006c469fcb974ecc7c50a5ecc2a3d4ed8c4df20d54eec568d",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "acda275ab4d9049b2be8e76f757c3dda180ebf7b59cb88bdce93c0a787ac9342",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "98d78273525360d35aa072b687035a66b69c56e92edb7f0389f86f8cd8861204",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "cc5f8a8c46b3b57217bef768e08f06e393d8a46bcfd2bb992dfad7b83eedd942",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "c246418de2715906384080afcd0dfec41a16fcf9119edd4c47b51b9eed3469d8"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "pGBfHtUtpmc",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/pGBfHtUtpmc.mp4/pGBfHtUtpmc.mp4",
+    "sourceVideoSha256": "178bcc95473a1509164a95ac61e40b8a2e8c91c311e1ee87ea06cb72d84d7afe",
+    "checkedAt": "2026-11-27T09:44:43.677084+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "5bc2e168bdafc0fab17bbcf6163552f052890a2b8b6595a80baf24e54864dc94",
+      "medium-chunk-001.json": "62708f93abafcaa006c469fcb974ecc7c50a5ecc2a3d4ed8c4df20d54eec568d",
+      "medium-chunk-002.json": "98d78273525360d35aa072b687035a66b69c56e92edb7f0389f86f8cd8861204"
+    },
+    "retainedTextSha256": "c7d3d1c8bee6b666e384596c92a4aab0c36d74a7e10e257c7dfb1453b7db71b1",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-001.png",
+        "sha256": "ffe6522c1595e54a9a32824fff426ebd4df7d8e5cf2fbaf4b9a350883b05a914"
+      },
+      {
+        "second": 22,
+        "file": "review-022.png",
+        "sha256": "26acbd77fa83016bfbcca1b66ba58a60fd15c1a598e62d31be7b771fc57b0589"
+      },
+      {
+        "second": 44,
+        "file": "review-044.png",
+        "sha256": "c2f145345c3620be1f8220d87452e2e67c16f66a25b0db14130dc22f6b59b2f3"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "ef137fb3be730c7ca7ba8eab1d6257d4087610f2b26df9d63fe7da6643d5af77"
+      },
+      {
+        "second": 88,
+        "file": "review-088.png",
+        "sha256": "890f6f74bba7cc3bd9c2154cb327780122825416f90866bd7904c4e1a42676f0"
+      },
+      {
+        "second": 110,
+        "file": "review-110.png",
+        "sha256": "21d1f52533a14547397fc670d6fed874f4ac94b715f6f5e18a1fe906ea525ca2"
+      },
+      {
+        "second": 132,
+        "file": "review-132.png",
+        "sha256": "2d33cfb3cee9eb30f024065dca4bb741f2c21ad281ac8322edde4186f4a9df23"
+      },
+      {
+        "second": 154,
+        "file": "review-154.png",
+        "sha256": "a32c3ea4f947897d80ce5736559e369d6eb5ae3e70009237ca18acc85957ea2d"
+      },
+      {
+        "second": 175,
+        "file": "review-175.png",
+        "sha256": "5dda3c0a2f2e6b2b15574dc21b8c0c3e0586153f759e43603acdce39e8fabdba"
+      }
+    ],
+    "reason": "Full independent audio000001002 and nine source frames including fullsize175 reviewed. Turbo000 preserves final a square pyramid where medium000 substitutes the. Medium001 matches. Medium002 retains all teaching with only non-instructional repetitions omitted: repeated we are and a you false start. This fits the narrow repetition gate; no explanation, shape term or geometric condition differs. All five shapes and their bases/faces match source. Whole raw windows unchanged, alternatives retained, no patches."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "c7d3d1c8bee6b666e384596c92a4aab0c36d74a7e10e257c7dfb1453b7db71b1"
+  }
+}

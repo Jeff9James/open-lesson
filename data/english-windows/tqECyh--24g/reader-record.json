@@ -1,0 +1,307 @@
+{
+  "id": "tqECyh--24g",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:determinants-ncert-new/x6f66cbee9a2f805b:untitled-852/v/evaluating-determinants-involving-variables",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/tqECyh--24g.mp4/tqECyh--24g.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T20:08:35.567551+00:00",
+  "audioDuration": 405.14175,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 30114,
+      "text": "In this video, we will evaluate determinants where variables are involved. So here is the first one. We have to find the determinant of this 1xy 1x+yy 1xx+y. Now pause the video, try this on your own. Alright let's do this together. We have 1 times, if we expand this using the first row, we have 1 times x+y times x+y - x times y."
+    },
+    {
+      "startTime": 30114,
+      "endTime": 60809,
+      "text": "When we are looking at 1, we cross these two elements out and these two elements out and we take the determinant of this 2 by 2 matrix. So that's x + y times x + y - x times y. And then we alternate the signs. We have positive for 1, we have negative for x, we'll have positive for y. So - x times if we cross these two out and these two out, we'll take the determinant of 1y1x+y, that's going to be 1 times x+y - 1 times y."
+    },
+    {
+      "startTime": 60809,
+      "endTime": 89706,
+      "text": "And finally we have y if we cross these two elements and these two elements out all the elements of rows and columns where this y is. So these two cross out these two cross out we have this two by two matrix the determinant of this is one times x minus one times x plus y. So this is going to be y times x minus x plus y. Now let's simplify this becomes x plus y square minus x y this is just one."
+    },
+    {
+      "startTime": 89706,
+      "endTime": 120492,
+      "text": "minus x times here we have x plus y minus y so x plus y minus y plus y times x minus x plus y so this is minus x and minus y so x minus x minus y whenever we are expanding determinants we have to be careful about the negative signs all right this is x plus y squared minus x y minus x times x plus y minus y here y gets cancelled and here we have x minus x so x gets cancelled"
+    },
+    {
+      "startTime": 120492,
+      "endTime": 150148,
+      "text": "So, this becomes x times x and this becomes y times -y. So this becomes x + y^2 - xy - x^2 - y^2. Now let's expand x + y^2. This is x^2 + y^2 + 2xy - xy - x^2 - y^2. x^2 and y^2 gets cancelled. We have x^2 and -x^2, y^2 and -y^2. So these four terms get cancelled."
+    },
+    {
+      "startTime": 150148,
+      "endTime": 180454,
+      "text": "we have 2xy -xy that's just xy so all of this is equal to just xy let's solve one more evaluate this one x y x plus y y x plus y x plus y x and y pause the video try this on your own okay let's do this together we have x times we are expanding using the first row x times x + y times y"
+    },
+    {
+      "startTime": 180454,
+      "endTime": 211529,
+      "text": "minus x times x the determinant of this 2x2 matrix so x plus y times y minus x times x minus now we change the sign here we have plus now we have minus so minus y times the determinant of this matrix y x x plus y and y this 2x2 matrix so this becomes y times y minus x plus y times x so that's what you multiply y with and then finally you have x plus y with a positive sign"
+    },
+    {
+      "startTime": 211529,
+      "endTime": 240052,
+      "text": "times the determinant of this matrix that's y times x minus x plus y times x plus y. So that's y times x minus x plus y squared. Now we simplify. So within the bracket we have x times x plus y times y that's xy plus y squared. And this is x squared so this becomes minus x squared. Here we have minus y times y squared minus x squared"
+    },
+    {
+      "startTime": 240052,
+      "endTime": 268068,
+      "text": "minus xy. So y square minus x square minus xy. And finally we have x plus y times this is yx or xy and this is x plus y square. Let's leave x plus y square as it is for now. So let's expand. We have x times xy that's x square y plus x times y square that's xy square minus x times x square that's x cube. So this becomes minus x cube."
+    },
+    {
+      "startTime": 268068,
+      "endTime": 300471,
+      "text": "Here we have -y times y square that's -y cube -y times -x square so that becomes +x square y again - - + so this becomes xy square and here we have x + y times xy - x + y times x + y square so this becomes x + y cube we have multiplied x + y with xy and then x + y square so that's how we distributed here. to cancel let's check and nothing yet"
+    },
+    {
+      "startTime": 300471,
+      "endTime": 329989,
+      "text": "But we can add stuff, we have xy^2 and xy^2 and then here we have x^2y, here we have x^2y. We can also check this one out. This one is x^2y + xy^2. So another x^2y and another xy^2. So x^2y + x^2y + one more x^2y from here. So we get 3x^2y + 3xy^2 - x^3 - y^3 and this is - x + y^3."
+    },
+    {
+      "startTime": 329989,
+      "endTime": 360255,
+      "text": "Now, here we can use the identity a + b whole cube that's a cube + b cube + 3ab times a + b. So this becomes 3x^2y + 3xy^2 - x^3 - y^3 the same thing - x + y whole cube we can expand it like this. This is x^3 + y^3 + 3xy * x + y. Now we will get things to cancel out. So this is 3x^2y + 3xy^2 - x^3 - y^3 - x^3 + y^3."
+    },
+    {
+      "startTime": 360255,
+      "endTime": 389996,
+      "text": "minus y cube minus 3xy times x so that's minus 3x square y and let's be careful with the sign here we have minus plus plus so this becomes minus so minus 3xy square that's the last term now we can cancel things 3x square y 3x square y this gets cancelled 3xy square 3xy square this also gets cancelled so what we have is minus x cube"
+    },
+    {
+      "startTime": 389996,
+      "endTime": 405142,
+      "text": "-x^3 and -y^3 and -y^3 these four terms. So this becomes -2x^3 -2y^3 or we can take -2 common this becomes -2 times x^3 + y^3."
+    }
+  ],
+  "manifestSha256": "7641d79b107109100935ce810f5e01422d45baf912ad6ae5e6da3d1257bc4af1",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "78e942f7dce269fe3f7b6fc1582363c993a7c5b1351ac6b143732fb29e104839",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "903575e14dff11c720311635fdc2d4d0044fedc8d0582aa574d18f756699b0a5",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "7a5e7b083bf7470820de1d1ac0af8349c2971b690c1e705555da16015aec2cae"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "fa31328a5663515dbeea440e9d52e557ad43e9b15557aa36f7f87a49b2bef277",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "23a0b1cfd30a6bc0800e9ef4b9b3d4cbf8d26f9917cd3328f005cf0c473994de"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "721b5879d59709f3f2b2d0d8ddd46669fa41551845a0e74ad0c7eb3559e29bb1",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "c06d142ab1ee77e333221bd90fc70961f0ae11b4a3f64988b7c9fbbd1ca5c6ea"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "822acf7930bf13749f2d5fba0d6ddea1b342c56bdf721ced694dd9e706afa58a",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "8d75b169a111d4dcde8f2fea0097f99a381bdb893e80d88d31e78ccc46c56e9b"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "36c6aa43f82a22cbc0bef3eb1e7e8360df585ba210faf9d0d226da245131ec72",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "a9d2a413c7a7ca2646462589be36a3ce3edc9753073e609da87a2b16d7cad198"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "d7a7ad49e04d8af11acccdf28ac21e5a0e3659826d6f143929217bbe16a4137a",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "6b65678fffb790e6b0a3a40ca1ebb1fac87dce6d4a7098c2d19a5166373de60a"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "f653249fd7e0d437d1d028f8350a75be4fb424c25f5f2a3aae08aa2b8418060e",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "6741d856811f91b4fafd7681e592e5d96beee31938fcbcaa40805cbd56615a19"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "7d5e180905be851bc969c3cff70977f1854bae25d7038174648c5afaed717da9",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "b2b5a87f18ee2fdfa84b433a597e16b91fa33ae1d0b3f6943abd6eb45183bd04"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "0d1b36bd63bcd06aa93d32e94dd8a256b05a294a81e9f6f74e2a2469b64f0ab8",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "d47753d1ab5f2e20d8fbad94c4a3e5677753446a74eca6f2bbf6a3bda2684cbb"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "226cfdbd7ac748593815c16b9999f6865722382d024652a9c545dcdcc190f0ba",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "678ea2917b74f9abc410b77e59d000755f1af7a9f823b7201af74df2389b464d"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "13475614932f8bfa1383b1e3c95af7ad7f06e77e8c1800629cabd348c75f1e36",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "9aaf7ca4684bfe14bb7b34e9f33b25d2f508064343c2dec08a2047d934ab0f19"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "18178c4238e5a59ef34a25291fdf02c30172a0315ea41d54f3b113b5bb99c1aa",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "2396c87b5c05bfab531927909c811fecc39d39d7e62f8584b205739821f457f4"
+      },
+      {
+        "rawFile": "local-chunk-012.json",
+        "rawSha256": "fe9ffd5d49530c5cf5fc0b90858156e486ec4d4895bbf311481bc2c5f27bf0b8",
+        "audioFile": "chunk-012.wav",
+        "audioSha256": "2b959528df4cc72a5b2f70e73c372f9e176af6ba6bcc2c53d90bd87967563d7d"
+      },
+      {
+        "rawFile": "local-chunk-013.json",
+        "rawSha256": "fcbe19337efd6b4c35d5e06bde6da5253173975370ee68419f9e99ff7ac5113f",
+        "audioFile": "chunk-013.wav",
+        "audioSha256": "bb2f92e396c3781343aebb2d92d5e29bcbb72591d092bd729bd27fc7c73dfdd8"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "tqECyh--24g",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/tqECyh--24g.mp4/tqECyh--24g.mp4",
+    "sourceVideoSha256": "205b0566f8ba6acda93b99b8b30c0ea8d63c92716c434480e31103027dac83ce",
+    "checkedAt": "2026-11-24T20:08:35.551068+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "903575e14dff11c720311635fdc2d4d0044fedc8d0582aa574d18f756699b0a5",
+      "local-chunk-001.json": "fa31328a5663515dbeea440e9d52e557ad43e9b15557aa36f7f87a49b2bef277",
+      "local-chunk-002.json": "721b5879d59709f3f2b2d0d8ddd46669fa41551845a0e74ad0c7eb3559e29bb1",
+      "local-chunk-003.json": "822acf7930bf13749f2d5fba0d6ddea1b342c56bdf721ced694dd9e706afa58a",
+      "local-chunk-004.json": "36c6aa43f82a22cbc0bef3eb1e7e8360df585ba210faf9d0d226da245131ec72",
+      "local-chunk-005.json": "d7a7ad49e04d8af11acccdf28ac21e5a0e3659826d6f143929217bbe16a4137a",
+      "local-chunk-006.json": "f653249fd7e0d437d1d028f8350a75be4fb424c25f5f2a3aae08aa2b8418060e",
+      "local-chunk-007.json": "7d5e180905be851bc969c3cff70977f1854bae25d7038174648c5afaed717da9",
+      "local-chunk-008.json": "0d1b36bd63bcd06aa93d32e94dd8a256b05a294a81e9f6f74e2a2469b64f0ab8",
+      "local-chunk-009.json": "226cfdbd7ac748593815c16b9999f6865722382d024652a9c545dcdcc190f0ba",
+      "local-chunk-010.json": "13475614932f8bfa1383b1e3c95af7ad7f06e77e8c1800629cabd348c75f1e36",
+      "local-chunk-011.json": "18178c4238e5a59ef34a25291fdf02c30172a0315ea41d54f3b113b5bb99c1aa",
+      "local-chunk-012.json": "fe9ffd5d49530c5cf5fc0b90858156e486ec4d4895bbf311481bc2c5f27bf0b8",
+      "local-chunk-013.json": "fcbe19337efd6b4c35d5e06bde6da5253173975370ee68419f9e99ff7ac5113f"
+    },
+    "retainedTextSha256": "cbb9d5d05c57a2dcc9a607b33ae6db2b5b6a291f99fe014b6f35982d26cc8a0d",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "48ecaa273e56111c6830ef61c63b9ed33dacb66ea7dcbd05fac1f8c11ee03a4a"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "8d669939993b9ff9124a53fc28f61756208e7d94b5d70bb99173b162b68a7ae4"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "8903dac6f8b9fa6d3e70e76af0027767a42939bbbfe8c8874755d7f4835355f5"
+      },
+      {
+        "second": 145,
+        "file": "review-145.png",
+        "sha256": "b6bc5ba5b29cb2a6c6ff426a07559ed87f07533966f89502b1de10cc0a5b7635"
+      },
+      {
+        "second": 153,
+        "file": "review-153.png",
+        "sha256": "94c839de96fb0c79fda47432b0e4385b010098d76090d4c31c4d2a6ffa33a145"
+      },
+      {
+        "second": 165,
+        "file": "review-165.png",
+        "sha256": "2b0b4ec6dfa0f7e6302ee2a82d03731690d0feb74d483d94fa42c90b189a32d9"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "1664212244253567276aabf100e06b03f66a8e447589f07eddfa3aaed9803b67"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "ab25e1c2fab95c741a521c2ea378ce07d5d9d8042d16cacb126d65c21dd46681"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "52503d764f76ccf49a7c637fd22054036d37a052b9448a00cdb4db543ab75145"
+      },
+      {
+        "second": 320,
+        "file": "review-320.png",
+        "sha256": "998b01d2a0d18bc7917c28161250cfbaf25ed2d14deff5fea812bee6836dacdb"
+      },
+      {
+        "second": 360,
+        "file": "review-360.png",
+        "sha256": "431f15b98d89ca818494e3166934e998f04a767893f6d290b4972be6cfeb20f9"
+      },
+      {
+        "second": 405,
+        "file": "review-405.png",
+        "sha256": "ffb9942e5d0a6ce5d9356281f1a34f9784a846ab7986e85b312e37861aaa8041"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 153,
+        "text": "Semicolons separate determinant rows here. The first determinant has rows [1,x,y;1,x+y,y;1,x,x+y]. Its first-row expansion is 1((x+y)\u00b2\u2212xy)\u2212x(1(x+y)\u22121y)+y(1x\u22121(x+y)). In particular, the final minor contains x\u2212(x+y), not x\u2212x+y. The board simplifies this to (x+y)\u00b2\u2212xy\u2212x\u00b2\u2212y\u00b2, expands the entire parenthesized square, and obtains xy. The raw speech text does not reliably preserve these parentheses and exponents."
+      },
+      {
+        "second": 320,
+        "text": "The second determinant has rows [x,y,x+y;y,x+y,x;x+y,x,y]. The displayed first-row expansion is x((x+y)y\u2212x\u00b2)\u2212y(y\u00b2\u2212x(x+y))+(x+y)(xy\u2212(x+y)\u00b2). Its next line is x(xy+y\u00b2\u2212x\u00b2)\u2212y(y\u00b2\u2212x\u00b2\u2212xy)+(x+y)(xy\u2212(x+y)\u00b2). After distribution the source has x\u00b2y+xy\u00b2\u2212x\u00b3\u2212y\u00b3+x\u00b2y+xy\u00b2+(x+y)xy\u2212(x+y)\u00b3. The square and cube apply to the entire x+y sum."
+      },
+      {
+        "second": 405,
+        "text": "The source collects the second determinant as 3x\u00b2y+3xy\u00b2\u2212x\u00b3\u2212y\u00b3\u2212(x+y)\u00b3. It uses (x+y)\u00b3=x\u00b3+y\u00b3+3xy(x+y), with the leading subtraction applying to every term of that expansion. The fully distributed board line is 3x\u00b2y+3xy\u00b2\u2212x\u00b3\u2212y\u00b3\u2212x\u00b3\u2212y\u00b3\u22123x\u00b2y\u22123xy\u00b2. Cancelling the paired mixed terms leaves \u22122(x\u00b3+y\u00b3), the final displayed answer. This preserves the negative y\u00b3 terms that are ambiguous in the raw recognition."
+      }
+    ],
+    "reason": "Read all fourteen complete unchanged English recognition windows covering the full audio. Independently checked opening source audio as English. Inspected spread frames and full145/153/165/320/405 boards. Separate notes preserve determinant rows, cofactor signs, full-expression powers, subtraction grouping, expanded terms and both final answers. Raw words unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 153,
+      "text": "Semicolons separate determinant rows here. The first determinant has rows [1,x,y;1,x+y,y;1,x,x+y]. Its first-row expansion is 1((x+y)\u00b2\u2212xy)\u2212x(1(x+y)\u22121y)+y(1x\u22121(x+y)). In particular, the final minor contains x\u2212(x+y), not x\u2212x+y. The board simplifies this to (x+y)\u00b2\u2212xy\u2212x\u00b2\u2212y\u00b2, expands the entire parenthesized square, and obtains xy. The raw speech text does not reliably preserve these parentheses and exponents."
+    },
+    {
+      "second": 320,
+      "text": "The second determinant has rows [x,y,x+y;y,x+y,x;x+y,x,y]. The displayed first-row expansion is x((x+y)y\u2212x\u00b2)\u2212y(y\u00b2\u2212x(x+y))+(x+y)(xy\u2212(x+y)\u00b2). Its next line is x(xy+y\u00b2\u2212x\u00b2)\u2212y(y\u00b2\u2212x\u00b2\u2212xy)+(x+y)(xy\u2212(x+y)\u00b2). After distribution the source has x\u00b2y+xy\u00b2\u2212x\u00b3\u2212y\u00b3+x\u00b2y+xy\u00b2+(x+y)xy\u2212(x+y)\u00b3. The square and cube apply to the entire x+y sum."
+    },
+    {
+      "second": 405,
+      "text": "The source collects the second determinant as 3x\u00b2y+3xy\u00b2\u2212x\u00b3\u2212y\u00b3\u2212(x+y)\u00b3. It uses (x+y)\u00b3=x\u00b3+y\u00b3+3xy(x+y), with the leading subtraction applying to every term of that expansion. The fully distributed board line is 3x\u00b2y+3xy\u00b2\u2212x\u00b3\u2212y\u00b3\u2212x\u00b3\u2212y\u00b3\u22123x\u00b2y\u22123xy\u00b2. Cancelling the paired mixed terms leaves \u22122(x\u00b3+y\u00b3), the final displayed answer. This preserves the negative y\u00b3 terms that are ambiguous in the raw recognition."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "cbb9d5d05c57a2dcc9a607b33ae6db2b5b6a291f99fe014b6f35982d26cc8a0d"
+  }
+}

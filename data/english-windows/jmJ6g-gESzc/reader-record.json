@@ -1,0 +1,196 @@
+{
+  "id": "jmJ6g-gESzc",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/up-class-11-physics/x3a9a44f124d01cf7:differentiation-for-physics-prerequisite/x3a9a44f124d01cf7:chain-rule/v/chain-rule-introduction-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/jmJ6g-gESzc.mp4/jmJ6g-gESzc.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T00:39:56.495976+00:00",
+  "audioDuration": 270.016,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 30700,
+      "text": "What we're going to go over in this video is one of the core principles in calculus and you're going to use it anytime you take the derivative, anything even reasonably complex and it's called the chain rule and when you're first exposed to it, it can seem a little daunting and a little bit convoluted but as you see more and more examples, it'll start to make sense and hopefully it'll even start to seem a little bit simple and intuitive over time. So let's say that I had a function"
+    },
+    {
+      "startTime": 30700,
+      "endTime": 59558,
+      "text": "Let's say I have a function h of x and it is equal to just for example, let's say it's equal to sine of x. Let's say it's equal to sine of x squared. Now, I could have written that. I could have written it like this. Sine squared of x, but it'll be a little bit clearer using that type of notation. So let me make it so I have h of x. And what I'm curious about is what is h prime of x? So I want to know h prime of x, which another way of writing it,"
+    },
+    {
+      "startTime": 59558,
+      "endTime": 90438,
+      "text": "is the derivative of h with respect to x. These are just different notations. And to do this, I'm going to use the chain rule. I'm going to use the chain rule, and the chain rule comes into play every time, any time your function can be used as a composition of more than one function. And as that might not seem obvious right now, but it will hopefully, maybe by the end of this video, or the next one. Now, what I want to do is a little bit of a thought experiment. If I were to ask you, what is the derivative"
+    },
+    {
+      "startTime": 90438,
+      "endTime": 120208,
+      "text": "with respect to x of x squared with respect to x, what do I get? Well, this gives me 2x. We've seen that many, many, many, many times. Now, what if I were to take the derivative with respect to a of a squared? Well, it's the exact same thing. I just swapped an a for the x's. This is still going to be equal to 2a. Now, I will do something that might be a little bit more bizarre. What if I were to take the derivative with respect to sin ."
+    },
+    {
+      "startTime": 120208,
+      "endTime": 150245,
+      "text": "x of sine of x squared. Well, wherever I had the x's up here, the a's over here, I just replace it with sine of x. So this is just going to be two times sine of x. Now, so the chain rule tells us that this derivative is going to be the derivative of our whole function with respect to sine of x. So that's going to be two sine of x, two sine of x. So we could view it as the derivative of the outer function with respect to the inner two sine of x. We could just treat sign of X like"
+    },
+    {
+      "startTime": 150245,
+      "endTime": 179257,
+      "text": "Like it's kind of an x and it would have been just 2x, but instead it's a sine of x. We say 2 sine of x times the derivative of sine of x with respect to x times the derivative of sine of x with respect to x. Well, that's more straightforward, a little bit more intuitive. The derivative of sine of x with respect to x, we've seen multiple times, is cosine of x. So times cosine of x. And so there we've applied the chain rule."
+    },
+    {
+      "startTime": 179257,
+      "endTime": 209592,
+      "text": "it was the derivative of the outer function with respect to the inner. So the derivative of sin of x squared with respect to sin of x is 2 sin of x and then we multiply that times the derivative of sin of x with respect to x. So let me make it clear. This right over here is the derivative. We're taking the derivative of sin of x squared with respect to sin of x with respect to sine of x and then we're multiplying that"
+    },
+    {
+      "startTime": 209592,
+      "endTime": 240422,
+      "text": "times the derivative of sine of x with respect to x. And this is where it might start making a little bit of intuition. You can't really treat these differentials, this d whatever, this dx, this d sine of x as a number. And you really can't, this notation makes it look like a fraction because intuitively that's what we're doing. But if you were to treat them like fractions, then you could think about cancelling d sine of x and d sine of x. And once again, this isn't a rigorous thing to do, but it can help with the intuition. And then"
+    },
+    {
+      "startTime": 240422,
+      "endTime": 270016,
+      "text": "And then what you're left with is the derivative of sine of x squared with respect to x. So you're left with the derivative of sine of x squared with respect to x, with respect to x, which is exactly what dh by dx is. This right over here is our original function h. That's our original function h. So it might seem a little bit daunting now. What I'll do in the next video is another several examples. And then we'll try to abstract this a little bit."
+    }
+  ],
+  "manifestSha256": "c743a30f9539e5e28437486f993aa9641b9534c94795fd916dcbd48364f2abe9",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "f8a45e1e0f0697ec9845d6eb7c2e977977f7c212219782930096a56a65d506fe",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "8f4944f67d600c1bad7d8ff7290e70e2cae8424a01acf624fea0c46a42144317",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "e20a6fad0f63592fc4c79c64e33ec55b2a7a5fd7df5b0f15b2e648fc8d83a7ad"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "79b20c1f7b838bfc38b6aa7cd64290161c00deb8aab49777078c253793469316",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "2c4c1fb79ec4de4fcb308b1caa40b3e6acbe968f7d8298f2e752d0c84a8f6420"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "73fca3b9f13e1343be56a067e2a26360d7f9404286b92b566e74684e0107abd8",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "1b681b5be9e78baa2633fd4cf49761a80e4ae218b56ab5284e4f783dbd987e59"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "7e8718cc03411c3e6a9b7e0778ccda5a2367fe9bd270d4171f5b7d55a4ff716e",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "a1ebe3e06667f5740960239e1803ad1faca5d8a4a233d84a34f216d54ffc151e"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "ebcb143894dd6731e11017929a9b7756798826d7c7765c1dc44ba80c76ea8579",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "13fb384ed6dc657f62164c7ff6e9afa7e52c7eec5b031f34bbb374970db39f93"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "10bed5525833e5fb348725f0545aa5f0ad027108257c34327df0a16a3efd95de",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "d19ef0c8b282b5d9010dc6ca8c8e351bede7b4b5388d820fcd3652200a326f13"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "b11dc444422350b471fd537865df7c1ac6a91817165efa537a8487a1f719d5d7",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "37ce1a7d42637f0e11cba1862c8c0e57a3de6177929deac5608b8ba7f69d0ff6"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "0fba0e461c557ae43f67f70b2709400d206bcfde669182253ae456053b70f0b2",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "ddee8a633e81e3276606c21bd4040d4f6b498e990666732322ff4f8bc058ef50"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "43f987e9cd779ba112cb6d49bb21670147934e9dd532eaf7905b80a5ca45d071",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "ddad0c8917c7357c2498d8ad33ef0b68cb3f8120b4578cfe83b79f070ddf9c10"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "jmJ6g-gESzc",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/jmJ6g-gESzc.mp4/jmJ6g-gESzc.mp4",
+    "sourceVideoSha256": "e442002d449704cebb710f029cbd79a9696ce34488a12e66dd83bfcd70f636a6",
+    "checkedAt": "2026-11-24T00:39:56.487424+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "8f4944f67d600c1bad7d8ff7290e70e2cae8424a01acf624fea0c46a42144317",
+      "local-chunk-001.json": "79b20c1f7b838bfc38b6aa7cd64290161c00deb8aab49777078c253793469316",
+      "local-chunk-002.json": "73fca3b9f13e1343be56a067e2a26360d7f9404286b92b566e74684e0107abd8",
+      "local-chunk-003.json": "7e8718cc03411c3e6a9b7e0778ccda5a2367fe9bd270d4171f5b7d55a4ff716e",
+      "local-chunk-004.json": "ebcb143894dd6731e11017929a9b7756798826d7c7765c1dc44ba80c76ea8579",
+      "local-chunk-005.json": "10bed5525833e5fb348725f0545aa5f0ad027108257c34327df0a16a3efd95de",
+      "local-chunk-006.json": "b11dc444422350b471fd537865df7c1ac6a91817165efa537a8487a1f719d5d7",
+      "local-chunk-007.json": "0fba0e461c557ae43f67f70b2709400d206bcfde669182253ae456053b70f0b2",
+      "local-chunk-008.json": "43f987e9cd779ba112cb6d49bb21670147934e9dd532eaf7905b80a5ca45d071"
+    },
+    "retainedTextSha256": "17e5b20f7104f859201858b22fa506bcd0a44d7870a4dd0f63609b7cc6126db4",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "d9dc64ef94c08e1f02662ed787bbd08adfea3d77b1a61efaf09995930945a202"
+      },
+      {
+        "second": 55,
+        "file": "review-55.png",
+        "sha256": "c2073457151d6a5c28cc609f6fd43f599074f4415ca8e65b53504f473e200e58"
+      },
+      {
+        "second": 115,
+        "file": "review-115.png",
+        "sha256": "10136cf78c8cc399e3ce810b8c63f9fac13ff58f6c4b94ba45dba0c43febf65e"
+      },
+      {
+        "second": 175,
+        "file": "review-175.png",
+        "sha256": "b6d6f66d9b4338be1263e24edb4a0ee3b28b8c8d615d86d5749ae72bda0bb165"
+      },
+      {
+        "second": 235,
+        "file": "review-235.png",
+        "sha256": "ef3ffc530f011f43e22dd2d1d8f3ee439014ebee3b4363ccfb3721e280158ce7"
+      },
+      {
+        "second": 268,
+        "file": "review-268.png",
+        "sha256": "b535a5f61e670be0bd79ec8b44e24d941b1cfb75d5e90bff85d4d5caf10b20bc"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 268,
+        "text": "On this board the square applies to the entire sine value: h(x) = (sin x)\u00b2. The displayed result is h\u2032(x) = dh/dx = 2 sin x \u00b7 cos x. The lower line writes d[(sin x)\u00b2]/dx as d[(sin x)\u00b2]/d(sin x) multiplied by d(sin x)/dx. This note records the visible notation and grouping, separate from the unchanged generated words."
+      }
+    ],
+    "reason": "Read all nine complete English outputs covering270.016seconds. Inspected six spread source frames and enlarged268second final board. The distinct note records visible grouping and derivative notation. Raw repetitions, sign versus sine wording and boundaries are unchanged. The source itself cautions that differential cancellation is intuition rather than a rigorous argument; no repaired proof is added."
+  },
+  "boardCorrections": [
+    {
+      "second": 268,
+      "text": "On this board the square applies to the entire sine value: h(x) = (sin x)\u00b2. The displayed result is h\u2032(x) = dh/dx = 2 sin x \u00b7 cos x. The lower line writes d[(sin x)\u00b2]/dx as d[(sin x)\u00b2]/d(sin x) multiplied by d(sin x)/dx. This note records the visible notation and grouping, separate from the unchanged generated words."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "17e5b20f7104f859201858b22fa506bcd0a44d7870a4dd0f63609b7cc6126db4"
+  }
+}

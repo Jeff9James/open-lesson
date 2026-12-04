@@ -1,0 +1,140 @@
+{
+  "id": "B_0uKHZzQb0",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/up-class-11-physics/x3a9a44f124d01cf7:differentiation-for-physics-prerequisite/x3a9a44f124d01cf7:basic-differentiation-rules/v/constant-derivative-rule-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/B_0uKHZzQb0.mp4/B_0uKHZzQb0.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-27T04:13:47.323257+00:00",
+  "audioDuration": 142.38475,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60632,
+      "text": "So, these are both ways that you will see limit based definitions of derivatives. This is usually if you're thinking about the derivative at a point. Here, if you're thinking about the derivative in general, but these are both equivalent. They're both based on the slope of a tangent line or the instantaneous rate of change. And using these, I want to establish some of the core properties of derivatives for us. And the first one that I'm going to do will seem like common sense or maybe it will once we talk about it a little bit. So, if f of x, if our function is equal to a constant value, well then f prime of x is going to be equal to zero. Now, why does that make intuitive sense? Well, we could graph it. We could graph it. So, if that's my y-axis, that's my x-axis. If I wanted to graph y equals f of x, it's going to look like that where"
+    },
+    {
+      "startTime": 60632,
+      "endTime": 117816,
+      "text": "This is at the value y is equal to k, so this is y is equal to f of x. Notice no matter what you change x, y does not change. The slope of the tangent line here, well, frankly, is the same line. It has a slope of 0, no matter how, y is just not changing here. And we could use either of these definitions to establish that even further, establish it using these limit definitions. The limit as h approaches 0 of f of x plus h. Well, no matter what we input into our function, we get k. So f of x plus h would be k minus f of x. Well, no matter what we put into that function, we get k over h. Well, this is just going to be 0 over h. So this limit is just going to be equal to 0. So f prime of x, for any x, the derivative is 0. And you see that here that the slope of the tangent line,"
+    },
+    {
+      "startTime": 117816,
+      "endTime": 142385,
+      "text": "for any x is equal to zero. So if someone walks up to you on the street and says okay h of x is equal to pi what is h prime of x? Well you say well pi that's just a constant value that the value of our function is not changing as we change our x. The slope of the tangent line there, the instantaneous rate of change it is going to be equal to zero."
+    }
+  ],
+  "manifestSha256": "3a64cfe2d2cbe2636482b3a87f958489c799c6b731924382680102d36befb654",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "f69e992cea8cabda9db615ea5e2f6f256928978422761b3d1231511514a2dd6c",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "5e79c5e3c3b154a8eabbbe29eb9cee5b2f9ceb830bf53c62477443f9993dc156",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "94805f31addaec779218bf73356c7d31ba6b7115257f6a5f69cad1fdb18e74d6",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "6a820d6788ef8c1e9205679f4113093de7f2626fc8f067edb346b817419b2fcf",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "d91f06ff6f2f2eef60d0eaa298bd426eeffe2147abf28cd23d101e9cb6d2fd18",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "a629c303ccbd232920b7ac409ed6d8c05965984b67a624e64778d90e37a771bd",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "59d93e69db5fdaaaf474a274a0a5d7555ea2c5a4a2b304721ccaabeb7376a863",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "d355656bc545b98ec09d36ddfbfe9a04b06b0909bcc2820cf21c0718b0cac8e6"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "B_0uKHZzQb0",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/B_0uKHZzQb0.mp4/B_0uKHZzQb0.mp4",
+    "sourceVideoSha256": "8fc1b564493ca70754a0469c0e02328d71563853bf55e33a8f3e56a329e1a9a4",
+    "checkedAt": "2026-11-27T04:13:47.322127+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "5e79c5e3c3b154a8eabbbe29eb9cee5b2f9ceb830bf53c62477443f9993dc156",
+      "turbo-chunk-001.json": "6a820d6788ef8c1e9205679f4113093de7f2626fc8f067edb346b817419b2fcf",
+      "medium-chunk-002.json": "a629c303ccbd232920b7ac409ed6d8c05965984b67a624e64778d90e37a771bd"
+    },
+    "retainedTextSha256": "87c625b7c6771e6cdd91d1dab62f48bfad15796d0db1130d6cd097c8eef6b2a8",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "9670baab005577046af78f16c3d283c8cdbd790d12c531a464d9773ef64fbbd7"
+      },
+      {
+        "second": 17,
+        "file": "review-17.png",
+        "sha256": "1002ae59e8afcd97349b1a0d451da253a39045eec7d1dc83c84d166bd007b3cb"
+      },
+      {
+        "second": 34,
+        "file": "review-34.png",
+        "sha256": "75a8817e7b5b0b47f22678ce1a287d7a6523bd2a7cbddf2c3fae70c8c0398e78"
+      },
+      {
+        "second": 51,
+        "file": "review-51.png",
+        "sha256": "bfeffaa7cbd5cd98aaf03585eaa34b49442f76e5ab2d4f352597ff9f68bcc25d"
+      },
+      {
+        "second": 68,
+        "file": "review-68.png",
+        "sha256": "e598f9c1fda0279a4d150e1c48c544570a84e0b0ce86b49c8b06d0dddb8627af"
+      },
+      {
+        "second": 85,
+        "file": "review-85.png",
+        "sha256": "b05ce4525f928e5c84b44b1bde28987133e7867569ed5741ac5a4c7e22401eb8"
+      },
+      {
+        "second": 102,
+        "file": "review-102.png",
+        "sha256": "08263f5b9a7357a3a4e5c7fff8e135cd5f68ac76638d84fce9a76c12c227ac7e"
+      },
+      {
+        "second": 119,
+        "file": "review-119.png",
+        "sha256": "ad819bde9e782e6fc2146ce62707cdf61547e5335c2f49945f0fadf4e76ca6f4"
+      },
+      {
+        "second": 141,
+        "file": "review-141.png",
+        "sha256": "fc99c234d23f9d0613699d80d08a5c5a713ca45b3be468ead0ac1b51679a2bce"
+      }
+    ],
+    "reason": "Full independent audio000001002 and nine board frames reviewed. Complete medium000002 and turbo001 preserve constant derivative proof and example h(x)=pi. Board confirms f(x)=k, derivative0, limit(k-k)/h=0 and hprime=0. Exact non-instructional repetition caveat in001: source repeats to before establish, So before this limit, and for any before x; turbo retains one occurrence of each. All instructional clauses, math and technical terms match. Raw outputs unchanged, all alternatives retained. Turbo uses literal spoken f of x plus h rather than adding unsupported parentheses; displayed board supplies the unambiguous f(x+h) notation."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "87c625b7c6771e6cdd91d1dab62f48bfad15796d0db1130d6cd097c8eef6b2a8"
+  }
+}

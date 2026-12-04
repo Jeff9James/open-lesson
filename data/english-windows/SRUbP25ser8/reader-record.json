@@ -1,0 +1,278 @@
+{
+  "id": "SRUbP25ser8",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:probability-ncert-new/x6f66cbee9a2f805b:independent-events/v/independent-events-other-scenarios",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/SRUbP25ser8.mp4/SRUbP25ser8.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T15:38:59.224839+00:00",
+  "audioDuration": 372.2623125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 30369,
+      "text": "Probability of solving specific problem independently by A and B are half and 1 by 3 respectively. This means if A is trying to solve this problem, there's a 50% chance that A will get it right. And if B is trying to solve the problem, there's 33% chance that B will get it right. If both try to solve the problem independently, find the probability that the problem is solved, which means either of these will solve the problem. And the second case is exactly one of them solves the problem. Pause the video."
+    },
+    {
+      "startTime": 30369,
+      "endTime": 59458,
+      "text": "Try this out. All right. Let's label the probabilities. Let PA be the probability that A solves the problem. This is given as half. Let PB be the probability that B solves the problem. That's given one by three. Let's also find the probabilities that A and B are not able to solve the problem. So what's PA dash, complement of A, that's going to be one minus half, that's going to be half. And what's PB dash, the probability that B does not solve the problem,"
+    },
+    {
+      "startTime": 59458,
+      "endTime": 89702,
+      "text": "That's 1-1 by 3. That's going to be 2 by 3. And what's the probability of A intersection B? This means the probability that both A and B solve the problem. That's probability of A times probability of B. We can write this because A and B are independently solving the problem. So this becomes 1 by 2 times 1 by 3. That's 1 by 6. So there's 1 in 6 chance that A and B both solve the problem. Now let's take these cases. The first one is the problem is solved."
+    },
+    {
+      "startTime": 89702,
+      "endTime": 120627,
+      "text": "We don't care who solves the problem as long as the problem is solved. So we're looking for probability of A union B. That's probability of A plus probability of B minus probability of A intersection B. That's half plus 1 by 3 minus 1 by 6. If we take 6 as LCM, this is 3 plus 2 minus 1 in the numerator. That's 5 minus 1. That's 4 by 6. That's 2 by 3. So the probability that the problem is solved is 2 by 3. The next one is interesting. exactly one of them solves the problem."
+    },
+    {
+      "startTime": 120627,
+      "endTime": 150378,
+      "text": "This means either A solves the problem and B doesn't, or B solves the problem and A doesn't. So if we write this in set notation, this is what we'll have. Exactly one of them solves the problem can be written as A intersection B' union A' intersection B. This means A solves the problem and B does not, or A does not solve the problem and B solves the problem. And because both of these are independent, we can add these probabilities. Probability of this happening is"
+    },
+    {
+      "startTime": 150378,
+      "endTime": 180553,
+      "text": "probability of A intersection B dash plus probability of A dash intersection B. Again, A and B dash are independent, so we can multiply these probabilities. This is probability of A times probability of B dash plus probability of A dash times probability of B. Again, let's recap. What do we have? We have either A solves the problem and B doesn't or A doesn't solve the problem and B does. So let's put in the probabilities. probability of a is half, a dash is half,"
+    },
+    {
+      "startTime": 180553,
+      "endTime": 210907,
+      "text": "B is 1 by 3 and B' is 2 by 3. So let's plug in these values. We have half times 2 by 3 plus half times 1 by 3. That's 1 by 3 plus 1 by 6. That's going to be 3 by 6 or half. So there's a 50% chance that exactly one of them solves the problem. Let's take the last problem. In a hostel, 60% of the students read Hindi newspaper, 40% read English, and 20% read both Hindi and English. A student is selected at random."
+    },
+    {
+      "startTime": 210907,
+      "endTime": 239263,
+      "text": "Find the probability that she reads neither Hindi nor English newspapers. If she reads Hindi newspaper, find the probability that she reads English newspaper. And if she reads English newspaper, find the probability that she reads Hindi newspaper. Pause the video. Try this out. Okay. Let's write down the probabilities. Let H be the event that the student reads Hindi newspaper. So probability of H is going to be 60/100. That's 0.6 or 3/5."
+    },
+    {
+      "startTime": 239263,
+      "endTime": 270748,
+      "text": "Let E be the event that the student reads English newspaper. So probability of E is 40 by 100. That's 0.4 or 2 by 5. What's probability of H intersection E? This means what's the probability that the student reads both Hindi and English newspaper? Well, that's given as 20% because 20% read both Hindi and English. So that's 20 by 100 or 0.2 or 1 by 5. Now, what's the probability for H union E? This means the student reads either Hindi or English. That's going to be probability of H"
+    },
+    {
+      "startTime": 270748,
+      "endTime": 300564,
+      "text": "plus probability of E minus probability of H intersection E. That's three by five plus two by five minus one by five. So that's three plus two, five minus one, four. So that's four by five. So there's an 80% chance that the student reads either Hindi or English newspaper, which means we can solve this first part. Find the probability that she reads neither Hindi nor English. This means we're looking for probability of H-intersection E-. That's probability of H union E-."
+    },
+    {
+      "startTime": 300564,
+      "endTime": 329735,
+      "text": "We're taking the complement for H union E. That's 1 minus probability of H union E. That's 1 minus 4 by 5. That's going to be 1 by 5 or 20%. If there's an 80% chance that the student reads either Hindi or English, then there's this remaining 20% chance that the student reads neither Hindi nor English newspaper. The next two problems are for conditional probabilities. Let's do that. If she reads Hindi newspaper, find the probability that she reads English. This means we're trying to figure out the probability"
+    },
+    {
+      "startTime": 329735,
+      "endTime": 361131,
+      "text": "E given H. Thus probability of E intersection H divided by probability of H that's equal to 1 by 5 divided by 3 by 5. That's 1 by 3. So there's 1 in 3 chance that if the student reads Hindi newspaper, she also reads English newspaper. Last one, if she reads English newspaper, find the probability that she reads Hindi newspaper. This means we're figuring out the probability for Hindi given English. That's probability of H intersection E divided by probability of E."
+    },
+    {
+      "startTime": 361131,
+      "endTime": 372262,
+      "text": "That's 1 by 5 divided by 2 by 5. That's 1 by 2. So there's a 50% chance that the student reads Hindi newspaper, given that the student reads English newspaper."
+    }
+  ],
+  "manifestSha256": "3f561c3142ebd26f1eb91789846287c5bdf57e262455d5f344e41c11cc0cc7c2",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "f3587391596d5ad81cd8d82688c55358749e14220c1530834ffc2494c1de57f2",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "369d80349cb9e2a3b787a4af46640374050c5e86f3ab7af3ec9bbf59fdb4524b",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "7d334e22e1c3607e3e3246ce189655dc79a2547edb9e84a8fb243c1db3b23725"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "8b3a4199a61d982c1f64b4fcb687fb692a97b8cb95992f8d788720c717be2569",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "0a0a9587f295964f637846c99e2d8f5273a4a8230fbd691096abc2932b6311a2"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "2ea15c36ae1f77d5df6e92fc597b649ababe268f1252dc8b94f4488c8d37284b",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "a99e43115b8e114e67d49b654cad11c488f5cd4f99bc52c4a5ca88966c082e97"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "a32bff51c788ff38a8b7fa626aa5675b37d11b26a1f3fe00a7e9068b10850e7c",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "c6745a2ca3e374c04371f75596c6118f305e961e01e4898beef6c962f674aebb"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "4eeef1afbf743247832e92ff02a6906e13e2f44bc1bbb3bb32ab1b2f6371644c",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "f58af3d66e2dce2a7e7dabed36cb31b539e9ce9bd095aca0f921fe3bc934beb9"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "ca4a89b718e3e69893cf75f1f4e544c6f0d0a43507bc214ddf693f061c25547f",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "3b057dd85a1ac7f47ab25a1b2a0deeb781644c06c8f7465c5e4f4b135e3392f5"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "ad63771cd90dc221ad645eaed2bc5d74e440d0ae1947d77618001d0f1a002988",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "af1b582c81043780a3f03dcd3225ce7cd7e238cd37740605d0a210302e5de3d1"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "8a2cd28dc25b0a15c354033fad7cae655bf1d4205fe9a889dcf0bf231485d938",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "c5cf4e8327b64265cafa45202315b5089c03e50f14f990607ad8f7ac9f7678f4"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "80990702a81229e4d40aeb00e5a2cf51672d8b1f19997dfe9906b9e273f74d16",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "c445d0d5d0a7879b211ed01e45bf7957c1db65acf49154806476e1ee85972c09"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "a95ad66ff5d3464bd8c1adec655ca8ab854e2a32600fee0e6b5c9745746de444",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "8bca59146d3866dd5037ea37c55b904899a57103e5e430ec4fb9d3fa276ad92c"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "6d51b3d43054189c21d3264bfa11a4c73e189becbf894cd8022448948092b364",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "a1db485c9cd607c983d5debed62c8a48da54bd63604a7dccf633fee5c2c71eb8"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "396491ceffd247b0e31fd11fd5df7dea2bddfc2fd5dd4841b692577897a825e6",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "f195d9a06d1e51ff96cbabc65227b9296de8e879cd8c30c059d9dfdd8385e1d0"
+      },
+      {
+        "rawFile": "local-chunk-012.json",
+        "rawSha256": "57068099e3766f059ba03bc6f814b1721144dc3143745d368bf903b583e0fc8c",
+        "audioFile": "chunk-012.wav",
+        "audioSha256": "d1647dc16a674cb367560a4ee1c34099595b18bc728aded85539d82cb35e0864"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "SRUbP25ser8",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-reasoning-warning",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/SRUbP25ser8.mp4/SRUbP25ser8.mp4",
+    "sourceVideoSha256": "48e911070f07ff2e4f6397dbd5672ae14d485971c8ce0098c1a5c992384634c7",
+    "checkedAt": "2026-11-24T15:38:59.212105+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "369d80349cb9e2a3b787a4af46640374050c5e86f3ab7af3ec9bbf59fdb4524b",
+      "local-chunk-001.json": "8b3a4199a61d982c1f64b4fcb687fb692a97b8cb95992f8d788720c717be2569",
+      "local-chunk-002.json": "2ea15c36ae1f77d5df6e92fc597b649ababe268f1252dc8b94f4488c8d37284b",
+      "local-chunk-003.json": "a32bff51c788ff38a8b7fa626aa5675b37d11b26a1f3fe00a7e9068b10850e7c",
+      "local-chunk-004.json": "4eeef1afbf743247832e92ff02a6906e13e2f44bc1bbb3bb32ab1b2f6371644c",
+      "local-chunk-005.json": "ca4a89b718e3e69893cf75f1f4e544c6f0d0a43507bc214ddf693f061c25547f",
+      "local-chunk-006.json": "ad63771cd90dc221ad645eaed2bc5d74e440d0ae1947d77618001d0f1a002988",
+      "local-chunk-007.json": "8a2cd28dc25b0a15c354033fad7cae655bf1d4205fe9a889dcf0bf231485d938",
+      "local-chunk-008.json": "80990702a81229e4d40aeb00e5a2cf51672d8b1f19997dfe9906b9e273f74d16",
+      "local-chunk-009.json": "a95ad66ff5d3464bd8c1adec655ca8ab854e2a32600fee0e6b5c9745746de444",
+      "local-chunk-010.json": "6d51b3d43054189c21d3264bfa11a4c73e189becbf894cd8022448948092b364",
+      "local-chunk-011.json": "396491ceffd247b0e31fd11fd5df7dea2bddfc2fd5dd4841b692577897a825e6",
+      "local-chunk-012.json": "57068099e3766f059ba03bc6f814b1721144dc3143745d368bf903b583e0fc8c"
+    },
+    "retainedTextSha256": "60273808d09e7b4c0b3fd8b099e9560c29e22455a6ac61ef69cd4caf80de4140",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "9b399bfcd1a15bc17bd033d4ae57fdf5dae1f747660c845ae9453551149c954b"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "223a942556adc6ab59f46da48494aa37d78a863d586d3e7b1133c8cdf2ea1b98"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "566f4e1ad006f09f8f8c14ae362343b1da812727c040d2b85660948f187e696f"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "2c8974a3d1ec45f318bf71bd599b4958332348dc08e5ede027b28883d4d8b2f6"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "db452bc206278e66c36d5926328c2de235486894bd4b9549396ff769e1e6b946"
+      },
+      {
+        "second": 195,
+        "file": "review-195.png",
+        "sha256": "88172d9a04be297a6b5fcbb10cc05add6421d8afcc794828bc3633db2ffad7a6"
+      },
+      {
+        "second": 205,
+        "file": "review-205.png",
+        "sha256": "171bb8b030d5023ecb75a691a7bfec10c9b7cc6fb3d1193b8a0eb5bb17ed9b77"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "717eb52baef465226ea45b1f10ed0871372e2429769f09c100c51cadc7e104f7"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "24b9378d3fe853564152a76397e2f49b74f9b7ffc4af765c6330b7b70a0443e5"
+      },
+      {
+        "second": 371,
+        "file": "review-371.png",
+        "sha256": "02532132b30f5f114548dd7cec765c13798b9287c8bd0c02f1ef7e978d3a5d70"
+      }
+    ],
+    "corrections": [],
+    "reason": "Read all thirteen complete English window outputs covering 372.2623125 seconds. Independently checked opening source audio as English and rechecked window004 source audio to confirm the reasoning issue belongs to the lecture. Inspected spread source frames and full150/205/371 second boards. No board correction or proof repair made. Raw recognition unchanged.",
+    "sourceReasoningWarning": {
+      "noProofRepair": true,
+      "summary": "In the exactly-one-solves example, the lecture calls the two cases independent when justifying addition. The cases A\u2229B\u2032 and A\u2032\u2229B are mutually exclusive, not independent. Their disjointness is what permits adding their probabilities; the independence of A and B is used separately for the products within each case. This warning identifies a problem in the source explanation, not a transcription correction. Raw words and source equations remain unchanged; no replacement proof is inserted.",
+      "issues": [
+        {
+          "second": 150,
+          "text": "Near 2:00\u20132:30, the speaker attributes the addition of P(A\u2229B\u2032) and P(A\u2032\u2229B) to independence. The board at 2:30 displays the two exactly-one cases and their sum. These cases cannot occur together. Independence of the original solving events is a different property, used in the products P(A)P(B\u2032) and P(A\u2032)P(B). The raw explanation is retained below, including the source statement."
+        }
+      ]
+    }
+  },
+  "sourceReasoningWarning": {
+    "noProofRepair": true,
+    "summary": "In the exactly-one-solves example, the lecture calls the two cases independent when justifying addition. The cases A\u2229B\u2032 and A\u2032\u2229B are mutually exclusive, not independent. Their disjointness is what permits adding their probabilities; the independence of A and B is used separately for the products within each case. This warning identifies a problem in the source explanation, not a transcription correction. Raw words and source equations remain unchanged; no replacement proof is inserted.",
+    "issues": [
+      {
+        "second": 150,
+        "text": "Near 2:00\u20132:30, the speaker attributes the addition of P(A\u2229B\u2032) and P(A\u2032\u2229B) to independence. The board at 2:30 displays the two exactly-one cases and their sum. These cases cannot occur together. Independence of the original solving events is a different property, used in the products P(A)P(B\u2032) and P(A\u2032)P(B). The raw explanation is retained below, including the source statement."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "60273808d09e7b4c0b3fd8b099e9560c29e22455a6ac61ef69cd4caf80de4140"
+  }
+}

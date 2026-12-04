@@ -1,0 +1,131 @@
+{
+  "id": "m0ZVT6XAUWI",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:relations-and-functions-ncert-new/x6f66cbee9a2f805b:composition-of-functions-and-invertible-function/v/evaluating-composite-functions-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/m0ZVT6XAUWI.mp4/m0ZVT6XAUWI.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-23T20:03:26.016189+00:00",
+  "audioDuration": 230.5509375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59904,
+      "text": "So, we're told that g = x^2 + 5x-3 and h = 3y-1^2-5. And then, we're asked what is h . And the way it's written might look a little strange to you. This little circle that we have in between the h and the g, that's our function composition symbol. So, function, function composition, composition symbol. And one way to rewrite this, it might make a little bit more sense. So this h , you could rewrite this as, this is going to be the same thing as g and then h . So h . Notice I spoke this out the same way that I said this. This is h , and this is h ."
+    },
+    {
+      "startTime": 59904,
+      "endTime": 120455,
+      "text": "I find the second notation far more intuitive, but it's good to become familiar with this function composition notation, this little circle, because you might see that sometime and you shouldn't stress it's just the same thing as what we have right over here. Now, what is h of g of negative 6? Well, we just have to remind ourselves that this means that we're going to take the number negative 6, we're going to input it into our function g, and then that will output g of negative 6, whatever that number is, we'll figure it out in a second, and then we're going to input that into our function h. We're going to input that into our function h, and then what we output is going to be h of g of negative 6, which is what we want to figure out. h of g of negative 6. So, we just have to do it one step at a time. A lot of times when you first start looking at these function composition, it seems really convoluted and confusing, but you just have to, I want I want you to take a breath and take it one step at a time."
+    },
+    {
+      "startTime": 120455,
+      "endTime": 179435,
+      "text": "Well, let's figure out what g is. It's going to evaluate to a number in this case. And then we input that number into the function h and then we'll figure out another, that's going to map to another number. So g , let's figure that out. g is equal to -6 squared plus 5 times -6 minus 3, which is equal to positive 36 minus 30 minus 3. So that's equal to what? 36 minus 33 which is equal to 3. So g is equal to 3, g is equal to 3, g is equal to 3. You input -6 into g, it outputs 3. And so h has now simplified to just h because g is 3. So let's figure out what h is. h Notice, whatever we outputted from g, we're inputting that now into h."
+    },
+    {
+      "startTime": 179435,
+      "endTime": 230551,
+      "text": "So, that's the number 3. So h is going to be 3 times 3 minus 1. 3 minus 1 squared minus 5 which is equal to 3 times 2 squared, this is 2 right over here, minus 5 which is equal to 3 times 4 minus 5 which is equal to 12 minus 5 which is equal to 7. And we're done. So you input negative 6 into g, you get 3 and then you take that output from g and you put it into h and you get 7. So this right over here is 7. All of this has come out to be equal to 7. So h is equal to 7. h is equal to 7. Input negative 6 into g, take that output and input it into h and you're going to get 7."
+    }
+  ],
+  "manifestSha256": "8bf4904a01512dfd260645896983fe002c2373f28be80fa2b0bb603584f88042",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "3a29efc17a6adfbae7684249bd85daa077b6dda3af87f9c4d1f0bfa33ad0ee6b",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "2e20c39da4d4549221ef956fe8f2b74f327307d88308eefe400d03bee0e62694",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "1572261aea1d9597c7d6cc769d77e244d4091d13c5b4afb7e233130993ed6ad8"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "596481cc2d3ec6ea25b1addd65e5e5157251b5365e6b1d976c4a019a5cf838f1",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "acdf325a11f68aa290b67cb52669b1717e8b0fb4cebe0a51e35005ec8c1089e2"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "3c660e7af2c764651d1b4bfb72d4b85d33f1bfae7b8ae09d22ce7ab59c382590",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "e8490649d1017cfb382935e52c0a4a172204aac68f959332815dff4f82a8608e"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "fed30e866654833470e8771b886180a23f3166c859a6445c356d2b798e4a11f9",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "a30a97329c987f33086ff40175ed981a8f367d406d4570ebd63a96d0f60986d9"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "m0ZVT6XAUWI",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/m0ZVT6XAUWI.mp4/m0ZVT6XAUWI.mp4",
+    "sourceVideoSha256": "949ca2bcde0339d46ab291ccfc257083432c8a64e8c69e78446d457553ce0351",
+    "checkedAt": "2026-11-23T20:03:26.007972+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "2e20c39da4d4549221ef956fe8f2b74f327307d88308eefe400d03bee0e62694",
+      "local-chunk-001.json": "596481cc2d3ec6ea25b1addd65e5e5157251b5365e6b1d976c4a019a5cf838f1",
+      "local-chunk-002.json": "3c660e7af2c764651d1b4bfb72d4b85d33f1bfae7b8ae09d22ce7ab59c382590",
+      "local-chunk-003.json": "fed30e866654833470e8771b886180a23f3166c859a6445c356d2b798e4a11f9"
+    },
+    "retainedTextSha256": "7309b2825738fd208f6f60b016f256732724657e13730b8df1c944f42bd7df74",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "dc6665178c2035cc0aa87ba2624ad7008f630f3436aff40c8dd7a7c6b537f988"
+      },
+      {
+        "second": 55,
+        "file": "review-55.png",
+        "sha256": "db9823895321cb37f1d3cb405ab7ed28f3c1e7ba8578b63962da70a01e801232"
+      },
+      {
+        "second": 110,
+        "file": "review-110.png",
+        "sha256": "a92df0773ff47c1f5c740f27fc55b2940e9a09ecc0d228b4e51910a0685c3f2e"
+      },
+      {
+        "second": 170,
+        "file": "review-170.png",
+        "sha256": "673c99302bd5193fba89cb00d487a5b1f2c305d9e637ad19189a60dd79e81451"
+      },
+      {
+        "second": 228,
+        "file": "review-228.png",
+        "sha256": "6c6dece60d15ca170dabf42bb2deff8a38f8c3c618cb9d052816158a90135ff6"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 228,
+        "text": "The source board defines g(x) = x\u00b2 + 5x \u2212 3 and h(y) = 3(y \u2212 1)\u00b2 \u2212 5. It writes (h \u2218 g)(\u22126) = h(g(\u22126)). The displayed evaluation is g(\u22126) = (\u22126)\u00b2 + 5(\u22126) \u2212 3 = 36 \u2212 30 \u2212 3 = 36 \u2212 33 = 3, followed by h(3) = 3(3 \u2212 1)\u00b2 \u2212 5 = 3\u00b72\u00b2 \u2212 5 = 3\u00b74 \u2212 5 = 12 \u2212 5 = 7. The diagram sends \u22126 through g to 3, then through h to 7. This note records visible notation only, without changing the raw generated wording, which omits some function arguments."
+      }
+    ],
+    "reason": "Read all four complete English decoder outputs covering230.5509375seconds. Inspected five spread source frames and enlarged228second final board. Raw outputs omit function arguments and flatten parentheses; every raw word and boundary remains unchanged. Separate frame-cited note records only visible definitions, composition notation, arithmetic and diagram values. No new proof or audio claim added."
+  },
+  "boardCorrections": [
+    {
+      "second": 228,
+      "text": "The source board defines g(x) = x\u00b2 + 5x \u2212 3 and h(y) = 3(y \u2212 1)\u00b2 \u2212 5. It writes (h \u2218 g)(\u22126) = h(g(\u22126)). The displayed evaluation is g(\u22126) = (\u22126)\u00b2 + 5(\u22126) \u2212 3 = 36 \u2212 30 \u2212 3 = 36 \u2212 33 = 3, followed by h(3) = 3(3 \u2212 1)\u00b2 \u2212 5 = 3\u00b72\u00b2 \u2212 5 = 3\u00b74 \u2212 5 = 12 \u2212 5 = 7. The diagram sends \u22126 through g to 3, then through h to 7. This note records visible notation only, without changing the raw generated wording, which omits some function arguments."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "7309b2825738fd208f6f60b016f256732724657e13730b8df1c944f42bd7df74"
+  }
+}

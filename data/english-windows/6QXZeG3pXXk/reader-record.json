@@ -1,0 +1,262 @@
+{
+  "id": "6QXZeG3pXXk",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/grade-1-math-snc-aligned/x06c78c7200e7aaa7:measurement-length-and-mass/x06c78c7200e7aaa7:measuring-length-mass-and-volume/v/what-is-heavy-what-is-light-pk",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/6QXZeG3pXXk.mp4/6QXZeG3pXXk.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T16:49:33.101004+00:00",
+  "audioDuration": 107.5780625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60704,
+      "text": "Hello! What makes something heavy or light? Let's learn and find out. Noor saw a plastic bucket and a plastic mug. Both were made of the same material and they are filled with water. So what do you think? Which one is heavier? The bucket is bigger and it holds more water. That's why it's definitely heavier than the little mug. More things means more weight. Noor saw two baskets. Both are of same size but one was empty and other had a lot of fruits. So which one is heavier? So basket B has fruits inside. So there are more things and hence it's the heavier one. Noor saw a big fluffy teddy bear and a small stack of books. The teddy looked really big but is it really heavier? The teddy is full of soft material but books are full of"
+    },
+    {
+      "startTime": 60704,
+      "endTime": 107578,
+      "text": "thick pages. So even if the books are smaller, they are heavier than the big teddy bear. Now we have a pencil bag and a big balloon. What do you think? Which one is heavier? Remember, we don't always have to know by looking. We have to think about what's inside. What is it made of? The balloon is filled with air but the pencil bag is filled with pencils made of wood. So the pencil bag is heavier than the balloon. Now it's your turn. Can you find something at home that's heavy and something that is light? Always remember to think before you take a guess. Bye-bye."
+    }
+  ],
+  "manifestSha256": "983c610fe616c6bc6f3267d9340abc1237cf7fb0b0ff602867da1b91811bb8b7",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "78b353d3c2a0e0568ff69d68a080e431d69ac1f52549261d1f7b6adef0c605d7",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "19aeb9527fd0f4700d4487f9ce16ce104fc37150001ad8ac7b5df4be297d9299",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "c583d0a6b93b089ae71acc79d6f3865aeb518944693b414c95ac550a517fbe08",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "0131e1665645d99e98db31aa69a3be17ed300eb64de53d18a6d6351d539f0a69",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "eb0d213ce582e1ae6fc0400544692c5191a616d89bc6609229d3325dab32ee03",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": false,
+    "unusedAttempts": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "623605e92c22f99a9550e1b7444cab437dea945d6c02eddeb81aee7921d85197",
+        "reason": "Turbo000 renders the basket label B as bee and adds material at the end of its window. Medium000 preserves B and ends with of before next window thick pages."
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "6QXZeG3pXXk",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/6QXZeG3pXXk.mp4/6QXZeG3pXXk.mp4",
+    "sourceVideoSha256": "f65075603764743b973ee414a7abbb1182eb99d3d416c8a4561e8bd576778872",
+    "checkedAt": "2026-11-28T16:49:33.101004+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "19aeb9527fd0f4700d4487f9ce16ce104fc37150001ad8ac7b5df4be297d9299",
+      "turbo-chunk-001.json": "0131e1665645d99e98db31aa69a3be17ed300eb64de53d18a6d6351d539f0a69"
+    },
+    "retainedTextSha256": "e454950da76742d9cbd944cd0051d40216446d4b3913267568ca20be1f143430",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "7a4c8c0e03c7c45631734130734da7f5d3cceaf6c856752f973a3f7168f47fc8"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "961ac233a49af2b9cab47078e7db742a49ad221c64051b148174d0ce6f1835f1"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "bd3e43a5d741c055a583424d7b1d78c56c868f6bb35302fe4f1182f7d0ed42f5"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "1c47ad94e48153f5a865622d957073599f68f062bc7c03aa76ccb0b7caf53b80"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "424f01cf98d8df81cecf0db8c7fc28fe86828a306ce0c19fd2fa5a267612adf2"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "03ed7231bdf45e9f8b2719e6902269d0b40915935db452f1c090acba66597869"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "95af1d86f86cbfa7fd1731a7a994c2b160e88de813f1c4f1813db71ed8f45916"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "b076271226a2e80b75281ed994baa492146f89779949372e98ec4df2c3776fce"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "008f4a2344b8a7e65230ed1e08c7a8a3201f395f976043932ebf8ceb893b6bb9"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "a7b738515bce679821071a1f700f40a8c5937eec00305a31800aff7f9de6fa8c"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "1ee867cd0e35a27b0884b211e9cf9465fc15f86fec3e0ee1c05595e159f32496"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "9539f6cd4f46c28a73d6c38531bc1970f5f9095e0c5492c27768524263195c2a"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "324d8e3fd8b97fe21b9848f3de832dd107d7929a8d72f6b6d6dfacc238dbfabe"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "1abbad9e9ed4e8c49e3a554b05fbd2e96abd6a0bf3641ada3cdd5a1e7b11ed47"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "ece502c3e6c6705279819dc95c0e86fdb184e8bf2906c1c9c393a366b972804d"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "c7a1ccafc5e9467e0bde376707bec14d99c0f11c7e4887860551e3453f7789d2"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "93ff004e5c770cf34b012901dfd146874f21e39cdad5833034aaaf571f7d7aea"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "642269b4d227da83a4a28f7216e4bf105b6fb40b8f2e550eb8d390e93bae6efc"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "186dfbe83b45486e04cc330e254659c911a9f6013b587e3bd178409e5f4e86cf"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "95d04e731c450c0ee26465964d6af5de23e6d4ae2b108331f43ba56481c6e27d"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "0f8a51a7feb2e3a9b76a693fd40db5790c8886297e2eeb738634b0d482703875"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "2f9011974b753c5e638f1f0f9d8674824983478141582c62f80c7fd29aaea9c5"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "10a8b3d0c102eb514fe84e385fd57cb8a9f544e4632cd8777e2537fdcbc671f2"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "f42a47da8dc8f434a7177686ffb3b7d5cecd91b890edb141fe0e578e368069ec"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "67c33aff203931ca7a5a2c578defbe403050ca9a73950a3b56fd6c00eb7a1fbf"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "d45863431da33e1023c3a8b890a109d0c1680fc8f94e752e237a82f7a5cc547e"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "498d9470787cef23615bf72162abe4413c086e855723837052f531847dd8e7a2"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "ada04ec0f46792e17a44bc703be9db2ea8c66a4d73ebb124d3eecee2ebca6b3b"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "9cc205976a0b326727a4de7d6611264e7a44390a1b582abdbccef8ca51b6edf6"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "2911c6ade36398584e5dc58c3dc4a7a258904b978b273fe0367177713a490610"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "1e8e3af181d4823ee79708d65262f9d705b0ec17f415eeb065ab4d3327f9c3f8"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "dffb4c7d4b88734e678c73d5f8dc90c2eb2eb8bc856c332acd30759ab574aad2"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "a7f23df33987416c454bc693d74eb64b3b2475a5e7949ec4db0a82afe5ed1d6e"
+      },
+      {
+        "second": 99,
+        "file": "review-099.png",
+        "sha256": "daea927c55895bc5caf4d69fa5c36e0d1287477a0ae1856a2b38b5d6fb808dd6"
+      },
+      {
+        "second": 102,
+        "file": "review-102.png",
+        "sha256": "2506b5e75dfee43ad87775b28b97ef3b1a950c1e3997835bfaefbcae5236f28a"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "cf70e67de64f887a5383f881744c71a80dedfce5995273b4d35fcde5af216be0"
+      }
+    ],
+    "reason": "Full 107.578-second source audio independently rendered and compared against unchanged medium000 and turbo001 windows. All spoken explanation, labels and terms match. Medium000 avoids the unused turbo000 basket label and window-end errors. Thirty-six source frames inspected showing bucket versus mug, empty versus filled baskets A and B, teddy versus books, pencil bag versus balloon, and closing question. Each raw window remains whole and unchanged, with no text patches or scientific repairs. All three raw outputs retained."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "e454950da76742d9cbd944cd0051d40216446d4b3913267568ca20be1f143430"
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "id": "AOi2vGWIyAk",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:matrices-ncert-new/x6f66cbee9a2f805b:multiplication-by-a-matrix/v/matrix-multiplication-intro-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/AOi2vGWIyAk.mp4/AOi2vGWIyAk.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T09:57:08.367301+00:00",
+  "audioDuration": 331.0004375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 30488,
+      "text": "Let's say that we have got two matrices and I'll just, for simplicity, I'll start with two 2 by 2 matrices. Let's say that this first one right over here is 2, negative 2, 5 and let's say 5 and 3. And then I have this matrix right over here that it's also going to be 2 by 2. Let's say it's negative 1, 4 and let's say 7 and negative 6. What I want to go through in this video, what I want to introduce you to is the convention"
+    },
+    {
+      "startTime": 30488,
+      "endTime": 58873,
+      "text": "the mathematical convention for multiplying two matrices like these. I want to stress that because mathematicians could have come up with a bunch of different ways to define matrix multiplication, but the convention that I'm going to show you is the way that it is done. And it's done this way especially as you go into deeper linear algebra classes or you start doing computer graphics or even modeling different types of phenomena, you'll see why"
+    },
+    {
+      "startTime": 58873,
+      "endTime": 89077,
+      "text": "this type of matrix multiplication, which I'm about to show you why it has the most applications. But I really want to stress, this is a human construct. Humans have found defining matrix multiplication the way I'm about to show you to be useful. Let's just think about how this could be. Once again, I want to stress it's a human construct. There are several ways that you could have thought about multiplying two two by two matrices. You could have done it the same way that you add matrices. When you add matrices, both matrices have to have the same dimensions. Thank you."
+    },
+    {
+      "startTime": 89077,
+      "endTime": 120826,
+      "text": "and you just add the corresponding entries in the matrices. One convention could have been, why don't we just, for our product right over here, why don't we just multiply corresponding entries? Two times negative, one would put a negative two here. Negative two times four put a negative eight here. That's how we did addition. We added corresponding entries, but that is not the convention for multiplying matrices. That is not the standard convention. The standard convention for multiplying matrices is we are essentially going to take"
+    },
+    {
+      "startTime": 120826,
+      "endTime": 150935,
+      "text": "To get this top left entry right over here, we're going to take the product of this row, of that row with this column right over here. Now what does it mean to take the product of a row and a column? If you are familiar with vector dot products, this might ring a bell where you take the product of the corresponding terms, the product of the first terms, products of the second terms, and then add those together. That's essentially what we're going to be doing. We're going to be taking the dot product of this first"
+    },
+    {
+      "startTime": 150935,
+      "endTime": 180174,
+      "text": "row and this first column to get this top left entry right over here. If the word dot product makes no sense to you, I will show you what that actually means. Actually, let's get some more real estate here just so I think it will be useful, especially this very first time that we attempt to multiply matrices. This top left entry, it's going to be 2 times negative 1. So 2 times negative 1 plus negative 2 times 7 plus negative 2 times 7. Notice I took the product."
+    },
+    {
+      "startTime": 180174,
+      "endTime": 208466,
+      "text": "First entry in the row, first entry in the column, those two products, then the product of second entry in the row, second entry in the column that's right over there, and then I added them together. That's essentially taking the dot product of this row vector and this column vector. If that doesn't make sense to you, if you're not familiar with vectors and dot products, don't worry about it. We just took the first end product of the first entry, product of the second entry, added them together to get"
+    },
+    {
+      "startTime": 208466,
+      "endTime": 240541,
+      "text": "This is going to give us some number and we'll calculate that in a few seconds. But let's think about the other ones. To get this entry right over here, we're going to take the first row from this matrix and the second column from this matrix. That makes sense because we're still in the first row, but we're in the second column of the first row right here. First row, second column, it's going to be 2 times 4 plus negative 2 times negative 6. At this point, I encourage you to pause the video. Seeing what you just saw, see if you could complete this."
+    },
+    {
+      "startTime": 240541,
+      "endTime": 269284,
+      "text": "See if you can figure out the bottom left entry and the bottom right entry. I'll give you a clue. I'll give you a clue. It has something to do with the second row here. I'm assuming you've given a go at it. Now let's just power through it together. Sometimes matrix multiplication can get a little bit intense. We're now in the second row, so we're going to use the second row of this first matrix. And for this entry, second row, first column, second row, first column, 5 times -1 plus 3 times 7."
+    },
+    {
+      "startTime": 269284,
+      "endTime": 300332,
+      "text": "Then, finally, we're in the home stretch now. To get this bottom row, second column, or second row, second column, we multiply this row essentially by this column right over here. It is going to be 5 times 4 plus 3 times negative 6. Now, what does all of this simplify to? This is going to be equal to, let's see, so negative 2 plus negative 14. That's going to be negative 16. That right over there is negative 16. Then we have 8+12, so that's going to be 20."
+    },
+    {
+      "startTime": 300332,
+      "endTime": 331000,
+      "text": "Then we have -5 + 21, which is going to be 16, +16. Did I do that right? Yep, +16. Then finally you're going to have 20 - 18. So that's just going to be 2. The product of these two matrices, we deserve a little bit of a drumroll at this point. When we multiply this 2 by 2 matrix times this 2 by 2 matrix, we are going to get -16, 20, 16, and 2, and we are done. Thank you."
+    }
+  ],
+  "manifestSha256": "46262ae79f1ef288cf7408c48bc9933874ea99bc3dc3320a2fd3a99d2c69308f",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "cc1250b787980fd7236f13b5fe2865b962e3a1f9671d7c7db6eddd490def2225",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "850c80f993d4b30278db093123179a43a999edeb63214e34c76fbb5f8818e5b3",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "b9e9194d76d135dc8df502983d6a4ea368850f62e7b96cb23402ea40b5c62a43"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "27208818e6db2e704ff13c076ecb1d28f7fdd80fa6dae021a97e92d94ca4ab93",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "10364d10a0767d6c20d0cd7cfae8521e46fb7e8f4d49a72bb03c65cc6d98c9e0"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "e9385ca90829c277b6adaa236ed3b66aba76bbc14131eac0ff76c0759c013f82",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "ed54bb2020215dbb917f82b536beb72cfb52dce7677093e2834768d0c7f23067"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "9dd5a7a23b38188355e77aee7ab62aa8c375ec255bb8208f7b77a5dce7f78f39",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "3a48e3bc71863ec3c61f06bdcdd2cab49c4b0f8baf806cd0dae88f57e70fc6e4"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "1f295c8f8962a870941c0bfe7f0982eaaa063734939f76a29f58b4e3833554b5",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "9f29f65e38a49d871eb794d77325b1620e6630e7b9a72a4e071c361c2fcd6c07"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "9c67954de243412c9688567ddc3f5b3c03f6621d6454d475b49d61e32ed2186e",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "f9e416de889f8336f345bce3764b22d71f287ffd60899a540bab832a9c7b8b31"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "b8ec051e377e34b1e8dcc3b8cd6b4041e555ce83c4d7ba9ba3e04479d41956c0",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "98ed45a522d4c7be25f237d54d3ad8f467ec59558dcef9d8b2ca2e4a24c6be35"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "26836a4f4dfc96c6736cb529427684c77c6a2d7ddee1d0fe0e2dc4409ad4b386",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "21920b36858fc80511eb9c5d931ca5a0ba09dc67c6eb1b8bdf3427c5ff55bf06"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "b4e514be71a87e1fd88ffc0f8b4ff6611afc7ca131d004fcf0ff0609d3e1e5b8",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "f1ab3007cfa6f06b14ac55a1c137ae735e4788c484dc302a8dc99b4fd64c20c5"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "ad5ed7ff2f0bea055b59e3251b17d723e9bdf47dd430d33605f916f424cc456a",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "f429e6baeded520414a0a3312eae181fa66ef88a47dd9ca913410aa9465b6a34"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "ce902e79e742b055c2fd6575c9580bd1f671b3a104ab97a43e7f913414d14eee",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "035cbada704454975ce003c5d7eafd3d52cde09ff6e5fe7f8022c034064c2b15"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "AOi2vGWIyAk",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/AOi2vGWIyAk.mp4/AOi2vGWIyAk.mp4",
+    "sourceVideoSha256": "d84519bb936d60f3adfd14e4282e140c02c7db2e7e2a8b653765f1a7e439f7b3",
+    "checkedAt": "2026-11-24T09:57:08.356510+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "850c80f993d4b30278db093123179a43a999edeb63214e34c76fbb5f8818e5b3",
+      "local-chunk-001.json": "27208818e6db2e704ff13c076ecb1d28f7fdd80fa6dae021a97e92d94ca4ab93",
+      "local-chunk-002.json": "e9385ca90829c277b6adaa236ed3b66aba76bbc14131eac0ff76c0759c013f82",
+      "local-chunk-003.json": "9dd5a7a23b38188355e77aee7ab62aa8c375ec255bb8208f7b77a5dce7f78f39",
+      "local-chunk-004.json": "1f295c8f8962a870941c0bfe7f0982eaaa063734939f76a29f58b4e3833554b5",
+      "local-chunk-005.json": "9c67954de243412c9688567ddc3f5b3c03f6621d6454d475b49d61e32ed2186e",
+      "local-chunk-006.json": "b8ec051e377e34b1e8dcc3b8cd6b4041e555ce83c4d7ba9ba3e04479d41956c0",
+      "local-chunk-007.json": "26836a4f4dfc96c6736cb529427684c77c6a2d7ddee1d0fe0e2dc4409ad4b386",
+      "local-chunk-008.json": "b4e514be71a87e1fd88ffc0f8b4ff6611afc7ca131d004fcf0ff0609d3e1e5b8",
+      "local-chunk-009.json": "ad5ed7ff2f0bea055b59e3251b17d723e9bdf47dd430d33605f916f424cc456a",
+      "local-chunk-010.json": "ce902e79e742b055c2fd6575c9580bd1f671b3a104ab97a43e7f913414d14eee"
+    },
+    "retainedTextSha256": "b451160ef47f86625727fe7ad7a030120db3edc869d726b9d58a5ace9401a016",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "e51ed55829c429e68c083562ff39e0d7b32b31912c093d11a09271f7dba4d1c3"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "259cad88694ef3abc99eb9c230e971567638e495f6e19077e9ba0c0d030ceb79"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "0d0a995c2abce28d470d23c62c18dd5a0c70688b5ef2e1cc281d3a98192c9954"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "eeda0475b22f6c82fbd77cfa51d9dcad198032a526bf8151dcf7cffa1e34c6aa"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "175d7e2efcee7e16a4db047686bc2b73bd61c33e74793e4974e6e425af0598a9"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "abce89144fd90fc6f7511cddc461571af586f3b4a9937ac1daff16f06b6b68c5"
+      },
+      {
+        "second": 330,
+        "file": "review-330.png",
+        "sha256": "e0e274fef357699f614d11e544ad044d1ed7bfd520955a48c6bc64c6194163c4"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 180,
+        "text": "The board shows the first matrix with rows [2, -2] and [5, 3], and the second matrix with rows [-1, 4] and [7, -6]. For the top-left product entry it writes (2)(-1) + (-2)(7), with one copy of the second product. This separate board note preserves row grouping and the two-term expression, without editing the raw opening or its repeated phrase."
+      },
+      {
+        "second": 330,
+        "text": "The final board gives the four product entries by row: (2)(-1) + (-2)(7) = -16; (2)(4) + (-2)(-6) = 20; (5)(-1) + (3)(7) = 16; (5)(4) + (3)(-6) = 2. The result matrix has rows [-16, 20] and [16, 2]. This separate source-board note preserves the row and column layout that a spoken list alone does not show."
+      }
+    ],
+    "reason": "Read all eleven complete English outputs covering331.0004375seconds. Full opening independently checked as English. Inspected seven spread source frames and full180/330sec boards. Separate board notes preserve matrix rows and the visible two-term dot products. Raw recognition unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 180,
+      "text": "The board shows the first matrix with rows [2, -2] and [5, 3], and the second matrix with rows [-1, 4] and [7, -6]. For the top-left product entry it writes (2)(-1) + (-2)(7), with one copy of the second product. This separate board note preserves row grouping and the two-term expression, without editing the raw opening or its repeated phrase."
+    },
+    {
+      "second": 330,
+      "text": "The final board gives the four product entries by row: (2)(-1) + (-2)(7) = -16; (2)(4) + (-2)(-6) = 20; (5)(-1) + (3)(7) = 16; (5)(4) + (3)(-6) = 2. The result matrix has rows [-16, 20] and [16, 2]. This separate source-board note preserves the row and column layout that a spoken list alone does not show."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "b451160ef47f86625727fe7ad7a030120db3edc869d726b9d58a5ace9401a016"
+  }
+}

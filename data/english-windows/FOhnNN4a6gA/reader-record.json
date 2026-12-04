@@ -1,0 +1,134 @@
+{
+  "id": "FOhnNN4a6gA",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/grade-5-science-pakistan-national-curriculum/x5132c0690d5e9b7d:structure-and-function-human-body-systems/x5132c0690d5e9b7d:human-circulatory-system/v/comparing-circulatory-system-of-humans-to-other-animals",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/FOhnNN4a6gA.mp4/FOhnNN4a6gA.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-27T03:05:12.250285+00:00",
+  "audioDuration": 151.8353125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 58863,
+      "text": "comparing circulatory systems have you ever wondered if animals have hearts and blood like we do today we'll explore how many animals have circulatory systems similar to humans let's look at the circulatory system overview just like humans many animals have a heart blood and blood vessels these parts work together to carry oxygen and nutrients to every cell in the body cats horses and goats all have hearts that pump blood through arteries and veins frogs also have a circulatory system though their heart has a slightly different structure so let's take a quick question which part of the circulatory system do you think all these animals have good job heart if you guessed blood or blood vessels those are also correct now let's see how circulatory system works in animals. The heart pumps blood."
+    },
+    {
+      "startTime": 58863,
+      "endTime": 120237,
+      "text": "Blood carries oxygen and nutrients, and vessels guide it through the body. This system works in a similar way in humans and other vertebrates. For example, a cat's heart pumps blood to help it run. A horse's heart supports long movement. And a goat's heart helps it climb or graze. Even frogs rely on their heart and vessels to stay active. Question. Why do you think animals need a circulatory system like ours? Correct. Because of oxygen. If you guessed nutrients or movement, those are also correct. Now let's observe some similarities between humans and animals. While the size and the shape of hearts may differ, the main idea is the same. Pumping blood to supply oxygen and nutrients to the body. This shows that many vertebrates rely on a circulatory system like ours to survive and stay active. Question. Can you name one animal whose circulatory system is like ours?"
+    },
+    {
+      "startTime": 120237,
+      "endTime": 151835,
+      "text": "Great! Cat, if you guessed horse, goat or frog those are also correct. Let's do a quick recap. Many animals have a circulatory system similar to humans. Their heart pumps blood, blood carries oxygen and nutrients and vessels guide it around the body. Now understanding this shows us how life works in humans and other animals. Great job everyone on noticing the similarities in in our amazing circulatory system."
+    }
+  ],
+  "manifestSha256": "026be439d80ddf6b5eeb382312ac6d7776a1850ee78a55e996f9cf999e0a6021",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "b4b0b80179c0e5ad9502e8b039eea269035ea12a67ca4e951638fc0e1696fbd0",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "513356a6068720de0cfaae3583323de6292049a1b90265db768bfe5ed59ec655",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "61991fa800eed50a001184909f0745b36bced495d1a066417a5edd6ee63b1bbe"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "ea4db26ece1ce1fa06fd6481d52a8de324f2b943867cf0e9bff2e92ae53fa51d",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "f639aecfb5bf6dd157b1c2b23ac2ef955283e8b4e183d88da6d400129f0afbeb"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "655567e45ecd4fcc90394f270c2026036f2e86f07b3af2eb840993772eece816",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "3be0838e4412909457f44bede54fa6628b866ff8bce322a9f40e78aacbb0aa7d"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "turbo-chunk-002.json",
+        "rawSha256": "c1a1af23de786de9e9eb4db9acc5b17a552d8c96d010870ca28acb29453d961e"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "FOhnNN4a6gA",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/FOhnNN4a6gA.mp4/FOhnNN4a6gA.mp4",
+    "sourceVideoSha256": "0c00c32913798b8baffec6cee23101f71751d2626a4f0d1b42c8688b9ad7b23b",
+    "checkedAt": "2026-11-27T03:05:12.244308+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "513356a6068720de0cfaae3583323de6292049a1b90265db768bfe5ed59ec655",
+      "medium-chunk-001.json": "ea4db26ece1ce1fa06fd6481d52a8de324f2b943867cf0e9bff2e92ae53fa51d",
+      "medium-chunk-002.json": "655567e45ecd4fcc90394f270c2026036f2e86f07b3af2eb840993772eece816"
+    },
+    "retainedTextSha256": "6c9b13eb946a17dd5f3f4c8fe6a014abd530395b620775d1f6e0b76836254a5a",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "3fb241a653f2a6f1484a59e1e36b4550b7335c4359ce5db98dfed8a25727b4bc"
+      },
+      {
+        "second": 18,
+        "file": "review-18.png",
+        "sha256": "8144894225576209849feeb1231e092591e64a29fb7619453e585d94de53219b"
+      },
+      {
+        "second": 36,
+        "file": "review-36.png",
+        "sha256": "5b0adcf287953947c88ca1716f579c0d3f06e1b9698613e713ae05086f6229c9"
+      },
+      {
+        "second": 54,
+        "file": "review-54.png",
+        "sha256": "ffd967d0dbae49845004246583f9add8a4356df45a6d2157d4ffb7417786d234"
+      },
+      {
+        "second": 72,
+        "file": "review-72.png",
+        "sha256": "26fc59bb222bcc6862b77b8e222d5ad86758340715b7051b88b6b1b7db3dcc84"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "7286b7df48834a066d90990efff1a3eeed980a48ed0fbe580c03ef5c5d2181a2"
+      },
+      {
+        "second": 108,
+        "file": "review-108.png",
+        "sha256": "f5181abeb06b625f4120af13db701f161ebfbaf35cb216c42b70ed8f861d7d30"
+      },
+      {
+        "second": 126,
+        "file": "review-126.png",
+        "sha256": "0d2e9f18136448520f5d8a32fa0966d342706315f20068c1272c51dd8270c77b"
+      },
+      {
+        "second": 151,
+        "file": "review-151.png",
+        "sha256": "1eea20cb807e19c901859f3d4fd6c22dd68fbbe4090dbf1f3263c8bd7809016c"
+      }
+    ],
+    "reason": "Full independent audio000001002 and nine source frames through151 reviewed. All complete medium windows retain circulatory system explanation, heart blood vessels, animal examples, recap and farewell. Final raw window repeats the non-instructional word in before our amazing circulatory system; source has one in. This exact repetition caveat is retained under approved repetition exception; raw text wholly unchanged. No missing instructional clauses or changed technical terms. Source explanation attributed, not independently validated."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "6c9b13eb946a17dd5f3f4c8fe6a014abd530395b620775d1f6e0b76836254a5a"
+  }
+}

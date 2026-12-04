@@ -1,0 +1,131 @@
+{
+  "id": "kjbRH4ytOfs",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-12-tg/x6469e28db15923ec:definite-integrals/x6469e28db15923ec:properties/v/switching-integral-bounds-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/kjbRH4ytOfs.mp4/kjbRH4ytOfs.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-23T20:18:53.135996+00:00",
+  "audioDuration": 233.408,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59452,
+      "text": "We've already seen one definition of the definite integral, and many of them are closely related to this definition that we've already seen is the definite integral from a to b of f of x. dx is this area shaded in blue, and we can approximate it by splitting it into n rectangles. So let's say that's the first rectangle 1, that's the second rectangle 2, and you're going to go all the way to the nth rectangle, so this would be the n minus 1th rectangle. For the sake of this argument I'm going to make in this video, we're going to assume that they're all the same width. So this is the nth rectangle, they all have the same width, and we see there are definitions of integration where you don't have to have the same width here, but let's say that each of those widths are delta x, and the way that we calculate delta x is we take b minus a, and we divide it by n, which is common sense, or this is what you learned in division, we're just taking this length and dividing it by n to get n equals a."
+    },
+    {
+      "startTime": 59452,
+      "endTime": 120535,
+      "text": "equal spacings of delta x. So if you do this, you'll say, okay, well, we see this multiple times, you can approximate it, you can approximate this area using these rectangles as the sum from i equals 1 to n. So you're summing n of these rectangle areas where the height of each of these rectangles are going to be f of x sub i, where x sub i is the point at which you're taking the function value to find out its height. So that could be x sub 1, x sub 2, x sub 3, so on and so forth, and you're multiplying that times your delta x. So you take x sub 2, f of x sub 2 is that height right there. You multiply it times delta x, you get the area, we saw that when we looked at Riemann's sums, and using that to approximate, we said, hey, the one definition of the definite integral is that since this is the area, this is going to be the limit as n approaches infinity of this where delta x is defined."
+    },
+    {
+      "startTime": 120535,
+      "endTime": 181731,
+      "text": "as that. Let me just copy and paste that. So that's one way to think about it. Now, given this definition, what do you think this, or maybe another way to think about it, how do you think this expression that I'm writing right over here, based on this definition should relate to this expression? So notice, all I've done is I've switched from A to B. I'm now going from B to A. How do you think these two things should relate? I encourage you to look at all of this to come to that conclusion and pause the video to do so. Well, let's just think about what's going to happen. This is going to be if I were to literally just take this and copy and paste it, which is exactly what I'm going to do if I just took this by definition, since I swapped these two bounds. I am going to want to swap these two. Instead of B minus A, it's going to be A minus B now. It's going to be A minus B. This value right over here, let me make these color coded maybe. So this orange delta X is going to be the negative of this green delta X. This is the negative of that right over there."
+    },
+    {
+      "startTime": 181731,
+      "endTime": 233408,
+      "text": "And everything else is the same. So what am I going to end up doing? Well, I'm essentially going to end up having the negative value of this. So this is going to be equal to the negative of the integral from a to b of f of x dx. So this is the result we get, which is another really important integration property, that if you swap the bounds of integration, and it really just comes from this idea, instead of delta x being b minus a, if you swap the bounds of integration, it's going to be a minus b. We're going to get the negative delta x, or the negative of your original delta x, which is going to give you the negative of this original value, right over here. Once again, this is a really really useful integration property, where you're trying to make sense of some integrals, and even sometimes solve some of them."
+    }
+  ],
+  "manifestSha256": "36e94e079a3f09f79120d4aaedda9db59f15476a45371bf88f593e5cc6fc1713",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "7c48cf859f066ed6a1f6c4f7b399f6535217f987c562aa20b29242c180cf3eb2",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "61495e49a1e81486dffc8884c35da332934368c58de9315aa9e34023003671eb",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "c97bfbca8286c18b85908ba9254de71c0ec54e07c18680f7cb96a78469db1278"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "65c3ea78a001e8fd004599075f80d82c37c7b9d8c30f9afc1eb723fbcbaece64",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "bfb91b637a25ff59033cb07cceca1ae522edae58ee28ab98a29f74fb29f13e02"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "e85d56b8cbb7621e90f3c4b5e246126942229228f99f50bd439d4803b0a42a9d",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "265136c278b49543432198303b8200c38ec4c88510c44fa984c6e88de37c8cae"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "c7c770301c34a5d365a9d9e0c6de49b3a00c04797bc41fac566c3905b05ffefa",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "986db917c6a6ce61d69e7a79d33151e4b87d97d51788bdc87d8e132d425f4929"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "kjbRH4ytOfs",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/kjbRH4ytOfs.mp4/kjbRH4ytOfs.mp4",
+    "sourceVideoSha256": "adf628ed3041327fcf7414c9cacf9d4f3105995c959c002459f03f7907fcd7f8",
+    "checkedAt": "2026-11-23T20:18:53.127807+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "61495e49a1e81486dffc8884c35da332934368c58de9315aa9e34023003671eb",
+      "local-chunk-001.json": "65c3ea78a001e8fd004599075f80d82c37c7b9d8c30f9afc1eb723fbcbaece64",
+      "local-chunk-002.json": "e85d56b8cbb7621e90f3c4b5e246126942229228f99f50bd439d4803b0a42a9d",
+      "local-chunk-003.json": "c7c770301c34a5d365a9d9e0c6de49b3a00c04797bc41fac566c3905b05ffefa"
+    },
+    "retainedTextSha256": "3c5499088e4a6b50a68159956276de5564a2cf29095bac291a41c9e87ca95f34",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "37fbd158cdc897e12e8664dfb61180cae90189632e700a379fc6c063cb4b2852"
+      },
+      {
+        "second": 55,
+        "file": "review-55.png",
+        "sha256": "d168cc6642ef2186784b893d8c3b1361bdf0150b56306b7b904c89e6fd4061ef"
+      },
+      {
+        "second": 110,
+        "file": "review-110.png",
+        "sha256": "de3e0840b358f7bf6064937da5e3f9ac982eddd0d65376d93dff50083dae7c22"
+      },
+      {
+        "second": 170,
+        "file": "review-170.png",
+        "sha256": "7561bbe78b394d725696c2561e5e76b7de6a3256dcc553e436fb0224b0488fb3"
+      },
+      {
+        "second": 231,
+        "file": "review-231.png",
+        "sha256": "19c4f61a7468a193f84e8f4a2b962b501a240da3e0e85e2a47ac6dbe9da44b36"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 231,
+        "text": "The source board displays the forward spacing \u0394x = (b \u2212 a)/n and the reversed spacing \u0394x = (a \u2212 b)/n. It writes a limit of sums \u03a3 from i = 1 to n of f(x\u1d62)\u0394x for each direction, and boxes the result \u222b from b to a of f(x) dx = \u2212\u222b from a to b of f(x) dx. These are the displayed formulas only. This notation check does not add a proof, specify sample points beyond the source, or change the raw generated wording."
+      }
+    ],
+    "reason": "Read all four complete English outputs covering233.408seconds. Inspected five spread source frames and enlarged231second final board. Every raw word and boundary remains unchanged, including n equals a misrecognition at the first boundary. Separate note records only the displayed spacings, sum notation and boxed reversed-bounds identity, not an added proof."
+  },
+  "boardCorrections": [
+    {
+      "second": 231,
+      "text": "The source board displays the forward spacing \u0394x = (b \u2212 a)/n and the reversed spacing \u0394x = (a \u2212 b)/n. It writes a limit of sums \u03a3 from i = 1 to n of f(x\u1d62)\u0394x for each direction, and boxes the result \u222b from b to a of f(x) dx = \u2212\u222b from a to b of f(x) dx. These are the displayed formulas only. This notation check does not add a proof, specify sample points beyond the source, or change the raw generated wording."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "3c5499088e4a6b50a68159956276de5564a2cf29095bac291a41c9e87ca95f34"
+  }
+}

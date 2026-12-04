@@ -1,0 +1,194 @@
+{
+  "id": "2VxXVTc0K_k",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-8-bridge-course-mh/x32413ee700b4a348:direct-and-inverse-variation/x32413ee700b4a348:variation-problems/v/direct-variation-word-problem-filling-gas-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/2VxXVTc0K_k.mp4/2VxXVTc0K_k.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T06:13:20.940102+00:00",
+  "audioDuration": 218.91775,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60438,
+      "text": "We are told that the total cost of filling up your car with gas varies directly with the number of gallons of gasoline you are purchasing. So this first statement tells us that if x is equal to the number of gallons purchased and y is equal to the cost of filling up the car this first statement tells us that y varies directly with the number of gallons with x. So that means that y is equal to some constant we will just call that k into x this is what it means to vary directly if x goes up y will go up we don't know what the rate is k tells us the rate if x goes down y will be down now they give us more information and this will help us figure out what k is."
+    },
+    {
+      "startTime": 60438,
+      "endTime": 119764,
+      "text": "k is if a gallon of gas if a gallon of gas costs 2.25 how many gallons could you purchase for 18 dollars so if x is equal to 1 the statement up here a gallon of gas that tells us if we get one gallon if x is equal to 1 then y is equal to 2 dollars 25 cents right why is what it costs they tell us one gallon costs 2.25 so you could write it here 225 is equal to k into x into 1 well i didn't even have to write into 1 there it's essentially telling us exactly what the rate is what k is we don't have to write that 1 there k is equal to 2.25 that's what this told us right there so the equation how y varies with x is y is equal to 2.25 x where x is the number of gallons we purchase y is the cost of that purchase so it's 2.25 dollars"
+    },
+    {
+      "startTime": 119764,
+      "endTime": 180034,
+      "text": "dollars a gallon and then they ask us how many gallons could you purchase for 18 dollars so 18 dollars is going to be our total cost if it is y cost of filling the car so 18 is going to be equal to 2.25x now if we want to solve for x we can divide both sides by 2.25 so let's do that you divide 18 by 2.25 divide 2.25x by 2.25 and what do we get let me scroll down a little bit the right hand side the 2.25 cancels out you get x and then what is 18 divided by 2.25 so let me write this down so first of all i just like to think of it as a fraction 2.25 is the same thing let me write it over here 2.25 is equal to 2 and 1 by 4"
+    },
+    {
+      "startTime": 180034,
+      "endTime": 218918,
+      "text": "4 which is the same thing as 9 by 4. So 18 divided 18 divided by 2.25 is equal to 18 divided by 9 by 4 which is equal to 18 into 4 by 9 or 18 by 1 into 4 by 9 and let's see 18 divided by 9 is 2 9 divided by 9 is 1 that simplifies pretty nicely into 8. So 18 divided by 2.25 is 8. So we can buy 8 gallons for $18."
+    }
+  ],
+  "manifestSha256": "bf66eba601697ce8699c8a6345e313a3b1f90d1b228a7cec55c25ce14862114f",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "4d31b7d530b92b17ff46690cb422c4dbc820f5011d4f9aa57a22cd1d83247d6f",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "116cff61f51cd183cc270abd639061c7d27595726868c4ed8817956b4aed76d7",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "8f5218a99a436b5fa9a5aa02d1cc59c6ee6efd26d38ee942c940029c1cf30559"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "2efbd428aba492456778e3a3e19fd23d1d3ec6122d38f8f99ba93133eead54f5",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "7c567c25734bf46ee55e2d3499cd7816b73ef786774839fe4c17753800842b9b"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "fb078e0b9f4bde3c74d0649da45d435f67226a186651437c4a7daa1b7153f402",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "bf35c19a70dbbb3679c0497f6a09f02c3c89eb47071a297bc46dad261a421413"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "e73f0306eed8025d883bdcdde37ba38ad2f6e4cdef0be42d8ca2ceeacad23c7e",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "00f382a5b2afca6eb86042f230e07347a7b491f1a36b10b8380f92a24c99afbe"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "2VxXVTc0K_k",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/2VxXVTc0K_k.mp4/2VxXVTc0K_k.mp4",
+    "sourceVideoSha256": "cd2198712c24ec98ef5af63ef627d42993c80cf3a61ebf369ea085bc2c7954ea",
+    "checkedAt": "2026-11-26T06:13:20.934687+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "116cff61f51cd183cc270abd639061c7d27595726868c4ed8817956b4aed76d7",
+      "local-chunk-001.json": "2efbd428aba492456778e3a3e19fd23d1d3ec6122d38f8f99ba93133eead54f5",
+      "local-chunk-002.json": "fb078e0b9f4bde3c74d0649da45d435f67226a186651437c4a7daa1b7153f402",
+      "local-chunk-003.json": "e73f0306eed8025d883bdcdde37ba38ad2f6e4cdef0be42d8ca2ceeacad23c7e"
+    },
+    "retainedTextSha256": "81592c13af80cd6e88a8cd2095fa0d996b0007c38b3c07b2ae0a169deec0912b",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "1208cf39916cceeb544e40ed8a995bb4fe2ed413d9d3c890cfc73747720978cf"
+      },
+      {
+        "second": 15,
+        "file": "review-15.png",
+        "sha256": "8066279cdb74f6b9d5b9a21a161bd67289b991e59599283e3bbde256c3ecd546"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "0665c7a8c003e812e3e435c5ec845523b7d950cdf2484b3a894dfe64bcf3f136"
+      },
+      {
+        "second": 45,
+        "file": "review-45.png",
+        "sha256": "182c4696046b4df408da5c694e1e3bf34043ac671851f204f2c148997895138e"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "8a52cd875f4984212e4e3041139b47f3cfc6dc95a0fbb8ee1821cfdee7f3cc25"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "7707348a94e6257a91e9e533c6e02eacb58ae513badb1d2b247a2a1e6af8e259"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "63ad378fb5759bceb7337cd7d3aa9148a75246e361f6b5cae2237a5bd1afdcf1"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "1af8f06e06fbd11b68be683d2fd99f6cec3b3dac27f16251f51ee54d27649904"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "6e9ff6172194206ab39897fba65ff59d6e75a95f76d155c17dcc261fa5a67a95"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "dd03832df383818c5443cf52d1aee9d0696cfd2585ee47bcac8efd1abf96f01e"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "e65b0b9e18fb0da0e3537d39d143d2bb482a4668c976fb18ae3ba18251b4cb1b"
+      },
+      {
+        "second": 165,
+        "file": "review-165.png",
+        "sha256": "84b5d9fb4d78b765711dafc4665aa96337f552fa92f9c83deaa5f8e4f6123d6a"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "7db789b23fcf978413bf85ca9461802f183898b360c8814a7518a8dfffe24025"
+      },
+      {
+        "second": 195,
+        "file": "review-195.png",
+        "sha256": "6848be8e175bba2535f3317b683197eb572eec95e53b82983c2237162f02ee9c"
+      },
+      {
+        "second": 210,
+        "file": "review-210.png",
+        "sha256": "10ec29e40758e926e94d352044a4feb9c67f784a0a0dda9d648bb5b3409adf48"
+      },
+      {
+        "second": 218,
+        "file": "review-218.png",
+        "sha256": "5b5c179205b755464641e4665d1493e3e27a450fd00f67ac195700d0d99470d7"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 120,
+        "text": "In the displayed problem, x is the number of gallons and y is the total cost. The general relation is y = kx. The source pairs x = 1 with y = 2.25, then writes y = 2.25x. The price in this example is $2.25 per gallon, a classroom assumption rather than a current fuel price."
+      },
+      {
+        "second": 218,
+        "text": "The source substitutes total cost 18 into y = 2.25x, divides both sides by 2.25, and finishes with 8 = x. The side calculation shows 2.25 = 2 1/4 = 9/4 and 18 \u00f7 (9/4) = (18/1) \u00d7 (4/9) = 8. The final 8 is gallons, while 18 is the example cost in dollars."
+      }
+    ],
+    "reason": "All four whole unchanged English outputs read. Independent opening audio confirms English and direct-variation problem. All three cuts detected silence. Sixteen spread source frames plus full120218 inspected. Frame-cited notes preserve variable definitions, decimal price, fraction notation and units without rewriting narration or source-error claims."
+  },
+  "boardCorrections": [
+    {
+      "second": 120,
+      "text": "In the displayed problem, x is the number of gallons and y is the total cost. The general relation is y = kx. The source pairs x = 1 with y = 2.25, then writes y = 2.25x. The price in this example is $2.25 per gallon, a classroom assumption rather than a current fuel price."
+    },
+    {
+      "second": 218,
+      "text": "The source substitutes total cost 18 into y = 2.25x, divides both sides by 2.25, and finishes with 8 = x. The side calculation shows 2.25 = 2 1/4 = 9/4 and 18 \u00f7 (9/4) = (18/1) \u00d7 (4/9) = 8. The final 8 is gallons, while 18 is the example cost in dollars."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "81592c13af80cd6e88a8cd2095fa0d996b0007c38b3c07b2ae0a169deec0912b"
+  }
+}

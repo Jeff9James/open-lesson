@@ -1,0 +1,304 @@
+{
+  "id": "-88Hq3l3dJg",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/accent-change-videos/xa9f131e32360a53f:science/xa9f131e32360a53f:science-accent-change-videos/v/electric-power-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-88Hq3l3dJg.mp4/-88Hq3l3dJg.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T17:10:07.874387+00:00",
+  "audioDuration": 724.5653125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60478,
+      "text": "So if you've ever run current through a resistor, you might have noticed that that resistor warms up. And in fact, if you run too much current through the resistor, that resistor can get so hot, it can burn you when you touch it. So you have to be careful. So what I'm saying is when you have current flowing through a resistor, it warms up. And we want to explain why. Conceptually, why does current moving through a resistor heat it up? And is there a way to calculate exactly how much that current would heat up that resistor over a given amount of time? There is a way to calculate it, we'll derive that in this video. But first, we should just explain conceptually why is it that current moving through a resistor heats up the resistor. And so we'll explain that with this current. Now the way I've got it drawn here, notice that I've got these positive charges. Positive charges don't actually move through a wire, but physicists always pretend like they do because positives moving one way through a wire is equivalent to negatives moving the other way through the wire, and if you use the positive description,"
+    },
+    {
+      "startTime": 60478,
+      "endTime": 120184,
+      "text": "even though it's technically incorrect, you don't have to deal with all those negative signs. It's easier to deal with and it's equivalent. So we may as well use it. But you can go through this whole description with negative charges moving the other way and it works just as well. You just have to be very careful with the negatives and it kind of obscures the conceptual meaning because it's hiding behind a bunch of negative signs. So we'll just use these positive charges, but know that it's really negatives going the other way. So why do positive charges flowing through a resistor cause that resistor to heat up? Well, here's why. So we know that when current flows through a resistor, there's a voltage across that resistor. In other words, between this point here and this point here, there's a difference in electrical potential. So there's a voltage across that resistor. Technically, I'm going to call it delta V, delta 5 because it's a difference in electric potential. In other words, V on this side, the electric potential on this first side of the resistor is going to have a different value from the electric potential on the second side of"
+    },
+    {
+      "startTime": 120184,
+      "endTime": 179927,
+      "text": "the resistor. So why does this matter? It matters because this final side where the charges end up is going to have a lower electrical potential than the beginning. So these positive charges are going to be moving from a high potential region to a low potential region and that means they're going to be changing their potential energy. So these charges have electric potential energy and if they go from a region of higher electric potential to a region of lower electric potential, they've started with more potential energy, electrical potential energy than they end with. So they're decreasing their electric potential energy and in case that's confusing, remember that the definition of electric potential is the amount of electric potential energy per charge. So to just put a number in here so it's not so abstract, let's say V2 was 2 joules per Coulomb. That would mean for every Coulomb of charge at that point, V2"
+    },
+    {
+      "startTime": 179927,
+      "endTime": 239490,
+      "text": "there'd be two joules of electric potential energy. And if V1 is at a higher electric potential, maybe this is at six joules per coulomb. That would mean over here at this position V1, for every coulomb of charge, there'd be six joules of electric potential energy. So as these charges move through the resistor, they're going to be decreasing their electric potential energy. And so the obvious question is, well, where does that energy go? If these charges are decreasing their electric potential energy, where's that potential energy going? My first guess is that they'd increase their kinetic energy. Because I'd remember then on Earth, if you drop a ball and it decreases its potential energy, it comes, its gravitational potential energy, we know that when it decreases its gravitational potential energy and falls down, it increases its kinetic energy. It just speeds up. So the decrease in gravitational potential energy just corresponds to an increase in kinetic energy of that object. And so maybe..."
+    },
+    {
+      "startTime": 239490,
+      "endTime": 299740,
+      "text": "That's happening over here. Maybe as these charges lose potential energy, they speed up. But that can't happen. Remember, the current on one side of a resistor has to be the same as the current on the other side. These charges don't speed up. They're losing potential energy, but they don't speed up. This is a little counterintuitive. We're used to things speeding up when they lose potential energy, but these charges aren't going to speed up. What they do is they just heat up the resistor. So, as these charges fly through this resistor, they strike the atoms and molecules in this lattice structure of the solid. So, this resistor is made out of atoms and molecules. And as these charges flow through here, and again, it's really electrons flowing the other way. But as the charges flow through, same idea. They strike the atoms and molecules, they transfer energy into them. And as they pass through in their wake, they leave a resistor that's hotter at a higher temperature."
+    },
+    {
+      "startTime": 299740,
+      "endTime": 360067,
+      "text": "Which means these atoms are jiggling around more than they were before. And since they're oscillating more than they were before, they're jiggling, they've got more energy, the temperature of this resistor increases. So these charges, rather than keeping all the energy for themselves, they actually just spread it out over that resistor as they pass through. And they spread it out in the form of heat or thermal energy. And they emerge with basically the same kinetic energy that they started with. So this change in potential energy, electrical potential energy, corresponds to an increase in thermal energy of this resistor. And that's why the resistors heat up. But is there a way to calculate exactly how much this resistor will heat up? How much energy it's going to gain per time? There is, we just have to use the definition of power. So we know the definition of power is the work per time. Or since work is the change in energy or the energy transferred, we can just write this as the amount of energy"
+    },
+    {
+      "startTime": 360067,
+      "endTime": 419220,
+      "text": "this resistor is gaining per time. What we want is a formula that tells us how much energy are these charges deposited in the resistor per time. This energy gained by the resistor is coming from the loss of potential energy of these charges. So these charges are losing potential energy. They're losing electric potential energy and that electric potential energy is turning into thermal energy. So the thermal energy this resistor gains is just equal to the amount of electric potential energy that these charges lose. So I can just rewrite this. I can just say that the power is going to be equal to the change in electrical potential energy of these charges per time. And so I'll just continue down here. Power is going to be equal to how do we find the change in electric potential energy? Well, remember, potential is defined to be the potential energy per charge. So that means the electric potential energy is just the charge times the electric potential. So if I want to find delta U, I can just say that"
+    },
+    {
+      "startTime": 419220,
+      "endTime": 479072,
+      "text": "That's going to be U when they emerge, U2 minus U1. And this is a way we can find the U values. So the U at 2, since it's Q times V, is just going to be the charge at 2 times V2. And then the U at 1, so we'll do minus the U at 1, is the charge at 1. But that's the same charge. Whatever charge enters this resistor has to exit it. So it'll be the charge at 1 times the V at 1. This is the change in electric potential energy. So I could rewrite this. I can pull out a common factor of Q in this expression right here. Then we get that the power is going to be equal to this common factor of Q times V2 minus V1, V1. So that's delta U. And that's what we are plugging in right here for delta U. Delta U is just the difference in these Q times V values. And then we still have to divide by time since we're talking about a power. But what is V2 minus V1? That's simply the voltage across this resistor."
+    },
+    {
+      "startTime": 479072,
+      "endTime": 540106,
+      "text": "Delta V is V2 minus V1. So I could rewrite this. I could just say that this is Q times delta V, the voltage across that resistor divided by the time it took for the charge to pass through that resistor. And now something magical happens. Check this out. So we got power equals, I've got charge the pass through the resistor divided by the time that it took for that charge to pass through the resistor. But charge per time is just the definition of current. So we get this beautiful formula. If I just factor out this Q over T, I get Q over T times delta V, the voltage across the resistor. But Q over T is just the current. So I get that the power is going to equal the current through that resistor times the voltage across that resistor. And this is the formula for electrical power. This tells you how many joules of thermal energy are being created in that resistor per time. So the units are joules per second, or in other words, watts."
+    },
+    {
+      "startTime": 540106,
+      "endTime": 600304,
+      "text": "Because what this is telling you is the amount of thermal energy generated per second. If the power value came out to be 20 watts, that would mean there'd be 20 joules of thermal energy generated every second, which is a really useful thing to know. This formula is extremely useful when you want to figure out how much energy is going to be used by a light bulb or a toaster or a TV or whatever electronic device you want to use. This tells you how much energy that it's going to turn into either thermal energy or light or sound or whatever other kind of energy that it's converting that electric potential energy into. Because notice, we never really assumed that this was thermal energy. We just called it E. And then we said that whatever energy got transformed came from the change in potential energy of those charges. And that's always going to be true. It's always going to be electric potential energy converting into something, whether it's heat or light or"
+    },
+    {
+      "startTime": 600304,
+      "endTime": 659350,
+      "text": "or sound. So this doesn't just work for resistors. It works for almost all electrical components that turn electric potential energy into some other kind of energy. And you could rewrite this in different forms. Sometimes you'll see it a different way. There's this form. And then I'm just going to copy this. I'm going to show you there's a couple other forms you could see this in. Let me clean this up. We'll put this formula down here. This gives us the power. But we know from Ohm's law that delta V is equal to I R. So if both of these formulas are true, I can plug delta V as I R. So I could take this I R. I could plug it in for delta V. And I get an alternate expression for the power used by electrical component. I get that the power is going to be I times I times R, which is just I squared times R. So this one might be more useful if you've got a situation where you don't know the voltage, but you happen to know the current and the resistance. But there's one more."
+    },
+    {
+      "startTime": 659350,
+      "endTime": 724565,
+      "text": "I could have solved this Ohm's law formula for I and I'd get that I equal delta V over R. And then if I plug delta V over R in for I up here, I'd get an alternate expression for the power. I'd get that the power equals delta V over R times delta V. It's just going to be delta V squared. The voltage across that resistor squared divided by the resistance of that resistor. And this formula might be more useful if you know the voltages and the resistance, but you don't know the current. So depending on what you know, these can get you the power used by a resistor. They're all equivalent. They will all give you the correct and the same power. It's just a matter of what's more convenient for the actual problem that you're dealing with. So recapping, when current passes through a resistor, it converts electrical potential energy into thermal energy. And you can calculate the amount of electrical potential energy converted per second using current times voltage, current squared times the resistance or voltage squared divided by the resistance."
+    }
+  ],
+  "manifestSha256": "5b9d439d365cc66fde17d753d91d071bb28f43d8146d467c2887f69461cdb84d",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "5334ef34f73031193be0ed03f88751ad209b29f7bd5a5dd84db423a5a1d58483",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "3f7a426585d238143bc2bb04989876ce778ae92c52dcd0772f61b8f97445d28f",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "6a75fe799747d18162e25de6274c4f8a415f691000edf7493f58b8790ef954a6"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "527cffdcddfa55b642ad2104b2146134abf8e0b9fbe00ad1954b2f0410d945b7",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "f9360a4ceacb1fcd2a12a7555f65a4ac3a4cc6475af1932bbd22b8d8d8f512ef"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "9415d926399cc90bd23e0065b59ea48eae6bfa5a5b2dc54430ad8e0f3f6f687f",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "5d44ef0db9427db0dc03902e83bd275f99d05fcf0b019d4302ccf877396c1719"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "94d07c53bb77f887a202629755b05e6d2eb9e0eb74a667d09277652da5476379",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "3954e5f3fa47a3d79f08b281f02ac11f98b3808bbbc59eb2339220362ce3b3c3"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "28e1c451280b5f27d3186b088a26bccbd1b1dab417af336162b752f1feb1918f",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "6efa69bdc34c23df07ff659715a026952f3226d6799e63e36d8e45247a32a400"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "2ea8cd6ab1064fcc15ebc7c5d83c09014f0fa8a9ec290c52b9e25262b6158783",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "9abc3afe944218f8faed00420d954cb0f44d9fc46b83e4bef223bb5eb822805a"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "8ebdb19dfc6812d16cc7bec18fe3bacb9d71ad6251236a38e161188a007ec318",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "4f6af49b27da13fde4a4342c65b5b85dd5191ce34596f612975f745e12dddd70"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "5bf3b7d9795925b792e70c09e6b3c4eb5329f68f4dab908b4e1a21570b1b2952",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "12c60654594d1f1741263a2b4971311ca422ac1ed915ef7f7576660b9283ef72"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "4f63e5641003dc1d8485ceb7187dcb2972bbf7de79e950b84c8bfcf938f9bf09",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "dd8e4ac64b3b7c5741629193c992c93cba736978ff68a870fa35b34806d1db44"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "6ddaf52652c984e33f64916356fc5bdefc247ef7ac539b80d164116a5fc2cbfa",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "32fb08be8cfb2efbd288d535cc16b879b578e32f9fe030180c286bf70a3ebd5d"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "62b10acc6a41afc58eedee9da06f70261d3d5e25ab57bb4d5559c627539d4a54",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "d0beb52ddf8d7e8d66067ddde03da85755d99b2365c5d290c8a4cb8340fabadf"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "b487539036178607b1c143cbc45afe97c95ea98e50384926349d8d37ef8f763b",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "a4a9abe2d468c34f0dd2d75cc8d4963a639086f7320c2959317b796bb696e70c"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-88Hq3l3dJg",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-88Hq3l3dJg.mp4/-88Hq3l3dJg.mp4",
+    "sourceVideoSha256": "72809c7703da8e8e0140520d5856650075ea934f643c6557cb6c1225cb24933f",
+    "checkedAt": "2026-11-25T17:10:07.873358+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "3f7a426585d238143bc2bb04989876ce778ae92c52dcd0772f61b8f97445d28f",
+      "local-chunk-001.json": "527cffdcddfa55b642ad2104b2146134abf8e0b9fbe00ad1954b2f0410d945b7",
+      "local-chunk-002.json": "9415d926399cc90bd23e0065b59ea48eae6bfa5a5b2dc54430ad8e0f3f6f687f",
+      "local-chunk-003.json": "94d07c53bb77f887a202629755b05e6d2eb9e0eb74a667d09277652da5476379",
+      "local-chunk-004.json": "28e1c451280b5f27d3186b088a26bccbd1b1dab417af336162b752f1feb1918f",
+      "local-chunk-005.json": "2ea8cd6ab1064fcc15ebc7c5d83c09014f0fa8a9ec290c52b9e25262b6158783",
+      "local-chunk-006.json": "8ebdb19dfc6812d16cc7bec18fe3bacb9d71ad6251236a38e161188a007ec318",
+      "local-chunk-007.json": "5bf3b7d9795925b792e70c09e6b3c4eb5329f68f4dab908b4e1a21570b1b2952",
+      "local-chunk-008.json": "4f63e5641003dc1d8485ceb7187dcb2972bbf7de79e950b84c8bfcf938f9bf09",
+      "local-chunk-009.json": "6ddaf52652c984e33f64916356fc5bdefc247ef7ac539b80d164116a5fc2cbfa",
+      "local-chunk-010.json": "62b10acc6a41afc58eedee9da06f70261d3d5e25ab57bb4d5559c627539d4a54",
+      "local-chunk-011.json": "b487539036178607b1c143cbc45afe97c95ea98e50384926349d8d37ef8f763b"
+    },
+    "retainedTextSha256": "e20832136122905a8fd5f84fc57c58de6866b98a72d50d1887b920c671e2af10",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "669140a6191c892472d31582348cf870e83b3e3ee2f75e58031fa1ffff64cc2e"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "0f3aacb06fff50662c1aad74f69c5464766262d956cebba080c25114fb9ca734"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "f3313fb34d08593f29b4b29df03fef89c21c51f33df7c0643979d2411150cb8e"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "0dd59abc19349f369b4db6fb4d656a08f7539b76aa7733e2fce5329ade5dbf93"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "3b429d5e2e20101f2c62dfb480354fb8b3d3989498238cfdc0362314a4e31a48"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "bdcbd0a4be129435f439e5979c15473e4c27203e38f1419bf8121245f023c7ff"
+      },
+      {
+        "second": 360,
+        "file": "review-360.png",
+        "sha256": "48bb99bf6230a2f51450e3831e83ae66682c3deb8cd0c455fdabd064571fe380"
+      },
+      {
+        "second": 420,
+        "file": "review-420.png",
+        "sha256": "62662cd664a0ab06cf836337bba1f1835e7ae9607b1c4e34470d8ae512c6328a"
+      },
+      {
+        "second": 480,
+        "file": "review-480.png",
+        "sha256": "48f41520e5beb3f1a8c10bc61c15851d361bd684893877eec36a4f0798e84fa4"
+      },
+      {
+        "second": 540,
+        "file": "review-540.png",
+        "sha256": "ee75d1392ee11aa9a0dbbe2fb2942772496fb14218c328e24537512b3e5873a8"
+      },
+      {
+        "second": 600,
+        "file": "review-600.png",
+        "sha256": "3ef0214746368e2933eba5b9efb256bfad3c8ff638ff5a5db4cd6fed9b856286"
+      },
+      {
+        "second": 660,
+        "file": "review-660.png",
+        "sha256": "80188873de1d223434754843f8076c1d4938ab91e4d26042a499cf5f49816229"
+      },
+      {
+        "second": 720,
+        "file": "review-720.png",
+        "sha256": "5436937c5bb9d3b04454279f8926d3c15151538388ee9db588aee3c46be12fd2"
+      },
+      {
+        "second": 723,
+        "file": "review-723.png",
+        "sha256": "6e733b8d0c1eedc3513fc10732587a232ec9bc4d161d9dd444e2c4bd2744408a"
+      }
+    ],
+    "sourceConflictNote": {
+      "noChoiceMade": true,
+      "summary": "The endpoint labels, signed energy-change derivation, and later heating-power description are shown separately below. They are attributed to the source and are not corrected here. Raw recognition is unchanged.",
+      "statements": [
+        {
+          "second": 180,
+          "text": "The source labels V1 as higher and V2 as lower electric potential, writes V2 = Ue/q, and gives 2 J/C as the example at V2."
+        },
+        {
+          "second": 480,
+          "text": "The source board writes U2 - U1 = delta Ue and qV2 - qV1 = delta Ue. It then writes P = q(V2 - V1)/t. The narration describes this as the change in electric potential energy and identifies V2 - V1 as the voltage across the resistor. These source statements are retained without correction."
+        },
+        {
+          "second": 600,
+          "text": "The board proceeds through P = (q/t) delta V to the boxed P = I delta V. The narration describes this as thermal energy generated per second, gives joules per second as watts, and uses 20 W to mean 20 J each second. This heating-power description and the earlier endpoint and energy-change statements are shown as the source presents them, not reconciled here."
+        },
+        {
+          "second": 723,
+          "text": "The final source board displays P = I delta V, P = I squared R, and P = (delta V) squared / R. It also shows delta V = IR and I = delta V/R as the substitutions used in the derivation. These are transcriptions of the source notation, not changes to the raw words."
+        }
+      ]
+    },
+    "reason": "All12complete unchanged turbo windows read. Independent English detection p0.999872.14spread sourceframes inspected; fullsize180420480600723 inspected. All11internalcuts source-silence. Parent22:32:50 approved attribution-only conflict note without replacement physics or assertion of error. Raw wording and source endpoint/derivation/heating statements remain separate."
+  },
+  "sourceConflictNote": {
+    "noChoiceMade": true,
+    "summary": "The endpoint labels, signed energy-change derivation, and later heating-power description are shown separately below. They are attributed to the source and are not corrected here. Raw recognition is unchanged.",
+    "statements": [
+      {
+        "second": 180,
+        "text": "The source labels V1 as higher and V2 as lower electric potential, writes V2 = Ue/q, and gives 2 J/C as the example at V2."
+      },
+      {
+        "second": 480,
+        "text": "The source board writes U2 - U1 = delta Ue and qV2 - qV1 = delta Ue. It then writes P = q(V2 - V1)/t. The narration describes this as the change in electric potential energy and identifies V2 - V1 as the voltage across the resistor. These source statements are retained without correction."
+      },
+      {
+        "second": 600,
+        "text": "The board proceeds through P = (q/t) delta V to the boxed P = I delta V. The narration describes this as thermal energy generated per second, gives joules per second as watts, and uses 20 W to mean 20 J each second. This heating-power description and the earlier endpoint and energy-change statements are shown as the source presents them, not reconciled here."
+      },
+      {
+        "second": 723,
+        "text": "The final source board displays P = I delta V, P = I squared R, and P = (delta V) squared / R. It also shows delta V = IR and I = delta V/R as the substitutions used in the derivation. These are transcriptions of the source notation, not changes to the raw words."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "e20832136122905a8fd5f84fc57c58de6866b98a72d50d1887b920c671e2af10"
+  }
+}

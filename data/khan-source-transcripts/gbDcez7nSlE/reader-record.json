@@ -1,0 +1,151 @@
+{
+  "id": "gbDcez7nSlE",
+  "sourceMode": "khan-augmented-transcript",
+  "status": "ready",
+  "sourceUrl": "https://www.khanacademy.org/humanities/constitution-101/x7a03a96a83aa80ff:civil-dialogue-the-constitution-and-constitutional-interpretation/x7a03a96a83aa80ff:the-constitution/v/justice-neil-gorsuch-on-the-u-s-constitution",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/gbDcez7nSlE.mp4/gbDcez7nSlE.mp4",
+  "text": "Narrator: What is the Constitution?\n\nThe Constitution is, again, a long-term, long-run document. It recognizes that in the short-run, majorities will sometimes want to veer away from it. They might not find equal protection popular today. They may not find other rights, free speech rights, popular tomorrow. They might not find freedom of religion popular the next day. They may want to impinge upon those fundamental rights. Well, those rights were approved by the people in the Constitution. You have the opportunity to come to an independent judge and say, \"Yes, the short-run, the short-sighted lawmakers or executive of today may want something, but the Constitution that the people approved and that is the supreme law says otherwise.\"\n\nAnd a judge exists, and has to have the fortitude to be able to say, \"Yes, you're right, the Constitution does provide equal protection, free speech, freedom of religion. And you win, you win even though you're deeply unpopular today.\"\n\nAnd that is the long-run view that Madison had of the Constitution and the judge's role in it.",
+  "sourceResponseSha256": "a60aa4e3058d415dd13acd95a2efbabb7494693f1fe693111e4d2abd19fa9612",
+  "videoSha256": "31c639a16776cd0f3645a8a26e763cac1f562d603fba89008aebcdb05b077a95",
+  "audioSha256": "9d64521a3a1b2e06528a85b0b3a8f9b529c497ee4571d4b656a4d38e3d147837",
+  "audioDuration": 77.1599375,
+  "createdAt": "2026-11-29T18:36:08.949152+00:00",
+  "review": {
+    "fullAudioCompared": true,
+    "framesInspected": true,
+    "sourceTextIsEditedNotVerbatim": true,
+    "reason": "Complete source text compared with independent full77.1599375sec audio. Source edits popular versus spoken particularly attractive for freedom of religion, might versus may, connective/repetition/filler omissions; full rights/majorities/independent judge/constitutional supremacy explanation retained. Labeled edited source not verbatim.26actual frames0-75every3sec inspected, initial title then seated speaker throughout, no board or additional written teaching omitted."
+  },
+  "frames": [
+    {
+      "second": 0,
+      "file": "review-000.png",
+      "sha256": "77a73635bfe1aa51542a1af4968a20535695f046b004433f7d8fba24d16f2cc5"
+    },
+    {
+      "second": 3,
+      "file": "review-003.png",
+      "sha256": "08a3fb1186af3fab4c69a3b2c547d5dbd73ffd3111a9af6f24b3a4d95f0ed094"
+    },
+    {
+      "second": 6,
+      "file": "review-006.png",
+      "sha256": "f6dc97a839d4086ce031ca105eeec9f7c31b1f6594a79d72fadc347e57bad2bb"
+    },
+    {
+      "second": 9,
+      "file": "review-009.png",
+      "sha256": "a9dd3f36b8ba3ef112c6ab526c0882ae10627d4439eaf124f925ac7e21c698f4"
+    },
+    {
+      "second": 12,
+      "file": "review-012.png",
+      "sha256": "bbbb6328fd39d653d37901a53418c59f03cabe90a7bfe7702f5e27368e925c71"
+    },
+    {
+      "second": 15,
+      "file": "review-015.png",
+      "sha256": "1005381a33d1a7df67ad4e07b8649218c731902e0c1f326de104dc5e5442b1fb"
+    },
+    {
+      "second": 18,
+      "file": "review-018.png",
+      "sha256": "dcdecb127e8f98669065562066e0f117cfe024876a7eeef5692fea992e996c0c"
+    },
+    {
+      "second": 21,
+      "file": "review-021.png",
+      "sha256": "7f2befc74c0f2f4b16a95a5692361a232be0c1c0f46c9e06fb89d285f131f25f"
+    },
+    {
+      "second": 24,
+      "file": "review-024.png",
+      "sha256": "b2afd602a055cdb602cd490968cc636bf53858b6fe2851b5b96da83137bc4bef"
+    },
+    {
+      "second": 27,
+      "file": "review-027.png",
+      "sha256": "cb260c61273f2984d1e6c5632452e9112bbe6a52c23e61bdb53dfd9862272063"
+    },
+    {
+      "second": 30,
+      "file": "review-030.png",
+      "sha256": "634a6cf6112e5ebcef97740d7c975658c7b040ddc9579ff337e41065d7301f73"
+    },
+    {
+      "second": 33,
+      "file": "review-033.png",
+      "sha256": "5880f674658b45df72e62605f3ae173e72fffd91a6c89572bfa30ead7b9ab812"
+    },
+    {
+      "second": 36,
+      "file": "review-036.png",
+      "sha256": "7c6512eb3e937d010db70f30212a519a31794e1389ee7bf1a8f8292d174e2210"
+    },
+    {
+      "second": 39,
+      "file": "review-039.png",
+      "sha256": "feb5ecf1a9df99df8a3e6f7f132b5bae5b66493a6d836d911f50f5c72b7bc5f1"
+    },
+    {
+      "second": 42,
+      "file": "review-042.png",
+      "sha256": "39a752662afe94f7f8ddd00f3fe060c266923527a564d756dc217894a4d24f09"
+    },
+    {
+      "second": 45,
+      "file": "review-045.png",
+      "sha256": "cda25b93b01c4488bd531c80254d1b4c55b2abfa9be51e512bb1f0a1e81d584f"
+    },
+    {
+      "second": 48,
+      "file": "review-048.png",
+      "sha256": "c6c6bfc77a2c3507e28e2a9b09330a789793957295cb8575d0b966c57854d933"
+    },
+    {
+      "second": 51,
+      "file": "review-051.png",
+      "sha256": "060ab793edf1b972a6806b12d1fdefead6c3be82d809230187604485c68ccac1"
+    },
+    {
+      "second": 54,
+      "file": "review-054.png",
+      "sha256": "6d6ed4d1d066947fa2d1b2aaa97133f87e9d52c3910eeb6b356b73a5f7980d7e"
+    },
+    {
+      "second": 57,
+      "file": "review-057.png",
+      "sha256": "4f3373e79fa178502b62cc64371de9ba7c729f7741f47e361d5e6599122d235c"
+    },
+    {
+      "second": 60,
+      "file": "review-060.png",
+      "sha256": "86aa2b2cb978e1fceec56a786a4e12ef5877e7d01a01e74ba780e2604c112041"
+    },
+    {
+      "second": 63,
+      "file": "review-063.png",
+      "sha256": "a5982e946203a00d247355cfc7cec0b74b22e43ae3be4774289dd1d006b4767f"
+    },
+    {
+      "second": 66,
+      "file": "review-066.png",
+      "sha256": "516f32152502852bee95c32cc3ce17d2524e2723e5ed17cabf8a0d3a093b4669"
+    },
+    {
+      "second": 69,
+      "file": "review-069.png",
+      "sha256": "063e4edefb909aaa6f9dc1553bdd0b30c196e796cce82ce8eb5e7e05f92be0b3"
+    },
+    {
+      "second": 72,
+      "file": "review-072.png",
+      "sha256": "5a5f350cea7aa1d5c0af35ff78204f35d2203625a7705790484daabad963cf6c"
+    },
+    {
+      "second": 75,
+      "file": "review-075.png",
+      "sha256": "04385af091d09244c2c17380b0194198618f2f48090913e2f1aa0e5f79bfbb9e"
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "id": "laEfuLdoEg4",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/class-7-science/x0c8b40bd4b242f0b:heat-and-temperature/x0c8b40bd4b242f0b:effects-of-heat/v/activity-thermal-expansion-of-liquids",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/laEfuLdoEg4.mp4/laEfuLdoEg4.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-29T21:02:50.244987+00:00",
+  "audioDuration": 97.34875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60000,
+      "text": "I have a glass water bottle with some water in it and I have a container of really hot water and I'll place this water bottle into this hot water container. So let's do that. Okay, now at this point I want you to predict if anything will happen to the level of the water inside the water bottle. Will it stay the same? Will it rise? Will it fall down? What will happen to the level of the water inside the water bottle? Take a prediction. Alright, let's see. So this is the level of the water at the beginning. Okay, I have sped up the video. So this video took around 5-6 minutes. But I've sped it up. So you see it in a much shorter duration. (soft music)"
+    },
+    {
+      "startTime": 60000,
+      "endTime": 97349,
+      "text": "*music* Well, what do we see? The level is rising, right? The water level is rising inside the bottle. This is the new level of the water now. How is that happening? Think about it. Why don't you think of an explanation? *music*"
+    }
+  ],
+  "manifestSha256": "f1839e9dd936ad957580d1644eaa852148a7df892568acc5e79584bf53ab458f",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "1e215584b22a138825c4755c627628aa199e7ed902695e63dec24351b296680d",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "bc6bdef103e696baaa537daf061244de28afe9a055e5615c6823e56f81d6ab74",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "cb4837d0e8ef5f32d2ebcb5caf8543177e9cc5fc5346ace0fdc4b454c63a7fc7",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "239b30f8d3728bc98b85d0bff9daf124116ff7b8368412ccffbf83a7e0e6d004",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "a18164f0597887ebd1cac01b9eb6684ba86fd8840375632854bb7ab27b91afa8",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": false,
+    "unusedAttempts": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "fb939d9bd6c2b8c361b9ae2985943aad433f130f2811e943f9c6fa86f93ebe90"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "laEfuLdoEg4",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/laEfuLdoEg4.mp4/laEfuLdoEg4.mp4",
+    "sourceVideoSha256": "aa6bb5e3c23a64f4023bd5774c9f77ec78dc9ee518e4a9d56e317e1d81117f53",
+    "checkedAt": "2026-11-29T21:02:50.244987+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "bc6bdef103e696baaa537daf061244de28afe9a055e5615c6823e56f81d6ab74",
+      "turbo-chunk-001.json": "239b30f8d3728bc98b85d0bff9daf124116ff7b8368412ccffbf83a7e0e6d004"
+    },
+    "retainedTextSha256": "6b3605a1fcee3e6414ecdc2c65908aac5d66e1c761e8a317ea6871db7475acbd",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "630acb3450a230839729a40c54760d27f91ab2c034e036a021f3160f70e17f99"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "5da66b2a1bd844206095cfc148ebee6ee971d90674128ea3ecab7cb1825ff904"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "0124b8009f2462f7a6bc813faeae5fb8f1bad38df0404a269c6eed85d627b57a"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "960ba267408100039382e4e5c1c6467b9716f2ab7f5cfc489739d175d87b5318"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "911cde51b38229c38feb0ed9906772055481a5e39673c53cfad194e50c094037"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "67c909004eefc0068b2ba675b683cb1d75e7f938f985d3685a4c7ae553b650d8"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "647c570979c6b3b7ffdeaeac760ec05e09faf1e4353de4954748f1eb846ec676"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "ecea0726d9585385bddebef7fe9ad751078be35b3047d703271a32a8504921ca"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "768ace91ed13d9a374b270a4a21cf412008ab3fd0005b34798da82c930dd2750"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "8d787ecf4cf3178be85817db48421c515667923e44761eed3f6aa8637736321f"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "c0851c62efc969c8ff4345cf9ab576f7eaa584af0e5d6192dcf611bf0da248e8"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "6f7bb5961d158b6151c11caccc6f7acd0d27f4eafec004b1cd9a4b4815fd74bf"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "38078c6cae7ad5a0b90d228b39df2db9e062e3aedc509721cb81c742e9f63f6d"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "2040145e005674bb20c56946702223f5eba9dce680e038eaeefd0ef3bc081599"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "2b67b1936361ef54715b335d71f3512679c8d8a2ea5aefd6b04d57e27cda4736"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "d9bccade3e750cc225ce928e03224670e17f2bd4e590dfbdb19e1879b282e409"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "94fb352c89b3a45a8a48559d75664aab51de6983d7f2b2be74c3a483a2fb5beb"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "f0f25fc98355884682dcd5d137e77892aac4a991ca248536693f56a513a19c6c"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "4c1aca1c41f17389cd96ba955f3e47376a5f37e0171ea22ed2eef89780c66039"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "133c20292fca20c4d4311ce47001a0680956dbad41e28ec886c094a57ecfbac3"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "0be41d7362e0f66cc4db8d23ca453d0b9b3747771ad2b232a28e01e17de63db4"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "4a18d99002fcbada296c70f4d95efe1a1701ff73297ef3a9a58f69bf1ceba7bb"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "880e2aadd502d51b16943de5ded6c0b3bd8a0f4186f213fb00b316cf790b35b9"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "4c2bfc32b646285a3aacb7524501f419a6612f01fab139be4dd3bd7a85dfda21"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "ba6e62f6320c52862e0c95feeb8161898cceb3bc29520dc981877abedaf19e92"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "78a0912ae5a2a84064be507a37f22ca5ff1ad23a1e241218ae82d82163a05ef9"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "e381a70e43af556cca5a373e354a81617a42e84ce5874322bb964550838626c5"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "8d259718acc85e7810699632999c7e35e40abae896564dc4c6700fbdaa47fbdf"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "a7efc0cf994119eb9b102ec9c56da7f0ad06fe2e705ec2b09fe41ffdeb1c2ba5"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "191b3255fb3345757e8eee3e5ec03c0c9c5247b3b4e7e43f92c1c7f3dab75002"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "2788c2315c4c9e86c12e7b1bc199d19cd2fc0f0ce84862cf9dd5440aba307554"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "26c96c810421e6662db6accb97a979d9398fd6854f0947fd950e1e39f087667a"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "c8d8a3ebea96e55a968cce2bd2737fcf3205ee80587c94dea4c6557e8afe5e90"
+      }
+    ],
+    "reason": "Full 97.34875-second audio independently read and compared with unchanged medium first 60-second and turbo final 37.34875-second windows. All instruction, prediction choices, five-to-six-minute duration, rising water observation and explanation prompt match. Medium resolves the turbo first-window hallucinated closing thanks. Medium omits one non-instructional repeated so; final turbo omits non-instructional false start think of before think about it. Both are within the narrow approved repetition/false-start rule. Raw music labels retained without edits. All 33 review frames at 3-second intervals 0-96 inspected in two contact sheets; water-level arrows and increase match. No patches or added explanation. All raw alternatives retained."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "6b3605a1fcee3e6414ecdc2c65908aac5d66e1c761e8a317ea6871db7475acbd"
+  }
+}

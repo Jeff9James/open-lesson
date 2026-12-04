@@ -1,0 +1,150 @@
+{
+  "id": "-k7gKNInMyM",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/math-1-illustrative-math-aligned/x193529144fa1e1f6:constructions-and-rigid-transformations/x193529144fa1e1f6:construction-techniques-3-perpendicular-lines-and-angle-bisectors/v/geometric-constructions-perpendicular-line-through-a-point-on-the-line-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-k7gKNInMyM.mp4/-k7gKNInMyM.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T05:58:10.402711+00:00",
+  "audioDuration": 66.200125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 30006,
+      "text": "construct a line perpendicular to the given line. So, if I can pick two arbitrary points on this line and if I can make a line that is always equidistant from those two points, then that line will be perpendicular. And actually, it will be a perpendicular bisector of the segment formed by those two points. Now, they don't care whether we are bisecting anything, but they do care about it being perpendicular. So, let's do this. So, I'm going to draw a circle with my compass and so let's just pick that point right over there."
+    },
+    {
+      "startTime": 30006,
+      "endTime": 58734,
+      "text": "I could adjust the radius if I like, but I might as well, well I'll just leave it right over there. Now let me draw another circle, and this time I'm going to center it where the first circle intersects with my line. And then I'm going to adjust the radius to overlap with the first dot. And now where these two circles intersect, those are points that are equidistant from both of these centers that I just constructed."
+    },
+    {
+      "startTime": 58734,
+      "endTime": 66200,
+      "text": "Let me draw a line that connects those two, and that line is going to be perpendicular to our original line."
+    }
+  ],
+  "manifestSha256": "80f944e95bdf8550be7a7e07f1a6d143c136eb15678a7e673a1bc7141c6602ab",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "8197ce24596a14ebb1bcaf9c2ccf9638255724cb618cf0429f78c922a7bba1e6",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "f36b0ac3760c0b91c9954349a903e64b93ecc464bb66c2426649056c0948f3f6",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "ca658390615655144a2056ef575ceef3a696c5a96e0cbdb39ad91bbdb5fa38aa"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "b35666465894587614708fe8e4dfe9a685997cab28824d155fd9e28aaeb138ca",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "07a67c27fbea3a9077818af8bda26a9546d330b3ea58a08599fa9bad7a016f86"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "6f8aaa3fdc783417803e4fb563ea5b303af133d3481b02641810a217ba4478d5",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "037e474d6b3ab60e5fb6d2ce2237fca6a5c56cf3c2ba37e540944e19109b4866"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-k7gKNInMyM",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-k7gKNInMyM.mp4/-k7gKNInMyM.mp4",
+    "sourceVideoSha256": "b9f2d7fdcd95b9a650c26ea9a4dda3fc0dccee3f0aa7e8d5f4974e8388e260af",
+    "checkedAt": "2026-11-25T05:58:10.400390+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "f36b0ac3760c0b91c9954349a903e64b93ecc464bb66c2426649056c0948f3f6",
+      "local-chunk-001.json": "b35666465894587614708fe8e4dfe9a685997cab28824d155fd9e28aaeb138ca",
+      "local-chunk-002.json": "6f8aaa3fdc783417803e4fb563ea5b303af133d3481b02641810a217ba4478d5"
+    },
+    "retainedTextSha256": "5241398d9b69352a415e3b47dd6db3872af67d1ba7405ac0a3ac08ba4fd5ff8b",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "e49cd96265b658df3753875e0f1fd9903a77e0fc08e663a54953596cbcb3c03f"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "e3751fdc8069b1f3eb7df5a819a4fd06336bf198db319a06f5f9753eb5d8f873"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "c6f0113300fdd501803f28660094699a0c2d0b74619e909e29ce7486352e0094"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "dc9619451030585b40ca3640486ac8e762fca8ce9e01c945975c474d27b8904d"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "107b3a63cedf57bd5ac4b55030242b86ce77fe983366e81f796a40462de3000d"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "45a676c6a0feeee547637ca0bb61368bb2c21d0d11982c9efbc26961d166a4f7"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "89576a002f6ccaf186c40ee726b8357b9af58f761056ce5f800a38de61788de8"
+      },
+      {
+        "second": 65,
+        "file": "review-65.png",
+        "sha256": "6da975b12e23c024741b0f94e4b56d1eead89b12a87f9ff6b37ecae63db6ddb3"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 30,
+        "text": "The first compass circle is centered at the selected blue point on the given black line."
+      },
+      {
+        "second": 50,
+        "text": "The second circle is centered where the first circle meets the given line. Its radius reaches the first center, so the two circles have equal radii. Their two intersection points are equidistant from the centers."
+      },
+      {
+        "second": 65,
+        "text": "The final blue straight line passes through the two circle intersections. The source interface accepts this construction as perpendicular to the given black line."
+      }
+    ],
+    "reason": "All three unchanged English decoder windows read. Independent opening confirms English. Eight spread source frames inspected,including first circle,second center and equal radius,circle intersections,straightedge positioning and accepted final construction. Existing source-board notes clarify diagram references without raw-text edits."
+  },
+  "boardCorrections": [
+    {
+      "second": 30,
+      "text": "The first compass circle is centered at the selected blue point on the given black line."
+    },
+    {
+      "second": 50,
+      "text": "The second circle is centered where the first circle meets the given line. Its radius reaches the first center, so the two circles have equal radii. Their two intersection points are equidistant from the centers."
+    },
+    {
+      "second": 65,
+      "text": "The final blue straight line passes through the two circle intersections. The source interface accepts this construction as perpendicular to the given black line."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "5241398d9b69352a415e3b47dd6db3872af67d1ba7405ac0a3ac08ba4fd5ff8b"
+  }
+}

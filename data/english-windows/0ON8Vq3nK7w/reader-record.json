@@ -1,0 +1,172 @@
+{
+  "id": "0ON8Vq3nK7w",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/grade-5-science-pakistan-national-curriculum/x5132c0690d5e9b7d:structure-of-the-earth/x5132c0690d5e9b7d:earthquakes/v/earthquakes-introductory",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/0ON8Vq3nK7w.mp4/0ON8Vq3nK7w.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T03:32:05.109478+00:00",
+  "audioDuration": 191.378875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 29917,
+      "text": "Hello everyone. Have you ever felt the ground shake under your feet? That shaking is called an earthquake. Today we will learn why earthquakes happen and how the earth's moving plates create them. The earth's crust is made of moving pieces. The hard outer layer of the earth is not one big piece. It is made of large blocks called tectonic plates. These plates float and move slowly."
+    },
+    {
+      "startTime": 29917,
+      "endTime": 60446,
+      "text": "the hot layer beneath them they move only 1 to 20 centimeters every year so we don't feel their motion question what is the big moving pieces of the earth crust called you got it right tectonic plates plates can push pull or slide they move very slowly but sometimes get stuck."
+    },
+    {
+      "startTime": 60446,
+      "endTime": 90023,
+      "text": "these plates can move towards each other move apart or slide past each other from the sides they usually shift slowly and smoothly but sometimes they get stuck because of friction when they suddenly slip after being stuck a lot of energy is released at once question 2 how much tectonic plates move in one year hmm"
+    },
+    {
+      "startTime": 90023,
+      "endTime": 120024,
+      "text": "you got it right about 1 to 20 centimeters sudden movement of the earthquake when two stuck plates suddenly move along a crack called the fault line the stored energy spreads as waves these waves make the ground shake that shaking is an earthquake question what causes the ground to shake during an earthquake."
+    },
+    {
+      "startTime": 120024,
+      "endTime": 149443,
+      "text": "You're right, sudden movement or slip of the tectonic plates. Important words to remember, focus, epicenter, fault line. The focus is the exact point inside the earth where the earthquake starts. The epicenter is the point of the surface directly above the focus. This is where the shaking is the strongest."
+    },
+    {
+      "startTime": 149443,
+      "endTime": 179914,
+      "text": "fault line is the crack where the plates slip question where on the surface do we feel the strongest shaking correct at the epicenter let's quickly recap what we learned the earth's crust is made of large tectonic plates that move slowly most of the time we don't notice anything but when the plates get stuck and then suddenly slip along the fault line."
+    },
+    {
+      "startTime": 179914,
+      "endTime": 191379,
+      "text": "Energy is released and the ground shakes. This is an earthquake. Now you understand why the earth sometimes shakes. Good work everyone."
+    }
+  ],
+  "manifestSha256": "414ceac8e30dfa0d199b08da9a01994f425deed71287b17bd02bed5da444bd25",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "1304b8eb56eb0ae33a6f766d56cc9791f76ab0745570409d0534bb80b4c6dd65",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "5a6c8ac3022e36c9a01d36ad36d7cd230b1eb82774ed9b09172f17e32e05e22c",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "ee5462c6c156eae942b696066c8d0b62c6a528eedea17d8685440e268d51e4b9"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "34ecca221e4e9fd995441b5ec79ad6e7e25a78041df7d9aab6bb1fb770871a27",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "0f5d0af93926dd397ce64538108ea9ca040d28fee4652d6e02af79c6fff91246"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "92712847a019e6817b743a5bf3a49c17c059af664bb0509a4c437792c18239ce",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "dc5b2db3d176d335e534dc886615ec08032818f55444f14c77d905b90707e272"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "4bbfabf4c85e73bf48bef7ef16e4ad6a7349699af4b83a79f5c46f30894853ab",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "6ed4ce8a4523ce2ca96aaad8bad21b221e2668441a9bbee806f1820d504514ee"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "eb21b92f701e50ff76e0b2fc49f4f7df897f475469b6ad73e8081ef5664d0807",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "c9757c30d68db85aafd33a3f0551f875d5a63f458dabe797f1b7e5baa5ef4da7"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "b6d2a9740083865d35eed9e4ea31274c8d352e52e8e75bce9b7fdd9ccacf99a3",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "0ce494f7c1cf7afbcf495da1b857f11cf9404e6ca1496ecee3b53d523bf7187e"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "5507330d6aa28944b9e57ade52efa3d18abc1d4570f115c5ec26326f48576b8c",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "da69540e7d68d900253033c63a2dd060259973d9014097e027498ab2e28f5fcc"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "0ON8Vq3nK7w",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/0ON8Vq3nK7w.mp4/0ON8Vq3nK7w.mp4",
+    "sourceVideoSha256": "2d52129326179cd454327cac5cd67c3abd2c2de41756f04471cc29d9eef38b85",
+    "checkedAt": "2026-11-25T03:32:05.106587+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "5a6c8ac3022e36c9a01d36ad36d7cd230b1eb82774ed9b09172f17e32e05e22c",
+      "local-chunk-001.json": "34ecca221e4e9fd995441b5ec79ad6e7e25a78041df7d9aab6bb1fb770871a27",
+      "local-chunk-002.json": "92712847a019e6817b743a5bf3a49c17c059af664bb0509a4c437792c18239ce",
+      "local-chunk-003.json": "4bbfabf4c85e73bf48bef7ef16e4ad6a7349699af4b83a79f5c46f30894853ab",
+      "local-chunk-004.json": "eb21b92f701e50ff76e0b2fc49f4f7df897f475469b6ad73e8081ef5664d0807",
+      "local-chunk-005.json": "b6d2a9740083865d35eed9e4ea31274c8d352e52e8e75bce9b7fdd9ccacf99a3",
+      "local-chunk-006.json": "5507330d6aa28944b9e57ade52efa3d18abc1d4570f115c5ec26326f48576b8c"
+    },
+    "retainedTextSha256": "b50020e7f4587c78672d4aeee7f3a27ed641bbd837483ebd41ae9fc2215155fc",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "7a4c8c0e03c7c45631734130734da7f5d3cceaf6c856752f973a3f7168f47fc8"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "17f99b1ebe63266baf1f01bd7269af4a8688783a252631993e6375f23ab6a9e4"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "8e63bf332a850d13092039c0da0c797e0220aeedc9e0ee0ed44a28240ae9d017"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "8607a9fc9992b8517005941efa64a298c2e5562c6c8fff76ed7d5be618d44581"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "fa12f2bf40ab1eae06d278469410b22f0f2d2fb9a0ddd04299fc58579db6ad69"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "d01c3fd29903227c10b2eb6ba20398032bca33894f6ae1811a2dc19acbf4e464"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "cc2388209c5d8fd659af2429577ca75e61eccb67739df09a5357559fb06b8357"
+      },
+      {
+        "second": 191,
+        "file": "review-191.png",
+        "sha256": "e3b041cc0d8e444dc374557fa9118132b8e36dad69468214dc5e7df5ef274e05"
+      }
+    ],
+    "corrections": [],
+    "reason": "All seven unchanged English decoder windows read. Independent full opening audio transcription verifies English. Eight spread source frames inspected, including tectonic plate motions, source questions, focus/epicentre/fault-line vocabulary and recap. No separate notation correction, no scientific rewrite or independent accuracy certification of the source lecture."
+  },
+  "boardCorrections": [],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "b50020e7f4587c78672d4aeee7f3a27ed641bbd837483ebd41ae9fc2215155fc"
+  }
+}

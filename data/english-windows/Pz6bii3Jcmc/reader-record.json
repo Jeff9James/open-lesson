@@ -1,0 +1,117 @@
+{
+  "id": "Pz6bii3Jcmc",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-6-ncf/x04ca845a9a148c80:fractions/x04ca845a9a148c80:measuring-using-unit-fractions/v/worked-example-recognizing-fractions-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/Pz6bii3Jcmc.mp4/Pz6bii3Jcmc.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T20:56:17.205569+00:00",
+  "audioDuration": 118.3753125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59712,
+      "text": "what fraction of the circle is shaded red? So let's see. This circle is divided into one, two, three, four, five, six, seven, eight equal parts and of those eight equal parts seven are shaded red. So we can say that seven out of eight are shaded red and this isn't how we traditionally seen fraction when we've written them. When we've written them we've written it like this. We have written seven over eight are shaded red and actually let me do it in that color. Oh I don't have that exact let me get closer to an actual red color. So we could literally say seven out of and then we need like a gray color was was the non shaded seven out of a total eight are shaded red are shaded red that's how we're used to seeing it but sometimes or usually when we type it in there's no way to write the seven over the eight so instead we write"
+    },
+    {
+      "startTime": 59712,
+      "endTime": 118375,
+      "text": "7 over 8. Over 8 are shaded red or 7 out of 8. So let's do that. Go back to what we were doing. So 7 out of 8 are shaded red. Let's check our answer. Let's do two more of these. What fraction of the bar is shaded red? So the bar has 1, 2, 3, 4, 5, 6, 7, 8, 9 equal sections. And 8 of them are shaded red. So we can say that 8 out of 9 are shaded red or 8/9 or 8/9. Let's do one more. What fraction of the circle is shaded red? So we have 1, 2, 3, 4, 5, 6, 7, 8, 9 equal sections. Did I count that right? Let me count again. 1, 2, 3, 4, 5, 6, 7, 8, 9 equal sections. And of those 1, 2, 3, 4, 5, 6, 7 are shaded red. So 7 out of 9 or 7/9 are shaded red."
+    }
+  ],
+  "manifestSha256": "7b506ea48079202e31c4d211e62bf5e194523923ea41238211b4eee64e1c7e42",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "4e8055fa6c034ffbc89f477cc0c803cbfbe6244abfd85ffdf276ff76b0f04735",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "293d7cc1aa3d84ed90ffa62225720841c21f587557a696b47aba79548c64f7a6",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "512d3e56d3347ea33d92f731953db5b9ce7e876de98d3361dbe84cdebb4b970f"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "416c5836b7b7a9531b4f164d0b13ed198359146969eab1c0c6d74e31f70427ff",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "8603dd92d112aa83cb9f2aa166e94d4baa3e0a04c4362272544a0d8f702139b4"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "Pz6bii3Jcmc",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/Pz6bii3Jcmc.mp4/Pz6bii3Jcmc.mp4",
+    "sourceVideoSha256": "354e0434289d1b81ab29344ea6ccb6e0eaa59dde98b09f707d4c35adac0c89cb",
+    "checkedAt": "2026-11-26T20:56:17.205092+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "293d7cc1aa3d84ed90ffa62225720841c21f587557a696b47aba79548c64f7a6",
+      "medium-chunk-001.json": "416c5836b7b7a9531b4f164d0b13ed198359146969eab1c0c6d74e31f70427ff"
+    },
+    "retainedTextSha256": "d20ef1b7c49b341c5479b0b9d18b57d748dc33f73bcd42ac3e2f7f58eb0de645",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "909604efc238f5ca1259afbfaefe064a6277a941d45a8eb802bb87e1be1cadcf"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "7da9021f529310173394163130f021c96bae8526ab8d77fe0148cd3a1d72bf9f"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "27f5503bcc8cac722bd41cc6094300368822c99d0ebd06d439c96c2ca3baba4b"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "fd5b66792dfd7387fee792aeb6538cadab6f523aa106a4041c8bee48d2de55cf"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "e8f26e91d2c3aa693afe263ec738f7613f0ca544a06b8d95dd61af0c2c409668"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "fe71dbf14c26fed68af5f5e1546adec1a6db895625357de09098655570615d96"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "dd58b0bea62d87acb59ea139bdca707a88205f6c02092d4a4d087db855ff73e8"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "bc0509eb3c43c6929c1bc612883b27815252c0b9d1f625846fa3d8cdaf6b66b2"
+      },
+      {
+        "second": 117,
+        "file": "review-117.png",
+        "sha256": "a8e0969c9ea09925e4edd90f153d5e6ac7cd09ad3d8838db3244496f1c5f6bf5"
+      }
+    ],
+    "reason": "Both complete first-choice medium windows match full overlapping independent0to62 and60to118.376 audio review. Nine source frames checked and full20,90,117:circle7of8,bar8of9,circle7of9. Original spoken grammar,color-selection false starts,and repeated over8 boundary phrase retained unchanged. Slash and stacked fractional notation correctly represents spoken fractions. Exercise interface is source recording,not an OpenLesson interactive. No missing instructional wording or raw patches."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "d20ef1b7c49b341c5479b0b9d18b57d748dc33f73bcd42ac3e2f7f58eb0de645"
+  }
+}

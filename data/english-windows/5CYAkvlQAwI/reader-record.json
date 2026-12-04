@@ -1,0 +1,339 @@
+{
+  "id": "5CYAkvlQAwI",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/grade-4-science-pakistan-national-curriculum/xd6642c7f392cd435:forms-of-energy-and-energy-transfer/xd6642c7f392cd435:heat/v/temperature-introductory",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/5CYAkvlQAwI.mp4/5CYAkvlQAwI.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-29T03:37:55.031935+00:00",
+  "audioDuration": 138.9714375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 47000,
+      "text": "Temperature - How hot or cold something is Hello everyone! Think about holding an ice cube and then touching a warm cup of tea. Both feel very different. Today we'll learn what temperature means and how it helps us understand hotness and coldness. Let's look at what is temperature. Temperature tells us how hot or cold something is. Everything around us has a temperature. The air, water, objects and even our bodies. So quick question. What does temperature help us feel? Correct!"
+    },
+    {
+      "startTime": 47000,
+      "endTime": 94000,
+      "text": "How hot or cold something is if you guessed the warmth or coolness. That's also correct Let's look at hot objects objects like a cup of tea sunlight Or a heated pan have high temperatures. They feel warm or hot to touch High temperature means the object has more heat Now let's look at cold objects Ice cold water and things kept in refrigerator have a low temperature They feel cool and cold to touch Low temperature means the object has less heat Let's look at temperature of places different places have different temperatures a desert is very hot during the day while a"
+    },
+    {
+      "startTime": 94000,
+      "endTime": 138971,
+      "text": "a snowy mountain are very cold. Temperature helps us understand weather and choose suitable clothing. So a question, why do we wear jackets in winter? Correct, because the temperature is low. If you guessed it's cold outside, that's also correct. Let's do a fun recap. Temperature tells us the degree of hotness or coldness of an object or a place. Hot things have high temperature. Cold things have low temperature. And temperature helps us understand the weather and our surroundings. Good job everyone on learning temperature and how hot or cold something is."
+    }
+  ],
+  "manifestSha256": "95764feb13db3b7ad19d158ba2af966944241bb533ddc36a6cb405fe4f348efc",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "31d0e30b7b307a37ffde8b9f0e7b98be69482e53eb4247084adb365d9022a561",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "8716f9e1e60291408642b6dae440c6341071dda98097c906deaed0e8b6ed8ad4",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "c247776910ff555c68b0642ba238d6db9c1c20af4b2e284d63c397f2fee6169b",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "34359c3ce1e61eb99342ab367e52dbe4fd4ebe34c1e97985575b113e5c4b602d",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "ab0f217e6bd1a3be9bda9cc4c9b80b89a6758e19140fb4ca4760f08b95313b96",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-002.json",
+        "rawSha256": "b2c9194ea27d12f7f185540ec677e620797e7f62a222159fe95c25fff1b5a4f5",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "3c56e62e6b2b43ba4d786969105aa703d4c7ccee85b5303c3bf0341063998052",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "5CYAkvlQAwI",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/5CYAkvlQAwI.mp4/5CYAkvlQAwI.mp4",
+    "sourceVideoSha256": "aef061d2566907bcd1478fc7efdadca74688971715d9ed1d7b1361d240abfdc5",
+    "checkedAt": "2026-11-29T03:37:55.031935+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "8716f9e1e60291408642b6dae440c6341071dda98097c906deaed0e8b6ed8ad4",
+      "turbo-chunk-001.json": "34359c3ce1e61eb99342ab367e52dbe4fd4ebe34c1e97985575b113e5c4b602d",
+      "turbo-chunk-002.json": "b2c9194ea27d12f7f185540ec677e620797e7f62a222159fe95c25fff1b5a4f5"
+    },
+    "retainedTextSha256": "f60bed3fe2987b54d3ccc08d44f654a337922c47c4e42f64ccc941c67a0c8c27",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "a00036e57bd8820238bfd5ff9fcf9c5752b4a42147ac6739de1c62a56b526ffa"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "afa9345328be95100fcb6d3da3c4861a18f05bb6b37e2a43599cd899b1ff4737"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "07baff776113a28d8020bc10276fc49c1cfb5aadb343cd54318ee197e92c50d7"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "897ef58a1fd571afacb49d79a01fb93281e116d58e90d55d69ee2e0334c291f8"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "b8adbbcf7bd039cf0eb6ada8689b639e0aa59dfd45443e14a83e8de160d9221c"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "53ccbb47e26621363a010cd47f6f12ba202733a49062b6051aa6bfbab035c172"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "96c13d0c39e7a8fc5abc635453aca67438d3922dd942dfd44113ce4f0e9e5b54"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "1189cc0c0135167934e281e287ebf23f5e0d6c60d67d33e9238e5e7c43734d9e"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "8f1698fc9dcede6987aa77c5072a03672527a9f1b360281195ac2bd18794a6af"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "60119bbad813a30d72f0fa74b1acdd80766852ee667129c0f8e517d5f2e11152"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "180844313e114611b14e1d1f6a6d501100c39b31f9c9bc251d658cee5725a6fd"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "0d81ebeeff3be60de50d729b6ed8ae63518d81488b340e83301ebb1455222cbd"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "708f6ee4a59879923524dbd77c6917f027cf824ae4ea9d1d0d8fcd8da8b65e2f"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "0baca6b34c0397b1ae29faceb52ca19ab9530ae9ad75532e5575ea8b0a6238b6"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "626cd9ab6db7c33e12f7529ec91ae4e0c130aedcd5813a264b368af9aafa93ef"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "932d8aadad1732102c9f86b424e79fed768f5113a0d87f43f76f9bed70ec056f"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "7a730ddc5018ec32206a5d31128b106cd1e363445fccb7fc8d8c5ca48c6840a4"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "d18fcb8d9d6846c7cdd552332a0d71a8973401089b7a0e4d618e7534e2b1a9fd"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "1b02065eadb3b01b192cf0834720b48908d76689a9191e92937e77f248a00924"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "9a53776159da45aec029a97da32b66a3a4c62a8237bca7f3254d63f52bc8ca2c"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "50bf9016dd04ced6cc60726fa57a957e7837dd1803ae7058cf353ac32aa50748"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "e4b865853e37f7fd0c45b5759e41d3691ed7958850a7ca3b9f36b9f495c0df12"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "28496f0c6546238d0a96b99e7a1657845987128c045d6bac2ec6b77cec9c4168"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "7b4a053a7beb8aac412ec474e24efa94e5e7320d2792b29057849548cb85afa0"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "bae395d13d83229e84105f33d25261909006bb33ab9e803dbe36e56f41842e84"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "ceebea619956bfa01952c1d504eb7c4f917454fb7c98d12ba6f960ca37e82549"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "bf9b378314d6121dc09d9ed64b7776f58b22fe9b30990e57d4b883f0281c9bca"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "24a922ceaf8bd0a3dbf31b986fc6b1f972bac7f2942bbb1788db05d9fe5875e6"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "5aff6ac383a8b1b58dfe8e5f102102de47aa7f9d883c014956661fd50bb87580"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "774df2b1529b043bfa48718d8ebe3fd02a4d281c2ff86212dcdcae28843f3851"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "21254dd8373cbf1d79f66c78afc23d5ec2ca95e38d4543d6be389265e9e14458"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "d22eec83107780f81eb68a6b111b790acd77e01f71bf6b7bfa7be93c4d5598ff"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "7912c682a8fd47335d5272e22985d040b88dd89a9ab7b95a3bbd888d99fca436"
+      },
+      {
+        "second": 99,
+        "file": "review-099.png",
+        "sha256": "5528bee85f070dde82e3206722cfad4140b22c13607336b4e335cf470235e4ed"
+      },
+      {
+        "second": 102,
+        "file": "review-102.png",
+        "sha256": "7dadfcfc79c2271f01220c7faaade693628b7d9c11909493a2f37df5e825f3d7"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "042c62e43bf6ed114f64ab9860c0008656fdd40f0f1dfd84eee4e48ef05bc0e4"
+      },
+      {
+        "second": 108,
+        "file": "review-108.png",
+        "sha256": "b807c327ff5b90485b540eb0ace612ed4f1d4ee4fddbb23c0abc131bbd4ea782"
+      },
+      {
+        "second": 111,
+        "file": "review-111.png",
+        "sha256": "61fe8b18289bf929d88bf649489dbf541a394db87fb96592410071ae93ae782f"
+      },
+      {
+        "second": 114,
+        "file": "review-114.png",
+        "sha256": "83626153e9f2b9258413cc1db3ede20d21708ded5753472d10ad5f92334c13fb"
+      },
+      {
+        "second": 117,
+        "file": "review-117.png",
+        "sha256": "f182a571d696b56e70d928cf1cffdbbf74b7af86659b66e8b2a986f156c44139"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "19956f0126638d6265bd3f1e6b72443eda3e1cf15fc3fa72d55a8257c1881669"
+      },
+      {
+        "second": 123,
+        "file": "review-123.png",
+        "sha256": "3413bffcd00a613f3c25cb5ff9fe07f30147f1be87d1690e91816382ea4c8e37"
+      },
+      {
+        "second": 126,
+        "file": "review-126.png",
+        "sha256": "73d1ed3bdb5a98b0e1bc105b8354487b6a44e28859a2ef6fe670a0be1a19e986"
+      },
+      {
+        "second": 129,
+        "file": "review-129.png",
+        "sha256": "a16c89d9c6091be78b2eba4d4ec8699f1d53afb01e46f0866ed41277d48141cd"
+      },
+      {
+        "second": 132,
+        "file": "review-132.png",
+        "sha256": "89be501f78b93805e4e00e3d42b76d94b913f3778ec25d2ac0ea8f4469314506"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "bc88cf7570647629855b5bb4c558a814934336862d7362854a0ac7e921ba7a5e"
+      },
+      {
+        "second": 138,
+        "file": "review-138.png",
+        "sha256": "0ad28b952db1e4d088c6c43a93cf29a03fcb9f758b91dee6fc772338b291d702"
+      }
+    ],
+    "reason": "Full 138.9714375-second audio independently rendered and compared with all three complete unchanged turbo windows. Entire explanation, temperature definition, hot/cold examples, places, questions and recap match. Narrow approved caveat: third window repeats a at boundary after preceding window ends a. No text patches or alternative models. Forty-seven source frames at three-second intervals inspected. Separate attribution-only source note identifies the qualitative more heat/less heat wording and the hot/cold examples shown, without rewriting transcript or presenting it as a quantitative comparison."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "f60bed3fe2987b54d3ccc08d44f654a337922c47c4e42f64ccc941c67a0c8c27"
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "summary": "The recording uses more heat and less heat while introducing hot and cold objects. Those are the source wording, preserved unchanged here. Its examples and pictures compare everyday hotness and coldness; the recording supplies no measured amount of heat for these objects.",
+    "statements": [
+      {
+        "second": 69,
+        "text": "After showing tea, sunlight and a heated pan, the recording says high temperature means the object has more heat. The accompanying picture pairs a steaming cup with a rising thermometer symbol."
+      },
+      {
+        "second": 84,
+        "text": "After showing ice, cold water and a refrigerator, the recording says low temperature means the object has less heat. The accompanying picture pairs ice with a falling thermometer symbol."
+      }
+    ]
+  }
+}

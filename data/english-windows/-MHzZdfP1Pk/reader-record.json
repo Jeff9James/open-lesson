@@ -1,0 +1,177 @@
+{
+  "id": "-MHzZdfP1Pk",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-6-ncf/x04ca845a9a148c80:data-handling-and-presentation/x04ca845a9a148c80:collecting-and-organising-data/v/tally-marks",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-MHzZdfP1Pk.mp4/-MHzZdfP1Pk.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T20:50:53.043010+00:00",
+  "audioDuration": 239.1466875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59843,
+      "text": "Suppose there is a class activity in which every student needs a colored chart paper to participate and you are given the responsibility to collect the data of the number of students who want each color out of orange, blue, yellow, green and white. One way to do this is to ask your friends who want orange colored chart paper to raise their hands count the number of hands and write the number down. Similarly for other colors but there's always a possibility that one student might raise both hands or might raise hand for more than one color. To avoid this we ask the students to form a line outside the class after the morning assembly and we will allow the students in the class one by one after asking them"
+    },
+    {
+      "startTime": 59843,
+      "endTime": 117759,
+      "text": "the color of chart paper they want and prepare a table like this. Suppose the first student says yellow. Then we add a mark next to yellow. The second student says white. Then we add a mark next to white. The third student also wants yellow. Then we add another mark here and we can continue this till the last student in the queue enters the classroom. Suppose this is what we have after the last student is inside the classroom. Now we can count the number of students for each color. These marks are called tally marks. The only issue here is that there are too many marks to count here which might lead to counting errors. We can optimize the process by a small trick."
+    },
+    {
+      "startTime": 117759,
+      "endTime": 179157,
+      "text": "Whenever we have four tally marks and we want to add another mark to it, instead of putting another mark like this, we can put it across the four existing marks like this. How does it help? If we apply this trick while counting, our tally marks representation will look like this. Now this is much easier to count because every pattern like this represents five students. This will speed up the process of counting as we can simply count the number of times this pattern occurs. Multiply the number by five and add the remaining marks to get the number of students interested in orange chart paper, that is 13. Similarly, we will count for other colors."
+    },
+    {
+      "startTime": 179157,
+      "endTime": 239147,
+      "text": "The number of students here in this column are called frequencies of students. Now let us answer these questions related to the frequency table we have developed so far. The first problem asks us about the number of students who chose the orange colored chart paper. Clearly there are 13 students who wanted an orange chart paper. The second problem asks us about the total number of chart papers required for this activity. That will be 13 + 7 + 6 + 3 + 9 that is equal to 38. And lastly we are asked about the least favorite color amongst the students. It must be green since only 3 out of 38 students chose that color."
+    }
+  ],
+  "manifestSha256": "d18881a327d6e18d75492b5f8c3aecf82f78b699d8125fc393fb5cec990f0535",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "59e7c8686a53db5504dc60d49d53ebc0bc8f0df67b3b8ef735cf4bf67124a159",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "8ad9d6427972fe6649f782c928a01224b2b0b0783ec25f27aa29bede3a2d1b2d",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "f3afcddbe56ffbc1190b8bd0a0668ca85acc554f1a35d122635a91219fbae045"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "5097498183dc43778f8831fb0b624d13db3c9c28c1f18ee0acc08aeb24ca5949",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "8a3f6ad7332d68b5381684e471b016b6b154e3820c1dc8dc77b5154c157bb264"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "0659f0e22b530fe417833bec69848468b17a877db854214325ae884f43a7b524",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "e9090b0f8baff144113491d927895b12cb31c6b9803588e0729dadbdc2259308"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "72ff46489658fe10888c7bb0d9120950c334f5d07fa0bdaf71cd35cf9943d5b0",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "5e483386dccc7fb96478148bbfc55ab1a0e3b980dbdbf90e05a4f21a66272175"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-MHzZdfP1Pk",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-MHzZdfP1Pk.mp4/-MHzZdfP1Pk.mp4",
+    "sourceVideoSha256": "b78020dc3d2168431fb103ad971d95c6acb34c28fd27ec13db08f45a34d112b4",
+    "checkedAt": "2026-11-25T20:50:53.037589+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "8ad9d6427972fe6649f782c928a01224b2b0b0783ec25f27aa29bede3a2d1b2d",
+      "local-chunk-001.json": "5097498183dc43778f8831fb0b624d13db3c9c28c1f18ee0acc08aeb24ca5949",
+      "local-chunk-002.json": "0659f0e22b530fe417833bec69848468b17a877db854214325ae884f43a7b524",
+      "local-chunk-003.json": "72ff46489658fe10888c7bb0d9120950c334f5d07fa0bdaf71cd35cf9943d5b0"
+    },
+    "retainedTextSha256": "9b6bda69f619f131597da93f19cad53ae2dd3672354c8c5dafee0771a0b41b10",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "3a5532a5acdce6ca7832ff4e613001ceef468a957e3d7d24627e1e8f79c4d53e"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "1cb06701acd9f8818bc7a2fbc448a60bc0c42ef5f1a39278e01ce7511d802e33"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "08cb3aeb2d3deaa998366f858a8aa02e0510c71e85669546cfab5742601ba154"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "7b8437cec6ce6c42ee201c44e10c6d395b69f10293b55c821e6fca6c6d8a3111"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "f5153f38318fbb9465623f22cdb4fe626d77dbad0bf3ed4b2e690bd81d5a7fa4"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "749131282be3a2a171041d866bfba5529b726746d80450372396f263a17852c4"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "bd82c14951d90305ac42a80aef7d1045dbc378cedc5dfd3702700dcd6e1bbd51"
+      },
+      {
+        "second": 210,
+        "file": "review-210.png",
+        "sha256": "28153cecd6b0f69c39491446cb34c4b16eedb63ebccbfa325ddd3dfc6dcb378e"
+      },
+      {
+        "second": 238,
+        "file": "review-238.png",
+        "sha256": "7f9533ed33faed75cef78626e2aad5247a2c73ff3d4ed19498e2d59689b738dd"
+      }
+    ],
+    "sourceConflictNote": {
+      "attributionOnly": true,
+      "noChoiceMade": true,
+      "summary": "These notes describe the visible tally groups, frequency table, and completed questions in the recording. They do not replace or edit the raw automatic audio text.",
+      "statements": [
+        {
+          "second": 150,
+          "text": "The source crosses the fifth mark diagonally over four upright marks, so each crossed group represents five students. It highlights one crossed group in the orange row. The raw narration refers to this visible grouping."
+        },
+        {
+          "second": 180,
+          "text": "The source frequency table pairs orange with 13, blue with 7, yellow with 6, green with 3, and white with 9 students. The tally rows show the same values, using crossed groups of five and the remaining upright marks."
+        },
+        {
+          "second": 238,
+          "text": "The source completes the questions with 13 students choosing orange, 38 chart papers in total, and green as the least preferred colour. The displayed colour counts add to 38. These notes record the source table and answers; raw audio text remains unchanged."
+        }
+      ]
+    },
+    "reason": "All4complete unchanged turbo outputs read. IndependentEnglish detection p0.999865.9spreadframes inspected with fullsize150180238. All3internalcuts source-silence. Chunk2firstdecode interrupted beforeJSON; checked absent twice,log retained,complete retry retained. Source table and questions agree; frame-cited visual notes do not alter raw."
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "noChoiceMade": true,
+    "summary": "These notes describe the visible tally groups, frequency table, and completed questions in the recording. They do not replace or edit the raw automatic audio text.",
+    "statements": [
+      {
+        "second": 150,
+        "text": "The source crosses the fifth mark diagonally over four upright marks, so each crossed group represents five students. It highlights one crossed group in the orange row. The raw narration refers to this visible grouping."
+      },
+      {
+        "second": 180,
+        "text": "The source frequency table pairs orange with 13, blue with 7, yellow with 6, green with 3, and white with 9 students. The tally rows show the same values, using crossed groups of five and the remaining upright marks."
+      },
+      {
+        "second": 238,
+        "text": "The source completes the questions with 13 students choosing orange, 38 chart papers in total, and green as the least preferred colour. The displayed colour counts add to 38. These notes record the source table and answers; raw audio text remains unchanged."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "9b6bda69f619f131597da93f19cad53ae2dd3672354c8c5dafee0771a0b41b10"
+  }
+}

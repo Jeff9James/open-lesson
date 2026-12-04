@@ -1,0 +1,127 @@
+{
+  "id": "4TfaAVUJQdo",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/accent-change-videos/xa9f131e32360a53f:math/xa9f131e32360a53f:math-accent-change-videos/v/matching-function-input-to-output-graph-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/4TfaAVUJQdo.mp4/4TfaAVUJQdo.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T02:08:29.238696+00:00",
+  "audioDuration": 69.450875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59846,
+      "text": "The graph of the function g is shown below. What is the input value for which g of x is equal to negative 2? So, what they do here is along the x-axis, these are the inputs. And then the graph shows us what's the output. So, when x is equal to 7, g of 7, we see here is 1. If x equals 9, g of 9 here is 2. If x equals 6, g of 6 is equal to the y-coordinate. At this point is equal to 0. So, what is the input value for which g of x is equal to negative 2? So, this graph over here, this is y equals g of x. So, g of x equaling to negative 2 means y is equal to negative 2. And so, when does y equal negative 2? It looks like that happens right at this point and that happens when you"
+    },
+    {
+      "startTime": 59846,
+      "endTime": 69451,
+      "text": "input negative 9 into g. g of negative 9 is negative 2. So this is going to be negative 9 and we're done."
+    }
+  ],
+  "manifestSha256": "b167f815235dedf442c963c5d8545993fdbf93e742acf2a5da895d680c82b4d4",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "e3b838d709e5282b2088fadf20429f660b0b53682fe7151ec72c4dd8969cc4a0",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "a6ee55cbba8515a82e3c62a58408415686ccab9010172e7759b227af6af64e66",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "05e807ac55590a5bb0b343ebf8546ba134c1d7efadfb32322be0ba5cf17e5b12",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "bd5ff07ab48935121acacbfcca68266d0c505f1a38ce5e6d09d709ff686bd87c",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "5cb0c52afea2d51c17f83c600b4ef9ec8db0b92ca502d5e95def78f187040351",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "25a095033f479c04ed3e7882f7899d0f210a7f8c070196d4f970b2d772581c2f",
+        "reason": "Medium renders input negative nine into g as multiplication; turbo retains complete spoken input phrase."
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "4TfaAVUJQdo",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/4TfaAVUJQdo.mp4/4TfaAVUJQdo.mp4",
+    "sourceVideoSha256": "fd29bdd3b4d983d5ea65ffa128b2f88d39565f45f594cdc42562f48659eb907e",
+    "checkedAt": "2026-11-28T02:08:29.238696+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "a6ee55cbba8515a82e3c62a58408415686ccab9010172e7759b227af6af64e66",
+      "turbo-chunk-001.json": "bd5ff07ab48935121acacbfcca68266d0c505f1a38ce5e6d09d709ff686bd87c"
+    },
+    "retainedTextSha256": "5c4173b138c5dc343edc1352b5a47946ddcb7ee86a66e8f6d11fec49d49c648e",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "ad4e83fc67db969885adb6a01ff4d6160f20dea9b379f9bae0da574a1fb7a278"
+      },
+      {
+        "second": 8,
+        "file": "review-008.png",
+        "sha256": "2976b75682d6a99036a7db1301510c0b495e5f86e75d94d94ffe8fb250aecba9"
+      },
+      {
+        "second": 16,
+        "file": "review-016.png",
+        "sha256": "c66cae1a47c960e9bfd5784ef82cfbcebe47650521b003699f54d3b8c607a05d"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "a6edb30293090ff8be788ae4a4504c977decc56e7da2b14d1c774d1ac0323c2a"
+      },
+      {
+        "second": 32,
+        "file": "review-032.png",
+        "sha256": "cccbec7e058cc8f723c6f6ab8d34ff7f3f5df305422c4c8251ba30ff6ed5fe7b"
+      },
+      {
+        "second": 40,
+        "file": "review-040.png",
+        "sha256": "cba3d79f81b4524e43d8758b1521696cafece7d26155d1d9462c7d4c811fbb16"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "1d9f150b5843392920684b13e013b494fc2f63d77f8be9acdc64b4ca094be4a9"
+      },
+      {
+        "second": 56,
+        "file": "review-056.png",
+        "sha256": "dbb4b19e9c44abae39210614834300c8392bccb97e29a6b0dc82edaec0238600"
+      },
+      {
+        "second": 67,
+        "file": "review-067.png",
+        "sha256": "5bc93a09ab5069115e18cc6362d077da04b073ec606207a72a0e97f3055350cc"
+      }
+    ],
+    "reason": "Full000001 source audio and nine overview frames reviewed. Medium000 and turbo001 retain all graph inputs and outputs: g(7)=1, g(9)=2, g(6)=0, and g(-9)=-2. No text patches. Medium001 unused because it renders input negative nine into g as multiplication. Selected source intervals join at you/input without omitted speech."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "5c4173b138c5dc343edc1352b5a47946ddcb7ee86a66e8f6d11fec49d49c648e"
+  }
+}

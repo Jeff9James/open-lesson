@@ -1,0 +1,266 @@
+{
+  "id": "WI6QlSUs2u8",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/grade-1-math-snc-aligned/x06c78c7200e7aaa7:measurement-length-and-mass/x06c78c7200e7aaa7:measuring-length-mass-and-volume/v/which-one-holds-more-water-pk",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/WI6QlSUs2u8.mp4/WI6QlSUs2u8.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-29T11:56:18.691169+00:00",
+  "audioDuration": 110.6895625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 56000,
+      "text": "Are you ready to be a water detective? Let's look at different containers and use our thinking to find out which one holds more water. Look at this bucket and the mug. Both are made of plastic but the bucket is much bigger in size. It can hold more water because it has more space inside. So the bucket can carry more water. We have a glass and a cup. Now the glass is tall and the cup is short. But just being tall is not enough. We have to also see how much space is inside. Let's look closely. The glass is also wider and deeper. That's why it can hold more water. So this time glass wins."
+    },
+    {
+      "startTime": 56000,
+      "endTime": 110690,
+      "text": "glass can hold more water. Now we have two water bottles. Both are of same height. But bottle A can hold more water than bottle B. Same height doesn't mean that they can hold the same amount of water. If something is wider and has more space inside, it can hold more water. So detectives, now we know to find out which one holds more water, we have to look at size, shape and the space inside the container, not just the height or the width. Now it's your turn. Look around your home. Find two containers and guess which one can hold more water and try testing it too. Bye bye."
+    }
+  ],
+  "manifestSha256": "81c25b58cada5e668707e365e89bf3b27a188c0ff4439eb30d930137fb99b993",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "90eed099733a80a3f8879d7c61020162270f8e6142a136347dcf14d854c74c94",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "3d4fdd56462a8938e3924a582eb61698b893999dcc304461a1974be7a6f66361",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "61b5d77eb81d394cf22053514e603bba37b6e6239ac2e0ea76e04066c4e00166",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "64c4ba16248585e8be23118b5734b83d6fb1353a48f68030a29a663160839e16",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "4aa7615b429fb2d199927607c00619b39bc6083ac277314ba3e639080d658f98",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "866e3d856b70604bc6af092a04fe70b6cd485cefcda22f39076a35b0243fbffd"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "WI6QlSUs2u8",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/WI6QlSUs2u8.mp4/WI6QlSUs2u8.mp4",
+    "sourceVideoSha256": "5f7a46ec24234e9234e8293803232d0e311cf3809e8f1704f0e3940c6e6a5a3b",
+    "checkedAt": "2026-11-29T11:56:18.691169+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "3d4fdd56462a8938e3924a582eb61698b893999dcc304461a1974be7a6f66361",
+      "turbo-chunk-001.json": "64c4ba16248585e8be23118b5734b83d6fb1353a48f68030a29a663160839e16"
+    },
+    "retainedTextSha256": "8f1be58c4b6518410f5f507df810c96c14c5dd4a83fea1fd52625c3c496a69a6",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "5eed1dffb955491f5e4f089f480929a5572c354f37a883e71c15b29393751cf3"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "6bce4c9f1849d51af23c3a1e4a9bb7777b96319c95b05a9fbf4e3b8e932690a5"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "91940f1d8c113dd57529f572b1204d6b91a056fbbea25ddb2a675ba69e76978f"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "6f9c5cc7ee332f38ce0965b5f484555134d37d65c0062eeae63a5246431d1e3f"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "91064b5b7502b39b6da31d17b5dc7b24dc52a1d39ab08c67946fa6bfe511476c"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "ef1c964fb8e024fe03c0ae728cb78de562c7f507b26aa3ae94422ad480a0db94"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "5a55887dbffdc5ad5cacfa25c9c500caeb4ff9081a6a4f5f36ceb7e50449b5ae"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "51a3c8bc202c37ded13f39dc8451906d0d37f7eda0e08fbf01e49dd839f5e6ab"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "d17b69777767229536814b8f80f5bf6025af2d7574db1e5938d4ea0ae7d9f608"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "0dab7cca942db614d083857f37bd9961a732bc4172369236ce017c21d4d90ea8"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "873f52c317342be58645ea2f17b33a5337e9b847b17800ff93fb522f7eab7c40"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "2a155ecc74f8eaf7f0e3101b53102d6ef3028e0c639bd4baccd7530c2083a2ef"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "1f6defda13ddaae2af773c70ed77bec889e833a033af34d377b93b819dbe1b3d"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "1335ed7f13b01f614d16f602ff2411ca9eacce76faa8fcc4481fa1aecec0d595"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "22b5666df1731905fd9a9c247953774a5abbdf99c63de28246bc65fc07b265ba"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "0f3baee140d9ae13d8e4805dced6eeddc13a1d8939cf303848bb957b26d1188d"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "af164a935d3fb2609b2e1fc4eceb2bc32c80a5496ab9329190500bdca7966e74"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "f370f12e0de909e3e53e2a8a02a7f9d4b17d61d9018ee4a6fb57573951badc3b"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "dca585f845c8577f0317079a7f9790c23eed244eabd786c44a14fb6b98030151"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "c6b4b740133cf71d3a1ffc0b370b18ac3933a6abd09e32503e7764bca26b1db2"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "21a0f3eccc8c3851655d930028639210e149311423580fa700a2867b444c66a9"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "fc5e65175305f9a0cebf61ecd8c7be3f1eacd38a5a0ae3acd94b271710366f27"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "70aaef3e55a49748db37dafdd94040ca4b5bbe2e886bbf02536d993e1a88c0b4"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "7aeb0cb66462fa4de1313f6d27b6d363477bc2acdefc3060303def837ed27f47"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "e63ca71de76c761aeef9d65cce98b4566bb972851f7dddb1eb93b9f698a8519a"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "e95ff8e91024dfb173855c034bc3ce8673a9616c32fe3e91f9e493864086a173"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "159c0e4d6f7d8f0bc2711de4dc55ce47818ea906d204f1f4f744ecc9e3f7f782"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "86b3f7586a3e8ead9432c1b410dd0b7bac7bfda0527cd3392474474b18b524d9"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "c4c0cd386cf7b74fbbab63196e9f47a50e9f5425f2a4c5c5786f658f94737335"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "b4ebbdc84f2acf725b3791bbc691c2500f688e52b9acd7589af7cf08821f90cb"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "fac223937e2da24b0654171144453c1f5453653081baf14205489dd9ef84ae6c"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "1f08ef96b48ea9d110b15e3352e8746eddba5d667597d9752b3fb1a5b5f888e3"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "06c61a10d4e2da7e2e2c976b8a5b105ec4e29aee8fae14f9af32b279bbf3ee4d"
+      },
+      {
+        "second": 99,
+        "file": "review-099.png",
+        "sha256": "09d5ea09ac2378758291d59f036be2be2cc1b205b3d953fd01d975165ebd9e8a"
+      },
+      {
+        "second": 102,
+        "file": "review-102.png",
+        "sha256": "f17b8a79fdef8dada4f8c321fd34f4f23028b0e6b73541a820ad2fa68b3b975f"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "2c93de3ae656dbefea7cd560e41c7df0a7d9be452c8165d2f2f8c140dc51f79d"
+      },
+      {
+        "second": 108,
+        "file": "review-108.png",
+        "sha256": "7239b25cfab2ea6f70c60a92c248fe05ad68b8a7dfe9a4cc816799cbcb10e594"
+      }
+    ],
+    "reason": "Full 110.6895625-second source and both complete windows independently rendered and compared. Both turbo windows retain every introduction, container comparison, size/shape/space explanation, question, home-testing instruction and closing beyond punctuation/case; Bye bye hyphenation only. Medium second omits opening glass can hold more water and is retained unused. Thirty-seven source frames at three-second intervals through 108 inspected, confirming bucket/mug, glass/cup, equal-height bottles, wider-space comparison and home-testing prompt. No patches, no separate notes needed."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "8f1be58c4b6518410f5f507df810c96c14c5dd4a83fea1fd52625c3c496a69a6"
+  }
+}

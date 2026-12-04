@@ -1,0 +1,117 @@
+{
+  "id": "v0u6oMoujfA",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-7-ncf/x063f95a40c290960:finding-the-unknown/x063f95a40c290960:generating-linear-equations/v/writing-expressions-with-variables_indian_accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/v0u6oMoujfA.mp4/v0u6oMoujfA.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T16:56:44.143440+00:00",
+  "audioDuration": 81.850375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 61248,
+      "text": "what I want to do in this video is write the algebraic expressions that represent the same thing that these statements are saying so this first statement they say the sum of negative 7 and the quantity 8 times x so the sum so we're going to have an addition here of negative 7 and the quantity 8 times x so the quantity 8 times x well that's just 8x so i can just write 8x over there so it is negative 7 plus 8x or you could view this as the sum of negative 7 and the quantity 8 times x let's do the next one take the quantity negative 3 times x and then add 1 so the quantity negative 3 times x we can write that as negative 3x and then we need to add 1 to that so that's going to be plus 1 now this one negative 6 plus so we can write negative 6 plus something the product of negative 1"
+    },
+    {
+      "startTime": 61248,
+      "endTime": 81850,
+      "text": "and x. So the product of negative one and x that's just going to be negative one x which is the same thing as negative x so we can write this as negative six plus negative x or we can just write this this is the exact same thing as negative six minus x and we are done."
+    }
+  ],
+  "manifestSha256": "94fb66b4af1002d84668bcef0bfef188ff5b182458f55a8b0c02cb26b3a25cdf",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "76a513dbec142b5bc63afc4b94839cce0f5e10f36e106803698ec8f19f3ec67d",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "007181fd5dc018c944d5cfa12218fcc94eef66c9c2b5840b01fb3f0613d15842",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "71fe7c2daded0262491af4096b00bb32c843e9279d706c4fec36ad557d8cb146"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "ef1de41fc2140926bed10ccf3594819c2200de98a713b039feff3f2edbe19588",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "5aaff4ee8c406ee0749df9d90bea9bb98b3f4fd9c2738c8026bfeb46633f6203"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "v0u6oMoujfA",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/v0u6oMoujfA.mp4/v0u6oMoujfA.mp4",
+    "sourceVideoSha256": "ef2dedd8eff45562ae80ca62873d42d2fc271cf9935962caeffd1b6b84ca939c",
+    "checkedAt": "2026-11-26T16:56:44.142629+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "007181fd5dc018c944d5cfa12218fcc94eef66c9c2b5840b01fb3f0613d15842",
+      "medium-chunk-001.json": "ef1de41fc2140926bed10ccf3594819c2200de98a713b039feff3f2edbe19588"
+    },
+    "retainedTextSha256": "602b5fa3ccf612193ed42337b8c6409099f4d713c3e2ec12deb42c6a62649444",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "b31bef7d251532cbd0645ca8ed0b31462330745c677c43839713f24d3c1e03e7"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "986b683c74276610efee77e92dec2a17b14b797823f1126be5866b09cce8bd01"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "ee18a0ecd8c10041a413e620ffb59f3d1f432986fa4770691f9d489346414f8f"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "16adc3ac33bdcadff333ef766e4afa82fb2d33761e1632e19b8cdd1fdbbf6d5d"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "fd69bb2f3aa74b6d68f1f1757dd91f7c52234559fe9dd47a3eeed696d1b1e23e"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "0c430dbfb119bbe759e81210ce97fd3f055b78628cc2e56265a73017429f3e3f"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "a8dfc43f11dcb467d9cfbbf08ecd7bc1a788103eeac3d02c407b4ecf9e7464f8"
+      },
+      {
+        "second": 70,
+        "file": "review-70.png",
+        "sha256": "90682ce05fca26d402299f474291ad2788a2163fc7afee9f5251e368343b55ae"
+      },
+      {
+        "second": 80,
+        "file": "review-80.png",
+        "sha256": "9f846cbf7362d4c6c7ee55eaa604f99741c5762ec7f3363e11ec90c8f529e565"
+      }
+    ],
+    "reason": "Both whole first-choice medium.en outputs read. Independent overlapping0\u201343 and41\u201382 audio covers fullrecording and61.248silenceboundary. Nine spreadframes and full80 inspected. Negative7plus8x,negative3xplus1,negative6plusnegativex=negative6minusx agree with board. No replacement explanation or source-error claim."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "602b5fa3ccf612193ed42337b8c6409099f4d713c3e2ec12deb42c6a62649444"
+  }
+}

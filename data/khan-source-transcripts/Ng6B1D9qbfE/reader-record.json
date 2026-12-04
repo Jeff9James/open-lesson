@@ -1,0 +1,151 @@
+{
+  "id": "Ng6B1D9qbfE",
+  "sourceMode": "khan-augmented-transcript",
+  "status": "ready",
+  "sourceUrl": "https://www.khanacademy.org/humanities/constitution-101/x7a03a96a83aa80ff:civil-dialogue-the-constitution-and-constitutional-interpretation/x7a03a96a83aa80ff:why-have-a-civil-dialogue/v/why-should-young-people-learn-about-the-constitution",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/Ng6B1D9qbfE.mp4/Ng6B1D9qbfE.mp4",
+  "text": "I think young people should learn about everything for the best reason of all, which is that it's fun. I mean, there are lots of things that are fun, but learning is one of them. And learning is one of the few things that are fun that if you do too much of it, it's not bad for you.\n\nEverything else that you do that is fun, you can't do too much of it. Only two things I know of you can't do too much of that's fun: one is music. You can listen to it too loud, but you can't listen to it too much. It doesn't have a negative effect on you if you enjoy music all your life. And learning. I'm 83 and I'm learning. It's my only fun, really, in a sense, but it's a lot of fun. And that's why I do it: to begin to understand for young people why things are the way they are and to realize that they're not really like they are because of what they've been told. They're the way they are because of the way they evolved over long periods of time. Nothing is more fun than to learn.",
+  "sourceResponseSha256": "7fce57102cd9da570fca08fd4f17b0bbc25293b7855bf20d89bcea69ba14e50a",
+  "videoSha256": "f41df34a20e27ada763f1777a630029fd8cd968d347232b8b1491b813cd12807",
+  "audioSha256": "a5e48ddea949f830deab8f9e6c749f08ed29cbccfd9a7ffbcaf24fb11fdf5cc5",
+  "audioDuration": 75.3951875,
+  "createdAt": "2026-11-29T18:26:10.316504+00:00",
+  "review": {
+    "fullAudioCompared": true,
+    "framesInspected": true,
+    "sourceTextIsEditedNotVerbatim": true,
+    "reason": "Complete source transcript compared with independent full75.3951875sec audio render. Source omits repeated connective and lightly edits transition to begin to understand; explanation and all topics preserved, labeled edited rather than verbatim.26frames0-75every3sec visually inspected show title, speaker, learning/music illustrations, historical images and ending; matches talk, no math or unseen board steps."
+  },
+  "frames": [
+    {
+      "second": 0,
+      "file": "review-000.png",
+      "sha256": "4006636cd2705395c32ca75fd8cf08d0e9ebb88a9411a822b6e8a5485745e98c"
+    },
+    {
+      "second": 3,
+      "file": "review-003.png",
+      "sha256": "fc93e8a8b0d7bc94117e94fdbdefebf14ab9af43f539b9a445a1fc26926db59e"
+    },
+    {
+      "second": 6,
+      "file": "review-006.png",
+      "sha256": "8001be53d6582b2b6ea9888ec776cc46e17d5fc295289a341f054e9d1c8816c0"
+    },
+    {
+      "second": 9,
+      "file": "review-009.png",
+      "sha256": "63b5775fa14df0367af067a18f74892b6b00ad043991f126c5e119314f2e5164"
+    },
+    {
+      "second": 12,
+      "file": "review-012.png",
+      "sha256": "796593b4ba3a17d550808c4d1beff2a819aaeb0727da51643bb50d255d31e16f"
+    },
+    {
+      "second": 15,
+      "file": "review-015.png",
+      "sha256": "d1d5a5b5b962f4dd8889fbdd66040e48d21a373fc97b4e6265c6681c94e8ba9a"
+    },
+    {
+      "second": 18,
+      "file": "review-018.png",
+      "sha256": "9d652eec3331cb9551c9aee2eecda0534870598984cf851df5b2fce942346bb6"
+    },
+    {
+      "second": 21,
+      "file": "review-021.png",
+      "sha256": "1260ebd3adb1990787c0487c7d3906ffacc03e639c5f9f626d81c63084b6c61b"
+    },
+    {
+      "second": 24,
+      "file": "review-024.png",
+      "sha256": "72a4d0d28c38ea6628d93e148104a0131d61ab8be989cb04c81b8f55d2dfadec"
+    },
+    {
+      "second": 27,
+      "file": "review-027.png",
+      "sha256": "81250fb42604ffcb28e2d9f0757b0efbc3716af42998134823934c985d33fb79"
+    },
+    {
+      "second": 30,
+      "file": "review-030.png",
+      "sha256": "202b37a2d0c9ef4f117158ea764ce4bab1aef0dd150bdc2a383884162642bf64"
+    },
+    {
+      "second": 33,
+      "file": "review-033.png",
+      "sha256": "df36b894c7c56c4ee2b3aee390940a7a1b933cfc9abaabbe9078e5373ba96bb5"
+    },
+    {
+      "second": 36,
+      "file": "review-036.png",
+      "sha256": "8bfabae83b3b143c9fe82c69d6dcaff6f5e66c3c9f5253e865ecb9dcc85ae411"
+    },
+    {
+      "second": 39,
+      "file": "review-039.png",
+      "sha256": "0763d892b2d0f50af4a179b53b6e8c88f6cb8d2ec9a0f99e8dbcc8de3d367e60"
+    },
+    {
+      "second": 42,
+      "file": "review-042.png",
+      "sha256": "365f83f773c095251d218e758668fd93bd4d1f9f6b98e8340276736c0fdc1b6f"
+    },
+    {
+      "second": 45,
+      "file": "review-045.png",
+      "sha256": "e27e47e54ee240f6c743855653bedb81d0b7dd19ddeb2adf4d71b37ecf15f39a"
+    },
+    {
+      "second": 48,
+      "file": "review-048.png",
+      "sha256": "239c6c6a8df67822c4be074f2c71320ab285fc8511b26093122b8c57643681cd"
+    },
+    {
+      "second": 51,
+      "file": "review-051.png",
+      "sha256": "6f2bd9842a30d0f10deaf68b1bd8ecdbfe4eff9c7c7528bdfa617c15f5188705"
+    },
+    {
+      "second": 54,
+      "file": "review-054.png",
+      "sha256": "e0977b6f6580b16182ae80ac936e75e70ff83dc72b2b130c19e662920017bd9e"
+    },
+    {
+      "second": 57,
+      "file": "review-057.png",
+      "sha256": "7ed8ac9ad06fab50d5df23a19d266fead8aa151bf4173a2cd31611854af6d578"
+    },
+    {
+      "second": 60,
+      "file": "review-060.png",
+      "sha256": "f8e60d15ffd455edc102b70bd1e45ee5117753fc2d1a063f3d4d4f3088bf8f1a"
+    },
+    {
+      "second": 63,
+      "file": "review-063.png",
+      "sha256": "99498b2c85cd73777da8591c23f2e5913699df8661ad4cc2cde4e0c44b4a4a50"
+    },
+    {
+      "second": 66,
+      "file": "review-066.png",
+      "sha256": "951f4c7c687f49a9ee7108c66110e713f6c9dd3618d44c73ce777544a4266399"
+    },
+    {
+      "second": 69,
+      "file": "review-069.png",
+      "sha256": "4bd8348d438bb42f1e346ede8438d78077de370cb984d885680f37d0f3ebd4e4"
+    },
+    {
+      "second": 72,
+      "file": "review-072.png",
+      "sha256": "dc47bd730194829642275603354f920ef28b5def42d26a79751ff0bb3b157c5f"
+    },
+    {
+      "second": 75,
+      "file": "review-075.png",
+      "sha256": "12dde77916a0e6fc3a0b1e5219787f2184a7b38c320ef5500f1b2b7b67b17589"
+    }
+  ]
+}

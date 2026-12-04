@@ -1,0 +1,350 @@
+{
+  "id": "Oc6UU85baDY",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/grade-4-science-pakistan-national-curriculum/xd6642c7f392cd435:forms-of-energy-and-energy-transfer/xd6642c7f392cd435:sound/v/production-of-sound-introductory",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/Oc6UU85baDY.mp4/Oc6UU85baDY.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-29T06:53:57.240598+00:00",
+  "audioDuration": 155.0860625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 55000,
+      "text": "How sound is produced. Understanding vibrations. Hello everyone. Tap your desk lightly or pluck a rubber band. Do you hear a sound? Today we'll learn how sound is actually made. Let's first see how sound comes from vibrations. All sounds are produced by vibrations. A vibration is a quick back and forth movement. When something vibrates, it makes the air move around. And we hear a sound. The vibrating object pushes nearby air particles. Causing them to move back and forth. This movement of air carries the sound toward our ears. So quick question. What is the main cause of sound? Correct. Vibrations. If you guessed something moving back and forth, that's also correct."
+    },
+    {
+      "startTime": 55000,
+      "endTime": 110000,
+      "text": "let's look at demonstrating vibrations you can show vibrations by plucking a rubber band it shakes and makes sound tapping a drum the surface vibrates and striking a metal spoon it vibrates and rings the sound you hear comes from those vibrations traveling to your ears as the object vibrates it sends vibrations through the air these vibrations move from particle to particle until they reach our ears let's look at vibrations in different objects different objects make different sounds when they vibrate strings make smooth sounds drums make loud sounds metal objects make ringing sounds the size and tightness of an object change its sound now finally let's look at how we hear sound our ears sense vibrations in the air"
+    },
+    {
+      "startTime": 110000,
+      "endTime": 155086,
+      "text": "The vibrations travel inside the ear and the brain understands them as sound. Without vibrations, there would be complete silence. So another question, why can we hear a drum beat? Correct, because the drum vibrates. If you guessed, the sound travels to our ears, that's also correct. Let's recap, sound is produced by vibrations. When objects like rubber bands, drums or metal shake, they make vibrations that travel through the air and reach our ears. Every sound we hear begins with a vibration. Good job everyone on learning how sound is produced, understanding vibrations."
+    }
+  ],
+  "manifestSha256": "17b35398fa7767efcd05dd5acea6dfd982ea21584655117d336f11db59b60225",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "2c234a44555d141396ff909139da47261ef64327a2697c708d45aa206945da82",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "919caa23d0a7772645d032263052a82fd109ddfb9606a9db94e09f2c900b9fc7",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "ed2bc145a1587c06735b2d0f4737f2f1bcde01d7b730e696609cdc96470254a3",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "aaca1f811c3745a87380de564eab381b6c2aa4855354ef772856b02d04dd4e9a",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "c07de0a0a084502fb81d744932df0a24e69bf65ed9dd98a82798fde4ba4bf86f",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-002.json",
+        "rawSha256": "4d5069b453b376b53e29212f77511bf55954ed6dcfa917f7e05ea4dcd38f27f6",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "d0804e94c01c51b68dc5bcc5fad31d04c3b60cac1c57989f39e17440457a050d",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "Oc6UU85baDY",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/Oc6UU85baDY.mp4/Oc6UU85baDY.mp4",
+    "sourceVideoSha256": "44096ca291a654bb6f50f9b54defbf905f9c240f8d9c1979e0a6002a07fc92bf",
+    "checkedAt": "2026-11-29T06:53:57.240598+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "919caa23d0a7772645d032263052a82fd109ddfb9606a9db94e09f2c900b9fc7",
+      "turbo-chunk-001.json": "aaca1f811c3745a87380de564eab381b6c2aa4855354ef772856b02d04dd4e9a",
+      "turbo-chunk-002.json": "4d5069b453b376b53e29212f77511bf55954ed6dcfa917f7e05ea4dcd38f27f6"
+    },
+    "retainedTextSha256": "9e887c317b65184f1357b791e5939e02c4efb04e9ff9d960f84a5b48f1f3f8be",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "7a4c8c0e03c7c45631734130734da7f5d3cceaf6c856752f973a3f7168f47fc8"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "97fb01acf0ac096fc6141b015f17df0a90b72c4e5c5a36274bcb5205668ae024"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "d94cd4c7d69237c585404fd84d1688e1e7444c4050b62e260c893520b379ccca"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "8f1599002d5b11329a0955b64a557722ba86a8b392592991604f08dd69c65f7c"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "0c83fc7d8c9788d80f1b26050a5caa39db1a6e57c6747bbd791a0ac3f2b523a4"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "934c772f34e85a7bda284d154842902eb971b5809657889197fc24f9e89ba935"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "6d91826637a9a7d9278e2ae0fb51335c3550e04b0a6938a158a125b21b0e9258"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "3e487a64136fa635743a4272ef065969d53cea3a7c5a9087dedb9fdb2ece1114"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "52e0fb6da10b1371909f715701389a44581c87c625cd82135de872ac32509961"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "61155a00c1d083f76f7f02ac885249c87fd8b6e9f698a97c0e627f426e4011d7"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "87ce30c2cf227986754a5619f0e50424bf37f043ef676c77f9b890fac3e999f0"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "b6ad109dd73927370c5763bce72e32160115f74ae6ea6713ef31063a8d7517aa"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "d6d332fc2ed0ebf20dcbccfd30c528fe2aa897ccb17cf2b6c6eb8191ff7277c5"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "e8f8d9413a0e66c507e74ea9abfbdc85003b87316e103ebbf696d87ff9a6df58"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "b9870010ec41e01d3457ca9c229eb6460edb51bb98e9295020bb261e5442d848"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "8c37b1c4d1b65c256e2c6ab3f8366ddc8370c7dcac84d2ee1346fe48873c22c1"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "c6bb403e237df2bf7c3ed60bfbd1ae987895322bd2c7c3ec469cae2a71ecfc04"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "2ec3bdafdece1a81650449f634bf93b4456efe2ab435dbb3e1c81452bb9db58e"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "1f0ead52ebe8e130df70e67f9d7febb98c0adef1cafe273a051322e799403dff"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "cd699000a70f906d28623e07d1a47a14bacda13c54e5445551bdbcaa3ed612fa"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "b5614132a5a5da08d7722bb10fba0fe8efc1a856ae2f6254cb60d1214a1c806e"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "91c8858d0587e94c7a5bac1d969b60aa18c000c0b188f89a1d669c1e2677673f"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "19b00b3ffb3ae8d3c840af432cff1940ce7f36dc474d08c2e66625f684c75fed"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "fbacd51be91febb00bc743e989288766c78de79ec20cde065ba717abad5db91d"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "2e330bec212e911846b36dea6f6c60dfdffae837591d519db9ce12df04008cf0"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "bfb41bb509ef5f733cb48717b19fc1b9c694a8fafe633e5de275b5030e3ce494"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "d7192bb7cd4f39226992ca2f28996d56a14525790a078cbb61e93710cb6e2555"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "0f90408f5213022a7b012832a7622235f64bae575b45ba6a88d0d44bd5291148"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "97cd97f0e74ae5776ec3b543bd5c8d7b4b7988c85c5cde5c06b87d1e372a6540"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "7a5a0ebb4bc70b7930b56e29c3282b0297848f4dcbe1ededc0096829811c03ff"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "3ce60770ef0fa4dd4062830aa4d5cb025e35ac87ba8400a65fc58cc981c4bed3"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "dd603dff30bb7f00133b27a4c2b768ff5e535e13f6a5b42b84c62a20e3cdbf29"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "6e096f7cf600006043e1f78668e66e35e19de8ab0b47cebd77e618c62b717704"
+      },
+      {
+        "second": 99,
+        "file": "review-099.png",
+        "sha256": "e7e24be4f1b945d730288cdddc35d15e5b783c181e079fdbb996e75b5e242021"
+      },
+      {
+        "second": 102,
+        "file": "review-102.png",
+        "sha256": "520aee44e3447201f3d54fd4aa56b496795905fb9971ed7793f2fac7668ce254"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "52e47a00b9908bb6b83c52500f4521af383953eea74f78f7c1b35c763fc8f4dc"
+      },
+      {
+        "second": 108,
+        "file": "review-108.png",
+        "sha256": "17ae83ef2d4862bf13f72daa1758deddbaf3d190d0e946c0c460cd1aa520fd37"
+      },
+      {
+        "second": 111,
+        "file": "review-111.png",
+        "sha256": "9bda57d044f98170c6965ed92cc099233c2dab977eb0270dc90fb8cd68d9b8e3"
+      },
+      {
+        "second": 114,
+        "file": "review-114.png",
+        "sha256": "de4e12ad62c175d84de7dd43cfffef61440d0901775a9666f2783b085fd17917"
+      },
+      {
+        "second": 117,
+        "file": "review-117.png",
+        "sha256": "215c368bb2a4fd05bcb1f70c2424173671972cd777f0a0b171c154d49aa380b1"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "58c5a0075203c85b1243ebc33d63e5d880970eae64d4aa4b70583670d423cc40"
+      },
+      {
+        "second": 123,
+        "file": "review-123.png",
+        "sha256": "2c23f880f1c598933410da2d1d1a2db34c5e1ee510eeebe1fa90edbf691f18cb"
+      },
+      {
+        "second": 126,
+        "file": "review-126.png",
+        "sha256": "b36200b204aad9d6a1415f16d90a7c34030c36e2bb9b520c61666547d597ba97"
+      },
+      {
+        "second": 129,
+        "file": "review-129.png",
+        "sha256": "e3058b10edefdcce2aeb9ec790f32add7fdb92dde55a55e35e8d7915716e98f1"
+      },
+      {
+        "second": 132,
+        "file": "review-132.png",
+        "sha256": "00f320c450c40872f9e4a6b390df82743efa5bc9b69a648001249a34383adad1"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "7f368bc1508a34fedb7434eb3bf74c06bbf1c83baf09ddff301d94ec9cb8b114"
+      },
+      {
+        "second": 138,
+        "file": "review-138.png",
+        "sha256": "5256b8fb96a53aa0b1afce0c48a52f5237c7580ffd5fd96dda442af211bab0e3"
+      },
+      {
+        "second": 141,
+        "file": "review-141.png",
+        "sha256": "a72da2cb53551681f0f918a5badcccd9319c9a7b701ba2bd8efa5dc7cee0e97f"
+      },
+      {
+        "second": 144,
+        "file": "review-144.png",
+        "sha256": "10304125f00b771db1526430c9e3ebafccd24a374255467d2ab4e8dbdd183eb5"
+      },
+      {
+        "second": 147,
+        "file": "review-147.png",
+        "sha256": "dc686dd27804d07bc9898b4833b0296435548f6e2ec36a3daa7558e2195072e2"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "24842d94687c40e5821a6d4452ed48b3eed1b28f3b634438b366e332459739e9"
+      },
+      {
+        "second": 153,
+        "file": "review-153.png",
+        "sha256": "4cda3bb6d88f492259494bf07cfd978b1814bfa86284fa5081ceba8ecfe23300"
+      }
+    ],
+    "reason": "Full 155.0860625-second source plus all three windows independently rendered and compared with all three complete unchanged turbo outputs. Full explanation, vibrating-object examples, particle-to-particle transmission, object size/tightness, ear/brain description, questions and recap match beyond punctuation/case. No instructional omissions, word changes or patches. Fifty-two source frames at three-second intervals inspected including vibrating objects, particle diagrams, ear structure and recap. No correction or source note needed."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "9e887c317b65184f1357b791e5939e02c4efb04e9ff9d960f84a5b48f1f3f8be"
+  }
+}

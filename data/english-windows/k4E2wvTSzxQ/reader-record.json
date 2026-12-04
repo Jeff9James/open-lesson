@@ -1,0 +1,267 @@
+{
+  "id": "k4E2wvTSzxQ",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:continuity-and-differentiability-ncert-new/x6f66cbee9a2f805b:continuity/v/continuity-at-a-point-graphically-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/k4E2wvTSzxQ.mp4/k4E2wvTSzxQ.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T18:37:16.017928+00:00",
+  "audioDuration": 385.5209375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 29965,
+      "text": "we have the graph of y is equal to g of x right over here. And what I want to do is I want to check which of these statements are actually true and then check them off. And like always, I encourage you to pause the video and see if you can work through this on your own. So, let's look at this first statement. So, this first statement says both the limit of g of x as x approaches 6 from the right hand side and the limit as x approaches 6 from the left hand side of g of x exist."
+    },
+    {
+      "startTime": 29965,
+      "endTime": 60570,
+      "text": "Alright, so let's first think about the limit of g as x approaches 6 from the right hand side, as we approach 6 from values greater than 6. So if we look over here, we could say, okay, when x is equal to 9 and g is right over there, g is right over here, g is right over here, looks like it's between -3 and -4. g looks like it's a little bit, it's still between -3 and -4, but it's closer to -3. g is even closer to negative three."
+    },
+    {
+      "startTime": 60570,
+      "endTime": 90946,
+      "text": "g of 6.01 is even closer to negative 3. So it looks like the limit from the right hand side does exist. So it looks like this one exists. Now let's see, and I'm just looking at it graphically, that's all they can expect you to do in an exercise like this. Now let's think about the limit as x approaches 6 from the left hand side. So I could start anywhere, but let's say when x is equal to 3, g of 3 is a little more than 1. g of 4 looks like there's a little bit less than 2."
+    },
+    {
+      "startTime": 90946,
+      "endTime": 120679,
+      "text": "g looks like it's close to 3, g looks like it's between 5 and 6, g looks like it's approaching 9. And as we get closer and closer, as x gets closer and closer to 6, from below, from values to the left of 6, it looks like we're unbounded, we're approaching infinity. And so technically we would say this limit does not exist. So this one does not exist. So I won't check this one off. Some people say the limit is approaching infinity."
+    },
+    {
+      "startTime": 120679,
+      "endTime": 149397,
+      "text": "But that technically is, infinity is not a value that you can say it is approaching in the classical formal definition of a limit. So for these purposes, we would just say this does not exist. Now, let's see, they say the limit as x approaches 6 of g of x exists. Well, the only way that the limit exists is if both the left and the right limits exist and they approach the same thing. Well, our limit as x approaches"
+    },
+    {
+      "startTime": 149397,
+      "endTime": 181325,
+      "text": "6 from the negative side or from the left hand side, I guess I could say, does not even exist. So, this cannot be true. So, that's not going to be true. The first one's not going to be true. g is defined as x equals 6. So, at x equals 6, it doesn't look like g is defined. Looking at this graph, I can't tell you what g of 6 should be. We have an open circle over here. So, g of 6 does not equal to negative 3 and this goes up to infinity and we have a vertical asymptote actually drawn right over here at x equals 6."
+    },
+    {
+      "startTime": 181325,
+      "endTime": 207779,
+      "text": "So, g is not defined at x equals 6. So I'll rule that one out. g is continuous at x equals 6. Well, you can see that it goes up to infinity, then it jumps down, back down here, then it continues. So, when you just think about it in common sense language, it looks very discontinuous. And if you want to think about it more formally, in order for something to be continuous, the limit needs to exist at that value. The function needs to be defined at that value, and the value of"
+    },
+    {
+      "startTime": 207779,
+      "endTime": 239800,
+      "text": "the function needs to be equal to the value of the limit and neither of these, the first two conditions are true. And so these can't even equal each other because neither of these exist. So this is not continuous at x equals 6. And so the only thing I can check here is none of the above. Let's do another one of these. So the first statement, both the right hand and the left hand limit exists as x approaches 3. So let's think about it. So x equals 3 is where we have this little discontinuity here, this jump discontinuity."
+    },
+    {
+      "startTime": 239800,
+      "endTime": 269101,
+      "text": "So let's approach, let's go from the positive, from values larger than 3. So when x is equal to 5, g of 5 is a little bit more negative than negative 3. g of 4 is between negative 2 and negative 3. g of 3.5 is getting a bit closer to negative 2. g of 3.1 is getting even closer, closer to negative 2. g of 3.01 is even closer to negative 2. So it looks like this limit right over here, well I'm I'm circling the wrong one. It looks like this limit exists."
+    },
+    {
+      "startTime": 269101,
+      "endTime": 300540,
+      "text": "In fact, it looks like it is approaching -2. So this right over here is equal to -2. The limit of g as x approaches 3 from the right hand side, and I'll just think about it from the left hand side. So I can start here. g looks like it's a little bit greater than -1. g , it's less than 1. g is between 1 and 2. g looks like it's a little bit less than 2. g is getting even closer to 2. G would be even closer to 2."
+    },
+    {
+      "startTime": 300540,
+      "endTime": 329659,
+      "text": "So it looks like this thing right over here is approaching 2. So both of these limits, the limit from the right and the limit from the left exist. The limit of g as x approaches 3 exists. So these are the one-sided limit. This is the actual limit. Now in order for this to exist, both the right and left-handed limits need to exist and they need to approach the same value. Well, this first statement, we saw that both of these exist but"
+    },
+    {
+      "startTime": 329659,
+      "endTime": 359395,
+      "text": "they aren't approaching the same value. From the left we are, or sorry, from the right we are approaching, we are approaching negative 2. And from the left we are approaching 2. So this limit does not exist. So I will not check that out or I will not check that box. G is defined at x equals 3. Well, when x equals 3, we see a solid dot right over there. And so it is indeed defined. It is indeed defined there. G is continuous at x equals 3."
+    },
+    {
+      "startTime": 359395,
+      "endTime": 385521,
+      "text": "Well, in order for g to be continuous at x equals 3, the limit must exist there. It must be defined there. And the value of the function there needs to be equal to the value of the limit. Well the function is defined there, but the limit doesn't exist there, so it cannot be continuous. It cannot be continuous there. So I would cross that out. And I can't click, I wouldn't click none of the above because I've already checked something, or I've actually checked two things already."
+    }
+  ],
+  "manifestSha256": "f152347542beee49bda0c155a143cef548f9f3e04315f46b221b471886e1c27b",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "19983145560ba812f34f64e8293066ddea72d72cfc247fd1f334a393078a4249",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "75afedf13e0add28a728105cff59355f0235d229aee22fa3545acc851c519ef9",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "452910d087f72790dfd2505849f56cd56b5dedb132491847766feb7fa02376a2"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "dd00fd45432ac029741d6efca70a0938cf4736bcd53d42e5b81cb1ac23de286b",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "2e91291bb063c9c11a9ebd3c51e29c54d49c34d0351b24bae2b4e92d2b5348f1"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "b55f458896003a80775d624daa12ec0d2614b268330edaf3b394413605141438",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "a4d8dec0fbf21ceaf054af25d964015da4b0e654c2092f73539d4606e9a1cbcb"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "2c106f9647d93a26ad69ef2c4ac3e2796a77c3407ae55d8d3db7e2e1909bf8e8",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "cae0c72b142a6f4925d9913d740b0f5bcc5a6c9c9752b5f629e1c4a9b9167ac4"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "3450b33e1f3eff972a4c297a3baa40f7424a402155d156e4c0c2aafe6f0d05ef",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "cad677bcff316b87900f895b9bfb63b3fded28be2ed35e3bb8c3a02a414c579c"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "005d53a4405d04ac2265ad05d3a6f303f509a4f9b822f7092c8d294ec58aa6d1",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "26b7a6722d4194f14681eaff8fe92812245c5bc15f04f88a847824be2e9fb460"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "96ffa80a258a1a9fcc5d14693e8332709bfe11532f26025e7a18c4f23cabb1b3",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "d319101652e1b5b5cf0c55de3af31d488bd5f59c91e7d860366516dbfa8affdb"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "64741913e4bde86482b9bcf9221d01dbbc1c88a5bf05a005f3e2f5c37a66da8c",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "ebb112115a16523ea7ac1a0d6f7c0c0196a6484de61ddd2baf3c8392d63132d8"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "b83362a0d559e414e4c8f41987cc651a40e64dac717b7ffe7453a260e709b993",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "48c00aee983d04cf0794a8b6146a1402757f537cc520584c65b557a92e222f75"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "a7399b05c59037710ebb3752d189ac36e547d5214823ca1b53da526fdda28692",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "460efba1d9415f2074221e044daf43e89a3595664686073c0dcf84f59f275699"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "417fe99befe852a3024b1a8a47a4937fbf7470e012d9228f54522d8bc7384dba",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "6d4b21af2642522ef9c60ec450e1b676789c496fd1183ffc0e67bb605796b4a9"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "9122298ca709b585fe077478c260f1f01240b2557d9f9d5dd1dc1ede12b8326b",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "854062ce413bf966df4ed777bf1805830e4de1a40f67df9c445dab4a4092d47c"
+      },
+      {
+        "rawFile": "local-chunk-012.json",
+        "rawSha256": "e2f502022dc7bf21c595d328104d96ef43a6c98c598062c76599e2258eda60eb",
+        "audioFile": "chunk-012.wav",
+        "audioSha256": "1b679a5db9e01e770d7eb5cc1cec717896a8de635761e6882deb141d9ec78cd3"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "k4E2wvTSzxQ",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/k4E2wvTSzxQ.mp4/k4E2wvTSzxQ.mp4",
+    "sourceVideoSha256": "bd11b8b1644238819ec861bdfbb3d8914135839de3364fc5e71cc08469f5e5b7",
+    "checkedAt": "2026-11-24T18:37:15.997496+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "75afedf13e0add28a728105cff59355f0235d229aee22fa3545acc851c519ef9",
+      "local-chunk-001.json": "dd00fd45432ac029741d6efca70a0938cf4736bcd53d42e5b81cb1ac23de286b",
+      "local-chunk-002.json": "b55f458896003a80775d624daa12ec0d2614b268330edaf3b394413605141438",
+      "local-chunk-003.json": "2c106f9647d93a26ad69ef2c4ac3e2796a77c3407ae55d8d3db7e2e1909bf8e8",
+      "local-chunk-004.json": "3450b33e1f3eff972a4c297a3baa40f7424a402155d156e4c0c2aafe6f0d05ef",
+      "local-chunk-005.json": "005d53a4405d04ac2265ad05d3a6f303f509a4f9b822f7092c8d294ec58aa6d1",
+      "local-chunk-006.json": "96ffa80a258a1a9fcc5d14693e8332709bfe11532f26025e7a18c4f23cabb1b3",
+      "local-chunk-007.json": "64741913e4bde86482b9bcf9221d01dbbc1c88a5bf05a005f3e2f5c37a66da8c",
+      "local-chunk-008.json": "b83362a0d559e414e4c8f41987cc651a40e64dac717b7ffe7453a260e709b993",
+      "local-chunk-009.json": "a7399b05c59037710ebb3752d189ac36e547d5214823ca1b53da526fdda28692",
+      "local-chunk-010.json": "417fe99befe852a3024b1a8a47a4937fbf7470e012d9228f54522d8bc7384dba",
+      "local-chunk-011.json": "9122298ca709b585fe077478c260f1f01240b2557d9f9d5dd1dc1ede12b8326b",
+      "local-chunk-012.json": "e2f502022dc7bf21c595d328104d96ef43a6c98c598062c76599e2258eda60eb"
+    },
+    "retainedTextSha256": "62c81c87de64e330063a76b0bf5702977806b1a2f282c928a395a4398a5d4e38",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "e14983ba9e0d4fe014d1846d0806a77aa23e1bb729b6fbf64ddc32674250d585"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "8c9f4257d884c8c684d3d93501c84c14e5963a5c807b15d215c160343cc72153"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "f3c3dc50afe46790ac9aa1c4f0a845a45ead9605708744587d361c87143066f6"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "031eb0db43f28c7c8442e88d964bcec63ab159d9b130e19ee2308575f8899d11"
+      },
+      {
+        "second": 225,
+        "file": "review-225.png",
+        "sha256": "27ad5fbab22b8849469c56d8b390c14243a0d463e34af76131bbfe031788a2e4"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "692848e3b8c2069cf2ba7941bd3fc99c5e864d19bd17dcd6c119800562c205b3"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "0e136645789209045578ef7de60f6f65aa9047f6658d96e4fbd8a6e5590bd393"
+      },
+      {
+        "second": 384,
+        "file": "review-384.png",
+        "sha256": "35a316ee0555cf520bca976c045d0ed3968c67f24c0da4def34edc28d1f72af7"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 225,
+        "text": "For the first graph, the right-hand limit is lim(x\u21926\u207a)g(x)=\u22123. The curve is unbounded upward as x\u21926\u207b; the source treats that left-hand limit as not existing as a finite real value. Therefore the two-sided limit at 6 does not exist. The open circle at (6,\u22123) does not define g(6), and the dashed vertical line is the asymptote x=6. The source rejects the statements that both one-sided limits exist, that the two-sided limit exists, that g is defined at 6, and that g is continuous at 6. The only selected answer is None of the above. Handwritten ticks beside crossed-out text are annotations, not selected answer boxes."
+      },
+      {
+        "second": 384,
+        "text": "For the second graph, lim(x\u21923\u207a)g(x)=\u22122 while lim(x\u21923\u207b)g(x)=2. Both one-sided limits exist, so the first answer box is selected, but their values differ, so the two-sided limit does not exist. The filled point is (3,\u22122), hence g(3)=\u22122 and the statement that g is defined at 3 is selected. The point (3,2) is open. The function is not continuous at 3. The source selects exactly the first and third statements, not None of the above. The superscripts + and \u2212 specify the side of approach, not the sign of the resulting limit."
+      }
+    ],
+    "reason": "Read all thirteen complete unchanged English recognition windows covering 385.5209375 seconds. Independently checked opening source audio as English. Inspected spread frames and full225/384 boards. Separate source-board notes preserve one-sided notation, open/filled points, finite-limit convention and exact selected answer boxes for both graphs. Raw words unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 225,
+      "text": "For the first graph, the right-hand limit is lim(x\u21926\u207a)g(x)=\u22123. The curve is unbounded upward as x\u21926\u207b; the source treats that left-hand limit as not existing as a finite real value. Therefore the two-sided limit at 6 does not exist. The open circle at (6,\u22123) does not define g(6), and the dashed vertical line is the asymptote x=6. The source rejects the statements that both one-sided limits exist, that the two-sided limit exists, that g is defined at 6, and that g is continuous at 6. The only selected answer is None of the above. Handwritten ticks beside crossed-out text are annotations, not selected answer boxes."
+    },
+    {
+      "second": 384,
+      "text": "For the second graph, lim(x\u21923\u207a)g(x)=\u22122 while lim(x\u21923\u207b)g(x)=2. Both one-sided limits exist, so the first answer box is selected, but their values differ, so the two-sided limit does not exist. The filled point is (3,\u22122), hence g(3)=\u22122 and the statement that g is defined at 3 is selected. The point (3,2) is open. The function is not continuous at 3. The source selects exactly the first and third statements, not None of the above. The superscripts + and \u2212 specify the side of approach, not the sign of the resulting limit."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "62c81c87de64e330063a76b0bf5702977806b1a2f282c928a395a4398a5d4e38"
+  }
+}

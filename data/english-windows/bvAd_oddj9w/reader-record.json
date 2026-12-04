@@ -1,0 +1,122 @@
+{
+  "id": "bvAd_oddj9w",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/partner-content/exploratorium-ddp/light-and-color/soap-film-on-can/v/soap-film-intro",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/bvAd_oddj9w.mp4/bvAd_oddj9w.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T10:27:34.574136+00:00",
+  "audioDuration": 28.5373125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 28537,
+      "text": "I just dipped these cans in a transparent soap solution and yet you're seeing colors. Where do those colors come from? Join us as we explore soap film on a can."
+    }
+  ],
+  "manifestSha256": "28a4657ebd1035a71404bdb3edc4908a1415b04edc922c870c07e88a4e07ac57",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "9ad94512912d82cbd412cb739c5b0b05b1d58ea970da7ab75683d08903ab48ae",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "fc4fa464aa930119174468c86d9dbc7a35101e1d6173c0446bb9e220c0d73b84",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "8b4de3dc71f782a8dd38daf18eff9ce53b1f60ed74a2f89738704ab9d5f384c7",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "bvAd_oddj9w",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/bvAd_oddj9w.mp4/bvAd_oddj9w.mp4",
+    "sourceVideoSha256": "8e2d78c242ce7662f2bfba881351da8f092be57ab57b9b64aecd50be0e6b88cb",
+    "checkedAt": "2026-11-28T10:27:34.574136+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "fc4fa464aa930119174468c86d9dbc7a35101e1d6173c0446bb9e220c0d73b84"
+    },
+    "retainedTextSha256": "c6e18e704e5e287a63ba69debf5563336a6453be880e25aa2936164ce55b6648",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "e41b210a799bdf4349c39b6cf789e8346f3b074dc8ffc87b7cc3621b1abe6e91"
+      },
+      {
+        "second": 2,
+        "file": "review-002.png",
+        "sha256": "795f02c65957aed396fe527f4b33b99f99ca76fc02b10a47626aa599784a2f31"
+      },
+      {
+        "second": 4,
+        "file": "review-004.png",
+        "sha256": "0638a12b30afb60ba6c0d81266dcf284cf9429b1f11c6f0bd66b4bd9694799f3"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "cb4f5ae668888921473b6cc1e4b249866d130996a7b8e536084c5fdf11aeda45"
+      },
+      {
+        "second": 8,
+        "file": "review-008.png",
+        "sha256": "6c0465c70b905b63d59fe39f1430e74cab799ae019549c93c119d8864f6927a5"
+      },
+      {
+        "second": 10,
+        "file": "review-010.png",
+        "sha256": "e55c3b973dd660cf0b76de979e6421806b2939944718fc57fc15921442d7067c"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "6c17b3407aedede9c5510e0173f9ea553123f9fb8261123628e1ef144e25bf72"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "e4a242804b9b84716a6ba61806f2a99dd3b7220b45f26b8d47f1f68a358a8ef3"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "5fdfe016bea2daae2035036caf96daf5feea5f1f23f14a0e8aff7a2f4ffc7bd0"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "5253bd143e10b1d5d0961ea4dc0c86e1c1e9de86a2a90c78d021eaab2cfc3bee"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "ef217b455458627df07862f960a9405af018eab7d1100a3bf9874717b9ef1398"
+      },
+      {
+        "second": 28,
+        "file": "review-028.png",
+        "sha256": "d3df6a05605f0c9b62af2a0556eda2dd745080ce70c8ca29e1d2422e72b8fea9"
+      }
+    ],
+    "reason": "Full 28.537-second source audio independently rendered and compared against complete unchanged turbo window. Every spoken word matches. Twelve source frames visually inspected showing colored soap films on two cans changing shape, followed by the concluding Exploratorium montage. All instruction and terms retained; no math, text patches or safety issue. First-choice decoder; no alternative needed."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "c6e18e704e5e287a63ba69debf5563336a6453be880e25aa2936164ce55b6648"
+  }
+}

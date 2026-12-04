@@ -1,0 +1,331 @@
+{
+  "id": "BcS5f3qX7EA",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/revision-term-1-ncert-math-class-12/x6a634f0b79812b7f:week-2/x6a634f0b79812b7f:inverse-trigonometric-functions/v/using-trig-identities-on-itfs",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/BcS5f3qX7EA.mp4/BcS5f3qX7EA.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T00:18:20.962081+00:00",
+  "audioDuration": 426.341625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 30372,
+      "text": "In this video, we will use trigonometric identities on inverse trigonometric functions. Here is a problem. Prove that 2sin inverse 3/5 is equal to tan inverse 24/7. Pause the video. Give this a try. Okay. If we start from the left hand side, we have sin inverse 3/5. Let's assume that this angle is theta. If this is theta, then sin theta is equal to 3/5. So we have sin theta equals to 3/5. what do we have to prove"
+    },
+    {
+      "startTime": 30372,
+      "endTime": 59222,
+      "text": "We have to prove that twice of this angle, 2 times theta, that's equal to tan inverse 24/7. And if we take tan on both sides, we are trying to prove that tan of 2 theta is equal to 24/7. This means we are looking for tan of theta. So how can we move from sin theta to tan theta? Well, we can use Pythagorean identity. We can say that sin theta is 3/5, so the triangle is a 3-4-5 triangle. This means tan theta is equal to 3/4."
+    },
+    {
+      "startTime": 59222,
+      "endTime": 89816,
+      "text": "We can also draw a triangle and figure this out. tan theta is 3/4. Now we need tan of 2 theta. We can use this identity. tan 2 theta is equal to 2 tan theta by 1-tan square theta. tan theta is 3/4. So this becomes 2 times 3/4 by 1-3 square is 9 by 4 square is 16. This becomes 3/2, 2 and 4 cancel out, 3/2 divided by 16-9, that's 7, 7/16. This is 3 by 2."
+    },
+    {
+      "startTime": 89816,
+      "endTime": 120254,
+      "text": "times 16 by 7. 2 cancels out. This becomes 3 times 8. That's 24 divided by 7. So tan 2 theta is 24 by 7. This means 2 theta is equal to tan inverse 24 by 7. And this is exactly what we have to prove. Twice of this angle is equal to tan inverse 24 by 7. Let's try one more. Proof that sin inverse inverse 8/17 + sin inverse 3/5 = tan inverse"
+    },
+    {
+      "startTime": 120254,
+      "endTime": 150467,
+      "text": "Pause the video, give this a try. Okay, let's do this together. We have two different angles, sine inverse this and sine inverse this, and we are adding both of them to get tan inverse this. So if we take tan on both the sides, what we are really doing is taking tan of the sum of these two angles, tan of a+b or tan of theta1+theta2, whatever you want to call it. So this means we will begin by taking these two angles as theta1 and theta2."
+    },
+    {
+      "startTime": 150467,
+      "endTime": 180834,
+      "text": "This means sin is 8/17 and sin is 3/5. But what we really need is tan + theta2. For that we need tan and tan . For that we will use Pythogridian triplets 8 and 17, the third side is 15. So tan is 8/15 and 3 and 5, the third side is 4. tan is 3/4. Now we have tan theta 1 and tan theta 2. We can apply tan of theta 1 plus theta 2."
+    },
+    {
+      "startTime": 180834,
+      "endTime": 210092,
+      "text": "That's tan theta 1 + tan theta 2 by 1 - tan theta 1 tan theta 2. Using these values we get 8/15 + 3/4 by 1 - 8/15 times 3/4. Taking the LCM as 60, we have 60 in the denominator. Numerator has 15 times 4, that's 8 times 4, 32 plus 4 times 15, so 3 times 15, that's 45. So the numerator we have 32 + 45 by 60. In the denominator we have 1 - tan theta 1."
+    },
+    {
+      "startTime": 210092,
+      "endTime": 238572,
+      "text": "8 cancels out with 4, we have 2 here, 3 and 15 will give 5, so that's 1-2 by 5. This becomes 32 plus 45, that's 7 and 7, 77 by 60 divided by 1-2 by 5, that's 3 by 5. So if you flip this, we have 77 by 60 times 5 by 3, 5 by 60 cancel out, we get 12 here. So this is 77 by 12 times 3, that's 36. So this is what we have for tan of theta 1 plus theta 2."
+    },
+    {
+      "startTime": 238572,
+      "endTime": 268630,
+      "text": "Which also means that theta 1 plus theta 2, these two angles, if we add them, we get tan inverse 77 by 36. That's exactly what we have to prove. Let's move on. Prove that cos inverse 4 by 5 plus cos inverse 12 by 13 is equal to cos inverse 33 by 65. Pause the video. Try this out. Okay. Let's take these two angles as theta 1 and theta 2. So cos theta 1 is 4 by 5 and cos theta 2 is 12 by 13. But what do we need? We need"
+    },
+    {
+      "startTime": 268630,
+      "endTime": 299746,
+      "text": "the sum of these two angles and then taking the cos of that. So that's cos of theta1+theta2. Cos is cos minus sin . So what we also need is sin and sin . So Pythagorean triplet here is 3, 4, 5. Sin is 3/5. And here we have 5, 12, and 13. So sin , that's 5/13. Now we have all the ingredients. We need to figure out cos . That's cos \u03b81 cos \u03b82 - sin \u03b81 sin \u03b82."
+    },
+    {
+      "startTime": 299746,
+      "endTime": 330094,
+      "text": "So that's 12/13 times 4/5 minus 3/5 times 5/13. The denominator is 65. That's 48 minus 15. That's going to be 33/65. If we take cos inverse, theta1 plus theta2 is equal to cos inverse 33/65. One last problem. Prove that sin inverse 5/13 plus cos inverse 3/5 is equal to tan inverse 63/16. Pause the video. Give this a try. Okay."
+    },
+    {
+      "startTime": 330094,
+      "endTime": 358675,
+      "text": "We need these two angles to be added and then we will take the tan of this. tan of a + b. So for that we need tan a and tan b or tan theta 1 and tan theta 2. Let's assume these angles as theta 1 and theta 2. So sin theta 1 is 5/13 but cos theta 2 that's 3/5. Here we are getting sin and here we are getting cos. We need tan. So by the way the triplet says 5, 13 the third side is 12. So tan theta 1 that's 5/12."
+    },
+    {
+      "startTime": 358675,
+      "endTime": 390145,
+      "text": "And here cos\u03b82 is 3/5, so the other side is 4. tan\u03b82, that's 4/3. Because cos here is 3/5, so sin will be 4/5 and tan will be 4/3. So we have these two values, we will find tan +\u03b82, that's tan\u03b81 + tan\u03b82/1-tan\u03b81 tan\u03b82. That's going to be 5/12 + 4/3/1-5/12 times 4/3. 36 as the LCM will have 15, 12 times 3."
+    },
+    {
+      "startTime": 390145,
+      "endTime": 419548,
+      "text": "5 times 3 plus 3 times 12, 4 times 12, 48. 15 plus 48 by 36 divided by 1 minus, this is 20, this is 36. So 1 minus 20 by 36. 15 plus 48, that's going to be 63. So 63 by 36 divided by 36 minus 20, that's 16. 16 by 36. 36 cancels out, we'll get 63 by 16. And now we can take tan inverse. Tan of \u03b81 plus \u03b82 is 63 by 16."
+    },
+    {
+      "startTime": 419548,
+      "endTime": 426342,
+      "text": "which means \u03b81 + \u03b82, the sum of these two angles, is equal to tan inverse 63/16."
+    }
+  ],
+  "manifestSha256": "5b740c852727a6c6291388019a54fa22690806cfdb0933393ee094cee545c78c",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "616444d82ac1178fed1ed644e0f39aeea20f8433c27f33c81a0cde9a47507bc2",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "90b7f844e2019c85cbb57df27be02c1143c366e8a0288c379589a6b137618fca",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "04ceb87e59bbcff74c6276370840b6bb669f85d56fd4f42c8bbf7ab69fb01213"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "911443db41964889d6d36f99ab4a498285e85f21e796e79ee2e9e59b367c51da",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "1af054d5bbbf3d981ead0ce995eed14bb34afaa866182eef75165d2382d67ffd"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "444d3af345ae9c9d027ca64e425da85ab28cc38f8a855813ac93fd614ffc567f",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "993de053b1da379b581861a055a3bfa98ffe045b4be7b07839fd85102e3f438f"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "de4df3d1ea6e2011930ad880b175ace3283c8647505dbfd5c255e1e45edb26be",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "0bd6f97377fb0a430390f2f65ad5b2be9afc17388353e9e948deeb1a90d5f816"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "c8e43e0faf5fc76d8c0b3d44fe6ae5e44eef13a601759786d8413f5cb079fd82",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "12e69b1ff8da08a20c9d6d35ea980430a95c3397ae912a82de68e67048442afd"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "0b5bb32cbff08adaf7b5c5e392b78150060c49aed32f100b0abf7b21bdd88834",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "7eb3d7e070473309d6aa9d730ec8ef12f6d3a1ccaee68af57d03b87f767c0649"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "ec13cb5e7dc786001644fe8a0db986c367267d0849ed2f32219b92830b7298d6",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "d22b5b744a51e7d10b270fb7c1f440b38c11623b787c5a9c788fcaf9e2263910"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "f15ea067000d0f46c5bec6c7f0a8f82aa2e5c9289f22908fa2752bdb07fad0b4",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "7fadb10f94365e5b4c2273c1e31d944511e9fff4eb1b11220cf755941248ac57"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "0db70b25124949c832609d1e5e4fe002adae1d38ab50215b7122981d169b9e8e",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "0a1fc9edcabd7a4738d7bd6f6dee9e3f1e38a921f2615effdd392f9a7e37775a"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "40d0f1ef26914da1c8d5185a7e95fc72ecf184e4d99e761388fe7945bde99121",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "f0a989122782d87993ba1bf9afa969e39640b3a37d22a402b0a87d825be9d6ff"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "e8664061da556716e39fa495a59f06ce44c60338c71bfc5ea28bb0134d32f989",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "f0a37a4f1a55a5306c0305cc15dd0af9679abc94c225e67d940a7ae103842a41"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "5006509b7bafccdfd8d842328c39133ee99802e870ec8167d0cc994f3aa2d12a",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "4e6c03f4a71a9824bb3083c6f4827c116fd67ae58d90a2764dd41f91583d2dff"
+      },
+      {
+        "rawFile": "local-chunk-012.json",
+        "rawSha256": "549ad475cf693e46d64fd0f90c8ad8534874f76350f16b5fd8da4384c916f0c1",
+        "audioFile": "chunk-012.wav",
+        "audioSha256": "6e5bed933d23909a76c3e43ee72bf5409d6bbbbc7bfc94819c4eda6d0f7f3069"
+      },
+      {
+        "rawFile": "local-chunk-013.json",
+        "rawSha256": "5edf9274ced3202b48a1a276d432b70efc1dcbc5d91a2cbe9ddc62c60ed8847a",
+        "audioFile": "chunk-013.wav",
+        "audioSha256": "798ecc45f59b9460d87cb7533115970778146d1786b4989ea653e27ed25e27d5"
+      },
+      {
+        "rawFile": "local-chunk-014.json",
+        "rawSha256": "21f97ded88f0429e0de7d986aeb1ee0629d72fb33fe45c914f2f19c94f504ec0",
+        "audioFile": "chunk-014.wav",
+        "audioSha256": "6352631f91aac66cd7f5c35216b6f009140a15a935c7cabc9c6321d6352b1877"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "BcS5f3qX7EA",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-reasoning-warning",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/BcS5f3qX7EA.mp4/BcS5f3qX7EA.mp4",
+    "sourceVideoSha256": "c7d15ef2b76348806e60a1aa67cd3110c96148b9be7e79b8752f05b9859e6246",
+    "checkedAt": "2026-11-25T00:18:20.947097+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "90b7f844e2019c85cbb57df27be02c1143c366e8a0288c379589a6b137618fca",
+      "local-chunk-001.json": "911443db41964889d6d36f99ab4a498285e85f21e796e79ee2e9e59b367c51da",
+      "local-chunk-002.json": "444d3af345ae9c9d027ca64e425da85ab28cc38f8a855813ac93fd614ffc567f",
+      "local-chunk-003.json": "de4df3d1ea6e2011930ad880b175ace3283c8647505dbfd5c255e1e45edb26be",
+      "local-chunk-004.json": "c8e43e0faf5fc76d8c0b3d44fe6ae5e44eef13a601759786d8413f5cb079fd82",
+      "local-chunk-005.json": "0b5bb32cbff08adaf7b5c5e392b78150060c49aed32f100b0abf7b21bdd88834",
+      "local-chunk-006.json": "ec13cb5e7dc786001644fe8a0db986c367267d0849ed2f32219b92830b7298d6",
+      "local-chunk-007.json": "f15ea067000d0f46c5bec6c7f0a8f82aa2e5c9289f22908fa2752bdb07fad0b4",
+      "local-chunk-008.json": "0db70b25124949c832609d1e5e4fe002adae1d38ab50215b7122981d169b9e8e",
+      "local-chunk-009.json": "40d0f1ef26914da1c8d5185a7e95fc72ecf184e4d99e761388fe7945bde99121",
+      "local-chunk-010.json": "e8664061da556716e39fa495a59f06ce44c60338c71bfc5ea28bb0134d32f989",
+      "local-chunk-011.json": "5006509b7bafccdfd8d842328c39133ee99802e870ec8167d0cc994f3aa2d12a",
+      "local-chunk-012.json": "549ad475cf693e46d64fd0f90c8ad8534874f76350f16b5fd8da4384c916f0c1",
+      "local-chunk-013.json": "5edf9274ced3202b48a1a276d432b70efc1dcbc5d91a2cbe9ddc62c60ed8847a",
+      "local-chunk-014.json": "21f97ded88f0429e0de7d986aeb1ee0629d72fb33fe45c914f2f19c94f504ec0"
+    },
+    "retainedTextSha256": "68278f8d32b63516920a795637600142e8b4618109620405bb07709626f52dbd",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "97d89d85d048f28be1f50a3017199e460e4af9243f7e81795862270b43db5bac"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "1a89138b8b421014cb41384a8329412d5d802032cf599a571b2145e26435279c"
+      },
+      {
+        "second": 110,
+        "file": "review-110.png",
+        "sha256": "7f2b26c788ec135bfe780bb100cf2203d58843e37ca4b1a64b5b171ed47f657d"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "ff4d3414b6d9aa3b40b95aff1485c6406813a2d9de9678d2956dadb7b8fed95a"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "338759dcb631b4e83340839445b22ef18cec03dc0e748911f4c76c0fd0551515"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "7e43d24bf563a9793d039846f283a5f833b87a4265d47fb78484f7893cfc6871"
+      },
+      {
+        "second": 245,
+        "file": "review-245.png",
+        "sha256": "8633a8dce01df1f180dca0794e8c66df392faff024f17a7cefbfedb4fdea4990"
+      },
+      {
+        "second": 250,
+        "file": "review-250.png",
+        "sha256": "9ffa38b691304f4b78d2950b2868cabb000a6924a740edb391004970dc8ba163"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "8f77f4cc85653f859d2ce1b233025261353858261fdd393ec0cf3dffc2c15c2e"
+      },
+      {
+        "second": 345,
+        "file": "review-345.png",
+        "sha256": "b229a3c22001ff9266a6e12547b228b9e14111ecb6a55f47c1481cc316ef152d"
+      },
+      {
+        "second": 360,
+        "file": "review-360.png",
+        "sha256": "27ac1d0626a87556e3f7c7786377ff0fb6abdbd02745a1fb2e3527ba6418f97a"
+      },
+      {
+        "second": 426,
+        "file": "review-426.png",
+        "sha256": "b6f0faad1b1de53440a04f0993266c0efc4dc9c4633e26b00167d7dcf9ef1b3b"
+      }
+    ],
+    "corrections": [],
+    "reason": "Read all fifteen unchanged English windows covering 426.341625 seconds. Independently checked full opening source audio as English. Inspected spread frames and full 110/245/345/426 boards. Separate board notes preserve all four worked identities, grouped fractions and inverse notation. Source-reasoning warning records omitted principal-range checks without repairing proofs. Raw unchanged.",
+    "sourceReasoningWarning": {
+      "noProofRepair": true,
+      "summary": "The source moves from computed tangent or cosine values to inverse-function equalities without explicitly checking the principal range of the doubled angle or angle sum. The displayed numerical identities are retained, but equal tangent or cosine values alone do not justify such an inverse step in general. This is a missing justification in the source explanation, not a transcription correction. No replacement range argument or proof is inserted.",
+      "issues": [
+        {
+          "second": 110,
+          "text": "For \u03b8 = sin\u207b\u00b9(3/5), the source gives sin \u03b8 = 3/5 and tan \u03b8 = 3/4. It uses tan 2\u03b8 = 2 tan \u03b8/(1\u2212tan\u00b2\u03b8) = (3/2)/(7/16) = (3/2)(16/7) = 24/7, then records 2\u03b8 = tan\u207b\u00b9(24/7). The superscript \u22121 on sin and tan denotes an inverse function, whereas the superscript 2 in tan\u00b2\u03b8 means a square. Source-reasoning limitation: After computing tan 2\u03b8 = 24/7, the source records 2\u03b8 = tan\u207b\u00b9(24/7). It does not explicitly check that 2\u03b8 lies in the principal range of inverse tangent. The raw words and board are unchanged."
+        },
+        {
+          "second": 245,
+          "text": "The second problem sets \u03b8\u2081 = sin\u207b\u00b9(8/17), \u03b8\u2082 = sin\u207b\u00b9(3/5), obtaining tan \u03b8\u2081 = 8/15 and tan \u03b8\u2082 = 3/4. The tangent-sum fraction is (8/15+3/4)/(1\u2212(8/15)(3/4)) = ((32+45)/60)/(1\u22122/5) = (77/60)/(3/5) = (77/60)(5/3) = 77/36. The recorded conclusion is \u03b8\u2081+\u03b8\u2082 = tan\u207b\u00b9(77/36). Keep the entire numerator and denominator grouped. Source-reasoning limitation: The second example computes tan(\u03b8\u2081+\u03b8\u2082) = 77/36 and records an inverse-tangent equality without an explicit principal-range check for the sum. The library does not turn equality of tangents into a general inverse rule."
+        },
+        {
+          "second": 345,
+          "text": "For \u03b8\u2081 = cos\u207b\u00b9(4/5) and \u03b8\u2082 = cos\u207b\u00b9(12/13), the source uses sin \u03b8\u2081 = 3/5 and sin \u03b8\u2082 = 5/13. Then cos(\u03b8\u2081+\u03b8\u2082) = cos \u03b8\u2081 cos \u03b8\u2082 \u2212 sin \u03b8\u2081 sin \u03b8\u2082 = (4/5)(12/13) \u2212 (3/5)(5/13) = (48\u221215)/65 = 33/65. The recorded conclusion is \u03b8\u2081+\u03b8\u2082 = cos\u207b\u00b9(33/65). The minus sign between the two products is part of the cosine-sum identity. Source-reasoning limitation: The third example computes cos(\u03b8\u2081+\u03b8\u2082) = 33/65 and records the inverse-cosine equality without spelling out the sum-range check. The given angles and displayed conclusion remain unchanged."
+        },
+        {
+          "second": 426,
+          "text": "The last problem sets \u03b8\u2081 = sin\u207b\u00b9(5/13), \u03b8\u2082 = cos\u207b\u00b9(3/5), so tan \u03b8\u2081 = 5/12 and tan \u03b8\u2082 = 4/3. The source computes tan(\u03b8\u2081+\u03b8\u2082) = (5/12+4/3)/(1\u2212(5/12)(4/3)) = ((15+48)/36)/(1\u221220/36) = (63/36)\u00f7(16/36) = 63/16, and records \u03b8\u2081+\u03b8\u2082 = tan\u207b\u00b9(63/16). The second angle is an inverse cosine, not an inverse sine. Source-reasoning limitation: The final example similarly moves from tan(\u03b8\u2081+\u03b8\u2082) = 63/16 to its inverse-tangent statement without an explicit sum-range check. No supplementary proof is added to the source account."
+        }
+      ]
+    }
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "68278f8d32b63516920a795637600142e8b4618109620405bb07709626f52dbd"
+  },
+  "sourceReasoningWarning": {
+    "noProofRepair": true,
+    "summary": "The source moves from computed tangent or cosine values to inverse-function equalities without explicitly checking the principal range of the doubled angle or angle sum. The displayed numerical identities are retained, but equal tangent or cosine values alone do not justify such an inverse step in general. This is a missing justification in the source explanation, not a transcription correction. No replacement range argument or proof is inserted.",
+    "issues": [
+      {
+        "second": 110,
+        "text": "For \u03b8 = sin\u207b\u00b9(3/5), the source gives sin \u03b8 = 3/5 and tan \u03b8 = 3/4. It uses tan 2\u03b8 = 2 tan \u03b8/(1\u2212tan\u00b2\u03b8) = (3/2)/(7/16) = (3/2)(16/7) = 24/7, then records 2\u03b8 = tan\u207b\u00b9(24/7). The superscript \u22121 on sin and tan denotes an inverse function, whereas the superscript 2 in tan\u00b2\u03b8 means a square. Source-reasoning limitation: After computing tan 2\u03b8 = 24/7, the source records 2\u03b8 = tan\u207b\u00b9(24/7). It does not explicitly check that 2\u03b8 lies in the principal range of inverse tangent. The raw words and board are unchanged."
+      },
+      {
+        "second": 245,
+        "text": "The second problem sets \u03b8\u2081 = sin\u207b\u00b9(8/17), \u03b8\u2082 = sin\u207b\u00b9(3/5), obtaining tan \u03b8\u2081 = 8/15 and tan \u03b8\u2082 = 3/4. The tangent-sum fraction is (8/15+3/4)/(1\u2212(8/15)(3/4)) = ((32+45)/60)/(1\u22122/5) = (77/60)/(3/5) = (77/60)(5/3) = 77/36. The recorded conclusion is \u03b8\u2081+\u03b8\u2082 = tan\u207b\u00b9(77/36). Keep the entire numerator and denominator grouped. Source-reasoning limitation: The second example computes tan(\u03b8\u2081+\u03b8\u2082) = 77/36 and records an inverse-tangent equality without an explicit principal-range check for the sum. The library does not turn equality of tangents into a general inverse rule."
+      },
+      {
+        "second": 345,
+        "text": "For \u03b8\u2081 = cos\u207b\u00b9(4/5) and \u03b8\u2082 = cos\u207b\u00b9(12/13), the source uses sin \u03b8\u2081 = 3/5 and sin \u03b8\u2082 = 5/13. Then cos(\u03b8\u2081+\u03b8\u2082) = cos \u03b8\u2081 cos \u03b8\u2082 \u2212 sin \u03b8\u2081 sin \u03b8\u2082 = (4/5)(12/13) \u2212 (3/5)(5/13) = (48\u221215)/65 = 33/65. The recorded conclusion is \u03b8\u2081+\u03b8\u2082 = cos\u207b\u00b9(33/65). The minus sign between the two products is part of the cosine-sum identity. Source-reasoning limitation: The third example computes cos(\u03b8\u2081+\u03b8\u2082) = 33/65 and records the inverse-cosine equality without spelling out the sum-range check. The given angles and displayed conclusion remain unchanged."
+      },
+      {
+        "second": 426,
+        "text": "The last problem sets \u03b8\u2081 = sin\u207b\u00b9(5/13), \u03b8\u2082 = cos\u207b\u00b9(3/5), so tan \u03b8\u2081 = 5/12 and tan \u03b8\u2082 = 4/3. The source computes tan(\u03b8\u2081+\u03b8\u2082) = (5/12+4/3)/(1\u2212(5/12)(4/3)) = ((15+48)/36)/(1\u221220/36) = (63/36)\u00f7(16/36) = 63/16, and records \u03b8\u2081+\u03b8\u2082 = tan\u207b\u00b9(63/16). The second angle is an inverse cosine, not an inverse sine. Source-reasoning limitation: The final example similarly moves from tan(\u03b8\u2081+\u03b8\u2082) = 63/16 to its inverse-tangent statement without an explicit sum-range check. No supplementary proof is added to the source account."
+      }
+    ]
+  }
+}

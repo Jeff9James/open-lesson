@@ -1,0 +1,276 @@
+{
+  "id": "-KlCa_w5ILk",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/board-preparation-class-12-chemistry/x26282ebe5d9e53f9:week1/x26282ebe5d9e53f9:solutions/v/colligative-properties-elevation-of-boiling-point",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-KlCa_w5ILk.mp4/-KlCa_w5ILk.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T20:32:41.220166+00:00",
+  "audioDuration": 437.2656875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60113,
+      "text": "We know that vapour pressure of a solution decreases when we add a non-volatile solute to a volatile solvent. For example, let's assume that a beaker contains volatile solvent B and now we add a non-volatile solute A into it. So, what happens to the total vapour pressure? Turns out that the vapour pressure of the solution decreases. This is because the non-volatile solute takes up space and reduces the number of solvent particles that are available at the surface, which otherwise can escape into the gaseous phase. So, because of this, there are only fewer solvent molecules at the surface which can escape into the gas phase and as a result the vapour pressure of the solution decreases. Now, this decrease in the vapour pressure of the solution depends entirely on the number of solute particles."
+    },
+    {
+      "startTime": 60113,
+      "endTime": 120233,
+      "text": "and not on the nature of the solute particles. For example, let's look at two beakers, both of which have 1 kg water as the solvent. This is 1 and this is 2. Now the interesting thing is that when we add 1 mol of sucrose to beaker 1 and 1 mol of urea to beaker 2, in both the cases the decrease in the vapour pressure of water is the same. So when 1 mol of sucrose is added to 1 kg of water, the decrease in the vapour pressure of water is same as when we add 1 mol of urea to 1 kg of water. So from here we can see that the decrease in the vapour pressure of the solution depends entirely on the amount of solute rather than the nature of solute because in this case we have sucrose and in this case we have urea."
+    },
+    {
+      "startTime": 120233,
+      "endTime": 180712,
+      "text": "but the decrease in vapor pressure is same in both the cases and these properties that depend on the number of solute particles are known as colligative properties so in this video let's discuss one such colligative property called elevation of boiling point now we know that boiling point of a liquid is the temperature at which its vapor pressure equals the atmospheric vapor pressure or one atmospheric pressure now for water the boiling point is 100 degree celsius or 373.15 kelvin correct that is it is at this temperature when the vapor pressure of water equals the atmospheric vapor pressure now when we add a non-volatile solute to this liquid we know that the vapor pressure of this solution now decreases so that means for this solution to now boil we have to increase the temperature further that is more than the boiling point of the water alone"
+    },
+    {
+      "startTime": 180712,
+      "endTime": 240221,
+      "text": "Because only in that case will the vapor pressure increase sufficiently so that it becomes equal to the atmospheric vapor pressure. Now this is exactly what is depicted here. As you can see the boiling point of a solution is always higher than the boiling point of the pure solvent. Now if we take the example of water, the boiling point of water is 373.15 kelvins which is that of pure solvent. Now let's say the non-volatile solute that we added is sucrose. Now when we add 1 mol of sucrose to 1 kg of water, this solution now boils at 373.52 kelvins. So while pure water boils at 100 degree celsius or 373.15 kelvins, the solution of water and 1 mol of sucrose boils at 373.15. three point five two kelvin's"
+    },
+    {
+      "startTime": 240221,
+      "endTime": 299904,
+      "text": "so as you can see the boiling point of the solution is always greater than the boiling point of the pure solvent now this difference in temperature which is delta Tb which is nothing but the boiling point of solution minus the boiling point of pure solvent is called the elevation of boiling point and for dilute solutions this elevation in boiling point is directly proportional to the molar concentration of the solute remember guys we are talking about molality here and not molarity now if you remove the proportionality we get delta Tb is equal to Kb into molality now this Kb is called the molar elevation constant or the boiling point elevation constant now some of you might be wondering that these are all very textbook concepts right they are very theoretical concepts do they even have any application in your everyday life let me show you one"
+    },
+    {
+      "startTime": 299904,
+      "endTime": 358200,
+      "text": "how many of you have heard of something called antifreeze so we add this mixture of antifreeze and water into the radiator of a car engine to help regulate the engine temperature and the most commonly used antifreeze is what we call ethylene glycol which is CH2CH2OHOH that is ethane 1 2 diol now when we add ethylene glycol to water it increases the boiling point of water for example a 50/50 mix of ethylene glycol and water boils at 106 degrees Celsius as compared to the normal boiling point of water which is 100 degrees Celsius so what is the advantage of this by raising the boiling point of water this mixture ensures that the water does not boil off and turn into steam as easily as"
+    },
+    {
+      "startTime": 358200,
+      "endTime": 419937,
+      "text": "when our car engine is running super hot or when we are driving in very hot conditions. This way the antifreeze ensures that the water continues to act as a coolant and help regulate the engine temperature. Now the interesting aspect of ethylene glycol is that it doesn't just increase the boiling point of water and prevent the car engine from getting super hot. It also decreases the freezing point of water. Well turns out that again a 50/50 mix of ethylene glycol and water decreases the freezing point of water to -37 degree celsius as compared to the normal freezing point of water which is 0 degree celsius. Now decreasing the freezing point of the solution means that water in our car's radiator will not freeze even when the temperature outside falls below the normal freezing point of water. Now this becomes super critical when we are driving in very cold regions where you often encounter temperatures which are much below the freezing point of water."
+    },
+    {
+      "startTime": 419937,
+      "endTime": 437266,
+      "text": "So, this is how ethylene glycol further help regulate the engine temperature. Now, what we have observed here is another colligative property called depression in freezing point. So, let's learn about this colligative property in the next video."
+    }
+  ],
+  "manifestSha256": "d392ae9c7f76de18868263ef7cc7ba8f4bce22b7b454764b9b22543fadfbb242",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "443e48a221b034dfef1650d8e8c54b19ac9d9660f77c466108d159402282875b",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "3845fb51aaa0ee176bb14e863362cabf29a72007d5c3f24008e4772ba1e8c743",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "adf1616551206769e7dcb9dfb7d528387b9d47ac67c88f7d73c823967f98303e"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "1b8eda4aa2a479e5042548d7b9e8fafe633ef9707ab484704dd11f2125923629",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "f8954503589b53038e3aa0a4768001171236f791491217d2027b81be5121c600"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "5c6834f6d9495b8dae185065e775f97e7d61121036d4d391dc6ff196cc134f6f",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "ae8ba8b98354c95b8f0d422568633388df9748e5732439496abd50cbfd4e4c25"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "924902fde9fc922236ef937c4a75976f9ff3d16334c04cb241a45aa7b2439a49",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "93c649a26facb9962ff17641f9ac9e19374cbc715513cff543e59b09811f4dc1"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "e3ddadf06f1d3e3b211f4c2df064417bc60ad394a037cdb58d4bcd3a04f4e6a1",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "6342ac8c00a0a06c35023706fe39b627256e0056ac410343ef199dc3074160e2"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "dd289b6d8a2d8112a165a919559faddda6341ae029b671cb3760c7bcc1ea4770",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "af65ff0cbb8e98c8af821d465f12cb0b0a409c75fe7d4ffe934c1884c5aabd2a"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "7e8552c1718db77222de605472695310042fbc509b38ebc21a64061659d222d9",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "9c9197ea9de570f9d268f71a0df217dad62dc6c4396e8c6c7bd524075c7840f9"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "cf38b51072f8d3a9df6f34f3ce39c6a0946a1614b9706a3bc076000c29396297",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "f805e6edf72318414277c88782412688c462de377e0ed1773778c68505a1ec27"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-KlCa_w5ILk",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-KlCa_w5ILk.mp4/-KlCa_w5ILk.mp4",
+    "sourceVideoSha256": "8346a0c6f10045cb8223b3eb3a177c6c890bcfa57a2bcd8308402460386191df",
+    "checkedAt": "2026-11-25T20:32:41.218473+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "3845fb51aaa0ee176bb14e863362cabf29a72007d5c3f24008e4772ba1e8c743",
+      "local-chunk-001.json": "1b8eda4aa2a479e5042548d7b9e8fafe633ef9707ab484704dd11f2125923629",
+      "local-chunk-002.json": "5c6834f6d9495b8dae185065e775f97e7d61121036d4d391dc6ff196cc134f6f",
+      "local-chunk-003.json": "924902fde9fc922236ef937c4a75976f9ff3d16334c04cb241a45aa7b2439a49",
+      "local-chunk-004.json": "e3ddadf06f1d3e3b211f4c2df064417bc60ad394a037cdb58d4bcd3a04f4e6a1",
+      "local-chunk-005.json": "dd289b6d8a2d8112a165a919559faddda6341ae029b671cb3760c7bcc1ea4770",
+      "local-chunk-006.json": "7e8552c1718db77222de605472695310042fbc509b38ebc21a64061659d222d9",
+      "local-chunk-007.json": "cf38b51072f8d3a9df6f34f3ce39c6a0946a1614b9706a3bc076000c29396297"
+    },
+    "retainedTextSha256": "d12e7f013680b22aef02f54177f75e34a15fb518107a3b6ea39647609e43efb4",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "98fdd2226493f4ddb3eb7c447d0554c5ff49b5c4cd9ad95f99c4bd66e7482256"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "3982f4d2700df5fb79112d3e83692fc5df0e33877cb3fa2d380a35630092b646"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "6a3072d2b9fcb3ec28504aa61e30359a67d56c012d46cc9c818c2770a168e365"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "f63ed5f5a15e64fd2d64c90bbdab6771a9ae2c98e05abadd09fb89123f17a2be"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "fa90898eda5c2d80181f66928479fc379e5b9c5dcffdf852606d8b48ebcff03a"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "8e1b7dfec3587e61287da3f8d0c874ab8b9a0fabf4ab06e84f9ddf05c686fa6d"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "f0a952f263b88ffff30f172fe1e72a8ba96a7af3ee269b30a8ca42891305f7a0"
+      },
+      {
+        "second": 210,
+        "file": "review-210.png",
+        "sha256": "e90b523034f008f7c1d624a096e4ae85d1448bc6197c80547c78317859cd1a2d"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "3104c80129234588daa76928d2c320426be5473cbd85af1c56a554efff57e5f0"
+      },
+      {
+        "second": 270,
+        "file": "review-270.png",
+        "sha256": "603ffbb0800612f9d9b468b714364abb1dda92d4b79b40805eb538d8359f6905"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "2ae89380baf54f259055c5467902ad1c02bc704f4226cb5a984e7993d82aa4ec"
+      },
+      {
+        "second": 330,
+        "file": "review-330.png",
+        "sha256": "3c6880c1f7f96df7ed3bc5a2e352e78cb1a775b52733595fb91300a683ac027a"
+      },
+      {
+        "second": 360,
+        "file": "review-360.png",
+        "sha256": "9897a5e27bce7908d956c780598c95acbb168344c4ef060566f1ab6645e0bebf"
+      },
+      {
+        "second": 390,
+        "file": "review-390.png",
+        "sha256": "08a8ece93ceee5daf7c15e1382e317a47675c6eefa69b4c0566c24c4cae72a02"
+      },
+      {
+        "second": 420,
+        "file": "review-420.png",
+        "sha256": "b0b9e9c6649980b9e0b91ae33fd7b53d0eed599d3dd1f981611a39b03fb84669"
+      },
+      {
+        "second": 436,
+        "file": "review-436.png",
+        "sha256": "5856df031827fe9e96c7759186aaec46e353057512c850d7733abec60215cd2a"
+      }
+    ],
+    "sourceConflictNote": {
+      "attributionOnly": true,
+      "noChoiceMade": true,
+      "summary": "Numbers, examples, and assumptions below are attributed only to the recording, not independently validated here. Raw automatic recognition is unchanged. No practical coolant specification is supplied.",
+      "statements": [
+        {
+          "second": 90,
+          "text": "The recording compares 1 mol sucrose in 1 kg water with 1 mol urea in 1 kg water, and describes equal vapour-pressure decreases. It explains the earlier surface drawing in terms of solute particles occupying space. These are the recording's example and explanation, not independently validated or broadened here."
+        },
+        {
+          "second": 150,
+          "text": "The source graph labels vapour pressure vertically, temperature in kelvins horizontally, and a horizontal 1 atm line. Its solvent and solution curves meet that line at different temperatures. The narration uses atmospheric pressure and 1 atm in this explanation; this note records those source assumptions rather than supplying a general pressure specification."
+        },
+        {
+          "second": 240,
+          "text": "The board and narration give pure-water boiling point as 373.15 K and the example with 1 mol sucrose in 1 kg water as 373.52 K. These are the recording's stated numbers, not independently validated here. The raw automatic recognition splits the latter value awkwardly near the window end and remains unchanged."
+        },
+        {
+          "second": 270,
+          "text": "The source board writes delta T_b = T_b - T_b^0, proportional to m. The narration specifies dilute solutions, says molality rather than molarity, and then gives delta T_b = K_b m. The broad higher-boiling-point language is retained as the recording's own description, not a replacement chemistry claim."
+        },
+        {
+          "second": 436,
+          "text": "The source draws ethylene glycol as HO-CH2-CH2-OH and labels a 50:50 ethylene-glycol/water mixture at 106 C boiling and -37 C freezing, compared with water at 100 C and 0 C. The recording does not specify the basis of the 50:50 ratio. These numbers and the car-coolant explanation are attributed only to the recording, not independently verified or offered as practical coolant specifications."
+        }
+      ]
+    },
+    "reason": "All8complete unchanged turbo windows read. IndependentEnglish p0.999859.16spreadframes inspected with fullsize90150240270390436. All7internalcuts source-silence. Independentaudio211244confirms stated373.52value. ParentNov26 01:57:21approved attribution-only source notes,numbersandassumptionsattributedtorecording,noindependentvalidation,rawunchanged,noreplacementchemistryclaims."
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "noChoiceMade": true,
+    "summary": "Numbers, examples, and assumptions below are attributed only to the recording, not independently validated here. Raw automatic recognition is unchanged. No practical coolant specification is supplied.",
+    "statements": [
+      {
+        "second": 90,
+        "text": "The recording compares 1 mol sucrose in 1 kg water with 1 mol urea in 1 kg water, and describes equal vapour-pressure decreases. It explains the earlier surface drawing in terms of solute particles occupying space. These are the recording's example and explanation, not independently validated or broadened here."
+      },
+      {
+        "second": 150,
+        "text": "The source graph labels vapour pressure vertically, temperature in kelvins horizontally, and a horizontal 1 atm line. Its solvent and solution curves meet that line at different temperatures. The narration uses atmospheric pressure and 1 atm in this explanation; this note records those source assumptions rather than supplying a general pressure specification."
+      },
+      {
+        "second": 240,
+        "text": "The board and narration give pure-water boiling point as 373.15 K and the example with 1 mol sucrose in 1 kg water as 373.52 K. These are the recording's stated numbers, not independently validated here. The raw automatic recognition splits the latter value awkwardly near the window end and remains unchanged."
+      },
+      {
+        "second": 270,
+        "text": "The source board writes delta T_b = T_b - T_b^0, proportional to m. The narration specifies dilute solutions, says molality rather than molarity, and then gives delta T_b = K_b m. The broad higher-boiling-point language is retained as the recording's own description, not a replacement chemistry claim."
+      },
+      {
+        "second": 436,
+        "text": "The source draws ethylene glycol as HO-CH2-CH2-OH and labels a 50:50 ethylene-glycol/water mixture at 106 C boiling and -37 C freezing, compared with water at 100 C and 0 C. The recording does not specify the basis of the 50:50 ratio. These numbers and the car-coolant explanation are attributed only to the recording, not independently verified or offered as practical coolant specifications."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "d12e7f013680b22aef02f54177f75e34a15fb518107a3b6ea39647609e43efb4"
+  }
+}

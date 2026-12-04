@@ -1,0 +1,122 @@
+{
+  "id": "nehTPPI1sE0",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/bridge-course-class-10th-science/x37589313f9a4c197:week-5/x37589313f9a4c197:electricity/v/activity-attracting-neutral-objects",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/nehTPPI1sE0.mp4/nehTPPI1sE0.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T09:45:17.701261+00:00",
+  "audioDuration": 56.55125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 56551,
+      "text": "I have some pieces of paper and I take a comb and rub it across my hair and then I will bring the comb near the bits of paper. Can you predict what will happen? Will we see anything? Alright, let's see. Well, what do we see? We see the paper bits getting attracted to the comb, right? Why did this happen? We saw attraction repulsion before when objects were rubbed but in those cases both the objects were getting rubbed, right? When we were rubbing balloon with hair, I mean both of them were in contact. We also rubbed the cloth with the straw and there was some attraction between the cloth and the straw. But here, only the comb is being rubbed, is being run across my hair. But the paper bits weren't rubbed against anything. So why do we see this attraction? Think about it."
+    }
+  ],
+  "manifestSha256": "812737c334cb523e64b3e23d6f757c0129303160e8f7d29a7038950b34704aaa",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "8c5aae335ff8236e2ace914c682f7c1f84ba73935ff3c7b95c999f568db935a7",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "97ec248a1db95a478093b76662556dcdd1ed1864e5bf5502838e2e023c762281",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "0f15872c592385d5f30b6aa704174b35c35db83a2c7ec8f159e73dc1d3f2cdbb",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "nehTPPI1sE0",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/nehTPPI1sE0.mp4/nehTPPI1sE0.mp4",
+    "sourceVideoSha256": "c5603ec051d7fdfd984b18d7e225a8f26eeb5d8913213c93168cb1939e08d321",
+    "checkedAt": "2026-11-28T09:45:17.701261+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "97ec248a1db95a478093b76662556dcdd1ed1864e5bf5502838e2e023c762281"
+    },
+    "retainedTextSha256": "bb73b8e8e2d7f759e28fe3f968be1089da05f659b01075b5baa86ea36643d682",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "839da270fe2eb3fcaf62a07759ad7beb9cde477a007d5e095d83737045fbc2b6"
+      },
+      {
+        "second": 5,
+        "file": "review-005.png",
+        "sha256": "cde8ec8fe1f46dc28122b44de557d0d9f20bb4b8e22ede6db9085e11215a2988"
+      },
+      {
+        "second": 10,
+        "file": "review-010.png",
+        "sha256": "f94f593b0c114ea9e440754788f4c7efe79b6f94fc5d3f6d8a591e95a43732dd"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "155805c82ed2fa34283b3b034b4c8e7482260d268647127df8cae29f7dcb536a"
+      },
+      {
+        "second": 20,
+        "file": "review-020.png",
+        "sha256": "e7eac787a3d44a54e411d61fea893420bcd9c728e01a5e53adb386531662d45e"
+      },
+      {
+        "second": 25,
+        "file": "review-025.png",
+        "sha256": "78349c05bc447d6940a519509219f4218465e7aa08937995c9aa6aa511bd6d8d"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "ef4c5df7ca1eb58607218482855316f9920d9394ef27ea68cf1e70caf453e49a"
+      },
+      {
+        "second": 35,
+        "file": "review-035.png",
+        "sha256": "24514ad4b649cd9fde5ee6a919582c7f75c21ab8efe01412c338bef3a5fcef3f"
+      },
+      {
+        "second": 40,
+        "file": "review-040.png",
+        "sha256": "852054818ee41d7688e423fe3585612b02df6251e1e4990090c9d26890ead12b"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "37e6f64e8271d8dda621ca919892c6c94a24079de68e2f7dd4badf00281a939d"
+      },
+      {
+        "second": 50,
+        "file": "review-050.png",
+        "sha256": "8605b1711ac2d91e79617143d00b3693b0f31a60eb9f2121181eca725a98aea4"
+      },
+      {
+        "second": 55,
+        "file": "review-055.png",
+        "sha256": "d6b139b9c2b122c8f8cb74bef518c5f4a247be2350e50be209cd473855a81b20"
+      }
+    ],
+    "reason": "Full 56.551-second source audio independently rendered and compared against complete unchanged turbo window. Every spoken word matches, including repeated phrases and false starts. Twelve source frames visually inspected, showing the comb and attracted paper pieces. All instruction and terms retained; no math, patches or safety issue. First-choice decoder, no alternatives needed."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "bb73b8e8e2d7f759e28fe3f968be1089da05f659b01075b5baa86ea36643d682"
+  }
+}

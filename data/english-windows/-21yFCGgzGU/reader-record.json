@@ -1,0 +1,402 @@
+{
+  "id": "-21yFCGgzGU",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/mh-grade-8-science/x0f256b8de9c7cf34:reflection-of-light/x0f256b8de9c7cf34:reflection/v/regular-vs-irregular-reflection",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-21yFCGgzGU.mp4/-21yFCGgzGU.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T08:30:53.629538+00:00",
+  "audioDuration": 549.012625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 26861,
+      "text": "If you have a smooth reflecting surface and you have incident rays that are parallel to each other striking the surface, turns out that the reflected rays are also perfectly parallel to each other. But if you have an uneven surface like this and you have incident rays that are parallel to each other striking the surface, turns out that the reflected rays are usually not parallel to each other. The first scenario is called regular reflection and the second is"
+    },
+    {
+      "startTime": 26861,
+      "endTime": 62524,
+      "text": "called irregular reflection. In this video we'll be discussing both these cases in detail and how they're different from each other and how they're similar to each other. Let's begin with regular reflection. So this is what it looks like when we zoom into the reflecting surface. I'm going to replay everything that's happening during reflection and we'll go step by step. So we know that the angle of incidence is equal to the angle of reflection, right? So let's say this is our incident ray that is striking the reflecting surface and we want to figure out which direction the reflected ray is going to travel in."
+    },
+    {
+      "startTime": 62524,
+      "endTime": 91889,
+      "text": "right? Is it going to go straight up or is it going to go sideways? How do I find out? Well, we know that we've got to draw a normal perpendicular to the reflecting surface and this will help us calculate our angle of incidence, right? And now we know that the angle of incidence is equal to the angle of reflection, so we know that this is our angle of reflection and now we know that our reflected ray has to go out like that."
+    },
+    {
+      "startTime": 91889,
+      "endTime": 120339,
+      "text": "Right? Perfect. Now, the same thing is going to happen with all the rays. We have those incident rays striking the reflecting surface. This is our normal perpendicular to the surface. And we know that this is the angle of incidence. This is the angle of reflection. And we know that the reflected ray has to go out that way. Right? So we were able to predict that, yes, all these rays are going to be... So we were able to predict the direction of the reflected rays."
+    },
+    {
+      "startTime": 120339,
+      "endTime": 151130,
+      "text": "right? It's kind of obvious that the reflected rays will be parallel to each other. If you didn't catch why, let me explain. The reflecting surface is flat. All the normals are parallel to each other, right? The incident rays are also parallel to each other. Because of that, we know that the angles of incidence are going to be equal. If the angles of incidence are equal, the angle of reflection is also going to be equal in every case. And thus, if the incident rays were parallel, the reflected rays also are going to be."
+    },
+    {
+      "startTime": 151130,
+      "endTime": 180525,
+      "text": "parallel. Okay, now let's move to the more complicated case, irregular reflection. When I was in school and encountered irregular reflection, the first thing I thought was, hey, maybe the angle of incidence is not equal to the angle of reflection in this scenario. Let's find out if that's true. So let's zoom in and look at our incident rays. Let me pick one ray at a time. So So this is the incident ray that strikes our uneven reflecting surface."
+    },
+    {
+      "startTime": 180525,
+      "endTime": 210067,
+      "text": "Now, the struggle we have in an uneven reflecting surface is drawing the normal. Do we draw the normal this way? But think about it. This is not perpendicular to the reflecting surface, right? Or do we draw it this way? This is also not perpendicular. How do we know which way to draw the normal? Because we've got to know the direction of the reflecting surface to be able to draw a normal perpendicular to it, right? How do we solve this problem?"
+    },
+    {
+      "startTime": 210067,
+      "endTime": 239242,
+      "text": "Let's zoom in a little more. There you go. So this is the zoomed in version of that incident ray striking the reflecting surface. Think about it. When you zoom into a curved line, doesn't it start looking a little more straight? Even if you think about the Earth, right? This is what the Earth looks like when we look at it from afar. But to us, those who are living on the surface of the Earth, the Earth's surface looks flat."
+    },
+    {
+      "startTime": 239242,
+      "endTime": 270677,
+      "text": "right? If we zoom into the surface of the earth, this is how it looks like, right? It looks much more flat. Using the same logic, this portion of the surface kind of looks flat. And how do I find out the direction of the surface at the point of incidence? Well, if I drew a tangent to the reflecting surface to our uneven surface at the point of incidence, right? Now, don't you think that"
+    },
+    {
+      "startTime": 270677,
+      "endTime": 296978,
+      "text": "This tangent kind of mimics the direction of the reflecting surface for a pretty good distance, right? Kind of goes off a little bit there, but it's a pretty good approximation of the direction of the reflecting surface for this distance, right? It becomes a better approximation when I shorten the distance and an even better one when I shorten it more or more."
+    },
+    {
+      "startTime": 296978,
+      "endTime": 331143,
+      "text": "And think about it, now the tangent is kind of pretty much overlapping our uneven reflecting surface at this, in this region, right? At the point of incidence, don't you think that the tangent perfectly mimics the direction of the reflecting surface? At the point of incidence, it's going to be a perfect fit for the direction of the reflecting surface, right? Now that we have a straight line, drawing a tangent at the point of incidence is going to be easy, we can easily draw a point."
+    },
+    {
+      "startTime": 331143,
+      "endTime": 360317,
+      "text": "line that's perpendicular to our tangent, because the tangent tells us the direction of the reflecting surface at the point of incidence. If this seems a little confusing, I'd encourage you to pause, think about it, and maybe rewind, go back and look at this again. Now if we know where the normal is, we know the angle of incidence, now it's very easy to calculate the angle of reflection, and now we can easily draw the reflected ray too, right? We can repeat this entire scenario,"
+    },
+    {
+      "startTime": 360317,
+      "endTime": 390257,
+      "text": "for all the other rays. Notice this time each ray is going to be a little different. So when I draw a tangent at this point of incidence it looks like that and the normal looks like this. You'll notice that the direction of the reflecting surface is changing so the direction of the tangents are also different and the direction of our normals are also different. So now this will be our angle of incidence, this would be our angle of reflection and so the the reflected ray goes out like that,"
+    },
+    {
+      "startTime": 390257,
+      "endTime": 421462,
+      "text": "And it is not parallel to the first reflected ring. Let's do it again. There you go. This one's a little interesting. So I'd encourage you to pause and predict the direction of the normal. Maybe draw it with your finger on your device. Right? Predict it. Let's see where it is. There you go. That is the tangent at the point of incidence here. So now the normal is going to look like this, right? And this is the angle of incidence. This is our angle of"
+    },
+    {
+      "startTime": 421462,
+      "endTime": 449026,
+      "text": "reflection. Our angle of reflection is pretty large, it's almost 90 degrees, right? So our reflected ray is going to go like this, very close to the tangent, right? Very far away from the normal. And in this scenario the reflected ray is going to get reflected once again at this point. I'm not going to go into the details but that will happen, right? And you know how to do that reflection. You want to draw a tangent here and then draw the normal, go ahead. I'd encourage you to try it."
+    },
+    {
+      "startTime": 449026,
+      "endTime": 478473,
+      "text": "Let me end with the last ray. I'll quickly show you how that goes. So this is our tangent, the normal, and this is our reflected ray. Now it's pretty clear that when we have an uneven surface like this, though all the incident rays are parallel to each other, the tangents point in different directions, the normals point in different directions, and so the reflected rays are also going to point in different directions, right? And so we're not going to get parallel reflected rays, right? But one thing is clear that"
+    },
+    {
+      "startTime": 478473,
+      "endTime": 511321,
+      "text": "the angle of incidence is equal to the angle of reflection, and this is just nonsense, right? Okay, let's go back and zoom out, and this was the entire story, right? Now you may ask, where is this like seen in nature? Well, there you go. The mirror here is a smooth reflecting surface, and it gives us a regular reflection, whereas the wall here has tiny undulations, And that causes irregular reflection to happen at the wall."
+    },
+    {
+      "startTime": 511321,
+      "endTime": 539542,
+      "text": "In the case of regular reflection, you will get a clear image. In the case of irregular reflection, you do not get a clear image. Okay, let's quickly summarize. So in the case of regular reflection, when incident rays were parallel, the reflected rays were also parallel. In the case of irregular reflection, when the incident rays were parallel, the reflected rays were not parallel. In the"
+    },
+    {
+      "startTime": 539542,
+      "endTime": 549013,
+      "text": "clear image. In the case of irregular reflection, we do not get a clear image. That's it for this video. Thanks for watching."
+    }
+  ],
+  "manifestSha256": "3b6cbf40ebeb3d4e7b4ae5f487de382a3e1cc4d98ff18bb80dfbd4560acfede3",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "9f5d42a19af820c92897b049c0ea252680aec7b432a2b898a4d23f5797943b9c",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "91f044d7a4fe2415cbd4fe34b0d63734567b01a69358efd9e5fc5bb0f2a3e6b4",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "6d154d0fcd605e0dd3fe533105621fb9f31a49a83f70743943299654a8f59958"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "576a27b319031436db958fe9dd5441aa7eed3510f5a51a8c900f3df5c2c1f460",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "67c00a8f9b6f28a4dfa471edf810d78bd9258be9c9a1deebddc8772bf8a6de90"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "cad2863f785ba23ad3816509f31f770477f388ec72cde2af0f86318e87cf28ed",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "25d63797a9f63d1fb59c5760bf9f477b893d32f41a59fe9d850041849001ed11"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "0ed26a84c287e8195052b255170cdbc290671a143c853b59b54d733b4395b8c1",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "5737138b9da2a407999290af98b55c4c315c438e3786d2ef841171d9bf2c79ef"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "060c8993ba506b83021f5888932f529b32d6470e15c6fe62d6ea90cc5e97da80",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "76de83268e8a95d92e9da3d6726c3f936487b70a9217291615c91e8a0aca50b3"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "cb95693bf508ffd10e9006b5d98f13a146c202fab667a5a2e0b4377f7f1ab2d3",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "28cf371643b7e801005a3de4e42ff69bc8d90f4034d7524ff9584481556caa4a"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "641cc6f2b330ce68c6b350c34968094aab9ca67c0d1fc795592b3e22ee398aa8",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "620cde27e4cabc613f62b19a7ef100a6c9e0d604e208c47789b4e6c94428a519"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "cec80ca5181561ff6002ed492ec4160ee85e857a19473a634f16ff5d5b422303",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "36f5fea8eb3fe82e6908e4d8d451037b4fadc28babf268dfad5f5031eb8264be"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "d498728946da7cb50948425fa3e1ffc658721a08e47822cde17d303e0edf6d33",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "4815be6db098a75470e7688f41efe8af63ebac044be326a6a5f3ba4fba127a0a"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "fb68a06796432b5122f2e8371c66c440071d12f671f7d88d7f944786a18d920f",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "b60c3ef9961da82acb9c0d7a7ba74a5ff72b2606b32aa5d319300468445b762a"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "21003ea7c355e5d9865703ca8ce751df20eea6d15c5522e9d173a0b1e5a218f3",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "d39c5913341914db017ffbcdf537fa28e2f6840bd918c9f4c94b42ebe979f954"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "1af51feda23a5469c34a6f813cc3cf622ee47b17684575c7fb5b73a75733c941",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "0feb801bfe6d16d91b3cb1284143ec2b9070b960aa050936c141c4ce94957153"
+      },
+      {
+        "rawFile": "local-chunk-012.json",
+        "rawSha256": "022da16762cc00d87ae18b717989ee0b91d289b1d3808df6575d68de63a2e9b9",
+        "audioFile": "chunk-012.wav",
+        "audioSha256": "eab73a6086a5f69b400ebd05d695454c1456febbd8d3e766520a6aebd293bd13"
+      },
+      {
+        "rawFile": "local-chunk-013.json",
+        "rawSha256": "a5298af131479ebac3b27cb2bcd7b3a55de4e6bbd5c10bb0a09a4d81f5b7e685",
+        "audioFile": "chunk-013.wav",
+        "audioSha256": "ee085531c2bb1c023a6776d7123146713b802c296afe2770aab895a61939037b"
+      },
+      {
+        "rawFile": "local-chunk-014.json",
+        "rawSha256": "2b484902dd70b36c9ab7b4d0398bd4bb719c96a5d1e4cd79412973e6d4d13440",
+        "audioFile": "chunk-014.wav",
+        "audioSha256": "eaea1ba07aa3596c270e34be8bf687a8db4d3de15fe40e73880dc87db4f91729"
+      },
+      {
+        "rawFile": "local-chunk-015.json",
+        "rawSha256": "b707f05fb7191828321571783ec54ff99e13dce3ef0112dc09a463e3f49adebd",
+        "audioFile": "chunk-015.wav",
+        "audioSha256": "0a91234a3ffaf3994bf8e2d24d5fd20ce7f25f4fa54ae1e5dca65abfc4078b38"
+      },
+      {
+        "rawFile": "local-chunk-016.json",
+        "rawSha256": "496bccf811a530020dad33bec3643f1e3c02f4c37fc2a9d71638200a8131c650",
+        "audioFile": "chunk-016.wav",
+        "audioSha256": "f00eaaca993fd9cceb8229040e34dc1746e2634424f257b2b1b2ee255da321f7"
+      },
+      {
+        "rawFile": "local-chunk-017.json",
+        "rawSha256": "a41de7d99be214630d3b24b5e4149956077f9b133a064932530956471c8952e9",
+        "audioFile": "chunk-017.wav",
+        "audioSha256": "c24a678f9c9d9acac48c1d74290466787b7064d27a48822fbbdec07d3fa81aaa"
+      },
+      {
+        "rawFile": "local-chunk-018.json",
+        "rawSha256": "a108a5298eece2871e4dc91e4a39c746dfc319d9a26aa255ff45f2577e5133bb",
+        "audioFile": "chunk-018.wav",
+        "audioSha256": "0c64e0a1a23fe2bb1c6fc919bf21ae7e632e4c353444f0c8acd0cc0d613e4e94"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-21yFCGgzGU",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-21yFCGgzGU.mp4/-21yFCGgzGU.mp4",
+    "sourceVideoSha256": "6814d01aa12fb48fc04b11d8dc9dc3a7f435a4c78810484880b506ebcee2af9e",
+    "checkedAt": "2026-11-25T08:30:53.625102+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "91f044d7a4fe2415cbd4fe34b0d63734567b01a69358efd9e5fc5bb0f2a3e6b4",
+      "local-chunk-001.json": "576a27b319031436db958fe9dd5441aa7eed3510f5a51a8c900f3df5c2c1f460",
+      "local-chunk-002.json": "cad2863f785ba23ad3816509f31f770477f388ec72cde2af0f86318e87cf28ed",
+      "local-chunk-003.json": "0ed26a84c287e8195052b255170cdbc290671a143c853b59b54d733b4395b8c1",
+      "local-chunk-004.json": "060c8993ba506b83021f5888932f529b32d6470e15c6fe62d6ea90cc5e97da80",
+      "local-chunk-005.json": "cb95693bf508ffd10e9006b5d98f13a146c202fab667a5a2e0b4377f7f1ab2d3",
+      "local-chunk-006.json": "641cc6f2b330ce68c6b350c34968094aab9ca67c0d1fc795592b3e22ee398aa8",
+      "local-chunk-007.json": "cec80ca5181561ff6002ed492ec4160ee85e857a19473a634f16ff5d5b422303",
+      "local-chunk-008.json": "d498728946da7cb50948425fa3e1ffc658721a08e47822cde17d303e0edf6d33",
+      "local-chunk-009.json": "fb68a06796432b5122f2e8371c66c440071d12f671f7d88d7f944786a18d920f",
+      "local-chunk-010.json": "21003ea7c355e5d9865703ca8ce751df20eea6d15c5522e9d173a0b1e5a218f3",
+      "local-chunk-011.json": "1af51feda23a5469c34a6f813cc3cf622ee47b17684575c7fb5b73a75733c941",
+      "local-chunk-012.json": "022da16762cc00d87ae18b717989ee0b91d289b1d3808df6575d68de63a2e9b9",
+      "local-chunk-013.json": "a5298af131479ebac3b27cb2bcd7b3a55de4e6bbd5c10bb0a09a4d81f5b7e685",
+      "local-chunk-014.json": "2b484902dd70b36c9ab7b4d0398bd4bb719c96a5d1e4cd79412973e6d4d13440",
+      "local-chunk-015.json": "b707f05fb7191828321571783ec54ff99e13dce3ef0112dc09a463e3f49adebd",
+      "local-chunk-016.json": "496bccf811a530020dad33bec3643f1e3c02f4c37fc2a9d71638200a8131c650",
+      "local-chunk-017.json": "a41de7d99be214630d3b24b5e4149956077f9b133a064932530956471c8952e9",
+      "local-chunk-018.json": "a108a5298eece2871e4dc91e4a39c746dfc319d9a26aa255ff45f2577e5133bb"
+    },
+    "retainedTextSha256": "a07225c2a31e2330ea7ca4c72335338e9b46f888f6f04500320154b5280a2709",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "fda52c13cbd8331b1c065088ea23d89da9dc123360b0200e68c8710c48abf6b7"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "e8b60680b01dd6c999cf7915a6e5955d2814e22076c39989f55149d1627b93aa"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "9354d2093c7c58111fb5cc13f101204d1c37e7ddd46f83c0e606fbf6dac5286e"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "c2d57ea07d171b55d6c0266c8f08dd81091a362dbf8cdac36ea28cb72f0ffe97"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "3bb4a6f860a8fc23c28b0a06a2c83f803d73d361d86739edab7f8498e04cdede"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "ee08e38176dea959128f999b3a6624de99f76e4a477106dea4198c5abddf3281"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "0cfb0fcc9280cabf4454074a6cf1957c8b88e3aeab0e9ef8ebc597bcee5b36eb"
+      },
+      {
+        "second": 210,
+        "file": "review-210.png",
+        "sha256": "7e6e2049c914366f747ad97d61e25878405ff6c39a682ec3d7873d67557f4285"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "3b13ebaba883dbbfd182aa981846191f55029648ce2a88ffcc65977191a53143"
+      },
+      {
+        "second": 270,
+        "file": "review-270.png",
+        "sha256": "f11aa355640698abb2d8e82fa7cce1451866d96582b455259e8a994af49106d9"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "13d9e324817ce9066a8ad0909c712ff5266370e7bc81e719239fb8eb3fa602fc"
+      },
+      {
+        "second": 330,
+        "file": "review-330.png",
+        "sha256": "a60f93d70fa016c4b59b17d94b2cc72ba6d64303705890c8e24a40e0b760d26f"
+      },
+      {
+        "second": 360,
+        "file": "review-360.png",
+        "sha256": "5d6e747933a17a53a0dfe9ad60e1b5b3d212ad776d761885b415db5ab53e9bcf"
+      },
+      {
+        "second": 390,
+        "file": "review-390.png",
+        "sha256": "086bc7a53adbed191119318547437ac56a9652e61b05dd6b1cd181c0a0591ec4"
+      },
+      {
+        "second": 420,
+        "file": "review-420.png",
+        "sha256": "ecc2930feb1dd9915d3668c8250f6cc140013674636fa32b8280f66fb663e32c"
+      },
+      {
+        "second": 450,
+        "file": "review-450.png",
+        "sha256": "aeb7fb2149ee23ef4deb113be9f048346a4b30bfb2c03d6fd2b8fc7163161f67"
+      },
+      {
+        "second": 480,
+        "file": "review-480.png",
+        "sha256": "2cfb7ec06f59b9c4a0a2328787cd371453e6f1ef6fdedaa56f998a34f159a7ac"
+      },
+      {
+        "second": 510,
+        "file": "review-510.png",
+        "sha256": "91bbde134f70a40d5f987b59753b1d100f5e8b917bafb76fcca8bcfd7962dd99"
+      },
+      {
+        "second": 540,
+        "file": "review-540.png",
+        "sha256": "aeb7af889b1770ec61173c47e5fe07f8afa3306f954a13b32a513ccfa9539f15"
+      },
+      {
+        "second": 548,
+        "file": "review-548.png",
+        "sha256": "5710b233c90ae3efd87a664a3a407dc186e4fd2b71535864c5d62f421e0c2353"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 330,
+        "text": "The source shows a tangent along the curved mirror at the point of incidence and a blue dashed normal perpendicular to that tangent. The raw decoder wording about drawing a tangent and a point is retained unchanged; the displayed construction identifies the normal."
+      },
+      {
+        "second": 420,
+        "text": "The source diagram compares reflected rays at different points on the uneven surface. Each point has its own tangent and normal. The raw decoder word ring is retained unchanged; the pictured objects are rays."
+      },
+      {
+        "second": 480,
+        "text": "The source crosses out the proposed inequality between the angles of incidence and reflection. The narration dismisses that proposed inequality, not the equality of the angles. The raw window wording remains unchanged."
+      }
+    ],
+    "reason": "All19complete unchanged decoder windows read. Independent opening detection confirms English p0.999884.20spread source frames inspected, with full-size checks at300,330and480. All18internal boundaries have detected source silence. Existing frame-cited source-board notes clarify the normal construction, ray terminology and crossed-out inequality without any raw-text edits."
+  },
+  "boardCorrections": [
+    {
+      "second": 330,
+      "text": "The source shows a tangent along the curved mirror at the point of incidence and a blue dashed normal perpendicular to that tangent. The raw decoder wording about drawing a tangent and a point is retained unchanged; the displayed construction identifies the normal."
+    },
+    {
+      "second": 420,
+      "text": "The source diagram compares reflected rays at different points on the uneven surface. Each point has its own tangent and normal. The raw decoder word ring is retained unchanged; the pictured objects are rays."
+    },
+    {
+      "second": 480,
+      "text": "The source crosses out the proposed inequality between the angles of incidence and reflection. The narration dismisses that proposed inequality, not the equality of the angles. The raw window wording remains unchanged."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "a07225c2a31e2330ea7ca4c72335338e9b46f888f6f04500320154b5280a2709"
+  }
+}

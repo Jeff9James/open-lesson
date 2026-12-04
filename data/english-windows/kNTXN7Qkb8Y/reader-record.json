@@ -1,0 +1,127 @@
+{
+  "id": "kNTXN7Qkb8Y",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/revision-term-1-mh-math-class-10/x041ca11815640a3a:week-3/x041ca11815640a3a:arithmetic-progression/v/extending-arithmetic-sequences-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/kNTXN7Qkb8Y.mp4/kNTXN7Qkb8Y.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T02:14:55.527389+00:00",
+  "audioDuration": 66.0608125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60089,
+      "text": "We are told the first four terms of an arithmetic sequence are given, so it goes from minus 8 to minus 14 to minus 20 to minus 26. What is the fifth term in the sequence? So we just need to figure out the next term. Well, in arithmetic sequence, each successive term is separated by the same amount. So when we go from minus 8 to minus 14, we go down by 6 and then we go down by 6 again to go to minus 20 and then we go down by 6 again to go to minus 26. And so we are going to go down by 6 again to get to minus 32. Minus 32. Let's do a couple more of these. The first five terms of the sequence are given. What is the sixth term? Let's see, to go from 2 to minus 1, you subtracted 3. 2 minus 3 is minus 1. Minus 1 minus 3 is minus 4. Minus 4 minus 3 is minus 7. Minus 7 minus 3 is minus 10. And so, minus 10 minus"
+    },
+    {
+      "startTime": 60089,
+      "endTime": 66061,
+      "text": "3 is -13. So hopefully that gives you the hang of things."
+    }
+  ],
+  "manifestSha256": "f998f62ef3522d76da8780313b230ae0dbade38180d4c3ecf0f32ae2a4be2646",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "39e59abbb0d6d64854b7e446aad2e1c0605877c4faeb77cdec345f013ca7ce09",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "8bcaba5a73df5f424d77b54595e304b92e092bda463844c986b69f6cec6d33f1",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "9ed6f1297c6ff7d5b66baa07d6692dc798027bc175cbd46c5eb3471933d774ce",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "02b5ce350181e0fcb4b3570d36d0fa6f3a810deef698e6d8cb9c0b9ec1e985b8",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "4c9b8683503a1c64df5faf026b3414817d3f118588775eb7d034c9db08161005",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "7790fab89ae62c8f5ef38fc399cbd8ded66951912bba51c472279f8a0cb6e345",
+        "reason": "Medium completes an inaudible final three across the boundary; turbo preserves the minus ending unchanged."
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "kNTXN7Qkb8Y",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/kNTXN7Qkb8Y.mp4/kNTXN7Qkb8Y.mp4",
+    "sourceVideoSha256": "247c4202aa6f971185e5b66d6684ac89f4609e7badf0f9c03bf7b5b9ded5f7eb",
+    "checkedAt": "2026-11-28T02:14:55.527389+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "8bcaba5a73df5f424d77b54595e304b92e092bda463844c986b69f6cec6d33f1",
+      "medium-chunk-001.json": "02b5ce350181e0fcb4b3570d36d0fa6f3a810deef698e6d8cb9c0b9ec1e985b8"
+    },
+    "retainedTextSha256": "781e3065f0291e96c970d98461ffb742540bbf4462a6cc9aa7ed3f8f99b50264",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "6f2d4f6a01f124778182ae19691d7d72d48855025ad7f125d96101ede699b577"
+      },
+      {
+        "second": 8,
+        "file": "review-008.png",
+        "sha256": "4e33767d973d6e613db1d6b7516573018ceccf479288ff83205a0e00dfe7ade2"
+      },
+      {
+        "second": 16,
+        "file": "review-016.png",
+        "sha256": "8f7b81a3ad479ec8af60e545b6ff836bd862d575e96692eee965ed16f195ffcd"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "07f2b0310e8296aa219f3944cd4b3fa9b09b9772308c24198684b86a69b16fe9"
+      },
+      {
+        "second": 32,
+        "file": "review-032.png",
+        "sha256": "8e72f7590cbbc4bf2dd8331a905f4aa1f1f5b0bec06a1a1090f61bc90f1c5813"
+      },
+      {
+        "second": 40,
+        "file": "review-040.png",
+        "sha256": "ceefc32623283b4d3c21831fddad92bce21e79a606a9b4cf5f7fdfa40f511035"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "bf28d88ad33d4c27f064665292dc26c8f9be28cce4f30c269dd3fd01429aec8d"
+      },
+      {
+        "second": 56,
+        "file": "review-056.png",
+        "sha256": "c2bab0d5dc28d3e53bb70bfe2905d5b101488126add6e46f6978516da48a8829"
+      },
+      {
+        "second": 64,
+        "file": "review-064.png",
+        "sha256": "203b9ccf1e1b56dad9ffb8275c978c8d20c3b50638ec22770281150597529437"
+      }
+    ],
+    "reason": "Full000001 audio and nine overview frames reviewed. Turbo000 and medium001 preserve all terms and subtraction steps. First sequence decreases by six to negative 32; second decreases by three to negative 13. Boundary ends on minus and next begins three, both unchanged. Medium000 retained unused because it prematurely completes the boundary number. No text repairs."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "781e3065f0291e96c970d98461ffb742540bbf4462a6cc9aa7ed3f8f99b50264"
+  }
+}

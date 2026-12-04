@@ -1,0 +1,122 @@
+{
+  "id": "3Ks6z0JiCS4",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-9-tg/x06d55bfa213a79fd:co-ordinate-geometry/x06d55bfa213a79fd:plotting-a-point-on-the-cartesian-plane/v/points-and-quadrants-example-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/3Ks6z0JiCS4.mp4/3Ks6z0JiCS4.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T20:09:00.097190+00:00",
+  "audioDuration": 115.449625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59545,
+      "text": "plot 4 comma minus 1 and select the quadrant in which the point lies. So 4 the first number in our ordered pair that's our x coordinate that says how far to move in the horizontal or the x direction. It's a positive 4 so I am going to go 4 to the right and then the second coordinate says what do we do in the vertical direction or in the y direction. It's a minus 1 since it's minus we are going to go down and it's minus 1 so we are going down by 1. So that right over there is the point 4 comma minus 1. So I have plotted it but now I have to select which quadrant the point lies in and this is just a naming convention. This is the first quadrant, this is the second quadrant, this is the third quadrant and this is the fourth quadrant. So the point lies in the fourth quadrant, quadrant 4 and I guess you have to know your roman numerals a little bit to know that's representing quadrant 4. Let's do a couple more of these. Plot 8 comma minus 4."
+    },
+    {
+      "startTime": 59545,
+      "endTime": 115450,
+      "text": "4 and select the quadrant in which the point lies. Well my x coordinate is 8 so I go 8 in the positive x direction and then my y coordinate is minus 4 so I go 4 down and this is sitting again in not the first not the second not the third but the fourth quadrant in quadrant 4. Let's do one more of these. Hopefully we get a different quadrant. So now we want to plot the point minus 5 comma 5 so now my x coordinate is negative it's minus 5 so I am going to move to the left in the x direction so I go to minus 5 and my y coordinate is positive so I go up 5 so minus 5 comma 5 and this is sitting not in the first quadrant but the second quadrant and of course this is third and the fourth so this is sitting in the second quadrant. Check the answer and we are done."
+    }
+  ],
+  "manifestSha256": "c6a65cefc4f9ddc906943ca3c2804a9588a17fbfc65fc58bbe5c428a3d719f4d",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "d1a24b059044554abc2aa098829066834e0b57b37abfecacbc35aa4bd96aa276",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "d57458886abe394f23e0c070a9d513036b5f02cd6fadc4ab6ec8d555212c8207",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "1ea1ffc410823dbef888dfc2732b318e9972c885a220e1f40eeaacd99e64568d"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "b414b55800076d278e95912cbd9d772becceeba79c493592dad06ad7d9cf78c9",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "ae6c711977eef2e0213ca40b867a8160a3521e57832399dc0a1d3afee8166d83"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "bbed76c1bf9ee9dba75fd8b89e7dece0446510045bcc423c48504b27da890740"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "3Ks6z0JiCS4",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/3Ks6z0JiCS4.mp4/3Ks6z0JiCS4.mp4",
+    "sourceVideoSha256": "8e140e200feffa2c26af1db329499b18cb862f6f7d33f490fa4c88aec4d49593",
+    "checkedAt": "2026-11-26T20:09:00.094175+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "d57458886abe394f23e0c070a9d513036b5f02cd6fadc4ab6ec8d555212c8207",
+      "local-chunk-001.json": "b414b55800076d278e95912cbd9d772becceeba79c493592dad06ad7d9cf78c9"
+    },
+    "retainedTextSha256": "63ec01d937607ecaaad24c918f3274626abace2e0a36ba56fea7f1521c076f6f",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "4d1dbb3fea4550ae7ec775aa519e06076a2d75893d465c4939faf8e3451a6a85"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "80bbae76a55766cfa34eedc63f2223f4eac1b013d2570be7be6c291108396c07"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "89ec853fd9574b85778ad520a1a4395db76848a053ded9ae7984aadd7688a1c8"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "a042e7e7aaeabc870dad0722adbaeeb73911e2173c93cf90ed33680eed5f9fec"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "9c85242daea27e8e17e6a7343f41c026ede114361b1dcfca83f471ffe895dbd8"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "606713b7c05fbf7f39f79f8a64a563c21f1336a95071b724bf2c03c69c54c7c7"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "a9b0aead0ea26173d6a52d3493b0ec2b0d173fed8a461a91d2842ea53762ad80"
+      },
+      {
+        "second": 85,
+        "file": "review-85.png",
+        "sha256": "eb8d01d9ad4612cda6e756d363bc4157e244d7c837e5c7e7ac4899f137bfc831"
+      },
+      {
+        "second": 114,
+        "file": "review-114.png",
+        "sha256": "88a16673fa13314350719df4fbea2ddf0c7f3bd76c1b92613660275efff85690"
+      }
+    ],
+    "reason": "Both whole turbo alternative outputs read against full independent overlapping0to60 and58to115.450 audio and nine frames plus final114. All words and math match:4commaMinus1quadrantIV,8commaMinus4quadrantIV,minus5comma5quadrantII. Raw boundary repeats4 across independent windows, visibly labeled rather than joined or patched. Medium first attempt mishears4asfor and minus4asminus5, retained unused. No replacement explanation or text patch."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "63ec01d937607ecaaad24c918f3274626abace2e0a36ba56fea7f1521c076f6f"
+  }
+}

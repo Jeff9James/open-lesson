@@ -1,0 +1,318 @@
+{
+  "id": "2t62NKZCKc0",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/cambridge-o-level-physics-cie/x0e04e0cb682fb793:electrical-circuits/x0e04e0cb682fb793:electrical-power/v/solved-example-calculating-power-heat-dissipated-pk",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/2t62NKZCKc0.mp4/2t62NKZCKc0.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T11:14:42.234370+00:00",
+  "audioDuration": 646.0488125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60118,
+      "text": "The heating element of a toaster has a resistance of 100 ohms. If it's connected across 200 volts supply, find the heat produced in 10 seconds. So let's try and write down what's asked of us. We are asked to calculate the heat produced in that heating element in 10 seconds. So let's write that down, H for heat. We need to calculate heat produced in 10 seconds. This is what we want to calculate. And what's given to us, that's always the next step for me. What's given to us are, let's see, heating element of a toaster has a resistance of 100 ohms. So we are given the resistance of the elements. So the resistance of the material is given to us 100 ohms. And we're also given it is connected across 200 volts supply, so which means voltage is given to us. So V is 200 ohms."
+    },
+    {
+      "startTime": 60118,
+      "endTime": 120493,
+      "text": "volts. So, what's going on over here? Well, just to give some context, in a previous video, we've seen that when you have a current passing through any material, due to the resistance of that material, there will be heat generated. And we also derived a formula to calculate that heat generated in that material. And we found out that the heat generated in any material due to its resistance, due to the electric current, that can be calculated as, oh, let's write it down here, heat generated. Heat generated per second. That can be calculated as the product of voltage, voltage and current. And if you are not clear about where this comes from, we need more clarity on this. We have derived this in previous videos, so it'll be a great idea to go back, watch that video, and then come back over here. But this is the basic formula to calculate the heat generated in any resistor per second due to the current. But wait a second,"
+    },
+    {
+      "startTime": 120493,
+      "endTime": 179779,
+      "text": "you may be wondering well there is no current given in our data so how do we calculate it well remember ohm's law ohm's law connects voltage resistance and current and ohm's law was v let me write that down over here v equals i i times r so if you look at this carefully one way we could solve this is we can calculate what the current is in this heating element by using ohm's law and then we can substitute that over here or we can directly substitute this in our formula so let's do that so if we substitute ohm's law in our formula there are two things we can do one we can substitute v as ir so if you substitute ir over here we'll get i squared times r so that's another formula for us"
+    },
+    {
+      "startTime": 179779,
+      "endTime": 239478,
+      "text": "And one more thing which we can do is, we can get rid of I as V over R. So if we substitute V over R here, we'll get V squared over R. V squared over R. And now, because we are given voltage and resistance, all we can do is directly go ahead and use this formula to calculate the heat produced every second. And then from that, we can go ahead and calculate how much heat is produced in 10 seconds. So it'd be a great idea to pause the video right now and see if you can try this yourself. All right, let's do this. So heat produced per second. I'll go with this one, because we know the voltage and the resistance. So voltage is 200, so that's 200 squared. right, that's 200 times 200."
+    },
+    {
+      "startTime": 239478,
+      "endTime": 300740,
+      "text": "divided by r, divided by r. I know we can cancel some zeros, that's why I did that 200 times 200 instead of 200 squared. And so I can cancel two zeros over here, and that gives me 400, 400 what? Well, look at it, you have heat, heat is energy, so it's joules per second. So 400 joules per second. So what we have calculated is that in this heating element, there'll be 400 joules of heat produced every second. But we are asked to calculate the heat produced in 10 seconds. How do we do that? Well, we know in one second, there's 400 joules of heat. In two seconds, it'll be two times that. In 10 seconds, it'll be 10 times that. So, last step, heat in 10 seconds. That's going to be 400 Joules per second."
+    },
+    {
+      "startTime": 300740,
+      "endTime": 359523,
+      "text": "times 10 seconds. And that's going to be 4,000 joules. So the total heat produced in 10 seconds in our heating element is going to be 4,000 joules. All right, let's solve another one. A bulk produces 240 joules of heat every minute when the voltage across it is two volts. Find the resistance of the bulb and the current through it. So the concept is very similar. It's about heat generated per second. But this time we are given the heat generated every minute and we have to find the resistance and the current through the bulb. So let's again go ahead and write down what's asked and what's given to us. What's asked is we need to calculate the resistance, R, and we need to calculate the current."
+    },
+    {
+      "startTime": 359523,
+      "endTime": 419760,
+      "text": "Let's use the same color, yellow, i. And what we are given is heat produced every minute. So let's write that down. Heat per minute, that's given as 240 Joules per minute. And we're also given the voltage across it is two volts. Voltage is two volts. The concept is similar. So let me write down the same thing that we wrote earlier. We know heat produced every second is V times I. That's our basic formula to calculate electric power. Here, the power is dissipated as heat, energy per second. And then we can also use Ohm's law and we can write this as I squared R. I squared R, which is also the same as V squared. or are"
+    },
+    {
+      "startTime": 419760,
+      "endTime": 481000,
+      "text": "V squared over R. And if you look at it carefully, we are given heat produced per minute. From this, we have to calculate what is the heat produced per second. That's going to be our first step because the formula over here deals with heat produced per second. But once we know that, then we know this and we know the voltage. So from that, can we calculate the current? Yes, we can. We can use the same formula as before and calculate the resistance and then maybe we can go ahead and calculate the current. So again, pause the video and see if you can try this yourself. All right, let's do that. The first step, as said, as mentioned, would be to calculate heat produced per second instead of per minute. So how do we do that? Well, what we can do is we can convert minutes to second because I want second in the denominator, right? So this can be written as, so let's write this, let's write that down somewhere over here. Let's continue this. One minute is how many..."
+    },
+    {
+      "startTime": 481000,
+      "endTime": 539709,
+      "text": "One minute is 60 seconds. So, I would just write this down. Joules per 60 seconds. And the zeros and the zero cancel, and so I end up with 24 by six, that's four joules per second. So that's how much heat is produced in our bulb. And now that we know this, we can plug it in over here. So I'm gonna use this formula. Heat produced per second is going to be V squared over R. So let's make some more space over here. All right. So heat produced per second, that's four joules per second. I'm not gonna put in the units because I already know the unit of resistance. That's ohms, right? So I'm not gonna put in units over here. So four, that's going to be V squared over R."
+    },
+    {
+      "startTime": 539709,
+      "endTime": 599343,
+      "text": "v is two, so v squared is two times two divided by r. And then we can just do the algebra. We can multiply both sides r, and we'll divide by four on both sides. So we'll get r on the left-hand side, and that'll give me two into two. That's four divided by this four. This cancels and it gives me one. So I get one ohm, and that is the resistance. So the resistance of the bulb must be one ohm. All right, what else do we want to find out? We want to find out what's the current. Well, there are a couple of ways in which we can do this. Either we can go ahead and use ohm's law, v equals IR, because we know v, and we know r. Yeah, we know r, and so we can go ahead and calculate i. or you can also use this and calculate."
+    },
+    {
+      "startTime": 599343,
+      "endTime": 646049,
+      "text": "you should get the same answer. So I'm just gonna go ahead and use Ohm's law. I'm gonna go ahead, V equals IR. So I would be V over, let's write that down over here. I equals V over R, V over R, and that's going to be V, which is two, divided by R, which is one, and that's going to be two amperes. And so that's the current through our bulb. And that is, this is the resistance through our bulb. There we have it."
+    }
+  ],
+  "manifestSha256": "c565777dfdd19c48cedf4309f7dddc414d4c1e65c68909cf88929a20c8947316",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "58deb7ab2042e58a21f1fa243140386fd21da0a08835d49813d5a7aa74d3fc06",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "013d60cf8c1556e1158627687481b731e8713ef9ba92cc5f42002854567a524f",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "611e23bf2f35bed3b65f6cd1230604e73919a47737e9e8a94cd561caa0daa2bb"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "87d503d485684b236740a427105e242fa3fada82ae5c8071a8fdd4b9e9adf0df",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "925908b0196edd60be0977eae0e71c8cd60b2de1eb4281d69ba8b4ced36218da"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "27d64d98ec442cd0e016e92c12d5dc71cc8ad2bb47f8303b3e12f07ec88c46f9",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "663e3334bf921204ef097175f1d3679f5fbe07c484a9048ea6006539c2b9e375"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "fc95ad12eaddcce6f55cfc0087127ba4663b4a525062a4331117bdc2266b4fd0",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "e6dc884b73d3ec5b21007408ea78f3aeb70f64aaaa6435427760c2bee3b1a595"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "74a72717cac55c5cf5e9e8a05e58f1f0759644f510fb55f9e6ef34d1331e0ba8",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "9cc473fb67b15779482084880e59345a33945eb57cac3e7b861b494b3ee23d02"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "8fccc4b1d35fe76bd23ba7c7072cdc4f4ee20896ec2509d486064e3ff57a4de3",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "8ee2b5cc0f7a959b8f663ef0fe8e760e36b1982ac21c177e92712565b2c55a20"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "07104e2a8781ed61818db77744e23826b6d4be4f05193d7b761e16c8c6fe2014",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "ca6531519f9802761bc3b8db2b25b04a33569c5c6fb5035f24cb97fcf0ec3b2f"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "bcd63629a15a815a995665f41bb342cb138dcaa1e5e86c12a3f76327fc099408",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "0f6fcbe16f63e3d395318bebb4e45309c367021fdc4bb509b47ac269190867df"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "6bccdac027e7781d8022e9279ddf1220470a87a836447e7f526ac079fc7b4b26",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "e296d721c8852c9fdf66054d7c0f86c963d0bbd9fd00e2b5c986c17757fb8d2d"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "bc2698f878e136fad4aee9b2f0e6354305f55942d39ade4bce45de9e5c01014f",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "a78f58f45368b8caf2e6ea8ef1c91d72b1af28981f7dfca698af7be03c80ec44"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "6f409aaa8275d0fea166dd5df153f806fdc723446411511951fbc47f6c4ded26",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "ffc319101c24c36d219fca708fed5b5cba131ef2332e6e27df22cce2947ebf4b"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "2t62NKZCKc0",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/2t62NKZCKc0.mp4/2t62NKZCKc0.mp4",
+    "sourceVideoSha256": "4e5c1ae7a0ae154d1dcfa2f47629998af99fd1c32e4974ece0c04213dd470663",
+    "checkedAt": "2026-11-26T11:14:42.225552+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "013d60cf8c1556e1158627687481b731e8713ef9ba92cc5f42002854567a524f",
+      "local-chunk-001.json": "87d503d485684b236740a427105e242fa3fada82ae5c8071a8fdd4b9e9adf0df",
+      "local-chunk-002.json": "27d64d98ec442cd0e016e92c12d5dc71cc8ad2bb47f8303b3e12f07ec88c46f9",
+      "local-chunk-003.json": "fc95ad12eaddcce6f55cfc0087127ba4663b4a525062a4331117bdc2266b4fd0",
+      "local-chunk-004.json": "74a72717cac55c5cf5e9e8a05e58f1f0759644f510fb55f9e6ef34d1331e0ba8",
+      "local-chunk-005.json": "8fccc4b1d35fe76bd23ba7c7072cdc4f4ee20896ec2509d486064e3ff57a4de3",
+      "local-chunk-006.json": "07104e2a8781ed61818db77744e23826b6d4be4f05193d7b761e16c8c6fe2014",
+      "local-chunk-007.json": "bcd63629a15a815a995665f41bb342cb138dcaa1e5e86c12a3f76327fc099408",
+      "local-chunk-008.json": "6bccdac027e7781d8022e9279ddf1220470a87a836447e7f526ac079fc7b4b26",
+      "local-chunk-009.json": "bc2698f878e136fad4aee9b2f0e6354305f55942d39ade4bce45de9e5c01014f",
+      "local-chunk-010.json": "6f409aaa8275d0fea166dd5df153f806fdc723446411511951fbc47f6c4ded26"
+    },
+    "retainedTextSha256": "b6a034b48e7724f5dca3c9b3fdae5318b468b2d566eb2fb2e855b09dd940d5c3",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "32f06d171fb150adeeaf73f69fe27671bc0bf7eabc3ecfb4db6e74101f86a482"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "04dc90bfe6c4b17957ce60fc595f9111202a6c92d6b6cb2917cce00443e78529"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "4ce2cb7c3adfabecdc765b0f6bcb476db877c239aab9664cc81b5f5bacfa25f8"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "9631be79f2f46eb53d2a8785149afdc51330a483f16647f230386ccd473358c6"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "6f8662481b2d07dfd21aae839a7f37b3ee684e615ff4cf0c62f1b7aad181d2e4"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "98102b8b477201db321ef2d23a594664954fb8bfed0364aa40ef80cc4a9d1777"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "8d5308c0f37973a46c40a65d6bee06d9013612667c295140dc02253ab812a079"
+      },
+      {
+        "second": 210,
+        "file": "review-210.png",
+        "sha256": "f2dc51034419ebeb2352070201ee15949df3768579f4f6e0ade2d9ea95c25d4b"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "f6341e4a3fa2f4e1077d8ef5ef73886a698c6ae9596c40c84b21d1d22970c2b2"
+      },
+      {
+        "second": 270,
+        "file": "review-270.png",
+        "sha256": "66eebd98f716207e7b445ed4d6ed4b96dd352b88aa63ae7600ebd73463cfa294"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "56b60a5ba49d855790ce8a5c20e9ffb6478c469027b6cf24da32113dc49e42a2"
+      },
+      {
+        "second": 330,
+        "file": "review-330.png",
+        "sha256": "3c9e403dd7beaf9d8b4ed76e5d2c8a94bfea8a1344589bad6c5c0887ff186d8a"
+      },
+      {
+        "second": 360,
+        "file": "review-360.png",
+        "sha256": "2c0e6c66164f6e68eedc46f8adf669ecc61c08a50448d8d47f99478e4fbb1c9b"
+      },
+      {
+        "second": 390,
+        "file": "review-390.png",
+        "sha256": "2d904aa64ffdede4b9b036562252bb9a66658377d4a9252d8cfc712807d09e10"
+      },
+      {
+        "second": 420,
+        "file": "review-420.png",
+        "sha256": "a16c304311c64d5358c12725d74245b6e269aff4f20f20a84172b3acb31b1753"
+      },
+      {
+        "second": 450,
+        "file": "review-450.png",
+        "sha256": "f8638d635578e8be675ad49b4850843faf8afcaa46b221d5fe124c052a089531"
+      },
+      {
+        "second": 480,
+        "file": "review-480.png",
+        "sha256": "2c0f529beb0577a1eaa4aa974e2fe3025181016e68ed94f56cca53b5fd02b7a2"
+      },
+      {
+        "second": 510,
+        "file": "review-510.png",
+        "sha256": "eb90a78252c1f19c75d9f62c3fb96b82de56d77c4b6ee7aa98aec0f380572b86"
+      },
+      {
+        "second": 540,
+        "file": "review-540.png",
+        "sha256": "cc9557e98c4aae648dc715064dcc18bca11c9f0c7735dfcfd621816de8e92a5d"
+      },
+      {
+        "second": 570,
+        "file": "review-570.png",
+        "sha256": "2fcc0fd2e69a583657b6585220ca2676c1ded5ef361d31b07ec4ddf14db0b03f"
+      },
+      {
+        "second": 600,
+        "file": "review-600.png",
+        "sha256": "eb690233d9c52a13faefe48e371436ee356414acee86f22e1992cf6fe8317404"
+      },
+      {
+        "second": 630,
+        "file": "review-630.png",
+        "sha256": "385d63f9a4374a56383b6f758f340096731a0e053e82287f69e591974c52eace"
+      },
+      {
+        "second": 315,
+        "file": "review-315.png",
+        "sha256": "75eb21ffa0d1e4bda583ab4c6a73c9f1cba3732ab0bf68a40ff8c9deab6da313"
+      },
+      {
+        "second": 645,
+        "file": "review-645.png",
+        "sha256": "a410f9a788690987638c668e22c60278c84d62906da101b1b4b73277115df29a"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 315,
+        "text": "The source board gives R = 100 \u03a9 and V = 200 V for the toaster. It writes heat per second = VI = I\u00b2R = V\u00b2/R, then (200 \u00d7 200)/100 = 400 J/s. Heat in 10 s is displayed as 400 J/s \u00d7 10 s = 4,000 J. These source units and exponents are supplied separately from the unchanged raw text, including its first-window \"200 ohms\" followed by \"volts\" in the next window."
+      },
+      {
+        "second": 645,
+        "text": "The bulb example on the source board gives 240 J per minute and V = 2 V. It converts 240 J / 60 s to 4 J/s, substitutes into 4 = (2 \u00d7 2)/R, and displays R = 4/4 = 1 \u03a9. It then boxes I = V/R = 2/1 = 2 A. The source formula uses V\u00b2/R, a fraction with R in the denominator."
+      }
+    ],
+    "reason": "All eleven complete unchanged English outputs read. Independent opening confirms English and topic. All ten cuts detected silence;adjacent outputs complete. Independent48\u201368sec confirms volts;405\u2013429sec confirms V squared over R repeated across420;587\u2013612sec confirms complete600transition. Twenty-three spread frames and full300315645 inspected. Separate frame-cited notes preserve source units,exponents and both worked examples;raw unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 315,
+      "text": "The source board gives R = 100 \u03a9 and V = 200 V for the toaster. It writes heat per second = VI = I\u00b2R = V\u00b2/R, then (200 \u00d7 200)/100 = 400 J/s. Heat in 10 s is displayed as 400 J/s \u00d7 10 s = 4,000 J. These source units and exponents are supplied separately from the unchanged raw text, including its first-window \"200 ohms\" followed by \"volts\" in the next window."
+    },
+    {
+      "second": 645,
+      "text": "The bulb example on the source board gives 240 J per minute and V = 2 V. It converts 240 J / 60 s to 4 J/s, substitutes into 4 = (2 \u00d7 2)/R, and displays R = 4/4 = 1 \u03a9. It then boxes I = V/R = 2/1 = 2 A. The source formula uses V\u00b2/R, a fraction with R in the denominator."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "b6a034b48e7724f5dca3c9b3fdae5318b468b2d566eb2fb2e855b09dd940d5c3"
+  }
+}

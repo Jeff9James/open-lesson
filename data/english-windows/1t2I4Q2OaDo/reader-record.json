@@ -1,0 +1,138 @@
+{
+  "id": "1t2I4Q2OaDo",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/partner-content/amnh/dinosaurs/studying-dinosaurs/v/what-are-dinosaur-gastralia-for",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/1t2I4Q2OaDo.mp4/1t2I4Q2OaDo.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T07:42:35.622820+00:00",
+  "audioDuration": 65.5499375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 30163,
+      "text": "All dinosaurs and lots of reptiles have what's called gastralia. Gastralia are free-floating ribs that exist just below the skin in part of the trunk of the body. There's a lot of discussion about what gastralia actually are for and how they actually function in theropod dinosaurs. It's thought that they, in addition to"
+    },
+    {
+      "startTime": 30163,
+      "endTime": 65550,
+      "text": "providing some protection for the underbelly, that they're also involved in breathing in the sense that these small bones were under muscular control and may have had some influence in inflating the lungs. Sadly, gastrilia are not often shown on mounted specimens. This has to do with the fragility of the bones and also that they're free-floating so that they're difficult to tie into an armature. Also, sadly, as in the case of our T. rex, either the gastrilia weren't present in the fossil or they weren't collected, which is sometimes the case."
+    }
+  ],
+  "manifestSha256": "a556a9c523f4f0c7cfc74c743a75f3d11c08087203ee50a39640152721c357a8",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "25754f2faed110da39e89af5c30974d6b5919bef8c56400554e1c0349ddfb597",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "c7e32d0f1736352ac8a6d70a97b1a32db5e17e95a9e929f47f57611478cd53dc",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "a5302431451a6e47bbc6b9209f40a0a51d9906fdf04c0a6f8a07ff0a0d49d75d"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "603ff10fe087a22b723942fd64592d862ad635ead0520f327b5925c5fe59c052",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "25a4ec1ff9b310c9ad258771838d4997668dbb39495467ee1c3157778f3c9705"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "1t2I4Q2OaDo",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/1t2I4Q2OaDo.mp4/1t2I4Q2OaDo.mp4",
+    "sourceVideoSha256": "ee561182e41942c14d84ca4c52189eec27bee6f87abcfc8a4d12ab5412847736",
+    "checkedAt": "2026-11-25T07:42:35.618249+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "c7e32d0f1736352ac8a6d70a97b1a32db5e17e95a9e929f47f57611478cd53dc",
+      "local-chunk-001.json": "603ff10fe087a22b723942fd64592d862ad635ead0520f327b5925c5fe59c052"
+    },
+    "retainedTextSha256": "702004b78e3528cd5122183ed02a0f4d8dc3a7a554aa210c737e6e1a72e449fa",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "595a4743605add657ad72169a7929a12334d6f19ffcc08732e10c4ed11a24a6d"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "dccf164e5d61a77ffe1dc181e9dd6a526f96fc87564d81b78d8dfb3f150c0595"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "a55edec0bf4fdaa36d85ad212d98469b83311155d2c1a1bc4fddafa9c7f896eb"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "f376f482d9c2410e8eaf56e35cdaa9e8f29b5ce36d0ee950e1a087c871289b81"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "d599c92271c534f500658f59d2a612cd2d65ac9d1d09723486638210a7d0dd7a"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "6edbc491f533e985bf4e750568f839248fd5d0dadcd0c58daa054e117175d88c"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "6777e1cb39549011a3bccdfcad219fa5dc0c1c8f24626b2f8c960d098f9d2dc1"
+      },
+      {
+        "second": 65,
+        "file": "review-65.png",
+        "sha256": "13cdcbf663eb192997cf0ba4545450eeddde33bc009ad1a80385b18d3fc250e5"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 30,
+        "text": "The source illustration shows a separate series of slender belly bones beneath the main rib cage. The spoken anatomical term is gastralia; the raw later spelling gastrilia is retained unchanged."
+      },
+      {
+        "second": 40,
+        "text": "The source depicts the belly bones against a body outline while discussing possible protection and breathing roles. The narration presents these roles as proposed functions rather than settled findings."
+      },
+      {
+        "second": 60,
+        "text": "The final source photograph shows the mounted AMNH T. rex specimen as the narrator explains that its gastralia were either absent from the fossil or not collected. This is the recording\u2019s account of that specimen."
+      }
+    ],
+    "reason": "Both complete unchanged English decoder windows read. Independent opening confirms English. Eight spread source frames inspected across title,skeleton animation,belly bone diagram and mounted specimen. Source-silence boundary30.163retained. Notes identify anatomical spelling and preserve proposed-function and specimen attribution without raw edits."
+  },
+  "boardCorrections": [
+    {
+      "second": 30,
+      "text": "The source illustration shows a separate series of slender belly bones beneath the main rib cage. The spoken anatomical term is gastralia; the raw later spelling gastrilia is retained unchanged."
+    },
+    {
+      "second": 40,
+      "text": "The source depicts the belly bones against a body outline while discussing possible protection and breathing roles. The narration presents these roles as proposed functions rather than settled findings."
+    },
+    {
+      "second": 60,
+      "text": "The final source photograph shows the mounted AMNH T. rex specimen as the narrator explains that its gastralia were either absent from the fossil or not collected. This is the recording\u2019s account of that specimen."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "702004b78e3528cd5122183ed02a0f4d8dc3a7a554aa210c737e6e1a72e449fa"
+  }
+}

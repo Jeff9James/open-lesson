@@ -1,0 +1,121 @@
+{
+  "id": "6GhqhQuCZuk",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/class-7-science/x0c8b40bd4b242f0b:heat-and-temperature/x0c8b40bd4b242f0b:measurement-of-heat-and-temperature-and-dependance-of-heat/v/explanation-heat-transferred-depends-on-specific-heat",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/6GhqhQuCZuk.mp4/6GhqhQuCZuk.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T03:24:19.566043+00:00",
+  "audioDuration": 80.444625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 58571,
+      "text": "Alright, the temperatures changed from 30.5 to 35 in both of these beakers. First one had 20 ml of water, second one had 20 ml of oil. It took lesser time in the case of oil, it took 46 seconds for the temperature to change from 30.5 to 35. But it took 1 minute for the temperature to change for the beaker with the water in it. So why was there a time difference? Well, it turns out that the amount of heat required to change the temperature of a substance also depends on one quantity which is called specific heat. And specific heat depends on the nature of a substance. So specific heat is different for different substances. It is different for water, it is different for oil. But what does specific heat mean? It is the amount of heat required to raise the temperature of 1 gram of any substance by 1 degree Celsius. And turns out that the specific heat of oil is less than that of water. So that means that you need lesser amount of heat."
+    },
+    {
+      "startTime": 58571,
+      "endTime": 80445,
+      "text": "to raise the temperature of 1 gram of oil by 1 degree Celsius and you need more heat to raise the temperature of 1 gram of water by 1 degree Celsius. So therefore it took lesser time for 20 ml of oil's temperature to change by 4.5 degree Celsius compared to 20 ml of water. It all depends on the specific heat."
+    }
+  ],
+  "manifestSha256": "2471ce6c055687639e66ef7f18b4f21822565ad4370f6edd7e382e47767f810b",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "d05c2c05e09f54410b37256a0e5cb9d74304698786559267c1b36dedaa4072ca",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "74965903080e241e10a2e433116c6c2850c21a697c64d0a3cdd45e0667c68d31",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "63c59540d32d955aab846e5892eb673536dbe07b6bff760e28fd5be34d9c5622",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "9301c4526c0005b995ece2e48c1f7abe9ec2aa3b32106d202fedb3a5c037bc94",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "1a00074a07d7a94d467c3c2122f5c7464e452b8a64e21ef70d76d095e8083425",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "6GhqhQuCZuk",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/6GhqhQuCZuk.mp4/6GhqhQuCZuk.mp4",
+    "sourceVideoSha256": "f91585a8fe5e5b27470fcb3c2ee52a45de8f621613df8f5dd874da3155295b20",
+    "checkedAt": "2026-11-28T03:24:19.566043+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "74965903080e241e10a2e433116c6c2850c21a697c64d0a3cdd45e0667c68d31",
+      "medium-chunk-001.json": "9301c4526c0005b995ece2e48c1f7abe9ec2aa3b32106d202fedb3a5c037bc94"
+    },
+    "retainedTextSha256": "b1f88f55f95dc3d0ada3e3e0a5993cdd14f37f85c8ec2f105415ec506d66657d",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "302818b077d97b837319a689fbe445273c974540879ce67240a9ac94c0d1c6cc"
+      },
+      {
+        "second": 10,
+        "file": "review-010.png",
+        "sha256": "f5e92efe5665317b37cb08b688e069819a7dbe51e45028e344c9b0ef1239a142"
+      },
+      {
+        "second": 20,
+        "file": "review-020.png",
+        "sha256": "f5e92efe5665317b37cb08b688e069819a7dbe51e45028e344c9b0ef1239a142"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "f5e92efe5665317b37cb08b688e069819a7dbe51e45028e344c9b0ef1239a142"
+      },
+      {
+        "second": 40,
+        "file": "review-040.png",
+        "sha256": "f5e92efe5665317b37cb08b688e069819a7dbe51e45028e344c9b0ef1239a142"
+      },
+      {
+        "second": 50,
+        "file": "review-050.png",
+        "sha256": "e5a14dc30b6e724bc46511c4d51d3430820f93693608b18025494265cd2be4a2"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "f5e92efe5665317b37cb08b688e069819a7dbe51e45028e344c9b0ef1239a142"
+      },
+      {
+        "second": 70,
+        "file": "review-070.png",
+        "sha256": "f5e92efe5665317b37cb08b688e069819a7dbe51e45028e344c9b0ef1239a142"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "8b42856ae1f037e64525dd8ab377727c9013fcf5120a43003ccd323168b33351"
+      }
+    ],
+    "reason": "Both full source-audio windows and nine source frames reviewed. All quantities and technical terms match: 20 ml water and oil, 30.5 to 35 degrees Celsius, oil 46 seconds versus water one minute, definition per gram and one degree Celsius, lower specific heat of oil. Complete raw outputs retained unchanged. Boundary splits after heat and resumes to raise, with no completion or omission. No alternatives or patches."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "b1f88f55f95dc3d0ada3e3e0a5993cdd14f37f85c8ec2f105415ec506d66657d"
+  }
+}

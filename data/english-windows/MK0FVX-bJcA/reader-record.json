@@ -1,0 +1,275 @@
+{
+  "id": "MK0FVX-bJcA",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:probability-ncert-new/x6f66cbee9a2f805b:applications-of-bayes-theorem/v/probability-of-positive-determinant",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/MK0FVX-bJcA.mp4/MK0FVX-bJcA.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T16:44:04.764295+00:00",
+  "audioDuration": 375.513125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 29463,
+      "text": "If each element of a second order determinant is either 0 or 1 and individual entries of the determinant are chosen independently, each value being assumed with probability half, then find the following. Find the probabilities of the determinant being positive and 0. Find the probability of exactly one element being 0, given that the determinant is positive. Find the probability of exactly one element being 1, given that the determinant is 0. And between these last two, compare which of them is greater."
+    },
+    {
+      "startTime": 29463,
+      "endTime": 58555,
+      "text": "So pause the video, try this out. Okay, let's do this together. This is the problem. We have a determinant, a 2 by 2 determinant with elements being either 0 or 1. Let's first figure out the total possible determinant that we can have. The values could be 0 or 1 and we have 4 elements. So each element could be 0 or 1, which means it has 2 options. We have 4 elements. So we have 2 to the power 4, that means 16 options. And because each element could be 0 or 1 with equal probability,"
+    },
+    {
+      "startTime": 58555,
+      "endTime": 90100,
+      "text": "These 16 determinants will be equally likely. All right. Let's talk about the determinant. Let's work with ABCD, this determinant. ABCD, if these are the elements, then the determinant is going to be AD minus BC. Let's see what values AD minus BC can take. So ABCD can take values between 0 or 1. They can be 0 or they can be 1. So what can AD minus BC be? Let's talk about AD and BC first."
+    },
+    {
+      "startTime": 90100,
+      "endTime": 120385,
+      "text": "If you multiply these elements pairwise, that means you are multiplying numbers which are either 0 or 1. Multiplying numbers that are either 0 or 1 will give you either a value of 0 or a value of 1. You can't get anything else. So AD or BC can be either 0 or 1. They can both be 1, they can both be 0 or they can be 0 or 1. So let's make a table. We have AD, we have BC. Their values could be 000, 01, 10 or 11."
+    },
+    {
+      "startTime": 120385,
+      "endTime": 149724,
+      "text": "In all four scenarios, let's see what the determinant can be. Determinant is AD minus BC. So 0 minus 0 is 0. 0 minus 1 is minus 1. 1 minus 0 is 1. And 1 minus 1 is 0. We have to figure out the probability that the determinant is positive. The only positive value that this determinant can take is 1. So we are looking for the probability of this scenario. The only possible positive determinant is 1. And that's when AD is 1 and BC is 0. So let's break this down."
+    },
+    {
+      "startTime": 149724,
+      "endTime": 179621,
+      "text": "AD is 1. When can that happen? That happens when both A and D are equal to 1. And when is BC equal to 0? If you multiply two numbers and they're equal to 0, either one of them could be 0 or both of them could be 0. So there are three possible options. Either B is 0 and C is 0, or B is 0 and C is 1, or B is 1 and C is 0. At least one of them has to be 0. So these are the scenarios. Let's make the determinants. A and D are both 1. So 1 and 1."
+    },
+    {
+      "startTime": 179621,
+      "endTime": 209827,
+      "text": "B and C could be 0. They both could be 0. So we have 1, 0, 0, 1. In this case, the determinant is positive. That's equal to 1. Then we have two more cases. We have 1, 1, 0, 1. And then we have 1, 1, 1, 0. A and D are both 1. And B and C, at least one of them, is 0. So for these three, we have the determinant positive. So what's the probability? Because each of them are equally likely. The probability is 1 by 16 times 3. That's 3 by 16."
+    },
+    {
+      "startTime": 209827,
+      "endTime": 239011,
+      "text": "So this is the probability that a randomly selected determinant is positive. That's 3/16. And while we're at it, let's solve one more part. We have to figure out the conditional probability that we have exactly 1,0, given that the determinant is positive. So given that the determinant is positive, we're looking at these three. How many of these have exactly 1,0? We have this one with exactly 1,0 and this one with exactly 1,0. So the probability is 2/3."
+    },
+    {
+      "startTime": 239011,
+      "endTime": 269726,
+      "text": "2 favorable divided by 3 total, that's 2 by 3. That's 66%. So there's a 66% chance that given that the determinant is positive, we have exactly 1, 0 as one of the elements. Let's move on. Let's now find the probability that the determinant is 0. We'll follow the same approach. We have the table. Now AD - BC could be 0, -1, 1 or 0. We're interested in both of these scenarios when the determinant is exactly 0. Let's take this one first."
+    },
+    {
+      "startTime": 269726,
+      "endTime": 299536,
+      "text": "AD is 0 and BC is 0. So when is AD 0? When at least one of them is 0. So either both of them are 0 or one of them is 0. The other one will be 1. And similarly when is BC equal to 0? When both of them are 0 or one of them is 0. So 3 times 3 we have 9 such scenarios here. Now let's talk about this one. When both of them are equal to 1, 1-1 is also 0. When is AD and BC both equal to 1? That's when all four of them are equal to 1."
+    },
+    {
+      "startTime": 299536,
+      "endTime": 330430,
+      "text": "A is 1, D is 1, B is 1, and C is 1. So, let's write down all of these determinants. We have 9 here and 1 here. So, we have 10 possible determinants. So, A and D are both 0. So, 0, 0. B, C could be 0, 0, 0. Or one of them could be 1. So, we have these three. A and D could be 1 and 0. So, 1 and 0. B, C is 0, 0. Or 0, 1. Or 1, 0. Then we have 0, 1 as A and D. B, C could be 0, 0. or 01 or 10."
+    },
+    {
+      "startTime": 330430,
+      "endTime": 359800,
+      "text": "And finally, this one where all four of them are equal to one. So these are the 10 determinants which equal to zero. So what's the probability? That's going to be 10 by 16. Each of them are equally likely. So 10 by 16, that's going to be five by eight. So this is the probability that the determinant is zero. Let's solve another part here. Probability that we have exactly one, one given that the determinant is zero. So of these 10, how many have exactly one, one, let's count we have one, two, three,"
+    },
+    {
+      "startTime": 359800,
+      "endTime": 375513,
+      "text": "3 and 4. That's it. 4. So 4 out of 10, that's going to be 40%. We had the previous answer. Exactly 1, 0. Given that the determinant is positive, that was 66%. If we compare these two, this one is greater."
+    }
+  ],
+  "manifestSha256": "5301b3eefa1fb3cc2e474897ebd2e836ec21a13fc0a8752950b6b881606f4120",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "b42562253d9e4c07c52d414b53192c229c279864a213e020f5e9ed30549e4aab",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "6733fc4fb441500daed0449663fe667afb89a734be3ad28652c5a92329c75c48",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "d27bce19fc594381b801d39b875b0be3073294707ef050eb7c3dc5ecd2af75b9"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "a911ec4deef537bb8ed941201d81a1d92dd6d87e5b2059880c015d02e7a4526e",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "ddbdd1e0fcc8c2d260cdda1e06423d0ff805c282d5dec198745dea847b7a0346"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "6e1aac92cff9633cd83a2fb4ff8f26816002ec5feb7914037876894246a5e423",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "d142203ff632584a73101f4e3ab302953632bc85cceed6d36b5d5b7663f6877d"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "d0a734646180efa16c3b747ab5eaf093b3bd5cd7a05ab0a3ccae44f0e3b32ea9",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "da363c238eb610fb2aefe6f29e1856867290d2644b500a05c4b649d174c27bf2"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "5d5faa0fb0551549672c256ec45534ff8581f0666f5bb3a16bc07749f91c8599",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "73dda8cdf36b5e0369440f3655a84d75f2e9b58f2675f6fba79b015d08bffe2f"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "5afc60dc478bea4339c0a433dd2fc7cb804174b83cdef9de552a7cd2b16ebdc8",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "d76fb5cc9d13e0a515cd5b5e8a81cf08b8419fa69277fd4cb89295fc3c5498b2"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "fce5ee052935da3f6985802392d0da7bc80da8776a500a24cd17b2ce7541bee1",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "47ae1e41522ffd123007f692fa0b99a3b2100891e62b4287edd729bab06226b5"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "630f1d14683874f0efaddaf0552bbc109301109201e40c1753c550186c3eaf3e",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "97d9f862bb3ee62dc4b297b9b1988c6996ade051b4ff1a822799196a7064429d"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "6aa5bda20dcdf59548e7cc219d5a86c8ba4f83103054058299fd65f815e69df2",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "f332492cf3f2b051c01a30597edc4b0e786d6a37c3d806fd2949ae7f8b369421"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "84133f0baf3368561908ee52d5f347baa47e880aada45f0ab6fd232fb909cbea",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "01b483e2b3cb57a86ea4444e0599fe7634b14646fa20a3d10fbfeaa1387c22a7"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "00fe811ea2f3dd5b2a1728792629eb07999a52f8c7dfc0fea9ee98e032ba8a88",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "ad8a6f06bea306f0acf1b9aee7b5b0b11e463c8cdb30a3926d29d010d1908d32"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "512e222e2c989b971aed09e83b9b0f8f7219703252bb777660f8269fb5c7ab08",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "4475b59209d0755cc39054827c14740a3bb31656004849d87dc519da2771a8a2"
+      },
+      {
+        "rawFile": "local-chunk-012.json",
+        "rawSha256": "76405b46b53a59064e202a7bee4d41689a77b951b7c2d70ec5063667f93e4c47",
+        "audioFile": "chunk-012.wav",
+        "audioSha256": "7a7a2def1d4060123f9d22961c5bb37393f6362ef29b01e5112fdf46a5894c68"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "MK0FVX-bJcA",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/MK0FVX-bJcA.mp4/MK0FVX-bJcA.mp4",
+    "sourceVideoSha256": "326fa58c5f0c96afed0c21492d8972ab64bc8886b40b3a609ecb6248ed001755",
+    "checkedAt": "2026-11-24T16:44:04.746884+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "6733fc4fb441500daed0449663fe667afb89a734be3ad28652c5a92329c75c48",
+      "local-chunk-001.json": "a911ec4deef537bb8ed941201d81a1d92dd6d87e5b2059880c015d02e7a4526e",
+      "local-chunk-002.json": "6e1aac92cff9633cd83a2fb4ff8f26816002ec5feb7914037876894246a5e423",
+      "local-chunk-003.json": "d0a734646180efa16c3b747ab5eaf093b3bd5cd7a05ab0a3ccae44f0e3b32ea9",
+      "local-chunk-004.json": "5d5faa0fb0551549672c256ec45534ff8581f0666f5bb3a16bc07749f91c8599",
+      "local-chunk-005.json": "5afc60dc478bea4339c0a433dd2fc7cb804174b83cdef9de552a7cd2b16ebdc8",
+      "local-chunk-006.json": "fce5ee052935da3f6985802392d0da7bc80da8776a500a24cd17b2ce7541bee1",
+      "local-chunk-007.json": "630f1d14683874f0efaddaf0552bbc109301109201e40c1753c550186c3eaf3e",
+      "local-chunk-008.json": "6aa5bda20dcdf59548e7cc219d5a86c8ba4f83103054058299fd65f815e69df2",
+      "local-chunk-009.json": "84133f0baf3368561908ee52d5f347baa47e880aada45f0ab6fd232fb909cbea",
+      "local-chunk-010.json": "00fe811ea2f3dd5b2a1728792629eb07999a52f8c7dfc0fea9ee98e032ba8a88",
+      "local-chunk-011.json": "512e222e2c989b971aed09e83b9b0f8f7219703252bb777660f8269fb5c7ab08",
+      "local-chunk-012.json": "76405b46b53a59064e202a7bee4d41689a77b951b7c2d70ec5063667f93e4c47"
+    },
+    "retainedTextSha256": "0bddc8aef5de1f3543b030e142b1be4690e23bc48ebc64b9498abbeb2dec4c97",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "bf7db0412dbe57225301fa485cf9da829a6e394c2f3dbbb00979c900887dab80"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "4099e5507698884b1f9da6dac57dd0406d4a8ae62baf703dd4bbd254aa1c7be6"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "69a4ab4ffa163ef6bb5215395228563ff5a1d47ed43194155f57051837710904"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "f27de176d2afccd59fa838dc74a5705294b8fb174405bfdd8f48a839264ae4fe"
+      },
+      {
+        "second": 210,
+        "file": "review-210.png",
+        "sha256": "fc6d54170766916488d94fefded6695a488f79dd86f83f7d217e9c8cbb200002"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "625eec285e6325c6779be7dbe092b81e86136cc7c96423077743458155a55b56"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "4c755128962d65d3af462646d9b53505c2fd8b6b162c06ad3e19418ea9670b31"
+      },
+      {
+        "second": 374,
+        "file": "review-374.png",
+        "sha256": "b387ae201aa12d0a2960df3c34af4fbdd37a2d0208b960def4631eb9ec4be2b9"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 120,
+        "text": "The source uses the 2\u00d72 arrangement with top row (a,b) and bottom row (c,d), whose determinant is ad\u2212bc. Each entry is 0 or 1, so there are 2\u2074=16 possible arrangements. The product table lists (ad,bc,determinant) as (0,0,0), (0,1,\u22121), (1,0,1) and (1,1,0). These are product cases, not four equally likely individual arrangements."
+      },
+      {
+        "second": 210,
+        "text": "The board displays the three positive-determinant arrangements as top/bottom rows (1,0)/(0,1), (1,0)/(1,1), and (1,1)/(0,1). In all three a=d=1 and bc=0. This row notation preserves the placement that is ambiguous in the raw spoken digit strings. The displayed probability is P(determinant positive)=3/16, with each full arrangement having probability 1/16."
+      },
+      {
+        "second": 374,
+        "text": "The final board counts nine arrangements with ad=bc=0 and one all-ones arrangement with ad=bc=1, giving P(determinant 0)=10/16=5/8. It displays P(exactly one entry equal to 1 | determinant 0)=4/10=40%, and P(exactly one entry equal to 0 | determinant positive)=2/3, approximately 66% as written on the board. The earlier positive-case conditional probability is the larger one. The approximation is retained as displayed, not silently replaced."
+      }
+    ],
+    "reason": "Read all thirteen raw English windows spanning 375.513125 seconds. Independently checked the opening source audio as English. Inspected eight spread source frames and full120/180/210/240/374 boards. Separate notes preserve matrix arrangement, product cases, exact probabilities and displayed approximation. Raw words unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 120,
+      "text": "The source uses the 2\u00d72 arrangement with top row (a,b) and bottom row (c,d), whose determinant is ad\u2212bc. Each entry is 0 or 1, so there are 2\u2074=16 possible arrangements. The product table lists (ad,bc,determinant) as (0,0,0), (0,1,\u22121), (1,0,1) and (1,1,0). These are product cases, not four equally likely individual arrangements."
+    },
+    {
+      "second": 210,
+      "text": "The board displays the three positive-determinant arrangements as top/bottom rows (1,0)/(0,1), (1,0)/(1,1), and (1,1)/(0,1). In all three a=d=1 and bc=0. This row notation preserves the placement that is ambiguous in the raw spoken digit strings. The displayed probability is P(determinant positive)=3/16, with each full arrangement having probability 1/16."
+    },
+    {
+      "second": 374,
+      "text": "The final board counts nine arrangements with ad=bc=0 and one all-ones arrangement with ad=bc=1, giving P(determinant 0)=10/16=5/8. It displays P(exactly one entry equal to 1 | determinant 0)=4/10=40%, and P(exactly one entry equal to 0 | determinant positive)=2/3, approximately 66% as written on the board. The earlier positive-case conditional probability is the larger one. The approximation is retained as displayed, not silently replaced."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "0bddc8aef5de1f3543b030e142b1be4690e23bc48ebc64b9498abbeb2dec4c97"
+  }
+}

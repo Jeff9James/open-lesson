@@ -1,0 +1,167 @@
+{
+  "id": "2nRzd8Qy5Wg",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-6-ncf/x04ca845a9a148c80:symmetry/x04ca845a9a148c80:line-of-symmetry/v/intro-to-reflective-symmetry-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/2nRzd8Qy5Wg.mp4/2nRzd8Qy5Wg.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T06:48:52.682375+00:00",
+  "audioDuration": 166.463875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 61199,
+      "text": "For each of these diagrams, I want to think about whether this blue line represents an axis of symmetry. And the way we can tell is if on both sides of the blue line, we essentially have mirror images. So let's imagine. Let's take this top part of this polygon, the part that is above this blue line here, and let's reflect it across the blue line. You could almost imagine that it's a reflection over some type of a lake or something, and see if we get exactly what we have below. Then this would be an axis of symmetry. So this point right over here, this distance to the blue line, let's go. The same amount on the other side would get you right there. And so you immediately see we start ending up with a point that is off what's actually here in black, the actual bottom part of the polygon. So this is a pretty good clue that this is not an axis of symmetry. But let's just continue it just to go through the exercise. So this point, if you reflected it across this blue line,"
+    },
+    {
+      "startTime": 61199,
+      "endTime": 119611,
+      "text": "would get you here. This point, I'll do it in a different color. This point, if you were to reflect it across this blue line, it would get you. Let me make sure I can do that relatively straight. I can do a straighter job than that. So if you go about that distance about it, and I want to go straight down into the blue line, and I'm going to go the same distance on the other side, it gets me to right around there. And then this point over here, if I were to drop it straight down, then if I were to go the same distance on the other side, it gets me right around there. And then finally, this point gets me right around there. So its mirror image of this top part would look something like this. My best attempt to draw it would look something like this, which is very different than the part of the polygon that's actually on the other side of this blue line. So in this case, the blue line is not an axis of symmetry. So this is no, no, this blue line is not"
+    },
+    {
+      "startTime": 119611,
+      "endTime": 166464,
+      "text": "an axis of symmetry. Now let's look at it over here. And our eyes pick this out very naturally. Here you can see that it looks like this blue line really divides this polygon in half. It really does look like mirror images. It really does look like, if you imagine that this is some type of a lake, a still lake, so I shouldn't actually draw waves. But this is some type of a lake that this is the reflection. And we can even go point by point here. So this point right over here is the same distance from, if we dropped a perpendicular to this point as this one right over here, this one over here, same distance, same distance as this point right over here. And we could do that for all of the points. So in this case, the blue line does represent an axis of symmetry."
+    }
+  ],
+  "manifestSha256": "ffb77f7ba3d27d347d6e81e5ba4dc8486b51f693fa1b489348dca2dbc0c44c92",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "70e827c31056eb6ba3dcbeaf77c9b2efbfba3ae3777651220eec556f686a830b",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "e44b63276b023c4a50e4705357e8a72aba6c12f1181d6a168ad085ca6115751f",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "a6e1ae1e9934e288ffcd390ee3f2726c6a813c7b30e210a9d0f5f21fe2696ab5"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "e7d66ef4fa45050ea48a1c08cf0158db8f0b8ee8edcb301c16d50b7015aff439",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "e9b1c04f7d1daa2b704539ec48fcc586064bc48966d197541a05bc2d9ea888bb"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "ec7c3661e38684f2f7616b06b7f35f895e112a4708330cd35ffee28b02148ed7",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "0ece7a813463260b9eb9544051606bbf0e08aca9c9a8ea945c23d9794a382f4a"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "2nRzd8Qy5Wg",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/2nRzd8Qy5Wg.mp4/2nRzd8Qy5Wg.mp4",
+    "sourceVideoSha256": "ae37b6a4f24bece69fc1f4c8f3224c0823234c13fcd833b5a26bfe3b7798a557",
+    "checkedAt": "2026-11-26T06:48:52.681302+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "e44b63276b023c4a50e4705357e8a72aba6c12f1181d6a168ad085ca6115751f",
+      "local-chunk-001.json": "e7d66ef4fa45050ea48a1c08cf0158db8f0b8ee8edcb301c16d50b7015aff439",
+      "local-chunk-002.json": "ec7c3661e38684f2f7616b06b7f35f895e112a4708330cd35ffee28b02148ed7"
+    },
+    "retainedTextSha256": "435ea88826b6536590f1d5b48ad8f84f4fac316781f35b2f1b1c6d151b36037c",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "77d684634799242e2ea10bbf82c6b401be6408c00538833c68fcc9b5970ac2db"
+      },
+      {
+        "second": 15,
+        "file": "review-15.png",
+        "sha256": "71f7b95f8f928f7d2d6db04279d8501f3e32635dabb9001baeef9983ebe82dfa"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "f0a4843f6b01e6639eea051519c1adffcb69598d0282b6b281d7dbf00a097660"
+      },
+      {
+        "second": 45,
+        "file": "review-45.png",
+        "sha256": "480acded22d05c02ab785d95e71b6eb56cbb9b1a30d86f7ed326f78c5bac3b1e"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "347543b886b4ba18dc1d87fccc6c8ec9e8d43fdb4f14a20ec4ddbf2c5ff88f73"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "9ba067321f7fbc936c9c93cfbd5d639978edc86e1d7feb44ea20b1a7ac7b7287"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "f7051f60a1e4b4c652275d31924d425a31d695c0820122e394f06cceff80f8cc"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "d03a47e95032483321d2a4a388b9894597f41efa2b6ca474752160c70bad8929"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "0c0f1de52006f565273bc9d6ae0772f2130425df92b7e1b1ddf86a31a47dc5d8"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "237e43e0a123d981eadf56d5f2edc0fb6dc3572f67dd6ef2946dd0cb68dec3d4"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "ccd981e35a7d277bde21f1eec35d79f225302691a2881c8fa693fbd9c900ce04"
+      },
+      {
+        "second": 165,
+        "file": "review-165.png",
+        "sha256": "cbbf59e905530797ba84d1ea8b438d93248566780d034f719cba2982cde2e21e"
+      },
+      {
+        "second": 166,
+        "file": "review-166.png",
+        "sha256": "12b011238353a6fa0777be6ae7217327c207c1c1d597f891d5a269e5742c9b73"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 105,
+        "text": "The left diagram uses a sloping blue candidate axis. Colored points and segments mark the attempted reflection of the upper boundary. The reflected trace does not coincide with the lower black polygon boundary; the lesson rejects this candidate axis."
+      },
+      {
+        "second": 165,
+        "text": "The right diagram uses a horizontal blue axis. Magenta segments mark paired vertices above and below the axis at matching distances. The lesson accepts this line as an axis of symmetry. The left diagram remains marked No, so the two examples must not be confused."
+      }
+    ],
+    "reason": "All three complete unchanged English outputs read. Independent opening audio transcript confirms English and lesson purpose. Both cuts detected silence. Thirteen spread source frames and full-size105165 inspected. Frame-cited source notes distinguish both reflection examples without rewriting narration or asserting source errors."
+  },
+  "boardCorrections": [
+    {
+      "second": 105,
+      "text": "The left diagram uses a sloping blue candidate axis. Colored points and segments mark the attempted reflection of the upper boundary. The reflected trace does not coincide with the lower black polygon boundary; the lesson rejects this candidate axis."
+    },
+    {
+      "second": 165,
+      "text": "The right diagram uses a horizontal blue axis. Magenta segments mark paired vertices above and below the axis at matching distances. The lesson accepts this line as an axis of symmetry. The left diagram remains marked No, so the two examples must not be confused."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "435ea88826b6536590f1d5b48ad8f84f4fac316781f35b2f1b1c6d151b36037c"
+  }
+}

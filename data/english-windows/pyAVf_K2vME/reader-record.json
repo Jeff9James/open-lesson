@@ -1,0 +1,140 @@
+{
+  "id": "pyAVf_K2vME",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-9-tg/x06d55bfa213a79fd:lines-and-angles/x06d55bfa213a79fd:new-lesson/v/parallel-perpendicular-lines-intro-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/pyAVf_K2vME.mp4/pyAVf_K2vME.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T23:54:07.399365+00:00",
+  "audioDuration": 128.7314375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 61233,
+      "text": "Let's think a little bit about two terms that you will see throughout your geometry and really, mathematical career. One is the idea of things being perpendicular. And usually, people are talking about perpendicular. Actually, I'm misspelling it. Perpendicular lines and the idea of parallel lines. So perpendicular lines are two lines that intersect at a right angle. So what am I talking about? So let's say that this is one line right over here and that this is another line right over here. We would say these two lines are perpendicular if they intersect at a right angle. So they clearly intersect. In order for them to intersect at a right angle, the angle formed between these two lines needs to be 90 degrees. And if any one of these angles is 90 degrees."
+    },
+    {
+      "startTime": 61233,
+      "endTime": 119551,
+      "text": "the rest of them are going to be 90 degrees so this is 90 degrees then these are perpendicular lines and if that's 90 degrees then that's going to be 90 degrees and that's going to be 90 degrees so if any of them are 90 degrees the rest of them are 90 degrees and we have perpendicular lines if you have two lines that on a two-dimensional surface like your paper or like the screen never intersect they stay the same distance apart then we are talking about parallel lines so this line right over here and this line right over here the way i've drawn them are parallel lines they aren't intersecting they're both kind of going in the same direction but they're kind of shifted versions of each other they will never intersect with each other so these two are parallel if we have two lines that let's say they intersect but they don't intersect at a right angle so let's say we have that line and we have this line right over here"
+    },
+    {
+      "startTime": 119551,
+      "endTime": 128731,
+      "text": "and they're clearly not intersecting at a right angle. Then we call these neither perpendicular nor parallel lines. These lines just intersect."
+    }
+  ],
+  "manifestSha256": "a11da1193ee5489d99321b8834dc085992e3c054ef73e738d5f0117298ac12f2",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "c64584d04d129e8614e91dbd311ed23b0ed6d6ebb88e6c2ea4d896d4ffb593f4",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "556c904841d2120df51a2dae7defacce826984afd0746a36bac8a857a5b59810",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "c3394ab920b90b596ee5c3efb6910b46b9ef391d4fd2c3caece76a43f1191c68",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "f0b6110a2061083eeaaa773f5b98475ce2c08970ca38e15f4cf8a70f2a7e654b",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "afce11d0b23802d5ce305d8b9b820fc1a28995dda917e9e3c025581deff2fa28",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "turbo-chunk-002.json",
+        "rawSha256": "0dd1ad5b457c9e1396ee7ad28be575dacfaa95c10a855d55dd3769ea70a62a8d",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "48386465c9213279b0b40f524aac6bd9b71ecd952311e678209ca0a707dc80cc",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "6435084ad81bd588afc369bfa4e94fd15ce353da78984d2759d3cf16096fd67f"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "pyAVf_K2vME",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/pyAVf_K2vME.mp4/pyAVf_K2vME.mp4",
+    "sourceVideoSha256": "d80e7dc97ec836da9ceb10ede7522a40bc2752cbb7ad3f4987ce2bdb75617b7f",
+    "checkedAt": "2026-11-26T23:54:07.398188+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "556c904841d2120df51a2dae7defacce826984afd0746a36bac8a857a5b59810",
+      "medium-chunk-001.json": "f0b6110a2061083eeaaa773f5b98475ce2c08970ca38e15f4cf8a70f2a7e654b",
+      "turbo-chunk-002.json": "0dd1ad5b457c9e1396ee7ad28be575dacfaa95c10a855d55dd3769ea70a62a8d"
+    },
+    "retainedTextSha256": "86f4cb7a70b65182c2b1a94909a02b4d0a54466eb398efbb53043eef7fd645c2",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "ca79a42b7c869f84abc4cb5366b3dcec389bb0e1871e06fc0d8c3f7e7e2ab46f"
+      },
+      {
+        "second": 16,
+        "file": "review-16.png",
+        "sha256": "4e288f95a5ec5870e59ad2a1a2246b1465f84df42aea8a62dded691fe8113b8c"
+      },
+      {
+        "second": 32,
+        "file": "review-32.png",
+        "sha256": "64b456dd6f85014a25e30561b24a1e7e41955d9f704bd0699a96f727c3540c72"
+      },
+      {
+        "second": 48,
+        "file": "review-48.png",
+        "sha256": "a71638246f95a3795ed28b6c9da0dd6b0740fe63f13e028ee9667c14663fb207"
+      },
+      {
+        "second": 64,
+        "file": "review-64.png",
+        "sha256": "17b9b9fc136ca5b3fb53339bcd9494937c52d07c396858a568fda261370bd92a"
+      },
+      {
+        "second": 80,
+        "file": "review-80.png",
+        "sha256": "2c5a57966d2ebc08521ad2ca944d4d61f0d5f0d87bfc83f7e2b2a8b61aef7b67"
+      },
+      {
+        "second": 96,
+        "file": "review-96.png",
+        "sha256": "fb49cb4e85a073a11451703f263b194b4844e55a43b6476a326ac23e48cc6570"
+      },
+      {
+        "second": 112,
+        "file": "review-112.png",
+        "sha256": "25155f37f248541b83e45a0a23eec7bbc9cef83d749e4be663a1b8c71fd68c76"
+      },
+      {
+        "second": 128,
+        "file": "review-128.png",
+        "sha256": "96466157f539fb638fa9f57a73bceb276c7f0de5ce934f4f2e9c85c124186f2d"
+      }
+    ],
+    "reason": "Full independent audio and nineframes plus final128 checked. Complete medium000/001 and turbo002 match all perpendicular rightangle90degree,otherangles90,parallel same distance neverintersect,and neither example. Medium002 drops initial and;unused retained. No text patches or missing terms. Contraction expansion youll to you will only."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "86f4cb7a70b65182c2b1a94909a02b4d0a54466eb398efbb53043eef7fd645c2"
+  }
+}

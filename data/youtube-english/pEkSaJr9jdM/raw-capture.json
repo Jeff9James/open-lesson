@@ -1,0 +1,164 @@
+{
+  "capturedAt": "2026-11-23T09:47:35.430Z",
+  "duration": "306",
+  "kind": "YouTube auto-generated captions",
+  "language": "en",
+  "panel": "\n  \n  \n  \n  \n    \n      Transcript\n      \n    \n    \n    \n  \n  \n  \n  \n  \n  \n\n\n\n\n\n\n  \n    \n      \n    \n    \n      \n    \n  \n\n  \n    \n      \n    \n    \n      \n    \n  \n\n  \n    \n      \n    \n    \n      \n    \n  \n\n  \n    \n      \n    \n    \n      \n    \n  \n\n\n\n\n\n",
+  "segments": [
+    {
+      "text": "Let's say that f of x is equal to the natural log of x. And we want to figure out what the slope of the tangent line",
+      "time": "0:00"
+    },
+    {
+      "text": "to the curve f is when x is equal to the number e. So here",
+      "time": "0:08"
+    },
+    {
+      "text": "x is equal to the number e. The point e comma 1 is on the curve. F of e is 1.",
+      "time": "0:16"
+    },
+    {
+      "text": "The natural log of e is one. And I've drawn the slope of the tangent line or I've drawn the tangent line. and we need",
+      "time": "0:20"
+    },
+    {
+      "text": "to figure out what the slope of it is or at least come up with an expression for it. And I'm going to come up with an expression using both the formal",
+      "time": "0:29"
+    },
+    {
+      "text": "definition and the alternate definition that will allow us to compare them a little bit. So let's think about first the formal definition. So the formal",
+      "time": "0:36"
+    },
+    {
+      "text": "definition wants us to find an expression for the derivative of our function at any x. So let's say that this is some arbitrary x right over",
+      "time": "0:45"
+    },
+    {
+      "text": "here. This would be the point x comma f of x. And let's say that this is let's call this x + h.",
+      "time": "0:53"
+    },
+    {
+      "text": "So this distance right over here is going to be h.",
+      "time": "1:01"
+    },
+    {
+      "text": "This right over here is going to be the point x + h comma f of x + h.",
+      "time": "1:06"
+    },
+    {
+      "text": "Now the whole underlying idea of the formal definition of limits is to find the slope of the secant line between these two points and then take the limit as h approaches zero.",
+      "time": "1:14"
+    },
+    {
+      "text": "As h gets closer and closer, this blue point is going to get closer and closer and closer to x. And this point is going",
+      "time": "1:26"
+    },
+    {
+      "text": "to approach it on the curve. and the secant line is going to become a better and better and better approximation of",
+      "time": "1:35"
+    },
+    {
+      "text": "the tangent line at x. So let's actually do that. So what's the slope of the secant line? Well, it's the change in",
+      "time": "1:42"
+    },
+    {
+      "text": "your vertical axis, which is going to be f of x + h minus f of x over the change in your horizontal axis.",
+      "time": "1:50"
+    },
+    {
+      "text": "And that's x + h - x. And we see here the difference is just h over h. And",
+      "time": "2:00"
+    },
+    {
+      "text": "we're going to take the limit of that as h approaches zero. So in the case when f of x is the natural log of x, this will",
+      "time": "2:07"
+    },
+    {
+      "text": "reduce to the limit as h approaches zero.",
+      "time": "2:15"
+    },
+    {
+      "text": "f of x + h is the natural log of x + h minus the natural log of x. All of that over h.",
+      "time": "2:20"
+    },
+    {
+      "text": "So this right over here for our particular f ofx this is equal to f prime of x.",
+      "time": "2:31"
+    },
+    {
+      "text": "So if we wanted to evaluate this when x is equal to e then everywhere we see an x we just have to replace it with an e.",
+      "time": "2:38"
+    },
+    {
+      "text": "This is essentially expressing our derivative as a function of x. It's kind of a crazy looking function of x. You have a limit here and all of that. But",
+      "time": "2:45"
+    },
+    {
+      "text": "every place you see an x like any function definition you can replace it now with an e. So we can let me just do",
+      "time": "2:53"
+    },
+    {
+      "text": "that. Whoops, I lost my screen. Here we go. So we could write f prime of e is equal to the limit",
+      "time": "3:01"
+    },
+    {
+      "text": "as h approaches zero of natural log of e plus h minus the natural log of e",
+      "time": "3:10"
+    },
+    {
+      "text": "all of that over h. So just like that this right over here if we evaluate this limit if we're able to and we actually",
+      "time": "3:20"
+    },
+    {
+      "text": "can if we are able to evaluate this limit this would give us the slope of the tangent line when x equals e. This is doing the formal definition. Now",
+      "time": "3:29"
+    },
+    {
+      "text": "let's do the alternate definition. The alternate definition if you don't want to find a general derivative expressed as a function of x like this and you",
+      "time": "3:37"
+    },
+    {
+      "text": "just want to find the slope at a particular point. The alternate definition kind of just gets straight to the point there. So what they say is hey",
+      "time": "3:45"
+    },
+    {
+      "text": "look let's imagine some other x values over here. So let's imagine some other x value.",
+      "time": "3:53"
+    },
+    {
+      "text": "This right over here is the point x comma well we could say f of x or we could even say the natural log of x.",
+      "time": "4:00"
+    },
+    {
+      "text": "What is the slope of the secant line between those two points?",
+      "time": "4:11"
+    },
+    {
+      "text": "Well it's going to be your change in y values. So it's going to be natural log of x -1.",
+      "time": "4:15"
+    },
+    {
+      "text": "Let me do that red color over your change in x values. That's x - e. So that's the slope of the secant line",
+      "time": "4:23"
+    },
+    {
+      "text": "between those two points. Well, what if you want to get the tangent line? Well, let's just take the limit as x approaches e. As x gets closer and",
+      "time": "4:31"
+    },
+    {
+      "text": "closer and closer, these points are going to get closer and closer and closer and the secant line is going to better approximate the tangent line. So",
+      "time": "4:39"
+    },
+    {
+      "text": "we're just going to take the limit as x approaches e. So either one of this is using the formal definition of a limit.",
+      "time": "4:48"
+    },
+    {
+      "text": "Let me make it clear that that h does not belong part of it. So we could either do it using the formal definition or the alternate definition of the derivative.",
+      "time": "4:56"
+    }
+  ],
+  "sourceUrl": "https://www.youtube.com/watch?v=pEkSaJr9jdM",
+  "title": "Worked example: Derivative from limit expression | Grade 11 | Physics | Khan Academy (IN accent)",
+  "videoId": "pEkSaJr9jdM"
+}

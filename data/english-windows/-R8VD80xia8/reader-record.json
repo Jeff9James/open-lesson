@@ -1,0 +1,215 @@
+{
+  "id": "-R8VD80xia8",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-6-ncf/x04ca845a9a148c80:prime-time/x04ca845a9a148c80:common-multiples-and-common-factors/v/finding-factors-and-multiples-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-R8VD80xia8.mp4/-R8VD80xia8.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T01:55:00.955357+00:00",
+  "audioDuration": 245.5278125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 30489,
+      "text": "which of the following numbers is a factor of 154? So when a number is going to be a factor of 154 is if we can divide that number into 154 and not have a remainder. Or another way of thinking about it, a number is a factor of 154 if 154 is a multiple of that number. So let's look at each of these and see which of these we can rule out or say is a factor. So does 3 divide evenly into 154? Or another way of thinking about it is 154."
+    },
+    {
+      "startTime": 30489,
+      "endTime": 59462,
+      "text": "a multiple of 3. Well you'll later learn that you could actually test whether something is divisible by 3 by adding up the digits. And if that's divisible by 3, then it's going to be divisible by 3. And so you see here, 1+5 is 6, 6+4 is 10, 10 is not divisible by 3. But if you didn't want to do that little trick, and we have other videos where we go into more detail about that trick, you can actually just divide 3 into 154. Three doesn't go into one."
+    },
+    {
+      "startTime": 59462,
+      "endTime": 90601,
+      "text": "It does go into 15 5 times. 5 times 3 is 15. Subtract. Then we have 0. Then you bring down a 4. 3 goes into 4 one time. 1 times 3 is 3. Subtract. And you have a remainder of 1. So 3 is clearly not a factor of 154s here. So we can rule that out. Now what about 5? Well, any multiple of 5 is either going to have 5 or 0 in the 1's place. You see that if we write 5 times 1 is 5,"
+    },
+    {
+      "startTime": 90601,
+      "endTime": 119476,
+      "text": "5 x 2 is 10, 5 x 3 is 15, 5 x 4 is 20, you either have a 5 or a 0 in the 1's place. This does not have 5 or a 0 in the 1's place. So it's not going to be divisible by 5. 5 is not a factor, 154 is not a multiple of 5. Now 6 is interesting. You could do the same thing. You could try to divide 6 into 154. But if something is divisible by 6, it's definitely going to be divisible by 3 as well."
+    },
+    {
+      "startTime": 119476,
+      "endTime": 150558,
+      "text": "because 6 is divisible by 3. So we can immediately rule this one out as well. Because 154 is not divisible by 3, it's also not going to be divisible by 6. And you could try it out if you like. And we could make the same argument for 9. If something is divisible by 9, it's going to be divisible by 3 because 9 is divisible by 3. Well, it's not divisible by 3. So we're going to rule out 9 as well. So we've ruled out everything. It looks like 14 is our only option. But let's actually verify it. Let's actually divide 14 into"
+    },
+    {
+      "startTime": 150558,
+      "endTime": 179476,
+      "text": "154, 14 doesn't go into 1, it goes into 15 exactly one time, 1 times 14 is 14, we subtract, we get 1, bring down the 4, or 14 goes into 14 one time, 1 times 14 is 14, and of course we have no remainder, so 14 goes into 154 exactly 11 times, or 11 times 14 is 154, 154 is a multiple of 14."
+    },
+    {
+      "startTime": 179476,
+      "endTime": 209109,
+      "text": "let's do one more which of the following numbers is a multiple of 14 so now we have 14 and we're trying to think of its multiples so there's two ways of doing this you could go number by number and try to divide 14 into them or we could just try to figure out what all of the multiples of 14 actually are so let's try to do that let's try to do that second technique 14 times 1 is 14 you add another 14 14 times 2 is 28"
+    },
+    {
+      "startTime": 209109,
+      "endTime": 245528,
+      "text": "Add another 14. Let's see, you add 10, you get to 38. Then you add 4 more. You get to 42. Then you add another 14. I haven't seen any of these numbers show up yet. Add another 14 to this, you get to 56. Still not quite there. Add another 14. Let's see, if you add 4, you get to 60 and you have to add the 10. So then you get to 70. And it looks like we have found one of these numbers. 70 is a multiple of 14. 14 times 1, 2, 3, 4, 5. 14 times 5 is 70."
+    }
+  ],
+  "manifestSha256": "9082c8bed269fa5eb5320a11099cc0c5dcf7841e08142f8e15056d5aeef1fab2",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "e7e40d864d064e8b47d99b7b7d8f58746323f2c982bce6459482d14b6fd2ec8f",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "ce69b042f1958aeba8e515db5b35084314326cdab6b0f04b6bafab16e4fa572c",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "2dc5db0fbc4c42eb4955c51e209d027572ad76daa66dd1b98e209af5b1595bb2"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "620dcc5f1fe3e1e6ebc4af6dacb4627c53da296c6f02dd78c325eec2e35ffeb7",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "7216f8fbbc19e3ed9a9e82f5b613da4d5fef2b0dc6b498982486c50c8b72dce9"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "c3c3d8dd95d1626b5ad7cde4ab5cfd3aa0d9b6db2d397cb6d0049f670fd41f4d",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "72bc1eb83373c3034d4c316069328012593a15636265b29339fb9ebac1e3f4f0"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "8ef17070d03cb1d24c9ec7730587409cdc71d0a91d70d36ab1c479c4bc4bf4cf",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "162fbbc909bac8b884a6f76837cb88a9ae63aa5d74393dcaf492ae47b013121b"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "41e1badf4e89a945030512398220d6e2598c3dd410c29c45ad83ba4d9e13b380",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "bcb16d96b307034ae7bb8b58839be68ba9905ce122449e1327e874ce8a47d126"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "c0bbb3d13476c7d8d25f596613281c0174a7bbc88d77f7443d8460ff0bfe92f4",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "25f998341a0ff3aede80591a9abefabb3effdb0145371dfc7d2dda7be37050cb"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "09f596a2531432dd75137dbed0343a491dd72968a18e0d65c758068cd5764e41",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "925a67ac40a7bbade63e878ab5ec7c58136dadddbeb15f82609b7a12b3ce0211"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "623b63c6f0f9ea4052a326d0fa7241a9c1df9ff0a9768ac039c6c2e37c606c71",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "6539b6543e8a824b963c975ef85b579097bc233c23c7c4cb2c1bebb24b975441"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-R8VD80xia8",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-R8VD80xia8.mp4/-R8VD80xia8.mp4",
+    "sourceVideoSha256": "42089d854aaa1fc95f53417c82bb28e3324e6e813564eb7363edc812151f3e6a",
+    "checkedAt": "2026-11-25T01:55:00.953332+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "ce69b042f1958aeba8e515db5b35084314326cdab6b0f04b6bafab16e4fa572c",
+      "local-chunk-001.json": "620dcc5f1fe3e1e6ebc4af6dacb4627c53da296c6f02dd78c325eec2e35ffeb7",
+      "local-chunk-002.json": "c3c3d8dd95d1626b5ad7cde4ab5cfd3aa0d9b6db2d397cb6d0049f670fd41f4d",
+      "local-chunk-003.json": "8ef17070d03cb1d24c9ec7730587409cdc71d0a91d70d36ab1c479c4bc4bf4cf",
+      "local-chunk-004.json": "41e1badf4e89a945030512398220d6e2598c3dd410c29c45ad83ba4d9e13b380",
+      "local-chunk-005.json": "c0bbb3d13476c7d8d25f596613281c0174a7bbc88d77f7443d8460ff0bfe92f4",
+      "local-chunk-006.json": "09f596a2531432dd75137dbed0343a491dd72968a18e0d65c758068cd5764e41",
+      "local-chunk-007.json": "623b63c6f0f9ea4052a326d0fa7241a9c1df9ff0a9768ac039c6c2e37c606c71"
+    },
+    "retainedTextSha256": "1655090cd6230bc74526a251c31dc71275dc7fba0061f8bdc6a6f8f5b9eea492",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "467c8bc50090be9360036fd1211f7695be857898e869316f234d7d9877cd9696"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "7ef0870dd1e84a272597cd6a2ef5dec0beef0e6326425e85ce652d47271c5f5d"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "bedbc459d2b0e015e48f2988a50004c91635ece834e5d476b43e198513bd66e8"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "b29adf81e3bef9c4c3f9a315fcdaf8435e3698529146f3c052e7da34f41e5392"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "c9fe40f2b982c886d57c4d7e5983a3b46c00b2ee5bd2b31fd96a7890872f221d"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "e4869e307d5e880646b11fa65301d76371770d0c26e256681a0b5880a7298043"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "3c42cb38aaf296fa60e8abab7a212f91b3b1eeb131ecd802bbad10f95ed7e5b7"
+      },
+      {
+        "second": 210,
+        "file": "review-210.png",
+        "sha256": "3c8477d133756e421a2aca3d1048d12338f79ebe62a29f56f7c0aee8a622db4d"
+      },
+      {
+        "second": 245,
+        "file": "review-245.png",
+        "sha256": "c8a2e5cd1a433924f78655ba26ae2fc4b187052034db40004a9b73258d49a612"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 120,
+        "text": "The first question asks which number among 3, 5, 6, 9 and 14 is a factor of 154. Dividing 154 by 3 gives 51 remainder 1. The digit sum is 1+5+4=10, not divisible by 3. The units digit is 4, so 154 is not divisible by 5 either. Multiples of 5 shown on the board are 5, 10, 15 and 20."
+      },
+      {
+        "second": 180,
+        "text": "The source rules out 6 and 9 because a multiple of either would also be divisible by 3. Long division gives 154 divided by 14 equals 11 with remainder zero. Thus 14 is the factor among the listed options, and 154=11\u00d714 is a multiple of 14. This does not claim 14 is the only factor of 154 overall."
+      },
+      {
+        "second": 245,
+        "text": "The second question asks for a multiple of 14 among 69, 70, 75, 80 and 85. The displayed successive multiples are 14, 28, 42, 56 and 70. The selected answer is 70 because 14\u00d75=70. Keep factor and multiple in their separate roles in the two questions."
+      }
+    ],
+    "reason": "All eight unchanged decoder windows read. Independent opening transcription verified English. Inspected spread and full boards at120,180,245seconds. Separate source-board notes preserve factor/multiple roles, option lists, long-division remainders, divisibility exclusions and successive multiples. No source reasoning repair or conflict."
+  },
+  "boardCorrections": [
+    {
+      "second": 120,
+      "text": "The first question asks which number among 3, 5, 6, 9 and 14 is a factor of 154. Dividing 154 by 3 gives 51 remainder 1. The digit sum is 1+5+4=10, not divisible by 3. The units digit is 4, so 154 is not divisible by 5 either. Multiples of 5 shown on the board are 5, 10, 15 and 20."
+    },
+    {
+      "second": 180,
+      "text": "The source rules out 6 and 9 because a multiple of either would also be divisible by 3. Long division gives 154 divided by 14 equals 11 with remainder zero. Thus 14 is the factor among the listed options, and 154=11\u00d714 is a multiple of 14. This does not claim 14 is the only factor of 154 overall."
+    },
+    {
+      "second": 245,
+      "text": "The second question asks for a multiple of 14 among 69, 70, 75, 80 and 85. The displayed successive multiples are 14, 28, 42, 56 and 70. The selected answer is 70 because 14\u00d75=70. Keep factor and multiple in their separate roles in the two questions."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "1655090cd6230bc74526a251c31dc71275dc7fba0061f8bdc6a6f8f5b9eea492"
+  }
+}

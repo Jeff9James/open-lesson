@@ -1,0 +1,140 @@
+{
+  "id": "xST3m6zHPKA",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-7-ncf/x063f95a40c290960:finding-the-unknown/x063f95a40c290960:solving-an-equation/v/one-step-multiplication-equations",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/xST3m6zHPKA.mp4/xST3m6zHPKA.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-27T05:01:32.346485+00:00",
+  "audioDuration": 149.6758125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60537,
+      "text": "Solve for x and check your solution. We have x divided by three is equal to 14. So to solve for x, to figure out what the variable x must be equal to, we really just have to isolate it on the left hand side of this equation. It's already sitting there. We have x divided by three is equal to 14. We could also write this as one third x is equal to 14. Obviously x times one third is going to be x over three. These are equivalent. So how can we just end up with an x on the left hand side of either of these equations? These are really the same thing. Or another way, how can we just have a one in front of the x, a one x, which is really just saying x over here? Well, I'm dividing it by three right now. So if I were to multiply both sides of this equation by three, that would isolate the x. And the reason that would work is if I multiply this by three over here, I'm multiplying by 3 and dividing by 3."
+    },
+    {
+      "startTime": 60537,
+      "endTime": 120614,
+      "text": "That's equivalent to multiplying or dividing by 1. These guys cancel out. Remember, if you do it to the left-hand side, you also have to do it to the right-hand side. And actually, I'll do both of these equations at the same time, because they're really the exact same equation. So, what are we going to get over here on the left-hand side? 3 times anything divided by 3 is going to be that anything. We're just going to have an x left over on the left-hand side. And on the right-hand side, what's 14 times 3? 3 times 10 is 30, 3 times 4 is 12, so it's going to be 42. So, we get x is equal to 42. And the same thing would happen here. 3 times 1/3 is just 1. So, you get 1x is equal to 14 times 3, which is 42. Now, let's just check our answer. Let's substitute 42 into our original equation. So, we have 42 in place for x over 3 is equal to 14. So, what's 42 divided by 3?"
+    },
+    {
+      "startTime": 120614,
+      "endTime": 149676,
+      "text": "And we could do a little bit of, I guess we call it medium long division, it's not really long division, 3 into 4, 3 goes into 4 one time, 1 times 3 is 3, you subtract, 4 minus 3 is 1, bring down the 2, 3 goes into 12 4 times, 3 goes into 42 14 times, so this right over here simplifies to 14, and it all checks out, so we're done."
+    }
+  ],
+  "manifestSha256": "466014124f74e2f8c876ea33ffb29a0de508c60970e37ed1c7a5969bc268e4f8",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "d7c23e856c745b13e7cb9ae56c5a5be552cbbb21dcf772eeb5045b74ad80e73d",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "008033f6b23abb46fb923eaebe1c65cc3ee14d559763bc1a79bac9414b6816ce",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "d9040397cf3f234ab609173fd2cb5ed8ee4110564bfce09ff4dd3d1132087120",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "b78d7472558c2fafa270734839ea5538d779576060bb324639f2cab3c9298523",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "6b59fdac20fbb515fdc79f4789187dcd3f45d571ea15d56a6c5e3f5709ab258d",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "turbo-chunk-002.json",
+        "rawSha256": "2f598d52131261a05cbff5f67432e267d21a0f5d9e09a7a85adcbf938bf27cfa",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "b38fe3d675f3f5f70248a1a1df41b9e2f7f1c0aa1bdcae3394c0f844fd851140",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "b2801269e28dab145da57c061bb57f24132e68aa170293f6d7275def8159f592"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "xST3m6zHPKA",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/xST3m6zHPKA.mp4/xST3m6zHPKA.mp4",
+    "sourceVideoSha256": "c1da5888330ca9b7d12c2da190cfadc592306cb146b642da531b421add90fb65",
+    "checkedAt": "2026-11-27T05:01:32.345341+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "008033f6b23abb46fb923eaebe1c65cc3ee14d559763bc1a79bac9414b6816ce",
+      "medium-chunk-001.json": "b78d7472558c2fafa270734839ea5538d779576060bb324639f2cab3c9298523",
+      "turbo-chunk-002.json": "2f598d52131261a05cbff5f67432e267d21a0f5d9e09a7a85adcbf938bf27cfa"
+    },
+    "retainedTextSha256": "9e4a546975a29ac7d28685deeebee2bb11c5faeabf4c9523ba99404a71a3a795",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "f6ce76bd4e112d7556f63dd2203329fb005693131c1f53e3407306b1ea5b5fb3"
+      },
+      {
+        "second": 18,
+        "file": "review-18.png",
+        "sha256": "0c3d321b2f392292c185c58d70a3c49880992b2ac566cde18c9f732eca5fe17f"
+      },
+      {
+        "second": 36,
+        "file": "review-36.png",
+        "sha256": "137347a8f14ad1c4d3c4c7f29cf9209d2e52452c1f2ffc5e47a2d3419125b9f1"
+      },
+      {
+        "second": 54,
+        "file": "review-54.png",
+        "sha256": "fd206d42cfe46b96e86f39307fb508afd32d11283ada2ca1344b2d953442122a"
+      },
+      {
+        "second": 72,
+        "file": "review-72.png",
+        "sha256": "07728e6d684b2833f4611400dfccd1b2c0eb232c6cf66a4119333c0347aeac68"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "2e115459662ac61e6ba79e4905f8f11d3ee2ff397f6010c211f6fbff9f708676"
+      },
+      {
+        "second": 108,
+        "file": "review-108.png",
+        "sha256": "ff5c2a2a992e0c33294bae670c211353a16df0ea1f56189bcbd5fa616dbfc67c"
+      },
+      {
+        "second": 126,
+        "file": "review-126.png",
+        "sha256": "3e710de5502034bbc8bf9351d2f76f7389cb8d12b797ed956059e81f904aa0d0"
+      },
+      {
+        "second": 148,
+        "file": "review-148.png",
+        "sha256": "e3e8e58faea66bfe956f2d5e5519a1c59e36c65a4624024e54dbea829d058f8d"
+      }
+    ],
+    "reason": "Full independent audio000001002 and nine board frames reviewed. Complete medium000001 and turbo002 preserve isolation of x in x/3=14, equivalent one-thirdx=14, multiplication both sides by3,x=42,and longdivisioncheck42/3=14. Exact non-instructional repetition caveat001: source repeats Thatsequivalent at opening; retained medium has one occurrence before to multiplying or dividing by1. No instructional clause or technicalterm change. Medium002 misformats42as40to14 and remains unused. Turbo002 math matches board and speech. Raw unchanged,allalternatives retained."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "9e4a546975a29ac7d28685deeebee2bb11c5faeabf4c9523ba99404a71a3a795"
+  }
+}

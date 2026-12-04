@@ -1,0 +1,138 @@
+{
+  "id": "F6AERK_kSqk",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:probability-ncert-new/x6f66cbee9a2f805b:independent-events/v/proving-statements-for-independent-events",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/F6AERK_kSqk.mp4/F6AERK_kSqk.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-23T22:32:02.651659+00:00",
+  "audioDuration": 252.4938125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60890,
+      "text": "Prove that if E and F are independent events, then so are the events E and F' Pause the video, give this a try. Okay, so we know that E and F are independent events. This means we can say that probability of E intersection F that's equal to probability of E times probability of F. And we have to prove that E and F' are also independent. This means we have to prove that this works for E and F' as well. This means we have to prove that probability of E intersection F' is equal to probability of E times probability of F' Now let's think about probability of E intersection F' That's the part of E that does not overlap with F. So if you break down E into two parts, one that overlaps with F and the other one that does not overlap with F, we can write probability of E as follows. We can say that probability of E is equal to probability of E intersection F plus probability of E intersection F' We've broken down E into two parts."
+    },
+    {
+      "startTime": 60890,
+      "endTime": 119049,
+      "text": "One part overlaps with F, that's E intersection F, and the other part does not overlap with F, that's E intersection F dash. This means intersection of E with everything that's not F. So that's the part of E that does not overlap with F. Alright. With this done, we can replace E with this and introduce E intersection F dash in this equation. So let's do that. So probability of E intersection F dash is equal to probability of E minus probability of E intersection F. What's probability of E intersection F? That's probability of E times probability of F. So this becomes probability of E minus probability of E times probability of F. And we can take probability of E common. This becomes probability of E times 1 minus probability of F. And what's 1 minus probability of F? That's equal to the probability of F dash or F complement. So let's replace that as well. This becomes probability of E times 1 minus probability of F."
+    },
+    {
+      "startTime": 119049,
+      "endTime": 180727,
+      "text": "times probability of F dash. Now let's see what we have. On the left side, we have probability of E intersection F dash and on the right side, we have probability of E times probability of F dash. This means that E and F dash are independent events and that's exactly what we have to prove. So let's move on. Let's take the next problem. If A and B are two independent events, then the probability of the occurrence of at least one of A and B is given by one minus probability of A dash times probability of B dash. Pause the video. Try this one. Now occurrence of at least one of A and B, well that's A union B. Probability of at least one of A and B means we're finding probability of A union B and that's equal to probability of A plus probability of B minus probability of A intersection B. And here we can use the fact that A and B are independent events. If they're independent, then we can write A intersection B probability of A intersection B."
+    },
+    {
+      "startTime": 180727,
+      "endTime": 239730,
+      "text": "as the product of probability of A and probability of B. So let's do that. This becomes probability of A plus probability of B minus probability of A times probability of B. Here we can take probability of B common. This is probability of A plus probability of B times 1 minus probability of A. And what's 1 minus probability of A? That's probability of A dash or A complement. So this is probability of A plus probability of B times probability of A dash. And what's probability of A? That's 1 minus probability of A dash. So this is 1 minus probability of A dash plus probability of B times probability of A dash. We can take probability of A dash common. This is 1 minus probability of A dash plus probability of B times probability of A dash. Taking probability of A dash common. This is 1 minus probability of A dash times 1 minus probability of B. And what's 1 minus probability of B? That's probability of B dash. So this becomes 1 minus probability of A dash."
+    },
+    {
+      "startTime": 239730,
+      "endTime": 252494,
+      "text": "probability of a' times probability of b' and that's exactly what we have to prove. We have proved that probability of at least one of a and b is equal to 1-probability of a' times probability of b'."
+    }
+  ],
+  "manifestSha256": "a597787a17b21137844655b4c94b488fa900cafb095f2625ae1c72a5c9559c63",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "57ed5f225d767b8bae7b2dc433724a5b9a41d8adeabcbf9663acf4e65c24c2d3",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "5740058ad435cc75db1ec29c46a2555dedea8fa360ce6c105488ef599614e011",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "d4c3871d005a3c67b7bcfabcf6aa6b2b18064f0f5a1cd706ed408f5af392f816"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "8da9a08df6e4270439b1053bdba915cc01780a52f7a5730911afddc2ba3c87d7",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "b885938500874e8181e19409f32bf4eb40bfdfce790aeb2d728e23caecc65e60"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "0424f63393d108306c78a88b689e276aa4ca359b8d8af0ff4a2095352bde7245",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "a5431dced1d4592a960c79a50bd32cdfbb491f6d6c4b84db3393d7df082fb24a"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "f8a05ec6e13515a38e00e3a9cdfabd27925b8f389c3f46ef7e4fdf580cca1c6c",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "2153bd75c7e28e217f71231699f2ecb14d5ba0e8b740c252ab3dee726faec56f"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "4cb5792210d58b5acc850664b8fe277d4d63c55d5a371646383e5d0fb5b4afd5",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "1f9cbdcf2e7e68adfd59f281b9ba0b2b604278d0223e3e75c27c47a819ad27e9"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "F6AERK_kSqk",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/F6AERK_kSqk.mp4/F6AERK_kSqk.mp4",
+    "sourceVideoSha256": "8df531491c34e08bc3608ff3358500706b633d15a1a6b3eeb56046a6578e5fe5",
+    "checkedAt": "2026-11-23T22:32:02.641585+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "5740058ad435cc75db1ec29c46a2555dedea8fa360ce6c105488ef599614e011",
+      "local-chunk-001.json": "8da9a08df6e4270439b1053bdba915cc01780a52f7a5730911afddc2ba3c87d7",
+      "local-chunk-002.json": "0424f63393d108306c78a88b689e276aa4ca359b8d8af0ff4a2095352bde7245",
+      "local-chunk-003.json": "f8a05ec6e13515a38e00e3a9cdfabd27925b8f389c3f46ef7e4fdf580cca1c6c",
+      "local-chunk-004.json": "4cb5792210d58b5acc850664b8fe277d4d63c55d5a371646383e5d0fb5b4afd5"
+    },
+    "retainedTextSha256": "a1f9b900d0358fd318a8e3505b03a14a1d3646cb8f34d271ff4e7493d7ec5ed4",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "e30d4ab5b1437eb82e33a120b180e1d8aa12174a34a8658426719e7c5c2f1215"
+      },
+      {
+        "second": 55,
+        "file": "review-55.png",
+        "sha256": "d372f1cd5cbf0bc60fe9756cca2c6965268f47ca59f126feb5a594b489182dbb"
+      },
+      {
+        "second": 115,
+        "file": "review-115.png",
+        "sha256": "a761f78e7b9b5416529d82b7c436f38d418b7381ac3a9e35b9d6043ae0604e70"
+      },
+      {
+        "second": 175,
+        "file": "review-175.png",
+        "sha256": "139cd2f372e3adee03f1f71ac5377908d5a3976134b5228edadcd8a87fd5a4e4"
+      },
+      {
+        "second": 235,
+        "file": "review-235.png",
+        "sha256": "0a187b7276a55c10a26959b3dbd7e55e1b348530dcdbb89f200fe98f63f94226"
+      },
+      {
+        "second": 250,
+        "file": "review-250.png",
+        "sha256": "a80e836b35f119cc38938cf56f11558a68ac94e1a099df269332d830c5e3f8e3"
+      }
+    ],
+    "corrections": [],
+    "reason": "Read all five complete English window outputs covering252.4938125seconds. Inspected six spread source frames and enlarged250second final board. The source shows complement independence and the union probability formula. Raw words and interval boundaries are unchanged, including formula phrases split between independent windows. No separate notation correction added."
+  },
+  "boardCorrections": [],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "a1f9b900d0358fd318a8e3505b03a14a1d3646cb8f34d271ff4e7493d7ec5ed4"
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "id": "2KP1kXz_a24",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/college-careers-more/bjc/x4c51c62a:2022-challenge/x4c51c62a:2022-challenge-finalist-and-popular-vote-top-scorers/v/alex-usa-physics-finalist-2022-breakthrough-junior-challenge",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/2KP1kXz_a24.mp4/2KP1kXz_a24.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T07:54:28.496179+00:00",
+  "audioDuration": 89.22175,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 25536,
+      "text": "there is a problem with huge implications that scientists have been trying to solve for decades and a recent breakthrough might be our solution it all started with this guy the muon the muon is an elementary particle slightly larger than the electron it possesses a property known as spin and as the name implies this means that our muon is spinning like really fast however it doesn't do so perfectly just like how this gyroscope wobbles as it spins so too does our muon using the standard model scientists have calculated how much a muon should wobble"
+    },
+    {
+      "startTime": 25536,
+      "endTime": 50105,
+      "text": "a factor known as G, with a high level of precision. And when I say precision, I mean pre-cision. These calculations are equivalent to measuring the length of a football field with an uncertainty less than the width of a human hair. Flashback to roughly 20 years ago, scientists at the Brookhaven National Laboratory are running experiments to confirm the muon's predicted wobbliness. However, what they found differed from the standard model. This sparked decades of research and testing, culminating in a final announcement"
+    },
+    {
+      "startTime": 50105,
+      "endTime": 89222,
+      "text": "On April 7th, 2021, scientists from Fermi National Accelerator Laboratory confirmed that the standard model was indeed inconsistent with reality. But if we take a look at the numbers, they look really complex and practically identical. Through some complicated and intricate math, however, we get slightly more digestible results. Now, if we remove the digits that are the same and plot the rest on a graph, we can clearly see a large gap between theory and experiment. But what does this mean? A discrepancy between the standard model and the real world means that our theories require an update. These new theories would usher in a new era of physics that could lead to the uncovering of many mysteries, including the theory of everything, dark matter, and much more."
+    }
+  ],
+  "manifestSha256": "418189bc1edbf2a732ee172956479df18779da008b79f0ec8b3ea755c335997f",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "3331b2d44549406017746e54d322b4c051fab079cfae92f2e4ac447ba73d686f",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "4a41de05977dfe193b0454e7a22dd3d3038e39e4a222c17e711e051aefbbc149",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "a9b1d20660472f137f10d6c7d8cf801009d4cdb4739495fe5e5d53a6f351e5f4"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "dbf37d3461d6290b7a13f13b9cbca7f6c020011ee0188d894a81f3a1d039c583",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "991f7832c5caf45db9898fc54519b603c6e1183a54052fd5d06f9aabced7f936"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "629bb694e182b0e01151922e4ec940dd746f9cfa22bd1f78c97ada0b3da41914",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "6f8e3cb19f01ea16a298d52690950277ca19c9a7ef9c8c707df78f0f2fccb1c8"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "2KP1kXz_a24",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/2KP1kXz_a24.mp4/2KP1kXz_a24.mp4",
+    "sourceVideoSha256": "8dc508c51b5a69519cedef3e8756a333a20b9fbec14bef8b395542312b65bc39",
+    "checkedAt": "2026-11-25T07:54:28.483020+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "4a41de05977dfe193b0454e7a22dd3d3038e39e4a222c17e711e051aefbbc149",
+      "local-chunk-001.json": "dbf37d3461d6290b7a13f13b9cbca7f6c020011ee0188d894a81f3a1d039c583",
+      "local-chunk-002.json": "629bb694e182b0e01151922e4ec940dd746f9cfa22bd1f78c97ada0b3da41914"
+    },
+    "retainedTextSha256": "d4609a4d6d52a836d178c0177cc206d41b69713dd11a1f4f950fbe5fdd3e88e0",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "308f0424ff14ce2eb8083272526226d51f0aec123913be73bf8614249a0c0cf3"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "69d59a29b34daef57746a0a5c2e203bb23f369b7a042777a420301ed75edccd1"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "8980203f1e23d49f00218b9306ca444efa6a22828858e5ba161d4891e10941cd"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "cf8f557255e8dc122fb15992220c0531aa4499c3de9eebe0b30f2b1be18779a3"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "f377ce32a3cd3141123504991730cbc0f15d1939beb1b9c0bc5747621ce37f87"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "070bd3f3c11c340941ddee8c18a94d21d87d619447886cdb0d08c3b90cbb581b"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "e1232506f7d1c91a0b543977257d492c0c6247dc2eb28e0026b92e0a24e313f2"
+      },
+      {
+        "second": 70,
+        "file": "review-70.png",
+        "sha256": "e4616ecd409a429e0dce4dc00a950756a7ec01f7ecbc6304356902a37716d17d"
+      },
+      {
+        "second": 80,
+        "file": "review-80.png",
+        "sha256": "5e5db8c656f99e7a415d9a63135937cfde09a454ea1241f81cf9cc7e8faeea02"
+      },
+      {
+        "second": 88,
+        "file": "review-88.png",
+        "sha256": "3e90d1a64834d2c24c3011f14ad49df411f24765f9a4cb76d1f7c11ac3940feb"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 20,
+        "text": "This recording describes spin using a rapidly spinning, wobbling gyroscope analogy. That is the recording\u2019s analogy, not a literal mechanical model of quantum spin."
+      },
+      {
+        "second": 60,
+        "text": "This recording displays historical values: Brookhaven 2.00233184160(126), Fermilab 2.00233184122(82), and Standard Model prediction 2.00233183620(86). These are figures shown in this recording, not a verified current comparison."
+      },
+      {
+        "second": 70,
+        "text": "The recording plots a gap between its quoted theory and experimental values and describes the April 7, 2021 announcement as confirming an inconsistency. This is the recording\u2019s account and interpretation, not a verification of the current scientific status."
+      }
+    ],
+    "reason": "All three unchanged complete English decoder windows read. Independent opening confirms English. Ten spread source frames inspected. Source-silence midpoint boundaries25.536and50.105replace old unsupportedcuts,oldpreparationretainedunused. Per parent13:24approval,source-board notes attribute historical numbers and claims to recording and identify gyroscope analogy without raw edits."
+  },
+  "boardCorrections": [
+    {
+      "second": 20,
+      "text": "This recording describes spin using a rapidly spinning, wobbling gyroscope analogy. That is the recording\u2019s analogy, not a literal mechanical model of quantum spin."
+    },
+    {
+      "second": 60,
+      "text": "This recording displays historical values: Brookhaven 2.00233184160(126), Fermilab 2.00233184122(82), and Standard Model prediction 2.00233183620(86). These are figures shown in this recording, not a verified current comparison."
+    },
+    {
+      "second": 70,
+      "text": "The recording plots a gap between its quoted theory and experimental values and describes the April 7, 2021 announcement as confirming an inconsistency. This is the recording\u2019s account and interpretation, not a verification of the current scientific status."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "d4609a4d6d52a836d178c0177cc206d41b69713dd11a1f4f950fbe5fdd3e88e0"
+  }
+}

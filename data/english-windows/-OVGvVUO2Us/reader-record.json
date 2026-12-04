@@ -1,0 +1,170 @@
+{
+  "id": "-OVGvVUO2Us",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/tg-grade-10-physical-science-grade-course/x78128e17d2b1909f:atoms-and-molecules/x78128e17d2b1909f:molecules-and-ions/v/finding-the-formula-of-an-ionic-compound",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-OVGvVUO2Us.mp4/-OVGvVUO2Us.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T21:31:57.854118+00:00",
+  "audioDuration": 178.050625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60957,
+      "text": "let's now work through determining the chemical formula for the ionic compound calcium bromide as always if you'd like to challenge yourself feel free to pause and try to figure it out on your own before we go through the steps together the standard convention for writing ionic compounds is to place the positive ion first this immediately suggests that calcium will be the positively charged ion let's take a look at the periodic table to verify that calcium is likely to ionize as a cation based on its position calcium is located in group two of the periodic table elements in group two also known as alkaline earth metals typically ionize by losing two electrons this is because they have two electrons in their outer shell and tend to lose them to achieve a more stable electron configuration when calcium ionizes it loses two electrons from its outermost shell to attain a stable electron configuration forming a ca2 plus ion carrying a 2 plus charge next let's take a look at the bromide ion"
+    },
+    {
+      "startTime": 60957,
+      "endTime": 121768,
+      "text": "The IDE suffix in the name indicates that bromine forms a negatively charged ion in this compound, which is known as the bromide ion. Looking at the periodic table, bromine belongs to the halogen group, group 17. Halogens have 7 valence electrons and tend to gain 1 electron to complete their outermost shell, achieving a stable octet configuration. Bromine, in order to achieve a stable electron configuration with 8 electrons in its outermost shell, will gain an electron. As a result, the bromide anion will have a single negative charge and it will look like this. It will have a 1- charge because it wants to gain an electron, which is the characteristic behavior of elements in this group. So, what will the formula be? Remember, an ionic compound must have no net charge overall, meaning the positive and negative charges must be balanced. In an ionic compound, the charges must balance to 0. The 2+ charge of the calcium cation is neutralized by the 1- charge of"
+    },
+    {
+      "startTime": 121768,
+      "endTime": 178051,
+      "text": "two bromide anions. Thus, it takes two bromide ions to balance one calcium ion, forming a neutral compound. So, how does this work? You have a 2 plus charge from the calcium ion, but only a 1 minus charge from each bromide ion. To balance the charges, you will need two bromide ions for every calcium ion. Since the calcium has a 2 plus charge and bromide has a 1 minus charge, it will take two bromides to balance one calcium ion. Hence, the formula for this compound is C-A-B-R-2. And there you have it, the chemical formula for calcium bromide is C-A-B-R-2 compound. How did we know? There are two bromides for every calcium ion. It's because calcium ionizes to form a 2 plus charge, as it's a group 2 element located right here on the periodic table. Bromine, on the other hand, only forms a 1 minus charge. So, to balance the 2 plus charge of calcium, you will need two bromide ions for every one calcium ion."
+    }
+  ],
+  "manifestSha256": "ae3d0c380f3702ef525232faab8ffe9b01464c63b5b9feb961bd2fdc00cf9bc2",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "c4f32481b2f07563df4b56168625490b62fe1935349e56811d3d3706cb4d928b",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "b9efc002994e05635e390cf882813f971928bc91dc0a97bcb008f82d90dcb3ca",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "083cb9792c43ee8a68546b5d6af323d023eaabf40d76c1f4f9d455bcae138830"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "294142e8efba46789c5af60263870ab1e0c20e45adf16ba289e7e25bf6539b59",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "781dc4ad28b2c8850cd474f5bb0d262d3152c6404cb9b0631e3d2f2f648ae4bc"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "01474e1c45089c777acf2186dcf432e66c00ede4dac3be9f64d53057397a06e0",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "7d76fde6a8aa16f841b3db150907a9f69d442f1665daefe0fad0aa8f6d1a721d"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-OVGvVUO2Us",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-OVGvVUO2Us.mp4/-OVGvVUO2Us.mp4",
+    "sourceVideoSha256": "edb1d7de4f399f14bad68e30c551560cec0c6b8a5919b41bed943b1c72e8f766",
+    "checkedAt": "2026-11-25T21:31:57.851133+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "b9efc002994e05635e390cf882813f971928bc91dc0a97bcb008f82d90dcb3ca",
+      "local-chunk-001.json": "294142e8efba46789c5af60263870ab1e0c20e45adf16ba289e7e25bf6539b59",
+      "local-chunk-002.json": "01474e1c45089c777acf2186dcf432e66c00ede4dac3be9f64d53057397a06e0"
+    },
+    "retainedTextSha256": "6c6e18dcd64b87f9ad1668f959042755b53353813385e842c22c480da0134c1c",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "b5868314f25ad33c772e97331a3e31b233dc38997d6f9c0af902a381d0004c65"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "8f15a7cf4adbff51e9eaee3f692afc459e7f8d8c654d43b021520ad145982e17"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "cb61f5b99106fdcd54f83bd113b396446af4f5ad7ff0f88cb18a585106839e8c"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "300f30e383d269c3614f39d06456bc9e9d666e098a33ea6b05c48bbbcceb0524"
+      },
+      {
+        "second": 80,
+        "file": "review-80.png",
+        "sha256": "ff36448e82469a52987785514fb1c8604f0efaaac14056847f189146b2a9566d"
+      },
+      {
+        "second": 100,
+        "file": "review-100.png",
+        "sha256": "454d42db90624a6e5c42c0a0d94806c13c51a6ccadfb1a576914932c5070209e"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "dd34328dea922685e1e0f800d5a4c9380ad42d79b1ef2779668c0cee220f877f"
+      },
+      {
+        "second": 140,
+        "file": "review-140.png",
+        "sha256": "e8221a80428b2338c86ae39e551272612b1e5d3b4d156b999b2c63da62f9cc5a"
+      },
+      {
+        "second": 160,
+        "file": "review-160.png",
+        "sha256": "2e93addf3997c1ea5005a570559aa3f636c9a94ecb6f8bc3c4624fb166b4654d"
+      },
+      {
+        "second": 177,
+        "file": "review-177.png",
+        "sha256": "2d26c535643d2b4c25f8b4f1d81d0ee93debb4cc4e5fa3098c9869cd32d5b6ac"
+      }
+    ],
+    "sourceConflictNote": {
+      "attributionOnly": true,
+      "noChoiceMade": true,
+      "summary": "These notes preserve the source board's chemical symbols, charge signs, and formula formatting separately from the raw audio recognition. The periodic table is reproduced as it appears in the recording, not presented as a newly updated reference.",
+      "statements": [
+        {
+          "second": 60,
+          "text": "The source board boxes Ca in group 2 and writes Ca with a superscript 2+ charge. The narration describes calcium losing two electrons. In plain text the displayed ion can be written Ca^2+; the charge is not a subscript atom count."
+        },
+        {
+          "second": 100,
+          "text": "The source board boxes Br in group 17 and writes Br with a superscript 1- charge. The narration calls this the bromide anion and describes gaining one electron. The displayed ion is Br^- in plain-text notation."
+        },
+        {
+          "second": 177,
+          "text": "The final source formula is CaBr2, with the 2 displayed as a subscript after Br, alongside the separate Ca^2+ and Br^- ion labels. The narration explains two bromide ions for each calcium ion. Automatic audio text spells out the letters in capitals; this note records the board's case-sensitive symbols and subscript without altering the raw text."
+        }
+      ]
+    },
+    "reason": "All3complete unchanged turbo outputs read. IndependentEnglish p0.999814.10spreadframes inspected,fullsize60100177. Bothinternalcuts source-silence. Source ioniccharge/elementcase/subscript formatting recorded separately,rawunchanged. Periodic table attributed to recording ratherthan offered as updatedreference."
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "noChoiceMade": true,
+    "summary": "These notes preserve the source board's chemical symbols, charge signs, and formula formatting separately from the raw audio recognition. The periodic table is reproduced as it appears in the recording, not presented as a newly updated reference.",
+    "statements": [
+      {
+        "second": 60,
+        "text": "The source board boxes Ca in group 2 and writes Ca with a superscript 2+ charge. The narration describes calcium losing two electrons. In plain text the displayed ion can be written Ca^2+; the charge is not a subscript atom count."
+      },
+      {
+        "second": 100,
+        "text": "The source board boxes Br in group 17 and writes Br with a superscript 1- charge. The narration calls this the bromide anion and describes gaining one electron. The displayed ion is Br^- in plain-text notation."
+      },
+      {
+        "second": 177,
+        "text": "The final source formula is CaBr2, with the 2 displayed as a subscript after Br, alongside the separate Ca^2+ and Br^- ion labels. The narration explains two bromide ions for each calcium ion. Automatic audio text spells out the letters in capitals; this note records the board's case-sensitive symbols and subscript without altering the raw text."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "6c6e18dcd64b87f9ad1668f959042755b53353813385e842c22c480da0134c1c"
+  }
+}

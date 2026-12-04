@@ -1,0 +1,344 @@
+{
+  "id": "ZkINpY0PvLY",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/grade-4-science-pakistan-national-curriculum/xd6642c7f392cd435:forms-of-energy-and-energy-transfer/xd6642c7f392cd435:electrical-energy-and-its-transformation-into-other-forms-of-energy/v/complete-circuits",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/ZkINpY0PvLY.mp4/ZkINpY0PvLY.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-29T06:06:24.504973+00:00",
+  "audioDuration": 146.169625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 50000,
+      "text": "Complete Circuits \u2013 How Simple Electrical Systems Work Hello everyone. Have you ever used a flashlight and wondered how it lights up? It works only when electricity has a complete path to travel. Today we'll learn why simple electrical systems need an unbroken pathway. Let's look at what is a complete electrical pathway. A simple electrical system, like a flashlight, needs a complete circuit. A circuit is complete when electricity can flow from the battery, through the wires, into the bulb and back again. So a quick question. What happens when you turn on a flashlight? Correct. Electricity flows through a complete circuit to the bulb. If you guessed"
+    },
+    {
+      "startTime": 50000,
+      "endTime": 100000,
+      "text": "anything similar, that's also correct. Let's look at components of a simple system. A simple system may include battery, which is the source of electrical energy, wires, the pathway, bulb, uses the energy, and switch, opens and closes the circuit. When all parts are connected properly, the circuit works. Now let's look at open versus closed circuit. A closed circuit means the pathway is complete. Electricity can flow. An open circuit means the pathway is broken. Electricity cannot flow. If the switch is off, the circuit is open and the light stays off. If the switch is on, the circuit is closed and the bulb lights up. So another question. Why do you think a bulb"
+    },
+    {
+      "startTime": 100000,
+      "endTime": 146170,
+      "text": "won't glow if there is a break in the circuit. Correct! Because electricity cannot flow through broken path. If you guessed anything similar, that's also correct. Lastly, let's look at the flashlight example. In a flashlight, the battery provides energy. The switch completes or breaks the circuit. When the circuit is complete, the bulb lights up instantly. This shows that simple electrical systems need an unbroken pathway. Let's recap. A simple electrical system works only when the circuit is complete. A closed circuit lets electricity flow when an open circuit stops it. Flashlight, toys and many devices depend on a complete pathway to work."
+    }
+  ],
+  "manifestSha256": "85e8577ae90637850960ef9466979ee997a70312fe2ac5fbd57a6570ab323499",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "36307bd87603186e5f3fe0bdabd083ead6635e89eec5a50fb4dd7f92cd42be59",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "4995919103a1dcba8b04dd99f4bff378d59657bea8e602063c5241909d6b53b9",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "b831e71577417efe4a328e748a7596cbd715154787282269e04e577f00696d5b",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "ff20e49712514191f7fbde710a82d25d6d7db98830438a514e95e1dab8ac427e",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "c184f663561bbb26a7da5a1e1554e021573e4682dece6105affd4ba38e00c728",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "2e552831a6d7dfc2a72ac3af3475be00e7e197eeaf4420ce925997cd841c6aa9",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "5c56f53688bcbc07470273672dca15b23fb21795311f0516cf93998f790a4365",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": false,
+    "unusedAttempts": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "f929645e9fbf3e88c2784a2fc132e1f9c900149962be1067cd8242afdd6445fa"
+      },
+      {
+        "rawFile": "turbo-chunk-002.json",
+        "rawSha256": "93b4bd97e473102ef2c6f91f6bc41b362363e8fa6d9076cd887fd228e9807fc5"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "ZkINpY0PvLY",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/ZkINpY0PvLY.mp4/ZkINpY0PvLY.mp4",
+    "sourceVideoSha256": "e0393549ff9d3c7db57eb2130f01cb8edc7a5f0a5d51aed925bf665406574c52",
+    "checkedAt": "2026-11-29T06:06:24.504973+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "4995919103a1dcba8b04dd99f4bff378d59657bea8e602063c5241909d6b53b9",
+      "turbo-chunk-001.json": "ff20e49712514191f7fbde710a82d25d6d7db98830438a514e95e1dab8ac427e",
+      "medium-chunk-002.json": "2e552831a6d7dfc2a72ac3af3475be00e7e197eeaf4420ce925997cd841c6aa9"
+    },
+    "retainedTextSha256": "3b46e0a69e06eb0cc9a3049e9b0734817bf9d54a839dbd0991d9bb953122f898",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "7a4c8c0e03c7c45631734130734da7f5d3cceaf6c856752f973a3f7168f47fc8"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "827295450234f6bee7a87db105a342a348e857215da89e92f5abba0ffb9f434f"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "867e3d456ee1018f465afe959a5a770de7ed3f23c747aa6df4a963892652f4dd"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "c7255d940b29444365f4dff53d417d1d6f9503bdbb0f50f1e73eba2aeb7a92ac"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "8b7ce52b873a2634739752b0ecde122adbf56260e8f3957fbb633e5542198104"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "213665729f54b19604bfc653cef913d221768f5fa216c9f1c2c9a9f2c367dbf3"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "b2a2c844a77882e195eb9eabf3e9ed06092559488412b8b8a88e690500e4b876"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "9b25d74a19c5ce104333d5c771ef63a01dbfaee965b914010d9240f9530d9e33"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "04a88510e562b9f9e60a49861f8722f701b52058a796959940b3c065126968a2"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "dbf170bf8b080d369d23e1e2d23776efe3389af8d1c27a5cb8676f788151ec8a"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "5d759b5d200f28b89e54c10ef179e645a4235675c0a7d0351a4388238d26942b"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "842aa2ffc72cd86f4d846a9358cf0ea675f5ef272db458446cd0ddb40fb52cfc"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "82d19fdc19e15c7da935ea28a267956e2746869317fd1e7ddfdb45ef7353c6e2"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "448b6e24460bedf4638baf51c18c21631f2b6e448883a03b3922cf82aaad4327"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "6e665959f742e20b3a46f478e8ebae17222b8c26b06ab88b86ce5e3c94e1f7d4"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "d10f32317fb1b65fe266f440b7819707ccf278f8c1b5587203b31abc7c0dae66"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "53d6628cbd30feeb4515d738a486f8d63124ab438984baa895fb99d335f9f23a"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "5fa9bacd4e0af222249f0a505c05f68773d8faa44f49f8d6e78f7fd4439d3fd2"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "74bb374a0518eeddabfe8816022cee1ae1450fd2fb4a06893d3eed4baa7d8a8e"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "f4cdece3df896000e5b52cf7edc447391e6130c2b2f0e5e3e092b47de290cfb7"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "1530aa18b1511ed54dbba7744b0c868a54e00962be431bc8773476fd2689b2db"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "d50035740299eff4ef8545e86d80d492d1735168fa6ba9c58bb3466ffc015356"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "8bbaa594885edbb4e54a2c51d4b4baa1bfaf30a6a8a3fbfee768728642e6aa09"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "fd63142ca5baf0f126d8409f010353d39caf9b39166169fa3dd578f2dd733c37"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "b5db5ca02c63a1d3746449159e8d61c1361bc9c0269dc6a9df49712e8d349425"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "09e8fc256b5f4356554a29cc0b962fcdfa37eee01204ef140919a2d51e99da7c"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "80756f8d731103291040c016044b4e2544dabb792362b4acced2c7f4096166f8"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "aebb1b3d230181401caa7413f52118ff2b1f2c3c15b0227bb2fe8b5c976fa56b"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "654cfbeb338b94ec782b8cfac843970e1ce59abe430289e958f55644f32a46b3"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "b1405d71e2804001752a5da2fa0b50207e19790a05e81bfb29b627703eda69d2"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "1b2c20cd83c5d1ca7af5fc2c11152dd40c65c9dd2e862b7c6bd99a3d3a8a87d7"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "65a10b4a655e583cc70b4b651807d81f5f0a023436daf50076131a8324fc09b1"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "2b5ac12e2c58d36310904cea9d7b4c0178b40dcc8d36a6f9365d9adb57093b4d"
+      },
+      {
+        "second": 99,
+        "file": "review-099.png",
+        "sha256": "c7a04452d12d8e5c1aef4d004d14339b85831cb5462f6cbfc628cd7ecca64cee"
+      },
+      {
+        "second": 102,
+        "file": "review-102.png",
+        "sha256": "9c76fa136ded3e5dbabd5dd008737ca13fc3de888b70dcf2cce3bcd074115094"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "fd58177ac9ebd0c44f673c8b29ad46b54cf4bc27a2c93c3f3f70f13e58555587"
+      },
+      {
+        "second": 108,
+        "file": "review-108.png",
+        "sha256": "09d95286c23ebf93cfc05c0e5a4c677f5b00d02a9af3623efc58b21a9bcf00a8"
+      },
+      {
+        "second": 111,
+        "file": "review-111.png",
+        "sha256": "3084a9c289dea020c9cda0cd073dd275550a354ac374e93bdfa7155a4113dba6"
+      },
+      {
+        "second": 114,
+        "file": "review-114.png",
+        "sha256": "847c9ae78a40c484c2ac250f807a3c48d70cbe97a38902fc58d35764c913039d"
+      },
+      {
+        "second": 117,
+        "file": "review-117.png",
+        "sha256": "7419bedf7f70816e17165e2e5c8769d5574701c46773dd8c8c4513f7da9b919f"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "cf961999e5d5eec36fac95f33e8a55f808c0124a47756efbbe260c707b4cc280"
+      },
+      {
+        "second": 123,
+        "file": "review-123.png",
+        "sha256": "ad1f712b9484c1d6a34c4aeabb4da1bed54dca2be1b4f1cce31ad90ed9718a4c"
+      },
+      {
+        "second": 126,
+        "file": "review-126.png",
+        "sha256": "669c4cc760238fdfae88a255cb37a231e8823be49e1f0c3cbed5776a6d264a83"
+      },
+      {
+        "second": 129,
+        "file": "review-129.png",
+        "sha256": "b23de1d868faa38f7fd397dff276bb034d2ce221d5d8cacd5612c40496a50b54"
+      },
+      {
+        "second": 132,
+        "file": "review-132.png",
+        "sha256": "538da06c06a20540559bded06920ef2139b8273c8447e51d69f373f588007bf8"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "470d514f37bc2577a9105a88e776cf47039e5b484f81cb9fdb879eb5b163b41c"
+      },
+      {
+        "second": 138,
+        "file": "review-138.png",
+        "sha256": "ac49343c803a140f9dcade63e7061d0e408e684d624717a7b5ea6f97d719eb23"
+      },
+      {
+        "second": 141,
+        "file": "review-141.png",
+        "sha256": "b0bca162dbb9a43ee68ec07eec986eae2292b7ed5f27a49278a39ac7dbbf66c1"
+      },
+      {
+        "second": 144,
+        "file": "review-144.png",
+        "sha256": "858560aba84631d09eaf8b8f729690f11126011570f68149549caff647ce35af"
+      }
+    ],
+    "reason": "Full 146.169625-second source and all three windows independently rendered and compared. Complete unchanged medium0/turbo1/medium2 preserve the entire explanation, circuit components, open/closed states, all negations, flashlight example, questions and recap. At the 100-second cut turbo1 retains bulb and final window begins won't; a separate 97-103-second source excerpt confirms a bulb won't glow, with no missing word or silent splice. Raw whole windows retained, no patches. Unused turbo0 adds anything at the boundary and turbo2 garbles Correct, both retained as alternatives. Forty-nine source frames at three-second intervals inspected, including circuit diagrams, open/closed switch states, questions and flashlight/recap. No corrections or source note required."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "3b46e0a69e06eb0cc9a3049e9b0734817bf9d54a839dbd0991d9bb953122f898"
+  }
+}

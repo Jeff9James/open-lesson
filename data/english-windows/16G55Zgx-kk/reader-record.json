@@ -1,0 +1,213 @@
+{
+  "id": "16G55Zgx-kk",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/mr-class-10/x5cfe2ca097f0f62c:quadratic-equations/x5cfe2ca097f0f62c:solution-of-a-quadratic-equation-by-completing-the-square/v/worked-example-completing-the-square-leading-coefficient-1-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/16G55Zgx-kk.mp4/16G55Zgx-kk.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T09:53:25.473306+00:00",
+  "audioDuration": 320.1799375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 58614,
+      "text": "We're asked to complete the square to solve 4x^2 + 40x - 300 = 0. So let me just rewrite it. 4x^2 + 40x - 300 = 0. Just as a first step here, I don't like having this 4 out front as a coefficient on the x^2 term. I'd prefer if that was a 1. So let's divide both sides of this equation by 4. So let's just divide everything by 4. So this divided by 4, this divided by 4, that divided by 4, and the 0 divided by 4. Just dividing both sides by 4. So this will simplify to x^2 + 10x. And I can obviously do that. Because as long as whatever I do to the left hand side, I also do to the right hand side. That will make the equality continue to be valid. So that's why I can do that. So 40 divided by 4 is 10x. And then 300 divided by 4 is 75. Let me verify that."
+    },
+    {
+      "startTime": 58614,
+      "endTime": 119591,
+      "text": "4 goes into 37 times. 7 times 4 is 28. You subtract, you get a remainder of 2. Bring down the 0. 4 goes into 25 times. 5 times 4 is 20. Subtract 0. So it goes 75 times. This is minus 75 is equal to 0. And right when you look at this, just the way it's written, you might try to factor this in some way. But it's pretty clear this is not a complete square or this is not a perfect square trinomial. Because if you look at this term right here, this 10, half of this 10 is 5. And 5 squared is 25. And 25 is not 75. So this is not a perfect square. So what we want to do is somehow turn whatever we have on the left hand side into a perfect square. And I'm going to start out by kind of getting the 75 out of the way. You'll sometimes see it where people leave the 75 on the left hand side. I'm going to put it on the right hand side just so it kind of clears things up a little bit. I'm going to put 75 to both sides to get rid of the 75 from the left hand side of the equation. And so we get..."
+    },
+    {
+      "startTime": 119591,
+      "endTime": 180081,
+      "text": "x^2 + 10x and then -75 + 75. Those cancel out. And I'm going to leave some space here because we're going to add something here to complete the square that is equal to 75. So all I did is add 75 to both sides of this equation. Now, in this step, this is really the meat of completing the square. I want to add something to both sides of this equation. I can't add to only one side of the equation. So I want to add something to both sides of this equation so that this left hand side becomes a perfect square. And the way we can do that, and we saw this in the last video where we constructed a perfect square, is that this expression on the left hand side will be a perfect square if we have a constant term that is the square of half of the coefficient on the first degree term. So the coefficient here is 10, half of 10 is 5. 5 squared is 25. So I'm going to add 25 to the left hand side. And of course, in order to maintain the equality, anything I do to the left hand side, I also have to do to the right hand side."
+    },
+    {
+      "startTime": 180081,
+      "endTime": 239380,
+      "text": "and now we see that this is a perfect square we say hey what two numbers if I add them I get 10 and when I multiply them I get 25 well that's five and five so when we factor this what we see on the left hand side simplifies to X plus five squared X plus five times X plus five and you can look at the videos on factoring if you find that confusing or you could look at the last video on constructing perfect square trinomials I encourage you to square this and see that you get exactly this and this will be equal to 75 plus 25 which is equal to 100 and so now we're saying that something squared is equal to 100 so really this is something right over here if I say something squared is equal to 100 that means that that something is one of the square roots of 100 and we know that 100 has two square roots it has positive 10 and it has negative 10 so we could say that X plus 5 the something that we were squaring that must be one one of the square roots of 100. So that must be equal to the plus or minus"
+    },
+    {
+      "startTime": 239380,
+      "endTime": 298778,
+      "text": "Square root of 100, or plus or minus 10. Or we could separate it out. We could say that x plus 5 is equal to 10. Or x plus 5 is equal to negative 10. On this side right here, I can just subtract 5 from both sides of this equation. And I would get, I'll just write it out. Subtracting 5 from both sides, I get x is equal to 5. And over here, I could subtract 5 from both sides again. I subtracted 5 in both cases. Subtract 5 again, and I get x is equal to negative 15. So those are my two solutions that I got to solve this equation. We can verify that they actually work. And I'll do that in blue. So let's try with 5. I'll just do one of them. I'll leave the other one for you to verify that it works. So 4 times x squared, 4 times 25, plus 40 times, 5 minus 300."
+    },
+    {
+      "startTime": 298778,
+      "endTime": 320180,
+      "text": "needs to be equal to zero. 4 times 25 is 100, 40 times 5 is 200. We're going to subtract that 300. 100 plus 200 minus 300, that definitely equals zero. So x equals 5 worked. And I think you'll find that x equals negative 15 will also work when you substitute it into this right over here."
+    }
+  ],
+  "manifestSha256": "0af7a465a8db50d3c087b8c029f2c4bc516aba52f38e373e1cbd85e1ad9ea120",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "a32fe81f680b435dd25b45828397b34415bcabeeff296635659b00173ae10595",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "f82777609670302be5de614c3ac160868a07d18f499b0df1080e611fbf1d4867",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "dc6950ada050fe1ebc2b618a8091d98b542078e34f4c3b1fdffad37a826fa016"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "e9d219806a2eba10682740da8c6c2278182db1110d03522f94b1cc32537301bc",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "3f8fa016f8aedb4c27fc270d121a31a040b42f3e8fe861d55f6caa9db158bfe8"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "a1631a8a072a5ff24a6e89bd79119dd6a07d814526c4928ae6dfecd3861d1b9b",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "e5ecf487d489df343846769b9382ba8a248eaed41c9536df287730075a4bda5c"
+      },
+      {
+        "rawFile": "medium-chunk-003.json",
+        "rawSha256": "5120df6cee3ab956f2deccf7ca82eadb524c8f294d370d489882362d9313524a",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "4e5123e08dd9cc780a5840d7a72d5d0fc3cec917e405eb0e42f231e2413b8721"
+      },
+      {
+        "rawFile": "medium-chunk-004.json",
+        "rawSha256": "152b00a7f7a6d71fd4143deb32fd028f8977969de18b58bf75c9db6ddeb75d64",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "2e8131656c745fbdfb7ed4ed394309d03cf55f2e85e1ea4ea2c7f8bbf8a04340"
+      },
+      {
+        "rawFile": "medium-chunk-005.json",
+        "rawSha256": "ddc1a722c3c5f8ae63afccaee768ba4e69342491b4d7ac40253c4006ab934f78",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "39bad57f9aaaf3b0cb8efa6fe73dcab915fd4c10f48f6e5e8d210fd6cf7cf44a"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "c995fdee8c43585c18e546874d42234c6e6b7053629c7915dc99eeec155653ee",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "16G55Zgx-kk",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/16G55Zgx-kk.mp4/16G55Zgx-kk.mp4",
+    "sourceVideoSha256": "871859653b6bacd1d85dcf395f084edd9603de93771a1cfc835b0ddc8c01d1f4",
+    "checkedAt": "2026-11-25T09:53:25.465349+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "f82777609670302be5de614c3ac160868a07d18f499b0df1080e611fbf1d4867",
+      "medium-chunk-001.json": "e9d219806a2eba10682740da8c6c2278182db1110d03522f94b1cc32537301bc",
+      "medium-chunk-002.json": "a1631a8a072a5ff24a6e89bd79119dd6a07d814526c4928ae6dfecd3861d1b9b",
+      "medium-chunk-003.json": "5120df6cee3ab956f2deccf7ca82eadb524c8f294d370d489882362d9313524a",
+      "medium-chunk-004.json": "152b00a7f7a6d71fd4143deb32fd028f8977969de18b58bf75c9db6ddeb75d64",
+      "medium-chunk-005.json": "ddc1a722c3c5f8ae63afccaee768ba4e69342491b4d7ac40253c4006ab934f78"
+    },
+    "retainedTextSha256": "83c8706b23fb270a5d40a97206bd312c2758beaecabb10e02bcf8dbb81db7f92",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "cda95b2bb04afc32382adb73199a3cc62093f69283d9814169ea127f84e39a73"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "48af3ed504ae573c18b605a74c8f49b61188ea5feadf4cc355026a7f9fb07079"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "ae40aa7ac460e8f576887d9030df3ac21274f722c31f71fa117282df0c44e919"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "3fa46e9effec436e04fa402663e4ca49cbc82e7dfaecf3e902b58e3208dfce71"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "a051d07d3d917fc2c96db3ab8c2572841ccdbb3bd86524cc93764622dcdcc6c0"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "40fb0076e55dce1c5c9de39dcf0228e07791a5f311129279474a6003841c7605"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "e1a199ed6970d76e15660517fe92ac862cf031e2e221cfe9b1c9794b4213f2d3"
+      },
+      {
+        "second": 210,
+        "file": "review-210.png",
+        "sha256": "54f45b8f3b2b8a3e5cd077091ebcd7a0e846225e9cce08dd0e2cdf56fb09dfe8"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "c58169960df1e033f02725faa56ceed95521f4c1438971cc90024131302ddfe4"
+      },
+      {
+        "second": 270,
+        "file": "review-270.png",
+        "sha256": "2b4a5be56165a7630d09fba85e3e904bebbab117b3e81ab77cc23e58a102370f"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "3a7785c6c76d8935d4b2c1b7c156883e45c9cf66df1773e42b92ec1c431171f3"
+      },
+      {
+        "second": 319,
+        "file": "review-319.png",
+        "sha256": "67a2b4845971f97e521b9618c75e8a795180857a3c94133d53d5eed21468ae3b"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 90,
+        "text": "The source long division shows 300 divided by 4 equals 75, and the reduced equation is x squared plus 10x minus 75 equals zero. The raw spoken-number spacing in the independent window is retained unchanged."
+      },
+      {
+        "second": 240,
+        "text": "The source adds 25 to both sides, producing x squared plus 10x plus 25 equals 100, then factors the left side as (x + 5) squared."
+      },
+      {
+        "second": 300,
+        "text": "The source separates x + 5 = 10 and x + 5 = -10, giving x = 5 and x = -15."
+      }
+    ],
+    "reason": "English independent detection p0.999915. All6whole unchanged medium.en windows read after original-model courtesy tail.12spread sourceframes inspected with fullsize90,210,240,270,300. All5internal boundaries source-silence based. Original raw retainedunused. Existing frame-cited notes clarify written division,completed square,and both solutions without raw edits."
+  },
+  "boardCorrections": [
+    {
+      "second": 90,
+      "text": "The source long division shows 300 divided by 4 equals 75, and the reduced equation is x squared plus 10x minus 75 equals zero. The raw spoken-number spacing in the independent window is retained unchanged."
+    },
+    {
+      "second": 240,
+      "text": "The source adds 25 to both sides, producing x squared plus 10x plus 25 equals 100, then factors the left side as (x + 5) squared."
+    },
+    {
+      "second": 300,
+      "text": "The source separates x + 5 = 10 and x + 5 = -10, giving x = 5 and x = -15."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "83c8706b23fb270a5d40a97206bd312c2758beaecabb10e02bcf8dbb81db7f92"
+  }
+}

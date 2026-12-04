@@ -1,0 +1,131 @@
+{
+  "id": "GrQ1K_YSdio",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-12-tg/x6469e28db15923ec:differential-equations/x6469e28db15923ec:solving-differential-equations/v/identifying-separable-equations-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/GrQ1K_YSdio.mp4/GrQ1K_YSdio.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-23T19:47:51.068967+00:00",
+  "audioDuration": 227.968,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 57436,
+      "text": "Which of the differential equations are separable? And I encourage you to pause this video and see which of these are actually separable. Now, the way that I approach this is I try to solve for the derivative. And if when I solve for the derivative, if I get dy over dx is equal to some function of y times some other function of x, then I say, okay, this is separable. Because I could rewrite this as I could divide both sides by g of y, and I get 1 over g of y, which is itself a function of y times dy is equal to h of x dx. You would go from this first equation to the second equation just by dividing both sides by g of y and multiplying both sides by dx. And then it's clear you have a separable equation, you can integrate both sides. But the key is, let's solve for the derivative and see if we can put this in a form where we have the product of a function of y times a function of x. So let's do it with this first one here. So let's see if I subtract y from both sides, I'm just trying to solve for the derivative of y with respect to x."
+    },
+    {
+      "startTime": 57436,
+      "endTime": 117470,
+      "text": "I'm going to get x times, I'll write y' is the derivative of y with respect to x is equal to 3 minus y. So I subtracted y from both sides. Let's see if I divide both sides by x, I'm going to get the derivative of y with respect to x is equal to, actually I'm going to write it this way. I'm going to write it 3 minus y times 1 over x. And so it's clear I'm able to write the derivative as a product of a function of y and a function of x. So this indeed is separable. And I could show you, I could multiply both sides by dx and I could divide both sides by 3 minus y now and I would get 1 over 3 minus y. dy is equal to 1 over x dx. So clearly this one right over here is separable. Now let's do the second one and I'm going to just do the same technique. I'll do it in a slightly different color so we don't get all of our math all jumbled together. So in this second one, let's see if I subtract the 2x, the 2y from both sides. So actually let me just do, whoops, let me do a couple things at once. I'm going to subtract 2x from both sides. I'm going to subtract 2y from both sides."
+    },
+    {
+      "startTime": 117470,
+      "endTime": 180034,
+      "text": "So I'm going to subtract 2y from both sides. I'm going to add 1 to both sides. So I'm going to add 1 to both sides. And then what am I going to get if I do that? This is going to be 0. This is going to be 0. This is going to be 0. I'm going to have 2 times the derivative of y with respect to x is equal to negative 2x minus 2y plus 1. And now see, I can divide everything by 2. I would get the derivative of y with respect to x is equal to. And actually, yeah, I would get, I'm just going to divide by 2. So I'm going to get negative x minus y. And then I'm going to get plus 1 half. So it's not obvious to me how I can write this as a product of a function of x and a function of y. So this one does not feel, this one right over here is not separable. I don't know how to write this as a function of x times a function of y. So this one, I'm not going to, I'm going to say is not separable. Now this one, they've already written it for us as a function of x times a function of y. So this one is clearly separable right over here. And if you want me to do the separating, I can rewrite this as..."
+    },
+    {
+      "startTime": 180034,
+      "endTime": 227968,
+      "text": "Well, this is dy over dx. If I multiply both sides by dx and divide both sides by this right over here, I would get 1 over y squared plus ydy is equal to x squared plus x dx. So clearly separable. All right. Now, this last choice, this is interesting. They've essentially distributed the derivative right over here. So let's see if we were to unfactor the derivative. I'm just going to solve for dy over dx. I'm going to get dy over dx times x plus y x plus y is equal to x. Now, if I were to divide both sides by x plus y, I'm going to get dy over dx is equal to x over x plus y. And here my algebraic toolkit of how do I separate x and y, so I can write this as a function of x times a function of y, not obvious to me here. So this one is not separable. So only the first one and the third one."
+    }
+  ],
+  "manifestSha256": "fff6c3117e302ece84840c41bfe69d2923fc19d08e266d0494af278778de6930",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "d17cfb4f8945bde179f429db0c9b4e6dab221fb262088124efe63b1562027bd8",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "fc646292b88ace384742caec144f19070081654c2f84d4bfd64a3ffc8e08b35d",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "463b50911babd87ec7ed141d91dca11ab0bf2e9b0dae929543183d1d70010e9d"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "1dac0f9d0be1bc6c250d5b47bc662f7d47773c0051e5da227378caf5fd471563",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "bddd0ce62fd5048e6596b65e66b23a9663ee62591544195b12ea21f9ec070a1e"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "f3e70217c015c56d0d4573eef93164133db904605103ff75ac4dcc896d4a9666",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "0a4a40802ff29f9cf28c803a4810487e263782c025cb7d1826a550c8a4179903"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "f3fa248268b39eeaf8a8425d52278649cb7f46426f5ae1dafb0315fc41d48f7e",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "162d673f6f891f1e53231e1b21c686aff3900f8c9ee8f6bc0dbe49729730b915"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "GrQ1K_YSdio",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/GrQ1K_YSdio.mp4/GrQ1K_YSdio.mp4",
+    "sourceVideoSha256": "e024bb12f31acccf21cca010a4ef528a4a348a7d6e18eb1bc82f06fb2b5839be",
+    "checkedAt": "2026-11-23T19:47:51.061073+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "fc646292b88ace384742caec144f19070081654c2f84d4bfd64a3ffc8e08b35d",
+      "local-chunk-001.json": "1dac0f9d0be1bc6c250d5b47bc662f7d47773c0051e5da227378caf5fd471563",
+      "local-chunk-002.json": "f3e70217c015c56d0d4573eef93164133db904605103ff75ac4dcc896d4a9666",
+      "local-chunk-003.json": "f3fa248268b39eeaf8a8425d52278649cb7f46426f5ae1dafb0315fc41d48f7e"
+    },
+    "retainedTextSha256": "900a268455df17944cd23235b8a86471968a54bf9ce276bb153f11642e7a4a38",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "6952460790fe3a7fd273577e8164fc8640a19b46c057b4fa45b35ce5d13fdfbc"
+      },
+      {
+        "second": 55,
+        "file": "review-55.png",
+        "sha256": "4104449b60645b254c29e5ed4622f68a471216e1d3940359fcea0b421d19e5bb"
+      },
+      {
+        "second": 110,
+        "file": "review-110.png",
+        "sha256": "0c0892a66c6d19d33aba1b65a56f22be126a0eda0e7f530b6468ce1270e1945d"
+      },
+      {
+        "second": 170,
+        "file": "review-170.png",
+        "sha256": "a623f1e5aa9a9ad3f39091843b49751a80b0c68785fb67e1f515e56026b6264f"
+      },
+      {
+        "second": 225,
+        "file": "review-225.png",
+        "sha256": "a48b88fa6f6102ffb9eff00bb6098dcf02770cd1600ddf67f4960eb1dc316061"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 225,
+        "text": "The source board marks the first and third choices. For the first it displays dy/dx = (3 \u2212 y)/x and (1/(3 \u2212 y)) dy = (1/x) dx. For the second it displays dy/dx = \u2212x \u2212 y + 1/2. For the third it displays (1/(y\u00b2 + y)) dy = (x\u00b2 + x) dx. For the fourth it displays (dy/dx)(x + y) = x and dy/dx = x/(x + y). These are the visible selections and formulas, not added reasoning or changes to the raw generated wording."
+      }
+    ],
+    "reason": "Read all four complete English outputs covering227.968seconds. Inspected five source frames and enlarged225second final board. Every raw word and window boundary remains unchanged, including repeated phrases. Separate board note records only displayed selections and formulas. No proof added."
+  },
+  "boardCorrections": [
+    {
+      "second": 225,
+      "text": "The source board marks the first and third choices. For the first it displays dy/dx = (3 \u2212 y)/x and (1/(3 \u2212 y)) dy = (1/x) dx. For the second it displays dy/dx = \u2212x \u2212 y + 1/2. For the third it displays (1/(y\u00b2 + y)) dy = (x\u00b2 + x) dx. For the fourth it displays (dy/dx)(x + y) = x and dy/dx = x/(x + y). These are the visible selections and formulas, not added reasoning or changes to the raw generated wording."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "900a268455df17944cd23235b8a86471968a54bf9ce276bb153f11642e7a4a38"
+  }
+}

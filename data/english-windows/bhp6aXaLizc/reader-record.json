@@ -1,0 +1,148 @@
+{
+  "id": "bhp6aXaLizc",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/revision-term-1-ncert-math-class-12/x6a634f0b79812b7f:week-1/x6a634f0b79812b7f:matrices/v/multiplying-a-matrix-by-a-matrix-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/bhp6aXaLizc.mp4/bhp6aXaLizc.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-23T23:23:17.337309+00:00",
+  "audioDuration": 257.8111875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60362,
+      "text": "We're given two matrices over here, matrix E and matrix D. And they ask us, what is ED? Which is another way of saying what is the product of matrix E and matrix D. Just so I remember what I'm doing, let me copy and paste this. And then I'm going to get out my little scratch pad. So let me paste that over here. So we have all the information we needed. And so let's try to work this out. So matrix E times matrix D, which is equal to matrix E is all of this business. So it is 0, 3, 5, 5, 5, 2 times matrix D, which is all of this. So we're going to multiply it times 3, 3, 4, 4, negative 2, negative 2. Now the first thing that we have to check is whether this is even a valid operation. Now the matrix multiplication is a human defined operation that just happens. In fact, all operations are different. That happened to have neat properties. Now the way that us humans have defined matrix multiplication, it only works when we're multiplying"
+    },
+    {
+      "startTime": 60362,
+      "endTime": 118938,
+      "text": "are two matrices. So this right over here has two rows and three columns. So it's a 2 by 3 matrix, and this has three rows and two columns, it's 3 by 2. This only works, we could only multiply this matrix times this matrix, if the number of columns on this matrix is equal to the number of rows on this matrix. And in this situation it is, so I can actually multiply them. If these two numbers weren't equal, if the number of columns here were not equal to the number of rows here, then this would not be a valid operation, at least the way that we have defined matrix multiplication. The other thing you always have to remember is that E times D is not always the same thing as D times E. Order matters when you're multiplying matrices. It doesn't matter if you're multiplying regular numbers, but it matters for matrices. But let's actually work this out. So what we're going to get is actually going to be a 2 by 2 matrix, but I'm going to create some space here, because we're going to have to do some..."
+    },
+    {
+      "startTime": 118938,
+      "endTime": 180529,
+      "text": "computation. So this is going to be equal to, I'm going to make a huge 2 by 2 matrix here. So the way we get the top left entry, the top left entry is essentially going to be this row times this product. If you view them each as vectors, and you have some familiarity with the dot product, we're essentially going to take the dot product of that and that. And if you have no idea what that is, I'm about to show you. This entry is going to be 0 times 3 plus 3 times 3 plus 5 times 4. So that is the top left entry. And I already see that I'm going to run out of space here. So let me move this over to the right some space. So I have some breathing room. Now we can do the top right entry. This was the top left. Now we're going to do the top right. So the top right entry is going to be this row times this column. Notice the entry is getting the row from the first matrix and the column from the second one. That's kind of determining its position."
+    },
+    {
+      "startTime": 180529,
+      "endTime": 241815,
+      "text": "So once again is going to be 0 times 4 plus 3 times negative 2 plus 5 times negative 2. And we keep going. The bottom left entry is going to be this row, the second row here times the first column here. So it's 5 times 3 plus 5 times 3 plus 2 times 4. And we're almost done. We just need to multiply or take the dot product of this row with this column right over here. So it's going to be 5 times 4 plus 5 times negative 2 plus 2 times negative 2. And so this is going to be equal to, and we could just evaluate this now. Let's see. 0 times 3 is 0. This is 9 plus 20. This is 29. This all simplified to 29. All of this is 0. This is negative 6. And then this is minus 10. So this all simplifies to negative 16. This right over here, it's 15 plus 15, which is 30 plus 8. So this is 38. And then finally, this is 20 minus 10 minus 4."
+    },
+    {
+      "startTime": 241815,
+      "endTime": 257811,
+      "text": "So this is going to be 6. So this is all going to simplify to 6. So this all became 29, negative 16, 38 and 6. Let's check our answer and we got it right."
+    }
+  ],
+  "manifestSha256": "813f6d15ecf00622bef6c392ba567aa090ec769fb0d8249ff75ac0c65136ede1",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "6d8bd3bc9be540d4511cbe41b1399ffee050cf9e6bb2a04014777f737fc554ae",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "dc38e7781082b26c347ea394dca94a60d95bb3541324d5ca4577217796b4a2f3",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "6f52b7930894e8d0e6d65a42520eb9f062a65253eecf0e8bf525ff1f010c4bab"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "c030148296ce53084519b6ad2426409030d8632b38947753136ebcecc9c41411",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "b34c99c402c46d4eea7565b956d5fcfdc160694a83c0028be6e989b5b8213d47"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "8feac72b98db69b26392aaca69108ce5583b501a57d06fb251c73130bd4ed7f8",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "57fe0b24aef8d53066cdbdfcde85c598996483411a04b0336cfbbc7f2183433a"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "03a291468d4ead938366711f647ee1d05ee66fd6d5eb704f3745461b41501f30",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "bb3b402e49ab388c66407dfabeed2546e252f61634ec20699d99b2bb557f3e43"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "5dbe358613746f86ad40c2342b4637f6f03a222c2ab091d95ddc3f3ef13019cf",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "b9688c5094ebac5d0ccb65fa10aece3843e1f3175af3e7ebb0760e58bb80c174"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "bhp6aXaLizc",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/bhp6aXaLizc.mp4/bhp6aXaLizc.mp4",
+    "sourceVideoSha256": "f118bad8b037d0b63ca3c9b295b2f1128daaedc38e6005f31f09e1651465d365",
+    "checkedAt": "2026-11-23T23:23:17.328074+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "dc38e7781082b26c347ea394dca94a60d95bb3541324d5ca4577217796b4a2f3",
+      "local-chunk-001.json": "c030148296ce53084519b6ad2426409030d8632b38947753136ebcecc9c41411",
+      "local-chunk-002.json": "8feac72b98db69b26392aaca69108ce5583b501a57d06fb251c73130bd4ed7f8",
+      "local-chunk-003.json": "03a291468d4ead938366711f647ee1d05ee66fd6d5eb704f3745461b41501f30",
+      "local-chunk-004.json": "5dbe358613746f86ad40c2342b4637f6f03a222c2ab091d95ddc3f3ef13019cf"
+    },
+    "retainedTextSha256": "4465cda363d75d9ebf4837e9509ece47fc482762ae5595c5d9c89188078b079a",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "7c349c550ced140321fa0b84ab2dfd7e7d988e7173b621f01475713abbf252c5"
+      },
+      {
+        "second": 55,
+        "file": "review-55.png",
+        "sha256": "18cf446d313c6533f989a4639c1cc06d5983823f1dabf76477fd84123f4f7800"
+      },
+      {
+        "second": 115,
+        "file": "review-115.png",
+        "sha256": "9b6719203736a9d91b670eec60ff776e4565e73b5baba1600f3a6b2b9437c327"
+      },
+      {
+        "second": 175,
+        "file": "review-175.png",
+        "sha256": "29351573b8d8d415834ae0300df8385d6f006cff52d12e8bdb4977ef39978d9e"
+      },
+      {
+        "second": 235,
+        "file": "review-235.png",
+        "sha256": "8e80de461520157c9a7bb8f3067c6be473e434689ac125a81b7501eea428d1a7"
+      },
+      {
+        "second": 255,
+        "file": "review-255.png",
+        "sha256": "da032eefb75bceeb4b2054e6a3b928edb22375386fd188cd02a97ac87941cb34"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 255,
+        "text": "The source frame arranges E in rows as [0, 3, 5] and [5, 5, 2], and D in rows as [3, 4], [3, \u22122] and [4, \u22122]. The entered product ED has rows [29, \u221216] and [38, 6]. This records only the visible row layout and entries, separately from the raw generated speech, which lists the first D entries in a different order."
+      }
+    ],
+    "reason": "Read all five complete English outputs covering257.8111875seconds. Inspected six source frames and enlarged255second final answer screen. Separate frame-cited notation note records matrix row layouts and final entered product because initial raw D listing does not preserve row order. Every raw word and window interval stays unchanged. No mathematical repair added."
+  },
+  "boardCorrections": [
+    {
+      "second": 255,
+      "text": "The source frame arranges E in rows as [0, 3, 5] and [5, 5, 2], and D in rows as [3, 4], [3, \u22122] and [4, \u22122]. The entered product ED has rows [29, \u221216] and [38, 6]. This records only the visible row layout and entries, separately from the raw generated speech, which lists the first D entries in a different order."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "4465cda363d75d9ebf4837e9509ece47fc482762ae5595c5d9c89188078b079a"
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "id": "-7svp9WF5L4",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/up-class-11-physics/x3a9a44f124d01cf7:motion-in-a-plane/x3a9a44f124d01cf7:optimal-angle-for-a-projectile/v/optimal-angle-for-a-projectile-part-3-horizontal-distance-as-a-function-of-angle-and-speed-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-7svp9WF5L4.mp4/-7svp9WF5L4.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-23T14:45:13.585927+00:00",
+  "audioDuration": 126.208,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59337,
+      "text": "We now know how long the object is going to be in the air. So we're ready to figure out how far it's going to travel. So we can just go back to kind of the core formula. In all of really kinematics, all of kind of projectile motion or mechanical physical problems, distance is equal to rate times time. Now we're talking about the horizontal distance. So our distance is going to be equal to what's our rate in the horizontal direction. We care about horizontal distance traveled. So our rate needs to be the horizontal component of the velocity or the magnitude of the horizontal component of the velocity. And we figured that out in the first video. That is S cosine of theta. So let's write that down right here. So our rate is S cosine of theta. And how long will we be traveling at this horizontal speed? Well, we'll be going at that speed as long as we are in the air. So how long are we in the air? Well, we figured that out in the last one video. We're going to be in the air this long."
+    },
+    {
+      "startTime": 59337,
+      "endTime": 118916,
+      "text": "2s sin of theta divided by g. So the time is going to be 2s sin of theta over g. So the total distance we're going to travel, pretty straightforward, rate times time. It's just the product of these two things. And we could put all of the constants out front. So it's a little bit clearer that it's a function of theta. So we can write that the distance traveled, let me do that same green. The distance traveled as a function of theta is equal to, I'll do that in this blue. This s times 2s divided by g is, I'll do it in a neutral color actually. This s times 2s divided by g is 2 times s squared over g. So 2s squared over g times cosine of theta times sine of theta. So now we have a general function. You give me an angle that I'm going to shoot something off at, and you give me the magnitude of its velocity and you give me the acceleration of gravity."
+    },
+    {
+      "startTime": 118916,
+      "endTime": 126208,
+      "text": "I guess if we were on some other planet, who knows? And I will tell you exactly what the horizontal distance is."
+    }
+  ],
+  "manifestSha256": "dbf613b4d3cf95e328722b505b06f56c20e6623cd32358d41fe0d5ad16b60710",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "620d8fd348bbb2ac242efbeea8ca92efa75cc31c7de9385c244c98bcfa478051",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "80189f54408b076313e34d8987b208194e5b16bd606fcfcd41e81483e1d942b2",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "1a7cfdcf3e963b62641be924b1cbc976639c56b18e8ac214c4a4f66c1cc7e54b"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "1f2fb469cf23548804f117e9822fff2e9a1a19a33fac43523652ca6a8dbd0c3f",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "bb7a0bfaa9bdb3fc13711d54354ba99d775eb321021b1b770bfd4795329d6b9a"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "77e3fbf7c9394da1afa78298adbe604d354e717731a0b27a9d0c671a090c7d2a",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "e6acb75e8a12dd3f8027647892cc63d82291417c207456774aee3ba31c32d37b"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "file": "small-full.json",
+        "sha256": "4eed85b1340b5d56c6d80b371577b0bf0241ecf0e3aa8c0b29ce92a816b27c2c",
+        "reason": "Continuous smaller-model result omitted speech; not used"
+      },
+      {
+        "file": "small-full-beam5.json",
+        "sha256": "227f3f7ffae88862f7cb967dc1fef0bf39e87e87ebafec5f11c2d9f8547dd7c5",
+        "reason": "Continuous smaller-model result omitted speech; not used"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "-7svp9WF5L4",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-7svp9WF5L4.mp4/-7svp9WF5L4.mp4",
+    "sourceVideoSha256": "bd1f0df56f2c3cd59e749e03fba437fff18582f0da0ea7abe2c81d1761f76765",
+    "checkedAt": "2026-11-23T14:45:13.580611+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "80189f54408b076313e34d8987b208194e5b16bd606fcfcd41e81483e1d942b2",
+      "local-chunk-001.json": "1f2fb469cf23548804f117e9822fff2e9a1a19a33fac43523652ca6a8dbd0c3f",
+      "local-chunk-002.json": "77e3fbf7c9394da1afa78298adbe604d354e717731a0b27a9d0c671a090c7d2a"
+    },
+    "retainedTextSha256": "2d2509df9829440f1e82269d71d9206999408cb9537eb3219d1c700e9ad12e8e",
+    "frames": [
+      {
+        "second": 5,
+        "file": "review-5.png",
+        "sha256": "488f585f2c039edfdb6ae8efa5daef78a8f3a7ae12c3fd77cbee8d985f0ce613"
+      },
+      {
+        "second": 45,
+        "file": "review-45.png",
+        "sha256": "614724cf0f08028f3af841e01add5b56462fedde77ff4cb3a84d5389e984d50c"
+      },
+      {
+        "second": 65,
+        "file": "review-65.png",
+        "sha256": "1195812bf977a0bcce920190a5c073604f6663f98fa10b882c47159e1cb8463f"
+      },
+      {
+        "second": 100,
+        "file": "review-100.png",
+        "sha256": "676d045785da8f7fe8a8095029335e585aa693fbe1631407d3b789e826ece489"
+      },
+      {
+        "second": 123,
+        "file": "review-123.png",
+        "sha256": "be9504dc62a52e679066ccc9eaaa2188c87f5d5be37f01b2319faf0408e1ff51"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 65,
+        "text": "The source board displays the horizontal rate s cos \u03b8 and the time in air 2s sin \u03b8 / g. Here s is the speed symbol and \u03b8 is the angle. This notation is read from the board, not inserted into the unchanged generated text."
+      },
+      {
+        "second": 123,
+        "text": "The final source-board expression is d(\u03b8) = (2s\u00b2 / g) cos \u03b8 sin \u03b8. The preceding written product is s cos \u03b8 \u00d7 (2s sin \u03b8 / g). The letter s and its square are speed notation, not a time unit."
+      }
+    ],
+    "reason": "Read every selected local English output and inspected five spread source frames plus enlarged final frame. Full quantized runs were interrupted; smaller continuous runs omitted speech. None of those partial or omitted outputs is used. Each complete 60-second-or-shorter decoder output is unchanged, including boundary breaks. Source board confirms displayed rate, time and final expression only."
+  },
+  "boardCorrections": [
+    {
+      "second": 65,
+      "text": "The source board displays the horizontal rate s cos \u03b8 and the time in air 2s sin \u03b8 / g. Here s is the speed symbol and \u03b8 is the angle. This notation is read from the board, not inserted into the unchanged generated text."
+    },
+    {
+      "second": 123,
+      "text": "The final source-board expression is d(\u03b8) = (2s\u00b2 / g) cos \u03b8 sin \u03b8. The preceding written product is s cos \u03b8 \u00d7 (2s sin \u03b8 / g). The letter s and its square are speed notation, not a time unit."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "2d2509df9829440f1e82269d71d9206999408cb9537eb3219d1c700e9ad12e8e"
+  }
+}

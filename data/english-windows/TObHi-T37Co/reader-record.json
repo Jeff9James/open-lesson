@@ -1,0 +1,303 @@
+{
+  "id": "TObHi-T37Co",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/revision-term-1-ncert-math-class-12/x6a634f0b79812b7f:week-2/x6a634f0b79812b7f:applications-of-derivatives/v/minimizing-sum-of-squares-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/TObHi-T37Co.mp4/TObHi-T37Co.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T22:48:12.899314+00:00",
+  "audioDuration": 418.2186875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 28505,
+      "text": "We are being asked, what is the smallest, this is a little typo here, what is the smallest possible sum of squares of two numbers if their product is negative 16? So let's say that these two numbers are x and y. So how could we define the sum of the squares of the two numbers? So I'll just call that the sum of the squares, s for sum of the squares, and it would just be equal to x squared plus y squared. And this is what we want to minimize, we want to minimize s. Now,"
+    },
+    {
+      "startTime": 28505,
+      "endTime": 60839,
+      "text": "Right now, S is expressed as a function of X and Y. We don't know how to minimize with respect to two variables, so we have to get this in terms of only one variable. And lucky for us, they give us another piece of information. Their product is negative 16. So X times Y is equal to negative 16. So let's say we wanted this expression right over here only in terms of X. Well, then we can figure out what Y is in terms of X and then substitute. So let's do that right over here. If we divide both sides by x, we get y is equal to negative 16 over x."
+    },
+    {
+      "startTime": 60839,
+      "endTime": 88580,
+      "text": "And so let's replace our y in this expression with -16/x. So then we would get our sum of squares as a function of x is going to be equal to x squared plus y squared. y is -16/x. And then that's what we will now square. So this is equal to x squared plus, what is this? 256/x squared. Or we could write that as 256x to the -2 power. That is the sum of our squares that we now want to minimize."
+    },
+    {
+      "startTime": 88580,
+      "endTime": 121129,
+      "text": "Well, to minimize this, we would want to look at the critical points of this, which is where the derivative is either zero or undefined and see whether those critical points are possibly a minimum or a maximum point. They don't have to be, but those are the ones if we have a minimum or a maximum point, they're going to be one of the critical points. So let's take the derivative. So the derivative S prime, let me do this in a different color. S prime of X. I'll do it right over here actually. the derivative s prime of x"
+    },
+    {
+      "startTime": 121129,
+      "endTime": 149357,
+      "text": "With respect to x is going to be equal to 2x times negative 2 times 2x plus 256 times negative 2. So that's minus 512x to the negative 3 power. Now, this is going to be undefined when x is equal to 0. But if x is equal to 0, then y is undefined. So this whole thing breaks down. So that isn't a useful critical point. x equals 0. So let's think about any other ones. Well, it's defined everywhere else."
+    },
+    {
+      "startTime": 149357,
+      "endTime": 179410,
+      "text": "So let's think about where the derivative is equal to 0. So when does this thing equal 0? So when does 2x minus 500 12x to the negative 3 equal 0? Well, we can add 512x to the negative 3 to both sides. So you get 2x is equal to 512x to the negative third power. We can multiply both sides times x to the third power. So all the x's go away on the right hand side. So you get 2x to the fourth"
+    },
+    {
+      "startTime": 179410,
+      "endTime": 208250,
+      "text": "is equal to 512. We can divide both sides by 2 and you get x to the fourth power is equal to 256. And so what is the fourth root of 256? Well we could take the square root of both sides just to help us here. So let's see. So it's going to be x squared is going to be equal to 256 is 16 squared. So this is 16. This is going to be x squared is equal to 16 or x is equal to 4."
+    },
+    {
+      "startTime": 208250,
+      "endTime": 240231,
+      "text": "Now that's our only critical point we have. So that's probably the x value that minimizes our sum of squares right over here. But let's make sure it's a minimum value. And to do that, we can just do our second derivative test. So let's figure out, let's take the second derivative s prime prime of x and figure out if we are concave upwards or downwards when x is equal to 4. So s prime prime of x is going to be equal to 2. And then we're going to have negative 3 times negative 500 times."
+    },
+    {
+      "startTime": 240231,
+      "endTime": 270055,
+      "text": "12. So I'll just write that as plus 3 times 512. That's going to be 1536. Is that right? Yeah, 3 times 500 is 1500. 3 times 12 is 36 x to the negative 4 power. And this thing right over here is actually going to be positive for any xx to the negative 4. Even if the negative x value, that's going to be positive. Everything else is positive. This thing is always positive. So,"
+    },
+    {
+      "startTime": 270055,
+      "endTime": 300265,
+      "text": "We are always in a concave upwards situation. Concave upwards means that our graph might look something like that. Actually, I don't want to draw the little squiggle. It might look something like that. And you see, there's a reason why the second derivative implies concave upwards. A second derivative positive means that our derivative is constantly increasing. So the derivative is constantly increasing. It's negative, less negative, even less negative. Let me do it in a different color."
+    },
+    {
+      "startTime": 300265,
+      "endTime": 329731,
+      "text": "you see it's negative, less negative, even less negative, zero positive, more positive. So it's increasing over the entire place. So if you have a critical point where the derivative is equal to zero, so the slope is equal to zero, and it's concave upwards, you see pretty clearly that we have minimized the function. So what is y going to be equal to? We actually don't even have to figure out what y has to be equal to in order to minimize the"
+    },
+    {
+      "startTime": 329731,
+      "endTime": 359861,
+      "text": "the sum of squares, we could just put it back into this. But just for fun, we see that y would be negative 16 over x. So y would be equal to negative 4. And we could just figure out now what our sum of squares is. Our minimum sum of squares is going to be equal to 4 squared, which is 16 plus negative 4 squared, plus another 16, which is equal to 32. Now I know some of you might be thinking, hey, I could have done this without calculus. I could have just tried out numbers whose product is negative of 16."
+    },
+    {
+      "startTime": 359861,
+      "endTime": 389478,
+      "text": "And I probably would have tried out 4 and negative 4 in not too much time. And then I would have been able to maybe figure out it's lower than if I did 2 and negative 8 or negative 2 and 8 or 1 and 16. And that's true, you probably would have been able to do that. But you still wouldn't have been able to feel good that that was a minimum value because you wouldn't have tried out 4.01 or 4.0011. In fact, you couldn't have tried out all of the possible values."
+    },
+    {
+      "startTime": 389478,
+      "endTime": 418219,
+      "text": "Remember, we didn't say that this is only integers. It just happened to be that our values just worked out to be integers in this situation. You can imagine what would happen if the problem wasn't if their product is negative 16. But what if their product is negative 17? Or what if the product is negative 16.5? Or what if their product was pi squared? Then you wouldn't be able to try everything else out and you would have to resort to doing what we did in this video."
+    }
+  ],
+  "manifestSha256": "47fc247902d3f5d97d2504f4b034b2875c42872216b64198134acae2c05996cd",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "895f852894b1c2649ec5f1b95a6cfbb731d73af22c9d315c3bd4e36256fff925",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "180ad7ecf34a2a33f318daf90a36e33851c1251e34b29076d52a789d709f9e3e",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "3065c9a42bc858285dc15c052edb659fd9390e7a42c71f8bc83678c9b2288b0c"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "b92091913e9f92e1a51869454cf78e81ffafbb60b775289148721c3cbc8a11fe",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "a7a8cbb941c0526d605f1fc01ae2f819f178a0fb581a6c27385d38dbe308dc32"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "7d3e083e12f3733352c275646e1d241f03c3da2ebf96ebcdbf35b2e5740871b7",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "0252f04a01d479d7ce1463a2004b3972a443a4deb989ff86b506fe80e3446ab5"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "b8a39234cf4ba941b9b756d2ce818e7907185a0852d3b39a7aa2fdbd772a8a9f",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "5a231021b8077223e2952bbbed98b4ec3527a1e62704f3a4b9c288e2e775a22d"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "a35ecce0cb3c718b718f416ab55e041331b274c260e11a79ae481213f007a48c",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "1d213e15acd3d7db66854f7bc3da5f07b07be10d9110748cb0467c3960b969f7"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "20421c6ebfe0cb838c09a0edf45439ab4d0c1cd2f33ac99f2f6a066528b46092",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "a5f86408a2f08227e45854d88f55f2329d75631281ef1c58cf8ce5cbcfa6c55d"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "600bdfe31977ff772cc8c6b4f6a1331d1344debd8abd45378ed48d23334fbebf",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "db65b29065d291de9ee041159ef7b0059d7d8df2f60aefaf0258c69b68734716"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "bb697b056b63671c53f7b61435f3da36f3d776e603c00496b6494011a8bf02c6",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "735153f1081bf7ecf52ebc9713c8714d1975032429ad5a2e31aa5cd8a81a63db"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "5a78c3b6a5c10d06f0677b38ef0db434cbf8e9839caf3f5d90855cb6352dce05",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "7ef0eb61e8cede4ac65644ae80ee7f727e126e16055a56e6ef3b99822939ecef"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "ce7d9d3d789d18268ea1713fd0ed9d4161d969e3279ff6de172307f6465a54e3",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "411c2c99d7284effd2a18a2ecc5e86a80c4340b4e8e069b14d4184b873373452"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "f9a7ac65bb3d4a8d649fae45aad748df66cdd4f671355c2af868e3aafe99e2e1",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "059cf93c289e3f136107dcf1cd23a8d19b9d329caea61acba35a34e0d4bef608"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "2f48b89c4132402a610b2e3ef55935d06a2611efebcccbddc0cf3879652a8968",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "4d267591ab9baf518c3fc760317c8b3978370addfd9bb696ecd3d35e0a078554"
+      },
+      {
+        "rawFile": "local-chunk-012.json",
+        "rawSha256": "9a59c6420b70292fd2feabd30abea247b9f19351070411e98c46f01215c9d1c0",
+        "audioFile": "chunk-012.wav",
+        "audioSha256": "d4f4e28de38b7f15a5364fd7f2398a34b1adeefa8d4f7c86c6bc7f86d894b48f"
+      },
+      {
+        "rawFile": "local-chunk-013.json",
+        "rawSha256": "6d67fc654d515fe7ee7e388f5e13f72ff968eef4d85da95c9fbb72334bd312e9",
+        "audioFile": "chunk-013.wav",
+        "audioSha256": "2be14af9bd1fcd91720efbffc187bf0b08699d1dcf25957bc69538bdba160fc5"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "TObHi-T37Co",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-reasoning-warning",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/TObHi-T37Co.mp4/TObHi-T37Co.mp4",
+    "sourceVideoSha256": "0f5af682242c66ea89e21e0750d36f6b70ab5e25de9ea091ebe820a231fe78da",
+    "checkedAt": "2026-11-24T22:48:12.884495+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "180ad7ecf34a2a33f318daf90a36e33851c1251e34b29076d52a789d709f9e3e",
+      "local-chunk-001.json": "b92091913e9f92e1a51869454cf78e81ffafbb60b775289148721c3cbc8a11fe",
+      "local-chunk-002.json": "7d3e083e12f3733352c275646e1d241f03c3da2ebf96ebcdbf35b2e5740871b7",
+      "local-chunk-003.json": "b8a39234cf4ba941b9b756d2ce818e7907185a0852d3b39a7aa2fdbd772a8a9f",
+      "local-chunk-004.json": "a35ecce0cb3c718b718f416ab55e041331b274c260e11a79ae481213f007a48c",
+      "local-chunk-005.json": "20421c6ebfe0cb838c09a0edf45439ab4d0c1cd2f33ac99f2f6a066528b46092",
+      "local-chunk-006.json": "600bdfe31977ff772cc8c6b4f6a1331d1344debd8abd45378ed48d23334fbebf",
+      "local-chunk-007.json": "bb697b056b63671c53f7b61435f3da36f3d776e603c00496b6494011a8bf02c6",
+      "local-chunk-008.json": "5a78c3b6a5c10d06f0677b38ef0db434cbf8e9839caf3f5d90855cb6352dce05",
+      "local-chunk-009.json": "ce7d9d3d789d18268ea1713fd0ed9d4161d969e3279ff6de172307f6465a54e3",
+      "local-chunk-010.json": "f9a7ac65bb3d4a8d649fae45aad748df66cdd4f671355c2af868e3aafe99e2e1",
+      "local-chunk-011.json": "2f48b89c4132402a610b2e3ef55935d06a2611efebcccbddc0cf3879652a8968",
+      "local-chunk-012.json": "9a59c6420b70292fd2feabd30abea247b9f19351070411e98c46f01215c9d1c0",
+      "local-chunk-013.json": "6d67fc654d515fe7ee7e388f5e13f72ff968eef4d85da95c9fbb72334bd312e9"
+    },
+    "retainedTextSha256": "5490c36dc206d7713511a2d423f00d2910374fc9461ba6132829352b4b7c919f",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "eb0d2d9878473e3a39b3cadc9e7d3939348773c9751842f20375cc0ccb9e61e6"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "6f7ab5eaac3ae9ddbadcb7f120818f021c8aa2f04af8d91b4851959788fea0b0"
+      },
+      {
+        "second": 95,
+        "file": "review-95.png",
+        "sha256": "0eac2faf5d925ccd4d65adf3a18d8197c0c4f8f1fdb3aa092d3e55ebbce21adc"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "069f4109b0c564c1230716e10f20701f7bd94b754cf36114ec2d90eef06e5747"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "a9eb4f64319f37d498ecac55f8db87c9c0b28f22dcbc789e2b99e8dcc2d8897c"
+      },
+      {
+        "second": 215,
+        "file": "review-215.png",
+        "sha256": "e4be19adf6b848aa043c76f36e24554c8ab6a84053bc5fe9573dafd37c1736e9"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "e0415f2c5332ec78b53168d30063ac5cd149eb94acf961b445af1928688c3761"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "1008650d47e9b30bf36040818f6a5dfd008950f118249950078a1ed259c9d4dc"
+      },
+      {
+        "second": 305,
+        "file": "review-305.png",
+        "sha256": "adb266cdf7feaa5ffc5197b0b29135b3eee6cc19cd6f86f231498901a5e96883"
+      },
+      {
+        "second": 355,
+        "file": "review-355.png",
+        "sha256": "155ff31bd3f9416c607c610661762f0a62f65c2ca1355e37dbaf58c84663ee9a"
+      },
+      {
+        "second": 360,
+        "file": "review-360.png",
+        "sha256": "a49b522563d01303f321c1c9b6fbb71e0909d062b5f056fe92f8f327f0ef074d"
+      },
+      {
+        "second": 417,
+        "file": "review-417.png",
+        "sha256": "66ae330ec102adec0a09d19b129ade8cca2787fb3ca8c5080976fdd949c2f457"
+      }
+    ],
+    "corrections": [],
+    "sourceReasoningWarning": {
+      "noProofRepair": true,
+      "summary": "The source derives x\u00b2=16 but retains only x=4 and calls it the only critical point. The other real value x=\u22124 is omitted. The lecture also describes the derivative as increasing everywhere using a single concave-up sketch, although its expression is undefined at x=0 and the domain has two separate intervals. These are limitations in the source reasoning, not transcription corrections. Its reported sum32 is retained without replacing or repairing the proof.",
+      "issues": [
+        {
+          "second": 215,
+          "text": "The source board proceeds from x\u2074=256 to x\u00b2=16 and then only x=4. The following narration calls this the only critical point. No positive-x restriction is stated, so the omission of the other real solution x=\u22124 belongs to the source explanation. Raw narration and board equations remain unchanged."
+        },
+        {
+          "second": 417,
+          "text": "The final source board shows S(x)=x\u00b2+256x\u207b\u00b2, S\u2033(x)=2+1536x\u207b\u2074, a concave-up sketch, x=4, y=\u22124 and S=32. The narration uses positivity of the second derivative to describe an increasing derivative over the whole place. Because x=0 is excluded, that reasoning must distinguish the two domain intervals. The library retains the source sketch and conclusion; no replacement global-minimum proof is inserted."
+        }
+      ]
+    },
+    "reason": "Read all fourteen complete unchanged English windows covering418.2186875seconds. Independently checked full opening audio as English and replayed window007 to confirm the only-critical-point statement is in the source. Inspected spread frames and full215/417 boards. Preserve raw equations and narration with separate source-reasoning warning for the omitted negative root and domain-gap concavity claim, not a repaired proof."
+  },
+  "sourceReasoningWarning": {
+    "noProofRepair": true,
+    "summary": "The source derives x\u00b2=16 but retains only x=4 and calls it the only critical point. The other real value x=\u22124 is omitted. The lecture also describes the derivative as increasing everywhere using a single concave-up sketch, although its expression is undefined at x=0 and the domain has two separate intervals. These are limitations in the source reasoning, not transcription corrections. Its reported sum32 is retained without replacing or repairing the proof.",
+    "issues": [
+      {
+        "second": 215,
+        "text": "The source board proceeds from x\u2074=256 to x\u00b2=16 and then only x=4. The following narration calls this the only critical point. No positive-x restriction is stated, so the omission of the other real solution x=\u22124 belongs to the source explanation. Raw narration and board equations remain unchanged."
+      },
+      {
+        "second": 417,
+        "text": "The final source board shows S(x)=x\u00b2+256x\u207b\u00b2, S\u2033(x)=2+1536x\u207b\u2074, a concave-up sketch, x=4, y=\u22124 and S=32. The narration uses positivity of the second derivative to describe an increasing derivative over the whole place. Because x=0 is excluded, that reasoning must distinguish the two domain intervals. The library retains the source sketch and conclusion; no replacement global-minimum proof is inserted."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "5490c36dc206d7713511a2d423f00d2910374fc9461ba6132829352b4b7c919f"
+  }
+}

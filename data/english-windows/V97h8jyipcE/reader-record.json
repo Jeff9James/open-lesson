@@ -1,0 +1,275 @@
+{
+  "id": "V97h8jyipcE",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:matrices-ncert-new/x6f66cbee9a2f805b:multiplying-by-a-scalar/v/solving-for-elements-using-addition-properties",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/V97h8jyipcE.mp4/V97h8jyipcE.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T17:52:16.184161+00:00",
+  "audioDuration": 379.7855625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 30154,
+      "text": "In the previous video, we solved for matrices using addition properties. In this one, we will solve for the elements of these matrices. Here is a problem. Solve for x and y, given that this equation is true. 2 times 1, 3, 0, x + y, 0, 1, 2 = 5, 6, 1, 8. Pause the video. Try this on your own. So let's first multiply this. we have two times this matrix this becomes"
+    },
+    {
+      "startTime": 30154,
+      "endTime": 60454,
+      "text": "2, 6, 0, and 2x. All the elements get multiplied by 2. Plus the same thing, y, 0, 1, 2 equals to 5, 6, 1, 8. What can we do next? We can add these two. So when we're adding, the corresponding elements will get added. We have a new matrix, which is 2 plus y, 6 plus 0, 0 plus 1, and 2x plus 2. This is equal to 5, 6, 1, 8. Now we have these two matrices. both to the man equal"
+    },
+    {
+      "startTime": 60454,
+      "endTime": 89364,
+      "text": "which means their corresponding elements are equal. So we'll get four equations, one for each element. 2 + y is 5. 6 = 6, which is not useful. 1 = 1. And 2x + 2 = 8. So we'll pick this one. But let's first solve for y. 2 + y is 5, which means y is equal to 5 - 2, that's 3. Now 2x + 2 is 8. This means 2x = 6. Or x = 3. So x is 3 and y is 3."
+    },
+    {
+      "startTime": 89364,
+      "endTime": 120594,
+      "text": "So this is how we'll solve for elements of these matrices. Let's solve one more. In this one, x and y, these variables are outside the matrices. We have x, 2 by 3, plus y, minus 1, 1, equals to 10, 5. These are 2 by 1 matrices, and x and y are multiplied to these two matrices. So pause the video, try this out. Okay. So when you multiply x, all of these elements will get multiplied to x. So this is 2x."
+    },
+    {
+      "startTime": 120594,
+      "endTime": 151377,
+      "text": "3x. Same as case for y, minus y, y equals to 10, 5. Now you can add these two, 2x minus y, 3x plus y. So this matrix is equal to this matrix, which means we'll get two equations. The first one is 2x minus y equals to 10. The next one is 3x plus y equals to 5. Now let's solve for x and y. Let's eliminate y. Add these two, we'll get 5x equals to 15, or x equals to 15 by 5 that's 3"
+    },
+    {
+      "startTime": 151377,
+      "endTime": 178736,
+      "text": "Now we can plug back x equals to 3, we get 6 minus y equals to 10 or y equals to 6 minus 10, that's minus 4. So x is 3 and y is minus 4. Let's try one more. Solve for x, y, z and t and this is what we have. 2 x, z, y, t, 2 times this matrix and it's really good for us that all these variables are sitting inside this one matrix."
+    },
+    {
+      "startTime": 178736,
+      "endTime": 209761,
+      "text": "plus 3 times 1 minus 1 0 2 equals to 3 times 3 5 4 and 6. Pause the video, try this out. Okay, so let's not touch this matrix. Let's keep this as is. We'll try solving for this entire matrix. We'll have 2 times this one plus 3 times this becomes 3 minus 3 0 and 6 equals to 3 times this one, this is 3 times 3 9, 3 times 5 15, 3 times 4 12."
+    },
+    {
+      "startTime": 209761,
+      "endTime": 241951,
+      "text": "3 times 6 is 18. Now let's subtract this matrix from this one. So we'll have 2 times XZYT. Let's keep this as is. Equals to 9, 15, 12, 18 minus 3 minus 3, 0, 6. So let's subtract the corresponding elements. We'll get 9 minus 3 as 6. 15 minus minus 3, that's 18. 12 minus 0 is 12. 18 minus 6 is 12. Now let's divide both sides by 2. We have XZYT. this entire matrix is unknown for us right now."
+    },
+    {
+      "startTime": 241951,
+      "endTime": 269412,
+      "text": "That's equal to this divided by 2. So all the elements divided by 2. 6 by 2 is 3. 18 by 2 is 9. 12 by 2 is 6. So 6 and 6. And in just one go, we'll solve for all four of them. X is 3. Y is 6. Z is 9. And T is 6. So these are the values of the variables that we need. Let's solve one last problem. Solve for X, Y, Z, and W. So this is what we have."
+    },
+    {
+      "startTime": 269412,
+      "endTime": 300852,
+      "text": "3 times x, y, z, w equals to this matrix plus this matrix and x, y, z and w are all over the place. This one has x, 6, minus 1 and 2w plus this one has 4 x plus y, z plus w and 3. So we'll have to solve for this. Pause the video. Try this on your own. Okay. So 3 times this becomes 3x, 3y, 3z, 3w. And if we add corresponding elements, we'll get x + 4."
+    },
+    {
+      "startTime": 300852,
+      "endTime": 329423,
+      "text": "6 + x + y - 1 + z + w 2w + 3. Now let's compare the corresponding elements. These two are equal matrices. 3x is equal to x + 4, that's our first equation. Let's solve this for x. 3x equals to x + 4, this means 2x is equal to 4. This means x is equal to 2. So we have one of these variables. Which one should we pick next? Let's pick this one, second element of first row."
+    },
+    {
+      "startTime": 329423,
+      "endTime": 359760,
+      "text": "3y is equal to 6 + x + y. Now x is 2, so this becomes 3y = 6 + 2 + y. This means 3y - y that's 2y, that's equal to 6 + 2, that's 8, which means y = 8/2, that's 4. So we have x and we have y. Let's keep solving. Let's take this last element. This only has w. 3w = 2w + 3. So this means w = 3. So we also have w."
+    },
+    {
+      "startTime": 359760,
+      "endTime": 379786,
+      "text": "Now let's solve for z. We have 3z equals to z plus w minus 1. W is 3. This means 3z minus z, that's 2z. That's equal to 3 minus 1, that's 2. So 2z is 2, which means z is equal to 1. So the variables are 2, 4, 1, and 3. x, y, z, and w."
+    }
+  ],
+  "manifestSha256": "b1f95a903b15e982eb96746b64b514c69a901efbbca68f7b510d87d53eee1987",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "955305f4c49f60c97697ce5597f02be16ff22442ff7f025fe48a64c9a81fbd7f",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "29858d3c4ee620ae714e51d7a068aa1aea2738ca354d230d80b0266fad9f6f54",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "b7c157c92d8a2c0839d84dd835a2874733aa6fbbe45c6c0e43bcce38362714da"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "5d9f80738bb92f0147a274589f9e45b1e8319e723c1de18c3bd002e9eba2de97",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "0091e622689aa0a2704b01a74f1f6386019ae4e28ad1ead1b28c68b214ede359"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "cd11f14fcd9f160e41e967be46c5eb8610332f986869416de8843877c069b95f",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "b820d5e19f251b64384294766221bcd2ceb491decb1ecdf494165a5bf284070d"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "a05275b9e32e25b567b20d75076a26c9590fd6868940a32bde07f7545f67d7fd",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "4ac74261b7e1084a2559bd260a81eeb290ec5df42502be61eecfcc255c00c180"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "01116d61737e4ef51c9c937cc2dc16c7a983f1561f2bb621ff4bcaf3fe8f9c2d",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "6977a4a9608718da0d7fe1814f6d0095b0fefc60d5af502d88bb09e4ec1d6d3e"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "4537a0c5fbea4852bc364cbb34f3bc5912a3d8a91fd98185f140dbd8f4a7595b",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "eec0ae6629956c21d8da380843ac64d097f28279dbd19bb0d765e07fe4113dcb"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "47bcc422d0fa64822942c9bfc36c426ebdb90f3102f97d44da681aa74c00c651",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "2f9e029d605e97ceab23094cc9245bf47ab7181ad29f3aab2c7a81fcf909c3a6"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "2fead8a2ea6d995b9a5e1fc030406a1fa6fc99ee5307af78978a24311e3054c6",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "de4b6babc0f6b3e74ae64ae3fd20db5c00bce034e026a26d27e6b6d3da5a8964"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "0d83eacfad20591c648be0e94732fb177f80b3923c9a5ec72171b6f412a637c2",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "90f6b0c281851837e8bb212010262ebe4d7add52a5d35a711b1bb94d6725c2db"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "8514a8cfcc872daa16c3d4907508f513291b014e7e66d3c0e0f72c815b567275",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "7cb27c6df58ee82ae3d0d718a2314238dd24ccf3db7c8dd39bdd9fd3c626a6db"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "f63fae84502ff71fffa09831da86f70aea4be50b6a6c9fed7eb8a2338eab3f7d",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "638be6f88ed08b9bbf560f777f19a392a6d4e257b377718d21a061ae9c857701"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "812a6d203b977438ce370680aa5df091842353c530f0612c8ff8b4cee04114a9",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "254b348d7077eb0769e8c0177f00dc7267bc93044d309099463b195571eb8aad"
+      },
+      {
+        "rawFile": "local-chunk-012.json",
+        "rawSha256": "d7d56d8fde0e5782a11020073263d1e49128dccf042ea7658dc6e316af6ec65f",
+        "audioFile": "chunk-012.wav",
+        "audioSha256": "d9139b9786eecf631d63630b006254239fe7d450ceccc2eb6b91ea7f01bc1fb5"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "V97h8jyipcE",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/V97h8jyipcE.mp4/V97h8jyipcE.mp4",
+    "sourceVideoSha256": "ce3aa34dd037ff70bc319ad6056e2e430cff61db3dac371ea6f4c52f5f55d405",
+    "checkedAt": "2026-11-24T17:52:16.168571+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "29858d3c4ee620ae714e51d7a068aa1aea2738ca354d230d80b0266fad9f6f54",
+      "local-chunk-001.json": "5d9f80738bb92f0147a274589f9e45b1e8319e723c1de18c3bd002e9eba2de97",
+      "local-chunk-002.json": "cd11f14fcd9f160e41e967be46c5eb8610332f986869416de8843877c069b95f",
+      "local-chunk-003.json": "a05275b9e32e25b567b20d75076a26c9590fd6868940a32bde07f7545f67d7fd",
+      "local-chunk-004.json": "01116d61737e4ef51c9c937cc2dc16c7a983f1561f2bb621ff4bcaf3fe8f9c2d",
+      "local-chunk-005.json": "4537a0c5fbea4852bc364cbb34f3bc5912a3d8a91fd98185f140dbd8f4a7595b",
+      "local-chunk-006.json": "47bcc422d0fa64822942c9bfc36c426ebdb90f3102f97d44da681aa74c00c651",
+      "local-chunk-007.json": "2fead8a2ea6d995b9a5e1fc030406a1fa6fc99ee5307af78978a24311e3054c6",
+      "local-chunk-008.json": "0d83eacfad20591c648be0e94732fb177f80b3923c9a5ec72171b6f412a637c2",
+      "local-chunk-009.json": "8514a8cfcc872daa16c3d4907508f513291b014e7e66d3c0e0f72c815b567275",
+      "local-chunk-010.json": "f63fae84502ff71fffa09831da86f70aea4be50b6a6c9fed7eb8a2338eab3f7d",
+      "local-chunk-011.json": "812a6d203b977438ce370680aa5df091842353c530f0612c8ff8b4cee04114a9",
+      "local-chunk-012.json": "d7d56d8fde0e5782a11020073263d1e49128dccf042ea7658dc6e316af6ec65f"
+    },
+    "retainedTextSha256": "1bec518014ba7ed82244379dad301298673289e979c8f318abfcc258042111a0",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "9d94979c98f2f39834a0b576cb28fa25e143e50d61efc9338dffc20bfbd2d170"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "ec53fdd751801958849c9c4cde2b8bd308161f96ef755e66033e5567cd6718aa"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "84ae6a6ec768592c1cc8f05d975e3987c5eb3158e7744bf8c97774a2aa77ad49"
+      },
+      {
+        "second": 160,
+        "file": "review-160.png",
+        "sha256": "be01f222220c6d7c16d63f27b6decda96d53814042f641297341627f378b3768"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "6920a6667028077d27efc8a056c6600ffd8b30028b6e98e9488afc8472cc84d0"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "eb51150366b597578fade4ea94bc0e8a7199694150c038d7529c5d52945a669c"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "37c7d9fb5ed0478fcee372b9e7216775d89a0ffb857765ba45a4d44dc2c6b1da"
+      },
+      {
+        "second": 379,
+        "file": "review-379.png",
+        "sha256": "9fe29aaae0547f93bab61f3e1b14c104932d7eff2e35e10304e5216d6959a83e"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 120,
+        "text": "Matrix rows are shown here as [first row; second row]. The first example is 2[1,3;0,x]+[y,0;1,2]=[5,6;1,8]. Multiplying and adding corresponding entries gives [2+y,6;1,2x+2]=[5,6;1,8]. The board solves 2+y=5 and 2x+2=8, obtaining y=3 and x=3. The entries in each row remain together, rather than forming a fraction."
+      },
+      {
+        "second": 160,
+        "text": "The second example uses column matrices: x[2;3]+y[\u22121;1]=[10;5]. These have two rows and one column; [2;3] is not the fraction 2/3. Entry comparison gives 2x\u2212y=10 and 3x+y=5. Adding gives 5x=15, then x=3; substitution gives 6\u2212y=10 and y=\u22124."
+      },
+      {
+        "second": 379,
+        "text": "The third example places its variables in [x,z;y,t]: 2[x,z;y,t]+3[1,\u22121;0,2]=3[3,5;4,6]. Subtraction gives 2[x,z;y,t]=[6,18;12,12], so [x,z;y,t]=[3,9;6,6]. The board lists x=3, y=6, z=9, t=6. The fourth example instead uses [x,y;z,w]: 3[x,y;z,w]=[x,6;\u22121,2w]+[4,x+y;z+w,3]. Its four entry equations are 3x=x+4, 3y=6+x+y, 3z=z+w\u22121, and 3w=2w+3. The displayed solutions are x=2, y=4, z=1, w=3. These notes retain matrix row order and separate the equations that the raw speech output runs together."
+      }
+    ],
+    "reason": "Read all thirteen complete unchanged English recognition windows covering 379.7855625 seconds. Independently checked opening source audio as English. Inspected spread source frames and full120/160/379 boards. Separate source-board notes retain matrix rows, column vectors, signs, variable positions, equations and displayed solutions."
+  },
+  "boardCorrections": [
+    {
+      "second": 120,
+      "text": "Matrix rows are shown here as [first row; second row]. The first example is 2[1,3;0,x]+[y,0;1,2]=[5,6;1,8]. Multiplying and adding corresponding entries gives [2+y,6;1,2x+2]=[5,6;1,8]. The board solves 2+y=5 and 2x+2=8, obtaining y=3 and x=3. The entries in each row remain together, rather than forming a fraction."
+    },
+    {
+      "second": 160,
+      "text": "The second example uses column matrices: x[2;3]+y[\u22121;1]=[10;5]. These have two rows and one column; [2;3] is not the fraction 2/3. Entry comparison gives 2x\u2212y=10 and 3x+y=5. Adding gives 5x=15, then x=3; substitution gives 6\u2212y=10 and y=\u22124."
+    },
+    {
+      "second": 379,
+      "text": "The third example places its variables in [x,z;y,t]: 2[x,z;y,t]+3[1,\u22121;0,2]=3[3,5;4,6]. Subtraction gives 2[x,z;y,t]=[6,18;12,12], so [x,z;y,t]=[3,9;6,6]. The board lists x=3, y=6, z=9, t=6. The fourth example instead uses [x,y;z,w]: 3[x,y;z,w]=[x,6;\u22121,2w]+[4,x+y;z+w,3]. Its four entry equations are 3x=x+4, 3y=6+x+y, 3z=z+w\u22121, and 3w=2w+3. The displayed solutions are x=2, y=4, z=1, w=3. These notes retain matrix row order and separate the equations that the raw speech output runs together."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "1bec518014ba7ed82244379dad301298673289e979c8f318abfcc258042111a0"
+  }
+}

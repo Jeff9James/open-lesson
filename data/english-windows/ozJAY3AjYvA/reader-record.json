@@ -1,0 +1,305 @@
+{
+  "id": "ozJAY3AjYvA",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/grade-4-science-pakistan-national-curriculum/xd6642c7f392cd435:plants-structure-and-function/xd6642c7f392cd435:seed-germination/v/requirements-for-seed-germination-introductory",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/ozJAY3AjYvA.mp4/ozJAY3AjYvA.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T15:10:56.006997+00:00",
+  "audioDuration": 128.1741875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60947,
+      "text": "SEED GERMINATION HOW A SEED BEGINS TO GROW Hello everyone! Have you ever planted a seed and watched it slowly turn into a plant? That first stage of growth is called germination. Today we'll learn how it happens. Let's look at what is germination. Germination is the process by which a seed begins to grow in a new plant. It happens when the seed wakes up from its resting state and starts to develop roots and a shoot. So a quick question. What do you think a seed needs before it can start growing? Correct! Water and the right temperature. If you guessed even one of these, that's also correct. Let's look at the role of water. A dry seed cannot grow. When a seed gets water, it becomes soft and swells. Water activates the inside of the seed and helps it start growing. Roots are the first part to come out."
+    },
+    {
+      "startTime": 60947,
+      "endTime": 119215,
+      "text": "Now, let's look at the right temperature. Seeds also need an appropriate temperature. If it's too cold or too hot, the seed will not germinate. The right temperature helps the seed use its stored food to grow. So, let's take another question. Why do you think the temperature matters for germination? Correct! Because seeds grow only when the conditions are suitable. Let's now look at the initial stages of growth. After the root appears, a tiny shoot grows upward. This shoot will later form leaves. Once the seedling makes its first leaves, it can start making its own food. Amazing, right? Now, let's do a quick recap. Germination is how seed starts to grow into a plant. Seeds need water to activate their growth. They also need the right temperature to start using their stored food. Roots grow first"
+    },
+    {
+      "startTime": 119215,
+      "endTime": 128174,
+      "text": "followed by the shoot and leaves. Great job everyone on learning the seed germination and how a seed begins to grow."
+    }
+  ],
+  "manifestSha256": "e9707929bb7eece598a3e77c11cb4da12a9688a54e270bb4f27d5aaf151bcc41",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "b1e3583c2ff418ad45df9b02fff60172a4096f234921474f674924134112a4f5",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "6846610da28c20549356f6dc00968bc99d362a6f8e12dc5e03dfe90ae7a23496",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "6b5782891c978a15b2a6fc600eeb0f6cce6522343174559bff566e247e5fabe2",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "16d4fec466684fbe733fc56295da0b0bec75ab9ce6f73954b41bb3292f0c27ff",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "dfe65412342e01ad52e67f78cee811be83de69a6de2613cd8e12a9de99ab21d5",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-002.json",
+        "rawSha256": "d3c7810ce3817b49e94115ec2f8526a41564091a80a21abcd70d6027817ef693",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "e75323708c2e513f41b037bfe76f301a8157dd2d775cee8eb431b04d36e65186",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "ozJAY3AjYvA",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/ozJAY3AjYvA.mp4/ozJAY3AjYvA.mp4",
+    "sourceVideoSha256": "8252866a1e89cf1d10445bc050a1bc6602099d42ad5d3eb03d3dae9eeb406b48",
+    "checkedAt": "2026-11-28T15:10:56.006997+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "6846610da28c20549356f6dc00968bc99d362a6f8e12dc5e03dfe90ae7a23496",
+      "turbo-chunk-001.json": "16d4fec466684fbe733fc56295da0b0bec75ab9ce6f73954b41bb3292f0c27ff",
+      "turbo-chunk-002.json": "d3c7810ce3817b49e94115ec2f8526a41564091a80a21abcd70d6027817ef693"
+    },
+    "retainedTextSha256": "935b68435dbe012309f1e0a700041f82bbbddce6a6dc7966f40d34ce54a8063b",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "7a4c8c0e03c7c45631734130734da7f5d3cceaf6c856752f973a3f7168f47fc8"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "20d4c8ed9400b12ee278c3371ca0a178095058702f90422d66562be19ca5e764"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "6a4a3d82807f6e86fd1566c51b0340a39ccf4be44d9435548d7f7b26ced66afd"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "301ce7de2b6f1791e7b17542176072862d31a33b416a2278af881a497e5292e8"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "06b8598e8e1efc6e2b4445b8fcbf77f9c2e41939485f99fc95a12796c51a853f"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "ba431c03dce7872bc3028f35d684459345bd038a469f32ec773015bb1e956419"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "7660b980bad4f64d862631a10970d0194c6416206f1c074ef257afeb8060e98f"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "0844bd9f79368c2e15a185399fbf4b9e33c0c21d59a4714b0ffe4b29c45bdf2e"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "d25890160dbed783d2f03b320cd8fb9c9ad3f2656ea40d1d77d4065bc25c3548"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "d8d29dc1999a3afec75ebde630a354d15f25c3e5748c3692dd696b4c8a2f14cd"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "59ad5635453391604ee10e94f3c07393e7913830c0cbda3a9ec6f95236fa6d2f"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "35f86d49146743c6b11fedad67cb3fa8f60bbc856dcd8bd0cda519e301d5a6f2"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "0a7cbc4ec5e96cf70fde719995a1f0d6e4cc509154d3cb7b57b4e39800c420d1"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "fa4ca525825b207927ca261d388133045c84da22a93dffddfc9f7b17927ff99d"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "50658c74f141447e6ecc3cbcd2b048331684fde2145a8e33de08efbfb112a402"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "faf40c543359476eb75dabcba61550e75668cc0aafb3dda869e052091146704b"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "ccfb7b45079e0192658633caa21b1341295f1ddd33cab54580f9ff76cf9c78f6"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "92d013c993b294e5d33090ef33bc40d42af2e6c31b8f3a00ce35329363235dec"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "defe1307ae6e82bad0307d578448b22113aa330348725d9c6f3d5fa2dad2937e"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "1ae8229e414bb68de581345d423ba0252106dc78ab8a5609b65e85ba6161b6ed"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "7e144d0f432ea751baa82c725803a34da96276109a42750dcc9e68d8544e1d71"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "0e20348422f5707651e7f71107296f227517f499bb984c721707edb107606daf"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "ba181c26c8b6dcab81d0ce588158d3f7857266db99232c77825b5b15ee3b236a"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "f95660d7a4a82ab3b8562202c060796ddb70a8adf3d6931d822345f6d0261cad"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "8967e258c2ee507bd43de511b5c4e8eb38a2f0c3452b96a4bb1b1b853876f9a8"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "d962540db02e6765ab133d433f6212778afd7f156d4f636cca35960715e0ddaf"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "54911df15cc29590885aea3e068c23f53d6409aa13e9200c9bb599c72dd8c663"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "f8ba9f0fe9add985739f3b96fee065c86dc61b18052c43cf0184cb6cbf42bd1d"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "f35639cb8f42d2da35595d14d9417efdf47275c34f3ca0a5adc506454f389c32"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "9bd3b58258f410b1cba9b8530769f07c421a481c7c0a96296327ddf33e28a152"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "60c44c884f29a168311ba13481af713409de008aff76fcf45feac851c8cec8f9"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "e771984109f58a865cff63e8ecbe757cc8074ad61484ffb3b12fd8c3eb372e5f"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "6ad18a3efe1b477e7c0b305f0c56eeafbcfa8e07e3e4acfb2d91a1ff34be41e5"
+      },
+      {
+        "second": 99,
+        "file": "review-099.png",
+        "sha256": "6cffe73a6dd0918ac0ca3d1ebb7bbc6e9577a8082bcdfc6dcd91ba304bc383d8"
+      },
+      {
+        "second": 102,
+        "file": "review-102.png",
+        "sha256": "8f7119d0e322e5fe21dda6b9c58b4056e14d5e83481ba6c8e19ecfa4bde5ac1a"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "bfd3ddcea507bdbc83d1f944ae5a878e0471e89382b749472b757022e00b684a"
+      },
+      {
+        "second": 108,
+        "file": "review-108.png",
+        "sha256": "f7221a2973d17e1890591a27096c144c4a1ccb3219d4243058ea28abd454b801"
+      },
+      {
+        "second": 111,
+        "file": "review-111.png",
+        "sha256": "40f39cd834045077668997c839e528b07de539433b70d5d147a154f1e1bc6042"
+      },
+      {
+        "second": 114,
+        "file": "review-114.png",
+        "sha256": "b9c9e59da0b0e82bf1e452f736d3151974780e23b2ac60f325c57659bea79040"
+      },
+      {
+        "second": 117,
+        "file": "review-117.png",
+        "sha256": "5d5d325525892863cd7b4dee70d27b4c5be4a93f2985f06a160c67dacd1392d7"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "3926366c6d4f366737171761481acc488490531514d08aa2a2a07a27fdee50a7"
+      },
+      {
+        "second": 123,
+        "file": "review-123.png",
+        "sha256": "a4ba6714df7a5b1ce930341e616748252b6441190cf8701b9263c3d66cecdaab"
+      },
+      {
+        "second": 126,
+        "file": "review-126.png",
+        "sha256": "c5976cfc9a37d761bf46c3eecba661145691876a8aedf8b9b82c02492d86033b"
+      }
+    ],
+    "reason": "Full 128.174-second source audio independently rendered and compared against all three whole unchanged turbo windows. Every spoken explanation and term matches, including germination, water activating the seed, suitable temperature, stored food, root and shoot emergence, leaves and the recap. Forty-three source frames inspected showing seedlings, roots, shoots, water, suitable conditions, leaves, questions and recap cards. This preserves the elementary explanation without adding extra germination requirements or correcting the source phrasing. No math or unsafe procedure. No text patches."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "935b68435dbe012309f1e0a700041f82bbbddce6a6dc7966f40d34ce54a8063b"
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "id": "1FNgzScGrBo",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/cambridge-o-level-mathematics-4024/x3f4c73d082a798eb:geometry/x3f4c73d082a798eb:geometrical-construction/v/construct-a-triangle-two-sides-angle-given",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/1FNgzScGrBo.mp4/1FNgzScGrBo.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T07:14:22.865408+00:00",
+  "audioDuration": 220.357375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59425,
+      "text": "Hi everyone, today we will be constructing a triangle when two sides and the angle in between are given. So let's say for example we have the sides given as AB = 3cm and BC = 6cm and the angle in between given is 60 degrees which is B because that is a common end point. Now our approach to construct this would be first take any side and draw it using a pencil and scale. So first we will take AB as 3cm and we draw it. And then since angle B is 60 degrees, we will first make the 60 degree angle here. And then we will extend the line. So this is the 60 degree angle that we will construct. And then we will extend this line to show that this is the 60 degree mark. And then we know that the length BC is 6cm. So using our compass we will get the distance 6cm on this 60 degree line. And then we'll connect this line to give us this side."
+    },
+    {
+      "startTime": 59425,
+      "endTime": 120469,
+      "text": "After that, all we need to do is connect the remaining vertices to get the third side because there's two points here and two points will give us a unique line which would be the third side. So now that we've understood the approach, now let's see it in action. So we got a rough triangle here, a rough sketch and we have the information here and let's try constructing it. So taking out a pencil and scale, the first step we need to do is take a side as base say AB and construct using pencil and scale, so that's 3 cm, so our pencil and scale is out and then we'll make a line of 3 cm here and we'll name it AB 3 cm and we can see the reference from our rough sketch that this is side that we just constructed. The next step we did was to construct the angle 60 degrees, so we'll have to construct the given angle 60 degree on one end point and extend the line. To construct the angle 60 degrees, we'll have to take out a compass."
+    },
+    {
+      "startTime": 120469,
+      "endTime": 180418,
+      "text": "We'll put it on one end point, say B here because angle B is 60 degrees and we'll make a semi-circle. Then, with the same length of compass, we'll keep it on the other point of the semi-circle and cut an arc on the semi-circle. Then, if we join this arc and this point, the angle that we get here would be 60 degrees. So, this is the extended line showing that this is 60 degrees. And now, what we need to do is, using our compass, cut an arc on the extended line of length of other given side. So, we know that BC is 6 cm. So we'll fix our compass at 6 cm and then we'll place it on the end point B and we'll cut an arc here to signify that this length is 6 cm on the 60 degree line. And then we'll make that line. So this becomes our 6 cm. As you can see from my reference, it is this site that we just constructed."
+    },
+    {
+      "startTime": 180418,
+      "endTime": 220357,
+      "text": "So this is our BC of 6 cm and we can see that this is the 60 degree angle which was there in between. Now the last thing that we need to do is connect the vertices to get a third side. So we have vertex C and vertex A and we'll just make a line here connecting both. So this is our last side and from our reference you can see this side is also constructed and this makes the whole triangle. And that's it. That's our triangle. So that's how we construct a triangle when only two sides and the angle in between are known. That's all for today. Thank you."
+    }
+  ],
+  "manifestSha256": "6d896b558566878636703dd4598156598c2a85069c7b15bbd06640be4ed92a4a",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "45865f1184f50bc864ebac338c66334cb1dd049ecb2ac6df716b30c3739e14d5",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "bcc3611150456afb39c64754778e08bde5763a2810c4065d1a6149e8d53841f6",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "a257a5eded8f565567fb4bf00e5e32db3e0841b48f7afbfca180dee37aad674d"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "f6a6a7d81c832fd1da799992f8039e2fee254f0ca52b8a088edfbffdbca9bcb3",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "3bac8863c171fb8549b6c1be43de67e8ce8ae3df46866e02c9664d036cc3540c"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "bb9de4ac56d12792e8be4a9ffe2af88964e4b53ff365b9e702b25e0773add497",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "ba3638c4d0fc6f1be964666000fe3ed9f00db28ffc189ec2a4f5a69f87dd1153"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "e09550fd62fa28d6e9082f5cb0922a6097e8a56a0a03293856e3cd9c856f926b",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "8b91f2ec11d0b2d4c753a629406039eb7aaed38f9c0a01294f4d8f8d95b2223e"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "1FNgzScGrBo",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/1FNgzScGrBo.mp4/1FNgzScGrBo.mp4",
+    "sourceVideoSha256": "0b1c5767c9c286dcd702cd3db76eabc0d24033b126b6318c468c7cb156909db6",
+    "checkedAt": "2026-11-26T07:14:22.863246+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "bcc3611150456afb39c64754778e08bde5763a2810c4065d1a6149e8d53841f6",
+      "local-chunk-001.json": "f6a6a7d81c832fd1da799992f8039e2fee254f0ca52b8a088edfbffdbca9bcb3",
+      "local-chunk-002.json": "bb9de4ac56d12792e8be4a9ffe2af88964e4b53ff365b9e702b25e0773add497",
+      "local-chunk-003.json": "e09550fd62fa28d6e9082f5cb0922a6097e8a56a0a03293856e3cd9c856f926b"
+    },
+    "retainedTextSha256": "8a48b19871ec7663ec6d7fb8d71cb17fe420ab4c59410690367be2b7daaa8445",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "751b475fdca58b211e9ce9ba8f175b1934636023b9a092e57fcbc73a58d22806"
+      },
+      {
+        "second": 15,
+        "file": "review-15.png",
+        "sha256": "0ec298974d3eb84409fe6334dac4be88303a160f28dde9e0a9de16285c9f1f6d"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "ae059fda172d3792a9d2764521772626a592431d1ceebed9b8da5d74a9fe84a1"
+      },
+      {
+        "second": 45,
+        "file": "review-45.png",
+        "sha256": "f52c2cad312a0f700e7077948e8587a463a575a3653700f99c9e4d38c9c9053f"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "5a72c52bfaf9821d24214c9a94a38806312c91f104c445a0ee54fce7e0732bf4"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "b486120b306ad547a1ae0eab32c3653fd9cd79254f04e790c4f89ee8417174ec"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "8d915c0d58cfbd9347b01db0f15821a609c2c2d8ac8c791e52143387385a29c6"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "29c60941a257e72632fd28c83c15c315924fdabfadf69bad9d6347eb3d014e7a"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "60d6cc096fa7b9e2f40b38a2e99841ff3e455ce0c02c43f0174289948bcc63b6"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "3e74ca3f8da9de2fe1099ffab194eb8a3bd8dc08c38148597f0101116c71cb8a"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "6524bcb368571ee850968f33336acc9cae09e1d6e3e6153a06063a62a13586b7"
+      },
+      {
+        "second": 165,
+        "file": "review-165.png",
+        "sha256": "19f5f83c814eb7e0e6d8d4f60d1fe1c365177fd608d77fe2468fb5173cdcaf30"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "679c784031da0edc242cc2ab9765a6a0229c174a4fffafef9ed0ef1e02b36630"
+      },
+      {
+        "second": 195,
+        "file": "review-195.png",
+        "sha256": "24375414d678d0c729fac6ecf8c84ee1295194ca1cf51edf5d18a357fb1a17c2"
+      },
+      {
+        "second": 210,
+        "file": "review-210.png",
+        "sha256": "f21e78a69ce6b19f0762ee505c6e68093fb20eb247aeb7130079a79fa0d0614b"
+      },
+      {
+        "second": 220,
+        "file": "review-220.png",
+        "sha256": "9de123331d8d1051903164d0ba92398829f174ac912047acadb6f88d0b03bd6a"
+      }
+    ],
+    "sourceConflictNote": {
+      "attributionOnly": true,
+      "noChoiceMade": true,
+      "summary": "The source diagram and blue data card are described separately below. These are displayed facts from the recording. Raw automatic audio text remains unchanged.",
+      "statements": [
+        {
+          "second": 150,
+          "text": "The construction diagram marks a 60\u00b0 angle at vertex B, between AB and BC. The blue data card displays AB = 3 cm, BC = 6 cm and \u2220C = 60\u00b0. The narration describes constructing the 60-degree angle at B."
+        },
+        {
+          "second": 220,
+          "text": "The completed source drawing labels AB as 3 cm and BC as 6 cm, with the 60\u00b0 marker at B. The blue data card continues to display \u2220C = 60\u00b0. The final construction step connects vertices C and A."
+        }
+      ]
+    },
+    "reason": "Four complete unchanged English outputs read. All three cuts at detected silence. Independent opening audio transcript reviewed. Sixteen spread source frames and full-size150220 inspected. Parent approved attribution-only separate diagram and blue-card displayed facts at12:43:59IST, with raw narration unchanged and no error or replacement claim."
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "noChoiceMade": true,
+    "summary": "The source diagram and blue data card are described separately below. These are displayed facts from the recording. Raw automatic audio text remains unchanged.",
+    "statements": [
+      {
+        "second": 150,
+        "text": "The construction diagram marks a 60\u00b0 angle at vertex B, between AB and BC. The blue data card displays AB = 3 cm, BC = 6 cm and \u2220C = 60\u00b0. The narration describes constructing the 60-degree angle at B."
+      },
+      {
+        "second": 220,
+        "text": "The completed source drawing labels AB as 3 cm and BC as 6 cm, with the 60\u00b0 marker at B. The blue data card continues to display \u2220C = 60\u00b0. The final construction step connects vertices C and A."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "8a48b19871ec7663ec6d7fb8d71cb17fe420ab4c59410690367be2b7daaa8445"
+  }
+}

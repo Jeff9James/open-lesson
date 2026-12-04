@@ -1,0 +1,165 @@
+{
+  "id": "1EltVnhavm4",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/tesda-foundational-skills-bridge-program/x322e07246fdeb08b:literacy-2b/x322e07246fdeb08b:l8-follow-a-written-procedure-to-finish-a-task/v/follow-a-written-procedure-to-finish-a-task",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/1EltVnhavm4.mp4/1EltVnhavm4.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T06:24:46.704905+00:00",
+  "audioDuration": 143.6373125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 58701,
+      "text": "For this lesson, we will be learning how to follow a written procedure to finish a task. Many work tasks come with a written procedure, a list of steps, in order. Doing them in the right order keeps the task correct and safe. Today, we learn to read, follow, and check off each step. In order for us to do this, we need to keep the following in mind. First, read the whole procedure before you start. Next, do the procedure in order. Do step 1, then step 2, then step 3, no skipping. Next, check off each step as you finish it. And then, watch for conditions like if and only after. And finally, follow any sign or label the steps point to. Now here's an example."
+    },
+    {
+      "startTime": 58701,
+      "endTime": 119434,
+      "text": "Dario reads all four steps first. PPE on, check. Gas valve open, check. Step three says power on only after the valve is open. So he does it now, check. He sets the current to 90 amps, check. Every step done, in order. Now let's take a look at this example. Nena follows the hand-washing steps in order. She wets her hands, applies soap, then she scrubs for 20 seconds, then rinses, then dries with a clean towel. She never dries before she rinses. Order keeps it clean and correct. Sometimes a step tells you to read a posted sign, label, or notice. Stop, go read it, and do what it says."
+    },
+    {
+      "startTime": 119434,
+      "endTime": 143637,
+      "text": "Only then move to the next step. That is part of following the procedure. In this lesson, we have learned to read it all, to do it in order, and to check each step, and to obey any sign. Follow the procedure, and the task finishes right every time."
+    }
+  ],
+  "manifestSha256": "abcafd9798621ef35300acd81603cc948e5ed90a8f63585366ccf2951ad55671",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "ea4eda9269ac7b3cb52f406327f60dbfce3ef2d3d0ef69013dcbb74b7aecd76c",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "04f99541b4c9bda1a7a517e625efd8ad59349f6ef6cb338ba86cf0730cba484e",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "c0c94cdbeaa61f1fe9c715fc37b8565e400cb04945a9dab171f344148c621cbe"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "1199be88113f86274c776a700b2673f61520bb61d2316e0d2fb0e7343a5b777f",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "2c08d0433482142d2b7485fe5b76c1f588b4f3595d3f75ea9a5d0abed4435438"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "0da04e40ee54de93cfa7649a17d3f5dccab254dbd838ce66aed00cf5ace192ec",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "7a1ca2c52a83ff193f40591cf623de3014d855af10b3e4fb1bd57351ef10db51"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "1EltVnhavm4",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/1EltVnhavm4.mp4/1EltVnhavm4.mp4",
+    "sourceVideoSha256": "e495c34ce2dc5c00ff52f28272ed97872826dc5fba6d6591125b173b437a6b55",
+    "checkedAt": "2026-11-26T06:24:46.698532+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "04f99541b4c9bda1a7a517e625efd8ad59349f6ef6cb338ba86cf0730cba484e",
+      "local-chunk-001.json": "1199be88113f86274c776a700b2673f61520bb61d2316e0d2fb0e7343a5b777f",
+      "local-chunk-002.json": "0da04e40ee54de93cfa7649a17d3f5dccab254dbd838ce66aed00cf5ace192ec"
+    },
+    "retainedTextSha256": "1b50eb9528d74ec4751c21da4799f9eae3b87d598fb22b489c23376eea4890bc",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "454a88a85c0c6e7d8b4cbc137809a074df60eef5e0e4a64a1be26d14f0b2e3c2"
+      },
+      {
+        "second": 15,
+        "file": "review-15.png",
+        "sha256": "eed50d0cad616f3bf12ed7b98d3c66fd713f9c01a2e4732ecffc3b2e391d6d64"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "f4e6265a972692ff64e8c30f5c97976c6b8effc1597d0ff9fb6cb38b40e1580a"
+      },
+      {
+        "second": 45,
+        "file": "review-45.png",
+        "sha256": "aa0adfe3669a42fcec7c2806a1810e58786beb0f7971c2965fdaae6405c522d8"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "9d9979a5f08f577d0e03f0fb1ec9a20c1fccbd4bee1cd29c0eb89ea410fec4d8"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "fd3aaa4a3e658760a388f5e04604c5349747a7ba87d6b6ee5487fc5c2684ad60"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "dc67a1e1660ad2fc5ea48c18e2d165cbc26b5705477734de56a3f33dc19a5cc7"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "fdf46b3619587e1975854508981e879042792b71f261c213505dba4cf9c82fc5"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "06706af886ba3228a56e99d4ec1d770b3316d21ba2f4b0c77825a16f4618bcf6"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "8c556d59a24455e9ab9176b45e45917d499ab7c40f702e18498f39cc93aafacf"
+      },
+      {
+        "second": 143,
+        "file": "review-143.png",
+        "sha256": "f9fb0d7c62716df1e33beb1878c9565aac5b23b296b6c6626518f51dc952407e"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 75,
+        "text": "The welding-shop illustration uses a four-item startup checklist to show order and check marks. It includes protective equipment, the valve, power, and a 90-amp example setting. This is the source lesson's literacy example, not a complete operating or safety procedure for welding equipment."
+      },
+      {
+        "second": 105,
+        "text": "The handwashing illustration shows five ordered items with check marks: wetting, soap, a 20-second scrub, rinsing, and drying. The source uses this sequence to explain why a later step must not be done before an earlier one."
+      },
+      {
+        "second": 120,
+        "text": "The illustrated shift checklist sends the worker to a notice on the door. The notice restricts entry to authorized personnel and points to safety procedures. Reading the referenced notice is part of the example task, rather than an optional extra."
+      }
+    ],
+    "reason": "All three complete unchanged outputs read. Independent opening audio transcript confirms English and lesson purpose. Both cuts detected silence. Eleven spread source frames and full-size75105120 inspected. Frame-cited notes explain illustrated checklists without rewriting narration or asserting source errors."
+  },
+  "boardCorrections": [
+    {
+      "second": 75,
+      "text": "The welding-shop illustration uses a four-item startup checklist to show order and check marks. It includes protective equipment, the valve, power, and a 90-amp example setting. This is the source lesson's literacy example, not a complete operating or safety procedure for welding equipment."
+    },
+    {
+      "second": 105,
+      "text": "The handwashing illustration shows five ordered items with check marks: wetting, soap, a 20-second scrub, rinsing, and drying. The source uses this sequence to explain why a later step must not be done before an earlier one."
+    },
+    {
+      "second": 120,
+      "text": "The illustrated shift checklist sends the worker to a notice on the door. The notice restricts entry to authorized personnel and points to safety procedures. Reading the referenced notice is part of the example task, rather than an optional extra."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "1b50eb9528d74ec4751c21da4799f9eae3b87d598fb22b489c23376eea4890bc"
+  }
+}

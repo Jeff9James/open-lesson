@@ -1,0 +1,303 @@
+{
+  "id": "-PNVp2DNccU",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-7-ncf/x063f95a40c290960:expressions-using-letter-numbers/x063f95a40c290960:omission-of-the-multiplication-symbol-in-algebraic-expressions/v/terms-factors-coefficients-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-PNVp2DNccU.mp4/-PNVp2DNccU.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T01:09:09.223844+00:00",
+  "audioDuration": 440.598625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59788,
+      "text": "What I want to do in this video is think about how expressions are formed and the words we use to describe the different parts of an expression. And the reason why this is useful is when you hear other people refer to some expression and say, oh, I don't agree with the second term or the third term has four factors. Or why is the coefficient on that term six? You'll know what they're talking about and you can communicate in the same way. So let's think about what those words actually mean. So we have an expression here. And the first thing I want to think about are the terms of an expression or what a term is. And one way to think about it is the terms are the things that are getting added and subtracted. So for example, in this expression right over here, you have three things that are getting added and subtracted. The first thing you're taking two times three, you're adding that to four. And then from that you're subtracting seven y. So in this example, you have three terms, The first term is 2 \u00d7 3."
+    },
+    {
+      "startTime": 59788,
+      "endTime": 120129,
+      "text": "the second term is just the number 4 and the third term is 7 times y. Now, let's think about the term factor. And when people are talking about a factor, especially in terms of an expression, they're talking about the things that are getting multiplied in each term. So, for example, if you said, what are the factors of the first term? The first term refers to this one right over here, 2 times 3. And there are two factors, there's a 2 and a 3 and they are being multiplied by each other. So, here you have two factors in the first term. What about the second term? This was the first term. The second term here has only one factor, just the 4. It's not being multiplied by anything. And the third term here once again has two factors. It's the product of 7 times y. So, we have two factors here. We have a 7 and a y. And this constant factor here, this number 7 that is multiplying the variable also has a special name. It is called the coefficient of this term."
+    },
+    {
+      "startTime": 120129,
+      "endTime": 180201,
+      "text": "coefficient. And the coefficient is the non-variable that multiplies the rest of the term. That's one way of thinking about it. So here's 7y. Even if it was 7xy or 7xyz or 7xyz squared, that non-variable that's multiplying everything else, we would consider to be the coefficient. Now let's do a few more examples. And in each of these, I encourage you actually right now to pause the video. Think about what the terms are. How many terms are there in each expression? How many factors in each term? And what are the coefficients? So let's look at this first one. It's clear that we have three things being added together. This is the first term. This is the second term. And this is the third term. So this is the first term. This is the second term. This is the third term. And they each have two factors. This first one has the factors 3 and x. The second one here has the factors x and y. And this third one has the factors y and z. Now,"
+    },
+    {
+      "startTime": 180201,
+      "endTime": 240667,
+      "text": "what are the coefficients here? Well, remember, coefficients was a non-variable multiplying a bunch of other variables. And so here, the coefficient in this first term right over here is a 3. Now you might be saying, well, what about the coefficients on these terms right over here? Depending on how you think about it, one way to say it is, well, x, y is the same thing as 1 times x, y. So some people would say that, hey, you have a coefficient of 1 here on the x, y, or it's implicitly there. It wasn't written, but you're multiplying everything by 1. And that might be subject to a little bit of interpretation one way or another. Now, this one is really interesting because if we look at the bigger expression, if we look at the whole thing, it's clearly made up of three terms. The first term is x, y, z. The second term is x plus 1, that whole thing times y. And then the third term is 4x. And if you look at that level, if you look at the first term and you say, well,"
+    },
+    {
+      "startTime": 240667,
+      "endTime": 300668,
+      "text": "How many factors does that have? Well, you would say that it has three factors, x, y, and z. How many factors does the second term have? Well, you could say, well, it has two factors. One factor is x plus y, and then the other factor is y. The first factor is x plus 1, and the second one is y. It's multiplying this expression. This smaller expression itself is one of the factors, and the other one is y, and then this third one also has two factors, a 4 and an x. And if someone said, hey, what's the coefficient on this term? You would say, hey, look, the coefficient is the 4. Now, let's look at this one over here. Actually, before I look at that one, what was interesting about this is that here you had a little smaller expression itself acting as one of the factors. So then you can go and then zoom in on this expression right over here, and you can ask the same question. On this smaller expression, how many terms does it have? Well, it has two terms, An x and a 1, those are the two things being added"
+    },
+    {
+      "startTime": 300668,
+      "endTime": 361867,
+      "text": "or subtracted. And each of them have exactly one factor. So when we're giving these, you can keep nesting these expressions to think about when you talk about terms or factors or factors of terms, you have to really specify what part of the nesting you're thinking about. If you're talking about the terms of this whole expression, there's one, two, three. But then you could look at the sub-expression which itself is a factor of a term and say, oh well, there's only two terms in this one. Now let's look at this one. How many terms? Well, once again, there's clearly three. Actually, let me add one more because I'm tired of expressions with three terms. So I'm just going to add a one here. So now we clearly have four terms. This is the first term, second term, third term, fourth term. And how many factors are in each of them? Well, this is interesting. You might say, well, the factors are the things that are being multiplied. But here I'm dividing by y. Remember, dividing by y is the same thing as multiplying by its reciprocal."
+    },
+    {
+      "startTime": 361867,
+      "endTime": 420009,
+      "text": "So, it would usually be considered to have 3 factors here, where the factors are 3x and 1/y. If you multiplied 3 times x times 1/y, you're going to get exactly what you have right over here. So, you would say this has 3 factors. If someone asks, what's the coefficient here? Well, you'd say, well, that 3 is the coefficient. Here, how many factors do you have? And this is a little bit tricky because you might say, well, isn't 5x^2 times y, isn't that equal to 5 times x times x times y? And you'd be right. So, it would be very tempting to say that you have 4 factors. But the convention, the tradition that most people use is that they consider the exponent with x as a base, as just one factor. This as just one factor. So, traditionally, people will say this has 3 factors. It has a 5x^2 and a y. x^2 is just considered a factor. And once again, what's the coefficient? It's the 5."
+    },
+    {
+      "startTime": 420009,
+      "endTime": 440599,
+      "text": "So, with that in mind, how many factors here? Well, you have three factors here. You have an x, you have a y-squared, and you have a z to the fifth. And then finally, this last term, it's a constant term. How many factors does it have? Well, it's just one. It's just got a one sitting there. It's not being multiplied by anything."
+    }
+  ],
+  "manifestSha256": "04c5ff3b898eaa05b93d3d33c797506dbb79563d657fc6f1abad5ea8c1fb74e7",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "d1f0a098e848fbd9139285bc5b4e6d7360222710b8952b93485d7faaeab41a0e",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "efa642f51af7d24672bba4d6cb1cbcbac74df3ff17e4dfc5f5d18b846c342708",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "4a91ce52d0f23ed60e70b84b80c8eab32713f51ecda9137f5e09e71591f1cd1e"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "53b3e23868b1da0b702518124bc57af124c8e1b3982e641127b5e5bccf9438af",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "fe482470a8211e02279ba8818fb3b1cf341586610eaf00c16d99be9a3ccbb0bd"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "8609e8d2989897f341d4f0eb78d105d4f56869caf5e15ba14c482967dc691ecb",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "72ec55a11f603c3dcdcd74c6d8a8f6c1e2f55965781b8c3892c7fb1932de5500"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "00ad97b46722a7d697d63c0b8c4081ec226cf306738676de24c78afa05f06a16",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "e181361c41b988c92ccb1ca3c6d8188cfcf3152d37210585a19b1a3a1518c189"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "066d7beaaa0072d695823b08bc8f4dd07fdd479e540f9cad3f0cb01ac661488d",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "94d5b04b2ff58021b5020068c60e31c1b26e1f5e2ee0e6bb93dae5c58fc76d05"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "3a817999dee845b71d64fd580eb463ab071fccf808c8d5cc4f1b4e4025bf612d",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "e66970f15a70aa647fc0ae1d0fbce6d1542c9a4c11a01907395763b2dd465a01"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "e9519b2d47577b5eb957d9f12bb05141978c82f7c9a4d6f6ded4a84a52411a99",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "edeec54c270ce71c0658adcdf1405bd13c6e938c74a4daf90040f4efdac6111a"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "cc9ed7b4bf40788537d7b0f9e01a6edf27ed041d89e5d45aae88d9c09321bd8f",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "f4a6fab8cf9f205de5b844b72783f3055389f77b0ad58eda157a18a89edb3a22"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-PNVp2DNccU",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-PNVp2DNccU.mp4/-PNVp2DNccU.mp4",
+    "sourceVideoSha256": "c461bf809556c16336369ae0d6d897f3ac1ea3f0aa360c39b3d7fb06e7798cfa",
+    "checkedAt": "2026-11-26T01:09:09.215461+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "efa642f51af7d24672bba4d6cb1cbcbac74df3ff17e4dfc5f5d18b846c342708",
+      "local-chunk-001.json": "53b3e23868b1da0b702518124bc57af124c8e1b3982e641127b5e5bccf9438af",
+      "local-chunk-002.json": "8609e8d2989897f341d4f0eb78d105d4f56869caf5e15ba14c482967dc691ecb",
+      "local-chunk-003.json": "00ad97b46722a7d697d63c0b8c4081ec226cf306738676de24c78afa05f06a16",
+      "local-chunk-004.json": "066d7beaaa0072d695823b08bc8f4dd07fdd479e540f9cad3f0cb01ac661488d",
+      "local-chunk-005.json": "3a817999dee845b71d64fd580eb463ab071fccf808c8d5cc4f1b4e4025bf612d",
+      "local-chunk-006.json": "e9519b2d47577b5eb957d9f12bb05141978c82f7c9a4d6f6ded4a84a52411a99",
+      "local-chunk-007.json": "cc9ed7b4bf40788537d7b0f9e01a6edf27ed041d89e5d45aae88d9c09321bd8f"
+    },
+    "retainedTextSha256": "27ce4f142b706e78c5cec08043e1cbd6db181d51e15183dfe066ba4dce3843b7",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "64a862f4452675c4984489df1f6c9e62f262c6bdf24edb43978ce19870288fe8"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "47bea3ad4398d0720dd6ca070d168d8402f4c80f5c8930dead1d041a24a219f9"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "4253a9aa590f8bb7f0d0bfb7770a1332e8f11bc3f5df02037063baabe74eb7b9"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "a803198034f413b255b6afe40581804f100044f30171eddbe25a041cbae7d6d7"
+      },
+      {
+        "second": 80,
+        "file": "review-80.png",
+        "sha256": "44e7bc0b8028c922aaba528a9039a257cdb19aca5c23a1456ebd6f8c9a38bf26"
+      },
+      {
+        "second": 100,
+        "file": "review-100.png",
+        "sha256": "ceb81cf1b51785ff66030fda8590b0cee4ca8b967409c64e97009e34e79bda6f"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "31e26ce5c9b29c619b8dfe4f90261b24cb6ea99ec0160bed2c6cbedd4858b2ac"
+      },
+      {
+        "second": 140,
+        "file": "review-140.png",
+        "sha256": "03202e67845ad6747615190d74dc33bac5d501f61646c24aa3857705fb58f37e"
+      },
+      {
+        "second": 160,
+        "file": "review-160.png",
+        "sha256": "aefe50c1ee0beee2006c9775ccc80cffe73c30242f2adbc6a97ba5c9b7397cdf"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "e3247da7b49e8cd7604eb7e9e85e75e0a52cd5b13b21513770b6801d67c75cb2"
+      },
+      {
+        "second": 200,
+        "file": "review-200.png",
+        "sha256": "5a9b14861cc92267f7352ae1d6e14835be3e7dca64a7c658d27233b947826b2f"
+      },
+      {
+        "second": 220,
+        "file": "review-220.png",
+        "sha256": "ec4c4394ea030bf5678321a1a500510e9a6f6ee80c35129dd04ab88fc92a4d66"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "8cd0720cae0672db55c4e9a6c76c307ec1e6992983b07170e896f0613a0873a8"
+      },
+      {
+        "second": 260,
+        "file": "review-260.png",
+        "sha256": "d918b370c54e1e119684eaf5b328bf9c23e1c679455ca1e37766c1b51f284028"
+      },
+      {
+        "second": 280,
+        "file": "review-280.png",
+        "sha256": "26ee2074c618fc729f4eccb8d3454d084763ed79729e1d10286c86d656792ae6"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "4e180ebaf6b0d527275693c530f15046803a78fa55cd7687da823ee84ae3e471"
+      },
+      {
+        "second": 320,
+        "file": "review-320.png",
+        "sha256": "be54c5c2699b2e05cdb2017d0e9645c770a298e94d8e1dde31a429afbfdce5c9"
+      },
+      {
+        "second": 340,
+        "file": "review-340.png",
+        "sha256": "e0a431d7a4e7727aa21d46e879efafb62e2ac47a9750bab989f814770460dea7"
+      },
+      {
+        "second": 360,
+        "file": "review-360.png",
+        "sha256": "829cad912f13b561c2bc671600b7fb69235e9edc12533e2929b9e1cc004c13b3"
+      },
+      {
+        "second": 380,
+        "file": "review-380.png",
+        "sha256": "657e6ecffcc3c7277083ba233a4c34d8ae85ac5084f236057348f59c6fbcb4a7"
+      },
+      {
+        "second": 400,
+        "file": "review-400.png",
+        "sha256": "18b97a9f1d2825c54fd8cf400e9f55b4951743863f8971cfae52028997191864"
+      },
+      {
+        "second": 420,
+        "file": "review-420.png",
+        "sha256": "589324cba263f4b27700fefb744e0a2080f0fd3d92d8c24b125216ec0eae5456"
+      },
+      {
+        "second": 440,
+        "file": "review-440.png",
+        "sha256": "ad7d2c35b9cbc5ed8be24b259fd7b4820583d6d9fe531a42d76fdac86444d888"
+      }
+    ],
+    "sourceConflictNote": {
+      "attributionOnly": true,
+      "noChoiceMade": true,
+      "summary": "These notes preserve the recording's examples, written symbols and counting conventions separately from the unchanged generated text. They are not an independently validated replacement account of algebraic terminology.",
+      "statements": [
+        {
+          "second": 120,
+          "text": "The opening board is 2\u00b73 + 4 - 7y and marks three terms. It boxes 2\u00b73, 4 and 7y, lists 2 and 3 as factors of the first product, and circles 7 as a coefficient. This preserves the recording's own handling of the subtraction sign and positive 7, rather than silently rewriting it into another sign convention."
+        },
+        {
+          "second": 200,
+          "text": "The green example is 3x + xy + yz. The source marks three terms and lists their factors as 3,x; x,y; and y,z. It circles the 3 and writes an implicit 1 before xy while discussing coefficients."
+        },
+        {
+          "second": 300,
+          "text": "The middle example is xyz + (x + 1)(y) + 4x. The source treats the whole parenthesized x + 1 as one factor at the outer level, then boxes that smaller expression to discuss its two terms x and 1. The visible factor is x + 1, separate from the raw paragraph that first recognizes x plus y and then x plus 1."
+        },
+        {
+          "second": 440,
+          "text": "The final expression is 3x/y + 5x\u00b2y + xy\u00b2z\u2075 + 1. Its written factor lists are 3,x,1/y; 5,x\u00b2,y; and x,y\u00b2,z\u2075. The source shows 5\u00b7x\u00b7x\u00b7y as another expansion but explains its convention of counting x\u00b2 as one factor in the displayed form. The added constant 1 is the fourth term. These source counts depend on the displayed grouping; the raw outputs and their compressed factor wording are unchanged."
+        }
+      ]
+    },
+    "reason": "All8complete unchanged turbooutputsread. IndependentEnglishp0.999895.23spreadframes/full120300440inspected.7internalcutssourcesilence. Attributiononlynotes preserve sourceexpressions, signandgroupingconventions, parenthesizedfactor and exponentfactorcounts withoutindependentvalidation/rawrepair."
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "noChoiceMade": true,
+    "summary": "These notes preserve the recording's examples, written symbols and counting conventions separately from the unchanged generated text. They are not an independently validated replacement account of algebraic terminology.",
+    "statements": [
+      {
+        "second": 120,
+        "text": "The opening board is 2\u00b73 + 4 - 7y and marks three terms. It boxes 2\u00b73, 4 and 7y, lists 2 and 3 as factors of the first product, and circles 7 as a coefficient. This preserves the recording's own handling of the subtraction sign and positive 7, rather than silently rewriting it into another sign convention."
+      },
+      {
+        "second": 200,
+        "text": "The green example is 3x + xy + yz. The source marks three terms and lists their factors as 3,x; x,y; and y,z. It circles the 3 and writes an implicit 1 before xy while discussing coefficients."
+      },
+      {
+        "second": 300,
+        "text": "The middle example is xyz + (x + 1)(y) + 4x. The source treats the whole parenthesized x + 1 as one factor at the outer level, then boxes that smaller expression to discuss its two terms x and 1. The visible factor is x + 1, separate from the raw paragraph that first recognizes x plus y and then x plus 1."
+      },
+      {
+        "second": 440,
+        "text": "The final expression is 3x/y + 5x\u00b2y + xy\u00b2z\u2075 + 1. Its written factor lists are 3,x,1/y; 5,x\u00b2,y; and x,y\u00b2,z\u2075. The source shows 5\u00b7x\u00b7x\u00b7y as another expansion but explains its convention of counting x\u00b2 as one factor in the displayed form. The added constant 1 is the fourth term. These source counts depend on the displayed grouping; the raw outputs and their compressed factor wording are unchanged."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "27ce4f142b706e78c5cec08043e1cbd6db181d51e15183dfe066ba4dce3843b7"
+  }
+}

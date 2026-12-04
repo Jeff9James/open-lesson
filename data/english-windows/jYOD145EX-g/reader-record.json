@@ -1,0 +1,122 @@
+{
+  "id": "jYOD145EX-g",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/bridge-course-class-10th-science/x37589313f9a4c197:untitled-80/x37589313f9a4c197:magnetic-effects-of-current/v/magnetic-strength-is-strongest-at-the-ends",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/jYOD145EX-g.mp4/jYOD145EX-g.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T09:59:56.637081+00:00",
+  "audioDuration": 34.0279375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 34028,
+      "text": "I have a bar magnet with me and some iron filings. I will place the bar magnet onto these filings and what do we see? We see the filings are stuck to the magnet, right? They are attracted. But look at where the iron filings are attracted the most. Near the ends of the magnet, right? At the north and the south pole. So, this shows that the effect of a magnet is strongest at its ends, is strongest at its poles."
+    }
+  ],
+  "manifestSha256": "3051196b1eb6240a2287c7caf813c7dab7648f19c89bcfb25ab18c7958cc93b1",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "f45c29535a99699b7b76be7aae71a59c592aa1605e89a7511f260e8d3df48dfd",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "dfdd7c0661a119de21a3ef2d2e68a3ecf82a496a790a25c0baaf7b104b8b1eaf",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "f45c29535a99699b7b76be7aae71a59c592aa1605e89a7511f260e8d3df48dfd",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "jYOD145EX-g",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/jYOD145EX-g.mp4/jYOD145EX-g.mp4",
+    "sourceVideoSha256": "64ce3fcaac4543368ae86e4368fbba99c1838ed9a293d65ca5c55bd11c57a63b",
+    "checkedAt": "2026-11-28T09:59:56.637081+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "dfdd7c0661a119de21a3ef2d2e68a3ecf82a496a790a25c0baaf7b104b8b1eaf"
+    },
+    "retainedTextSha256": "08a78d26e577d3111b0da26f47a3853d98d0adcda3b93396294a42318384c5e0",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "88549fcd274e1b6e81c34212368c39291ac6d88b810bb2d48ffc2063e4acecd6"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "9205e837456b4a367d04b04309f2e98d35130a98e1d8c8676f52866019d2c391"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "2d0d1ab4790e110f63a6db69ea6444d1a626c03204be7c866841b63bfab3f8a8"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "3a092ef06b24a97487795a2eba30ac7261baf6fd3ab76cb2c3d75c669402153c"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "00f4a25d71e59a521d1c96d2d518957a448d65fc30307d921b1ae7a6694f775a"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "0fb2a3f3bbcc27464d214a9a739d8b18621efc4a794af38343362239fa0a9631"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "0bb7ddaf987d00c6934f4dde3728c592fbdca0cdec380f8177bc3d7413d9e614"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "c193f1dd47b55d3512cfbd8ebb4fd987e9259c174bfe936b7bc3a11f47a2e014"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "5d27358666ce7b150aedd258bad786c63e15ef9f26327f66643177bb63842c18"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "8290107685f4c595451b7ff5e3fa4a5653ad8b676d230b65c87af6d6f57ff491"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "66eb61704e161a8a2050f127de659c2f389c66ea2fab4e06f38e5e379ba85f14"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "692256e5cf017140197904af3be5931db9426ac689fbe0c1b1db06b1f985cca3"
+      }
+    ],
+    "reason": "Full 34.028-second source audio independently rendered and compared against complete unchanged turbo window. Every spoken word matches. Twelve source frames visually inspected showing iron filings concentrated at both ends of the bar magnet. All instruction and terms retained; no math, patches or safety issue. First-choice decoder, no alternatives needed."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "08a78d26e577d3111b0da26f47a3853d98d0adcda3b93396294a42318384c5e0"
+  }
+}

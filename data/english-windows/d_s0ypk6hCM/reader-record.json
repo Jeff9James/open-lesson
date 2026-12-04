@@ -1,0 +1,251 @@
+{
+  "id": "d_s0ypk6hCM",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:probability-ncert-new/x6f66cbee9a2f805b:applications-of-bayes-theorem/v/probability-of-the-transferred-ball",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/d_s0ypk6hCM.mp4/d_s0ypk6hCM.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T09:35:22.896070+00:00",
+  "audioDuration": 327.8193125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 29477,
+      "text": "We have two boxes, box 1 and box 2. Box 1 has three red and four blue balls, and box 2 has four red and five blue balls. Here's the problem. One ball is transferred from box 1 to box 2, and then a ball is drawn from box 2. So it's a two-step process. First, we pick a random ball from box 1 and move it to box 2, and then we pick a random ball from box 2, and then take it out. The ball so drawn is found to be red in color. Now the question is,"
+    },
+    {
+      "startTime": 29477,
+      "endTime": 60772,
+      "text": "find the probability that the transferred ball is blue. So pause the video, try this out. Okay, let's make both the scenarios. We can transfer either the red ball or the blue ball. First, let's see what happens when we transfer the red ball. So when we transfer the red ball, we're left with two red balls here. This third red ball moves here. Four blue balls here, as it is. Here we have four red balls of its own and then five blue balls. So this is the scenario when we transfer the red ball. What happens when we transfer the blue ball?"
+    },
+    {
+      "startTime": 60772,
+      "endTime": 90729,
+      "text": "So we have three red here and then three blue. The fourth blue moves to this one. Then we have four red of its own and then five blue of its own. So these are the two scenarios. Let's figure out the probabilities. What's the probability of transferring the red ball? Because we have three red and four blue picking a red ball out of these seven, that's going to be three by seven. So what's the probability of transferring a blue ball? That's going to be four by seven, four divided by seven total."
+    },
+    {
+      "startTime": 90729,
+      "endTime": 120755,
+      "text": "Let's move here. Given this scenario for box two, what's the probability? Because we're asking that the drawn ball is found to be red. So what's the probability that the drawn ball is red? So this is five by 10. That's going to be half. And in this scenario, what's the probability that the drawn ball is red? This is four by 10 or two by five. So now we have all the probabilities. We can draw the tree diagram. So start, pick a ball. We can pick a red ball or a blue ball. It could be a red transfer or a blue transfer."
+    },
+    {
+      "startTime": 120755,
+      "endTime": 150594,
+      "text": "In both the scenarios, we can pick a red ball from box two. So this is picking red. Let's put in the probabilities. Red transfer has the probability of 3 by 7. Blue transfer has the probability of 4 by 7. If the red transfer happens, the probability of picking a red ball is 1 by 2. And if blue transfer happens, the probability of picking a red ball is 2 by 5. So now we have all the probabilities. We can figure this out. Probability that the transferred ball is blue, given that the red ball is blue."
+    },
+    {
+      "startTime": 150594,
+      "endTime": 181226,
+      "text": "we picked a red ball. This means probability of blue transfer given that the picked ball was red. How do we figure this out? That's equal to the denominator is the probability of both the branches added and the numerator is the probability of this branch only. So this is what we have to figure out. 4 by 7 times 2 by 5 divided by 4 by 7 times 2 by 5 plus 3 by 7 times 1 by 2. So let's simplify the denominators for the denominator. We have 7, 2 and 5. So"
+    },
+    {
+      "startTime": 181226,
+      "endTime": 210500,
+      "text": "Let's make this 70. So 70, 7 times 2 times 5. So this is 3 times 5. That's 15. And here we have 8 times 2. That's going to be 16. Numerator, let's also make that 70. 7 times 5 is 35 times 2 is 70. So 4 times 2 is 8 times 2 is 16. So this is what we have. We can cancel 70 out. This is 16 divided by 15 plus 16 or 16 divided by 31. So that's slightly, very slightly above 50%."
+    },
+    {
+      "startTime": 210500,
+      "endTime": 240243,
+      "text": "So it's 50 point something or 51 point something percent, 16 by 31. This is the probability that the blue ball was transferred, given that what we picked from box two was a red ball. Let's try part two of this. What is the probability that the transferred ball is red if the picked ball turns out to be blue? So let's change the colors. Pause the video. Try this out. Okay. Let's figure out these two probabilities. If the red ball was transferred,"
+    },
+    {
+      "startTime": 240243,
+      "endTime": 269908,
+      "text": "What is the probability that the picked ball was blue? So probability of picking blue, that's going to be 5 by 10. That's still going to be half. Here, the probability of picking blue, that's going to be 6 by 10 or 3 by 5. Now let's make the tree diagram. Let's be very careful. Here's the start. We can either transfer red or transfer blue. In both the scenarios from box two, we can pick a blue ball picking blue. Let's put in the probabilities. This is 3 by 7. This is 4 by 7."
+    },
+    {
+      "startTime": 269908,
+      "endTime": 299205,
+      "text": "Given red transfer, what's the probability of picking blue? That's half. And given blue transfer, what's the probability of picking blue? That's 3 by 5. We need to figure out the probability that the red ball was transferred, given that the picked ball was blue. That's going to be the denominator is the sum of the probabilities of both of these branches. And the numerator is going to be this left branch, the probability of this left branch. That's 3 by 7 times 1 by 2 divided by 3 by 7 times 1 by 2 plus 4 by 7 times 3 by 5."
+    },
+    {
+      "startTime": 299205,
+      "endTime": 327819,
+      "text": "Again, let's make all the denominators 70. This becomes seven times two times five. So three times five is 15, seven times five is 35 times two is 70. So 12 times two is 24. Here numerators 15 by 70, 70 cancels out. This is 15 by 15 plus 24 or 15 by 39. We can cancel by three. That's going to be five by 13. So this is the probability that a red ball was transferred given that the picked ball was blue."
+    }
+  ],
+  "manifestSha256": "a64cd64f8829cf7e9e7a81d6f3d03d22e39b45c5f43b2102a601e8395d37ae48",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "b4dc4ed7ad841d1c0dee263399fe5c337c302687815b353f831af02ec834073f",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "ea9ec24712b1f08693cad3573affa91b76c8ef943b1ab47cbcfbb034e71d11e5",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "da591b0160db541d15653cce84756a2bc9ce1d431c6f96b1e8edb38681b78332"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "8684fa158ba96093d7ba9b63cd483e2c12b6c34587f32d47a6ae4ba5bbd8f9c2",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "1caf4d0a6938a774e3e6df4a59889770bc55b91ad381de94877580755e0c3695"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "7fc480cacc3b38d385228984c8a9b6912bc1c08651f70381ed15f1df16ce0882",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "4336669d32eec66e98274bf67727ec22985489fed3f913af0dd762064c54e2fd"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "f5c3cc440d41d957aa67e25449858719138aabb953dee5f783786f9a2a259d5f",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "435ce648cc88ec43aa6b9b34077c2e6a49fb4f5dbc067fd88ed8937eca579eba"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "d21c28dbe1447975d5b295f7b61fe111ff0bd4d370cbec3dc6256d471b1ce438",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "9bce57b66a21085424ddd915ecf8944b6b82a9c7c02fd94f64c9ae9fca9a8461"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "404d623ea8d437b0173757881825005f647df730cc667a87e8b3194ee9214277",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "4940a8b17b1095279f5eab9a040f5a4253ac7faad4c4e0c857dd9c6c890c4504"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "15d34dc4a49a8f6b0448ce1972316655860ce7ca270715160100e476ce63e16b",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "3d019a7142bb0cff8063717050f9642ccbdc1d1115d561a1ef67c48676d9f287"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "172be74bd9aa6464cbfb413a450141b587ab4c37d5ad06b863e69da6ee420a63",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "59157a6e09d0b3eaa891e9536cc371a8dc6382f06d7f4bebadeb4772ae86bfa4"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "872a073d78b7ac77631645eebb4fb82888be0782846cb11aa5b3972797184c14",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "6840e498e90b14ccd43d033c905970a2372b67789d1e12febab09e360ead4bf4"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "e80824820035c36e354b514a85daad14a6a8c4de68f2fc09f4cb2697a03894b5",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "55e162816c6955941b3a4f28787f94393765594ce811bbb507f944d63d96e387"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "c3b16288af059c7091a0ac327e256dd6af28296efccf2a0d9cedd210a87f0265",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "709ed99883d98d70a454a85e1a5d716aaa73d8a9c1f3ed309377e085d6a844bd"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "d_s0ypk6hCM",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/d_s0ypk6hCM.mp4/d_s0ypk6hCM.mp4",
+    "sourceVideoSha256": "169bad33310fa0d3e830c0c722f177ec31ca023c58ca260f51b18c3e42e23fa8",
+    "checkedAt": "2026-11-24T09:35:22.884365+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "ea9ec24712b1f08693cad3573affa91b76c8ef943b1ab47cbcfbb034e71d11e5",
+      "local-chunk-001.json": "8684fa158ba96093d7ba9b63cd483e2c12b6c34587f32d47a6ae4ba5bbd8f9c2",
+      "local-chunk-002.json": "7fc480cacc3b38d385228984c8a9b6912bc1c08651f70381ed15f1df16ce0882",
+      "local-chunk-003.json": "f5c3cc440d41d957aa67e25449858719138aabb953dee5f783786f9a2a259d5f",
+      "local-chunk-004.json": "d21c28dbe1447975d5b295f7b61fe111ff0bd4d370cbec3dc6256d471b1ce438",
+      "local-chunk-005.json": "404d623ea8d437b0173757881825005f647df730cc667a87e8b3194ee9214277",
+      "local-chunk-006.json": "15d34dc4a49a8f6b0448ce1972316655860ce7ca270715160100e476ce63e16b",
+      "local-chunk-007.json": "172be74bd9aa6464cbfb413a450141b587ab4c37d5ad06b863e69da6ee420a63",
+      "local-chunk-008.json": "872a073d78b7ac77631645eebb4fb82888be0782846cb11aa5b3972797184c14",
+      "local-chunk-009.json": "e80824820035c36e354b514a85daad14a6a8c4de68f2fc09f4cb2697a03894b5",
+      "local-chunk-010.json": "c3b16288af059c7091a0ac327e256dd6af28296efccf2a0d9cedd210a87f0265"
+    },
+    "retainedTextSha256": "3bd011720e88d70d1e0b8494071cd8c5248c6a66c07526f6875d683efbc40d8b",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "db70ee60663dea6f28e3d8b6dd338240e60cccd53508bb1fb6f002db1b35dabf"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "e1bddd22f811f1e3f73ea276c9ca5afb3205402e0af67bad02b6044b0fdb327d"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "4c36e8c731115e6c3e0598f3a7a7d5d0f7aef5c77824652471d3d00bad8a2df8"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "5ebdd2224bd602bfabcaa2f6b8d612bb2cb53d104ee5f21ce6f2d71907ff26dd"
+      },
+      {
+        "second": 210,
+        "file": "review-210.png",
+        "sha256": "17706b73d9fd64aa41abdbffd16baf5d47554903ce6746feec7707c905bb8ba8"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "c14b9a5a93b5294c82ed59399b5add881b003d349421535fa1287bdc9ace4ec3"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "e322a9d179872f666cde0fefbe26505215c98e957487598205415aeec6602bcb"
+      },
+      {
+        "second": 327,
+        "file": "review-327.png",
+        "sha256": "47ede89b881ac2e845fd7c9cb79f44b61d147734defd357a56b33e0ed171affc"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 180,
+        "text": "The board identifies the requested conditional probability as P(Blue transfer | Picked Red). It gives transfer probabilities 3/7 and 4/7, with respective red-draw probabilities 1/2 and 2/5. The displayed fraction is ((4/7) \u00d7 (2/5)) / (((3/7) \u00d7 (1/2)) + ((4/7) \u00d7 (2/5))). This separate board note preserves the conditioning event and denominator grouping where raw recognition confuses the colors."
+      },
+      {
+        "second": 210,
+        "text": "The first result on the board is P(Blue transfer | Picked Red) = (16/70) / ((15 + 16)/70) = 16/31. Parentheses retain the two fraction levels separately from the unchanged raw recognition."
+      },
+      {
+        "second": 327,
+        "text": "For the second question, the board changes the observed draw to blue and asks about red transfer. It gives P(Red transfer | Picked Blue) = ((3/7) \u00d7 (1/2)) / (((3/7) \u00d7 (1/2)) + ((4/7) \u00d7 (3/5))) = (15/70) / ((15 + 24)/70) = 5/13. This separate note preserves the changed conditioning event, the branch probabilities and the grouped denominator."
+      }
+    ],
+    "reason": "Read all eleven complete English outputs covering327.8193125seconds. Full opening independently checked as English. Inspected spread source frames and full180/210/327sec boards. Separate board notes preserve the changed observed color and nested conditional fractions. Raw recognition unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 180,
+      "text": "The board identifies the requested conditional probability as P(Blue transfer | Picked Red). It gives transfer probabilities 3/7 and 4/7, with respective red-draw probabilities 1/2 and 2/5. The displayed fraction is ((4/7) \u00d7 (2/5)) / (((3/7) \u00d7 (1/2)) + ((4/7) \u00d7 (2/5))). This separate board note preserves the conditioning event and denominator grouping where raw recognition confuses the colors."
+    },
+    {
+      "second": 210,
+      "text": "The first result on the board is P(Blue transfer | Picked Red) = (16/70) / ((15 + 16)/70) = 16/31. Parentheses retain the two fraction levels separately from the unchanged raw recognition."
+    },
+    {
+      "second": 327,
+      "text": "For the second question, the board changes the observed draw to blue and asks about red transfer. It gives P(Red transfer | Picked Blue) = ((3/7) \u00d7 (1/2)) / (((3/7) \u00d7 (1/2)) + ((4/7) \u00d7 (3/5))) = (15/70) / ((15 + 24)/70) = 5/13. This separate note preserves the changed conditioning event, the branch probabilities and the grouped denominator."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "3bd011720e88d70d1e0b8494071cd8c5248c6a66c07526f6875d683efbc40d8b"
+  }
+}

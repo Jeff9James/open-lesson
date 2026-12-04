@@ -1,0 +1,121 @@
+{
+  "id": "hVI0oyhnuMw",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:linear-programming-ncert-new/x6f66cbee9a2f805b:linear-prgramming-problems-and-its-mathematical-formulation/v/introduction-to-linear-programming",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/hVI0oyhnuMw.mp4/hVI0oyhnuMw.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-23T19:14:09.538259+00:00",
+  "audioDuration": 207.9579375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59674,
+      "text": "Imagine it's Diwali and a local sweet shop owner wants to make the maximum profit. They can make ladoos and barfis but they have limited maida, sugar, khoya and only a certain number of hours to prepare them. The question is how many ladoos and barfis should they make? Here's another scenario. Think about a farmer in Punjab or Haryana. They have a piece of land and need to decide how much of it to use for growing wheat and how much to use for rice. They want the best possible income. Now they have constraints like limited water supply, fertilizers and of course the total land area. Or even you. You preparing for your board exams, you have limited hours to study. You have to think about which subjects you should spend more time on to maximize your total score considering some subjects may be tougher or carry more marks. Now these situations where we want to find the best possible outcome like maximizing profit or maximizing our scores."
+    },
+    {
+      "startTime": 59674,
+      "endTime": 120338,
+      "text": "They come with certain limitations or constraints and are exactly where a powerful mathematical tool called linear programming comes in handy. Now, this is not the programming that you hear about in coding. This is different. Let's break it down. It's made up of two words, linear and programming. Linear tells us that the relationships between the factors at play will form a straight line on a graph. And programming, well, it simply means planning or finding a systemic way to find the best possible decision or program of actions. Now, this is not just a chapter in our textbooks. It's applied in big industries for managing transport, in economics, and even in planning government projects to use taxpayer money wisely. Let's look at a concrete example in detail. This is the story of the furniture dealer. This dealer sells tables and chairs. He makes a profit of 250 on tables and rupees 75 on chairs. So every table sold will give him a profit of 250."
+    },
+    {
+      "startTime": 120338,
+      "endTime": 180275,
+      "text": "and every chair sold will give him a profit of 75. What's his objective? Well, his objective is to maximize profit. That's what we call in this chapter the objective function. Now, what is this furniture dealer's decision variables? He needs to figure out how many tables and chairs to buy. And what are the limitations or constraints? Let's take a few examples. He might have some limited money to invest. Let's say he has only 50,000 to invest. Because he's in the business of buying and selling tables and chairs, let's say he purchases these tables and chairs at some cost. Let's say the table costs Rs. 2500 and chair costs Rs. 500. Then there's his warehouse. His warehouse has a limited space. It can only store up to 60 items in total. And finally, we have mathematical constraints. The number of tables and chairs can't be negative. You can't have minus 3 tables or minus 4 chairs lying around."
+    },
+    {
+      "startTime": 180275,
+      "endTime": 207958,
+      "text": "So the big question is, given that this budget and space and the different costs and profits, how many tables and chairs should this furniture dealer buy to make the total profit as large as possible? These are the kind of questions that this chapter, Linear Programming, deals with. Now this was an introduction for this chapter. In the next video, we'll learn how to write all of this stuff using math. That's what we call formulating a linear programming problem."
+    }
+  ],
+  "manifestSha256": "d32f346425867d3e3496cee7c0b611965ba0fc9556a20eaa4bac9701182867a0",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "c823a632d16959a68677dd8c7cf1bd427334b5c393996f47daf2a81cf285954b",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "d54c1106276e81fbad8f3b08bbfd653b70dbe1ccaaaf6517ec8355e16d3b037e",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "9e5edf41b38b2a30767003fae0df8cf4092b37fa57eb360d49cff54fca33d1f8"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "de3cc59ab467f054535d25a43d5481f6fc282ebf35b5508f6b0c5c776bf2bbf0",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "20c08bbcf4e6ae662176267c81b4c0dedcc170b7bba2a26b18419d7beda54f53"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "1680688f6da852ec17b949f545e99291fe3a240371ae9b34127b46168b7a8c60",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "a9e4fb958c2f63c6057d5f0db6e58364f56d0a0941a2b533e5b5a7bdce4b34eb"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "6807bb8ff51c65f2144cf807bcb2c84c2de58e7a70a557756f56e07317f6dc6a",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "b51291f860450ca7c105ca8458c644ac165af112a3b56323aab03b46b4ab9e2f"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "hVI0oyhnuMw",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/hVI0oyhnuMw.mp4/hVI0oyhnuMw.mp4",
+    "sourceVideoSha256": "00e0a7c8de948e8b726a928c74b1df3a0133a25969ce8dc1d771fd977533e36c",
+    "checkedAt": "2026-11-23T19:14:09.530516+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "d54c1106276e81fbad8f3b08bbfd653b70dbe1ccaaaf6517ec8355e16d3b037e",
+      "local-chunk-001.json": "de3cc59ab467f054535d25a43d5481f6fc282ebf35b5508f6b0c5c776bf2bbf0",
+      "local-chunk-002.json": "1680688f6da852ec17b949f545e99291fe3a240371ae9b34127b46168b7a8c60",
+      "local-chunk-003.json": "6807bb8ff51c65f2144cf807bcb2c84c2de58e7a70a557756f56e07317f6dc6a"
+    },
+    "retainedTextSha256": "74a9a0078a6a8520db4121cc5a32003da2fd33ca646431a61b7b0a4e809761c3",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "60f2c971d4f92e8512727c7d3f2d03d91e2c56679a1695eb75c04652eed943f7"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "41d3f15afdec59cf97dd12e99e47b9e4c73e33d16ce5990da165cd64b185fd59"
+      },
+      {
+        "second": 100,
+        "file": "review-100.png",
+        "sha256": "e39cda874e6ff4ab0547a1f238f4b77303234e16f82ebfd632ba4e676c2613a8"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "41c618bdbcfe55bbb8febc60328b3c9d0efe00ccb1eb3b38736624427726f05c"
+      },
+      {
+        "second": 205,
+        "file": "review-205.png",
+        "sha256": "ab2370425e553545d1edd407872a2caa51da225111bdae7243cf0f54d639f11e"
+      }
+    ],
+    "corrections": [],
+    "reason": "Read all four complete English decoder outputs covering207.9579375seconds and inspected five spread source frames plus enlarged205second final board. The source introduces optimization with everyday examples and a furniture-dealer objective, decision variables and constraints. Displayed figures match the retained output; no extra notation correction is needed. Every raw word and boundary remains unchanged."
+  },
+  "boardCorrections": [],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "74a9a0078a6a8520db4121cc5a32003da2fd33ca646431a61b7b0a4e809761c3"
+  }
+}

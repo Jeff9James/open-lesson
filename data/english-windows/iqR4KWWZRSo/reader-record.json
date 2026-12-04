@@ -1,0 +1,147 @@
+{
+  "id": "iqR4KWWZRSo",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/up-science-grade-6-revision-course-full-term/x017c12e57b64cfa8:week-1/x017c12e57b64cfa8:untitled-210/v/in-vaporisation",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/iqR4KWWZRSo.mp4/iqR4KWWZRSo.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T05:05:32.352197+00:00",
+  "audioDuration": 102.6893125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60000,
+      "text": "I have some water in the container and I have this salt. I've added the salt and started dissolving the salt in this water. So I'll try mixing it, I'll try to dissolve it for some time. And that much salt has dissolved. So I'll add some more and then dissolve it again. All right, I've dissolved all the salt. Now I have switched on the flame and now I will wait for this water to start vaporizing, which means that all the water is getting changed or converted into gas or vapor. That is what vaporization means. Liquid changing into gas. Now notice what starts happening as the water starts boiling. Do you see the salt getting deposited on the sides of the container and also on the top of the container? Just like how you see in front of you. Most of the water has been boiled and see the salt that."
+    },
+    {
+      "startTime": 60000,
+      "endTime": 102689,
+      "text": "has been deposited on the sides of the container and also what you see around the container this is also salt so the salt that you dissolved this is the same salt that you see in front of you outside the container and also deposited around the container this method of separating a solid from a liquid in this case salt from water something that is dissolved in water is called vaporization through vaporization we were able to separate the dissolved salt from water and there you go this is one more method of separation in this case the solid was in fact dissolved in liquid and we were able to separate it through the process of vaporization"
+    }
+  ],
+  "manifestSha256": "cbb6dddb2a677b460b1f0a66fda469ec34fe417e29ce92e11fc656c1cab99f6a",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "bc6d14ecfa8d05498a7b108005ca072f084afb7c9ef948be9ee32118499cde2f",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "7ab76e2f34a14d4d609e928299790b2fa7cb901f2d732446debbb672c48a13e0",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "168b5e81be7650861c74924beb61586db9dd246eb67492da52245a8e1579e53a",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "fdf3de7d151b913067a2075af523cf1524fc84d97ea87e7c90be7d7c3fe1a925",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "0119b1f9fd016c784d04392132a33e9ce0cd59496f7a2da7e167ad7b6f00ef25",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "9679c94cf3bf1ef9f265828ba30fea4ab434b514f1139b41a54e5c267f667732",
+        "reason": "Medium omits article a before liquid. Turbo preserves source article unchanged."
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "iqR4KWWZRSo",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-reasoning-warning",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/iqR4KWWZRSo.mp4/iqR4KWWZRSo.mp4",
+    "sourceVideoSha256": "c3a7dad870749915bf23e49a20e1c59cc3a9331b9494d9fcf3589cd6bd41dfbe",
+    "checkedAt": "2026-11-28T05:05:32.352197+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "7ab76e2f34a14d4d609e928299790b2fa7cb901f2d732446debbb672c48a13e0",
+      "turbo-chunk-001.json": "fdf3de7d151b913067a2075af523cf1524fc84d97ea87e7c90be7d7c3fe1a925"
+    },
+    "retainedTextSha256": "8a1d8c20721587b80969f82b50bec6f92aa27918560706adfcc2920b99188107",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "acde89349d8e47fce3f50bdcf95bf8cc3c6a88180b01fd8a6fe6a493d4fac9f3"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "848ae7d180d866fd6c98cb26afa588ae66019785f981cab15ab86309a62d1e1d"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "b27cb4d3f589407006e423679bee6e78f45c01c9724c14a75a3663a48f55a904"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "a40d7cb11822d67ba98c6c47aeba613d6dcfb1a6e6271f890eea74bfa868c34e"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "22495a7b01e1b81e7eb97135b5894e3fea34c18b67b530ade872f670e0d064ef"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "9a724050d98e3db4c73bb63c0350c8c6c716dd075e9b008580f5a9a4dc360a25"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "b7b8298686db03de144ff41ec5aadb826c23a20e35f1adb1a377cbbce60627bc"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "f084c720ea65e5e7dcd89475bbbf3c4050049823e8fbbb8712d017f61c665250"
+      },
+      {
+        "second": 100,
+        "file": "review-100.png",
+        "sha256": "45539eb7b89c3409e5ccceb7dc32343699edadf24bbaaf97ad3164d7ea4a4a8a"
+      }
+    ],
+    "reason": "Full audio and nine source frames reviewed. Medium000 and turbo001 retain all instruction and technical terms; medium000 omits only a non-instructional repeated just. Filled repetition caveat within parent gate, no text patches. Medium001 omits article and stays unused. Dissolving salt, boiling, deposited salt and vaporization explanation preserved. Separate NFPA-attributed safety note leaves raw unchanged.",
+    "sourceReasoningWarning": {
+      "noProofRepair": true,
+      "summary": "Safety note: The source shows boiling water over a flame. Watch the demonstration rather than trying it alone. NFPA advises staying in the kitchen while boiling and keeping anything that can catch fire away from the stovetop. This is a safety note, not a complete procedure. The raw lecture remains unchanged.",
+      "issues": [
+        {
+          "second": 24,
+          "text": "The source shows boiling water and a flame. This is a demonstration, not a complete safety procedure. NFPA guidance: https://www.nfpa.org/education-and-research/home-fire-safety/cooking"
+        }
+      ]
+    }
+  },
+  "sourceReasoningWarning": {
+    "noProofRepair": true,
+    "summary": "Safety note: The source shows boiling water over a flame. Watch the demonstration rather than trying it alone. NFPA advises staying in the kitchen while boiling and keeping anything that can catch fire away from the stovetop. This is a safety note, not a complete procedure. The raw lecture remains unchanged.",
+    "issues": [
+      {
+        "second": 24,
+        "text": "The source shows boiling water and a flame. This is a demonstration, not a complete safety procedure. NFPA guidance: https://www.nfpa.org/education-and-research/home-fire-safety/cooking"
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "8a1d8c20721587b80969f82b50bec6f92aa27918560706adfcc2920b99188107"
+  }
+}

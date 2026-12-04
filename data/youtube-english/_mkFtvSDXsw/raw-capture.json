@@ -1,0 +1,128 @@
+{
+  "captionTracks": [
+    {
+      "kind": "asr",
+      "languageCode": "en",
+      "name": {
+        "simpleText": "English (auto-generated)"
+      }
+    }
+  ],
+  "capturedAt": "2026-11-23T09:48:50.254Z",
+  "duration": "211",
+  "kind": "YouTube auto-generated captions",
+  "panel": "\n  \n  \n  \n  \n    \n      Transcript\n      \n    \n    \n    \n  \n  \n  \n  \n  \n  \n\n\n\n\n\n\n  \n    \n      \n    \n    \n      \n    \n  \n\n  \n    \n      \n    \n    \n      \n    \n  \n\n  \n    \n      \n    \n    \n      \n    \n  \n\n  \n    \n      \n    \n    \n      \n    \n  \n\n\n\n\n\n",
+  "segments": [
+    {
+      "text": "one angle whose tangent is half is 0.46 radians. So we're saying that the tangent right over here is half. So the",
+      "time": "0:00"
+    },
+    {
+      "text": "tangent of 0.46 radians is equal to 1/2.",
+      "time": "0:08"
+    },
+    {
+      "text": "And another way of thinking about the tangent of an angle is that's the slope of that angle's terminal ray. So it's the slope of this ray right over here.",
+      "time": "0:14"
+    },
+    {
+      "text": "That makes sense that that slope is about 1/2. Now what other angles have a tangent of 1/2? So let's look at these choices. So this is our original angle",
+      "time": "0:23"
+    },
+    {
+      "text": "0.46 radians plus / 2. If you think in degrees, p is 180. P / 2 is",
+      "time": "0:32"
+    },
+    {
+      "text": "90°. So this one is going to look like this, where this is an angle of pi / 2.",
+      "time": "0:40"
+    },
+    {
+      "text": "And just eyeballing it, you immediately see that the slope of this ray is very different than the slope of this ray",
+      "time": "0:51"
+    },
+    {
+      "text": "right over here. In fact, they look like they are perpendicular because they have an angle of pi over 2 between them. But",
+      "time": "0:58"
+    },
+    {
+      "text": "they're definitely not going to have the same tangent. They don't have the same slope. Let's think about p - 0.46.",
+      "time": "1:06"
+    },
+    {
+      "text": "So that's essentially pi, which is going along the positive x ais. You go all the way around, halfway around to your pi radians,",
+      "time": "1:15"
+    },
+    {
+      "text": "but then we're going to subtract 0.46.",
+      "time": "1:23"
+    },
+    {
+      "text": "So, it's going to look something like this.",
+      "time": "1:32"
+    },
+    {
+      "text": "Another way to think about it, if we take our original terminal ray and we flip it over the y-axis, we get to this terminal ray right over here. And you",
+      "time": "1:36"
+    },
+    {
+      "text": "could immediately see that the slope of the terminal ray is not the same as the slope of the original ray. In fact, they look like the negatives of each other.",
+      "time": "1:44"
+    },
+    {
+      "text": "So, we can rule that one out as well.",
+      "time": "1:53"
+    },
+    {
+      "text": "Now, consider 0.46 + p or p + 0.46.",
+      "time": "1:56"
+    },
+    {
+      "text": "If you add pi to this angle, you're essentially going halfway around the unit circle and forming a ray that is colinear with the original ray.",
+      "time": "2:01"
+    },
+    {
+      "text": "So p + 0.46 is this entire angle right over there.",
+      "time": "2:15"
+    },
+    {
+      "text": "And when you look at this ray, you see it is colinear with the original ray. So it will have the exact same slope as the",
+      "time": "2:21"
+    },
+    {
+      "text": "terminal ray for 0.46 radians. So the tangent is going to be the same. In fact, when we explore the symmetries of",
+      "time": "2:28"
+    },
+    {
+      "text": "the tangent function, we see that if you take an angle and add pi to it, you get the same tangent value. Now, let's look at another choice. 2i - 0.46.",
+      "time": "2:36"
+    },
+    {
+      "text": "2 pi brings you back to the positive x-axis and then you subtract 0.46.",
+      "time": "2:47"
+    },
+    {
+      "text": "So, that gives you an angle that looks like this. And that ray has the negative slope of the original ray. So these are",
+      "time": "2:54"
+    },
+    {
+      "text": "not going to have the same tangent. Now consider 0.46 + 2 pi. If you take 0.46",
+      "time": "3:02"
+    },
+    {
+      "text": "and add 2 pi, you are simply going around the unit circle once and ending at the exact same angle. So adding 2 pi",
+      "time": "3:08"
+    },
+    {
+      "text": "to any angle measure gives you the same uh sign value, cosine value, and tangent value because you end up at the exact",
+      "time": "3:18"
+    },
+    {
+      "text": "same position on the unit circle. So this is also going to be true.",
+      "time": "3:26"
+    }
+  ],
+  "sourceUrl": "https://www.youtube.com/watch?v=_mkFtvSDXsw",
+  "title": "Tangent identities: periodicity | Grade 11 | Physics | NCERT | Khan Academy (IN accent)",
+  "videoId": "_mkFtvSDXsw"
+}

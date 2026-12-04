@@ -1,0 +1,177 @@
+{
+  "id": "oPCj9nvHUaM",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/cambridge-o-level-biology-cie/x2a084a90105205d2:transport-in-humans/x2a084a90105205d2:heart/v/checking-pulse-ur",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/oPCj9nvHUaM.mp4/oPCj9nvHUaM.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T22:23:18.290942+00:00",
+  "audioDuration": 68.7775,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 68778,
+      "text": "in this activity I will show you how to measure pulse rate so you can place two fingers you can place two fingers on your wrist like this and when you do so try to count try to feel the pulse and try to count it for 15 seconds so when you do count it for 15 seconds then what you can do is you can multiply that number whatever your count is multiply that number with four so you will get the number of pulses per minute now when you do it sitting normally I also want you to try this after exercising or after doing some physical activity now measure the pulse rate now how many beats per minute are you getting try it once on your own and a question that you can think about is what has happened to the number of beats per minute before exercise and after exercise has that number changed if yes why do you think that number changed what is it that happened when you exercised that the beats per minute changed after exercising think about it talk to your friends talk to your teachers about this"
+    }
+  ],
+  "manifestSha256": "fdc46a2d366fcf89289df7838ebf10054870a53a4d6cc78a5fd4dc32ad93eae5",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "693dcd4086f40bce7f40e79e6bcc08db2b1432d68ca3f21678c292c50a624897",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "e2c47b9fe5dc6c372acde817be6bc3d0f9a058e6799d227dc49bae5892868b5c",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "693dcd4086f40bce7f40e79e6bcc08db2b1432d68ca3f21678c292c50a624897",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "oPCj9nvHUaM",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/oPCj9nvHUaM.mp4/oPCj9nvHUaM.mp4",
+    "sourceVideoSha256": "9964d4b8b193ea4e3afb1c2490a6cef1fb3d2c6a2397ab05ff9a584568a20e25",
+    "checkedAt": "2026-11-28T22:23:18.290942+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "e2c47b9fe5dc6c372acde817be6bc3d0f9a058e6799d227dc49bae5892868b5c"
+    },
+    "retainedTextSha256": "9e1917561df7ebf8b0a870989b124767d28cfd442d327628357c74338c5222e0",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "729f1a54d070508bc1e4c940fd2ce69d613d106f9ba58b91e4ec50ad3974be85"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "80a6b9b8eedb46b4a1c8ca3e83ed614e5cfbbbd5c19af6dcd483febd5126e072"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "76902d6fa6b4c6a9d54793959cd1254f0c9b650f4824c6c6145eea0ba16b85a8"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "bffe6413fdbf38f30a61930a0b98241346bcdda5d869478d87828d87f95b5d7f"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "ffa06ac2b349c31c871b4a6f9860fc1963fcd09de44a9d9f5888cfb1fba1db49"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "25cd484510de562e39b199087732859e2ecb019b1e080e1afaab0af06e5a23e5"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "86399fb9b40c2e70241ef8d4907e543ecac5fb08d0ec06549ccf407a8807e141"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "1ad3ebbc5935a3730235e178ed180b391d88af278bcc222eaa9ed3d46c2f777b"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "39cab91ed6edeea6a3d6204a45427a9c101fb950d9924845c7bf98be5ee5f0d7"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "79cedcc245cc24caa8370aec09d173320c4f363f77c27007ab3db868599840ab"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "fb0697613fc4536df039f5d1ec44acbe3f4378684e13d1606432cc978f3d2142"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "ad1a1340f2a789710339661c2f7f053513edfcf3af32adc92a43c6503615bd45"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "44f2fd938ed01c0c702bb2fdf81993fd28a205ed47d4ccae907e11017f58bc6d"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "823276e3e2debb1e728b12c36c9a27a7a3e3601253169ea126beb8a380b88599"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "e1d0f8d103522199017af500efd676398e9488dd2940deb5988e99d59aa8e2f2"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "e1d0f8d103522199017af500efd676398e9488dd2940deb5988e99d59aa8e2f2"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "f26be875e1e3a8d0ba3d05cd29ffcbfff7e0aec43188e40149495986b1f008dc"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "922bdb81981c453471c69c0929987b406c8b48299aa1c53ed8c86b8a0f674a81"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "526bea740947ab784ed72e010c2ca969fbf27067980266f01dfb9884ee4505e4"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "823276e3e2debb1e728b12c36c9a27a7a3e3601253169ea126beb8a380b88599"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "e1d0f8d103522199017af500efd676398e9488dd2940deb5988e99d59aa8e2f2"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "51a4a385b13984d80691f6f9661062b7209a7449f1f493dcb8b4996d4f52c929"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "0c07fdeffc41a8453073728303867421e2d5682a2f057e7e901c4c128c627d69"
+      }
+    ],
+    "reason": "Full 68.7775-second source audio independently rendered and compared with the complete unchanged turbo window. All speech, repeated phrases, pulse-count interval of fifteen seconds, multiplication by four and exercise comparison questions match. Twenty-three source frames inspected at three-second intervals showing two-finger placement at the wrist. No text patches, repairs or omissions. First-choice decoder, no alternative attempted."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "9e1917561df7ebf8b0a870989b124767d28cfd442d327628357c74338c5222e0"
+  }
+}

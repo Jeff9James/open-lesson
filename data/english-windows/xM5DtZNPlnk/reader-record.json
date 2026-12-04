@@ -1,0 +1,102 @@
+{
+  "id": "xM5DtZNPlnk",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-12-tg/x6469e28db15923ec:definite-integrals/x6469e28db15923ec:properties/v/same-integration-bounds-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/xM5DtZNPlnk.mp4/xM5DtZNPlnk.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-23T14:58:52.709631+00:00",
+  "audioDuration": 118.656,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60113,
+      "text": "We've already taken definite integrals and we've seen how they represent or denote the area under a function between two points and above the x-axis. But let's do something interesting. Let's think about a definite integral of f of x dx. It's the area under the curve f of x but instead of it being between two different x values say a and b like we see multiple times. Let's say it's between the same one. Let's say it's between c and c. Let's say c is right over here. What do you think this thing right over here is going to be equal to? What does this represent? What is this equal to? I encourage you to pause the video and try to think about it. Well if you try to visualize it you're thinking well the area under the curve f of x above the x-axis from x equals c to x equals c. So this region I guess we could call it that we think about it does have a height. The height here is f of c. What's the width? Well, there is no width, we're just at a single point. We're not going from C to C+."
+    },
+    {
+      "startTime": 60113,
+      "endTime": 118656,
+      "text": "some delta x or c plus some even very small change in x or c plus some other very small value. We're just staying at the point c. When we're thinking about area, we're thinking about how much two dimensional space you're taking up. But this idea, this is just a one dimensional, I think you could think of it as a line segment. What's the area of a line segment? Well, a line segment has no area. So this thing right over here is going to be equal to zero. Now you might say I get that. I see why that could make sense, why that makes intuitive sense. I'm trying to find the area of a rectangle where I know its height, but its width is zero. So that area is going to be zero is one way to think about it. But Sal, why are you even pointing this out to me? As we'll see, especially when we do more complex definite integration problems and solving things, sometimes recognizing this will help you simplify an integration problem dramatically. Or you could work to be able to get to a point like this so that you can cancel things out. Or you can say, hey, that thing right over there is just going to be equal to zero."
+    }
+  ],
+  "manifestSha256": "9aca213d126cf9bb3c4cae79516875ecaaea3215ab982a9c76f12dae3a39b924",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "613149cd08d003d51717181f3112e9b3e3084778c4baafac7fe261971ea6ba75",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "14059e532c11845e19544b28d4f0dcef4f92231b439749878dbc0bf4fe0cc202",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "a8664f14c6447d6d4c5f097028ac1c12c704638b1197df9ed12c1e3c0571aa26"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "fbf628493883c3513a8b7d5078268baaeede2081d68e5be5809c2fd2667e0a45",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "b17b74a07b4fb32c58688b8672f3b9adbaa0a7b2623a2d9e01617eea1e97e71e"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "xM5DtZNPlnk",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/xM5DtZNPlnk.mp4/xM5DtZNPlnk.mp4",
+    "sourceVideoSha256": "c01279b33daf6d6437a77434f1cb15a977e5fbb7441a011ac6997e973c21ea2d",
+    "checkedAt": "2026-11-23T14:58:52.705513+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "14059e532c11845e19544b28d4f0dcef4f92231b439749878dbc0bf4fe0cc202",
+      "local-chunk-001.json": "fbf628493883c3513a8b7d5078268baaeede2081d68e5be5809c2fd2667e0a45"
+    },
+    "retainedTextSha256": "adc4eea8af98acfd09d717249b46a8eb3eb4a1d7a12dc6d268abb708880bb6df",
+    "frames": [
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "e299cc88081d2b941058a4ee215f2205fd3d34204a02b1d92a7dd01a51d23259"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "c366eabc1817432293f34d2adc53fb23adbd53d01510ca970573f56fa6a5f2b7"
+      },
+      {
+        "second": 80,
+        "file": "review-80.png",
+        "sha256": "290ce86f9a55b4aba8803066dfae4aa5abd10261d735eeaa55859811a5ba39aa"
+      },
+      {
+        "second": 114,
+        "file": "review-114.png",
+        "sha256": "bb61364988a7f6df1c9859a59027d9d6a3673d8b5683144533b9fe8f2e82b27d"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 114,
+        "text": "The written expression is \u222b from c to c of f(x) dx = 0. Both integration bounds are the same c. The graph labels the height at that x-value f(c); the input interval has zero width. This displayed notation is supplied separately from the unchanged generated words."
+      }
+    ],
+    "reason": "Read both complete independent decoder outputs, including the broken sentence at the boundary. Inspected source frames at 10,40,80,114 seconds and enlarged80second frame. Retain every output word without splicing; cite equal integration bounds and zero result separately from board."
+  },
+  "boardCorrections": [
+    {
+      "second": 114,
+      "text": "The written expression is \u222b from c to c of f(x) dx = 0. Both integration bounds are the same c. The graph labels the height at that x-value f(c); the input interval has zero width. This displayed notation is supplied separately from the unchanged generated words."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "adc4eea8af98acfd09d717249b46a8eb3eb4a1d7a12dc6d268abb708880bb6df"
+  }
+}

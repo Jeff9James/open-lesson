@@ -1,0 +1,122 @@
+{
+  "id": "SLcW5GllPcA",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-6-ncf/x04ca845a9a148c80:perimeter-and-area/x04ca845a9a148c80:area-recap/v/creating-rectangles-with-a-given-area-2-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/SLcW5GllPcA.mp4/SLcW5GllPcA.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T20:49:11.226966+00:00",
+  "audioDuration": 119.884625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60569,
+      "text": "So, here is our given rectangle and we want to draw a rectangle with the same area. So what is the area of this rectangle? Area is the amount of space a shape covers. So how much space or how many square units does this shape cover? Does our rectangle cover? Each of these is one square unit. So our rectangle covers 1, 2, 3, 4, 5, 6, 7, 8 square units. It has an area of 8 square units. So we want to draw another rectangle that also covers 8 square units. If it covers 8 square units, then it has an area of 8 square units. But we can't just draw the identical rectangle because we're also told that our rectangle should have no side lengths the same. So what are the side lengths of our rectangle? Over here on the left, it's 1 unit long and going across the top is 8 units long. This rectangle had 8 square units."
+    },
+    {
+      "startTime": 60569,
+      "endTime": 119885,
+      "text": "And they were broken up into one row of eight. So we need to think of another way that we can break up eight square units. One idea would be two rows of four, because two rows of four would also cover eight. So let's try that. Let's create a rectangle here, two rows of four. And we can just spread this out a little bit so it covers the whole square units. And so this rectangle also covers one, two, three, four, five, six, seven, eight square units. So the given rectangle and our rectangle have the same area, because they cover the same amount of space, but they have different side lengths. Because our new rectangle has a side length of two over here on the side, it's two units long. And going across the top is four units long, so it has new side lengths. So here's one way that we could draw a rectangle with the same area but different side lengths."
+    }
+  ],
+  "manifestSha256": "70ffcbbaf2083616aa1eb8383b48e61ae2e5cc5f76d9453d4c5f6d0323ab81df",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "1e2e52ee7cb29db6182de745ba8b0cebfdfb2ccfc825d8a1662d150ff5d1c4b5",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "d9c0fc8ec27bc24101815eb5bb30a5a81d2d70b960851616ff6cc113c91473bd",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "6c4012fa9d8ea954eabcf94224139f7f0351bfc14e4f6cbbd8f0d51bfa107db3"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "8fa4da0e90acd07ff1122ba87193d9fcf6db668ac276ab75d018c72792335d28",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "02e9f7faf34a9fd5839e2bc54f89f11087efed29cc816790711fc169198ca423"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "43dd0a409d977440430dfa1ce09a8ac696b5e948147ddf71c80f7788428681d0"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "SLcW5GllPcA",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/SLcW5GllPcA.mp4/SLcW5GllPcA.mp4",
+    "sourceVideoSha256": "05f4dea367b08b78a80bfaa78e607311ae1ffd1fb6f90a09ddb076fe277c1fc3",
+    "checkedAt": "2026-11-26T20:49:11.222753+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "d9c0fc8ec27bc24101815eb5bb30a5a81d2d70b960851616ff6cc113c91473bd",
+      "medium-chunk-001.json": "8fa4da0e90acd07ff1122ba87193d9fcf6db668ac276ab75d018c72792335d28"
+    },
+    "retainedTextSha256": "e42dab02b2298baa37b598ebbf674686aa9db47a47331018b18d4ea2c33af06b",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "b13db59533c707ab72dc8e3eaa51d56626e578dc1daae22bda35fb87fbf8b208"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "71165887fa68132ecc9219472e928e2289e30d87d371a96a3a2351b531699117"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "a9b83e175e2335434359ccde86480c36e9c94c733da676a4d407c21e635e2a15"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "a2b9810abd8c996b5f9072947be2a537c6cc9a6a4d693e086d0e5d1f5d6fa1db"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "cbc83286d803ae7752dd0b7894d9b103bb82ecffbef3f85aa09c145f782d56c7"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "9cf683303a1d62ec66901530775cce4ef092252a53ec55f9c1775f68dad700cc"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "97d82e776da3108e71619cfe40d8db61780c09d5683e4c4b79d5af1f8b2343c2"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "b643811452fe0548a8e56bb44b3f8e5172bd94adccca2b9943612c9b6522983c"
+      },
+      {
+        "second": 119,
+        "file": "review-119.png",
+        "sha256": "60d9c4f68b1e6a6c786f9bc8591ed049dc1d71dc0ae49e64f92e659a490b7923"
+      }
+    ],
+    "reason": "Both full first-choice medium windows checked against independent overlapping 0to62 and60to119.885 audio,nine source frames,and final full119. Full explanation and math match:original1by8 area8 squareunits,alternative2by4 also8,no matching side lengths. Non-instructional false starts reduced:it should have before our rectangle should have,and is before has a side length. No instructional clause or term missing,no raw edits. Turbo firstwindow also retained unused for comparison."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "e42dab02b2298baa37b598ebbf674686aa9db47a47331018b18d4ea2c33af06b"
+  }
+}

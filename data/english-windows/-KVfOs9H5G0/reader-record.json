@@ -1,0 +1,213 @@
+{
+  "id": "-KVfOs9H5G0",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/od-math-class-8-revision-term-1-2026/x181d712c63c19d29:week-1/x181d712c63c19d29:a-square-and-a-cube/v/adding-consecutive-odd-numbers",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-KVfOs9H5G0.mp4/-KVfOs9H5G0.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T19:59:10.472271+00:00",
+  "audioDuration": 288.6008125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59186,
+      "text": "mathematics is full of patterns and that's what makes it so fascinating here i have a few numbers could you find any pattern in these numbers i'm sure you got it this is a sequence of odd numbers that's one level of pattern but could you find deeper patterns take a while here's one pattern look at this number and then try adding these numbers and then try adding these numbers and then try adding these numbers and then try adding these numbers did you find the pattern the first number is one square adding these two one plus three is four which is two square adding three one plus three plus five is three square and then four square and then five square and you can keep going forever and ever that is really fascinating isn't it what if i tell you there are more deeper patterns let's see here's this number and then we have these two and then these three and and then these four."
+    },
+    {
+      "startTime": 59186,
+      "endTime": 120000,
+      "text": "and these five take a pause and then try and figure out a pattern did you get it if not here's another hint for you so i'm gonna add these numbers up so from this do you find any pattern look at these numbers does that ring anything yes these are all cubes and that's really fascinating what you have to notice is not just that adding odd numbers is giving these cubes but adding the right number of odd numbers so one number giving you one cube two numbers giving you two cube three numbers giving you three cube four numbers giving you four cube and five numbers giving you five cube and they are all consecutive these sequence keeps going so the next set after 29 so from 30 if i keep adding for six times then i'm going to get six cube and then from there seven cube seven seven numbers eight cube eight numbers and that's going to keep repeating that is very interesting now the difficult part about finding out a cube in this way is finding the first number of the sequence. If I had to find six"
+    },
+    {
+      "startTime": 120000,
+      "endTime": 180000,
+      "text": "cube. I don't want to write the entire pattern again. So here is another pattern for us to figure that out. The most important thing is to find the first number in this sequence. So how can we do that? So it turns out that this number is linked to this number as well. So the base of the cube multiplied by the previous national number plus 1 is giving you the first term in the sequence. So for this if I had to find the first term it's going to be 3 times it's going to be 3 times 3 minus 1 plus 1 and for this it's going to be 4 times 4 minus 1 plus 1. You can check that right. So 4 times 3 4 3 is 12 plus 1 13. 5 times 5 minus 1 plus 1 that's going to be 5 4 is 20 plus 1 21. Similarly for 7 for 7 cube the first term would be 7 times 7 minus 1 plus 1 and that's going to be 7 to 6 40 plus 1 43. I don't have to write the entire sequence for me to do that. So for N cube"
+    },
+    {
+      "startTime": 180000,
+      "endTime": 242807,
+      "text": "cube you would have the first term would be n times n minus 1 plus 1 and here some even more interesting patterns which are going to make things easier for you. If I had to find the difference of these cubes I would have to first figure out this cube and then they figure out this cube and then subtract which is 27 minus 8 which is 19 but there is another pattern which is linked to these numbers that is 1 plus multiplying the two numbers and multiplying by 3 seems to give you the same answer and that's going to hold true for any such set of cubes the only important thing being there has to be a difference of 1. If it is 3 cube if it is 3 cube minus 1 cube it's not going to work it won't work it has to be 3 cube minus 2 cube so for any such set of numbers 5 cube minus 4 cube 110 cube minus 109 cube it's going to work so the pattern is the difference of 3 cube minus 2 cube would be equal to 1 plus 3 times 2 times 3 1 plus multiplying the two numbers"
+    },
+    {
+      "startTime": 242807,
+      "endTime": 288601,
+      "text": "multiplied by 3. So generally it's going to be n cube minus n minus 1 cube would be equal to 1 plus n times n minus 1 times 3. Let's take a couple of questions. So 4 cube minus 3 cube would be what? 1 plus 4 times 3 times 3. That's 4, 3 is 12, 3 is 36 plus 1, 37. This is much easier to calculate than trying to figure out the cubes. What about this? This is just going to be 1 plus 5 times 4 times 3. So 5, 4 is 23, 60 plus 1, 61. And that's it. So here's a bonus question. Using our consecutive odd numbers pattern, what's special about expressing 1729 as a sum of consecutive odd numbers? Can you find two different ways to do it? Give it a shot."
+    }
+  ],
+  "manifestSha256": "85821bf76ca20c25d0ff162961cb714300a973ed9f5316e7fc80302774dbd832",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "22f5a66670dc186c63324fe27270f42ebf7e05687697a39fd46e49158ac211ff",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "f565fe9ba75af8eda8b831bbd8d9fef7d18cf3036ad226b3a0cd2391a0fdcaa1",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "894d980eb2c1873cafa6a36dcfeb67c6de1408d5799dfa7602914aa5b69c5869"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "6d563c87675cad811d88a17e638f09880c90f2b8f9306fedaf6339b6ea4d7167",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "b6b74982421aff8365b3f5d7e8a314c7d4afd2554bf74884be9ab7f651bbc394"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "9ec14ef23310748ea767685d8cfc23e2e7feee3a154ed49a7889b87bf2ac8c1f",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "f5d869094898aa05f494eea4a57e6b791b1a59c688265216eb37315fd954a5b9"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "7d472831c0e0fd98e2e12e211072ef30477178b7ab0f3f05a1a557aec0424f55",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "625b4cf1ce0dfbebb03a78286115470c64789cd688bd50bb18b8de8ab317dd12"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "1af02a754764f1590521cb856c512c187e677367b01a6ed6d60e77bb5dfe5d2c",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "12a562e6097465888dc199cfa6d7af3da0a1c25894f38ac7502d10b5b380e8ec"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-KVfOs9H5G0",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-KVfOs9H5G0.mp4/-KVfOs9H5G0.mp4",
+    "sourceVideoSha256": "3a7ccce46982046961ae1c3dfad3a070e34445a38ffc163be08a0fcf4a4dfc9f",
+    "checkedAt": "2026-11-25T19:59:10.471537+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "f565fe9ba75af8eda8b831bbd8d9fef7d18cf3036ad226b3a0cd2391a0fdcaa1",
+      "local-chunk-001.json": "6d563c87675cad811d88a17e638f09880c90f2b8f9306fedaf6339b6ea4d7167",
+      "local-chunk-002.json": "9ec14ef23310748ea767685d8cfc23e2e7feee3a154ed49a7889b87bf2ac8c1f",
+      "local-chunk-003.json": "7d472831c0e0fd98e2e12e211072ef30477178b7ab0f3f05a1a557aec0424f55",
+      "local-chunk-004.json": "1af02a754764f1590521cb856c512c187e677367b01a6ed6d60e77bb5dfe5d2c"
+    },
+    "retainedTextSha256": "3ff100857334c0770e76ca28ee47bad5bb9f1005227dd38871a24ca2fcb82872",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "5839e6c78c97164ce597e65fc58e7c15c1de128ca9bcef9c40338b37766828df"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "605c5636e92a4a5a926e5b77e61bfc1f47b7704caf444584fdd069c73a0acfdb"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "ecc7bb09dbaca41327b370cfeca2cd28df4135e466dbd7e174af497fe839c14d"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "9f580c0e6171946b9f769e1e88da24afc76bcd00126a2befabbce8a895ccedc1"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "8a9be03392e3fdf1f580f7fa49ce01c22c00b332a252e80d2bd926dccbdc7eb5"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "3ded48868bc6bd25695d418da47c13817bbc095928fc58e6e4f184db3841f10f"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "ef39c1c04ef6134344aba797122ee9090a08958bf3656b09f08d8237cc4a0cf6"
+      },
+      {
+        "second": 210,
+        "file": "review-210.png",
+        "sha256": "676dc1017d6240b55c7406676a14f0763c1deafde7cc3cc4ed5ef8a4dd3672e9"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "046930aa1c367d776d9a021f150c2ae92b97e385e03b186d0760419f65c011fa"
+      },
+      {
+        "second": 270,
+        "file": "review-270.png",
+        "sha256": "9b827b7708902d8d76cd8d28db20a83a56c83aaeb9e25fc7e6d8652859d1a255"
+      },
+      {
+        "second": 287,
+        "file": "review-287.png",
+        "sha256": "755bf7cb88fd82fa3fcbf51ce5d1ac1990c1f131893f9065bf6a9f47f8610ce5"
+      }
+    ],
+    "sourceConflictNote": {
+      "noChoiceMade": true,
+      "summary": "The narration describes the next group after 29 as starting from 30, while the source board presents consecutive odd-number groups and a first-term formula. These source descriptions are attributed separately, without supplying a replacement sequence or declaring the source wrong. Raw automatic recognition is unchanged and can mishear arithmetic.",
+      "statements": [
+        {
+          "second": 120,
+          "text": "The source board lists 1 = 1^3; 3 + 5 = 8 = 2^3; 7 + 9 + 11 = 27 = 3^3; 13 + 15 + 17 + 19 = 64 = 4^3; and 21 + 23 + 25 + 27 + 29 = 125 = 5^3. In the preceding narration, the speaker describes the next group after 29 as starting from 30. These are the displayed groups and the spoken description, not reconciled or corrected here."
+        },
+        {
+          "second": 180,
+          "text": "The source board gives the first-term expression n(n-1) + 1, with examples 2(2-1) + 1, 3(3-1) + 1, 4(4-1) + 1, and 5(5-1) + 1. Parentheses are explicit here because automatic audio text does not reliably preserve them. No replacement sequence is supplied."
+        },
+        {
+          "second": 210,
+          "text": "The source board shows 3^3 - 2^3 = 27 - 8 = 19 and 1 + (3 x 2) x 3 = 19. The narration restricts the pattern to cubes whose bases differ by one. This note records source notation, not an independent replacement explanation."
+        },
+        {
+          "second": 270,
+          "text": "The source board shows 4^3 - 3^3 = 1 + 4 x 3 x 3 = 37, followed by 5^3 - 4^3 = 1 + 5 x 4 x 3. These are the visible expressions; arithmetic misrecognitions in the raw audio windows remain unchanged."
+        },
+        {
+          "second": 287,
+          "text": "The closing source question asks what is special about expressing 1729 as a sum of consecutive odd numbers, and asks for two different ways. The recording leaves this as a bonus question rather than providing the answers."
+        }
+      ]
+    },
+    "reason": "All5complete unchanged turbo windows read. IndependentEnglish p0.999867.11spreadframes inspected with fullsize120180210270287. Internalcuts120180 reviewed using independent sourceaudio reads, speech continues across them without missing phrase. Independent reads82121confirm spoken30;160182and258276identify arithmetic recognition limitations. ParentNov26 01:26:54 approved attribution-only sourceconflict note, raw unchanged, no replacementsequence or errorassertion."
+  },
+  "sourceConflictNote": {
+    "noChoiceMade": true,
+    "summary": "The narration describes the next group after 29 as starting from 30, while the source board presents consecutive odd-number groups and a first-term formula. These source descriptions are attributed separately, without supplying a replacement sequence or declaring the source wrong. Raw automatic recognition is unchanged and can mishear arithmetic.",
+    "statements": [
+      {
+        "second": 120,
+        "text": "The source board lists 1 = 1^3; 3 + 5 = 8 = 2^3; 7 + 9 + 11 = 27 = 3^3; 13 + 15 + 17 + 19 = 64 = 4^3; and 21 + 23 + 25 + 27 + 29 = 125 = 5^3. In the preceding narration, the speaker describes the next group after 29 as starting from 30. These are the displayed groups and the spoken description, not reconciled or corrected here."
+      },
+      {
+        "second": 180,
+        "text": "The source board gives the first-term expression n(n-1) + 1, with examples 2(2-1) + 1, 3(3-1) + 1, 4(4-1) + 1, and 5(5-1) + 1. Parentheses are explicit here because automatic audio text does not reliably preserve them. No replacement sequence is supplied."
+      },
+      {
+        "second": 210,
+        "text": "The source board shows 3^3 - 2^3 = 27 - 8 = 19 and 1 + (3 x 2) x 3 = 19. The narration restricts the pattern to cubes whose bases differ by one. This note records source notation, not an independent replacement explanation."
+      },
+      {
+        "second": 270,
+        "text": "The source board shows 4^3 - 3^3 = 1 + 4 x 3 x 3 = 37, followed by 5^3 - 4^3 = 1 + 5 x 4 x 3. These are the visible expressions; arithmetic misrecognitions in the raw audio windows remain unchanged."
+      },
+      {
+        "second": 287,
+        "text": "The closing source question asks what is special about expressing 1729 as a sum of consecutive odd numbers, and asks for two different ways. The recording leaves this as a bonus question rather than providing the answers."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "3ff100857334c0770e76ca28ee47bad5bb9f1005227dd38871a24ca2fcb82872"
+  }
+}

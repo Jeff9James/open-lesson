@@ -1,0 +1,238 @@
+{
+  "id": "2tpPZmn3re0",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/accent-change-videos/xa9f131e32360a53f:science/xa9f131e32360a53f:science-accent-change-videos/v/competitive-inhibition-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/2tpPZmn3re0.mp4/2tpPZmn3re0.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T12:18:40.759837+00:00",
+  "audioDuration": 335.552,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59867,
+      "text": "we've already seen that an enzyme helps catalyze a reaction. So let's say this right over here, this is our enzyme and we have our substrate and it goes and it binds to the active site, to the active site of the enzyme. So let's say it binds right over there on the enzyme. We call it the active site where the substrate binds and then the enzyme catalyzes a reaction. Maybe it breaks up this substrate into two smaller molecules. And so after the reaction, the enzyme whoops, after the reaction, the enzyme is unchanged, but a reaction has been catalyzed. We now have the substrate being broken up, in this case at least, into two smaller molecules. Maybe I'll draw them. That's one of them. And this is the other one right over here. So they just came from the active site. Once the reaction is catalyzed, they don't have the affinity to the active site anymore and they break off. So this enzyme has just catalyzed this reaction. What I want to talk about in this video is how this might be inhibited and specifically how it might be inhibited competitively. So we're going to talk about competitive inhibition."
+    },
+    {
+      "startTime": 59867,
+      "endTime": 119481,
+      "text": "So competitive, let me write it over here. Competitive inhibition. Inhibition. So the classic case of competitive inhibition. If there's some molecule that competes for the substrate at the active site, as we'll see, this isn't the only form of competitive inhibition, but this is the one that you will most typically see in a textbook. So that's our enzyme again. So that's our enzyme. And we've already seen that this is right over here where I'm circling. That is the active site. And if the molecule, the intended substrate, I guess you could say gets to it and we're going to have this first scenario up here. But in classic competitive inhibition, or at least the version I'm just going to show you right now, you could have another molecule that let's say it looks something like this, that can compete for the active site. And if it gets to the active site first, so if it gets there first, let me show what's going to happen. So then we have our enzyme, we have the other molecule, not the intended substrate binds to the active site first."
+    },
+    {
+      "startTime": 119481,
+      "endTime": 179906,
+      "text": "Well, now the intended substrate, the one for which the enzyme catalyzed the reaction, isn't able to bind and the reaction isn't going to happen. And you can see very clearly that they are competing for the enzyme. And in this case, they're competing for the active site. Now, this isn't the only form of competitive inhibition. Another form of competitive inhibition is allosteric competitive inhibition. Let me write this down. So you have allosteric. Allosteric competitive inhibition. Now I'm having trouble writing. Inhibition. And an allosteric site is a site other than the active site. But in allosteric competitive inhibition or competitive allosteric inhibition, however you want to say it, you have a scenario where the competitor doesn't bind to the active site, but binds to a site that is not the active site. An allosteric site, you could say. So in that one, the competitor maybe might bind here. So that's clearly not the active site. so maybe the competitor looks something like that"
+    },
+    {
+      "startTime": 179906,
+      "endTime": 238014,
+      "text": "it didn't bind to the active site. But by binding there, the active site can no longer bind to the intended substrate. So, you have the same effect. You have the same effect right over here where this thing isn't going to bind. But if this thing binds first, so let me draw that scenario. So, if the intended substrate binds first, then the competitor can't bind. So, in this scenario, if the substrate is able to get to the active site, well, then the competitor can't bind. So, once again, they're competing. So, I'll draw the competitor up here. So, then the competitor, whoever gets to it, first gets the enzyme. So, in this situation, the competitor is not going to bind. So, that's true of whether you're talking about competitive inhibition where they're competing for the active site. If the competitor gets there first, the intended substrate isn't going to get there. The reaction isn't going to be catalyzed. Or if the intended substrate gets first, then the competitor is not going to be able to get there. In fact, it could have been this situation where"
+    },
+    {
+      "startTime": 238014,
+      "endTime": 299494,
+      "text": "because the substrate got there first, the competitor isn't going to be able to bind to the active site. When we're talking about allosteric competitive inhibition, we're still competing for the enzyme. Only one's going to get it. If one gets to the enzyme first, then the other one's not going to be able to get there. They are competing for the enzyme, but the competitor, the non-substrate, is just acting at an allosteric site. By binding to an allosteric site, it changes the conformation of the enzyme so that the active site no longer binds to the substrate. And I want to really emphasize this point because when I first learned this, I said, oh, and it's often sometimes confusing, even some things you'll read on the internet, that they'll say that this allosteric type of inhibition, they'll call this non-competitive because you're not competing for the active site. But that is actually not the case. In non-competitive inhibition, and I'm going to do the whole next video on non-competitive inhibition. In non-competitive inhibition. The inhibitor right over here can bind"
+    },
+    {
+      "startTime": 299494,
+      "endTime": 335552,
+      "text": "regardless of whether the substrate has bound or not. But when the inhibitor does bind, it prevents the reaction from moving forward. It changes the confirmation of the protein, so it no longer catalyzes the reaction. So non-competitive, they both can bind. But if the inhibitor is there, the reaction isn't going to proceed. In competitive inhibition, whether we're talking about allosteric or non-allosteric, competitive inhibition, only one of the substrate or the inhibitor is going to be able to bind. They are competing for the enzyme."
+    }
+  ],
+  "manifestSha256": "3fc4c8ae1333bbf470dfe605ad24721293344cff094342fce62037f8e159a82d",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "44625255f1e87dcb6f461471dc2a959f54510bf29f1f758e4ec5e9c046eef122",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "76b3511715af4b6f8c60b053eb39593740319d9d7c118021ffc5c6789248fd8f",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "cb74ff5fd4a1ca01f37c7040f410d93ac381131e13784442a820ef9c8e98a09f"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "5062ae1ae8ff5e5d42e0d7b9ff2168a2680501f36836009c0838c25d86ba087f",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "ae4432e3f6c1d1c308b3a7f722f325b09d389f34f7528cc2d121443985e94cd8"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "5610a43ec7e959c9b187350b3b8939bb04a7a2e8398387d752c04318d6405ac3",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "4963c5dce472ebcf1ea4edafa17da38c0a86ccc8b880a1326a521339b59a7745"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "b4d312c97d2f8e36915b818e0d02789fdad5fa2e45355f9a45037f65f1338811",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "5e43fca12d5809b3aef5c7126bb8e3bf438b21e7f5010ee7652a4f265d69909f"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "d4b1143b97c712b294999bdb92dd709e58e05bf4a6416b050c5d7ad6b96e7eb6",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "3552302aa9bd7000a70ab9f43db42e879e8867fcf81812ec6dbe6de143b7cdd6"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "e34f2f4feddacc3c906099683d20efa878b6f5c10502a11b05408771a9a5621c",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "288cfac829080a37c3d5f1056250510b48c026930b6d4a6e0b734ec7b27a5227"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "2tpPZmn3re0",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/2tpPZmn3re0.mp4/2tpPZmn3re0.mp4",
+    "sourceVideoSha256": "89593e39c9d8f7675ca607e760a46370ee3a92d26d7f5f5004b796e983c054b6",
+    "checkedAt": "2026-11-26T12:18:40.741079+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "76b3511715af4b6f8c60b053eb39593740319d9d7c118021ffc5c6789248fd8f",
+      "local-chunk-001.json": "5062ae1ae8ff5e5d42e0d7b9ff2168a2680501f36836009c0838c25d86ba087f",
+      "local-chunk-002.json": "5610a43ec7e959c9b187350b3b8939bb04a7a2e8398387d752c04318d6405ac3",
+      "local-chunk-003.json": "b4d312c97d2f8e36915b818e0d02789fdad5fa2e45355f9a45037f65f1338811",
+      "local-chunk-004.json": "d4b1143b97c712b294999bdb92dd709e58e05bf4a6416b050c5d7ad6b96e7eb6",
+      "local-chunk-005.json": "e34f2f4feddacc3c906099683d20efa878b6f5c10502a11b05408771a9a5621c"
+    },
+    "retainedTextSha256": "91be15822021bebd344ecad71a3cfc33e19c423b63c8c20a5b0305a6296c4589",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "937b97b0c1bace9136c7fccff560bb2954a8ac238ad37aa72cc353da37036a2f"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "5cd8dde45b5c40823cbe353d0f841fcf979849c62078a1043cfe5b45c0527516"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "3fb168d7ea9e36d7045aa70700b558c4d4deac10170992867c16534428e1286a"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "cb8062a7c675743f42497099fab7aa7eade7d6f0b20487b93a068742f018db76"
+      },
+      {
+        "second": 80,
+        "file": "review-80.png",
+        "sha256": "d56b75da7fc07562e368ef0cb76825a734cd661e23da4131c84ac6a684fc6c30"
+      },
+      {
+        "second": 100,
+        "file": "review-100.png",
+        "sha256": "bb6c4901b93337d7c2db8752f8c29fef8c0ae197297e5760ed9a335c16c8fcf9"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "81616b900871ff4c38c094269beba5fddbccd9491d2a995e981250e91442eef5"
+      },
+      {
+        "second": 140,
+        "file": "review-140.png",
+        "sha256": "79876d70d5581cd6a714dfb3a4b759d0468adca9e42ecee681ab33791e80e811"
+      },
+      {
+        "second": 160,
+        "file": "review-160.png",
+        "sha256": "b4904e4aa3617ac4213f4e844154be362cf10525a713c9ca1517c8e66ad21697"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "d11be25ad0731c10c2c116e2081e2be28820d9f128fd4e14586caec2abeac3e8"
+      },
+      {
+        "second": 200,
+        "file": "review-200.png",
+        "sha256": "cb33c8ca224d1714334e0ed7a77eb7da9673b74bd60d90c6c213bbd1c8e99dd7"
+      },
+      {
+        "second": 220,
+        "file": "review-220.png",
+        "sha256": "25862e5e33fdb86c86e8af074ce83c3cc923604aeba6c295e14a47faec11c54e"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "ef2aa1aaf54b2ae467a57587e99ed677461fda2fe0477b688fb43cf48532216a"
+      },
+      {
+        "second": 260,
+        "file": "review-260.png",
+        "sha256": "85167d13c13299efd24123a521891ee36f8654bbb8dfef53b437d0b967d6d669"
+      },
+      {
+        "second": 280,
+        "file": "review-280.png",
+        "sha256": "2ac3af451b8b1aa23475fee02d17138af1ea7d366a43bcfb2016cf14f3dce88c"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "7e75e309b3061a0e06c367c63a1151f7c1beb78d69547b7d790aff4c1e42b892"
+      },
+      {
+        "second": 320,
+        "file": "review-320.png",
+        "sha256": "3ca4c6bb2ce2411318cb3591aab0c001516f2f53feaa088b3068749845349a2b"
+      },
+      {
+        "second": 335,
+        "file": "review-335.png",
+        "sha256": "225610ba4022f716a4b2d8517d33416ac4ec04effea22c94f2a300652e1fcb2e"
+      }
+    ],
+    "sourceConflictNote": {
+      "attributionOnly": true,
+      "noChoiceMade": true,
+      "summary": "These notes describe the source diagrams and attribute the explanation to the recording, without independently validating its biochemical classification. Raw automatic audio text remains unchanged.",
+      "statements": [
+        {
+          "second": 120,
+          "text": "The left source diagram is headed Competitive Inhibition and labels the Active site. It depicts a pale inhibitor at that site while a separate magenta substrate remains outside. These are the displayed source labels and positions."
+        },
+        {
+          "second": 335,
+          "text": "The right source diagram is headed Allosteric Competitive Inhibition. The recording describes this case as inhibitor and substrate binding at different sites but mutually excluding one another. It contrasts that with its description of non-competitive inhibition, in which both can bind but the inhibitor prevents the reaction. These are the recording's claims, not an independent validation or replacement explanation."
+        }
+      ]
+    },
+    "reason": "All six complete unchanged English outputs read. Independent opening confirms English and topic. All five cuts detected silence. Eighteen spread frames and full335 inspected. Independent130\u2013195sec confirms source allosteric wording and180boundary;225\u2013252sec confirms238boundary;final53sec confirms299boundary and complete ending. Parent17:48IST approved attribution-only notes,no error claim,no replacement biology,raw unchanged."
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "noChoiceMade": true,
+    "summary": "These notes describe the source diagrams and attribute the explanation to the recording, without independently validating its biochemical classification. Raw automatic audio text remains unchanged.",
+    "statements": [
+      {
+        "second": 120,
+        "text": "The left source diagram is headed Competitive Inhibition and labels the Active site. It depicts a pale inhibitor at that site while a separate magenta substrate remains outside. These are the displayed source labels and positions."
+      },
+      {
+        "second": 335,
+        "text": "The right source diagram is headed Allosteric Competitive Inhibition. The recording describes this case as inhibitor and substrate binding at different sites but mutually excluding one another. It contrasts that with its description of non-competitive inhibition, in which both can bind but the inhibitor prevents the reaction. These are the recording's claims, not an independent validation or replacement explanation."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "91be15822021bebd344ecad71a3cfc33e19c423b63c8c20a5b0305a6296c4589"
+  }
+}

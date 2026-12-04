@@ -1,0 +1,294 @@
+{
+  "id": "0QqU4LzuRiI",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/up-math-cbse-class-9-2026/x1de5b396323586ee:the-world-of-numbers/x1de5b396323586ee:filling-the-spaces-fractions-and-rational-numbers/v/multiplying-2-fractions-number-line",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/0QqU4LzuRiI.mp4/0QqU4LzuRiI.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T05:09:22.313336+00:00",
+  "audioDuration": 256.2554375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 29262,
+      "text": "Let's think about what it means to take 2/3 and multiply it by 6 as whatever number is 2/3 of the way to 6 on the number line which we saw is 4. Or another way to think about it is that 4 is 2/3 of 6. 2/3 times 6 can be viewed as well how many do I have if I take 2/3 of 6. Now what we want to do now is apply that same idea but to multiply not a fraction times a whole number but a fraction times a fraction so so let's say that we wanted to take"
+    },
+    {
+      "startTime": 29262,
+      "endTime": 59441,
+      "text": "3/4 and multiply it by 1/2. And we know, of course, the order that we multiply doesn't matter. This is the exact same thing as 1/2 times 3/4. So to imagine where this gets us, let's draw ourselves a number line. And I'll do it pretty large so that we have some space to work in. So that's 0. then that is 1."
+    },
+    {
+      "startTime": 59441,
+      "endTime": 89353,
+      "text": "And of course, our line could keep on going. And let's first imagine 3/4 times 1/2 as 3/4 of the way to 1/2. So first, let's plot 1/2 on our number line. Well, 1/2 is literally halfway between 0 and 1. So that's 1/2 right over there. And how do we think about 3/4 of the way to 1/2? Well, what we could do is think about, well, what's 1/4 of 1/2? Well, we could divide this part of the number line into 4 equal sections."
+    },
+    {
+      "startTime": 89353,
+      "endTime": 120913,
+      "text": "So that's two equal sections. Now that's four equal sections and while we're at it let's divide all of the halves into four equal sections. So let's divide all of the halves into four equal sections. So that's four sections. And now let's do this one. I'm trying my best to draw them equal sections. So I've taken each of the halves and I've made them into four equal sections. So this point right over here is 1/4 of 1/2, but that's not what we care about. We want to get to 3/4 of 1/2. So we want to get to 1, 2, 3/4 of 1/2."
+    },
+    {
+      "startTime": 120913,
+      "endTime": 149540,
+      "text": "One, two, three-fourths of one-half. So this point right over here, this is literally three-fourths times one-half. And this is of course one-half here. But what number is this? And let me do this in a new color. We can now visualize it on the number line. But what number is this actually? Well, a big clue is that, well, before we had the section between zero and one divided into two equal sections, when we only had to plot one-half. [BLANK_AUDIO]"
+    },
+    {
+      "startTime": 149540,
+      "endTime": 180014,
+      "text": "But then we took each of those two equal sections and then split them into four more sections. By doing that, we now essentially have divided the section between 0 and 1 into eight equal sections. So each of these is actually one-eighth. So this point right over here is one-eighth. This is two-eighths. And then this is three-eighths. And that's in line with what we've seen about multiplying fractions before. This should be equal to 3 times 1 over 4 times 2."
+    },
+    {
+      "startTime": 180014,
+      "endTime": 208929,
+      "text": "which is equal to 3/8 and everything that we're talking about, so we don't get confused. This is all referring to this point right over here on the number line. But what if we thought about it the other way around? What if we thought about it as 1/2 of the way to 3/4? So we could divide the space between 0 and 1 into fourths. So let's do that. So that is 1/4, 2/4, 3/4. So this..."
+    },
+    {
+      "startTime": 208929,
+      "endTime": 240389,
+      "text": "Right over here is the number three-fourths. And we want to go half of the way to three-fourths. Well, what is half of the way to three-fourths? Well, we split this section into two equal sections. So we could split right over there. And we want to go exactly one of those sections. One half of three-fourths gets us, once again, right over here to this point. Three-eighths. So either way you imagine it, whether you're essentially taking three-fourths of one-half."
+    },
+    {
+      "startTime": 240389,
+      "endTime": 256255,
+      "text": "or saying \"I'm going to go three-fourths of the way to one-half\" or you say \"I'm going to go one-half of the way to three-fourths\". Either way, hopefully it now makes conceptual sense. You can visualize it and it makes numeric sense that this is going to be equal to three-eighths."
+    }
+  ],
+  "manifestSha256": "4c5f0ad1deafff25d31d1e29e54c89dfc996169f0e389e4f0e5fb85fbd0c64d2",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "6d0c0c4fd0407d5d5ba7e0cdcdeb92cfd86aac9b36701d8398784e6bc05c9485",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "8b611ae8d8b9516720f08c35bb982b86a3fcf732ca72ebd1b2ce6a7088db46fb",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "b27b91af8811fdd7b68a820800602ff728dc863eb11df708ab78c6ced2efe910"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "6ad65b38c8a7375d5effe2ef6e69aa67cf53ca9cc1e0f21249da5de473130391",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "dd22aaa02611387255b90fba87c22018655c1773398f5e0a6b831e04f6c61b49"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "3aa1589724b09268e2ebcfa4139e0ff1184105d1ca0b12dddb96070c6e430d35",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "648f56c771226297efef9aa5bf06195ee8db7c69c059675673c96e1adb22fbcc"
+      },
+      {
+        "rawFile": "medium-chunk-003.json",
+        "rawSha256": "9c2070df134e0e4a97704bfc43e500ed3164525a8035d7b71197664d0164526c",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "17b321fb15e5011b733bc21b7ceabacd563e0c10f3e23ebd01e3598829e53f08"
+      },
+      {
+        "rawFile": "medium-chunk-004.json",
+        "rawSha256": "6baba4b2fe9833dc018b2867a6f585ab593ce7eb5ff169364223d01337fef177",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "300d985801c3bcb89402ca18abd21dd4b202ad2ebb24a1f487652998ff8af409"
+      },
+      {
+        "rawFile": "medium-chunk-005.json",
+        "rawSha256": "16eff5806f2bf9856e4b1be93c20c8a2ac1f5cc103d22fe2c61de09dafd72379",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "e1b258c83b0e1708730c16736efc117deeb8368a364d0d479b1668802d7a8d81"
+      },
+      {
+        "rawFile": "medium-chunk-006.json",
+        "rawSha256": "0eb066275d7b16cd3e8b77a776e06077bfe6ec9c888d82437a58d4e53e33d270",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "5170ab92e8da1795498e99cee7ef671bce77b4dc1bad6fdea89eb40f5107d696"
+      },
+      {
+        "rawFile": "medium-chunk-007.json",
+        "rawSha256": "ec24803428e7277e6ecee4fa431acccdafe07debb54a95e70268a1b4d62e7e1d",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "6230a934d4a74a59e53a10a01a81604982dd6437d78bd740cf5067285674a9c8"
+      },
+      {
+        "rawFile": "medium-chunk-008.json",
+        "rawSha256": "c5ce15c91c9b6634e28aceb14a53840bfdf010f916be94798987807751270fe6",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "ad53e59e6676d81fcb73722c8422fa43e129df8d61e7b4510940190af10ead29"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "experiment-greedy-notimestamps-005.json",
+        "rawSha256": "519adeb976dbb949455fa8e115282626f2ee621a7f57067cc2f214cc48615cfc",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      },
+      {
+        "rawFile": "experiment-medium-en-005.json",
+        "rawSha256": "16eff5806f2bf9856e4b1be93c20c8a2ac1f5cc103d22fe2c61de09dafd72379",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      },
+      {
+        "rawFile": "experiment-nocontext-notimestamps-005.json",
+        "rawSha256": "52b98cdc19219767de8ec022e3ea7338ac03c48dc0787dd06fb06b0b76180ae8",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      },
+      {
+        "rawFile": "experiment-small-en-005.json",
+        "rawSha256": "642826e2bbd6569d6003c5496433e6be273cbdbaa2d0d5e67eb226f17b490a1a",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      },
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "339a5a3244ad66bbf7a961ab04a76399b3794234d3e7d09fd7a30ab77d41d802",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "e42b0ee4211596bf342caf7abfabbb04ae4dd8024e2babfb63592ccdcf63f7cc",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "e802acae20ec0b5156eca29fae119dfe349995a409d347329a0283428fe38730",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "01dcaa0e1b7d37019f2f88bb495a4d8644101ef34f0485a928b7162e9254a8c8",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "5b5d8bb0a7ff53dcfce7fb450c705576651efc923c532a1ebf00387164819148",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "f74b00602d080e928d6882860ba4a1acc53b0f3e0f9a2c6b897f906c2d56c0de",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "bd24a4445410ed0b93edb5b6241a22c2f233261fd496a26cd0bb62f8b1c4b6aa",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      },
+      {
+        "rawFile": "retry-chunk-005.json",
+        "rawSha256": "f74b00602d080e928d6882860ba4a1acc53b0f3e0f9a2c6b897f906c2d56c0de",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "0QqU4LzuRiI",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/0QqU4LzuRiI.mp4/0QqU4LzuRiI.mp4",
+    "sourceVideoSha256": "19eb2045876b55ebdb28703ca7618d73873db0e830f54cd24d5c02b95d5fd804",
+    "checkedAt": "2026-11-25T05:09:22.312678+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "8b611ae8d8b9516720f08c35bb982b86a3fcf732ca72ebd1b2ce6a7088db46fb",
+      "medium-chunk-001.json": "6ad65b38c8a7375d5effe2ef6e69aa67cf53ca9cc1e0f21249da5de473130391",
+      "medium-chunk-002.json": "3aa1589724b09268e2ebcfa4139e0ff1184105d1ca0b12dddb96070c6e430d35",
+      "medium-chunk-003.json": "9c2070df134e0e4a97704bfc43e500ed3164525a8035d7b71197664d0164526c",
+      "medium-chunk-004.json": "6baba4b2fe9833dc018b2867a6f585ab593ce7eb5ff169364223d01337fef177",
+      "medium-chunk-005.json": "16eff5806f2bf9856e4b1be93c20c8a2ac1f5cc103d22fe2c61de09dafd72379",
+      "medium-chunk-006.json": "0eb066275d7b16cd3e8b77a776e06077bfe6ec9c888d82437a58d4e53e33d270",
+      "medium-chunk-007.json": "ec24803428e7277e6ecee4fa431acccdafe07debb54a95e70268a1b4d62e7e1d",
+      "medium-chunk-008.json": "c5ce15c91c9b6634e28aceb14a53840bfdf010f916be94798987807751270fe6"
+    },
+    "retainedTextSha256": "c9ac678c943d9ca8bb1237648c546e587812342770cbb95121d336d703b43732",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "c5c1d735a2490e98a62ec6bdc20cf1f14c548d94c4ff27292cecda9381f25929"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "74e1064df98330659324b65136a3604aafe118ee873f2aa1401efc8dee5a3ff4"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "4f3b2b9ad401fcb873b6a2ac70340e2e85cdfd38f19aa09f9900e8b2e33d3bc0"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "d30ec0771fbd1f0be399134d56cbfadb8d1513eb79e2aa2ac11eb610a8c72939"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "02b73a1362948a82b1a2c0497a27e87979424f205072ab6f45ceb4c49b221101"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "dcfd6ab1dd730ca991561db18a7ce3b93ab5cde2107469accc1040050c2d3743"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "0e623f65f39c400eccd9025e8d79e9d8e293e90ab698f1f95adc3d187bf8e281"
+      },
+      {
+        "second": 210,
+        "file": "review-210.png",
+        "sha256": "835a67dd6aee3f7fbb1a44c09850c990f83d15565e2b1e809572123be60667f5"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "1b268fd3e6fb1db45985c0ca3f19cc6e9d9614cadafcb014e6a572ca514a262e"
+      },
+      {
+        "second": 256,
+        "file": "review-256.png",
+        "sha256": "3dbe72bf713bc8c06a93feea63f6ae3f1068094a91fbf68bbcd8da849ee7cb5b"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 150,
+        "text": "The source board labels the marked point as 3/4 times 1/2 and partitions the unit into eighths. The raw fifth window ends with a literal decoder blank-audio marker after its speech; that marker is not spoken mathematics and has not been removed."
+      },
+      {
+        "second": 180,
+        "text": "The displayed calculation is (3 times 1)/(4 times 2) = 3/8. Each short jump on the number line is one eighth; three jumps reach three eighths."
+      },
+      {
+        "second": 256,
+        "text": "The final board shows 3/4 times 1/2 = 1/2 times 3/4 = 3/8. Both ways of reading the product reach the same marked point."
+      }
+    ],
+    "reason": "All nine unchanged medium.en windows read. Independent opening verifies English; independent fifth-window audio verifies the speech without a spoken blank marker. Ten spread source frames inspected covering the initial whole-number comparison, fraction product, unit partition into eighths, reversal and final result. Earlier raw attempts retained unused, not edited or spliced. Existing source-board notes clarify arithmetic notation and the literal non-speech marker without altering raw text."
+  },
+  "boardCorrections": [
+    {
+      "second": 150,
+      "text": "The source board labels the marked point as 3/4 times 1/2 and partitions the unit into eighths. The raw fifth window ends with a literal decoder blank-audio marker after its speech; that marker is not spoken mathematics and has not been removed."
+    },
+    {
+      "second": 180,
+      "text": "The displayed calculation is (3 times 1)/(4 times 2) = 3/8. Each short jump on the number line is one eighth; three jumps reach three eighths."
+    },
+    {
+      "second": 256,
+      "text": "The final board shows 3/4 times 1/2 = 1/2 times 3/4 = 3/8. Both ways of reading the product reach the same marked point."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "c9ac678c943d9ca8bb1237648c546e587812342770cbb95121d336d703b43732"
+  }
+}

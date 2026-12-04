@@ -1,0 +1,165 @@
+{
+  "id": "1gkcX2FoO8A",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/revision-term-1-mh-math-class-7/x0bdc8a5f9d8ec377:week-3/x0bdc8a5f9d8ec377:algebraic-expressions-and-operations-on-them/v/evaluating-expressions-with-two-variables-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/1gkcX2FoO8A.mp4/1gkcX2FoO8A.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T07:32:32.750998+00:00",
+  "audioDuration": 94.389125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 30878,
+      "text": "Now, let's think about expressions with more than one variable. So, say I had the expression a+ I'll do a really simple one, a+b. And I want to evaluate this expression when a is equal to 7 and b is equal to 2. And I encourage you to pause this and try this on your own. Well, wherever we see the a, we would just replace it with the 7. And wherever we see the b, we'd replace it with the 2. So when a equals 7 and b equals 2, this expression will be 7+2, which of course is equal to 9."
+    },
+    {
+      "startTime": 30878,
+      "endTime": 58550,
+      "text": "So, this expression would be equal to 9 in this circumstance. Let's do a slightly more complicated one. Let's say we have the expression x times y minus y plus x. Actually, let's make it plus 3x, or another way of saying it plus 3 times x. So, let's evaluate this when x is equal to 3 and y is equal to 2. And once again, I encourage you to pause this video and try this on your own. Well, everywhere we see an x, let's replace it with a 3."
+    },
+    {
+      "startTime": 58550,
+      "endTime": 94389,
+      "text": "Every place we see a y, let's replace it with a 2. So this is going to be equal to 3 times y and y is 2 in this case. 3 times 2 minus 2 plus this 3 times x, but x is also now equal to 3. So what is this going to be equal to? Well, this is going to be equal to 3 times 2 is 6. This 3 times 3 is 9. So it simplifies to 6 minus 2, which is 4 plus 9, which is equal to 13. So in this case, it is equal to 13."
+    }
+  ],
+  "manifestSha256": "60f2c708810cdae44173f59bf185e104290e584454c2829cd9f0a1c2f6986230",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "b8c740d67e64eb2c87c05f0559f5885efd6508c72bee7e97e15cf7fbdfee3cc6",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "ee0df5e0a69ae69e58bff66c86ed3235e75894ed3a1b7a4f9faa75d6aff479c0",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "63ec07188aff0fbb84be7ba35962b389f1fe0851ba7ea488e6b3f91e3f4bd184"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "539dca0037f73d03ad84ad09492999df629f6a70a82d7cd3f104f5af536c06b6",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "e233d50ee9da973196e6ec8a104e0fae47b60fb4be3b3352a7ca601d203a761c"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "1bc4f769c99bce290316b6266872eb1c6b6fe322b382fd38139f25566766f6e9",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "b870009a0b87ac0530267580b5e74170ef7742643eaf1a9f5e2096787e45e53b"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "1gkcX2FoO8A",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/1gkcX2FoO8A.mp4/1gkcX2FoO8A.mp4",
+    "sourceVideoSha256": "b7305171e21e79f37180051f45cf2b9454c1d113c3bf94466805175ddc711379",
+    "checkedAt": "2026-11-25T07:32:32.750532+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "ee0df5e0a69ae69e58bff66c86ed3235e75894ed3a1b7a4f9faa75d6aff479c0",
+      "local-chunk-001.json": "539dca0037f73d03ad84ad09492999df629f6a70a82d7cd3f104f5af536c06b6",
+      "local-chunk-002.json": "1bc4f769c99bce290316b6266872eb1c6b6fe322b382fd38139f25566766f6e9"
+    },
+    "retainedTextSha256": "8ebaa4d10a54b57180690a235655e701f391cbcc4d34ffcd2d654d3723e365cf",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "ca79a42b7c869f84abc4cb5366b3dcec389bb0e1871e06fc0d8c3f7e7e2ab46f"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "67460d00d6362d980020fea1a4cd3650612cc44cf1c6fb66fdf0b762de26409f"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "fe96f8e017da9bae55e006c46194b11f473506c068840fc4cdc1d50caed94ead"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "a3582bb72bbf922b802689f65a8df5f81d171a93780ad0c22ffc88da03053226"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "d869d4cb35012808d13d69c65cb2e3f03dcd082bb2c1109b23e8a1c58e86dad7"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "f8c3e7cb854fdae0e8eecdf0619659815d2bec471816830eccd13b21e20effc6"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "418b67b0593c0f76a95e2046b7a6a47de579db5fce8e6c53bace764574edce7b"
+      },
+      {
+        "second": 70,
+        "file": "review-70.png",
+        "sha256": "d7d989cad211c3e9ee16ef78a1dcbf4415b81177afb29fbaf4f920e0d5df636d"
+      },
+      {
+        "second": 80,
+        "file": "review-80.png",
+        "sha256": "5e167e17899a54273375babfc85ee9f3f60a6a3898ca72bbc5179fd1658a4967"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "d331a955aa163cc957218285f61382365289ef04f1dabe8184f6aed1967278c7"
+      },
+      {
+        "second": 94,
+        "file": "review-94.png",
+        "sha256": "14d80433e291fae1f3a07b644dd3f50557e35f764f636aa1f74f5e3c9560595c"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 30,
+        "text": "The source board substitutes a = 7 and b = 2 into a + b, giving 7 + 2 = 9."
+      },
+      {
+        "second": 50,
+        "text": "The second expression on the source board is xy - y + 3x, with x = 3 and y = 2. Adjoining letters xy mean multiplication in this notation."
+      },
+      {
+        "second": 94,
+        "text": "The final board shows 3 times 2 - 2 + 3 times 3 = 6 - 2 + 9 = 13."
+      }
+    ],
+    "reason": "All three unchanged complete English decoder windows read. Independent opening confirms English. Eleven spread source frames inspected across both substitutions and final13. Source-silence boundaries30.878and58.55retained. Frame-cited source notes make board notation readable without changing raw wording."
+  },
+  "boardCorrections": [
+    {
+      "second": 30,
+      "text": "The source board substitutes a = 7 and b = 2 into a + b, giving 7 + 2 = 9."
+    },
+    {
+      "second": 50,
+      "text": "The second expression on the source board is xy - y + 3x, with x = 3 and y = 2. Adjoining letters xy mean multiplication in this notation."
+    },
+    {
+      "second": 94,
+      "text": "The final board shows 3 times 2 - 2 + 3 times 3 = 6 - 2 + 9 = 13."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "8ebaa4d10a54b57180690a235655e701f391cbcc4d34ffcd2d654d3723e365cf"
+  }
+}

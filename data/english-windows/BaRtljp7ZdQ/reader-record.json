@@ -1,0 +1,250 @@
+{
+  "id": "BaRtljp7ZdQ",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:three-dimensional-geometry-ncert-new/x6f66cbee9a2f805b:untitled-1146/v/distance-between-parallel-lines-intuition",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/BaRtljp7ZdQ.mp4/BaRtljp7ZdQ.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T11:46:12.926538+00:00",
+  "audioDuration": 343.2141875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 31306,
+      "text": "In this video, we'll learn how to find the distance between two parallel lines. So let's consider two lines. This is line 1 and this is line 2. In this case, both of these lines are on this screen. Both of them are parallel. So we can say that this is the shortest distance between these two. If this is the shortest path, then this has to be perpendicular to both of these lines. Alright, so we need to find the length of this path. How do we do this? Let's take any two points on these lines. Let's take one point here and another point here."
+    },
+    {
+      "startTime": 31306,
+      "endTime": 60007,
+      "text": "Let's join these two. We have this blue length. Clearly this blue length is not the shortest path. This purple length is. But as you have seen in the case of skew lines, this is going to be really useful. So let's label this. This is A1 vector. This is A2 vector. Line 1 passes through this point. The position vector of this point is A1 vector. Line 2 passes through A2 vector. And this is not the shortest path. This is the shortest path."
+    },
+    {
+      "startTime": 60007,
+      "endTime": 88770,
+      "text": "Let's also assume that these two lines are parallel to a vector b, so b vector. This is also parallel to b vector. Now we need to relate this blue length with this purple length. Let's assume that this vector, a2-a1, this vector makes an angle theta with this line. This means that it makes an angle theta with b vector or b cap, the unit vector along b. Now that we have this theta, we can use this right angle triangle."
+    },
+    {
+      "startTime": 88770,
+      "endTime": 119905,
+      "text": "to find this purple length in terms of this blue length. Now if this length is blue, this purple length becomes blue times sin theta. We can use a trigger here. So now we can write this in terms of vectors. The shortest path is going to be equal to, this blue length is the magnitude of this vector a2-a1. So that's the magnitude of this times sin of theta. And what's theta? Theta is the angle between this vector a2-a1 and b cap. The unit vector"
+    },
+    {
+      "startTime": 119905,
+      "endTime": 150085,
+      "text": "that's parallel to B vector. Another way to write this shortest path is this. We can write this as the magnitude of this vector, A2-A1 times sin theta times this vector. It's a unit vector, so we can multiply it without changing the magnitude times B cap. And when you see two vectors multiplied and we have a sin of theta with them, this theta is the angle between these two. We can see that we're talking about the cross product. So the shortest path is actually equal to the magnitude of"
+    },
+    {
+      "startTime": 150085,
+      "endTime": 180188,
+      "text": "this cross product. This has two vectors. The first one is a2-a1 and the second one is b cap. So if we take the cross product of these two and take the magnitude, this will give us the distance between these two parallel lines. And what's b cap? b cap is b vector divided by its magnitude. So we can replace this. D is equal to the magnitude of this cross product divided by mod of b vector and the cross product is of a2-a1 and b vector."
+    },
+    {
+      "startTime": 180188,
+      "endTime": 211250,
+      "text": "So, D is mod of a2-a1 cross B vector divided by mod of B vector. So this is the formula that we can use if we have these lines in vector form. If line 1 passes through a1 and line 2 passes through a2 and both of them are parallel to b, this is the distance that we will get. Let's practice this. Find the shortest distance between the lines, this and this. Pause the video, try this out. Okay. So, R = a1 + \u03bbb1"
+    },
+    {
+      "startTime": 211250,
+      "endTime": 240487,
+      "text": "and r = a2 + \u03bb b2. This is the form that we have. And if you look closely, b1 and b2 are same. 2i cap + 3j cap + 6k cap. This means these two lines are in fact parallel. So we need to find a1 vector and a2 vector. a1 vector is this and a2 vector is this. Let's write that down. a1 vector is i cap + 2j cap - 4k cap. And a2 vector is 3i cap + 3j cap - 5k cap. Line 1 passes through this."
+    },
+    {
+      "startTime": 240487,
+      "endTime": 268262,
+      "text": "and line 2 passes through this. B vector is 2i cap + 3j cap + 6k cap. Both the lines are parallel to this vector. So to find the shortest distance, we will first find a2 - a1. a2 - a1 is 3 - 1 2i cap + 3 - 2 j cap - 5 + 4 - k cap. That's a2 - a1. Now let's find b cap. b cap is equal to b vector divided by its magnitude."
+    },
+    {
+      "startTime": 268262,
+      "endTime": 300613,
+      "text": "Its magnitude is going to be 2 square plus 3 square plus 6 square, square root of that. That's 4 plus 9 plus 36. That's 49. Square root of that is 7. So B cap is 1 by 7 of B. That's 1 by 7 of 2i cap plus 3j cap plus 6k cap. Now we need to take the cross part of this and this. And then we take the magnitude. So D is the magnitude of this cross product. So let's find the cross product. That's 1 by 7. the determinant of IJK, 21-1,"
+    },
+    {
+      "startTime": 300613,
+      "endTime": 330244,
+      "text": "and then 2, 3, 6, we can take the 1/7 out. This helps us simplify the calculation. So this becomes 1/7 mod of i cap times 6 + 3 minus j cap times 12 + 2 plus k cap times 6 - 2. So this becomes 1/7 mod of 9i cap minus 14j cap plus 4k cap. And this becomes 1/7 times"
+    },
+    {
+      "startTime": 330244,
+      "endTime": 343214,
+      "text": "square root of 81 plus 196 plus 16. This becomes square root of 293 divided by 7. This is the length of the shortest path between these two parallel lines."
+    }
+  ],
+  "manifestSha256": "6bb07ee25fb3421a945ae830c50c120d1ffa656aa37288e0421fd662228cbd4b",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "e5c543f65cd5ccd80c69277363acd32afae7dcf2814405c76dba36f9fde2ae77",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "b0290d1405feb2324cadcc843f6bda88e9197e92da4ba05cb33f945d6b166ad8",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "372f3d8a6943491a173362788feb7b3911256d56d424e2520f422e38cc54ab55"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "19fe94187dd54a6e1df72fe2cc3814bbd7d515e8bdff6404e3cf6db5c5c2dc2e",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "997a02f1b9aed1613243ab44aa406fd6868f701d551d1118b7ea7b48bb28d080"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "0b319c0a9cb5bf5d96eb90b739c7831bf2df40e1f580588f2f7e816a2b86abfd",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "2a7aa799ae2bde5d4dbe85ccec1bd877ae1f3faeb45b0ecc53f7e9207898ba1d"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "9ad59238a99c91c854a8e73f692304e327a087cb94e6487a5db9cecb61eb27ee",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "147929152f09257283e241b69d47c591fee30c7a00c0eac0f29df2d8ec8a08de"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "04318d742b97b5ce14755c6e4ede471b0bebc9457f894d07147b848057716b31",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "6d8161502c763bb7499a95da811a320ee60b160399a30eae1c26e16663639736"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "d85f9dfd0e7aaf50ca180a41d3faa5e44c68edc31e4698e8f0c1ba3eb0d7c569",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "79be1c6d55f6faf756f27d845bfe02e86ef1b751fa98f469ac96ef63b21e7214"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "2af718819f688f0b10e44fcda4200e7f97a092a8e31ae49e8fddecbb6741b19d",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "9cf6b29458f34c5f022fe5b5095eb496f4181424f17e03818b9a8b02e0f9305c"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "aecda977a1bc55e2cc864362ba77c3361e23594000beab8e41df066cd44c5914",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "2b6195a2633e743ad9a239f2fa03033adc4571348311eb74a012984fca2973e4"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "177c9073ffa4ff618b0167880d6abf517d06b2a11a1b447e7b00a55e2e7c2906",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "a6db88f26a9f06feea45c253c4c90a4f636efdc5807cf9fd65001c82224f5ba7"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "b624f8d4ac6ff1ad83ba3546694c73f72eaef09007786af5852c02cf7519c645",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "1bbaa1f41e09a7d58685ac027c0b89b8c1be73514fd41080b13c7f2d821268f2"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "6c73d1ec48ff2862feda3fc540f3a31e3b8cf203ac520584bbc0433cad4e537e",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "0c1d9f4448cb6a463f1650f61bc72100f12976d3de95d67d4f6afff5a1af8b59"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "08f9db646e283324a804bda6b8de4cde60a221a23547b88a942d514fb1440a3e",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "4f59c6ee26b109bf0f1880cd5893d9c7d8ad78562ac381f3fcd44bfd278e2597"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "BaRtljp7ZdQ",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/BaRtljp7ZdQ.mp4/BaRtljp7ZdQ.mp4",
+    "sourceVideoSha256": "741f1082c2575f0d69f81031acd28a21aa2132cc9bfa3d34b1b3fe5e0d3410f1",
+    "checkedAt": "2026-11-24T11:46:12.915000+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "b0290d1405feb2324cadcc843f6bda88e9197e92da4ba05cb33f945d6b166ad8",
+      "local-chunk-001.json": "19fe94187dd54a6e1df72fe2cc3814bbd7d515e8bdff6404e3cf6db5c5c2dc2e",
+      "local-chunk-002.json": "0b319c0a9cb5bf5d96eb90b739c7831bf2df40e1f580588f2f7e816a2b86abfd",
+      "local-chunk-003.json": "9ad59238a99c91c854a8e73f692304e327a087cb94e6487a5db9cecb61eb27ee",
+      "local-chunk-004.json": "04318d742b97b5ce14755c6e4ede471b0bebc9457f894d07147b848057716b31",
+      "local-chunk-005.json": "d85f9dfd0e7aaf50ca180a41d3faa5e44c68edc31e4698e8f0c1ba3eb0d7c569",
+      "local-chunk-006.json": "2af718819f688f0b10e44fcda4200e7f97a092a8e31ae49e8fddecbb6741b19d",
+      "local-chunk-007.json": "aecda977a1bc55e2cc864362ba77c3361e23594000beab8e41df066cd44c5914",
+      "local-chunk-008.json": "177c9073ffa4ff618b0167880d6abf517d06b2a11a1b447e7b00a55e2e7c2906",
+      "local-chunk-009.json": "b624f8d4ac6ff1ad83ba3546694c73f72eaef09007786af5852c02cf7519c645",
+      "local-chunk-010.json": "6c73d1ec48ff2862feda3fc540f3a31e3b8cf203ac520584bbc0433cad4e537e",
+      "local-chunk-011.json": "08f9db646e283324a804bda6b8de4cde60a221a23547b88a942d514fb1440a3e"
+    },
+    "retainedTextSha256": "7c28590ebf90fb63f0221455e12ed68bbd87f9443e3c96d128faee338bb82d9d",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "2b741c66e30ae74a0dce64f0ef6fd6f6cacefe1367463754af9a47d3202f3548"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "0fb0e3aa5be20986bf2b7b70c3626ffd122e004687c1d35b690026aebb0e3517"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "afc289652d8a886696a98ecc3357e12432f5071862c7f1a7094053790556703c"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "5ad3e9678e4036831e42f817d0ee77a244b313dc811c3e0b913cba9faded08d0"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "b9dffdbc856e045cdaa590a147cba20f13cb62410e929624f360c44f8cb02448"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "d0a0c30f24ce34b8a1313e9959a67143dc7161af549d0c1315930f7c544af1c8"
+      },
+      {
+        "second": 342,
+        "file": "review-342.png",
+        "sha256": "3cce77c77169a01f1474153eee926e0e9239a9ecdac96495ff10e1109a031fee"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 180,
+        "text": "The diagram marks position vectors a\u2081 and a\u2082 on the two parallel lines and a shared direction b. The pink shortest path is perpendicular to both lines. The blue connecting length contributes |a\u2082 \u2212 a\u2081| sin\u03b8, with \u03b8 shown between the connecting vector and the unit direction b\u0302. The displayed cross-product formulas are d = |(a\u2082 \u2212 a\u2081) \u00d7 b\u0302| and d = |((a\u2082 \u2212 a\u2081) \u00d7 b)/|b||. This separate board note preserves the vector subscripts, unit-vector mark and magnitude bars that raw recognition renders as words."
+      },
+      {
+        "second": 342,
+        "text": "The final board shows the two lines with position terms a\u2081 = \u00ee + 2\u0135 \u2212 4k\u0302 and a\u2082 = 3\u00ee + 3\u0135 \u2212 5k\u0302, both using direction b = 2\u00ee + 3\u0135 + 6k\u0302. It gives a\u2082 \u2212 a\u2081 = 2\u00ee + \u0135 \u2212 k\u0302 and b\u0302 = (2\u00ee + 3\u0135 + 6k\u0302)/\u221a(4 + 9 + 36) = (1/7)(2\u00ee + 3\u0135 + 6k\u0302). The determinant has rows (\u00ee, \u0135, k\u0302), (2, 1, \u22121) and (2, 3, 6). Its displayed expansion is (1/7)|(6 + 3)\u00ee \u2212 (12 + 2)\u0135 + (6 \u2212 2)k\u0302| = (1/7)|9\u00ee \u2212 14\u0135 + 4k\u0302|, followed by \u221a(81 + 196 + 16)/7 = \u221a293/7. This separate note preserves the determinant rows, component signs and final square root. The raw text remains unchanged."
+      }
+    ],
+    "reason": "Read all twelve complete English outputs covering 343.2141875 seconds. Full opening independently checked as English. Inspected seven spread source frames and full 180/342 second boards. Separate board notes preserve vector notation, the final cross-product formulas and the worked determinant. Raw recognition unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 180,
+      "text": "The diagram marks position vectors a\u2081 and a\u2082 on the two parallel lines and a shared direction b. The pink shortest path is perpendicular to both lines. The blue connecting length contributes |a\u2082 \u2212 a\u2081| sin\u03b8, with \u03b8 shown between the connecting vector and the unit direction b\u0302. The displayed cross-product formulas are d = |(a\u2082 \u2212 a\u2081) \u00d7 b\u0302| and d = |((a\u2082 \u2212 a\u2081) \u00d7 b)/|b||. This separate board note preserves the vector subscripts, unit-vector mark and magnitude bars that raw recognition renders as words."
+    },
+    {
+      "second": 342,
+      "text": "The final board shows the two lines with position terms a\u2081 = \u00ee + 2\u0135 \u2212 4k\u0302 and a\u2082 = 3\u00ee + 3\u0135 \u2212 5k\u0302, both using direction b = 2\u00ee + 3\u0135 + 6k\u0302. It gives a\u2082 \u2212 a\u2081 = 2\u00ee + \u0135 \u2212 k\u0302 and b\u0302 = (2\u00ee + 3\u0135 + 6k\u0302)/\u221a(4 + 9 + 36) = (1/7)(2\u00ee + 3\u0135 + 6k\u0302). The determinant has rows (\u00ee, \u0135, k\u0302), (2, 1, \u22121) and (2, 3, 6). Its displayed expansion is (1/7)|(6 + 3)\u00ee \u2212 (12 + 2)\u0135 + (6 \u2212 2)k\u0302| = (1/7)|9\u00ee \u2212 14\u0135 + 4k\u0302|, followed by \u221a(81 + 196 + 16)/7 = \u221a293/7. This separate note preserves the determinant rows, component signs and final square root. The raw text remains unchanged."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "7c28590ebf90fb63f0221455e12ed68bbd87f9443e3c96d128faee338bb82d9d"
+  }
+}

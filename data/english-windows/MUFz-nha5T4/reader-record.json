@@ -1,0 +1,117 @@
+{
+  "id": "MUFz-nha5T4",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-6-ncf/x04ca845a9a148c80:number-play/x04ca845a9a148c80:simple-estimation/v/multiplication-estimation-example-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/MUFz-nha5T4.mp4/MUFz-nha5T4.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T19:44:38.683149+00:00",
+  "audioDuration": 105.395375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59421,
+      "text": "A ticket agent sells 42 tickets to a play. The tickets cost $29 each. Use rounding to estimate the total dollars taken in from the sale of the tickets. Now if we wanted the exact number, we could say 42 times 29. And we could work out the multiplication. But they essentially want us to be able to do it in our head. We want to round the numbers first and then multiply. So if we want to round, and really we just have two places here. So if we're going to round anything, it's going to be to the nearest 10 because that's the largest place we have. So if we round 42 to the nearest 10, we've done this drill many times. 2 in the ones place is less than 5. So we're going to round down. The nearest 10 is 40. We're going to round down to 40. 29 if we round to the nearest 10. 9 in the ones place is greater than or equal to 5. So we round up. The nearest 10 is 30. And another way to think about it, just say, well, you know, 42 that's pretty close to 40."
+    },
+    {
+      "startTime": 59421,
+      "endTime": 105395,
+      "text": "29 is pretty close to 30, those are literally the nearest multiples of 10 that I can figure out. So now I can multiply. And here, once again, we can use, you could call it a trick, but hopefully you understand why it works. But 30 times 40, instead of you saying, well, this is going to be the same thing as 3 times 4, but we're going to put two zeros at the end of it. 30 times 40 is the same thing as 3 times 4 with two zeros. So let's do that. So you have 3 times 4 is 12, which we know, and then we have two zeros. We got that zero, so let's stick that zero there. And then we got that blue zero there. So let's put that over there. So they're going to have roughly $1200 taken from sales of the tickets. That is our estimate."
+    }
+  ],
+  "manifestSha256": "b5805cdd952bd58c7ec0aba513a29404bfe895089204ef437767c986863c1cc5",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "a68a385e1ef7e929159a3a13847fd00375ee3895c26e1e3aacc5c8938a14bfa2",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "9175814e5c3ccbf4a355187440f4cf23709caa8f7b6b796332a486a0b7cf0e32",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "5b3f276c8ebf88487639f1f3d6c1214e4f4fb9b56c04c3ff967e217f5100ba74"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "4f6915aa70fdfe709e52554814ecf7c8382e2aa03612fedb2750f5f005bc5956",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "c9d77fd3ccd3ad9cc8f0a3593a41e38cbbae3f02790c566139471d92b462a00c"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "MUFz-nha5T4",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/MUFz-nha5T4.mp4/MUFz-nha5T4.mp4",
+    "sourceVideoSha256": "f5bb8f0cf7627d3ea9ed5873399e3d213f3f26a589bf01c8299df84b5303a2e5",
+    "checkedAt": "2026-11-26T19:44:38.679801+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "9175814e5c3ccbf4a355187440f4cf23709caa8f7b6b796332a486a0b7cf0e32",
+      "medium-chunk-001.json": "4f6915aa70fdfe709e52554814ecf7c8382e2aa03612fedb2750f5f005bc5956"
+    },
+    "retainedTextSha256": "33bf009984b3de179e5e772f5aabcba2ba25d4645947520e95ce006d92bb40fa",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "f1d8da61907d40a910f71d8a52be4c7a91def3325caa7abd89c6cecf875f6e2e"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "2725e8affd4993a092c5e78dd8b0baac02aafc79d8a83ea47f6ce9744cbe702c"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "d9c225506cca5f6c224136a0f739e9df4ff7b4b81f079ebd70d5ca795a59ef7a"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "bcc73d59f5314623a755d6b6d4b5ab138dbfc5b6b4724d48d9cb2757efa4fd62"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "0a6c15e81e8be0bd9d61b7ce02e1ec099ad2122f588252335c6eae1efad40747"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "835d4efa8bb3a08099c802c7f26bde798ecba93ff14baca6897f72e3759653c2"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "6e0b97ea1b6f295b7245c705e74197d522c15dd4c46a99522f0dc2fa75969a17"
+      },
+      {
+        "second": 80,
+        "file": "review-80.png",
+        "sha256": "1c0f8b22ef5122ea4291894dd3fe7bc2e653372fa50e6c05676fecb93f636029"
+      },
+      {
+        "second": 104,
+        "file": "review-104.png",
+        "sha256": "bd2f0c86e1c257560c82cc8f44fc5bba891082ac8f6be73682e2b5c39820535d"
+      }
+    ],
+    "reason": "Both whole first-choice medium outputs read. Full independent overlapping audio0to55 and53to105.396 and nine source frames inspected. All instructional words, numbers and place values match:42tickets at29dollars,42rounds40 and29rounds30,3times4=12 with two zeros gives1200. Caveat: source repeats so before let us do that; decoder retains one so. Only this non-instructional repetition differs. Raw outputs retained unchanged, no patches or substitute explanation."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "33bf009984b3de179e5e772f5aabcba2ba25d4645947520e95ce006d92bb40fa"
+  }
+}

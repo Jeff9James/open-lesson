@@ -1,0 +1,172 @@
+{
+  "id": "0KJMh_F9Mr4",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/cambridge-o-level-chemistry-cie/x8bc8fb44369617ed:experimental-design/x8bc8fb44369617ed:separation-and-purification/v/crystallisation-ur",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/0KJMh_F9Mr4.mp4/0KJMh_F9Mr4.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T03:18:13.135528+00:00",
+  "audioDuration": 187.8726875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 30744,
+      "text": "How do we get these colorful crystals or how do you get a raw candy this is sugar around around a wooden stick well in this video we will understand the process of crystallization and crystallization can be used to create these these beautiful looking crystals or even this raw candy so let's let's get into it so the first step is to take take a beaker of water and then add add some sugar to it let me let me write that we will also dissolve the sugar in this water"
+    },
+    {
+      "startTime": 30744,
+      "endTime": 59087,
+      "text": "So we can write dissolve sugar in water. So we have all this sugar collected at the bottom of the bakar and then we can use a spoon to mix it. So we have a sugar, we have a sugar solution. And we can keep on doing this until no more sugar dissolves. So there is some extra sugar that should be collected at the bottom in this first step. You keep on adding sugar until no more dissolves. And let me write that as well."
+    },
+    {
+      "startTime": 59087,
+      "endTime": 88837,
+      "text": "no more dissolves. Now the second step is to heat this solution. Second step is to heat the solution. Some of the water will get evaporated, but first let me write that we heat the solution. Now some of the water gets evaporated and when we try and mix it with a spoon, we see all of the sugar that was collected, even that gets dissolved in the water. After this, we let the solution cool. So we remove the flame, we let the solution cool."
+    },
+    {
+      "startTime": 88837,
+      "endTime": 121072,
+      "text": "and we can leave it like this for some time as we let the solution cool we can see crystals of sugar being formed at the bottom of the beaker all the extra sugar that was dissolved when the water was heated it's coming out as crystals and settling at the bottom now that the water is cooled so this is one way of getting these crystals well how do you get crystals from the solution then you can use the process of filtration we can filter out these these crystals of sugar and that will be that will be your residue and the filtrate will be connected at the bottom"
+    },
+    {
+      "startTime": 121072,
+      "endTime": 150451,
+      "text": "That will be water and this can be carried out with many other types of ingredients. For example, copper sulfate. Copper sulfate has blue crystals. Now, how do you get these blue crystals? You can crush copper sulfate, dissolve it in water, heat the solution, then let it cool and you will get those blue beautiful looking crystals of copper sulfate. Well, that's the way. So let me write the fourth step that is when we let the solution cool, what we see crystals of the solute being formed."
+    },
+    {
+      "startTime": 150451,
+      "endTime": 180645,
+      "text": "in this case the solute was sugar finally in order to obtain these crystals you can use the process of filtration filter out the crystals there is one more way like how do we get the raw candy that you saw in the beginning so as we let the solution cool what we can do is we can we can hang a string we can we can tie a string to a pen and let it hang in the solution make sure the string is not touching at the base of the peaker it's somewhere in between and then when you let the solution cool you see these crystals."
+    },
+    {
+      "startTime": 180645,
+      "endTime": 187873,
+      "text": "Being wrapped around the string like this then you can take it out and there and there's your sugar sugar candy"
+    }
+  ],
+  "manifestSha256": "ea75468bef58ebb9722a7d06f307bec7a0255c965db3575ecbfa894591ce54ce",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "4955d6162454b140083589991b501d976cdaf44b6b7646bef9e7d3eef050c240",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "c2f78fa8177a3984fd53052ebd994c38c62625f074e4512a5f3693319ef3ce47",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "35b59fdcb4dfe1edbfb7b7dfb346e99aa75720367784cff71a68a2d615d4de87"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "62cdd83959d43a22dcb1dedf0ef25bc1e016f5130bb804d11f8fc4c5039a49dc",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "ec6274518ead8fed2aa89b726ed470f11a63798e713138304e7b15a5235fe34b"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "10876661a7cb7dd53ad52a13105d5618d014a6a422c7c403c2e95307d00bfe50",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "9eb73e6cbb7518488b01bcd9418aee25c165855db0cf2802e6e0c06ec55cb2fe"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "5f732a0430c432a1c8f0ff09623ab1c82d61c19bcc1b09fcf87647d927f5f4ca",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "434144c07799b0e46a88f50256d72f235e55536319cb7d711823c1566f6b4e0b"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "ee2a8692338b4a8d1c83818bb14d3f9954c3f90b2b5ba9e60726d887403ca1f1",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "e239c40e810926cd34e8d7483ab3c83d7ba9b04669bbac4a331b058d0858a733"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "d6ecfa359ab26995e105d7f7dcb72f7e296b7583c0d95568df06a3d00c7e8681",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "e9341495feb5f7671aba581aa8b39c4aec00bcad058d9be93f3b5c7f530b933e"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "d5620af441649900204f26c82f322d04f22e2cc061622062c508796b7fdafd39",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "022eed6e9a547f966deb5dd80d0eede7ef3a7ec4cae8a8e559913e5bab577e7e"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "0KJMh_F9Mr4",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/0KJMh_F9Mr4.mp4/0KJMh_F9Mr4.mp4",
+    "sourceVideoSha256": "b4a892a48e276dbc5cffa1c061ee4a7e0e4de0ec3214b7677f31304f81e8fefd",
+    "checkedAt": "2026-11-25T03:18:13.132356+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "c2f78fa8177a3984fd53052ebd994c38c62625f074e4512a5f3693319ef3ce47",
+      "local-chunk-001.json": "62cdd83959d43a22dcb1dedf0ef25bc1e016f5130bb804d11f8fc4c5039a49dc",
+      "local-chunk-002.json": "10876661a7cb7dd53ad52a13105d5618d014a6a422c7c403c2e95307d00bfe50",
+      "local-chunk-003.json": "5f732a0430c432a1c8f0ff09623ab1c82d61c19bcc1b09fcf87647d927f5f4ca",
+      "local-chunk-004.json": "ee2a8692338b4a8d1c83818bb14d3f9954c3f90b2b5ba9e60726d887403ca1f1",
+      "local-chunk-005.json": "d6ecfa359ab26995e105d7f7dcb72f7e296b7583c0d95568df06a3d00c7e8681",
+      "local-chunk-006.json": "d5620af441649900204f26c82f322d04f22e2cc061622062c508796b7fdafd39"
+    },
+    "retainedTextSha256": "278b8bc37040909d55672cf1567ffd6b81a20ea5c82858d4878a39732f2abd8e",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "18b183715f9a8bc1aa8fe76bef29d8ad1236468b6e029a6234a27e614a16bfb7"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "f5693df4ff1dc61b88ef1bf0f46fea1abcf1ebf3e36c067879961015f4a73946"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "aa283c3380a979caa0d3532330e0fa6e3bdae403457b782420ce2079784f8042"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "47c1114360f39fbb8d2b7564806ec4186fef96338afc6675c9a8d51f76292a19"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "5e1eb8dc5c0732a8d58cc9f34b1b2f1347f3fc7c0c68159c640e4eba6ef096f7"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "6fc28920b9ff8ec38e79ec039ea34bb090e18c7f9928004eba2c867657f13deb"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "1f13cd9013a32fead89149cc5f0746dd575193713ca01dd43ce995a7d097c405"
+      },
+      {
+        "second": 187,
+        "file": "review-187.png",
+        "sha256": "4d4c5419b8b496c920fa069dcd9edc1c9990bfecb4b511b86fc9337204c36e56"
+      }
+    ],
+    "corrections": [],
+    "reason": "All seven unchanged English decoder windows read. Independent full opening audio transcription verifies English. Eight spread source frames inspected, including dissolve, heat, cool, crystal formation and filter steps. No separate notation corrections, no source conflict claimed, no scientific rewrite of lecture."
+  },
+  "boardCorrections": [],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "278b8bc37040909d55672cf1567ffd6b81a20ea5c82858d4878a39732f2abd8e"
+  }
+}

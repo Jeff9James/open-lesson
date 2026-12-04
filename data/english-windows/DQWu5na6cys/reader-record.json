@@ -1,0 +1,117 @@
+{
+  "id": "DQWu5na6cys",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-7-ncf/x063f95a40c290960:arithmetic-expressions/x063f95a40c290960:commutative-associative-and-distributive-properties/v/commutative-law-of-addition-india",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/DQWu5na6cys.mp4/DQWu5na6cys.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T18:44:13.531276+00:00",
+  "audioDuration": 97.5238125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 57929,
+      "text": "use the commutative law of addition let me underline that the commutative law of addition to write the expression 5 plus 8 plus 5 in a different way and then find the sum now this commutative law of addition sounds like a very fancy thing but all it means is if you're just adding a bunch of numbers it doesn't matter what order you add the numbers in so we could add it as 5 plus 8 plus 5 we could order it as 5 plus 5 plus 8 we could order it it 8 plus 5 plus 5 these are all going to add up to the same things and it makes sense if I have 5 of something and then I add 8 more and then I add 5 more I'm going to get the same thing as if I had taken 5 of something then added the 5 then added the 8 you could try all of these out you will get the same thing now they say in a different way and then find the sum the easiest one to find the sum of actually Let's do all of them, but the easiest one"
+    },
+    {
+      "startTime": 57929,
+      "endTime": 97524,
+      "text": "Just because a lot of people immediately know that 5 plus 5 is 10 is to maybe start with the 5 plus 5 So if you have 5 plus 5 that's 10 plus 8 is equal to 18 Now let's verify that these two are the same exact thing up here 5 plus 8 is 13 13 plus 5 is also 18. That is also 18 If we go down here 8 plus 5 is 13 13 plus 5 is also equal to 18 So no matter how you do it and no matter what order you do it in and that's the commutative law of addition It sounds very fancy, but it just means that order doesn't matter if you're adding a bunch of things"
+    }
+  ],
+  "manifestSha256": "f0f4f48eb9b7e94f9f5abe2a48c9e905eb0e64fe3532185e24a465384228e02c",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "9849e485ee8ff1d501a17179d99bf193296c2a9b4d1a17493e757a8e18798e46",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "cc074467acb3807ba12ed244a7bca86671102749321151b0729fb5328696fb2f",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "23912b300e1e80a70b72e8668ccb26e8fa538e18a9dd59633b6592c2fe0f8c03"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "c43c6bba16afb7838d2ff601059092c45c0ba727f0c2d2e0c7ddf2eabd2dabf0",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "5bfa71f76fd363ce4b8d3276661719a5f0f3d063bc751296be903993e607c514"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "DQWu5na6cys",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/DQWu5na6cys.mp4/DQWu5na6cys.mp4",
+    "sourceVideoSha256": "389129dc6b6638fb7a842c20960e7855371a296c9ed1664e96fd7997a8087ffd",
+    "checkedAt": "2026-11-26T18:44:13.529544+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "cc074467acb3807ba12ed244a7bca86671102749321151b0729fb5328696fb2f",
+      "medium-chunk-001.json": "c43c6bba16afb7838d2ff601059092c45c0ba727f0c2d2e0c7ddf2eabd2dabf0"
+    },
+    "retainedTextSha256": "0d3930659b229b96307da859bf503f8f304365d16dc4004052677347a19b295c",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "dc06fd56c94c298380e011a22f4ad8b157cd9e0ef54b0e9f5b079cf410afb280"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "cb69a650adb19154d8dec6bb480552a56954e05a54fad87bd648f14366585d7a"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "0071cbe98c7aedddeebbb63be73032b5fcc3daa2ff4c02f804d32381acf92700"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "2f6e8d08aaf0e73db3fcec46966ae9dd92a11095d5803849d306cecf9b7451b8"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "55e5b421d4aa50472f72a0b8fcaed7055f3c85d560a0eb553a09d868fb5da026"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "44019c059d0b5dd2530bb7b1486f3a107576cc14315d8728b732c400771aac33"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "cbaf901f1265352362a11ebba594691145a76919b21a3740be8d916b437f468a"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "d22b30d9426cacc864685319fd544ad77a1ceebf180e6cf43c250a024259c8ff"
+      },
+      {
+        "second": 96,
+        "file": "review-96.png",
+        "sha256": "88ffae6ef18b7e55404852b8df2988068f092a2b884ce4b9df407523b4fc0778"
+      }
+    ],
+    "reason": "Both complete first-choice medium.en outputs read. Independent overlapping0\u201350 and48\u201397.524 audio covers full recording and silence boundary. Nine spreadframes and full96 inspected. Expression5plus8plus5, reordered5plus5plus8 and8plus5plus5, all sums18, and order-independent addition explanation match board and audio. Exact fidelity caveat: raw first window repeats it before8plus5plus5 near31s where audio has a single it. This is only a non-instructional repetition difference, not a changed explanation or math term. No raw patch or replacement explanation."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "0d3930659b229b96307da859bf503f8f304365d16dc4004052677347a19b295c"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "id": "W-koDjT_uLo",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/up-class-11-physics/x3a9a44f124d01cf7:differentiation-for-physics-prerequisite/x3a9a44f124d01cf7:sine-cosine-derivatives/v/derivatives-of-sin-x-cos-x-tan-x-e-x-and-ln-x-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/W-koDjT_uLo.mp4/W-koDjT_uLo.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-23T19:31:02.496220+00:00",
+  "audioDuration": 210.0053125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60537,
+      "text": "Let's get some exposure to the derivatives of some of the most common functions. We're not going to prove them in this video, but at least understand what the derivatives are. So first, let's start with the trig functions. If I want to take the derivative with respect to x of sine of x, this is going to be equal to cosine of x. And if you look at their graphs, it'll make intuitive sense. Once again, I have not proved it here, but this is a good thing to know that the derivative of sine of x is cosine of x. Now what about the derivative of cosine of x? What about the derivative with respect to x of cosine of x? Well, this one's going to be negative sine of x. So the derivative of sine is cosine, and the derivative of cosine is negative sine. And then finally, the derivative of tangent of x is equal to 1 over cosine squared of x, which is equal to the secant squared of x. Once again, these are all very good things to know. Now let's talk a little bit about exponentials and logarithms. So the derivative of"
+    },
+    {
+      "startTime": 60537,
+      "endTime": 119919,
+      "text": "And actually, this is one of the coolest results. And it once again speaks to how cool E is as a number. The derivative with respect to x of E to the x. We need a drumroll for this one. This is one of the coolest things in mathematics. The derivative of E to the x is E to the x. Now, what does that tell us? And I have to take a little pause here because this is just so exciting. So let me graph E to the x. So that's my y-axis. Let's say that this right over here is my x-axis. So if I have very negative values of x, E to a very negative value, we are approaching 0. And then E to the 0 is 1. So that's going to be 1 right over there. So it's going to look something like this. And then it's an exponential. It's going to start increasing really, really, really, really, really fast. So let's say that's the graph of y is equal to E to the x. What this tells us is that at any point, So let's say I go right over here."
+    },
+    {
+      "startTime": 119919,
+      "endTime": 179899,
+      "text": "I say when x is equal to 0, a to the 0 is 1. What's the slope of the tangent line here? Turns out that is also 1. Amazing. If I go to x is equal to 1 right over here, the function evaluated here gets us a to the 1 power or just e. And what's the slope of the tangent line? Right over here, it is also e. At any point right over here, the slope of the tangent line is equal to the value of the function at that point. This is amazing. This is what is so cool about e. Anyway, that's not the point of this video. This video is to give you a catalog of all of the derivatives that you might really need. So then finally, if we're thinking about the derivative with respect to x of the natural log of x, this is going to be equal to, and this is also fascinating, this is equal to 1 over x or x to the negative 1. So somehow we have our natural log has kind of inserted itself into, When you take the derivative,"
+    },
+    {
+      "startTime": 179899,
+      "endTime": 210005,
+      "text": "as filling in the gap that the power rule left vacant, which is, is there some function whose derivative is equal to x to the negative one? The power rule gave us functions whose derivatives might be x to the negative two, x to the negative three, or x to the squared or x to the fifth. But it left the x to the negative one vacant, and it's filled by the natural log of x. Now, I haven't proved it here. I've just cataloged these for you. And then we can use these in future videos and we'll prove them in future videos."
+    }
+  ],
+  "manifestSha256": "ff735023f1cd8773f18df8fb1e5452564a11c06e18dc0721a1a8f96a282d6f96",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "1443626e1ceaee18d349fe504890d34d392ead39a8d77cbf146af1b6a9c00217",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "d9b462ca1eeb7fb567531b5c327ca7c2afd383986d2f4633c3f94856b63729b8",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "30705024925ad0bf6e6fb2bf3924c5c2ead5a511d9788b1c275d50097d7926d5"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "dbeeb198930faa853d095e56b53ea3f4df71af6cea42af7aa8613eb642e043cc",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "e7b8d8b5bd41a3969eea9e9963e733020e710b005fb1e1d6c3772cf51b4c1ccf"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "c1395565f063b5184428fe3fa93a4c5f7e186d7e74143336bd7a2e6c82eaaed0",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "3ace3e91fc30988892f6622ca394a59104359625ca752bb06d5d1bdd3b470013"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "d11f878bb5246ba47ade8363a5325675199214cb92a3681fc7b1736afa543025",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "d270a05544f641239cf0a68037dd7854e44f328ad5af5e0b945d30c77cb42fc8"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "W-koDjT_uLo",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/W-koDjT_uLo.mp4/W-koDjT_uLo.mp4",
+    "sourceVideoSha256": "545981bd1535c5e3b01166376f0b20efaad18c78a767f7e4aed708328ef92bdc",
+    "checkedAt": "2026-11-23T19:31:02.488710+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "d9b462ca1eeb7fb567531b5c327ca7c2afd383986d2f4633c3f94856b63729b8",
+      "local-chunk-001.json": "dbeeb198930faa853d095e56b53ea3f4df71af6cea42af7aa8613eb642e043cc",
+      "local-chunk-002.json": "c1395565f063b5184428fe3fa93a4c5f7e186d7e74143336bd7a2e6c82eaaed0",
+      "local-chunk-003.json": "d11f878bb5246ba47ade8363a5325675199214cb92a3681fc7b1736afa543025"
+    },
+    "retainedTextSha256": "46e476152045ed81a858812c950c855116e98d2407973b68f5ed62942ac890e5",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "44f588b106e0f350b648da635444ff780e8e09e21d4d20a0efb52b7b71231f90"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "f4d1b056e54c22b916f7b91574714401e8a56841cf9139102ae894999156a4c2"
+      },
+      {
+        "second": 100,
+        "file": "review-100.png",
+        "sha256": "948ccf8c67b52ef8987a5bb9e31eea09e2579153113e4893f2b9f0414fc08e0e"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "dc31ae41f21c5d31988c6d85b03108f74665227ce78710bd4d70a5e494b847de"
+      },
+      {
+        "second": 207,
+        "file": "review-207.png",
+        "sha256": "b6272efabf274b61653e78ceb0add5904563bf47b67f33d6ef439734d9f90542"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 207,
+        "text": "The source board displays d/dx[sin x] = cos x, d/dx[cos x] = \u2212sin x, d/dx[tan x] = 1/cos\u00b2x = sec\u00b2x, d/dx[e\u02e3] = e\u02e3 and d/dx[ln x] = 1/x = x\u207b\u00b9. The graph below is labelled y = e\u02e3, with tangent lines and marked heights 1 and e. This note records the visible formulas and graph labels only, not a proof or a change to the raw generated wording."
+      }
+    ],
+    "reason": "Read all four complete English decoder outputs covering210.0053125seconds. Inspected five spread source frames and enlarged207second final board. Every raw word and boundary remains unchanged, including recognition of e as a in part of the graph discussion. Separate board note records only the displayed derivative formulas and graph labels; no proofs added."
+  },
+  "boardCorrections": [
+    {
+      "second": 207,
+      "text": "The source board displays d/dx[sin x] = cos x, d/dx[cos x] = \u2212sin x, d/dx[tan x] = 1/cos\u00b2x = sec\u00b2x, d/dx[e\u02e3] = e\u02e3 and d/dx[ln x] = 1/x = x\u207b\u00b9. The graph below is labelled y = e\u02e3, with tangent lines and marked heights 1 and e. This note records the visible formulas and graph labels only, not a proof or a change to the raw generated wording."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "46e476152045ed81a858812c950c855116e98d2407973b68f5ed62942ac890e5"
+  }
+}

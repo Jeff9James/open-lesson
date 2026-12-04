@@ -1,0 +1,384 @@
+{
+  "id": "jPFJ9R3jT44",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/grade-4-science-pakistan-national-curriculum/xd6642c7f392cd435:ecosystems/xd6642c7f392cd435:adaptations/v/adaptations-of-plants-and-annimals-introductory",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/jPFJ9R3jT44.mp4/jPFJ9R3jT44.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-29T10:07:09.617248+00:00",
+  "audioDuration": 165.4421875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 55000,
+      "text": "Adaptations in Nature How Living Things Survive in Different Environments Hello everyone! Have you seen cactus survive in hot desert, or a polar bear live in freezing snow? Today we'll learn how plants and animals adapt to hot, cold, wet, and dry environments. What are adaptations? Adaptations are special features or behaviors that help living things survive. These features can protect them, help them find food, or handle harsh climates. So a quick question. Why do living things need adaptations? Correct! To survive in their environment. If you guessed, to stay alive, that's also correct. Let's look at plants in hot and dry areas."
+    },
+    {
+      "startTime": 55000,
+      "endTime": 110000,
+      "text": "Plants in deserts have thick stems to store water, waxy coatings to stop water loss, long roots to reach deep water, few or no leaves to save water. These adaptations help them survive with very little water. Now let's look at plants in wet areas. Plants in wet places grow large leaves to catch sunlight. They may have flexible stems to move with water. Some even float on water like water lilies. Animals in hot and dry areas. Desert animals adapt by being active at night when it's cooler, having light-colored bodies that reflect heat, storing water or fat like camels. These adaptations protect them from extreme heat. Animals in cold areas. Animals in cold regions."
+    },
+    {
+      "startTime": 110000,
+      "endTime": 165442,
+      "text": "have thick fur or fat layers. Polar bears have white fur for camouflage and warmth. Some animals hibernate to save energy in winter. Camouflage in animals. Many animals use camouflage to blend into their surroundings. Their colors help them hide from predators or sneak up on prey. For example, a chameleon changes color and a tiger stripes help it hide in tall grass. Let's do a quick recap. Plants and animals adapt to hot, cold, wet and dry environments to survive. Plants may have thick stems, waxy coatings or deep roots, while animals use fur, body color, fat layers or camouflage. These adaptations help living things stay safe and healthy wherever they live."
+    }
+  ],
+  "manifestSha256": "ab76cb800012897f5d40c290858c1589106e029ee8656deffa81c60cf878299a",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "dd9d8243e8b2ee8abb9aa37fb7ca80c8bf40d3033c923cf564d650f5b9af721d",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "82a551b9ef69a05b935bbbc9fe1651da300ab04691e5b05fe2fd410dcd7ffbb1",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "3f5fcdec1cbf0cccd4bb44429d8c9986a4010802de280a280f827dbedd142c40",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "7e13364b980e6291f6a752bc5d26918e7b29cf28307bab49bd1817da4df428ec",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "fd50b2c43550fd31b3a9933242121340d3d03903da0019541698bbe2686f7c5c",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-002.json",
+        "rawSha256": "632ea3499d1da41ea3f5cfd20ab1f19bb359d3a65e0f9ce25e7cb8bff00a50da",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "4ce6bb0e011514622ed9efd8e846463f6f089eeca6cce600525c5b55c9bd84f1",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "jPFJ9R3jT44",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/jPFJ9R3jT44.mp4/jPFJ9R3jT44.mp4",
+    "sourceVideoSha256": "cccee16644299a3d6303513adbff844fcc0376421a2192cfe343210d593d9b2a",
+    "checkedAt": "2026-11-29T10:07:09.617248+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "82a551b9ef69a05b935bbbc9fe1651da300ab04691e5b05fe2fd410dcd7ffbb1",
+      "turbo-chunk-001.json": "7e13364b980e6291f6a752bc5d26918e7b29cf28307bab49bd1817da4df428ec",
+      "turbo-chunk-002.json": "632ea3499d1da41ea3f5cfd20ab1f19bb359d3a65e0f9ce25e7cb8bff00a50da"
+    },
+    "retainedTextSha256": "42bf35ab0df0b9ec55316d071baf6db860a68adccf873cc5b10bf7a3a4a4f237",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "7a4c8c0e03c7c45631734130734da7f5d3cceaf6c856752f973a3f7168f47fc8"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "3e8b64d72c7c09597ee66c023c9f61beaeb058e8be0c496abf3ac7de3c7955af"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "c5557d156552bd54688537eb3406e74653bbe929827b5e8b438f3adfe1c7acdd"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "88dd0f2d2404f347823d60c581cfc3aba93a00d8b724320d1b5841dd8f379f79"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "912fdc349166ad7fcc2a735357ae318d3b2ff475676bcbfedc599f99809764a8"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "e30aaffd671f768e371f178c4bfdc9a6c7cf33724d2c1702ccd51a351487c863"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "107d2072f033779e5550d318b51536a6507c096120f6d0634463b61219769c9a"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "44f821cd43269e11e3523ea74fc1ad4e1a64f1c41381a32096b483cb46285899"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "9f04654f8719bc7e21af435c850e58c0fba44f68e5e22337b1c019bc1ace0e0b"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "efe4d862208b11444e78e2aa048ade280eebfa9e3115dc8c9d05d1f3bec60fac"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "9b8a605cefd39afcca1422288b4564771116d9ba137bd9a9877ac7ee272205ef"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "dc4dda84f7b11f9640e24860c6cd835543f0fe48fecd91f59be6210a2810822c"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "2a189bb69df74633a239495db2d024949f3e0148358166168ce599d33d7ae544"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "d2be78a9fead046ae3c137affdda9fd8930e5f9d8109cebc7065664538baf5cb"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "9b9bccbbe6f42564ba30eacd170734899e5fa8abb61050779e5104d51573f40d"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "3f3e439efe9524a3b88e5b98c8e3c3d1877baed5d0a7a4923477da00d2f7503b"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "2902eed2e73a56e396a43912a91e21f61c7dc78005fa54805b50c2eeb8a0457c"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "b18160cc6e2dd25ff7375eb3f208fd9eac865682cda036a9c48e51cac9829e0e"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "f5b74b427e3824d49676af8d7bc7d27b73351158ff2731e469c29ae7ac9f48ff"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "09642b94863fc24b4f215e68119e849c00eec5c500cb75f7faa48187b8ee87ca"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "1459f938b3d608ad76b3ad6880728b83c5e33287a667aabd0c4b2fe04d831eea"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "9477a20c54f8f76d6241ed41760f86a04a55c6b9b59dc6024f457ada5e4a4481"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "3ca148c1e034cd2237c1db1bcfaf2cbe2d40c4f9ec332522b9cb712a9bb8b485"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "00780e50bcfb6b3bf715165b58533de66a350f3f0db2f9ce0fb023de3bed5d20"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "d030589c4da1b1c0e833c64df44d03395cc9c70aee662e32f46b34b66c6de837"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "2ac169f03eae8c82006f37497d3725d14b37ea1b224dadf161096723e4956eee"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "090c7049714c2e552170d9761c0279faf4f5432ea9c5817e4305e7a56718e32d"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "8161516e76e74dc09a27594b8872a5d644b1e04d03692cbdab594e84caba9082"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "0a13469e9836cffd0ef46110e7026787a8b0a0e014f48ba91d5e24c8ab394ca1"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "bad1ef2b94ebf870c566a168ca4e262eaf20c9c1de9cb73a2f046a34b22799aa"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "96dcd4dd5596aedff99c5eee301432a5689ee4353e905cd791f3e26763414cd5"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "92b6a61a5d5b93131e1c3b1fe4f8942dd297fad8a9abb9cc411918060bceb645"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "26c51d1808b5af753ad5c802459126d35c6d3e81064fc9e020404da5dee7e40a"
+      },
+      {
+        "second": 99,
+        "file": "review-099.png",
+        "sha256": "8fa5b0d0adb310900c463634353161fea0b925884971e7afcbc6f0234f3460fa"
+      },
+      {
+        "second": 102,
+        "file": "review-102.png",
+        "sha256": "2648cf069260db97fbd6f14f73b42ddd0d5ac7bada5f9e9c6a9ebf19ee0656f7"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "7401b488e9fa914d1ddac980404865ff6b4cacd80ef13df74f0e7e16f0158e12"
+      },
+      {
+        "second": 108,
+        "file": "review-108.png",
+        "sha256": "98c3baf71b9aebf8ea703e6e49af5a5580ef4477c567cd1bf72909921720d15c"
+      },
+      {
+        "second": 111,
+        "file": "review-111.png",
+        "sha256": "4210fe273424c20a7827e4876a1a795f84298c8ba93c9c747e555f2428c76ba6"
+      },
+      {
+        "second": 114,
+        "file": "review-114.png",
+        "sha256": "80986152c7fea1f138af2e8c67c78d67f980f0814b8a8eab9efd940b3d697ba5"
+      },
+      {
+        "second": 117,
+        "file": "review-117.png",
+        "sha256": "3119ee8a92f6108eeeb605e8d52671bcb396be9a6ab692890cdf7a1d0a3bbed8"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "bf7b84ff9b9d3d1fd1392009f256d347414b9373eba39b8c6171b631092acd05"
+      },
+      {
+        "second": 123,
+        "file": "review-123.png",
+        "sha256": "ef0e634f758c75a57999ede9d194fd5819f1dbd82b8af07fd384ba58318b723a"
+      },
+      {
+        "second": 126,
+        "file": "review-126.png",
+        "sha256": "1bbadae4a994564d29c2832b61596149f3d52d66e5bb1f74e102f95086b86632"
+      },
+      {
+        "second": 129,
+        "file": "review-129.png",
+        "sha256": "9a4cbf626be9deb8b1b5c5c45f1aa6f7a368456b8c0edbfc7a8c5ed52616b8d6"
+      },
+      {
+        "second": 132,
+        "file": "review-132.png",
+        "sha256": "14297c85d503c1078a6c34611f01dc7120fcd778af59c91b6bf9dd403427965a"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "abb01279bc2406f1336bfb3c14ad2901e936d5bb6ee9549a38f808def8b91005"
+      },
+      {
+        "second": 138,
+        "file": "review-138.png",
+        "sha256": "2289fb6b6b5360daf1aad35c8b6bb185353da20953e5a54d1b88727bdba2e38f"
+      },
+      {
+        "second": 141,
+        "file": "review-141.png",
+        "sha256": "2ed3da14449545ee5ecd5f6eb0d590d4d6bf5bd9e2382d8f7c7e6f07d8644933"
+      },
+      {
+        "second": 144,
+        "file": "review-144.png",
+        "sha256": "8c1544194838a7e6a1853d7e3b223cb17d47a7d92516bf3bf7bd821f6858c7fe"
+      },
+      {
+        "second": 147,
+        "file": "review-147.png",
+        "sha256": "36cae81704d5a3ce50f2a8133474ed4d8021fd7e13d2c0dd00bef22fc6bb3716"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "aa0e8f8a6a88936b66ac26e037fed883e4ef4fdc871604cfa38e27053d93ca56"
+      },
+      {
+        "second": 153,
+        "file": "review-153.png",
+        "sha256": "5927fc5795d5d87eb2861812906965d44a7bd1e9854ff1816f9c431f5d5b16b5"
+      },
+      {
+        "second": 156,
+        "file": "review-156.png",
+        "sha256": "467a096a03b1aa69d29494c3ca0928f6191374d3332854857bd540d16e478e96"
+      },
+      {
+        "second": 159,
+        "file": "review-159.png",
+        "sha256": "400a8a3f04703b327b50ba025ec2b0f7b4479424d007ab659b534d27ad3cac12"
+      },
+      {
+        "second": 162,
+        "file": "review-162.png",
+        "sha256": "5aad6a644251b4ccd853d91a1a2385cd5f031fd1b44b696dad043de9a908933a"
+      },
+      {
+        "second": 165,
+        "file": "review-165.png",
+        "sha256": "8989efa185f199c02b67f64f9cd41d784cb3fe8da43a666d9552c1686a4823a1"
+      }
+    ],
+    "reason": "Full 165.4421875-second source and all three windows independently rendered and compared. All three unchanged turbo outputs preserve every explanation, question, example and recap beyond punctuation/case. Possessive tiger stripes is punctuation only, not a text patch. Original 0.442-second tail merged before final decoding with original manifest and tail retained. Fifty-six source frames at three-second intervals inspected, covering plant/animal adaptations and camouflage. No patches or alternatives. Attributed source note records the camels water-or-fat wording and polar-bear fur wording without treating them as independently checked biological claims."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "42bf35ab0df0b9ec55316d071baf6db860a68adccf873cc5b10bf7a3a4a4f237"
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "summary": "The raw text preserves the recording\u2019s simplified adaptation examples. These examples are attributed to the recording, not independently checked biological claims.",
+    "statements": [
+      {
+        "second": 102,
+        "text": "The recording groups desert-animal adaptations as night activity, light-colored bodies, and storing water or fat, using camels as the example. The source board also uses the water-or-fat wording."
+      },
+      {
+        "second": 114,
+        "text": "The recording describes polar bears as having white fur for camouflage and warmth. This is the source explanation, retained unchanged."
+      }
+    ]
+  }
+}

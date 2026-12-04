@@ -1,0 +1,334 @@
+{
+  "id": "KRfg9VZn4FY",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:matrices-ncert-new/x6f66cbee9a2f805b:transpose-of-matrix/v/linear-algebra-transpose-of-a-matrix-product-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/KRfg9VZn4FY.mp4/KRfg9VZn4FY.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T20:55:46.959901+00:00",
+  "audioDuration": 408.2765,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 29838,
+      "text": "I've got a handful of matrices here. I have the matrix A, that's an M by N matrix. You can see it has N columns and M rows. And actually let me throw in one entry there. It might be useful. This is the jth column. So the row is going to look like this, AMJ. That's that entry right there. And then I have matrix B defined similarly, but instead of being an M by N matrix, B is an N."
+    },
+    {
+      "startTime": 29838,
+      "endTime": 60366,
+      "text": "by M matrix. And so this entry right here, let me just, I realize this might be useful. This is going to be my nth row and it's going to be my J column. And then I also wrote out their transposes. So if you look at the transpose of B, B was an N by M matrix. Now the transpose is going to be an M by N matrix. And each of its rows become its columns. And the same thing I did for A. Its transpose is right there. A was M by N."
+    },
+    {
+      "startTime": 60366,
+      "endTime": 90556,
+      "text": "The transpose is n by m. And each of these rows become each of these columns. Now, fair enough. Let's define two new matrices right now. Let's define the matrix C. Let me do it over here. I think the real estate will be valuable in this video. Let's define my matrix C as being equal to the product of A and B. So what are going to be the dimensions of C? Well, an m by n matrix times an n by m matrix."
+    },
+    {
+      "startTime": 90556,
+      "endTime": 120328,
+      "text": "These two have to be equal even for the matrix product to be defined. And that's going to result with an M by M matrix. Now let's define another matrix. Let's call it D. And it's equal to B transpose times A transpose. And the dimensions are going to be the same because this is an M by N times an N by M. So these are the same. So which is a requirement for this product to be defined? And so the dimensions of B are going to be M by M. So let's explore a little bit what the different entries of C are going to look like."
+    },
+    {
+      "startTime": 120328,
+      "endTime": 150379,
+      "text": "So let me write my matrix C right here. So it's just going to have a bunch of entries, C11, C12, all the way to C1M. You can imagine because it's an M by N matrix, you're going to have CMM over here. You know how this drill goes, but what I'm curious about is how do we figure out what the general Cij is? How do we figure out what a particular entry is? We know that C is the product of A and B. So to get to a particular entry in C,"
+    },
+    {
+      "startTime": 150379,
+      "endTime": 179986,
+      "text": "And we've seen this before. So Cij, it's going to be, you can view it as the dot product of the i row in A with the j column in B, just like that. And what's that going to be equal to? It's going to be equal to Ai1 times B1j plus Ai2 times B2j. And you're just going to keep going until you get to the last term here, Ain times the last term here, Bnj."
+    },
+    {
+      "startTime": 179986,
+      "endTime": 207608,
+      "text": "Fair enough. Now, what about our matrix D? What are its entries going to look like? So D, similarly, it's going to look like you're going to have D11, D12, all the way to D1M. You're going to have DMM. I could keep putting entries here, but I'm curious about just that general entry here. Let's say I want to find D sub ji. That's what I want to find. So I want to find a general way for any particular entry of D."
+    },
+    {
+      "startTime": 207608,
+      "endTime": 239712,
+      "text": "the J row and I column, which is a little bit different than the convention we normally use for these letters. But it's fine. The first one is D's row. The second one is this entries column. So how do we figure that out? So D sub J I, it's going to be equal to D is the product of these two guys. So to get the J row and I column entry here, we essentially take the dot product of the J row here with the I column of A. So I'm going to take the dot product of that. And you might already see something interesting here."
+    },
+    {
+      "startTime": 239712,
+      "endTime": 269678,
+      "text": "This thing right here is equivalent to that thing right there. And this thing right here is equivalent to that thing right there because we took the transposes. But let's actually just write it out. So what is this dot product going to be equal to? Well, it's going to be bij times ai1. Or we could write it as a i1 times b1j. And it's going to be plus b 2j times ai2, which is the same thing as ai2 times b2j. And you're going to keep going until you get"
+    },
+    {
+      "startTime": 269678,
+      "endTime": 298961,
+      "text": "bnj times ain. Or you could write that as ain times bnj. Now notice something, these two things are equivalent. They're completely equivalent statements. The d subji is equivalent to c subij. Let me write that. Or I could write c subij is equivalent to d subji. Or another way you could say it is, all the entries that's at row i column j in c is now in row j column i in d."
+    },
+    {
+      "startTime": 298961,
+      "endTime": 331121,
+      "text": "And this is true for all the entries. I stayed as general as possible. So what does this mean? This is the definition of a transpose. So we now get that C transpose is equal to D. Or you could say that C is equal to D transpose. Now this is pretty interesting because how did we define these two? We said that our matrix C is equal to the matrix product A and B. And we said that D is equal to our matrix product B transpose times A transpose."
+    },
+    {
+      "startTime": 331121,
+      "endTime": 360743,
+      "text": "I did those definitions right there. Here are the definitions. And now we just found out that D is equal to the transpose of C. So we could write that C transpose, which is the same thing as A times B transpose, is equal to D. So it is equal to D, which is just B transpose A transpose. And this is a pretty neat takeaway. If I take the product of two matrices and then transpose it, it's equivalent to switching the order or transposing them and then taking the product in reverse order."
+    },
+    {
+      "startTime": 360743,
+      "endTime": 389273,
+      "text": "B transpose, A transpose, which is a pretty, pretty neat takeaway and you could actually extend this to an arbitrary number of matrices that you're taking the product of. I'm not proving it here, but it's actually a very simple extension from this right now. If you take the matrices, let's say x, y, z, if you take their product and then transpose it, it's equal to Z transpose, Y transpose, X transpose. I haven't proven this general case and you could keep doing it with 4 or 5 or n,"
+    },
+    {
+      "startTime": 389273,
+      "endTime": 408276,
+      "text": "matrices multiplied by each other, but it generally works. And you could essentially prove it using what we proved in this video right here, that you take the product of two matrices, take their transpose, it's equal to the product of their transposes in reverse order."
+    }
+  ],
+  "manifestSha256": "44ff81c2fb598fb8f2bcdcdd64fce2815591ee49fdb9a817287dbcee06985414",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "154ce2820eee8b2ca43bf703098787df5a623494375dca4d560f66b0b528a6a2",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "534ca8987cb6b7d2685f4041c874128e9a11de34bf59f61f05fcfb4c904b61c6",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "0d012383b5b9d03c12753ccf328cfdc630a0bc113356d5dadc2deb6a54458835"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "b05b3e5110436cbb015cff8514759615317c753c274ebaf09752eedc01eda947",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "7176e716b1bb42ce4c07987b04f477a45a9fdc73ec2f3a73a5712ae0f0379db5"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "bcd816b436e1a79470b870bd9ac41967bff7daf989c72c9a0e8a242ba7778ff0",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "aadccf8afe4eea4496f7d3f9f9110da0e538915c2d9e6d8660df96055eaf50f6"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "9757fa8189bf9406023e84b340c04792dc644267b2030deb0ff7de88a9010f84",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "6e89156651e93907e35c0720cfe20c1fa7f38adeef1186d23aa388b6e61d52ae"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "911d97043a57032be6fae322c3348c6140ec9e417b4467281f511f329d8c0376",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "e895db67da56185047f888a3e1f4383af62eae92bbe6981fdf025d9bafed8d0c"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "76e9c4918510521f87954df08642fe375f78d780610fcf8de22234b881ad805b",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "74addabd5253d356e54cf5bdfa9f6f2c7c63e20a1b443a524c084f58f81b84e0"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "4aa207868df3f2026851696f5366b803625356f928f91a5457203948669adb7f",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "68bbb133265b58e57a8bec8825d4ec92a3bd4dbf582d9b3e109dd3387278868b"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "8c0127932c889c856e17788d26a66a6cb3f0195315e7178d08ac823fbc495ea7",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "997ae185095e0696e0528157d912c06a7d42660417cfb7ac55b746d99c073edc"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "c68217e768f8a15727839f7f6f123f380e390a71942963aa98d19c61152967d8",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "42c6abf2bbf9d014a39ba30ca4145d064b369fd57cfcc67bb84ca87c54f0f240"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "ce2ed3a87b7665fb9fab90e2d5f186e9693d595378aa4496c9197c950c2d33af",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "c41439c6cf2a091dfc9ea548311bd40d7ba2c9e859a501c84455239b2c48c649"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "d459855fa18a04b6390aa7ba535cfb187c160a122c1df2f706dc5481a57a195d",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "c63f07b543c3dceb11762c06ff803f3d15bac62ea516be439269ae42d6e7330a"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "db19742f4d924fa6c0614cc07b4eed4b7281126070e0627a2efa8811fecfe6a5",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "3f12964db0602bae80657d681541422007b668ca2f4d763cd2a9642ed9a63446"
+      },
+      {
+        "rawFile": "local-chunk-012.json",
+        "rawSha256": "07baa1710810eeb62148f8b89ef42956ea004cc7ebf972997d0d92fba18542d0",
+        "audioFile": "chunk-012.wav",
+        "audioSha256": "ea017ed4446d960c93e396311390fbfa791263b442539d83c93798d1f874cbed"
+      },
+      {
+        "rawFile": "local-chunk-013.json",
+        "rawSha256": "b5c97a48e6bbed4f12ac1cf632744c0642af9e13167e3e2ed1170d335e94ff87",
+        "audioFile": "chunk-013.wav",
+        "audioSha256": "d29f344634967ab8a48dc10bb93dd302bf27c2a842599c6f7f4100f2a24f1931"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "KRfg9VZn4FY",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/KRfg9VZn4FY.mp4/KRfg9VZn4FY.mp4",
+    "sourceVideoSha256": "c869f00252ff4b3a2203e541387bff915bee23fb600476b4275795ad91457331",
+    "checkedAt": "2026-11-24T20:55:46.939165+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "534ca8987cb6b7d2685f4041c874128e9a11de34bf59f61f05fcfb4c904b61c6",
+      "local-chunk-001.json": "b05b3e5110436cbb015cff8514759615317c753c274ebaf09752eedc01eda947",
+      "local-chunk-002.json": "bcd816b436e1a79470b870bd9ac41967bff7daf989c72c9a0e8a242ba7778ff0",
+      "local-chunk-003.json": "9757fa8189bf9406023e84b340c04792dc644267b2030deb0ff7de88a9010f84",
+      "local-chunk-004.json": "911d97043a57032be6fae322c3348c6140ec9e417b4467281f511f329d8c0376",
+      "local-chunk-005.json": "76e9c4918510521f87954df08642fe375f78d780610fcf8de22234b881ad805b",
+      "local-chunk-006.json": "4aa207868df3f2026851696f5366b803625356f928f91a5457203948669adb7f",
+      "local-chunk-007.json": "8c0127932c889c856e17788d26a66a6cb3f0195315e7178d08ac823fbc495ea7",
+      "local-chunk-008.json": "c68217e768f8a15727839f7f6f123f380e390a71942963aa98d19c61152967d8",
+      "local-chunk-009.json": "ce2ed3a87b7665fb9fab90e2d5f186e9693d595378aa4496c9197c950c2d33af",
+      "local-chunk-010.json": "d459855fa18a04b6390aa7ba535cfb187c160a122c1df2f706dc5481a57a195d",
+      "local-chunk-011.json": "db19742f4d924fa6c0614cc07b4eed4b7281126070e0627a2efa8811fecfe6a5",
+      "local-chunk-012.json": "07baa1710810eeb62148f8b89ef42956ea004cc7ebf972997d0d92fba18542d0",
+      "local-chunk-013.json": "b5c97a48e6bbed4f12ac1cf632744c0642af9e13167e3e2ed1170d335e94ff87"
+    },
+    "retainedTextSha256": "2f489d67284f2765586c4a87e4638b4dd770181d82c7b409e3250ca91da90fda",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "56400e7efd95b1433e39f39917de3f2b4925d7e1b08b7b84b7177c7800f7f5d8"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "c9edecaecd195527cfecb19ed0a08dcd6e73a4719f9c945bbc882db70f403563"
+      },
+      {
+        "second": 115,
+        "file": "review-115.png",
+        "sha256": "1f1de3c25ca9bf807adb95d929b6cf7713fef444ae33fadc723dbfd246bf0c20"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "e055d5718cff6d18bfa6d722c820e6ce13a9d897378fb28e0df51b15e05c4c3c"
+      },
+      {
+        "second": 130,
+        "file": "review-130.png",
+        "sha256": "9c4f9cdbdbcc6b185f03c96d3d5daeb93ddb11d6353c0727a019f479803d3b34"
+      },
+      {
+        "second": 140,
+        "file": "review-140.png",
+        "sha256": "78bc19139c12fcf7f7df18e5b033872c155183ea3698f68816e8a07f2f60feb7"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "8636ef5f3b5608c127c6df39c5ae59e850ee7ad148af2da83f5063e5cf5bb521"
+      },
+      {
+        "second": 205,
+        "file": "review-205.png",
+        "sha256": "3406be62eff1ba865e01515dd58351678ab3ecc566dc14ad14e3be4efc839846"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "75bb3b52ab9661494dca401c169b0e7929f89134b0759306f9979ec5639d8611"
+      },
+      {
+        "second": 285,
+        "file": "review-285.png",
+        "sha256": "b002109e6b177da370e2f23d09d1538a9bf97cfa6ff26991b67c79bfc6576bd1"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "468dea05e24d01a17e75bcc5cae9902037757e4e3656b759e47c6bebd5a51b67"
+      },
+      {
+        "second": 360,
+        "file": "review-360.png",
+        "sha256": "256f9c4ac0b57b72f0f62c08b979758aabb3b998db5e6705fcb7bc2786a7e7d0"
+      },
+      {
+        "second": 380,
+        "file": "review-380.png",
+        "sha256": "f3ff4fbc1b81a729e81985bf39d095f1da9bcd254f57b4ae9ce7cf7896ba3048"
+      },
+      {
+        "second": 407,
+        "file": "review-407.png",
+        "sha256": "67f3727610bfd068a3d268180428215de3cf71687c9b0d7535982a6f2264063a"
+      }
+    ],
+    "corrections": [],
+    "sourceConflictNote": {
+      "noChoiceMade": true,
+      "summary": "The source narration and displayed dimension labels disagree in two places. Both source statements are retained here without choosing an intended replacement. No raw transcript words or board labels are changed. Later board equations are recorded only as displayed, not as a repair of those disagreements.",
+      "statements": [
+        {
+          "second": 115,
+          "text": "In the source audio near 1:55, the narrator names B when giving dimensions m\u00d7m. At this frame, the board labels B as n\u00d7m. The narration has just defined D=B\u1d40A\u1d40; the board subsequently labels D as m\u00d7m. This note does not replace the spoken matrix name."
+        },
+        {
+          "second": 140,
+          "text": "Near 2:10, while listing the entries of C, the source narration describes an m\u00d7n matrix. The same board labels C=AB as m\u00d7m and continues its displayed array to c\u2098\u2098. Both the spoken dimensions and displayed dimensions are retained without selecting one."
+        },
+        {
+          "second": 285,
+          "text": "The later board displays c\u1d62\u2c7c=a\u1d62\u2081b\u2081\u2c7c+a\u1d62\u2082b\u2082\u2c7c+\u22ef+a\u1d62\u2099b\u2099\u2c7c and d\u2c7c\u1d62=a\u1d62\u2081b\u2081\u2c7c+a\u1d62\u2082b\u2082\u2c7c+\u22ef+a\u1d62\u2099b\u2099\u2c7c. The entry indices for D are j then i. D is labelled B\u1d40A\u1d40, with the transposes on the individual factors. These are the displayed formulas, not replacements for the dimension statements above."
+        },
+        {
+          "second": 407,
+          "text": "The final source board displays c\u1d62\u2c7c=d\u2c7c\u1d62, C\u1d40=D and C=D\u1d40, followed by (AB)\u1d40=B\u1d40A\u1d40. The transpose on the left applies to the whole product AB. It also displays (XYZ)\u1d40=Z\u1d40Y\u1d40X\u1d40. The narration says this extension is not proved here. This note does not supply an additional proof or resolve the earlier dimension statements."
+        }
+      ]
+    },
+    "reason": "Read all fourteen complete unchanged English windows. Independently checked opening source audio as English and replayed windows003/004 to confirm narration versus displayed dimension disagreements. Inspected spread frames and full115/130/140/285/407 boards. Retained both source statements without choosing an intended replacement; later entry equations and product-wide transpose grouping recorded only as displayed. Raw unchanged."
+  },
+  "sourceConflictNote": {
+    "noChoiceMade": true,
+    "summary": "The source narration and displayed dimension labels disagree in two places. Both source statements are retained here without choosing an intended replacement. No raw transcript words or board labels are changed. Later board equations are recorded only as displayed, not as a repair of those disagreements.",
+    "statements": [
+      {
+        "second": 115,
+        "text": "In the source audio near 1:55, the narrator names B when giving dimensions m\u00d7m. At this frame, the board labels B as n\u00d7m. The narration has just defined D=B\u1d40A\u1d40; the board subsequently labels D as m\u00d7m. This note does not replace the spoken matrix name."
+      },
+      {
+        "second": 140,
+        "text": "Near 2:10, while listing the entries of C, the source narration describes an m\u00d7n matrix. The same board labels C=AB as m\u00d7m and continues its displayed array to c\u2098\u2098. Both the spoken dimensions and displayed dimensions are retained without selecting one."
+      },
+      {
+        "second": 285,
+        "text": "The later board displays c\u1d62\u2c7c=a\u1d62\u2081b\u2081\u2c7c+a\u1d62\u2082b\u2082\u2c7c+\u22ef+a\u1d62\u2099b\u2099\u2c7c and d\u2c7c\u1d62=a\u1d62\u2081b\u2081\u2c7c+a\u1d62\u2082b\u2082\u2c7c+\u22ef+a\u1d62\u2099b\u2099\u2c7c. The entry indices for D are j then i. D is labelled B\u1d40A\u1d40, with the transposes on the individual factors. These are the displayed formulas, not replacements for the dimension statements above."
+      },
+      {
+        "second": 407,
+        "text": "The final source board displays c\u1d62\u2c7c=d\u2c7c\u1d62, C\u1d40=D and C=D\u1d40, followed by (AB)\u1d40=B\u1d40A\u1d40. The transpose on the left applies to the whole product AB. It also displays (XYZ)\u1d40=Z\u1d40Y\u1d40X\u1d40. The narration says this extension is not proved here. This note does not supply an additional proof or resolve the earlier dimension statements."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "2f489d67284f2765586c4a87e4638b4dd770181d82c7b409e3250ca91da90fda"
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "id": "Py2cns-qU4c",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-12-tg/x6469e28db15923ec:differential-equations/x6469e28db15923ec:solving-differential-equations/v/particular-solution-to-differential-equation-example-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/Py2cns-qU4c.mp4/Py2cns-qU4c.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-23T23:05:35.235050+00:00",
+  "audioDuration": 254.6346875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 61403,
+      "text": "Let's now get some practice with separable differential equations. So let's say I have the differential equation, the derivative of y with respect to x is equal to 2y squared. And let's say that the graph of a particular solution to this, the graph of a particular solution passes through the point 1, negative 1. So my question to you is what is y? What is y when x is equal to 3 for this particular solution? So the particular solution to the differential equation that passes through the point 1, negative 1, what is y when x is equal to 3? And I encourage you to pause the video and try to work through it on your own. So I'm assuming you had a go at it and the key with a separable differential equation, and that's a big clue that I'm even calling it a separable differential equation, is that you separate the x's from the y's or all the x's and the dx's from the y's and dy's. So how do you do that here? Well, what I could do, let me just rewrite it. So it's going to be dx is equal to 2y squared."
+    },
+    {
+      "startTime": 61403,
+      "endTime": 120503,
+      "text": "is equal to 2y equal to 2y squared. So let's see, we can multiply both sides by dx and let's see, so then we're going to have, that cancels with that. If we treat it as just a value or as a variable, we're going to have dy is equal to 2y squared dx. Well, we're not quite done yet. We have to get this 2y squared on the left hand side. So we can divide both sides by 2y squared. So if we divide both sides by 2y squared, 2y squared, the left hand side, we could rewrite this as 1 over 2y squared is going to be equal to dy dy is equal to dx. And now we can integrate both sides. Let me give myself a little bit more space. And so what is, what is this left hand side going to be? Well, we increment the exponent and then divide by that value. So yi to the negative 2, if your increment is y to the negative 1 and then divide by negative 1. So this is going to be negative 1 over 2y to the negative 1 power. And we could do a plus c like we did in the previous video, but we're we're going to have a plus C on both sides."
+    },
+    {
+      "startTime": 120503,
+      "endTime": 179918,
+      "text": "And you could subtract or, you know, you have different arbitrary constants on both sides. And you could subtract them from each other. So I'm just going to write the constant only on one side. So you have that is equal to, well, if I integrate just dx, that's just going to give me x. That's just going to give me x. So this right over here is x. And of course, I can have a plus c over there. And if I want, I can solve for y if I multiply. Let's see, I can multiply both sides by negative 2. And then I'm going to have the left hand side. You're just going to have y to the negative 1. Or 1 over y is equal to, if I multiply the right hand side times negative 2, I'm going to have negative 2 times x plus. Well, it's some arbitrary constant. It's still going to, it's going to be negative 2 times this arbitrary constant. But I could still just call it some arbitrary constant. And then if we want, we can take the reciprocal of both sides. And so we will get y is equal to, is equal to 1 over negative 2x plus c."
+    },
+    {
+      "startTime": 179918,
+      "endTime": 240375,
+      "text": "And now we can use the information they gave us right over here. The fact that our particular solution needs to go through this point to solve for c. So when x is negative 1, so when x is negative 1, oh sorry, when x is 1, when x is 1, y is negative 1. So we get negative 1 is equal to 1 over negative 2 plus c. Or we could say c minus 2. We could multiply both sides times c minus 2 if then we will get, actually let me just scroll down a little bit. So if you multiply both sides times c minus 2, negative 1 times c minus 2 is going to be negative c plus 2 or 2 minus c is equal to 1. All I did is I multiplied c minus 2 times both sides and then let's see, I can subtract 2 from both sides. So negative c is equal to negative 1. And then if I multiply both sides by negative 1, we get c is equal to 1. So our particular solution is y is equal to 1 over negative 2x plus 1. And we are almost done. didn't just ask for the particular solution, we asked"
+    },
+    {
+      "startTime": 240375,
+      "endTime": 254635,
+      "text": "what is y when x is equal to 3. So y is going to be equal to 1 over 3 times negative, 2 is negative 6 plus 1 which is equal to negative is going to be equal to 1 over negative 5 or negative 1 fifth and we are done."
+    }
+  ],
+  "manifestSha256": "670f76edf0b802f319fb13c74eebee06ae52a3fc5769208b3fdc98ec5e2aab02",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "4af1116854d7f718b09d3158021294f716e1fcaa476ac9e1d9d953ce0ecbbc30",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "9b6099148b8416534f2e85d387c325c3e0a92af7f370f9459909a85d4b8fcbe9",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "0bbddbca2ed3ee23ea37ec9d1728d67813166e546df12686449ca9342f0e9135"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "9de8a8ebe6e9db023251021e2292292793fcb8a5ac621e6a2a04607d238802c3",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "89bc001d6c52c31838360154f0020cf58d94f627990b4100043d384ba5da8550"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "18de1d45f58c87531fa67b413617fe536eb80396c57b5657acdcad838c1b15a7",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "88ac77f79b242e4fb0189560a541cfe1e322dc36e436b44a9120ec190b194d27"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "8ff76f9f9c45f598ede4df482d5a04133405c9cbdb6aef6c62a15bb93dd2def0",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "d8745abc3a78013daed7f8742c732da5cefd236418cebca111443404f4f09ceb"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "c6a66b88433973ea9f19fe719e0389a1bb15101ee26cc07fb1f61c4c05cdc66e",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "49c5f48792794258eb47a842cc6a458d504c661488a5784e3f879754412d6cc1"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "Py2cns-qU4c",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/Py2cns-qU4c.mp4/Py2cns-qU4c.mp4",
+    "sourceVideoSha256": "154fc64701cf7f62d68e05ca31d725c8ebf7dd80f3ad32636c160de2fcec43bf",
+    "checkedAt": "2026-11-23T23:05:35.226189+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "9b6099148b8416534f2e85d387c325c3e0a92af7f370f9459909a85d4b8fcbe9",
+      "local-chunk-001.json": "9de8a8ebe6e9db023251021e2292292793fcb8a5ac621e6a2a04607d238802c3",
+      "local-chunk-002.json": "18de1d45f58c87531fa67b413617fe536eb80396c57b5657acdcad838c1b15a7",
+      "local-chunk-003.json": "8ff76f9f9c45f598ede4df482d5a04133405c9cbdb6aef6c62a15bb93dd2def0",
+      "local-chunk-004.json": "c6a66b88433973ea9f19fe719e0389a1bb15101ee26cc07fb1f61c4c05cdc66e"
+    },
+    "retainedTextSha256": "fd145c96b5056607f97d78e35c5c9af152f6ff40fdf7e560ff057b9d5474a2be",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "df4437fa9497958f7d63a7ea18eb6c8cc0d89c9458162a9d357ade44743add44"
+      },
+      {
+        "second": 55,
+        "file": "review-55.png",
+        "sha256": "913e9fc257ed9a3342418e9a840425d85aebc4cccb6977b9e9da94d5e615b4ca"
+      },
+      {
+        "second": 115,
+        "file": "review-115.png",
+        "sha256": "eba1fd6446836fb454cb78c8ff74ea4b8560c3bf6826ee3aa5b780201381cc30"
+      },
+      {
+        "second": 175,
+        "file": "review-175.png",
+        "sha256": "c03f2c194e31b2416cb4478ec79b430d66a538c8034c7ad595509d54986076aa"
+      },
+      {
+        "second": 235,
+        "file": "review-235.png",
+        "sha256": "d139b841376954485e1d29ad70728f0d78efd374d6b281f90d626c1724051a58"
+      },
+      {
+        "second": 252,
+        "file": "review-252.png",
+        "sha256": "0564392b0d7b94fa3e167218de937bccf14d63c1a56cea030198889c432f12b8"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 115,
+        "text": "The source board writes (dx)(dy/dx) = 2y\u00b2(dx), then divides both sides by 2y\u00b2 and writes \u222b(1/2)y\u207b\u00b2 dy = \u222bdx. Its antiderivative on the left is \u2212(1/2)y\u207b\u00b9. This is the visible notation, separate from the raw generated wording."
+      },
+      {
+        "second": 252,
+        "text": "The final source board shows 1/y = \u22122x + C, C = 1, and the boxed expression y = 1/(\u22122x + 1). It evaluates this at x = 3 as 1/(\u22126 + 1) = \u22121/5. These are the displayed source expressions, not a rewrite of the raw audio output."
+      }
+    ],
+    "reason": "Read all five complete English outputs covering254.6346875seconds. Inspected six spread source frames and enlarged252second final board. Separate frame-cited notes record visible notation to clarify raw derivative and antiderivative wording. Every raw word and window interval remains unchanged. No repaired derivation is supplied."
+  },
+  "boardCorrections": [
+    {
+      "second": 115,
+      "text": "The source board writes (dx)(dy/dx) = 2y\u00b2(dx), then divides both sides by 2y\u00b2 and writes \u222b(1/2)y\u207b\u00b2 dy = \u222bdx. Its antiderivative on the left is \u2212(1/2)y\u207b\u00b9. This is the visible notation, separate from the raw generated wording."
+    },
+    {
+      "second": 252,
+      "text": "The final source board shows 1/y = \u22122x + C, C = 1, and the boxed expression y = 1/(\u22122x + 1). It evaluates this at x = 3 as 1/(\u22126 + 1) = \u22121/5. These are the displayed source expressions, not a rewrite of the raw audio output."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "fd145c96b5056607f97d78e35c5c9af152f6ff40fdf7e560ff057b9d5474a2be"
+  }
+}

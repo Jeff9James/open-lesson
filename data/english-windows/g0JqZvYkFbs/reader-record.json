@@ -1,0 +1,320 @@
+{
+  "id": "g0JqZvYkFbs",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/telangana-class-7-science/x71e9264c5e9276b1:seed-dispersal/x71e9264c5e9276b1:13-1-why-should-seeds-be-dispersed/v/why-should-we-disperse-seeds",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/g0JqZvYkFbs.mp4/g0JqZvYkFbs.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T17:57:13.004748+00:00",
+  "audioDuration": 135.5733125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 61308,
+      "text": "look at this neatly placed row of mango trees in a mango farm. We have an apple orchard. Here too, we see that they are all planted in neat rows. But then, not all plants appear like this. Sometimes, we end up seeing a plant randomly grow out of a concrete wall or a concrete road. How did plants end up here? We don't purposely plant them in concrete, right? What's happened is that seeds have accidentally gotten trapped within these structures. We can say seeds have been dispersed. In nature, you can observe the same type of plant or tree growing in places far apart from each other. This is possible because of the dispersal of seeds. Most of the seeds fall to the soil and get buried in the ground. And after some time, they germinate and grow into small plants."
+    },
+    {
+      "startTime": 61308,
+      "endTime": 120282,
+      "text": "What will happen if all the seeds fall in the same place and germinate producing plants? It may end up looking something like this. Do you think they all have sufficient place to grow? Will they get enough water and nutrients? Maybe, but what about in a forest like this? There are all sort of plants and trees in a forest, but there seem to be no space for growth in a very thick jungle. Do you think the smaller plants can survive in the absence of light and water? As we discuss these questions, we come to the conclusion that seed dispersal is necessary to grow tiny plants of the same species. Why is seed dispersal necessary? To avoid competition with the mother plant for air, water and minerals, plants disperse their seeds to different distances. So basically for the survival and the healthy growth of the plant. But did you know?"
+    },
+    {
+      "startTime": 120282,
+      "endTime": 135573,
+      "text": "all seeds are dispersed differently. It varies from plant to plant. And what's that about? In our next video, we will be discussing how plants use different agents of seed dispersal to disperse their seeds."
+    }
+  ],
+  "manifestSha256": "a709201bdb6258e6c9f225157902746def8ff999ead6d9f783ddab645c4d65d1",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "02f40d42658d8101581290e635523a035dc89acb211f2228eb17627f458200ca",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "b005e814e852ef741036d72feeac6727d486742ef6f6b209f8e4d40c7986e0f6",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "a92f380e76d71ed621b5a09f68b8bc35ae91352558452dd698cb7e6800064dc2",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "0a7da461a1b16814fb94d5692b97e6c113fcb5b3211df6d396d26329a3b28876",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "e36c88b817395270c5ddc32b2caebce644c42f31b2d20cfb4622e698eba9fb1a",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-002.json",
+        "rawSha256": "55a065e1877d7c78287aea860be878919fa0b522a7584f9c9bedd3438a531193",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "1342335821ee89a92ace8284c14e263ab6a3821bedf4ac43e70b22de77b39fef",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "g0JqZvYkFbs",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/g0JqZvYkFbs.mp4/g0JqZvYkFbs.mp4",
+    "sourceVideoSha256": "4236a4a9900451302e5cf0c1c84bb91aea462c25999b4f6bd0685da4c9366435",
+    "checkedAt": "2026-11-28T17:57:13.004748+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "b005e814e852ef741036d72feeac6727d486742ef6f6b209f8e4d40c7986e0f6",
+      "turbo-chunk-001.json": "0a7da461a1b16814fb94d5692b97e6c113fcb5b3211df6d396d26329a3b28876",
+      "turbo-chunk-002.json": "55a065e1877d7c78287aea860be878919fa0b522a7584f9c9bedd3438a531193"
+    },
+    "retainedTextSha256": "4ea3d576eacb5949c6f7a29df1e14a7552ccb0eb553f5d5866ef04e2c5b56005",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "3379c1c0bf0afe4c957ecaa04120ef2684e5ca99e1dd549071c62582b3202ee0"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "7a9e365258a08e7db1aa23b652f8ba2cc8d2369b4fec383a200570a2e9d674a3"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "c88985e2ea17fc1efe15ed593ed099edb148189d5f10c1c2655b6c159d6a78f5"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "0b395df87336cd9777138b9246afa8b97cce6db61931e0fcb191a2365e3a69d2"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "1afd32c98b6b1b6cab66f602789059cca90b446d45df8e7ba0e0c4bc1b21910e"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "c5698fbfcb731a784e620c6e3e864b770de0aac8f75c627dfcb151f7dbf7b678"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "1c8eb060402a1b7e266170a94c31b06ed4d0788c82cba2ff4dc7e508d426c5bf"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "dcdfcb71523aa966f054f80bd4c4e5fc365bc72dfd90e5cff90f9a15f4644f92"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "4133e4c460638c816aed31597f7e50a316dbe9ebc66dd12c5ec39e4962d1b87f"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "98987d550dde201e0f265e48772856bf0023e47d07f2d3b3d3f471cc86ed1bc5"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "aad059cca4f7ca5718e648e5755216080766e3b1143e2093bc2b404a71b1c4a8"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "f4fae494c4ace49e4794bc5ebdfb22fd64f8e21ba0d704dc03e61a250bc2fa9c"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "430d35eb69795aa85cb8d28a805450df8739a6d772fcd446f31395a8f61c0249"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "24249838dbc0fb10c1d4f3f72a23d722c88281358bf7751672552591e8ef8673"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "2dc631b4778a49825eb11728fa89464e8379e97f5427db75eb4909f08e96f871"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "e0b36cd7ee93009061f7fffa537f57882ccd062795b352ac9c0cc9c42b67afb9"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "05162c66f048439afebe380b957ede2d4cfdcb08ee4b2fa7be9124738a7b8f0e"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "22b35ff52c04c2c86a07e102b897b5b1a6847d66350553c6641a9e223e6a14cb"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "8d717ef47a39e70f08d7ad044ad82b91c180769b2bfe22ee95538ccc3fcc7905"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "bffba45cd59c6c9b9e404ce46dc7abbd625e06b9512995164851f11ca2ca8aa5"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "00dbe966c305c1fbe7d6b99ce138ae526278020ea026e343ace82f5d633292d8"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "2d8ebd7dc5396111026146dae7785c09d4e15db0756992b6255bc285c80bd7bc"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "ea774fc7a9534934852724fa94352f23fe1f045fefd7f25a848393c7680af845"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "afc44a21b3cee67dd6296289ff94d257d4f075edbedd4bed433eb6eb52497d75"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "3c306cbbef255d42e84ac79a3030289af6a87ad9010cd2e1c14e61ed4fb4d66b"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "1e7ef004b7652abbb452ce49e4cee051c7994559d804100162edc0872711f49c"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "701c1178ca02121c89fc0ff8c1ca8f93e99c3a7726a12c3936dc1de0d5811c0a"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "0343eed0ff49933360defcfef21c031bfc7ba27539072bc718f2e6382b9aa148"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "7a590eccf9a8caa0539de791752e3e56e620e3229d278e84f586a68cf0a3c2ba"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "e66f16a923f0f28ffd3c117d2538e6df46dc94c1417453f52b3ea94c1e8b9f39"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "5c61d163b41bcab8357fdb564cd31c273abf847ba7c3c8fdb1efcbe110a61130"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "6efcf9d759afe88b526dcac4ca942cb89a410cd5cbb2501007958f4a9b6f0403"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "9076e2beb1fe3851d0fa2180c6538b1f707f896f4994960e6f8f7900a939b2c9"
+      },
+      {
+        "second": 99,
+        "file": "review-099.png",
+        "sha256": "b813e2bcef3eff39bd27c06e06cc30b2e2c41452db3b3db399a98cce2f42364a"
+      },
+      {
+        "second": 102,
+        "file": "review-102.png",
+        "sha256": "4020a9a82a42de3296926e39d67247af95de4faa16a590f72b06d52fe0845fed"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "4db546f3af313e438ad4c3eac77fde41cf65161f169318652e0fd307264b44fb"
+      },
+      {
+        "second": 108,
+        "file": "review-108.png",
+        "sha256": "49eefa3b96b3e811e25ed89a60135cc3bd544b0b41caf596dd9849942b14d7e9"
+      },
+      {
+        "second": 111,
+        "file": "review-111.png",
+        "sha256": "c8c83b7fddb784cc527d7733ffec8003d8e2f75a7282315a23698a2ac61fb726"
+      },
+      {
+        "second": 114,
+        "file": "review-114.png",
+        "sha256": "0c0b307f19a21f7c046fdfed3b68ba7bfc284beab323b9a840f8c67794dcfc54"
+      },
+      {
+        "second": 117,
+        "file": "review-117.png",
+        "sha256": "bc055a3ff74e9d7dcf635673c41474ff4a9f1824d125124b26b08beea808a652"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "fee1175803b449757b52d5748718af8fbdc4901e00f8cea77da2ad90dc612cdf"
+      },
+      {
+        "second": 123,
+        "file": "review-123.png",
+        "sha256": "1ce301a0827280699ad6595c4b5efbf300b27c6adcf7d14755ba04a66919fcbf"
+      },
+      {
+        "second": 126,
+        "file": "review-126.png",
+        "sha256": "32443d01bbb2637f3a511391cd3e104ff2d09ee7e9c9110c4b6c18b5e381dbaa"
+      },
+      {
+        "second": 129,
+        "file": "review-129.png",
+        "sha256": "56b82eef9f55d6a58849fa235afe8228ef52de05b0bc377d2be4f82e41363c4f"
+      },
+      {
+        "second": 132,
+        "file": "review-132.png",
+        "sha256": "26145004b08ed117213407ffaebecc8edd5a3cc9b5b07730aee533e3ad7b9e22"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "f43d3236383d8f0091c517248966c0919506c263c35201aadaa8b83421115d04"
+      }
+    ],
+    "reason": "Full 135.573-second source audio independently rendered and compared with three complete unchanged turbo windows. All explanations, examples and terms match. Forty-six source frames inspected showing orchards, plants in concrete, germination, crowded plants, forest canopy and closing seed-dispersal explanation. No text patches, omitted clauses or scientific repairs. First-choice decoder; no alternative needed."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "4ea3d576eacb5949c6f7a29df1e14a7552ccb0eb553f5d5866ef04e2c5b56005"
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "id": "y-U9IZT1JqE",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/up-class-11-physics/x3a9a44f124d01cf7:integration-for-physics-prerequisite/x3a9a44f124d01cf7:u-substitution/v/u-substitution-example-3-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/y-U9IZT1JqE.mp4/y-U9IZT1JqE.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T04:06:05.591452+00:00",
+  "audioDuration": 300.544,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 30207,
+      "text": "Let's take the indefinite integral of the square root of 7x+9dx. So my first question to you is, is this going to be a good case for u substitution? Well when you look here, maybe the natural thing to set to be equal to u is 7x+9. But do I see its derivative anywhere over here? Well let's see. If we set it to be equal to 7x+9, what is the derivative of u with respect to x going to be."
+    },
+    {
+      "startTime": 30207,
+      "endTime": 58746,
+      "text": "derivative of u with respect to x is just going to be equal to 7. Derivative of 7x is 7, derivative of 9 is 0. So do we see a 7 lying around anywhere over here? Well we don't. But what could we do in order to have a 7 lying around but not change the value of the integral? Well the neat thing, and we've seen this multiple times, is when you're evaluating integrals, scalars can go in and outside of the integral very easily."
+    },
+    {
+      "startTime": 58746,
+      "endTime": 92475,
+      "text": "Just to remind ourselves, if I have the integral of let's say some scalar times f of xdx, this is the same thing as a times the integral of f of xdx. The integral of the scalar times a function is equal to the scalar times the integral of the functions. So let me put this aside right over here. So with that in mind, can we multiply and divide by something that will have a 7 showing up? multiply and divide by 7. So imagine doing this, let's rewrite our original integral."
+    },
+    {
+      "startTime": 92475,
+      "endTime": 120856,
+      "text": "So let me draw a little arrow here just to go around that side. We could rewrite our original integral as being 1 over 7 times the integral of 7 times the square root of 7x plus 9 dx. And if we want to, we could take the 1 over 7 outside of the integral. We don't have to, but we can rewrite this as 1. Over 7 times the integral of 7 times the square root of 7x plus 9 dx. So now if we set u equal to 7x plus 9,"
+    },
+    {
+      "startTime": 120856,
+      "endTime": 151113,
+      "text": "Do we have its derivative laying around? Well sure, the 7 is right over here. We know that du, if we want to write it in differential form, du is equal to 7 times dx. So du is equal to 7 times dx. That part right over there is equal to du. And if we want to care about u, well that's just going to be the 7x plus 9. That is our u. So let's rewrite this indefinite integral in terms of u. Thank you."
+    },
+    {
+      "startTime": 151113,
+      "endTime": 179864,
+      "text": "It's going to be equal to 1 over 7 times the integral of, and I'll just take the 7 and put it in the back. So we could just write the square root of u du. 7 times dx is du. And we can rewrite this, if we want, as u to the 1 half power. It makes it a little bit easier for us to kind of do the reverse power rule here. So we can rewrite this as equal to 1 over 7 times."
+    },
+    {
+      "startTime": 179864,
+      "endTime": 209685,
+      "text": "the integral of u to the one-half power du. And let me just make it clear. This u I could have written in white if I wanted the same color. And this du is the same du right over here. So what is the anti-derivative of u to the one-half power? Well, we increment u's power by one. So this is going to be equal to, let me not forget this one, over seven out front. So it's going to be one over seven times. If we increment the power here, it's going to be u to the three halves."
+    },
+    {
+      "startTime": 209685,
+      "endTime": 239639,
+      "text": "1 half plus 1 is 1 and 1 half or 3 halves. So it's going to be u to the 3 halves. And then we're going to multiply this new thing times the reciprocal of 3 halves, which is 2 thirds. And I encourage you to verify the derivative of 2 thirds, u to the 3 halves is indeed u to the 1 half. And so we have that. And since we're multiplying 1 over 7 times this entire indefinite integral, we could also throw in a plus c right over here."
+    },
+    {
+      "startTime": 239639,
+      "endTime": 270899,
+      "text": "There might have been a constant. And if we want, we can distribute the 1 over 7. So it would get 1 over 7 times 2 thirds is 2 over 21. U to the 3 halves. And 1 over 7 times some constant. Well, that's just going to be some constant. And so I could write a constant like that. I could call that C1 and then I could call this C2. But it's really just some arbitrary constant. And we're done. Oh, actually, no, we aren't done. We still just have our entire thing in terms of you."
+    },
+    {
+      "startTime": 270899,
+      "endTime": 300544,
+      "text": "So now let's unsubstitute it. So this is going to be equal to 2 over 21 times u to the 3 halves. And we already know what u is equal to. u is equal to 7x plus 9. Let me put a new color here just to ease the monotony. So it's going to be 2 over 21 times 7x plus 9 to the 3 halves power plus c. And we are done. We were able to take a kind of hairy looking integral and realize that even though it wasn't completely obvious at first, that u substitution is applicable."
+    }
+  ],
+  "manifestSha256": "4ed77e71b27322825cf3d92cc675c013203921d8769d63b44de864fe50dd960f",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "526b1229a43389975d2d8fc84ff626a333e2882a92d6fd6d8af3710be7418e12",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "54cb1f476c8dc4293f212df045b5e2788374e010a6cf8e35664e180b66a3f44f",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "614a854d0c6166f359afc05fb995a621bc09fd360f6131432dba0ebdb82035f6"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "64d9fe9fe1f8e08825a9d063f57feac8829ddaebe344b0f79f5098862357afb7",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "f101740ed0e221daa3065b15b6197b612489d3c3d190730b5a597bb5c6d4f2ea"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "0a1afabd640de94249d0886b1275dac1d7310914e1ce976313010c1fe05bbdfe",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "e1ea6171f77c0e726bba173e04cd65c1ea41816af2924101547e62939bedf3bb"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "2da40d98819368f5738f3a3e37f67226a97227c4876ad99b85366d4e4137c21b",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "0999735de1eaf9ef8cb53fedc40751ffd35da7d8fe9ec0e4cf0c8799f24c990e"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "7bd6455244f8299b7a108dbaae66b9c5ff10c4e5fd8e0bff693c900dd8f09386",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "23cfca0aa1729e97866f9f403a8d4eb2d02d55fbef01669754771ed0de971d5e"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "a58225bd77f4ab798704bf1211ac1c74eca2da8b358012c066ede08570adf174",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "0e10b65464319e2f3f315da2505c8a0b4437c5aeb2a12f44b7485384ef6e77d1"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "f53af2fc0eb24df9c2ad66c278b92cd224611914ed3ceb4afc376c818ef3abee",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "9fd982e2eb570c1dca6ad14f008f6c41071853cdc4fbe1cf0d469617d1f15300"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "43f0b86b9306cc89ef5e8e433c36d837fd8058c00376b5f54e6e1f018ac05f0a",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "8f505fa467df7f462331d727a39406d424ee04275e3e20c37661ddc5b4ab992d"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "e59cbbfd2f636f921e06d3f4a9008fec897ad6c38316184184a9e070faaf1af8",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "5dc9369502e18e60edb7a157e25b9f8e5615cda7bf18a38cb6709400f65b5916"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "fa86c819244d99139a7f56e63b18557d26fb881f9e6f27734a89c575b87399d5",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "745ec587b0a44b2b995607c4a20622d0354778c1835085a65b26a5f04bfb6030"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "y-U9IZT1JqE",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/y-U9IZT1JqE.mp4/y-U9IZT1JqE.mp4",
+    "sourceVideoSha256": "d839f3ddad294284922ec14ab821832fda6ab60f1a357c0c84b66b9f33cc8438",
+    "checkedAt": "2026-11-24T04:06:05.579511+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "54cb1f476c8dc4293f212df045b5e2788374e010a6cf8e35664e180b66a3f44f",
+      "local-chunk-001.json": "64d9fe9fe1f8e08825a9d063f57feac8829ddaebe344b0f79f5098862357afb7",
+      "local-chunk-002.json": "0a1afabd640de94249d0886b1275dac1d7310914e1ce976313010c1fe05bbdfe",
+      "local-chunk-003.json": "2da40d98819368f5738f3a3e37f67226a97227c4876ad99b85366d4e4137c21b",
+      "local-chunk-004.json": "7bd6455244f8299b7a108dbaae66b9c5ff10c4e5fd8e0bff693c900dd8f09386",
+      "local-chunk-005.json": "a58225bd77f4ab798704bf1211ac1c74eca2da8b358012c066ede08570adf174",
+      "local-chunk-006.json": "f53af2fc0eb24df9c2ad66c278b92cd224611914ed3ceb4afc376c818ef3abee",
+      "local-chunk-007.json": "43f0b86b9306cc89ef5e8e433c36d837fd8058c00376b5f54e6e1f018ac05f0a",
+      "local-chunk-008.json": "e59cbbfd2f636f921e06d3f4a9008fec897ad6c38316184184a9e070faaf1af8",
+      "local-chunk-009.json": "fa86c819244d99139a7f56e63b18557d26fb881f9e6f27734a89c575b87399d5"
+    },
+    "retainedTextSha256": "0850b1defc94316a82987264cceb7300588273cb8c0fc5e8462d07263cbab6cf",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "a3aba09bbbbc0cd17294a521e6d414d0c18f5775fda84cd9c753ec053aeaf366"
+      },
+      {
+        "second": 55,
+        "file": "review-55.png",
+        "sha256": "0a669c5b360c1b107a339324113c04e63ae0e7b90d82b41ee295f087e5aa996c"
+      },
+      {
+        "second": 115,
+        "file": "review-115.png",
+        "sha256": "c6e0357b20bf345555261d48bda0e975158040213fa8f5e77a6e264771333cfa"
+      },
+      {
+        "second": 175,
+        "file": "review-175.png",
+        "sha256": "5f3987bc3320ee54d52aea3ba545089a0959990fbc5407e350c69136d289675d"
+      },
+      {
+        "second": 235,
+        "file": "review-235.png",
+        "sha256": "33ef1baadb148c33bf7beafafaf83c45ab99a0e248f6e60af11fc8f723fab9ea"
+      },
+      {
+        "second": 298,
+        "file": "review-298.png",
+        "sha256": "26932797e28f1b710f2578d19b7ebc26fa14e20fb2919ced3daf0cf43b5b5ac9"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 298,
+        "text": "The board shows the integral \u222b\u221a(7x + 9) dx, with u = 7x + 9, du/dx = 7 and du = 7 dx. It rewrites the integral as (1/7)\u222b7\u221a(7x + 9) dx = (1/7)\u222b\u221au du = (1/7)\u222bu^(1/2) du. The displayed result is (2/21)u^(3/2) + C = (2/21)(7x + 9)^(3/2) + C. This note records the visible radical scope, coefficient, exponent grouping and substitution notation, separate from the unchanged generated words."
+      }
+    ],
+    "reason": "Read all ten complete English outputs covering300.544seconds. Full opening independently confirmed English. Inspected six spread source frames and enlarged298second board. Separate298sec note records visible radical scope, coefficient, fractional exponents and substitution. Raw recognition artifacts such as thank you and you for u remain unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 298,
+      "text": "The board shows the integral \u222b\u221a(7x + 9) dx, with u = 7x + 9, du/dx = 7 and du = 7 dx. It rewrites the integral as (1/7)\u222b7\u221a(7x + 9) dx = (1/7)\u222b\u221au du = (1/7)\u222bu^(1/2) du. The displayed result is (2/21)u^(3/2) + C = (2/21)(7x + 9)^(3/2) + C. This note records the visible radical scope, coefficient, exponent grouping and substitution notation, separate from the unchanged generated words."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "0850b1defc94316a82987264cceb7300588273cb8c0fc5e8462d07263cbab6cf"
+  }
+}

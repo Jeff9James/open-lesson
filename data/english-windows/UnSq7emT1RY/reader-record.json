@@ -1,0 +1,117 @@
+{
+  "id": "UnSq7emT1RY",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/od-math-class-10-board-exam-revision-with-pyqs/xc18c8757a190655f:geometry/xc18c8757a190655f:circle/v/inscribed-angles-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/UnSq7emT1RY.mp4/UnSq7emT1RY.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T16:45:16.317318+00:00",
+  "audioDuration": 79.0639375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60928,
+      "text": "A circle is centred on point B, we see that right over there, that's the centre of this big blue circle. Points A, C and D lie on its circumference, we see that. Points A, C and D lie on the circumference. If angle ABC, so ABC, so that's the central angle right over here, measures 132 degrees, alright, so this is 132 degrees, what does angle ADC measure? ADC. So let's think about how these are related. ABC is a central angle, ADC is an inscribed angle, and they intercept the same arc, the arc, AC, they both intercept this arc right over here. And we know from the inscribed angle theorem that an inscribed angle that intercepts the same arc as a central angle is going to have half the angle measure. And it even looks that way right over here."
+    },
+    {
+      "startTime": 60928,
+      "endTime": 79064,
+      "text": "So, if ABC, if the central angle is 132 degrees, then the inscribed angle that intercepts the same arc is going to be half of that, so half of 132 degrees is what, it's 66 degrees. We can check our answer. And we got it right."
+    }
+  ],
+  "manifestSha256": "c99ba9cb6ca2adbb50c24c322465284abbb69af267a5f24e4f082885e6c496c3",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "07f8e8e6e96845ed4aeb030820ccb80812954a01475ed54f756f318e03d937b7",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "9ba879c24873d54b77772cf17e001e0628bdf98166a3e5920363b97a6aa8610f",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "3e9757c0b815dcb9050d250b8e346968a49eeb9797c667dc429bfcc5bc170f84"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "d54fc93423dc1f4cbc2f0cfafa7347ae7bb231433e75715600b48b1983e62e1b",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "77ed00a13cd787c0494e03359b5975fdf642a5c1ad5fe51afee63afb153877bd"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "UnSq7emT1RY",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/UnSq7emT1RY.mp4/UnSq7emT1RY.mp4",
+    "sourceVideoSha256": "ce40df1432ceeae1d7be54a005fe058c360f5baa91d028b36abf3265b0b1cd50",
+    "checkedAt": "2026-11-26T16:45:16.315951+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "9ba879c24873d54b77772cf17e001e0628bdf98166a3e5920363b97a6aa8610f",
+      "medium-chunk-001.json": "d54fc93423dc1f4cbc2f0cfafa7347ae7bb231433e75715600b48b1983e62e1b"
+    },
+    "retainedTextSha256": "2d2adc2f83d5d72cb1ad64977af4ab0ebbd81d553b89fe3857da10e6a4578611",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "d78783e11f1fe18d93af54f5cef1d9ba8ca168da61df582e84253abc35aa812b"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "144d5dfca4966b289a9d60b27f23d9d3140315e22212dfb9431e093246ea56d9"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "556444bc8a47e267bfd014932d96a2b7dd0b2f219aeee9ea97a6cb3e01ecab13"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "a489334f1536d59508d3b3ca41f62b5bd064c97d67e5b203150065491a0d0b9b"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "374928a2bcbf7d8a274a61eda088e6060c00ecc95e8beb01b7686bcc3f976b77"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "50c7c6e50b37408db532fed970ac0dbcaed82df1b56e9e3c0817ef914e43979e"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "be8f11f2678af36df48ea105d57d3989632081c71cf005113b979d28f9806880"
+      },
+      {
+        "second": 70,
+        "file": "review-70.png",
+        "sha256": "112318c5c6ac8ebed8edf97683cb7124ef1df23f2ee400e5253d10b0b4afa971"
+      },
+      {
+        "second": 78,
+        "file": "review-78.png",
+        "sha256": "0154b155e12c38461eaac7a45a6358e2a2a724ceb201b3135f44006c0d7056c9"
+      }
+    ],
+    "reason": "Both whole first-choice medium.en outputs read. Independent overlapping0\u201342 and40\u201379 audio covers fullrecording and60.928silenceboundary. Nine spreadframes and full78 inspected. CentralABC132degrees and inscribedADC66degrees agree with diagram and enteredanswer. No replacement explanation or source-error claim."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "2d2adc2f83d5d72cb1ad64977af4ab0ebbd81d553b89fe3857da10e6a4578611"
+  }
+}

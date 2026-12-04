@@ -1,0 +1,318 @@
+{
+  "id": "GIpZSn3M5Ww",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/class-7-science/x0c8b40bd4b242f0b:energy/x0c8b40bd4b242f0b:conversion-of-energy/v/transformation-of-energy",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/GIpZSn3M5Ww.mp4/GIpZSn3M5Ww.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-29T22:57:48.632069+00:00",
+  "audioDuration": 134.918625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 71000,
+      "text": "I have a pendulum with me which means I've attached a metal ball to this string. I'll take the metal ball to one end like this and I'll let it go. Notice how the metal ball is moving. Can we think about the energy that this ball has at different positions of its motion? Before we start thinking about the energies, we will define three points A, B and C. And we will also draw this yellow line. This is where the metal ball was in the beginning. We can say that this yellow line represents zero height. So if the ball is above this line, it will have some height with respect to this line. And if the ball is on this line, like right now, we can say that it has no height or zero height. Alright, when we let go of the ball like this, it starts swinging. And as the ball swings, it reaches the topmost point where for a moment the ball is at rest. There is no movement. And all the energy that the ball has is because of its height with respect to this yellow line. So we can say"
+    },
+    {
+      "startTime": 71000,
+      "endTime": 134919,
+      "text": "that the ball only has gravitational potential energy at this point. Now when the ball starts moving to the point B it starts gaining speed and at point B it is moving really fast. Here we say all the gravitational potential energy that the ball had at point A has been changed to kinetic energy at point B. Now again the ball starts moving up and its speed decreases and again it reaches its topmost point C where for a moment it stops moving and comes at rest. Here again we can say that all the kinetic energy that the ball had at point B has been changed to gravitational potential energy at point C. In this way we can see that energies can change from one form into another. Here gravitational potential energy is changing to kinetic energy and then kinetic energy is changing back to gravitational potential energy. This is an example of how energy can be transformed."
+    }
+  ],
+  "manifestSha256": "da1cee2bede136e7941091300a9b4c041dd2aef01e34c8353042e413a437a5b3",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "21ff569c27132744472270c6af37eb56c03f83c62233c54756529516dde8602e",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "f375b673739da4a664c40196c4d69542e493c83d9fe410a1ffa17c2b9be8c2ec",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "00a95b7748371843dab86ed67ad41fc718155d0aedb6087379946ac532fb2919",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "c32d9a5cab327efd428dca5408edfb01057fc17d7ba2894ba2bb11e3e7f71f68",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "45495d548c58526b6c0cf9d3a17a191211283cf1cae65d150fde62eaf2729d16",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": false,
+    "unusedAttempts": [
+      {
+        "rawFile": "original68-medium-chunk-000.json",
+        "rawSha256": "5515b8135df128831f654844d0e816e923d406d9914c397907dd1217e63285d4"
+      },
+      {
+        "rawFile": "original68-medium-chunk-001.json",
+        "rawSha256": "9e9d64187c6d644fc51aa40c756e90eed9902b65e197b1546d34434c3a467007"
+      },
+      {
+        "rawFile": "original68-turbo-chunk-000.json",
+        "rawSha256": "146c084ef478efa7cdeeed02d902d635bf091a4ccd322fab253cc685ac89296a"
+      },
+      {
+        "rawFile": "original68-turbo-chunk-001.json",
+        "rawSha256": "6e86af7d0aa051d14ac05adccbdecae2c1c9d25eec2c58bbb8508ab3ec002cad"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "GIpZSn3M5Ww",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/GIpZSn3M5Ww.mp4/GIpZSn3M5Ww.mp4",
+    "sourceVideoSha256": "2dfcb0c99593e75bf4e3a08a816947a538c5c648447dfd9b6906815b02c87cc0",
+    "checkedAt": "2026-11-29T22:57:48.632069+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "f375b673739da4a664c40196c4d69542e493c83d9fe410a1ffa17c2b9be8c2ec",
+      "medium-chunk-001.json": "c32d9a5cab327efd428dca5408edfb01057fc17d7ba2894ba2bb11e3e7f71f68"
+    },
+    "retainedTextSha256": "2b4099d6e52827ba7d6b8eb067de00f10761028cc66d197086a82281d60cc3a3",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "b80524f99c4b7200bb21f0d482f702920a97a05fff4418f906c4dd669dbba571"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "b17975e80ff9182fb5c7a620b7f9f269cb7352c970a7b062deec9bac6b5f7a35"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "dc814a43206f8b7c12f65945df3969a5890bc675ab959a7426adb7d6c5e7aa91"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "26c25ec156487b488cf983fda0c4d4e8c9c4e6d1431658583e7fcd54d1610cdb"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "5bd3b6519f1e4f4ff1ae7aa354ed331814a4967603e496feee1244bd9c606732"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "97319d1b679c6e4b16e119416a4ce8a6a6d31d2d153970ad05abb6d146b71695"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "e339fa3f7b2d9c439f3d24a0eb9af33eacfdc68db969635bf934e95bffa7c966"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "fbf1b5b129f5bbe5abfbfdd4a1165cb1fa64f357b0469a408010f08a4f6d0489"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "fedc5c31a2bb19398dc2dcf944f369eba4c5079a691df9c851cb4153ac4b892d"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "b58be5377cf94f579d10d5037ef18c93d8cf24114451dfe82510a370fbfe38f5"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "268e2258876876d3638aeb10a6764c1d81b0a3e8812bbeba6c4ab338dbf89292"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "a5d8bae4bf2a91c814823b41dacc81dbdf763717a3fdc063b8c3692e116c7838"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "a17771217195d17cc72996e9f3f0b0b16cb024f250b19e622135108468bac220"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "64cda29ccfb9c693f738c158526dcd315e1c41e500b4ea1038752735b7cbd933"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "67d627c782120c3a1f85d2f92041cfe96736483650645ef1f48010ce66fe142b"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "67d627c782120c3a1f85d2f92041cfe96736483650645ef1f48010ce66fe142b"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "f212fd0533b907510a584a90f3efb7305fbccaeca5e1254abebd46f07390aeb7"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "c5b759d25ac41abea0325a9fb86db7b6a0a768b940e00aa2efe29da98f451ef3"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "6ee1fee1d726715abdeca5fcf50b685bc403818d7f1ab487609a4941b1fc46e5"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "aa2519a811cfde7f0a2b24a4b6a42c30ab2bac1d6aba266068f5f2d8af59375f"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "e4db338dfdc176dce180b43b73d3d18926813e42dabe92c27aef57af0ad33194"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "fe910ede2f3db095bf99127606619b8a1ed2454ecf3fe4994ae26296352bd976"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "ae9fb9668b0bd6f819680215dadbd8f9d7ae04c464a3b4b9a896d0d8766ced46"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "ed4bf02b42a19903ffccf20cff7c749a477a86f36536114d758128b8a35b2a2f"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "c41daa2a0f613540804cc554e8bc72adfbece0ea220102457bd18c028b0d5a90"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "10a1d74ae153c7722a600c5ade92644ffb051106f3ebfe56566add5bd8e8e978"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "2a14275a577ed661c34fc9ffdec33e700f779e0a8be8725e2eebcba8b4e5cc8e"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "ddf419bafa28d7e217288a548159bbe3c09121a95a837b9220ad7d56e40353c4"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "70c9d0cc1860ada72f1579bcfafd3872c6eb42f7caf18d52f53dfa4ca32be0c9"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "39cf17d69d14256844a6b55c686289907e13b11a066d1d3bccee41f66fdad8c4"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "c43b5475288ddc3b014a07c4cee44ea9d1ff0043b2edc9013bd33799d719bd01"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "9f76c8daa5ba2182fd402f65b70275abafccc530f61f13d7f16d7638fbfec7cd"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "d6cefc1f82c6c618190a8bf8c43bffebbad09eb8e60ae910cae749deaa178da9"
+      },
+      {
+        "second": 99,
+        "file": "review-099.png",
+        "sha256": "08597d29b990f3b6b12273dbf41aca0f5cd4477bac6159dd1d5a36541e73ca62"
+      },
+      {
+        "second": 102,
+        "file": "review-102.png",
+        "sha256": "c306617f59b3177c2d038822c1500953072877be78c808b9b5aa69f4ad0858b5"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "c306617f59b3177c2d038822c1500953072877be78c808b9b5aa69f4ad0858b5"
+      },
+      {
+        "second": 108,
+        "file": "review-108.png",
+        "sha256": "b67c1b1e2062aaf8b2e8405c11070d394468add08ae78f7c7cfb74be8e5cbf4f"
+      },
+      {
+        "second": 111,
+        "file": "review-111.png",
+        "sha256": "a279b9d2dbb1820a9967cd2a9ac923ab0901f110c65105f7355beb02e770f2a9"
+      },
+      {
+        "second": 114,
+        "file": "review-114.png",
+        "sha256": "8d547dbcfeb7f13b7dd99cd733db902c076bef6e04323f1152190e8750b5a17a"
+      },
+      {
+        "second": 117,
+        "file": "review-117.png",
+        "sha256": "b3625994858f4aed7fbaa3d845b3a0884dfa9ed152ff7bac8bbc6a52f9f2a4ef"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "41ab5749f10b889f7100789da17385848dde1c04fe601e54ffed01f1b5ab98f6"
+      },
+      {
+        "second": 123,
+        "file": "review-123.png",
+        "sha256": "ef9804447177727c5f772e145663dac4cd05a65faa23430896bddcad13397807"
+      },
+      {
+        "second": 126,
+        "file": "review-126.png",
+        "sha256": "a1827d571f7ecfe1831197b0fb7e05e8025424050dfd3a635c7a9c16f442184f"
+      },
+      {
+        "second": 129,
+        "file": "review-129.png",
+        "sha256": "e1050a04e75164104d0700c937ec81763aac1b1a2eebd90336e2f87856193ef1"
+      },
+      {
+        "second": 132,
+        "file": "review-132.png",
+        "sha256": "2e7492db7a903b4e9d617fa8062d186939c30610fdc3c331f5ade4244e64077f"
+      }
+    ],
+    "reason": "Independently checked full134.918625second audio and45frames0-132. Fresh71second partition preserves full height phrase once, unlike original68second outputs which duplicated height across cut. Whole unchanged medium windows join So we can say / that the ball exactly. Only non-instructional repetition omitted is the opening repeated I will take contraction. All A/B/C labels, zero height reference line, rest, gravitational potential energy, kinetic energy and transformations match full audio and frames. No text patches. Original68second partition manifest/logs/audio and all4raw alternatives retained and copies served. Focus60-75 checked to confirm no repeated height in source."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "2b4099d6e52827ba7d6b8eb067de00f10761028cc66d197086a82281d60cc3a3"
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "id": "-NWighBs6IU",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/5th-grade-math-eureka-squared-aligned/xaf06646de8e27a4f:addition-and-multiplication-with-area-and-volume/xaf06646de8e27a4f:classify-kites-and-squares-based-on-their-properties/v/kites-as-a-geometric-shape-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-NWighBs6IU.mp4/-NWighBs6IU.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T21:18:21.024487+00:00",
+  "audioDuration": 337.9896875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 56510,
+      "text": "In everyday language, we know what a kite means. It's these flimsy things that we take to the beach to fly in the wind with our families. But you could imagine mathematicians have looked at the general shape of these kites or at least the way they are drawn in cartoons and say well that's an interesting shape in its own right. Let's also make this a mathematical term. This is a shape like a parallelogram or like a rhombus. It's just another type of quadrilateral. But in order for it to be used in mathematics in a useful way, we have to define it a little bit more precisely. So let's see if we can come up with a couple of interesting definitions of what a kite could be or a couple of interesting ways to construct a kite. Well one way that you could think about a kite is it looks like it has two pairs of sides that are congruent to each other. So for example, it looks like this side and this side need to be congruent to each other. So let's make that a constraint. And they touch each other, they have a shared common end point."
+    },
+    {
+      "startTime": 56510,
+      "endTime": 122171,
+      "text": "So you have one pair of congruent sides that's adjacent to each other. They have a common end point. And then you have another pair of sides that are congruent to each other. Congruent to each other. And they are adjacent. They share a common end point. So one definition that you could make for a kite is that you have two pairs of congruent sides. Two pairs of congruent sides where the congruent sides are adjacent. And you might say, well, what's the other alternative? If the congruent sides aren't adjacent, what else could they be? Well, the congruent sides could be opposite each other. And what happens if you were to do that? So if these two sides are congruent, but they didn't have a common end point, we are still dealing with a quadrilateral. What would it look like? Well, you would have one congruent side here. And that would be congruent to this side right over here."
+    },
+    {
+      "startTime": 122171,
+      "endTime": 180506,
+      "text": "And then you would have a congruent side right over here that is congruent to this side. This would be a situation where you have two pairs of congruent sides but they are not adjacent. They don't have any common endpoints with each other. Each side in the congruent side pair, they are opposite to each other. So here once again, we get a quadrilateral. We still get four sides. A kite is a quadrilateral. This is a quadrilateral but this isn't a kite. This right over here is a parallelogram. And we have seen that multiple times before. But kites can also be constructed in other interesting ways. You might see that what looks right here that these two diagonals of this kite are perpendicular. And that indeed and I am not going to prove it here is a property of a kite. These two lines, these two diagonals intersect at a 90 degree angle. The other thing we know about kites is that one of these lines is..."
+    },
+    {
+      "startTime": 180506,
+      "endTime": 240759,
+      "text": "is bisecting the other of the two so you could actually construct a kite that way you could start with a line and then you could construct a perpendicular bisector of that line another segment that bisects it at a 90 degree angle so here there you go so that bisects it so that means that this segment is equal to this segment we split it in two and then you connect the end points to the segments you should get a kite and you will indeed get a kite so it would look something something like this and once again this segment is congruent to this adjacent segment and this segment is congruent to this adjacent segment but what would happen if these two diagonals are both perpendicular bisectors of each other so what would happen in this scenario where let me draw one segment and then i am going to make another segment but they are going to be perpendicular bisectors"
+    },
+    {
+      "startTime": 240759,
+      "endTime": 299504,
+      "text": "sectors of each other. So let's do that. So now they are both perpendicular bisectors of each other. So this segment is equal to this segment and this segment is equal to this segment. Well now once again you still have a kite but now you are also satisfying the constraint for another type of quadrilateral that we have seen. So now you are satisfying the constraint. All your sides are equal. All your sides are parallel. You are now dealing with a rhombus which is also a special type of parallelogram. And then if you were to go even further where these two diagonals have the exact same length and they are both perpendicular bisectors of each other. So you have both the exact same length. I will try to draw it as cleanly as I can. So they are both the exact same length and they are both perpendicular bisectors of each other. So each of these halves would be the same length as well. Then you have a subset of rhombi."
+    },
+    {
+      "startTime": 299504,
+      "endTime": 337990,
+      "text": "And you get to a square. You get to a square. You get to a square. So one way of thinking about it is any square is also a rhombus. And any rhombus is also going to satisfy your constraints for being a kite. But there's a bunch of kites that don't satisfy your constraints of being a rhombus or a square. A kite is just two pairs of congruent sides that are adjacent to each other and they are usually pretty easy to spot out because they look like kites."
+    }
+  ],
+  "manifestSha256": "d102db093420e97617780069bdcc1f5c2f2541a57626177c2923e0d4a581115f",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "7c3a2313d89e8034ae76be347c37ee6c924c27035687d75ec57e6fdc5cec917b",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "eea9b05924c7526c6e9a7aebc9570edd3f812446acc4fce86495cc6f3e4d6f67",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "0e34743f8265920bf86aced211653fb44b08ef8827c14fb10a08771e4e292d42"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "20656d9f6474c5104577ac2be985404ac7c1edd56056a3b5ba7753e88940cdef",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "5e79c6d138a4437f36b65573180566bce99fb26fee202554869af9e4bf231adb"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "47a09549a25176779006b1eaaade428e42eb9b175da88983fc84fc8b115b749f",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "940c01a3563fff61e5b16da24c77bfffda1ac3f49fa37c7830346a9ad9859822"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "fb331a39696a68404fad86a19db40044eb5b0f2f1c593baecfe03fe81cc8863e",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "590be01c5bb737363d3dcd3fb9dfcf63a94c1c07dd40187bb38914a311458222"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "f00328cb85a71fde28ccaa4133b38f3372fc679779f826c5117a3a15839995db",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "f2ecce527b8f7aef92a29a344802cede1ea1ebed93d7971507fe0d94a142ce0a"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "9f70c673ddfeee3b7c3eaa50afa8251c645d106d3fdffacc30107bc573549c02",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "5de45874ca46aee7c0556818b35d2aee088598546f21b8ac37d7b700d0fce9b0"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-NWighBs6IU",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-NWighBs6IU.mp4/-NWighBs6IU.mp4",
+    "sourceVideoSha256": "ca3c130a7d8fd98d6c0e5a0516f3b0e7140a607311abdc48968e37c0bd4174b6",
+    "checkedAt": "2026-11-25T21:18:21.023437+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "eea9b05924c7526c6e9a7aebc9570edd3f812446acc4fce86495cc6f3e4d6f67",
+      "local-chunk-001.json": "20656d9f6474c5104577ac2be985404ac7c1edd56056a3b5ba7753e88940cdef",
+      "local-chunk-002.json": "47a09549a25176779006b1eaaade428e42eb9b175da88983fc84fc8b115b749f",
+      "local-chunk-003.json": "fb331a39696a68404fad86a19db40044eb5b0f2f1c593baecfe03fe81cc8863e",
+      "local-chunk-004.json": "f00328cb85a71fde28ccaa4133b38f3372fc679779f826c5117a3a15839995db",
+      "local-chunk-005.json": "9f70c673ddfeee3b7c3eaa50afa8251c645d106d3fdffacc30107bc573549c02"
+    },
+    "retainedTextSha256": "0bdefd53ccb1cde87bd23d771d570f5841bc485cfa0a32cc8c3ef819b4cc5b51",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "321dd76880e70b5854f9ae8175fbeaac2b435ba33b90ff0253300aec476b7e1e"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "70e4ac78b2349c3c30642ee518844e07b421b69ca77aaab31132039d515b85ad"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "904c0bac1b2f2971fbd4b8d0b68bf561218c309dc80d3ad5cb9e388e5799ceac"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "4c5fef9f758a56ea1385d19687f24970a9327cb06bb11c9280902ab209db55e9"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "233c84edaecbfb9a0b4173f35c76d89b7e29283c847b2c8af74da998136c4b3a"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "161aebb1e124706882791c5536e7801a4302cc99831c44b688158ee277a33353"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "57cc0f16f54d9098961d14cc7fc1b31d5cfdaed3d6bb3589d9ce30494a9f6d2f"
+      },
+      {
+        "second": 210,
+        "file": "review-210.png",
+        "sha256": "85874c9a5616ac637b7a070d0c2e436e6427bffb2410784f8f2aaf12de6888f9"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "0127acad3b4abee9a6a572a4a8a64e5ad60043930c7c95ef7015f6644d0903cc"
+      },
+      {
+        "second": 270,
+        "file": "review-270.png",
+        "sha256": "6c0330dea597e221fc75d2b0581e837f91f70799e15613cd569b1a75eab83267"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "058238e30e93f5314d783c7b47bc5d179d4eedce02b417442c4846a297108521"
+      },
+      {
+        "second": 330,
+        "file": "review-330.png",
+        "sha256": "bd5cde52d82d41ad201dffb192a87c8fa909695e7190a50a3e4095c4c9dfcd37"
+      },
+      {
+        "second": 337,
+        "file": "review-337.png",
+        "sha256": "e43585300ee623e1542aa67f5f7d9400bc4f91ead826f1b2f3e5e12deee7f672"
+      }
+    ],
+    "sourceConflictNote": {
+      "attributionOnly": true,
+      "noChoiceMade": true,
+      "summary": "These notes distinguish the recording's spoken descriptions from its displayed constructions. Its inclusive kite convention is attributed to this recording. No source error is declared, no replacement property is supplied, and raw automatic audio text remains unchanged.",
+      "statements": [
+        {
+          "second": 120,
+          "text": "The source board describes a kite using two pairs of congruent sides, with the congruent sides adjacent. The coloured side marks illustrate the two pairs. The narration contrasts this with opposite congruent sides in a separate quadrilateral drawing."
+        },
+        {
+          "second": 240,
+          "text": "The source constructs the upper-right kite using one segment and a perpendicular bisector, then joins the endpoints. The drawing marks a right angle and equal halves of the horizontal segment. The narration next asks about making both diagonals perpendicular bisectors of each other."
+        },
+        {
+          "second": 270,
+          "text": "At this stage the narration describes the new figure with all sides equal and all sides parallel, then calls it a rhombus and a special type of parallelogram. The source drawing shows the connected figure and diagonal tick marks. These spoken words and displayed construction are attributed separately, without replacing the spoken property or declaring an error."
+        },
+        {
+          "second": 337,
+          "text": "The closing source drawings are labelled Rhombus and Square. The narration uses an inclusive kite convention: it includes rhombi and squares among kites, while noting that other kites need not be rhombi or squares. This is the recording's convention, not a claim that it is the only convention."
+        }
+      ]
+    },
+    "reason": "All6complete unchanged turbo outputs read. IndependentEnglish p0.999803.13spreadframes inspected,fullsize120240270337. All5internalcuts source-silence. Independent258290audio confirms spoken parallel statement. Parent02:42:39approved attribution-only notes,spoken statement separate from displayed construction,inclusivekiteconvention attributedtorecording,rawunchanged,noerrorclaim,noreplacementproperty."
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "noChoiceMade": true,
+    "summary": "These notes distinguish the recording's spoken descriptions from its displayed constructions. Its inclusive kite convention is attributed to this recording. No source error is declared, no replacement property is supplied, and raw automatic audio text remains unchanged.",
+    "statements": [
+      {
+        "second": 120,
+        "text": "The source board describes a kite using two pairs of congruent sides, with the congruent sides adjacent. The coloured side marks illustrate the two pairs. The narration contrasts this with opposite congruent sides in a separate quadrilateral drawing."
+      },
+      {
+        "second": 240,
+        "text": "The source constructs the upper-right kite using one segment and a perpendicular bisector, then joins the endpoints. The drawing marks a right angle and equal halves of the horizontal segment. The narration next asks about making both diagonals perpendicular bisectors of each other."
+      },
+      {
+        "second": 270,
+        "text": "At this stage the narration describes the new figure with all sides equal and all sides parallel, then calls it a rhombus and a special type of parallelogram. The source drawing shows the connected figure and diagonal tick marks. These spoken words and displayed construction are attributed separately, without replacing the spoken property or declaring an error."
+      },
+      {
+        "second": 337,
+        "text": "The closing source drawings are labelled Rhombus and Square. The narration uses an inclusive kite convention: it includes rhombi and squares among kites, while noting that other kites need not be rhombi or squares. This is the recording's convention, not a claim that it is the only convention."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "0bdefd53ccb1cde87bd23d771d570f5841bc485cfa0a32cc8c3ef819b4cc5b51"
+  }
+}

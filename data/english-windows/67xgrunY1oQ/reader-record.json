@@ -1,0 +1,109 @@
+{
+  "id": "67xgrunY1oQ",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/up-class-11-physics/x3a9a44f124d01cf7:differentiation-for-physics-prerequisite/x3a9a44f124d01cf7:introduction-to-differential-calculus/v/interpreting-slope-of-a-curve-exercise-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/67xgrunY1oQ.mp4/67xgrunY1oQ.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-23T18:11:03.220254+00:00",
+  "audioDuration": 181.742625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60031,
+      "text": "A function f of x is plotted below. Highlight an interval where f' with the first derivative of f with respect to x is greater than 0. So if our derivative f' is greater than 0, that means that the slope of the tangent line is positive. That means that the function must be increasing whenever this is true. So where is the function increasing? So over here we see that as x increases, our function is going to smaller and smaller values. So our function is decreasing this entire place. Then it's decreasing at slower and slower rates all the way to the point right over here where the slope of the tangent line is flat and then the function starts increasing. And it starts increasing at faster and faster and faster rates. So we could put this blue area anywhere from here to anywhere in this region here where the function itself is increasing. Notice the function could even be negative but the function is increasing. So even this would be a valid place. That would be a valid place."
+    },
+    {
+      "startTime": 60031,
+      "endTime": 120629,
+      "text": "anywhere where the function's rate of, when x increases, the function is actually getting larger. So let's check our answer. And let's do a couple more of these. A function f of x is plotted below. Highlight an interval where f of x is greater than 0. So f of x should be sitting in the first or second quadrant right over here. It needs to be greater than 0 and f prime of x is less than 0. So f prime of x less than 0 means that the function is decreasing. The slope of the tangent line is negative. So let's think about it. The two areas where f of x is greater than 0 are this interval right over here and this interval right over here. But we also care about the function decreasing. This won't be valid because the function is increasing here. It's increasing at slower and slower rates, but it is increasing. The function is going up as x goes up. If we go over here, the function is decreasing as x increases."
+    },
+    {
+      "startTime": 120629,
+      "endTime": 181743,
+      "text": "So, this seems to meet our constraints. This area right over here won't because the function is positive but it's also increasing. So here the derivative is positive, here the derivative is negative. So the function itself is positive but the slope of the tangent line is negative. It's decreasing as x increases. Let's do one more. The function f is plotted below. We can write an interval where f is greater than 0 and f' is less than 0. So the same exact idea, where are we positive but our function is actually decreasing. So it's positive here but we can't pick that. It's positive here but we can't pick that. The function is decreasing here but the function isn't positive there. The derivative is negative but the function isn't positive. So that wouldn't make it. So this is the only region that we can throw it in. We got it right again."
+    }
+  ],
+  "manifestSha256": "1fab3f2be83708482281e7562ef8211b1a3129ef52f0061a535f22206f315651",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "9eace5630e7f63a3153828b72cecb343013a0c1a7e2bd1d1d8d08ddd3cce8002",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "d5099c7bbc0fe0c5587d68b84b8ff875833e400c4669a3862ddf727cfbc1de5c",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "b6a7f6ab1923d83d74b67aa4c9c8d639939f277b63cb44d984ae47f60f164d92"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "8129a72ed055d36a4840cf3893ac341a789efa05192fef0197fb17798f6ef41b",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "830e560c42c2f713591ea440265029797a3ded93666800bfdf618ad3171aac66"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "7d078bb6eb7293241769027ad20e2737c8af18a5e4ca3e0a9695cb6c7b0c5cbd",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "af2c867576c84557cd45b70dd86d79acfe35d2c99cab0b2f58c14cfb19e96648"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "67xgrunY1oQ",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/67xgrunY1oQ.mp4/67xgrunY1oQ.mp4",
+    "sourceVideoSha256": "1c8bce918a4dcba512ca68421d3f0a5a6dfb64ff6b9c1d925c06093f079d6a55",
+    "checkedAt": "2026-11-23T18:11:03.212598+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "d5099c7bbc0fe0c5587d68b84b8ff875833e400c4669a3862ddf727cfbc1de5c",
+      "local-chunk-001.json": "8129a72ed055d36a4840cf3893ac341a789efa05192fef0197fb17798f6ef41b",
+      "local-chunk-002.json": "7d078bb6eb7293241769027ad20e2737c8af18a5e4ca3e0a9695cb6c7b0c5cbd"
+    },
+    "retainedTextSha256": "15650eb3c513973c9dc11e5a1a30543a56caab852272df34713d8ad95a8107d4",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "2a44d737682bbb3990db51259aa8ab2133847549e19fa87ad017f553bd9924ef"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "01510dccd7c56a8962ffe34f07049722c543421c33deaad8741a1b872891cd30"
+      },
+      {
+        "second": 80,
+        "file": "review-80.png",
+        "sha256": "9773aad90ceb7ebdd007bda2740a18e5f76ec62f6ae0346751cf1ff60a14cb85"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "9811e56826a58ed046171dd58d2341938982bc0c264c2a66ff1c89f7edb7c5d8"
+      },
+      {
+        "second": 178,
+        "file": "review-178.png",
+        "sha256": "d0fba8eca6e21d484ec107c29033146fae6f0e9b4efc496cc6cedc1185d1448e"
+      }
+    ],
+    "corrections": [],
+    "reason": "Read all three complete English decoder outputs covering181.742625seconds. Inspected five spread source frames and the enlarged178second graph. The source exercises distinguish positive function values from positive derivatives, matching the retained outputs. No formula reconstruction or added explanation. Every raw word and boundary remains unchanged."
+  },
+  "boardCorrections": [],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "15650eb3c513973c9dc11e5a1a30543a56caab852272df34713d8ad95a8107d4"
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "id": "06gYYCIvEJc",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/humanities/constitution-101/x7a03a96a83aa80ff:separation-of-powers-and-federalism/x7a03a96a83aa80ff:separation-of-powers-key-thinkers/v/what-are-the-dangers-of-excessive-partisanship",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/06gYYCIvEJc.mp4/06gYYCIvEJc.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T02:21:28.571627+00:00",
+  "audioDuration": 142.500875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 31973,
+      "text": "Partisanship and the emergence of actual parties as institutions is one of the most interesting kind of blind spots in the thinking of the framers of the Constitution. They saw it, as you say, almost immediately after the system went into effect. They immediately could recognize that there was actually a need to organize differences among the public before those could be expressed in electoral outcomes. And so you need political parties. And I think every modern democracy"
+    },
+    {
+      "startTime": 31973,
+      "endTime": 59722,
+      "text": "And the United States was really the first modern democracy. Every modern democracy has recognized that it needs political parties. And the Americans did recognize it just about immediately. But there has to be a difference between the tensions that divide the parties and the tensions that divide the institutions in our system. When those become confused for one another, then the functioning of the American constitutional system becomes purely partisan."
+    },
+    {
+      "startTime": 59722,
+      "endTime": 90326,
+      "text": "I think it was very important to the framers that, for example, members of Congress have some institutional pride, that they associate the strength of the Congress with their own strength, and they defend its prerogatives, even against a president of their own party, even against courts that lean in their ideological direction, that they say Congress has to be preeminent and strong. And I think part of what we've lost in this moment, and it's happened at other moments of dysfunction in American political life,"
+    },
+    {
+      "startTime": 90326,
+      "endTime": 121194,
+      "text": "is that those institutional differences have become subsumed by partisan differences. And a lot of members of Congress now think in terms of empowering a president of their own party or resisting a president of the other party, rather than thinking in terms of Congress's distinct job and the president's distinct job. I think some of that kind of institutional assertion of power is necessary for the system to work, and partisanship has overcome institutional identity in a very powerful way."
+    },
+    {
+      "startTime": 121194,
+      "endTime": 142501,
+      "text": "really not just in Congress and not even just in politics, but throughout American life, people think of themselves as partisans before they think about their institutional obligations, and that obviously has a distorting effect on our national life."
+    }
+  ],
+  "manifestSha256": "582ed36370638d91ab3ee2abb30c2dc8cca703bae014ce13339bd21523391412",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "d39f9a58d690b749bf3e20b1b72859cd178b563fe3de12e740471f2d1317ded7",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "b2b03c0aedb4be82dac5fe0c1a953d8171794cc3831ff80524515067b8bc27d1",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "54a815aeccba43179857d17abc03332808fae02d119c376d5774d1cca5c358b6"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "0cce876f24268190dca6c4bb9d06f19d817a1912cfd5c49bbe46ccd187eb9824",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "8cc3870cc982a206da42de6ae70267c1b0475d0518077c4e38c11e4d458c8551"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "72724e2e0302a45ddda8e7b55a8807ada17228e4c0105ba35353490ab7a0999e",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "1c9f23715e4168e40297bc3f3ed4321e613209df0f2738d6084111aa2e30758f"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "2d611ac350340d515749739d0ade4a7c07700d9763a252b5232da25bed0b57fc",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "b22d219b595f1f5cae8ac3b1fdf312bf3585040bc5821141e532f9d239781615"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "404e70d330d7d279b295e73064baf3fc3a8130bfda966ff8728da720fb590d06",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "4dec31732b721d8111cf8ec5df13d99a92d946cc7c65a4e467152bcb5ea22123"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "06gYYCIvEJc",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/06gYYCIvEJc.mp4/06gYYCIvEJc.mp4",
+    "sourceVideoSha256": "37b9c17cdc56f494ac2b0d9f13930ec857466deb34e5f7e76743e4d95d7c29f4",
+    "checkedAt": "2026-11-25T02:21:28.566909+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "b2b03c0aedb4be82dac5fe0c1a953d8171794cc3831ff80524515067b8bc27d1",
+      "local-chunk-001.json": "0cce876f24268190dca6c4bb9d06f19d817a1912cfd5c49bbe46ccd187eb9824",
+      "local-chunk-002.json": "72724e2e0302a45ddda8e7b55a8807ada17228e4c0105ba35353490ab7a0999e",
+      "local-chunk-003.json": "2d611ac350340d515749739d0ade4a7c07700d9763a252b5232da25bed0b57fc",
+      "local-chunk-004.json": "404e70d330d7d279b295e73064baf3fc3a8130bfda966ff8728da720fb590d06"
+    },
+    "retainedTextSha256": "33909e47447b0b0b94c4e82cc1d788a83a64e7aea315e21dae90312413d127ea",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "ae359014b69bc43ffa79db2ab58ab5269fb6844b2f7602a71f35eef8dddfa37e"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "c88c528703c503bd9ae003ba90ccfd296f45b8746aadcd54506cda98ceb60165"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "1a623eced56d6402fe76fa3a7fc26d7d03d66aed61e3b555b2cf0d6a29a97a83"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "24a094e88b3b86b39c622629449429db1a486dc0df70b19e2f18a28198fbe9b1"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "682ca98209c9f0a5742a3f6e971d4d7af462e67c91e412fda0f9026196bf54e8"
+      },
+      {
+        "second": 142,
+        "file": "review-142.png",
+        "sha256": "51b4bdb48fea4fdc8e81fbf467e271be64f4c89ffaef90ee1304d31141e01a29"
+      }
+    ],
+    "corrections": [],
+    "reason": "All five unchanged English decoder windows read. Independent opening audio transcription established English. Six spread source frames inspected. This is a spoken civics explanation with archival graphics and an interview, no mathematical board or correction layer needed."
+  },
+  "boardCorrections": [],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "33909e47447b0b0b94c4e82cc1d788a83a64e7aea315e21dae90312413d127ea"
+  }
+}

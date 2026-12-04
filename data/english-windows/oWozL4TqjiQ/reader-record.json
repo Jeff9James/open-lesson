@@ -1,0 +1,266 @@
+{
+  "id": "oWozL4TqjiQ",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/mh-class-7-science-revision-course/x16e69e7a3344a1ee:week-4/x16e69e7a3344a1ee:untitled-324/v/umbra-and-penumbra",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/oWozL4TqjiQ.mp4/oWozL4TqjiQ.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T18:43:54.885979+00:00",
+  "audioDuration": 113.7885,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59862,
+      "text": "when you see a shadow have you ever observed a lighter region surrounding a darker region let us let's observe this through an activity so for this activity you need a light source you can use a bulb a light bulb and i've used a candle either of them works you can use a ball and i've used a steel ball you can also have a plastic ball and finally you need a plane where the shadow will be formed so this could be a paper stuck on a cardboard or in this case i've used a wall make sure that all the lights are switched off in your area and also make sure that the light source the ball and this screen are in a straight line okay now when i when i keep this ball at a certain distance from the light source we see the shadow being formed on the wall right and we can see very dark region very a very dark region of shadow this is called the umbra umbra is the darkest region of the shadow now see what happens when i when i"
+    },
+    {
+      "startTime": 59862,
+      "endTime": 113788,
+      "text": "move this ball closer to the light source and when i do that see what happens to the shadow the shadow becomes a little diffused right apart from a darker central region there is also a lighter region of shadow which is surrounding the central dark region this lighter region of shadow is called the penumbra let's have a look at it again so when i when i move the ball away from the light source now at this point we can only see a dark shadow which is which is called the umbra and again when we move the ball closer to the light source we see the size of the shadow increasing and we also see we also see the shadow becoming a little diffused there is a lighter area which is surrounding the darker area and that lighter area is called the penumbra"
+    }
+  ],
+  "manifestSha256": "fd6bda41a01a68b192e821f0ab2e81060bed0acf30442e6aef8472174e4a45cb",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "fca79fccc4f308ab1046eae7bc3759f465619ed13e41d75598c91728fb183d8f",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "56a46512469ebcef6dca16724e404a4d7966e6cde7e0467e22a98897e5e1eacf",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "6e156aa6fbb8b32cc7a6116e92dde0f57a3bcea39e02f7b3c6691d1dcc54026f",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "76b2bd81031475dc9dd54bebd93006f5fb0cdc55184be7b9a76887b5de7af7a3",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "99bc8c29fed424433b12243dec5b8cf8adf8c86ec92e056cb7ec0863015c627c",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "oWozL4TqjiQ",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/oWozL4TqjiQ.mp4/oWozL4TqjiQ.mp4",
+    "sourceVideoSha256": "02c5f4fcaefa32d6cd470589ba6f9e24a289dbf9a438f2dea99e90a7874a6a85",
+    "checkedAt": "2026-11-28T18:43:54.885979+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "56a46512469ebcef6dca16724e404a4d7966e6cde7e0467e22a98897e5e1eacf",
+      "turbo-chunk-001.json": "76b2bd81031475dc9dd54bebd93006f5fb0cdc55184be7b9a76887b5de7af7a3"
+    },
+    "retainedTextSha256": "c9cc4ec0b4bb127446f5f964ac9c42a0c2f2e33737b3cce23a3825cd6830fb73",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "acb6dd50d68ef69c7ea265ad58e8408f68b49590379a548fbb58d84e0e644368"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "38374ae7c307b42453581cd096751d60349663b69bc0d50ac8b533dd1e14cd4a"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "ed137f1af15093d36466c5577d109702b440f5e669d74d343b441634f2e9548c"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "cd7179a8bc5b53d229125661373f87d40df3a4b2ffba1c14257c4fa2e1d00c8c"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "14e792987e5040184aeb0f0d870ee7ba1a3a429145181d39bb0108e057ca5fa0"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "5215f6469d3087e5b7c9c8be7da669ea66827a34b9e8b6f48300357361bab3cc"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "505cea011f8e41c730b201ca52d609a3d7d41a4012133d69982a0d9f33debd35"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "505cea011f8e41c730b201ca52d609a3d7d41a4012133d69982a0d9f33debd35"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "fd7791d982341eef9d64c3f94b43f5265384b7bd34338e33d92c7a4ab6233bbf"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "cf21e8aa2c05c1ba65c6ec7f69716d6fb28133afdab8e007e93378ea8092600b"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "cf21e8aa2c05c1ba65c6ec7f69716d6fb28133afdab8e007e93378ea8092600b"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "2c4006ddad42844fa92abff7f146cfd6b143f46b9eba432ac34a5c10253cc49e"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "505cea011f8e41c730b201ca52d609a3d7d41a4012133d69982a0d9f33debd35"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "fd7791d982341eef9d64c3f94b43f5265384b7bd34338e33d92c7a4ab6233bbf"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "d4e6dcbc31d3a67f71a059e094ffc58c5fa6a0cfb50e630ccf8371bc00c773a3"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "d3911b5a18a46891ece19592390980a95d8f7b3bafff6ae1c1efff69c952e09b"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "c566ad0019366919a93303307a896f52a2631056a95ebcafe5a0110be64fc08d"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "505cea011f8e41c730b201ca52d609a3d7d41a4012133d69982a0d9f33debd35"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "fd7791d982341eef9d64c3f94b43f5265384b7bd34338e33d92c7a4ab6233bbf"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "57cb230f4462441ffaf308a1ad1de04d3af3d171580d8975205379c63987be0b"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "0a5cf872db7daf6b196be65038c115a3c6110dd335f04bdc66c4669e44cb67a8"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "307816223c5ceadb81aa74cce00f4f58dae3ea90b41e9f8870ba8fcfe76e97e7"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "ec0d5452df105833e62b134ddec73417aa4000fcbfea487af4cba7f2f6984244"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "40a783920d8519b3bcf2100344bb1d8d42038a8faa76de765843dfd03f3d330a"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "432b2e2d439c13f2f145b68ec393d284b59ca3bbbf98e793ff34fbcbb33bd238"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "db1d5d369b0090f336a97c002b3e104aff7fa828f9f497d4c61d72708cd79ebf"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "33a57ca24d44bc63397c773f2d3d86832588b791821357165b1824332e3721a3"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "d0f3dbc202c0a65250089a8647297890ca50ac6fed2e0efe615a83ae33eed742"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "58ff412a74da7966ff36289d6b64402cf87db1443abcbdfdfb21bd26f2ef713f"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "f4a7c60bd612143f96c2a693037db860cf8155cb4b45ebafe0e894f6fa65b35e"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "1a38d715a762f2ee20ce4366e93ed47338526e12f97cd79fb46e47c75137442d"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "0a28bddae9c946607a55e2446e558a18684a7aadd29d1a35a3075207777ede54"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "b8a8ccf1f741907a3cf85690382c02466231634fda21ec821578261bf54c944f"
+      },
+      {
+        "second": 99,
+        "file": "review-099.png",
+        "sha256": "1e006e54c3317ec4be82979dea2bd44198e10d91bc2369620453eb01ea29cb6a"
+      },
+      {
+        "second": 102,
+        "file": "review-102.png",
+        "sha256": "b329bb6c9b24ad592ee1b52c74cc56cb3f3da0a49059ec6ad221a8ba336f3e5b"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "1921ff4f658970ede17280aa0061af1b4f6734ef0f72e04c0f7e874a09ce3b60"
+      },
+      {
+        "second": 108,
+        "file": "review-108.png",
+        "sha256": "1942ad73b85d0c9d6ca063f985603e62245d78f687bbde59395b3d8cb97b8162"
+      },
+      {
+        "second": 111,
+        "file": "review-111.png",
+        "sha256": "f17145fec4da85f27922b678c92fab4922318e4ede8995e674ba324edfb64060"
+      }
+    ],
+    "reason": "Full 113.789-second source audio independently rendered and compared with both complete unchanged turbo windows. Full explanation and terms match, including umbra, penumbra and the changing shadow size. Thirty-eight source frames inspected showing the candle, suspended ball, wall shadow, movement and yellow outline on the lighter edge. Raw first-window false-start repetition around very dark region is retained unchanged; any difference is confined to this non-instructional repetition. No missing instructional clause, technical substitution or text patch. First-choice decoder, no alternative needed."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "c9cc4ec0b4bb127446f5f964ac9c42a0c2f2e33737b3cce23a3825cd6830fb73"
+  }
+}

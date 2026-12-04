@@ -1,0 +1,297 @@
+{
+  "id": "9_GjcZELhG0",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:determinants-ncert-new/x6f66cbee9a2f805b:applications-of-determinants-and-matrices/v/solving-system-of-3-equations-using-determinants",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/9_GjcZELhG0.mp4/9_GjcZELhG0.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T23:53:11.299204+00:00",
+  "audioDuration": 423.3694375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 31190,
+      "text": "In this video, we're going to bring everything together that we've learned in the last two chapters, matrices and determinants, to solve this problem. We are solving a system of equations using the matrix method. So we have these three equations with three variables, and we'll solve it using the matrix method. So let's begin. If we're solving it using this method, we need some matrices. We can rewrite all of this in terms of matrices A, X, and B. So this can be written as AX X equal to B if A is this matrix."
+    },
+    {
+      "startTime": 31190,
+      "endTime": 60366,
+      "text": "X is this matrix and B is this one. You can check this for yourself. If you multiply A with X, this is a three by three, this is a three by one. If you multiply A with X, we have three X minus two Y plus three Z, that's the first element. And if that's equal to B, this means three X minus two Y plus three Z is equal to eight. And we can see the same is true for the other two. So what we've done is we've rewritten this same thing in terms of matrices."
+    },
+    {
+      "startTime": 60366,
+      "endTime": 90240,
+      "text": "Now we have A, X and B, three matrices to play with and we need to find this missing matrix X. Now if you look at this equation, AX equals to B, we need to find X. For that we need to get rid of A, which means A will go on this side, which means at some point we'll find A inverse. So we need to be sure that A inverse exists. A inverse exists for non-singular matrices, which means A inverse exists for all the matrices which have determinant as not equal to zero. So we need to make sure"
+    },
+    {
+      "startTime": 90240,
+      "endTime": 120062,
+      "text": "that this determinant is not equal to zero. Let's check that, let's check for consistency, let's find the determinant of A. That's going to be our step one. So determinant of three minus two, three, two, one, minus one, four, minus three, two. That's going to be three times two, minus, minus, minus, lot of minuses, so these two minuses become plus, and then a minus. So this is three times two, minus three, minus, minus two times, which means plus two, two times two, four,"
+    },
+    {
+      "startTime": 120062,
+      "endTime": 150385,
+      "text": "minus minus again plus so 4 plus 4 and this third term will be 3 times minus 6 minus 4. So this is going to be 3 times minus 1 that's minus 3, 2 times 8 that's 16, 3 times minus 10 that's going to be minus 30. So this is 16 minus 33 that's going to be minus 17. Negative number is fine as long as it's not zero we're okay. So determinant of A is not zero so we're okay. We can actually find A inverse."
+    },
+    {
+      "startTime": 150385,
+      "endTime": 180456,
+      "text": "So we can proceed. Now how do we find A inverse? For that we need the adjoined matrix, for that we need cofactors and for that we need minors. So we'll use everything that we've studied so far. Let's find the adjoined matrix first. So that's going to be the transpose of this matrix. Each element is the cofactor. Now one way to get cofactors is to write all the minors and put negative signs in front of these four because these four will give us the negative of minors. else will be the same as minors?"
+    },
+    {
+      "startTime": 180456,
+      "endTime": 209567,
+      "text": "Now, let's find minors. For the top left, we have 2 minus 3. This one is 4 plus 4. We have a negative sign here. Its minor is 4 plus 4. The cofactor is minus 4 plus 4. Let's proceed. This one is minus 6 minus 4. This one is minus 4 plus 9 with a negative sign because here the cofactor is negative of the minor. For this one, we have 6 minus 12."
+    },
+    {
+      "startTime": 209567,
+      "endTime": 240379,
+      "text": "This one is -9 + 8, again with a negative sign. This one is 2 - 3. This one is -3 - 6, again with a negative sign. And finally bottom right we have 3 + 4. So this is the matrix of all the cofactors. Let's take the transpose, we'll get the adjoint. So let's simplify this. We have 2 - 3, that's -1. - 4 + 4, that's -8. 6 minus 4 that is minus 10."
+    },
+    {
+      "startTime": 240379,
+      "endTime": 271302,
+      "text": "This one is 9 minus 4 is 5 and this is minus 5. 6 minus 12 is minus 6. Minus 9 plus 8 is minus 1. Again with a negative sign. So this becomes 1. 2 minus 3 is minus 1. Minus 3 minus 6 is minus 9. With a negative sign it becomes 9. 3 plus 4 is 7. We are almost there to find the adjoint. Let's take the transpose. We have minus 1 minus 8 minus 10. Minus 1 minus 8 minus 10. Minus 5 minus 6 is 1. Minus 5 minus 6 is 1. Minus 1 minus 9 is 7. -1, 9 and 7."
+    },
+    {
+      "startTime": 271302,
+      "endTime": 299904,
+      "text": "So we now have the adjoint. Let's find the inverse. A inverse is adjoint matrix divided by the determinant of A. That's minus 17. So we write one by minus 17 times this adjoint matrix. So let's leave it at this. We can't divide minus one by 17 right now. It'll be too messy. So this is the inverse matrix. Now that we have our A inverse handy, we're ready to tackle this equation. Let's now find X."
+    },
+    {
+      "startTime": 299904,
+      "endTime": 331090,
+      "text": "ax equals to b. Let's get rid of this a. And how do we do that? Because a is on the left hand side, we'll be pre multiplying with a inverse. So that's going to be a inverse ax equals to a inverse b. We have pre multiplied both sides by a inverse. Left hand side becomes x. Because this is i, i times x is just x. And this becomes a inverse b. We already know b and we have figured out a inverse. So our job is to multiply a inverse with b now."
+    },
+    {
+      "startTime": 331090,
+      "endTime": 359860,
+      "text": "Let's do that. X is going to be A inverse, that's this thing, times B, that's 814. So now we can multiply these two. X is -1/17 times, let's see what we have. -1 times 8 is -8. This is -5. This is -4. So the first term is -8, -5, -4. Next term, or next element, that's going to be -64, -6."
+    },
+    {
+      "startTime": 359860,
+      "endTime": 391224,
+      "text": "plus 36 and last will be minus 80 plus 1 plus 28. Let's simplify this. This becomes 8 plus 9 that's 17 with a negative sign. So minus 17. Minus 6 to the minus 6 is minus 70. 70 minus 36 is 34 with a negative sign. So that's minus 34. Minus 80 plus 29. So that's going to be 30 minus 80 is 50 minus and then 1. So minus 51. So this becomes one by minus 17 times this matrix."
+    },
+    {
+      "startTime": 391224,
+      "endTime": 423369,
+      "text": "Luckily, all three of them are multiples of 17. So we'll get a neat answer. So let's take -17 common. We have -17 by -17, which gets canceled. We have 1, 2, and 3, which means after doing all of this, we have our X matrix. That's 1, 2, and 3, but that's X, Y, Z. So X, Y, Z is same as 1, 2, 3, and these two matrices are equal, which means X is 1, Y is 2, and Z is 3. So after all of this hard work, we now finally have these three values. X is 1, Y is 2, and Z is 3."
+    }
+  ],
+  "manifestSha256": "f39a11cdf06d50825c337b889aa31070c35ad18c799df9c4576e6ce6c5009dec",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "64f48b73d0c04ac6622c7198a82bc57bc975b631d81cef725fb7fa0d1cee448f",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "7c5fccb6795f48e47062ca819e321da3c57c4f25274676d43932d424c257ede5",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "2f57b27d87a1ed4cad14e18c3cd19a13efc5e2b0d39dde642e0a68a613f9b19c"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "7cb7d37d8553f16ea33d64f2b68a60cf69cf55f1f4782bea3294342453899e57",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "8c4790535462a4ddefa135ab0b4d25e6ff4a9200e725806caaa2d542e3cc11d7"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "30c669ba5d5157a35b6242229251cf89a45f2b5d7d6987bdcc4dc598bfebb4d2",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "2a339539c130515cc14fa90252635f778d659dc84b88b9ff0ca3d397ac270efc"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "ada9856363285e1777a8da29f7c52f5859a89d5afe280082d1dc2b785b6f30e9",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "bb2490f2f49b8da858fb2c6ede07f0a860729b8b2c1b9009a5a9b0910d5dca8a"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "d76b98914535186b338606023a2dd8e2d9face2d036df2498967898012b04cc7",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "609c47e30e1496751d46987f6e7f5b89f12d9a6bcacfd75683cf08fd76725d39"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "d59c01ce8464f1abb4b1d79f65315af40fc9f54b836f466eca2d00bfbd1d869f",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "fac78a0f0087877069cb6f5b3f4d39c6961faaf81a25d0c32832f9bc627aea63"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "8823f18a52cac3a42023c893427266e1f1add7dd60de6827305dfc50007f7c99",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "e3ed2466fe7bfce4b95e4c3361c3ac119b278178b987632ee77e8796ac62a0aa"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "a1ed1886d87240b3df61883eaced4f56729b74db9ad66cc630b4fdbbf877ad42",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "ed26b7ff06ebb52fea0027d49f2374defde392bf8569d8a08edfd5d1ddce10d8"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "5d62dac6861d34fdb8b9321bd9f0b85909f5dddc32039bcc6f5b2d3350386466",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "9042e9960031029808c94527e3cab406446b128f94ff8a31cc4354bc8552c352"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "6603440883805ba1ec0021c18c8415c61c88b5578a63b74c328b7947b4c516c8",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "9a72ab29305d58eafb12fe0d95995db71499c6313345a7f315b1adfd2f5ec8b9"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "d9cac2c02f8135bca0097fa7e823648b99a9ed262502f93e9684f280b1586ca6",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "30cb002217cf6ed5ecbc36dff1af1e8d7f102678f92cedada008add8843a2b36"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "dee187e11b9a4db46c91a708d01ab516f02a91d40ece0562e45d42f87b71b6a5",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "5909405429b5eb0fe74f9a5c904f470a42063901087aec3fa5b80bf00c4bb912"
+      },
+      {
+        "rawFile": "local-chunk-012.json",
+        "rawSha256": "d25e157a9791ae3b2d180f3797ce39edb1cc8f0ec394c883daed1b93eee5c989",
+        "audioFile": "chunk-012.wav",
+        "audioSha256": "dfe25db3ce08b0afb99efea2b49175c62215ac0a792cb8bb17e01d2c34bb2bbb"
+      },
+      {
+        "rawFile": "local-chunk-013.json",
+        "rawSha256": "d80788b59d5d176dd521928724d2248b72e2015c4d0307cf4c65bb4acc2864ad",
+        "audioFile": "chunk-013.wav",
+        "audioSha256": "07e1cfc1c357b9da05c40cce059a82ad26ff9cfc75b9aa5bd584c8a27953f5d8"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "9_GjcZELhG0",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/9_GjcZELhG0.mp4/9_GjcZELhG0.mp4",
+    "sourceVideoSha256": "e5da39a29386574e2b973274c79c503c249187f1afbabbe0eca5fe5d33b4a44b",
+    "checkedAt": "2026-11-24T23:53:11.284073+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "7c5fccb6795f48e47062ca819e321da3c57c4f25274676d43932d424c257ede5",
+      "local-chunk-001.json": "7cb7d37d8553f16ea33d64f2b68a60cf69cf55f1f4782bea3294342453899e57",
+      "local-chunk-002.json": "30c669ba5d5157a35b6242229251cf89a45f2b5d7d6987bdcc4dc598bfebb4d2",
+      "local-chunk-003.json": "ada9856363285e1777a8da29f7c52f5859a89d5afe280082d1dc2b785b6f30e9",
+      "local-chunk-004.json": "d76b98914535186b338606023a2dd8e2d9face2d036df2498967898012b04cc7",
+      "local-chunk-005.json": "d59c01ce8464f1abb4b1d79f65315af40fc9f54b836f466eca2d00bfbd1d869f",
+      "local-chunk-006.json": "8823f18a52cac3a42023c893427266e1f1add7dd60de6827305dfc50007f7c99",
+      "local-chunk-007.json": "a1ed1886d87240b3df61883eaced4f56729b74db9ad66cc630b4fdbbf877ad42",
+      "local-chunk-008.json": "5d62dac6861d34fdb8b9321bd9f0b85909f5dddc32039bcc6f5b2d3350386466",
+      "local-chunk-009.json": "6603440883805ba1ec0021c18c8415c61c88b5578a63b74c328b7947b4c516c8",
+      "local-chunk-010.json": "d9cac2c02f8135bca0097fa7e823648b99a9ed262502f93e9684f280b1586ca6",
+      "local-chunk-011.json": "dee187e11b9a4db46c91a708d01ab516f02a91d40ece0562e45d42f87b71b6a5",
+      "local-chunk-012.json": "d25e157a9791ae3b2d180f3797ce39edb1cc8f0ec394c883daed1b93eee5c989",
+      "local-chunk-013.json": "d80788b59d5d176dd521928724d2248b72e2015c4d0307cf4c65bb4acc2864ad"
+    },
+    "retainedTextSha256": "d14ace78261a863b16fc5abbe3d5ca52d838b22a6513b62ab8236e9b7751ce23",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "2241caa440229602394626b9121b0a1ed492ce162f5a0435a27ada2e291391ab"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "f379fbb88a4b1cbef32f0ff81fec02f2d6c552e9915c0eba07bd83a477a92e9f"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "997b60f2c857188847925a90e09e08a62a7606bd20868ae98608637082ffa8ec"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "d4fbf5e471da860709a383ce1beb98f5a6187973494191840ada398a75afe71f"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "a6ca812cdbe533a6098d2c50fb6d92cc00ce520a0579c0af770166e8f08f2f10"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "eb0b70f5994ad3a56fcf1fdf0f9fa3b6475b441e2c7b6d3dc857552ff1b8f41a"
+      },
+      {
+        "second": 270,
+        "file": "review-270.png",
+        "sha256": "b2db0abf831852cb69c38b57fe6ee450e804a9d1f68fa634a2effe1854c0a12b"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "3fe2a118ad7f8edda0f59a6df904006d11d39e3f3c742a3cf30d2b3853407074"
+      },
+      {
+        "second": 360,
+        "file": "review-360.png",
+        "sha256": "62f2c7fa0460154eb4f1325403064b10ee4f37ebfc44791297935dc5d0c060c4"
+      },
+      {
+        "second": 422,
+        "file": "review-422.png",
+        "sha256": "ec0a41990fb67a77dcb9bfd3902394fd30d4bad291b6c59c4af3db73a0db4306"
+      },
+      {
+        "second": 423,
+        "file": "review-423.png",
+        "sha256": "d6dc9e5ab148a7db11cc93278a896e9c2f34ba9ee2c92cb0700e1569c0214f12"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 150,
+        "text": "The displayed equations are 3x \u2212 2y + 3z = 8, 2x + y \u2212 z = 1, and 4x \u2212 3y + 2z = 4. In AX = B, the rows of A are (3, \u22122, 3), (2, 1, \u22121), (4, \u22123, 2); X is the column (x, y, z); B is the column (8, 1, 4). The first-row determinant expansion is 3(2\u22123) + 2(4+4) + 3(\u22126\u22124) = \u22123+16\u221230 = \u221217, which is nonzero. A negative determinant does not prevent taking the inverse."
+      },
+      {
+        "second": 270,
+        "text": "Before transposing, the cofactor matrix has rows (\u22121, \u22128, \u221210), (\u22125, \u22126, 1), (\u22121, 9, 7). The source keeps the parentheses in the entries \u2212(4+4), \u2212(\u22124+9), \u2212(\u22129+8), and \u2212(\u22123\u22126); their leading minus signs apply to the entire grouped minor. The superscript T applies to the whole cofactor matrix. After transposing, adj A has rows (\u22121, \u22125, \u22121), (\u22128, \u22126, 9), (\u221210, 1, 7). Rows before the transpose become columns afterward."
+      },
+      {
+        "second": 422,
+        "text": "The inverse shown is A\u207b\u00b9 = (1/\u221217) adj A, retaining the common factor outside the matrix. The source premultiplies AX = B by A\u207b\u00b9 to obtain A\u207b\u00b9AX = A\u207b\u00b9B and then X = A\u207b\u00b9B; the order of multiplication is preserved. Multiplying the displayed adjoint by the column (8, 1, 4) gives the column (\u22128\u22125\u22124, \u221264\u22126+36, \u221280+1+28) = (\u221217, \u221234, \u221251). Multiplication by 1/\u221217 yields X = (1, 2, 3), so x = 1, y = 2, z = 3."
+      }
+    ],
+    "reason": "Read all fourteen unchanged English windows covering 423.3694375 seconds. Independently checked full opening source audio as English. Inspected spread frames and full 150/270/422 boards. Separate notes preserve the complete system, determinant signs, grouped minors, cofactor transpose, inverse factor, premultiplication order, matrix-vector products and final solution. Raw unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 150,
+      "text": "The displayed equations are 3x \u2212 2y + 3z = 8, 2x + y \u2212 z = 1, and 4x \u2212 3y + 2z = 4. In AX = B, the rows of A are (3, \u22122, 3), (2, 1, \u22121), (4, \u22123, 2); X is the column (x, y, z); B is the column (8, 1, 4). The first-row determinant expansion is 3(2\u22123) + 2(4+4) + 3(\u22126\u22124) = \u22123+16\u221230 = \u221217, which is nonzero. A negative determinant does not prevent taking the inverse."
+    },
+    {
+      "second": 270,
+      "text": "Before transposing, the cofactor matrix has rows (\u22121, \u22128, \u221210), (\u22125, \u22126, 1), (\u22121, 9, 7). The source keeps the parentheses in the entries \u2212(4+4), \u2212(\u22124+9), \u2212(\u22129+8), and \u2212(\u22123\u22126); their leading minus signs apply to the entire grouped minor. The superscript T applies to the whole cofactor matrix. After transposing, adj A has rows (\u22121, \u22125, \u22121), (\u22128, \u22126, 9), (\u221210, 1, 7). Rows before the transpose become columns afterward."
+    },
+    {
+      "second": 422,
+      "text": "The inverse shown is A\u207b\u00b9 = (1/\u221217) adj A, retaining the common factor outside the matrix. The source premultiplies AX = B by A\u207b\u00b9 to obtain A\u207b\u00b9AX = A\u207b\u00b9B and then X = A\u207b\u00b9B; the order of multiplication is preserved. Multiplying the displayed adjoint by the column (8, 1, 4) gives the column (\u22128\u22125\u22124, \u221264\u22126+36, \u221280+1+28) = (\u221217, \u221234, \u221251). Multiplication by 1/\u221217 yields X = (1, 2, 3), so x = 1, y = 2, z = 3."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "d14ace78261a863b16fc5abbe3d5ca52d838b22a6513b62ab8236e9b7751ce23"
+  }
+}

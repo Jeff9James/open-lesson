@@ -1,0 +1,135 @@
+{
+  "id": "7oOXcCilX9o",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/accent-change-videos/xa9f131e32360a53f:science/xa9f131e32360a53f:science-accent-change-videos/v/concentration-gradients-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/7oOXcCilX9o.mp4/7oOXcCilX9o.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-27T13:37:43.971778+00:00",
+  "audioDuration": 182.7413125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 58401,
+      "text": "In the first video where we introduced the idea of diffusion and concentration gradients, we had a container with only one type of particle in it. We had these purple particles. And in our starting scenario, we had a higher concentration of the purple particles on the left hand side than we had on the right hand side. And so if we looked at its concentration gradient, so the concentration gradient went from high concentration on the left to low concentration on the right. And we saw what happened. Since you have more of these particles here and they're all bouncing around in different directions randomly, you have a higher probability of things moving from the left to the right than from the right to the left. You will have things move from the right to the left, but you're going to have more things. So you'll have a higher probability of things moving from left to right. And so if you let some time pass, then they become more uniformly spread across a container. They have moved down their concentration gradient to make things more uniform."
+    },
+    {
+      "startTime": 58401,
+      "endTime": 120108,
+      "text": "Now what's interesting about this diagram is I've introduced a second particle, these big yellow particles, and we see that their concentration gradient is going in the other direction. So we have a low concentration, in fact we have no on the left hand, we have none of the yellow particles on the left hand side, and we have a high concentration on the right hand side. So their concentration gradient goes from right to left. And the whole point of this video is to show that each particle moves down its unique concentration gradient. Assuming that it's not blocked in some way, it's going to move down its unique concentration gradient irrespective of what the other particles are going to do for the most part. And so we see the yellow particles are going to move from high concentration to low concentration, they're going to move, they're going to diffuse from right to left, and once again there's no magic here. It's not like this molecule is saying \"oh I've got seven other of my friends here, it's getting too crowded, I see them, I'm claustrophobic, let me move over to the left hand side\". That's not what's going on, they're just all randomly bouncing around and uh..."
+    },
+    {
+      "startTime": 120108,
+      "endTime": 182741,
+      "text": "when you're in the starting position, when you're exactly like this, there's no probability because of a yellow particle moving from left to right, because there aren't any yellow particles here. While there's a probability that some of these particles in a certain amount of time, some of these yellow particles could move from right to left. And so they'll keep doing that until you get to a stable configuration, where now you have an equal probability of things moving from left to right and right to left. And that's going to be true for each of these particles. So the real takeaway you'll hear in a biology or a chemistry class of things moving down their concentration gradient, and you might say, and their unique concentration gradient. As you see, the yellow particles concentration gradient goes in the other direction as the purple particles. But there's no magic to this. You just have to imagine a bunch of things just bouncing around in a bunch of different directions. And then what would just naturally happen? You would naturally have a higher probability of moving from high concentration to low concentration than from low concentration to high concentration."
+    }
+  ],
+  "manifestSha256": "432ac44511142d980f6678bda151dc4378c4cd390921b2a18dff50df78e8dead",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "fb4a3e7c3c76868a2d7c8603189df088d96ea0e3159263b82c370df756faac20",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "794a1a277d2121d52fcd024d5887027ec85a8bc1209511e44bb1f3dcf6293c8a",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "ad3ab2068d8d109de763a8da8238ca14d83f72e21f7783245acb2ca322cc8bbd",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "83acf605edf04e029f96175cd99fdcb0899effe8d28f507cbf529fd803452677",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "3cb78fc3ab7bff899b118620b900b27dadac4d887cc8bc418cd99c734522b443",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "b1f81e7fbb3110be340df64ce3960513cf327dc85916dc4f094f95b0706b1b30",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "5c2eb24e1edffcccda08eda55e87ffa932a1456c13b7f623190d1c7640613be7",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "7oOXcCilX9o",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/7oOXcCilX9o.mp4/7oOXcCilX9o.mp4",
+    "sourceVideoSha256": "30b612a384cf27487148aaab24d684e2694dddc0015ed0e753fc144f95398081",
+    "checkedAt": "2026-11-27T13:37:43.969838+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "794a1a277d2121d52fcd024d5887027ec85a8bc1209511e44bb1f3dcf6293c8a",
+      "medium-chunk-001.json": "83acf605edf04e029f96175cd99fdcb0899effe8d28f507cbf529fd803452677",
+      "medium-chunk-002.json": "b1f81e7fbb3110be340df64ce3960513cf327dc85916dc4f094f95b0706b1b30"
+    },
+    "retainedTextSha256": "c452b5afaed2bbf5b2abcd81b4f34d993e48e62d5d4499a11d8d4fc43f387dda",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-001.png",
+        "sha256": "f89bd347892e79520b8379d16dac70751e744e39868df6616a9df81185eac8af"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "95f31955bb7cdec9fb690c28cd62301a6289d9331b30a079f81e7fbd47f6b65e"
+      },
+      {
+        "second": 46,
+        "file": "review-046.png",
+        "sha256": "26ab21a6bedc4e109e468ab5759fc9479aaeb62cf6f1b2e48cc88daff38e1b07"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "942df3a53e0b876bd3d85717be7bfd9ba781e7dc7fe3c6341ff8e503ec12acb3"
+      },
+      {
+        "second": 91,
+        "file": "review-091.png",
+        "sha256": "7d0078c7b7d16a2434b820e622e08b0d58ebd433e7fb753d9852208462939a1a"
+      },
+      {
+        "second": 114,
+        "file": "review-114.png",
+        "sha256": "eb1785fca992b3d9d37d6041b9503d71209bb92b70286e78cd370dd521b02d28"
+      },
+      {
+        "second": 136,
+        "file": "review-136.png",
+        "sha256": "c69015ebc5d725d7505e6a5ce8682b85adf1318bf05f1761cbe9f188def5648a"
+      },
+      {
+        "second": 159,
+        "file": "review-159.png",
+        "sha256": "20c22b01c6941a48fea8c123a0a47a09f965c9eb64cd3c24aa680e5c5ea685f9"
+      },
+      {
+        "second": 181,
+        "file": "review-181.png",
+        "sha256": "4d3b7a4ed650859f722a7724ec217ac5f060631dd330eb1974de5658968c3b4e"
+      }
+    ],
+    "reason": "All three audio windows independently reviewed, nine source frames and full-size181 inspected. Full instruction, math and technical terms match. Window000 omits only repeated went and across, and filled pauses uh and um; window002 omits only repeated in. All are non-instructional repetition or filled-pause differences within the parent-approved narrow gate. Window001 matches, including false start before none and final filled pause. Each whole raw window retained unchanged; no patches."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "c452b5afaed2bbf5b2abcd81b4f34d993e48e62d5d4499a11d8d4fc43f387dda"
+  }
+}

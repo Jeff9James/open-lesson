@@ -1,0 +1,119 @@
+{
+  "id": "2PV5i_GiaTE",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/tg-math-class-12-board-exam-revision-with-pyqs/xc31c139d76ecd0b3:integral-calculus/xc31c139d76ecd0b3:differential-equations/v/using-particular-solution-to-separable-differential-equation-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/2PV5i_GiaTE.mp4/2PV5i_GiaTE.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-23T16:14:20.367802+00:00",
+  "audioDuration": 156.1813125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59953,
+      "text": "We're given a differential equation right over here, cosine y plus 2, this whole thing, times the derivative of y with respect to x is equal to 2x. And we're given that for a particular solution, when x is equal to 1, y of 1 is equal to 0. And we're asked, what is x when y is equal to pi? So the first thing I like to look at when I see a differential equation is, is it separable? Can I get all the y's and dy's on one side? And can I get all the x's and dx's on the other side? And this one seems like it is. If I multiply both sides by dx, where you can view dx as the x differential of an infinitely small change in x, well, then you get cosine of y plus 2 times dy is equal to 2x times dx. So just like that, I would have been able to, all I did is I multiplied both sides of this times dx. And I was able to separate the y's and the dy's from the x's and the dx's. And now I can integrate both sides. So if I integrate both sides, what am I going to get? So the anti-derivative of cosine of y is"
+    },
+    {
+      "startTime": 59953,
+      "endTime": 119811,
+      "text": "with respect to y, with respect to y is sine of y. And then the antiderivative of 2 with respect to y is 2y. And that is going to be equal to, well, the antiderivative of 2x with respect to x is x squared. And we can't forget that we could say a plus a different constant on either side, but it serves our purpose just to say plus c on one side. And so this is a general solution to the separable differential equation. And then we can find the particular one by substituting in when x is equal to 1, y is equal to 0. So let's do that to solve for c. So we get, or when y is equal to 0, x is equal to 1. So sine of 0 plus 2 times 0, all I did is I substituted in the 0 for y is equal to x squared. Well, now x is 1 is equal to 1 squared plus c. Well, sine of 0 is 0, 2 times 0 is 0. All of that's just going to be 0. So we get 0 is equal to 1 plus c or c is equal to negative 1. So now we can write down the particular solution to this differential equation."
+    },
+    {
+      "startTime": 119811,
+      "endTime": 156181,
+      "text": "that meets these conditions. So we get, let me write it over here, sin of y plus 2y is equal to x squared and our constant is negative 1, so minus 1. And now what is x when y is equal to pi? So sin of pi plus 2 times pi is equal to x squared minus 1. See sin of pi is equal to 0 and so we get, let's see, we can add 1 to both sides and we get 2pi plus 1 is equal to x squared or we could say that x is equal to the plus or minus the square root of 2pi plus 1. I would write the plus or minus square root of 2pi plus 1 and we're done."
+    }
+  ],
+  "manifestSha256": "ccad863d216572b953af8af51664951f04efbfe94fd0d624a0c1bb33098ffc20",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "a2cc3e007dfeef2e6248eb5612cf483e0dd3456b8822e762043bfee0b1da3491",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "296f772fc277e4ee94ab4e6fd5111cc4dbdb891a99073fd090a25de8baebfd97",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "140dd0fb196a00266e2027fe7f5915b7426f60e1ff012aaddfed7a43d275e993"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "176adf65f644c600e1d12add1c411cf7103d487de0181ed2b2a11b363777eec8",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "9eaf22607e3aa10720420dce669379a1ecf5c8bfb82b2c58a3fded2f1a9ec26e"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "111fd8b3ad49942fb2422d159443cba08088dd91fb1e257f8dbcd38bbe36b849",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "f45d4278b85efc0049ea487d0980cae673facd7d015b99c019edec5b1decb965"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "2PV5i_GiaTE",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/2PV5i_GiaTE.mp4/2PV5i_GiaTE.mp4",
+    "sourceVideoSha256": "ba247e552a06bb7df2c7b1c34cbde8f88fc8ecac5247f88e4e6743dabbfb660d",
+    "checkedAt": "2026-11-23T16:14:20.362206+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "296f772fc277e4ee94ab4e6fd5111cc4dbdb891a99073fd090a25de8baebfd97",
+      "local-chunk-001.json": "176adf65f644c600e1d12add1c411cf7103d487de0181ed2b2a11b363777eec8",
+      "local-chunk-002.json": "111fd8b3ad49942fb2422d159443cba08088dd91fb1e257f8dbcd38bbe36b849"
+    },
+    "retainedTextSha256": "0ed41284d079e2740b53ba898f27dc72bb738cbf00eaafa8783ceb0979bf072e",
+    "frames": [
+      {
+        "second": 5,
+        "file": "review-5.png",
+        "sha256": "65cc148f9b2fa404177c9a041974f35420588cf42c7065183bfcab416ed016e1"
+      },
+      {
+        "second": 35,
+        "file": "review-35.png",
+        "sha256": "1aa72fe597caf2d2de526e0a47f23dd6012a2a64aab2f0c2de5cf392f3981fbd"
+      },
+      {
+        "second": 65,
+        "file": "review-65.png",
+        "sha256": "8368e5547eff850cdd16b903244cec83ff42526c62e2980f28127b9fbc1d5c5f"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "c1b78e6618a8cee933c40573f8834fda842be5afb0a24651ae1a9e4f8b862d22"
+      },
+      {
+        "second": 153,
+        "file": "review-153.png",
+        "sha256": "cc9910ef930d5cae24834a26397e2392aed68a9032718ef014b317eff080aabc"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 153,
+        "text": "The source board gives (cos y + 2) dy/dx = 2x and y(1) = 0. Its integrated equation is sin y + 2y = x\u00b2 + c; substitution gives c = \u22121. At y = \u03c0, the written steps are sin \u03c0 + 2\u03c0 = x\u00b2 \u2212 1, then 2\u03c0 + 1 = x\u00b2. The final source-board expression is x = \u00b1\u221a(2\u03c0 + 1). These are the displayed source expressions, not a new derivation or a repair of the raw generated words."
+      }
+    ],
+    "reason": "Read all three complete English window outputs and inspected five spread source frames plus enlarged65and153second frames. Retain every word and boundary break unchanged. Separate notation check records only the displayed differential equation, substitution and final expression, without making any additional branch or solution-domain claim."
+  },
+  "boardCorrections": [
+    {
+      "second": 153,
+      "text": "The source board gives (cos y + 2) dy/dx = 2x and y(1) = 0. Its integrated equation is sin y + 2y = x\u00b2 + c; substitution gives c = \u22121. At y = \u03c0, the written steps are sin \u03c0 + 2\u03c0 = x\u00b2 \u2212 1, then 2\u03c0 + 1 = x\u00b2. The final source-board expression is x = \u00b1\u221a(2\u03c0 + 1). These are the displayed source expressions, not a new derivation or a repair of the raw generated words."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "0ed41284d079e2740b53ba898f27dc72bb738cbf00eaafa8783ceb0979bf072e"
+  }
+}

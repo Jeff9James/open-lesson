@@ -1,0 +1,250 @@
+{
+  "id": "PnaRAQzR9Is",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/up-class-11-physics/x3a9a44f124d01cf7:differentiation-for-physics-prerequisite/x3a9a44f124d01cf7:chain-rule/v/differentiating-composite-functions-2-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/PnaRAQzR9Is.mp4/PnaRAQzR9Is.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T14:28:05.419956+00:00",
+  "audioDuration": 364.5866875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 30642,
+      "text": "So we have here f of x being equal to the natural log of the square root of x. And what we want to do in this video is find the derivative of f. And the key here is to recognize that f can actually be viewed as a composition of two functions. And we can diagram that out. What's going on here? Well, if you input an x into our function f, what's the first thing that you do? Well, you take the square root of it. So if we start off with some X,"
+    },
+    {
+      "startTime": 30642,
+      "endTime": 61901,
+      "text": "you input it. The first thing that you do, you take the square root of it. You are going to take the square root of the input to produce the square root of x. And then what do you do? You take the square root and then you take the natural log of that. So then you take the natural log of that. So you could view that as inputting it into another function that takes the natural log of whatever is inputted in. I'm making these little squares to show what you do with the input. And then what do you produce? Well, you produce the natural log of the square root of x."
+    },
+    {
+      "startTime": 61901,
+      "endTime": 90134,
+      "text": "natural log of the square root of x, which is equal to f of... So you could view f of x as this entire set or this entire, I guess you could say, this combination of functions right over there. That is f of x, which is essentially a composition of two functions. You're inputting into one function, then taking that output and inputting it into another. So you could have a function u here, which takes the square root of whatever its input is. So u of x is"
+    },
+    {
+      "startTime": 90134,
+      "endTime": 120029,
+      "text": "is equal to the square root of x. And then you take that output and input it into another function that we could call v. And what does v do? Well, it takes the natural log of whatever the input is. In this case, in the case of f, or in the case of how I just diagrammed it, v is taking the natural log. The input happens to be square root of x. So it outputs the natural log of the square root of x. If we wanted to write v with x as an input,"
+    },
+    {
+      "startTime": 120029,
+      "endTime": 150663,
+      "text": "we would just say, well, that's the natural log. That is just the natural log of x. And as you can see here, f of x, and I color coded ahead of time, is equal to f of x is equal to the natural log of the square root of x. So that is v of the square root of x or v of u of x. So it is a composition which tells you that, if I'm trying to find the derivative here, the chain rule is going to be very, very, very, very useful. And the chain rule tells us that f' of x is going to be equal to the derivative of"
+    },
+    {
+      "startTime": 150663,
+      "endTime": 180457,
+      "text": "You can view it as the outside function with respect to this inside function. So it's going to be v' of u of x, v' of u of x times the derivative of this inside function with respect to x. So that's just u' of x. So how do we evaluate these things? Well, we know how to take the derivative of u of x and v of x. u' of x here is going to be equal to, well remember, square root of x is just the same thing as x to the 1 half power. So we can use the power rule"
+    },
+    {
+      "startTime": 180457,
+      "endTime": 210026,
+      "text": "bring the 1 half out so it becomes 1 half x to the and then take off 1 out of that exponent. So that's 1 half minus 1 is negative 1 half powers and what is v prime of x? Well the derivative of the natural log of x is 1 over x we show that in other videos and so we now know what u prime of x is we know what v prime of x is but what is v prime of u of x? Well v prime of u of x wherever Whenever we see the x, we replace it."
+    },
+    {
+      "startTime": 210026,
+      "endTime": 240218,
+      "text": "Let me write that a little bit neater. We replace that with a u of x. So v prime of u of x is going to be equal to, is going to be equal to 1 over u of x. 1 over u of x, which is equal to, which is equal to 1 over. u of x is just the square root of x. 1 over the square root of x. This thing right over here, we have figured out is 1 over the square root of x. And this thing, u prime of x, we figured out is 1 half times x to the negative 1 half and x to the negative 1 half. Thank you."
+    },
+    {
+      "startTime": 240218,
+      "endTime": 269288,
+      "text": "I could rewrite that as 1/2 times 1 over x to the 1/2, which is the same thing as 1/2 times 1 over the square root of x. Or I could write that as 1 over 2 square root of x. So what is this thing going to be? Well, this is going to be equal to in green, v' of u of x is 1 over the square root of x, times times u' of x is 1 over 2 times the square root of x. Now, what is this going to be equal to?"
+    },
+    {
+      "startTime": 269288,
+      "endTime": 299428,
+      "text": "Well, this is going to be equal to, this is just algebra at this point, 1 over, we have our 2n square root of x times square root of x is just x. So it just simplifies to 1 over 2x. So hopefully this made sense. And I intentionally diagrammed it out so that you start to get that muscle in your brain going of recognizing the composite functions, and then making a little bit more sense of some of these expressions of the chain rule that you might see in your"
+    },
+    {
+      "startTime": 299428,
+      "endTime": 329873,
+      "text": "calculus class or in your calculus textbook. But as you get more practice, you'll be able to do it essentially without having to write out all of this. You'll say, okay, look, I have a composition. This is the natural log of the square root of x. This is v of u of x. So what I want to do is I want to take the derivative of this outside function with respect to this inside function. So the derivative of natural log of something with respect to that something is 1 over that something."
+    },
+    {
+      "startTime": 329873,
+      "endTime": 364587,
+      "text": "So it is 1 over that something. The derivative natural log of something with respect to that something is 1 over that something. So that's what we just did here. One way to think about it, what would natural log of x be? Well, that would be 1 over x, but it's not natural log of x. It's 1 over square root of x. So it's going to be 1 over the square root of x. So you take the derivative of the outside function with respect to the inside one. And then you multiply that times just the derivative of the inside function with respect to x."
+    }
+  ],
+  "manifestSha256": "dad7c0fea04a36f47343415fc6afb373486da0ccf763051f952e07b75a1db80c",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "69cc1ec19198424073f0487afeeb4953a5d304b3bf6df2398ee59d0a786022dc",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "b9182ed3a3161a561833198c3652d0ca2a633cb6506b5c05e434aaa001e7706e",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "4ded0e2e06c40c60413355cbc53fbef54374d3e9d496748f7e5481808785c66b"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "380ef86fded6a82aac462461437cfc5fa0fd761b9850df6c8713e239bdaa0a2d",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "0fed1e4410f42fe4d68192fd760d23261d9f7dd6ca5fde65ec54e30577b74ccb"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "a275124c38d659bb0f407ac4ae2522c68c44cc577d54a62d864f03cb0a9ef2e7",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "95d0ce72ae77a2edd7f09fae6c9b03ec8d186a73d74d4c8ea73c81f07e8e6e9c"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "8480cf956adc95c2f575c90e5c677e0d7bf56b2f205014c8d1314855e6d3c2d8",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "fdfb9092518c99c2655a9ec78778e37da53666fc65bf1ab0ddff31863f88ceb0"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "62f9e46d421826a6d2aae8da9f782284ab7b636917c60ea0eb9a3aa2fceae7bd",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "b0ed40c6bec69d5bb52913ccb42bdadd21a041839400ce08a4f0ef5fbfe6068a"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "8cd3087c769169b13cbac9a3f76e348a093381842e89087a444613e56b0dd669",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "d26299f8f31f344728fcb3366afab8f30682278ffdfd5864bdaa7807328a013c"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "2a08b994cc5065a4feaebe4624b1f21c345db8326b1e0abcb11695800d25b487",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "ce792a3d3d2d4ff0fd7db866b17b4ededad66065afba551463a6cec7346e0aac"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "32eb2339f97337e441d0304f0b7d2086b1a6df71068033e121dd90ab62ed4295",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "74f1a9d1e3b9f3560e6c99a6b7733bd1ffbf87f8176581984b145630df42e9c6"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "817af7313a7077119210a006219ad677d79bde94a792c7f7464e0842f101f243",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "e67edd28798add281f17b28ff48d88a87b954e9af32f6e3767062584d7d3f08c"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "8a21f8b980b2ec55cfb37b60ec8cd50a1df03fa86b2eb0b2201e53771ebedd2d",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "7d0a9f33ec757016341e2bc82f645b5aa0eddab9681e390912248e1d9c68a0a2"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "6ce0269a2243ca9efeb2aef6b66e6f19a89eced51602581a91fb3291b90cca87",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "02ccc5b60a88d4eaf3d85586df78cc7eae69f39864d378f7a9b2b9ea10c5a0e0"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "88a9ae20abdff10a3a4bd56bca49bd47dbc3cb36a2b38a565dc3fdd0132fa868",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "ad8582740152bff24c7fa02d078aa6795c2123c9d629b48772eefd3a67546b1a"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "PnaRAQzR9Is",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/PnaRAQzR9Is.mp4/PnaRAQzR9Is.mp4",
+    "sourceVideoSha256": "f8668c795d32694b8194119f2b236ed3c1c0cfc1c3fe8df048f604e639e332c8",
+    "checkedAt": "2026-11-24T14:28:05.407930+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "b9182ed3a3161a561833198c3652d0ca2a633cb6506b5c05e434aaa001e7706e",
+      "local-chunk-001.json": "380ef86fded6a82aac462461437cfc5fa0fd761b9850df6c8713e239bdaa0a2d",
+      "local-chunk-002.json": "a275124c38d659bb0f407ac4ae2522c68c44cc577d54a62d864f03cb0a9ef2e7",
+      "local-chunk-003.json": "8480cf956adc95c2f575c90e5c677e0d7bf56b2f205014c8d1314855e6d3c2d8",
+      "local-chunk-004.json": "62f9e46d421826a6d2aae8da9f782284ab7b636917c60ea0eb9a3aa2fceae7bd",
+      "local-chunk-005.json": "8cd3087c769169b13cbac9a3f76e348a093381842e89087a444613e56b0dd669",
+      "local-chunk-006.json": "2a08b994cc5065a4feaebe4624b1f21c345db8326b1e0abcb11695800d25b487",
+      "local-chunk-007.json": "32eb2339f97337e441d0304f0b7d2086b1a6df71068033e121dd90ab62ed4295",
+      "local-chunk-008.json": "817af7313a7077119210a006219ad677d79bde94a792c7f7464e0842f101f243",
+      "local-chunk-009.json": "8a21f8b980b2ec55cfb37b60ec8cd50a1df03fa86b2eb0b2201e53771ebedd2d",
+      "local-chunk-010.json": "6ce0269a2243ca9efeb2aef6b66e6f19a89eced51602581a91fb3291b90cca87",
+      "local-chunk-011.json": "88a9ae20abdff10a3a4bd56bca49bd47dbc3cb36a2b38a565dc3fdd0132fa868"
+    },
+    "retainedTextSha256": "69afb08baac5cb17258fed60dee0ba4779364676b02aadfcbe77b37da8405a9b",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "59e2966129ac7f798257655e6efc8bac6ab1519dc8a3645ea4ef136a0dfb9568"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "c19ff40ad3e6c7234697f855c5df1caca934143b00fe0c829fd7077becb66990"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "1a2a6955fcdc1b95b70dd02e0387535c3b94451a4760b52858e0a45fea28a33c"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "78910eda14d5f354d5efc89bb3311c7df2c6db3ac25a3db9144dd6424e40fda8"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "1a9d1e7dfde409d2f328ec0ee7f1e39c5533370043f633423f38d7d9cff1c029"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "4edf908bd4bb171636c9594673220135b8d1bda2625b3c507e07f918a240087a"
+      },
+      {
+        "second": 364,
+        "file": "review-364.png",
+        "sha256": "de71187b3df3e7010fdac93b1f351a43aa31848fcfd4f1519ef25accfe852883"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 180,
+        "text": "The board gives f(x)=ln(\u221ax), u(x)=\u221ax=x^(1/2) and v(x)=ln(x). Its diagram applies the square-root function first, then the natural-log function: x \u2192 \u221ax \u2192 ln(\u221ax). The displayed composition is f(x)=v(u(x)) and the chain rule is f\u2032(x)=v\u2032(u(x))\u00b7u\u2032(x). This note preserves which function is inside and the prime marks on the derivatives."
+      },
+      {
+        "second": 364,
+        "text": "The completed board shows u\u2032(x)=(1/2)x^(\u22121/2)=1/(2\u221ax), v\u2032(x)=1/x and v\u2032(u(x))=1/u(x)=1/\u221ax. The product on the left is f\u2032(x)=[1/\u221ax]\u00b7[1/(2\u221ax)], followed by the boxed result 1/(2x). Both 2 and \u221ax are in the denominator of u\u2032(x); the product is not (1/2)\u00b7\u221ax. This separate board reading preserves the denominator grouping and negative exponent without changing the raw recognition."
+      }
+    ],
+    "reason": "Read all twelve complete English outputs covering 364.5866875 seconds. Independently checked opening source audio as English. Inspected seven spread frames and full 180/364 second boards. Separate notes preserve composition order, prime marks, fractional exponent and denominator grouping. Raw recognition unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 180,
+      "text": "The board gives f(x)=ln(\u221ax), u(x)=\u221ax=x^(1/2) and v(x)=ln(x). Its diagram applies the square-root function first, then the natural-log function: x \u2192 \u221ax \u2192 ln(\u221ax). The displayed composition is f(x)=v(u(x)) and the chain rule is f\u2032(x)=v\u2032(u(x))\u00b7u\u2032(x). This note preserves which function is inside and the prime marks on the derivatives."
+    },
+    {
+      "second": 364,
+      "text": "The completed board shows u\u2032(x)=(1/2)x^(\u22121/2)=1/(2\u221ax), v\u2032(x)=1/x and v\u2032(u(x))=1/u(x)=1/\u221ax. The product on the left is f\u2032(x)=[1/\u221ax]\u00b7[1/(2\u221ax)], followed by the boxed result 1/(2x). Both 2 and \u221ax are in the denominator of u\u2032(x); the product is not (1/2)\u00b7\u221ax. This separate board reading preserves the denominator grouping and negative exponent without changing the raw recognition."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "69afb08baac5cb17258fed60dee0ba4779364676b02aadfcbe77b37da8405a9b"
+  }
+}

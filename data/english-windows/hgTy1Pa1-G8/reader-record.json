@@ -1,0 +1,143 @@
+{
+  "id": "hgTy1Pa1-G8",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/class-7-science/x0c8b40bd4b242f0b:heat-and-temperature/x0c8b40bd4b242f0b:effects-of-heat/v/explanation-thermal-expansion-in-gases",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/hgTy1Pa1-G8.mp4/hgTy1Pa1-G8.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T09:08:35.886184+00:00",
+  "audioDuration": 51.860875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 51861,
+      "text": "Alright, so why did this balloon inflate? Well, turns out when you keep the empty glass bottle into the hot water, the hot water heats up the glass and that heated glass then heats up the air inside the bottle. As a result of which the air inside expands and we see that in the inflation of the balloon that inflates the balloon. So this activity shows that when you provide some heat to a gas, it expands. And this principle is followed in hot air balloons. In hot air balloons, there is a burner that you can see over here which heats up the air inside the balloon that makes the air very hot and lighter than the surrounding air which causes the balloon to rise. So you can arrive at the same principle that makes a hot air balloon rise. You can arrive at that principle in your classroom or in your home just by carrying out this activity."
+    }
+  ],
+  "manifestSha256": "7cd66aa072ca0ec2f3696f410bd42b27f494d2d2bdde2f28c539dd1b1835e1b7",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "41d6b98a7ef2e0703a1db1827b35c61c9cc01088f3394d9c09feda7545003c59",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "964845e65904d06ee06a3f6fe19eb62868f97a1fdd272f44a4c0115988ce4682",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "41d6b98a7ef2e0703a1db1827b35c61c9cc01088f3394d9c09feda7545003c59",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "0a368d1522e6bb7f12401711852fb1db8aaf32973e6470e61faa16df4b678f0c",
+        "reason": "Complete alternative retained unchanged; adds it before turns out, absent in independent audio rendering."
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "hgTy1Pa1-G8",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-reasoning-warning",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/hgTy1Pa1-G8.mp4/hgTy1Pa1-G8.mp4",
+    "sourceVideoSha256": "4d1a1e938136f267f062c89bc86932363ba04a4985b7a9f0ddb7cae88484fb68",
+    "checkedAt": "2026-11-28T09:08:35.886184+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "964845e65904d06ee06a3f6fe19eb62868f97a1fdd272f44a4c0115988ce4682"
+    },
+    "retainedTextSha256": "5136a1fefc52f4940c7cbb69cc9fadefb7b4da4d65a1c959813f8dfab05a726a",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "f1b3c17db078f1c9305715cc174c346b0080616bcd96072df7b544b5a7eb3e70"
+      },
+      {
+        "second": 5,
+        "file": "review-005.png",
+        "sha256": "604faabf5682ae1248f4bad00067e801d56ea70e3848c9b1e45e72bca971955a"
+      },
+      {
+        "second": 10,
+        "file": "review-010.png",
+        "sha256": "60a83fd7098d1871941b26859a415b8b63b304f68f1fce384b7e9ace9ea72079"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "2db6721d13b47901a97f54f7d777ba1225df851fa0f40c548670088d2a510bc2"
+      },
+      {
+        "second": 20,
+        "file": "review-020.png",
+        "sha256": "5f9da3fe1ab2fccbee1d6406d338e725d040ab6047efa539f8d0fee6d87efe3e"
+      },
+      {
+        "second": 25,
+        "file": "review-025.png",
+        "sha256": "218f7b81b12d488b7be45ff89927633c067a505c907434f99219c30c13be3b7d"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "344f0aa8fc9ee14eaf078229dc65976fe91d169b965d2ff3154e86655a9ed855"
+      },
+      {
+        "second": 35,
+        "file": "review-035.png",
+        "sha256": "dc6f8cc8f6114d32825cbb49de1765b6b2e6fa783c3f0b1e9784f46bdd5ff338"
+      },
+      {
+        "second": 40,
+        "file": "review-040.png",
+        "sha256": "9412d23694074bb3361aa5c7d52ba561af43be1e7502a79a89ce88d1ed61e858"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "a7784cb80a21061a3e7ec3da406a35ed30832871ac036e40ae44184ea206e387"
+      },
+      {
+        "second": 50,
+        "file": "review-050.png",
+        "sha256": "f2c4c11a6ffb2215f61c62d3b338dbc500b96216775e64213164c71838177797"
+      }
+    ],
+    "reason": "Full 51.86-second source audio independently rendered and compared with complete unchanged medium window. All instruction and technical terms match. Omits only non-instructional false start this is this and repeated there is, inside approved exception. Eleven source frames inspected showing balloon on bottle in hot water and hot-air-balloon burner. No math or text repairs. Separate NHS-attributed hot-water and steam safety note leaves lecture words unchanged.",
+    "sourceReasoningWarning": {
+      "noProofRepair": true,
+      "summary": "Safety note, separate from the lecture: watch this hot-water demonstration rather than trying it alone. Hot water and steam can scald. This is not a complete safety procedure.",
+      "issues": [
+        {
+          "second": 5,
+          "text": "Healthier Together (NHS) explains the scald risk from hot water and steam: https://www.healthiertogether.nhs.uk/child-under-5-years/burns-scalds-prevention"
+        }
+      ]
+    }
+  },
+  "sourceReasoningWarning": {
+    "noProofRepair": true,
+    "summary": "Safety note, separate from the lecture: watch this hot-water demonstration rather than trying it alone. Hot water and steam can scald. This is not a complete safety procedure.",
+    "issues": [
+      {
+        "second": 5,
+        "text": "Healthier Together (NHS) explains the scald risk from hot water and steam: https://www.healthiertogether.nhs.uk/child-under-5-years/burns-scalds-prevention"
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "5136a1fefc52f4940c7cbb69cc9fadefb7b4da4d65a1c959813f8dfab05a726a"
+  }
+}

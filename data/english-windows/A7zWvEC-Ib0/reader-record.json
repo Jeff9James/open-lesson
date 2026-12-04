@@ -1,0 +1,272 @@
+{
+  "id": "A7zWvEC-Ib0",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:probability-ncert-new/x6f66cbee9a2f805b:applications-of-bayes-theorem/v/probabilities-in-an-infinite-game",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/A7zWvEC-Ib0.mp4/A7zWvEC-Ib0.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T17:27:55.446117+00:00",
+  "audioDuration": 379.9945625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 29640,
+      "text": "In this video, we'll play a game. A and B throw a die alternatively till one of them gets a 6 and wins the game. The question is to find their respective probabilities of winning if A starts first. Now pause the video, try this out. Okay, let's play this game to get a better sense of what this question is about. We have A and we have B. A starts the game. Whoever gets 6 first wins the game. So let's start game 1. A gets 3, B gets 5."
+    },
+    {
+      "startTime": 29640,
+      "endTime": 59444,
+      "text": "and then it's back to A. A again gets 2 and then B gets 6 So B got a 6 which means B won Let's try once more Game 2 A and B So A starts A gets a 1 B gets a 3 A gets a 6 and that's it A wins Let's try once more Game 3 A and B A gets a 1 B gets a 3 Then A gets 2 B gets 4 A gets 5 B gets 1 A gets 4 B gets 4"
+    },
+    {
+      "startTime": 59444,
+      "endTime": 89837,
+      "text": "A again gets 1, B gets 2, A gets 3, B gets 1, and A gets 6. Okay, finally, someone got 6. So A gets a 6. This means A wins the game. So what does this tell us about this game? The first thing is, this game could, in theory, last forever. Now, there is some probability that A and B could keep throwing the die and none of them get a 6. So how do we make sense of this? How do we figure out the probability that A wins the game? Thank you."
+    },
+    {
+      "startTime": 89837,
+      "endTime": 119385,
+      "text": "So let's draw a tree diagram. A starts. So what can A get? A can get a six or A can get something else, which is not a six. What are the probabilities? Probability for getting a six is one by six and for not getting a six, it's one, two, three, four, five, the other five numbers. So that's five by six. If A does not get a six, then it's B's turn. Then B throws the die. Now B can get a six or B could not get a six. It's the same thing for B. The probability is one by six here."
+    },
+    {
+      "startTime": 119385,
+      "endTime": 150178,
+      "text": "and 5 by 6 here. Let's suppose B also does not get a 6. Then it's back to A. It's A's turn. Then again A throws the die. A can get a 6 or not a 6. Probability is 1 by 6 and 5 by 6. And this could go on forever. If A gets a 6 in the first throw, then A wins. If B gets a 6 in his first throw, then B wins. Then it's chance for A, then B, A, B, and so on. Now let's observe of this tree diagram very carefully. Notice at this point,"
+    },
+    {
+      "startTime": 150178,
+      "endTime": 179691,
+      "text": "When A did not get a 6 and B also did not get a 6, the game in some sense started again. This point is where the game starts again. A didn't get a 6, B didn't get a 6, and then it's again A's turn. So we don't really need to draw this tree diagram forever. We can actually stop at this point. Let me show you what I mean. The first move is for A. So it's A's move. Either A wins or A does not win. The probability of A winning in the first move is 1 by 6."
+    },
+    {
+      "startTime": 179691,
+      "endTime": 210343,
+      "text": "the probability of A not winning is 5/6. Then it's B's move. Either B wins or it's again A's move. The probability that B wins is 1/6 and the probability that B does not win is 5/6. Notice this point and this point in the tree diagram. If the probability of A's winning is P here, it's the same here as well. These two will have the exact same probability. Let's call it P. Now using this we can form an equation in P and"
+    },
+    {
+      "startTime": 210343,
+      "endTime": 239829,
+      "text": "and solve it. Pause the video. Try this for yourself. Okay, let's do this together. If the probability of A's winning is P, then how can we write P? Then P is equal to either probability of this branch. You can reach winning state here. That's 1/6 or you can move to this branch. How can you win using this branch? You can come here and then here. Here the probability is again P. So what's the probability of this branch? That's 5/6. A does not get a 6."
+    },
+    {
+      "startTime": 239829,
+      "endTime": 270816,
+      "text": "And then again, 5 by 6, B also does not get a 6. And then from here, the probability of winning is P. So you multiply 5 by 6 times 5 by 6 times P, you get 25 by 36P. And that's it. You have a linear equation in P. You can solve it and find the value of P. So let's do that. P is equal to 1 by 6 plus 25 by 36P. Move this around. We have 36 minus 25. That's 11 by 36P. That's equal to 1 by 6. Cancelling by 6, we have 11 by 6. If we take this to this side, we have a six by eleven."
+    },
+    {
+      "startTime": 270816,
+      "endTime": 299778,
+      "text": "So the probability of A's winning is 6 by 11. There's a slightly more than 50% chance of A winning. And that makes sense because A started first. So it's a little more likely that A wins. And that's it. The probability of A winning is 6 by 11, which means the probability of B winning, if A starts first, is going to be 5 by 11. Now, if this approach is a little messy, we can try our basic tree diagram approach. Probability of A winning is,"
+    },
+    {
+      "startTime": 299778,
+      "endTime": 330592,
+      "text": "is 1 by 6. That's the probability of this branch. Or A does not get a 6, B does not get a 6, and then A gets a 6. So, that's the probability of this branch. That's 5 by 6 times 5 by 6 times 1 by 6. So, that's plus 5 by 6 squared times 1 by 6. Or there's another branch. A does not get a 6, B does not get a 6, A again does not get a 6, B again does not get a 6, and then A gets a 6. So, four times, so we don't get a six in the first four throws."
+    },
+    {
+      "startTime": 330592,
+      "endTime": 360555,
+      "text": "and in the fifth row when it's a's turn we get a 6. So that branch will have the probability of 5/6 to the power 4 times 1/6 and this can go on forever so plus dot dot dot. Now let's observe this. This is the geometric progression. The first term is 1/6 and the common ratio is 5/6 squared. That's 25/36. So the sum of these infinite terms is a/1-r. That's going to be 1/6/1-25/36. So this is the probability of a winning."
+    },
+    {
+      "startTime": 360555,
+      "endTime": 379995,
+      "text": "This is 1 by 6 divided by 36 minus 25. That's 11. 11 by 36. 36 comes up. This is 36 by 6. That's 6. So this becomes 6 by 11. The same probability that we got using the linear equation. So if the probability of A winning is 6 by 11, probability of B winning if A starts is going to be 5 by 11."
+    }
+  ],
+  "manifestSha256": "08ff20c09761f4c352700d9fd44208adee87aeba6ed4ead072cc859d70ffb1bf",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "718b7b8e0c89f1cdff8a4296cad10434808cedad96381d9207dad62d31900383",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "5df249881ad6b4aad836e98884a06b6d95d86ec540d4bdbc276f5029f5be9db0",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "4265b3975a0d23eab68950c85362f0914f4502290e91010add5952209556cf7b"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "655d715ff43ce999a692d4743e7acdc99f0f65fa5a25cf7f000a10ecac68da51",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "1ad1c60ec0a7404cf2329033fe90f4a6439040abf688b89c7cf08ae595af5896"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "657916b0d499face76013de9501d4ce59fae40772cf88fb15bc2223b0defc496",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "a865ffdc85bd06f96dcafadbb0d4114efe0e6f7a7a8aa9282fe253ddfab3c8ff"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "b411ff385ca218138912fc20e4d1514f3b7f9281ecf0a736542b1867c294120f",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "baff9ac5b5be5e0b5c38ecb10f48281c278626452c984d99f7fcddb4f04b1863"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "32eb5fc9e7f6d26f4ddcbe74e2f41f748d57c5a26dda0d5909e68a92618c1a57",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "f0dc2b20b8dd9d669708c065710b1e95579efa482fc6661790d523d4deab6130"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "91107dab95e68ebcf96dc68845f29fd61294082d965ffdfb7de0b15cb1597294",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "4b22b09dcf30e86ea0c758dd88963cbaf32082ca8bcba421382412a316d79f73"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "7945f0a06a938c4ed0a52160417da9dc1acc222e9505a616daa8fad768e95668",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "bf06ac27a49aef04857a40c7bcec5d8b4d702014d72fade3b5373f5d7d5a575c"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "972170a173d1304d8be73f15aacdbe74c8caa2763a60b8c34fac42ba05311c08",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "a617d4404e3b0d1b364ee591b5a51ed92b6bf67f03a8733dc3ddc133704c8299"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "a123e5d78e68879e394f00c45e39430df7585001e6261cd0d9c0438544a871a1",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "44645d343f2845260b0adaaeb2c24fadf62c4d4fd7771623647ff7f58d5101b6"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "1c4b5c2f79a486d97eb8e4bba67208553089402b951cad2bbb8e703020943b8b",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "b6f2be013dee88181be1f1f6986bc3d93453faf58d95ad30f714c8729df42a75"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "cd751f1379ca84c9640d0d7f687e639d486b85b8c5934cd6ec2aa3987018f3d6",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "e0d52f61c72a1aa86703758bcd9487d7f81d829e207dbf43fcf3d03f8953cb96"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "e09434c0318494e15c0dad04428fc92f318c92fe35914da04e223433b4de9e2c",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "cf84a2526fc75aa0c51c4704723a66b09271eed6b5601387bb92cc4a2ba3f613"
+      },
+      {
+        "rawFile": "local-chunk-012.json",
+        "rawSha256": "7521e20479372a5e47989a7ac457114459a2ff4bf0f86cf86a468e91b39c8e66",
+        "audioFile": "chunk-012.wav",
+        "audioSha256": "4785b694adc2d6ffe8d3530ed0e4fb513c39eb8ccf253412c44bdaa5c095e92e"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent opening language check only, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "A7zWvEC-Ib0",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/A7zWvEC-Ib0.mp4/A7zWvEC-Ib0.mp4",
+    "sourceVideoSha256": "3c7dae123c93ee62a008ba03d776c906ae68e25e3797a094bfdfaa5eb421037a",
+    "checkedAt": "2026-11-24T17:27:55.430283+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "5df249881ad6b4aad836e98884a06b6d95d86ec540d4bdbc276f5029f5be9db0",
+      "local-chunk-001.json": "655d715ff43ce999a692d4743e7acdc99f0f65fa5a25cf7f000a10ecac68da51",
+      "local-chunk-002.json": "657916b0d499face76013de9501d4ce59fae40772cf88fb15bc2223b0defc496",
+      "local-chunk-003.json": "b411ff385ca218138912fc20e4d1514f3b7f9281ecf0a736542b1867c294120f",
+      "local-chunk-004.json": "32eb5fc9e7f6d26f4ddcbe74e2f41f748d57c5a26dda0d5909e68a92618c1a57",
+      "local-chunk-005.json": "91107dab95e68ebcf96dc68845f29fd61294082d965ffdfb7de0b15cb1597294",
+      "local-chunk-006.json": "7945f0a06a938c4ed0a52160417da9dc1acc222e9505a616daa8fad768e95668",
+      "local-chunk-007.json": "972170a173d1304d8be73f15aacdbe74c8caa2763a60b8c34fac42ba05311c08",
+      "local-chunk-008.json": "a123e5d78e68879e394f00c45e39430df7585001e6261cd0d9c0438544a871a1",
+      "local-chunk-009.json": "1c4b5c2f79a486d97eb8e4bba67208553089402b951cad2bbb8e703020943b8b",
+      "local-chunk-010.json": "cd751f1379ca84c9640d0d7f687e639d486b85b8c5934cd6ec2aa3987018f3d6",
+      "local-chunk-011.json": "e09434c0318494e15c0dad04428fc92f318c92fe35914da04e223433b4de9e2c",
+      "local-chunk-012.json": "7521e20479372a5e47989a7ac457114459a2ff4bf0f86cf86a468e91b39c8e66"
+    },
+    "retainedTextSha256": "6be6697c919a7c997a80d19e1feb1d818cf86e9e526c030336d4923ea497a4fd",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "af26b2790732449040bdb52d55ef6d3b3345b002a9785fef3a8d213edda4726d"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "09c8f81799406c4ae94b8419dc360224e23972556743d622ff7c6b35d40931ac"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "1aaf9c425b639e89bec56892cacf97b9434c727fb7b078eb5fa9f1c644f7969f"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "511ce45bc9d088b8ca7fe54aa5c6aef13976bdf410c121f0f908f1cc8612fb1a"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "6c348443d43ebbc96fa7c2bdc998b554b2d9d4f016061144a0b24267904241a1"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "c75b6d1481d269aeb86c878c65111f14819dfb57e4e8958722777f9e5bfd9d70"
+      },
+      {
+        "second": 379,
+        "file": "review-379.png",
+        "sha256": "2b49d424f7a61f80b12ca133ef722b78937408d3eacf3e2a02cb128ae0bcf84d"
+      }
+    ],
+    "corrections": [],
+    "reason": "Read all thirteen full English raw windows spanning 379.9945625 seconds; independently checked opening source audio as English. Inspected seven spread frames and full240/379 boards. Source tree success branch at the third throw is labelled1/5 while the same final frame series uses1/6. Retain both source statements without choosing or repairing, raw unchanged.",
+    "sourceConflictNote": {
+      "noChoiceMade": true,
+      "summary": "The source tree and its final probability-series calculation display different success probabilities for a later throw. Both source statements are recorded below without choosing between them. Neither the raw transcript nor the source-board images have been silently changed.",
+      "statements": [
+        {
+          "second": 240,
+          "text": "In the left tree, the success branch from the third throw is labelled 1/5 and its not-six branch is labelled 5/6. Earlier success branches in that same tree are labelled 1/6. The separate restart diagram writes p=1/6+(25/36)p. These are the labels and equation as displayed."
+        },
+        {
+          "second": 379,
+          "text": "The final frame still shows 1/5 on that third-throw success branch, while its equation reads P(A wins)=1/6+(5/6)\u00b2(1/6)+(5/6)\u2074(1/6)+\u22ef. The source identifies first term 1/6 and common ratio 25/36, then evaluates (1/6)/(1\u221225/36)=6/11. The displayed series uses 1/6 for each successful throw, unlike the 1/5 tree label. This note does not choose or repair either statement."
+        }
+      ]
+    }
+  },
+  "boardCorrections": [],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "6be6697c919a7c997a80d19e1feb1d818cf86e9e526c030336d4923ea497a4fd"
+  },
+  "sourceConflictNote": {
+    "noChoiceMade": true,
+    "summary": "The source tree and its final probability-series calculation display different success probabilities for a later throw. Both source statements are recorded below without choosing between them. Neither the raw transcript nor the source-board images have been silently changed.",
+    "statements": [
+      {
+        "second": 240,
+        "text": "In the left tree, the success branch from the third throw is labelled 1/5 and its not-six branch is labelled 5/6. Earlier success branches in that same tree are labelled 1/6. The separate restart diagram writes p=1/6+(25/36)p. These are the labels and equation as displayed."
+      },
+      {
+        "second": 379,
+        "text": "The final frame still shows 1/5 on that third-throw success branch, while its equation reads P(A wins)=1/6+(5/6)\u00b2(1/6)+(5/6)\u2074(1/6)+\u22ef. The source identifies first term 1/6 and common ratio 25/36, then evaluates (1/6)/(1\u221225/36)=6/11. The displayed series uses 1/6 for each successful throw, unlike the 1/5 tree label. This note does not choose or repair either statement."
+      }
+    ]
+  }
+}

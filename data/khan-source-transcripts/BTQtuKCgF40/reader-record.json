@@ -1,0 +1,231 @@
+{
+  "id": "BTQtuKCgF40",
+  "sourceMode": "khan-augmented-transcript",
+  "status": "ready",
+  "sourceUrl": "https://www.khanacademy.org/humanities/constitution-101/x7a03a96a83aa80ff:the-constitutional-convention-and-the-battle-for-ratification/x7a03a96a83aa80ff:the-threat-of-mob-violence/v/what-did-james-madison-get-wrong-in-federalist-no-10",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/BTQtuKCgF40.mp4/BTQtuKCgF40.mp4",
+  "text": "I think that Madison was a genius, and what he constructed—the fact that it's stood the test of time—proves that. But I think he got one thing fundamentally wrong. He thought that you would not have to worry about the problem of special interests and factions because there would be so many that they would sort of cancel each other out. And so, the government would not end up being beholden to it, because he never thought they would turn into kind of permanent factions. And they would never get permanently aligned with political parties because he didn't believe there would be political parties, and he thought political parties were a terrible idea.\n\nAll of that turned out to be wrong. We did end up with a politics dominated by political parties very quickly. We ended up with special interests that became deeply entrenched, and it creates this dynamic in which the government is essentially, there's a danger of it being not majority rule, but kind of minority rule, because most people don't care about some particular issue. The minority special interest does, and that's why you end up with so many of the distortions of American democracy. There's so many parts of America that don't work because you have not found a way to effectively deal with the capture of the system that takes place with special interests.\n\nSo I think that Madison fundamentally got that whole problem wrong. He misunderstood why political parties were kind of a natural reality in a democratic system, because people want to belong. There's a tribalism to it; there's an organizational element to it. In his mind, there were, you know, these legislators were going to be each independent, freewheeling, freethinking types who were going to make individual judgments on each policy. And therefore, you know, if there were pro guns on one issue, there would be antis on something else, and that way it would all cancel out, especially as the country grew bigger. It didn't happen.",
+  "sourceResponseSha256": "2de65663038e5f43593f059e195f07c4899a7984d28bad123c41a5728d6970a0",
+  "videoSha256": "827c8e106fd3856bb21043e0956fc68b30dc7ac2bc2aa866e392d5c031b2d79f",
+  "audioSha256": "1a7f5ff11a9b68266bc90ae8cb44c6aa1754d9135f17b1270139706518bf78cf",
+  "audioDuration": 125.9218125,
+  "createdAt": "2026-11-29T18:50:32.810130+00:00",
+  "review": {
+    "fullAudioCompared": true,
+    "framesInspected": true,
+    "sourceTextIsEditedNotVerbatim": true,
+    "reason": "Full 125.9218125 second audio independently compared. Source edits a repeated with-a and grammar in the final pro/anti example, and supplies rule in minority-rule phrasing. Complete explanation and attributed argument about factions, party alignment, entrenched interests and independent legislators retained. All 42 frames 0-123 seconds every 3 seconds inspected, including title, Madison, speaker, special-interest diagrams and pro/anti example. Visible edited-source notice, no paragraph timing invented."
+  },
+  "frames": [
+    {
+      "second": 0,
+      "file": "review-000.png",
+      "sha256": "18b940a0128016cb8544dda732b449331d4749d3b2a575809310a60c70d3e616"
+    },
+    {
+      "second": 3,
+      "file": "review-003.png",
+      "sha256": "fa7ca0ea38e7b36bc74db7e735ef63257d1e5d549bbf7fc2e49c2a4505eec634"
+    },
+    {
+      "second": 6,
+      "file": "review-006.png",
+      "sha256": "9ad155b0fecd84b63e7b99267caf4a3569f5f773593fdb0fc868b9383935cf57"
+    },
+    {
+      "second": 9,
+      "file": "review-009.png",
+      "sha256": "74c4f042d43ce3c27debf9b2208d0eedc0ce0e1c956302ff5480a08468f4984f"
+    },
+    {
+      "second": 12,
+      "file": "review-012.png",
+      "sha256": "1ed457157ac33de328a26ef5aeb59cf85ca1830be4a512886fecaed585c0f9dc"
+    },
+    {
+      "second": 15,
+      "file": "review-015.png",
+      "sha256": "8b0ead4036b513547a4f4301cfba1964a1b0d82874eaf508a71e48455e4a65d7"
+    },
+    {
+      "second": 18,
+      "file": "review-018.png",
+      "sha256": "2a1ed7a74ec693f20897397b637525a98b349c72ec8ff9346fccb29087eb4089"
+    },
+    {
+      "second": 21,
+      "file": "review-021.png",
+      "sha256": "23b31a940af5b83c49e7235dd6cdd6eace8ae3aecbc01e6e02752f6fc4044493"
+    },
+    {
+      "second": 24,
+      "file": "review-024.png",
+      "sha256": "d94bd1935be7c9d6dd30ce1389383342f2008c004046308ff7def0f77c3e2fa1"
+    },
+    {
+      "second": 27,
+      "file": "review-027.png",
+      "sha256": "300d99c76280c26953a3b8aba9910ec3f8ff08786326f995eb640d3269097e47"
+    },
+    {
+      "second": 30,
+      "file": "review-030.png",
+      "sha256": "f17b2ab0119f5d8f26a3529ebbb7ca3bb2c33ced6b2b4e5dbe3abb2f2208a87c"
+    },
+    {
+      "second": 33,
+      "file": "review-033.png",
+      "sha256": "9be34b5e8d9d552afaccfa481565245adc758dd0e2e5f730c40b54720cfb24ab"
+    },
+    {
+      "second": 36,
+      "file": "review-036.png",
+      "sha256": "6a2df4fc45dca0e835f9192b06453a5646f61b1774fe940287c94016d8374e83"
+    },
+    {
+      "second": 39,
+      "file": "review-039.png",
+      "sha256": "60bd85b8c701f0fd2d84edb99f86f690a15ac1a056346019c7892daeb2009edf"
+    },
+    {
+      "second": 42,
+      "file": "review-042.png",
+      "sha256": "4a1cba7e596db1d28c9f4ad1e44986f291c7fe0d13537bd2280c0f07fdc83724"
+    },
+    {
+      "second": 45,
+      "file": "review-045.png",
+      "sha256": "d63571028eb3697d411ec644eb807e394e4bc8dda0fc332224f05df046cd05f5"
+    },
+    {
+      "second": 48,
+      "file": "review-048.png",
+      "sha256": "0612dbdd5ae34e85bb6888401dc7e2673306220924bd90b634f63a68df6cbbef"
+    },
+    {
+      "second": 51,
+      "file": "review-051.png",
+      "sha256": "42f7f311243a06d57d6048bf109f6f7b4ddf3dd38c574eb0792c8cf4a59b5f73"
+    },
+    {
+      "second": 54,
+      "file": "review-054.png",
+      "sha256": "1041286becc2d8f470f7cdf21b820ce78334c4d51289d9276916a96ab2e9c971"
+    },
+    {
+      "second": 57,
+      "file": "review-057.png",
+      "sha256": "9bf66699c332ba0d74e4e9a66c103b1368f4e6af390a73e08a0f440303fb6c62"
+    },
+    {
+      "second": 60,
+      "file": "review-060.png",
+      "sha256": "701f235fe93cda58fe5b7bab638a8bbaa75d33a79b929b3eb4bbf1479b3f9683"
+    },
+    {
+      "second": 63,
+      "file": "review-063.png",
+      "sha256": "bbb9879275e0a1eb007d5f82ce4c405944b78fe95f628c8542f21d26c4f6bb51"
+    },
+    {
+      "second": 66,
+      "file": "review-066.png",
+      "sha256": "fae053b9db56ba455a0b101f8b520f5d4b18efdb4a7662078c6c20f48c0cc2a0"
+    },
+    {
+      "second": 69,
+      "file": "review-069.png",
+      "sha256": "bb655626b09f57b10737e0af5bacec7be9003b7ec23806b9b1faa1f09aa49a64"
+    },
+    {
+      "second": 72,
+      "file": "review-072.png",
+      "sha256": "ae2d2482601a26d5cd47f0fa49a9161efe4b22bb7577cccf763f3cca625572f1"
+    },
+    {
+      "second": 75,
+      "file": "review-075.png",
+      "sha256": "f5c155f23668509940ba8a4e4bc6de09b8e15fbff2b7bd4ed72f30f53efd931e"
+    },
+    {
+      "second": 78,
+      "file": "review-078.png",
+      "sha256": "7af93ab3953d7a2760b5133a42475f6f510bf2d5717d6b565ffd5d092b928017"
+    },
+    {
+      "second": 81,
+      "file": "review-081.png",
+      "sha256": "e5f6d003a82ebc588ecaea79dbaeb48c45b943cf14d0431565697f1fb71ef307"
+    },
+    {
+      "second": 84,
+      "file": "review-084.png",
+      "sha256": "962bfbc703e1c6d2850067501a08a4af28f4aa6de7ce847e2bee74f4029794b6"
+    },
+    {
+      "second": 87,
+      "file": "review-087.png",
+      "sha256": "6062feb8315564bc1ad838f91c26c1752d65ddf431ea65d8edc2d3f8396960ec"
+    },
+    {
+      "second": 90,
+      "file": "review-090.png",
+      "sha256": "f587b9f72685cf75ce2260b87baa34782e3f207534dc7795619798021443d531"
+    },
+    {
+      "second": 93,
+      "file": "review-093.png",
+      "sha256": "6eff1abb55f6f8fdd56e5ac523306cd2c8375bd715c05d294c7fe5b444e82832"
+    },
+    {
+      "second": 96,
+      "file": "review-096.png",
+      "sha256": "4325c030a8e5847e8d732bcac371945420a4a9cf031c226678d26353a269bbc6"
+    },
+    {
+      "second": 99,
+      "file": "review-099.png",
+      "sha256": "b58b47abded102a03b45a7efa10ca012185077d52b456a9aa1becedf53929333"
+    },
+    {
+      "second": 102,
+      "file": "review-102.png",
+      "sha256": "c54f4191c4047b1541cdd5fa72636c250e8ace83a93222997476a2f76aabff76"
+    },
+    {
+      "second": 105,
+      "file": "review-105.png",
+      "sha256": "fe763aee33865ea9947f0c8f9ec1730b9b333748cde7659eb1ea67c6598c5e53"
+    },
+    {
+      "second": 108,
+      "file": "review-108.png",
+      "sha256": "8943ec6a6a7933876519f39b33e036035e1419a01433a3eec9f60a0c625d1e83"
+    },
+    {
+      "second": 111,
+      "file": "review-111.png",
+      "sha256": "35f4bec4bf4a48f9fb31a03d9ed2be82402f12baf97cde46049690af2bb9bd5a"
+    },
+    {
+      "second": 114,
+      "file": "review-114.png",
+      "sha256": "e3b642698e9a0fcb06bc8fa17d1db71a9489698efff34017f429f36a20bc4f28"
+    },
+    {
+      "second": 117,
+      "file": "review-117.png",
+      "sha256": "0e47681e2ab502a4fc844ba33529928c4c42f348df8d9ef63e7843bbbd8ab248"
+    },
+    {
+      "second": 120,
+      "file": "review-120.png",
+      "sha256": "6953abb17c042786f4a29dafe9e8df8c50d055104b9117391b7993c7532b7b72"
+    },
+    {
+      "second": 123,
+      "file": "review-123.png",
+      "sha256": "c1e4ce9e596d2ea89de776633f4df568fb191259c6a48cb83aeb246bde976040"
+    }
+  ]
+}

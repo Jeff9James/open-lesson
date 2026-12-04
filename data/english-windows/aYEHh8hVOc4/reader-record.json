@@ -1,0 +1,307 @@
+{
+  "id": "aYEHh8hVOc4",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:determinants-ncert-new/x6f66cbee9a2f805b:untitled-852/v/evaluating-determinants-involving-trigonometric-functions",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/aYEHh8hVOc4.mp4/aYEHh8hVOc4.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T21:39:44.311567+00:00",
+  "audioDuration": 414.1046875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 30278,
+      "text": "In this video, we will learn how to practice finding determinants using trigonometric identities. Here is the first problem. Evaluate determinant of this matrix, x sin theta cos theta - sin theta - x 1 cos theta 1 and x. Pause the video, try this on your own. Okay, let's do this together. Let's expand this using the first row. We will have the first element x times the determinant of this 2 by 2 matrix."
+    },
+    {
+      "startTime": 30278,
+      "endTime": 60553,
+      "text": "That's -x times x, that's -x^2, -1 times 1, that's 1. So this is x times -x^2 -1. This next term will have a negative sign. We flip the signs, +, - and +. So this is -sin , times the determinant of whatever is left if you exclude all the elements that's there in this row and this column. These rows and columns have sin , so let's exclude them. We are left with these four elements."
+    },
+    {
+      "startTime": 60553,
+      "endTime": 89628,
+      "text": "-sin theta 1 cos theta and x. So let's take the determinant of this 2/2. We have -x sin theta or x times -sin theta -1 cos theta. So that's the determinant of this 2/2 + cos theta times, if you exclude these elements, you'll have this 2/2 + cos theta times -sin theta times 1 - -x cos theta."
+    },
+    {
+      "startTime": 89628,
+      "endTime": 120192,
+      "text": "Let's be careful about the negative signs. Okay, let's expand this. We have x times -x^2 -1 - sin\u03b8 times -xsin\u03b8 - cos\u03b8 + cos\u03b8 times -sin\u03b8 - - plus so that's +xcos\u03b8. Alright, let's expand this. We have -x^3 -x - sin\u03b8 times - and - so we have a lot of of minus signs."
+    },
+    {
+      "startTime": 120192,
+      "endTime": 149638,
+      "text": "We can take the negative sign common and we can cancel this. - minus is plus. So this will be sin theta times x sin theta plus cos theta. So that's going to be x sin square theta. We have two sin theta's here. Plus sin theta times cos theta. And then for this one we have cos theta times minus sin theta. That's minus sin theta cos theta. Plus x times cos theta cos theta. So that's x times cos square theta."
+    },
+    {
+      "startTime": 149638,
+      "endTime": 179898,
+      "text": "Let's see if we can cancel something. Yes sin cos theta - sin theta cos theta. This gets cancelled. Here we have x sin^2 theta and x cos^2 theta. These two terms have theta's. These two terms don't. So let's separate them. Here we have -x^3 -x + x sin^2 theta + x cos^2 theta. In fact we can club x. This becomes sin^2 + cos^2. That's going to be 1. So this will be minus x cube minus x."
+    },
+    {
+      "startTime": 179898,
+      "endTime": 211278,
+      "text": "+ x times sin^2 theta + cos^2 theta because this is 1 we have -x^3 -x + x times 1 that's just going to be equal to x so this is x - x this gets cancelled and finally we are left with -x^3 so all of this is equal to just -x^3 in fact we can say that this expression or this determinant is independent of this variable theta no matter what theta you put in no matter what the value of this angle is"
+    },
+    {
+      "startTime": 211278,
+      "endTime": 240075,
+      "text": "This expression is going to be equal to -x^3. So it only depends on x, it does not depend on \u03b8. Let's take one more. Evaluate this determinant. cos\u03b1, cos\u03b2, cos\u03b1, sin\u03b2, -sin\u03b1, -sin\u03b2, cos\u03b2, 0, sin\u03b1, cos\u03b2, sin\u03b1, sin\u03b1, sin\u03b2, and cos\u03b1. Find the determinant of this 3x3. Pause the video. Try this on your own."
+    },
+    {
+      "startTime": 240075,
+      "endTime": 269175,
+      "text": "Okay, let's do this together. We'll expand using the first row. This is the element cos alpha cos beta that we pick first times the determinant of this two by two. That's cos beta cos alpha minus zero times sin alpha sin beta. So zero times anything is zero. So this is just cos alpha cos beta minus zero. And then we flip the sign. This was positive. This becomes negative minus cos alpha sin beta times cos alpha."
+    },
+    {
+      "startTime": 269175,
+      "endTime": 300962,
+      "text": "Let's see what we have. We have -sin\u03b2 times cos\u03b1. That's -cos\u03b1 sin\u03b2. -0 times this. That just becomes 0. So this is -cos\u03b1 sin\u03b2 -0 + -sin\u03b1 times the determinant of this 2/2. That's -sin\u03b2 times sin\u03b1 sin\u03b2. So here we have a sin\u03b2. Here we have another sin beta so this becomes - sin alpha sin^2 beta."
+    },
+    {
+      "startTime": 300962,
+      "endTime": 329911,
+      "text": "- sin alpha sin^2\u03b2 - product of these two this is sin alpha cos \u03b2 cos \u03b2 that's sin alpha cos^2\u03b2 so this becomes - sin alpha sin^2\u03b2 - sin alpha cos^2\u03b2 we can take sin alpha common from here. Okay let's expand cos alpha cos \u03b2 times cos alpha cos \u03b2 - 0 so that's just cos^2 alpha cos^2\u03b2."
+    },
+    {
+      "startTime": 329911,
+      "endTime": 360481,
+      "text": "- - + this is cos^2 alpha sin^2 beta 2 cos alpha and 2 sin beta + cos^2 alpha sin^2 beta What do we have here? We have sin alpha with a negative sign and these two also have negative signs so let's cancel them. Take negative common and multiply it with this. So this is sin alpha times sin alpha sin^2 beta + sin alpha cos^2 beta. What do we have? We have cos^2\u03b1, we can take cos^2\u03b1 common from the first two."
+    },
+    {
+      "startTime": 360481,
+      "endTime": 389400,
+      "text": "We have cos^2\u03b2 + sin^2\u03b2 and here we can take sin\u03b1 common. This becomes sin^2\u03b1 times sin^2\u03b2 + cos^2\u03b2. We can see identities applying here. cos^2\u03b2 + sin^2\u03b2 that's 1. sin^2\u03b2 + cos^2\u03b2 that's also 1. So in fact we got rid of \u03b2. This just becomes cos^2\u03b1 times 1 that's cos^2\u03b1 + sin^2\u03b1 times 1 that's sin^2\u03b1."
+    },
+    {
+      "startTime": 389400,
+      "endTime": 414105,
+      "text": "So this expression, this determinant is not dependent on beta. We eliminated beta here. But if you look at it, we also eliminated alpha. cos^2 alpha + sin^2 alpha that's just equal to 1 for all values of alpha. So this means this determinant is equal to 1 for all values of alpha and beta. This does not depend on alpha nor does it depend on beta. This is just equal to 1."
+    }
+  ],
+  "manifestSha256": "94d0060f253e819d830a83470dcc2aee8d6d58d16e8cbc585437d5cc4e22c254",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "a67946be5d3ef2d76bc38873d2a93802eadbfeb972031008bd4d4a0d6a4ec7e1",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "993e671f6a1272420f5c8cd64aa30fb1358a64249759e3dacbf3431aa504c1ea",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "6e873de3336dc8b168b1eb310adb9120b49d91a4ae78998676dea6181928ac60"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "60e3c8152c6ff98348723b75aeb9def5a9c6be09864393ecf37d7c580e17c7dd",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "fe65ceba10b094784756a6a6d094414c2abd6d4509b149ba3f27346ca4bd9d0c"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "f9ee3dae71b35092742804df1458b3ac5ff17eeb33acdb488bd6c3b6de592a47",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "2b65afd524b735e61de3574c4f396044661138f0a81999e74378f597fec8f854"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "d26278d42a1b10d50920b3583a7380a32c04322c36a1a1d5a78852e4eb0bb579",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "8235019f1c341b45e4bc599088fadbfea4fb064d28289948ba8ff8bdbbcefa56"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "803bcc0e4e8e5202d88384ad33cc16f15ff837c8edacb6b852aabf488aedcd46",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "c73287d7db0b71390f535ce775d2ca301492c75c734f4715179cc2feefb2fabc"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "aab52469edd2f0cb041b5a0f4399dc926030a0324a22bae8d012ef6a01310b65",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "677bd2e4e01a539de864180527c1e6befb1fea0a8629d088df3b8f2198f6fb45"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "67e206747d8bba268685dd4462819ad9e8cc794ac9a4668e431f6789ad93fefc",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "a3c9836f5044ef5cfc087883694c10e0f42a133e84e1e72a5dbb64fe99be9c00"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "d28d48cf39d237773d01e2476f38e880aa48ae1c135cebe6fe94a8e7ddd949ad",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "3467510dca46c84129386aa660571256b0d5ec5a4c8d24fe7c0de3a04cfc9cd1"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "8bbcafdd7a3e5614f7f67d3b2cf5869c4c103046701a8c60a9a4be44344540ef",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "39ec0138e116c4bcd08163877d561141ed2eeb70eb571e50feb7467e8aa68068"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "abca5c5b4eef89fb68922aa7c2d450bb9af0e69496c8a76338adcd9036156713",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "d96f1eae0bac9a37120c59a244c8d751d3183a2ace8f4e926a41aa3fd3fe1807"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "ba9eaf22856ad1330d0a1e654a70c96da2873a48e5fa76e803aaea51a696cc80",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "aa3b913eb9454e28e00547615ae8ba31908b7099d1ee17967c2f1b6834cc4b75"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "68b22cfe663bcdcc919ffe65a4bc54a28dc76766512f7b50ba67245d127e7679",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "bc680ad903084327cb0a09621200727e30ed71e7b53874446ac52834500c4b20"
+      },
+      {
+        "rawFile": "local-chunk-012.json",
+        "rawSha256": "d898d019729fdab0d96f5c73d2e5d2a03cc174d689e4a50972ece3aa28198925",
+        "audioFile": "chunk-012.wav",
+        "audioSha256": "2cde7551c08f2ccd40dc1ef745594f898accdf7d36db9d62aac8b57a2f4d51fd"
+      },
+      {
+        "rawFile": "local-chunk-013.json",
+        "rawSha256": "851dfe9990b7c8b646b485eaf3d140ff98e617b9f69db81a2d16eb6b4bcc6258",
+        "audioFile": "chunk-013.wav",
+        "audioSha256": "de26ccf7fa007bd903d9e7a7e368d0a82c90cb918e017cdc5565aa7d695ea495"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "aYEHh8hVOc4",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/aYEHh8hVOc4.mp4/aYEHh8hVOc4.mp4",
+    "sourceVideoSha256": "5e4016b09e6c8a901511f22c40e3db84349584cb41dda1179dd4b996ac7e9f25",
+    "checkedAt": "2026-11-24T21:39:44.297605+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "993e671f6a1272420f5c8cd64aa30fb1358a64249759e3dacbf3431aa504c1ea",
+      "local-chunk-001.json": "60e3c8152c6ff98348723b75aeb9def5a9c6be09864393ecf37d7c580e17c7dd",
+      "local-chunk-002.json": "f9ee3dae71b35092742804df1458b3ac5ff17eeb33acdb488bd6c3b6de592a47",
+      "local-chunk-003.json": "d26278d42a1b10d50920b3583a7380a32c04322c36a1a1d5a78852e4eb0bb579",
+      "local-chunk-004.json": "803bcc0e4e8e5202d88384ad33cc16f15ff837c8edacb6b852aabf488aedcd46",
+      "local-chunk-005.json": "aab52469edd2f0cb041b5a0f4399dc926030a0324a22bae8d012ef6a01310b65",
+      "local-chunk-006.json": "67e206747d8bba268685dd4462819ad9e8cc794ac9a4668e431f6789ad93fefc",
+      "local-chunk-007.json": "d28d48cf39d237773d01e2476f38e880aa48ae1c135cebe6fe94a8e7ddd949ad",
+      "local-chunk-008.json": "8bbcafdd7a3e5614f7f67d3b2cf5869c4c103046701a8c60a9a4be44344540ef",
+      "local-chunk-009.json": "abca5c5b4eef89fb68922aa7c2d450bb9af0e69496c8a76338adcd9036156713",
+      "local-chunk-010.json": "ba9eaf22856ad1330d0a1e654a70c96da2873a48e5fa76e803aaea51a696cc80",
+      "local-chunk-011.json": "68b22cfe663bcdcc919ffe65a4bc54a28dc76766512f7b50ba67245d127e7679",
+      "local-chunk-012.json": "d898d019729fdab0d96f5c73d2e5d2a03cc174d689e4a50972ece3aa28198925",
+      "local-chunk-013.json": "851dfe9990b7c8b646b485eaf3d140ff98e617b9f69db81a2d16eb6b4bcc6258"
+    },
+    "retainedTextSha256": "afae2bc0dcd1c751156d83308006ec2da4610edf0c6eed952401caa77fbfa50a",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "17ae8416021c5e978b527eba94030ebb5a0d1ca6372c3bb225937aee6b865975"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "92bf2d6b06fe6f2cc47bad8eeb2b57e0618f442cbcf4ddd56e9ed4695b726f49"
+      },
+      {
+        "second": 85,
+        "file": "review-85.png",
+        "sha256": "ddf7425d039f33efb0e1b8f640bec4c1d6e201fe5322716ea1f57feb63ba2a1d"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "b2bda89c8146cd30fa1742f8580352b03c4dcbbef4e3928ddb649dfa4330c3ef"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "2fd51daf6c3837ddfb756414d1a440bb347c366380226a147092ddc7c95a8d2a"
+      },
+      {
+        "second": 210,
+        "file": "review-210.png",
+        "sha256": "367af51ec0e6a229fbd0a4b5dd512960c5067d55a869f775319e031391cf369c"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "4fbea311a9f897c428e24b3e7aede6cc605765be4c31f1f69d048bbdb731784c"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "7f85c06a1f13b2cb767478941b9ca9489daf85166734edf8ce77fd94acf6fd21"
+      },
+      {
+        "second": 345,
+        "file": "review-345.png",
+        "sha256": "ece6d4a075cb30d5fced846042e24432fca07ee6c1bfc91742889c706be129d5"
+      },
+      {
+        "second": 360,
+        "file": "review-360.png",
+        "sha256": "9be047cfe084d0013dcb896fe250706968b462a4dc583b53218ed1596310090d"
+      },
+      {
+        "second": 413,
+        "file": "review-413.png",
+        "sha256": "39142dd85f0de4e9ccd6dafb6f8da39cdf4c00d24ae6d418ce7ab3cf24ff175b"
+      },
+      {
+        "second": 414,
+        "file": "review-414.png",
+        "sha256": "56aea8de1c6393f42dd1a8b808a20f84b802b128892e837861328f7e42145e96"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 85,
+        "text": "The first determinant has rows (x, sin\u03b8, cos\u03b8), (\u2212sin\u03b8, \u2212x, 1), and (cos\u03b8, 1, x). The first-row cofactor signs are +, \u2212, +. The displayed expansion is x(\u2212x\u00b2\u22121)\u2212sin\u03b8[x(\u2212sin\u03b8)\u2212cos\u03b8]+cos\u03b8[(\u2212sin\u03b8)\u2212(\u2212x)cos\u03b8]. Keep each complete minor inside its brackets: the middle cofactor has an outer minus sign, and the last minor subtracts a negative product."
+      },
+      {
+        "second": 210,
+        "text": "The first example then displays \u2212x\u00b3\u2212x+x sin\u00b2\u03b8+sin\u03b8 cos\u03b8\u2212sin\u03b8 cos\u03b8+x cos\u00b2\u03b8. Cancelling the opposite mixed products gives \u2212x\u00b3\u2212x+x(sin\u00b2\u03b8+cos\u00b2\u03b8). The source uses sin\u00b2\u03b8+cos\u00b2\u03b8=1, leaving \u2212x\u00b3\u2212x+x=\u2212x\u00b3. The final minus belongs to the whole cube. The source concludes that this determinant does not depend on \u03b8."
+      },
+      {
+        "second": 413,
+        "text": "The second determinant has rows (cos\u03b1 cos\u03b2, cos\u03b1 sin\u03b2, \u2212sin\u03b1), (\u2212sin\u03b2, cos\u03b2, 0), and (sin\u03b1 cos\u03b2, sin\u03b1 sin\u03b2, cos\u03b1). Products within one entry are not separate columns. Its first-row expansion is (cos\u03b1 cos\u03b2)(cos\u03b1 cos\u03b2\u22120)\u2212(cos\u03b1 sin\u03b2)(\u2212cos\u03b1 sin\u03b2\u22120)+(\u2212sin\u03b1)(\u2212sin\u03b1 sin\u00b2\u03b2\u2212sin\u03b1 cos\u00b2\u03b2). The displayed grouping becomes cos\u00b2\u03b1(cos\u00b2\u03b2+sin\u00b2\u03b2)+sin\u00b2\u03b1(sin\u00b2\u03b2+cos\u00b2\u03b2), then cos\u00b2\u03b1+sin\u00b2\u03b1=1. The squares apply to the individual sine or cosine factors. The source concludes the determinant is independent of both \u03b1 and \u03b2."
+      }
+    ],
+    "reason": "Read all fourteen complete unchanged English windows covering414.1046875seconds. Independently checked opening source audio as English. Inspected spread frames and full85/210/345/413 boards. Separate board notes preserve both determinant row groupings, cofactor signs, subtracting negatives, squared trigonometric factors, cancellations and final results. Raw unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 85,
+      "text": "The first determinant has rows (x, sin\u03b8, cos\u03b8), (\u2212sin\u03b8, \u2212x, 1), and (cos\u03b8, 1, x). The first-row cofactor signs are +, \u2212, +. The displayed expansion is x(\u2212x\u00b2\u22121)\u2212sin\u03b8[x(\u2212sin\u03b8)\u2212cos\u03b8]+cos\u03b8[(\u2212sin\u03b8)\u2212(\u2212x)cos\u03b8]. Keep each complete minor inside its brackets: the middle cofactor has an outer minus sign, and the last minor subtracts a negative product."
+    },
+    {
+      "second": 210,
+      "text": "The first example then displays \u2212x\u00b3\u2212x+x sin\u00b2\u03b8+sin\u03b8 cos\u03b8\u2212sin\u03b8 cos\u03b8+x cos\u00b2\u03b8. Cancelling the opposite mixed products gives \u2212x\u00b3\u2212x+x(sin\u00b2\u03b8+cos\u00b2\u03b8). The source uses sin\u00b2\u03b8+cos\u00b2\u03b8=1, leaving \u2212x\u00b3\u2212x+x=\u2212x\u00b3. The final minus belongs to the whole cube. The source concludes that this determinant does not depend on \u03b8."
+    },
+    {
+      "second": 413,
+      "text": "The second determinant has rows (cos\u03b1 cos\u03b2, cos\u03b1 sin\u03b2, \u2212sin\u03b1), (\u2212sin\u03b2, cos\u03b2, 0), and (sin\u03b1 cos\u03b2, sin\u03b1 sin\u03b2, cos\u03b1). Products within one entry are not separate columns. Its first-row expansion is (cos\u03b1 cos\u03b2)(cos\u03b1 cos\u03b2\u22120)\u2212(cos\u03b1 sin\u03b2)(\u2212cos\u03b1 sin\u03b2\u22120)+(\u2212sin\u03b1)(\u2212sin\u03b1 sin\u00b2\u03b2\u2212sin\u03b1 cos\u00b2\u03b2). The displayed grouping becomes cos\u00b2\u03b1(cos\u00b2\u03b2+sin\u00b2\u03b2)+sin\u00b2\u03b1(sin\u00b2\u03b2+cos\u00b2\u03b2), then cos\u00b2\u03b1+sin\u00b2\u03b1=1. The squares apply to the individual sine or cosine factors. The source concludes the determinant is independent of both \u03b1 and \u03b2."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "afae2bc0dcd1c751156d83308006ec2da4610edf0c6eed952401caa77fbfa50a"
+  }
+}

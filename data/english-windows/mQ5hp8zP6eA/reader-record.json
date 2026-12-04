@@ -1,0 +1,256 @@
+{
+  "id": "mQ5hp8zP6eA",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:probability-ncert-new/x6f66cbee9a2f805b:properties-of-conditional-probability/v/conditional-probability-other-scenarios",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/mQ5hp8zP6eA.mp4/mQ5hp8zP6eA.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T07:44:12.186045+00:00",
+  "audioDuration": 322.8270625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 30095,
+      "text": "10 cards numbered 1 to 10 are placed in a box, mixed up thoroughly, and then one card is drawn randomly. If it is known that the number on the card is more than 3, what is the probability that it is an even number? Pause the video, give this a try. Okay, let's do this together. Let A be the event that the number on the card drawn is even. And let B be the event that the number on the card drawn is greater than 3. We want to figure out the probability of A given B. Let's look at sample space first the sample space is 1 to 10."
+    },
+    {
+      "startTime": 30095,
+      "endTime": 60172,
+      "text": "all 10 numbers. A is the number of the card drawn is even. So A is 2, 4, 6, 8 and 10. B is the number of the card drawn is greater than 3. So B is 4, 5, 6, 7, 8, 9, 10. A intersection B is when the number of the card is more than 3 and it is even. So that's 4, 6, 8 and 10. Let's write down the probabilities. Probability of A is 5 by 10. Probability of B is 7 by 10 and probability of A intersection B"
+    },
+    {
+      "startTime": 60172,
+      "endTime": 90545,
+      "text": "is 4 by 10. We want to figure out probability of A given B. That's probability of A intersection B by probability of B. That's 4 by 10 by 7 by 10. That's 4 by 7. Now, another way to think about this is we know that the number on the card is more than 3. So it's one of these numbers 4, 5, 6, 7, 8, 9, and 10. One of these seven numbers. And we want to figure out the probability that the number is even. So how many even numbers do we have? We have 4, 6, 8, and 10. We have four such numbers"
+    },
+    {
+      "startTime": 90545,
+      "endTime": 120105,
+      "text": "So the probability is 4 even numbers divided by 7 total numbers. That's 4 by 7. Let's try one more. In a school, there are 1000 students, out of which 430 are girls. It is known that out of 430, 10% of these girls study in class 12. Now, what is the probability that the student chosen randomly studies in class 12, given that the chosen student is a girl? Pause the video. Try this out. Okay."
+    },
+    {
+      "startTime": 120105,
+      "endTime": 148608,
+      "text": "Let's do this together. Let F be the event that the chosen student is a girl. We have 430 girls out of 1000 students. So probability of F is 430 by 1000. That's 0.43. Let E be the event that the student is in class 12th. Now we need E intersection F. This means we need students who are in class 12th and are girls. How many such students are there? We have 430 girls and 10% of these girls are in class 12th. So we have a total of"
+    },
+    {
+      "startTime": 148608,
+      "endTime": 179505,
+      "text": "43 girls who are in class 12. So probability of E intersection F, this means that the chosen student is a girl and is from class 12 is going to be 43 by 1000. That's going to be 0.043. We want to figure out that the student chosen randomly is in class 12, given that the chosen student is a girl. This means we want to figure out the probability of E given F. That's going to be probability of E intersection F by probability of F. That's going to be 0.043 by 0.43."
+    },
+    {
+      "startTime": 179505,
+      "endTime": 209137,
+      "text": "that's going to be 0.1 or 10%. Now, another way to think about this is 10% of the girls, 10% of all the girls studying class 12. Let's only focus on the girls. If 10% of them are in class 12, this means if a girl is chosen randomly, there's a 10% chance that that particular girl is from class 12. And that's how you'll get the probability as 0.1. Let's try one last problem. An instructor has a question bank consisting of"
+    },
+    {
+      "startTime": 209137,
+      "endTime": 240502,
+      "text": "300 easy true/false questions, 200 difficult true/false questions, 500 easy MCQs and 400 difficult MCQs. If a question is selected at random from the question bank, what is the probability that it will be an easy question given that it is an MCQ? Pause the video. Try this out. Okay. Alright. Let's do this together. Let E be the event that we have an easy question and let F be the event that we have an MCQ. Let's figure out the probabilities."
+    },
+    {
+      "startTime": 240502,
+      "endTime": 271547,
+      "text": "probability of e this means getting an easy question that's going to be let's see how many easy questions we have we have 300 easy true false questions and 500 easy mcqs so 3 plus 5 is 8 800 easy questions divided by 3 plus 2 5 plus 5 10 plus 4 1400 total questions so that's 8 by 14 what's probability of f what's the probability that we get an mcq so how many mcqs do we have we have 500 plus 400 that's 900 mcqs out of 1400 total questions"
+    },
+    {
+      "startTime": 271547,
+      "endTime": 299402,
+      "text": "That's 9 by 14. And what's the intersection? What's the probability that we have an easy MCQ? That's 500 by 1400. That's going to be 5 by 14. So the probability of E given F, probability that we have an easy question given that we have an MCQ, is probability of E intersection F by probability of F. That's going to be 5 by 14 by 9 by 14 or 5 by 9. Now, another way to think about this is..."
+    },
+    {
+      "startTime": 299402,
+      "endTime": 322827,
+      "text": "Of the 900 total MCQs, we have 500 easy MCQs. So if we know that we have selected an MCQ, this means we are looking at this lot of 900 questions. Of this lot, 500 of them are easy. This means the probability that we have an easy question, given that we have an MCQ, is going to be 500 by 900 or 5 by 9. That's the probability."
+    }
+  ],
+  "manifestSha256": "fa72c6736df947797126e575c61a153ccdb045b726320b77965a98e41a1726e5",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "bb24ea12558b2dae7996555b9941daff42b8887624c4f14cb6024384b53e1aef",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "8ccb595e0473d4edbab28eba65e07c1082d9a06268a1b8d36289980ca4542bef",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "abceb9294bb3baa2ca29cb1f52084fab769d843f7c7ae6099416985e1e6adace"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "dc2480c5c3bc580c2c8d57d79e20b226f226ef0d1e50ed6095c175aafadd5147",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "909163f1820e3282c42a8e30279be0fb31179cbfa91822a356b15911c9eee9da"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "b8a0cc97e4f8016222311577c59aa0ec7db5264115bd2d29b1e69a86be871aa1",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "b63c6af780ea4c9b2ca1c0cd34dc49a933b409d6331d7996edf24d82246efa17"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "e2f88969583218445da4af1a61894c836cd82e58530d2bd277c339e362906905",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "5643509fc2ecd7c0d7de198bd4ad472d1192c682556dd56ea9e77837a4298736"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "6fe3113b38051ac70f5c1aaca200e008aca0d39568e7e96898720a9134520700",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "61a4deefcdd153c46c22dccb8a581bf7c0bf139f448cb2a1ca71d5af4049962e"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "bc17284bbc8442c8c81eba0f665b2c49120748d596cfe490b671d12aab119146",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "12ea583b631b6a48b57e5eef0d474da86243e6bbf5d07bbac5f1ac8fbf0723ea"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "cb64f98ec0d368f01ad8ee81107cc08fc9c2635f521e9e632ddf476576663d5b",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "7c7060f6ccedbb1832ce4e1fcbe6234c4ca20a867ec8f797343a523a45fc222c"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "26f7a5cf05c60c7e3d79defe43ee8f6b57b47007d2e71af1522ac2c9c38f68e1",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "12b343ac7a5696752dadb4bf6f69739f970dfc7ed8cd10ff7dcaf192b0572021"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "779e002d3c2a4402097d1865a5b6181a6d68a07a9046669af6cb04badd2e880d",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "938676354fe634cffadab5f885003bddc5fd1bbf37ff1bfa0c1d5b3074bcc2e5"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "282f2c2659bfb6d9b3c88cd7c557c7b7847218324e4b71473f03fab22780dd62",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "95044cd0bcb62ce78920a203527952e1a32df9b81fd4d8b3f8839088e30836a4"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "90bff795338745269347a50832ee37e8211402a40c46b81287142d289203e274",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "8435b728cfcd88a0454bb07ea742744be79f90ac6297a04e3fcb34fd65dfeff5"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "mQ5hp8zP6eA",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/mQ5hp8zP6eA.mp4/mQ5hp8zP6eA.mp4",
+    "sourceVideoSha256": "bef3237b61cc170842c60f2a06176bf2905ea1b79b729eddfd55adf7c86100fb",
+    "checkedAt": "2026-11-24T07:44:12.173995+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "8ccb595e0473d4edbab28eba65e07c1082d9a06268a1b8d36289980ca4542bef",
+      "local-chunk-001.json": "dc2480c5c3bc580c2c8d57d79e20b226f226ef0d1e50ed6095c175aafadd5147",
+      "local-chunk-002.json": "b8a0cc97e4f8016222311577c59aa0ec7db5264115bd2d29b1e69a86be871aa1",
+      "local-chunk-003.json": "e2f88969583218445da4af1a61894c836cd82e58530d2bd277c339e362906905",
+      "local-chunk-004.json": "6fe3113b38051ac70f5c1aaca200e008aca0d39568e7e96898720a9134520700",
+      "local-chunk-005.json": "bc17284bbc8442c8c81eba0f665b2c49120748d596cfe490b671d12aab119146",
+      "local-chunk-006.json": "cb64f98ec0d368f01ad8ee81107cc08fc9c2635f521e9e632ddf476576663d5b",
+      "local-chunk-007.json": "26f7a5cf05c60c7e3d79defe43ee8f6b57b47007d2e71af1522ac2c9c38f68e1",
+      "local-chunk-008.json": "779e002d3c2a4402097d1865a5b6181a6d68a07a9046669af6cb04badd2e880d",
+      "local-chunk-009.json": "282f2c2659bfb6d9b3c88cd7c557c7b7847218324e4b71473f03fab22780dd62",
+      "local-chunk-010.json": "90bff795338745269347a50832ee37e8211402a40c46b81287142d289203e274"
+    },
+    "retainedTextSha256": "8238eeb25c63434d162d71123e980f7f4a05244d64aed0ce20326fce65d46d49",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "566bfa23994c47193fd368951d15d6a2a88d1c9e989d3136a9559786e8cf212a"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "20ba94c35eb7a51eb8dddf15113b530d09f433b7fa9f8138ec1035a1d696494a"
+      },
+      {
+        "second": 85,
+        "file": "review-85.png",
+        "sha256": "55a8006c696c2ae60cba728e20312cdd807abf4797d6b9c242ea81a0ddcae872"
+      },
+      {
+        "second": 100,
+        "file": "review-100.png",
+        "sha256": "1c079ed5817399bd3f40365aedc7f248f076da59989c6d6bcd0650ce36f46ec5"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "d8703888364e3cb19bdc0e466e306b2f4b6aaa55b9093de7640f09b05b47dd50"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "7f12b3d53be5b4ab6aa38fb5dcc2435396a62430acbeb1c572943b22a556ce3c"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "504e181bc3832e54e888ae827af4c67ae9fa01d8a4ef68715163c3d85d4cd07c"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "032f476a20e763dd0c4a3d04ba2a484f3e55efc664a8167810e43e45162999a4"
+      },
+      {
+        "second": 321,
+        "file": "review-321.png",
+        "sha256": "5f90d098bc77a775b42358009a9f73d46576e1cd44b7453d69f98b3eba796f64"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 85,
+        "text": "The board lists A = {2, 4, 6, 8, 10}, B = {4, 5, 6, 7, 8, 9, 10}, and A \u2229 B = {4, 6, 8, 10}. Its conditional-probability line is P(A | B) = P(A \u2229 B)/P(B) = (4/10)/(7/10) = 4/7. The parentheses make the two levels of fraction bars explicit, separately from the unchanged raw words."
+      },
+      {
+        "second": 180,
+        "text": "For the school example the board writes P(F) = 430/1000 = 0.43, P(E \u2229 F) = 43/1000 = 0.043, and P(E | F) = P(E \u2229 F)/P(F) = 0.043/0.43 = 0.1. These are the visible intersection and conditional-probability symbols, not a replacement for the generated transcript."
+      },
+      {
+        "second": 321,
+        "text": "The question-bank board defines E as getting an easy question and F as getting an MCQ. It writes P(E) = 800/1400 = 8/14, P(F) = 900/1400 = 9/14, and P(E \u2229 F) = 500/1400 = 5/14. The final line is P(E | F) = P(E \u2229 F)/P(F) = (5/14)/(9/14) = 5/9. This separate source-board note preserves the nested fraction grouping while raw recognition remains unchanged."
+      }
+    ],
+    "reason": "Read all eleven complete English outputs covering322.8270625seconds. Full opening independently checked as English. Inspected seven spread frames and full85/100/180/321sec boards. Separate notes record set/intersection notation, decimals and nested conditional fractions; raw recognition unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 85,
+      "text": "The board lists A = {2, 4, 6, 8, 10}, B = {4, 5, 6, 7, 8, 9, 10}, and A \u2229 B = {4, 6, 8, 10}. Its conditional-probability line is P(A | B) = P(A \u2229 B)/P(B) = (4/10)/(7/10) = 4/7. The parentheses make the two levels of fraction bars explicit, separately from the unchanged raw words."
+    },
+    {
+      "second": 180,
+      "text": "For the school example the board writes P(F) = 430/1000 = 0.43, P(E \u2229 F) = 43/1000 = 0.043, and P(E | F) = P(E \u2229 F)/P(F) = 0.043/0.43 = 0.1. These are the visible intersection and conditional-probability symbols, not a replacement for the generated transcript."
+    },
+    {
+      "second": 321,
+      "text": "The question-bank board defines E as getting an easy question and F as getting an MCQ. It writes P(E) = 800/1400 = 8/14, P(F) = 900/1400 = 9/14, and P(E \u2229 F) = 500/1400 = 5/14. The final line is P(E | F) = P(E \u2229 F)/P(F) = (5/14)/(9/14) = 5/9. This separate source-board note preserves the nested fraction grouping while raw recognition remains unchanged."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "8238eeb25c63434d162d71123e980f7f4a05244d64aed0ce20326fce65d46d49"
+  }
+}

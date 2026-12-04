@@ -1,0 +1,212 @@
+{
+  "id": "-V9I6KmrHrk",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/grade-4-science-pakistan-national-curriculum/xd6642c7f392cd435:forms-of-energy-and-energy-transfer/xd6642c7f392cd435:heat/v/measuring-temperature-tools-and-units",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-V9I6KmrHrk.mp4/-V9I6KmrHrk.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T06:09:45.022453+00:00",
+  "audioDuration": 138.2748125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 29858,
+      "text": "How we measure temperature, tools and units. Hello everyone. Have you ever wondered how we know if something is hot, warm or cold? We use temperature to measure this. Today we'll learn how temperature is measured and the units we use. Let's first understand what is temperature. Temperature tells us how hot or cold something is. We measure temperature using a tool called thermometer."
+    },
+    {
+      "startTime": 29858,
+      "endTime": 57959,
+      "text": "So, a quick question. Where have you seen a thermometer being used? Correct. At home, in hospitals, or in science class. If you guessed anything similar, that's also correct. Let's look at thermometers. How we measure temperature. Thermometers help us measure temperature accurately. There are different types. Clinical thermometers for measuring body temperature."
+    },
+    {
+      "startTime": 57959,
+      "endTime": 89912,
+      "text": "Room or laboratory thermometers for measuring air or water temperature. Modern digital thermometers show the temperature on a screen. Let's look at units of temperature. Temperature is measured in different units. The most common units are Celsius and Fahrenheit. In most science classes and in daily life, in many countries we use Celsius. For example, water freezes at zero degrees Celsius and boils at 100 degrees Celsius."
+    },
+    {
+      "startTime": 89912,
+      "endTime": 120023,
+      "text": "So, a question. Which unit of temperature do you usually see around you? Correct. Celsius or Fahrenheit? If you guessed either one, that's also correct. Now finally, let's see how to read a thermometer. To read a thermometer, check where the line or the number stops. If using a digital thermometer, simply read the number on the screen. Always handle thermometers carefully."
+    },
+    {
+      "startTime": 120023,
+      "endTime": 138275,
+      "text": "especially glass ones let's recap temperature tells us how hot or cold something is we measure temperature using thermometers the common units are celsius and fahrenheit knowing how to measure temperature helps us in science and daily life"
+    }
+  ],
+  "manifestSha256": "e69083ef5fcbc6b1467208b5c6c15236f562172a0b75f60320c58ebc5170520c",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "46d5eefd393219ac68cbbbdf9ea5d94014805b84e9847919c081e82fb36a41f4",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "bd5b3dd703f14ddf6bed76ed1dfd6d23081421ba6a7d4352c41580537309c043",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "3296dfe685ff625bf662105c5ac54b00853a0d306ac5bee32ecb6c8233cac4af"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "6b766c1f634716756885277f1384e540d9b51f461c14eb261bf4d7fa5ecd7c0c",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "089795e8008c7ef5b45afee1222dfc0acaa4a77e91e054401edf77b649f1156b"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "fa8df96ad6d54a7fc29f4d4b883c5d31bf82ede31cf0352e4d050570ea19f785",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "293b2490b2ae060197358e18959d5306b0a035fad8f5357403449e2adb39eb3b"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "db7cdad5259aeae74831e9f2ed1bfcc2a51020cb4aa3e8cd60642af4c92fa4c7",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "f436d19611e419193dd1b9b90a3a4271bac6f2bf9d22f178c733d77e10befd38"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "fee3a2ab89849750bcd76c21201d060ce76941e9f5773f35c35c084fe26865a7",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "f2b0f7d4adec26bf1e36a7344c0cdff0d3ecf6eb0bb50c32310b5e632e2ec323"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-V9I6KmrHrk",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-V9I6KmrHrk.mp4/-V9I6KmrHrk.mp4",
+    "sourceVideoSha256": "df604d74fd74a2bdacc123deeacd8ec5957b10c04a51458bf65ad4635da445b4",
+    "checkedAt": "2026-11-25T06:09:45.014233+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "bd5b3dd703f14ddf6bed76ed1dfd6d23081421ba6a7d4352c41580537309c043",
+      "local-chunk-001.json": "6b766c1f634716756885277f1384e540d9b51f461c14eb261bf4d7fa5ecd7c0c",
+      "local-chunk-002.json": "fa8df96ad6d54a7fc29f4d4b883c5d31bf82ede31cf0352e4d050570ea19f785",
+      "local-chunk-003.json": "db7cdad5259aeae74831e9f2ed1bfcc2a51020cb4aa3e8cd60642af4c92fa4c7",
+      "local-chunk-004.json": "fee3a2ab89849750bcd76c21201d060ce76941e9f5773f35c35c084fe26865a7"
+    },
+    "retainedTextSha256": "521bbc083733f6c55f357a33873a772e0937196b2de4c9cfc7dda4348a5ea3fe",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "a54c1f90eb9351bf892f654ddcc7bd20eea078b45c83b7f45e312580a35829f9"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "fccb621a5376d65ec425a0fb18f417e21f37a4f2e266d75a133cf48949ae6771"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "c35402850a3f867c7c7b1258ede2c8988185775026c7857022df6853cf69c909"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "9ccf975b2415d450b41ae220db66a7053b5674e627ae4244206ae220943b7709"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "b28956e17dae93d031482fe6322cc5f4b38cb565d812c338b0f1bd14335091c0"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "b8dae37aaebd19040beb4645d8cdfc55b2637f6ae263a2acf435281899b8cd97"
+      },
+      {
+        "second": 70,
+        "file": "review-70.png",
+        "sha256": "523ff3489932737d126980983e95a6f6c326ada75702d2c61d34c8dfcb2cce29"
+      },
+      {
+        "second": 80,
+        "file": "review-80.png",
+        "sha256": "33f8113eaab88e11cb35a0047191b910bd052bf26e7f7b1b905cd40e22e43dca"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "e0b2d56243a72dcf8a27c4e8f4c4528ec65e7f46b07075bf0fadca50e85159c7"
+      },
+      {
+        "second": 100,
+        "file": "review-100.png",
+        "sha256": "a2df21f6c7d7351e14a63465dc723f19bb98ad164d2740cef7d475c68802d269"
+      },
+      {
+        "second": 110,
+        "file": "review-110.png",
+        "sha256": "650afa6b92f76aa7ff316af7072403335ffe9f407b7f4529ba773043208f4a0d"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "8a94e8b77e1d417d6deb165382bba1a5b93f667b95a88a92683a39575e03c6ca"
+      },
+      {
+        "second": 130,
+        "file": "review-130.png",
+        "sha256": "a9f2d0c0c0a2b9d6aabe148af0fc86f0408e0fabaa3ed28948e95684e31e4b70"
+      },
+      {
+        "second": 137,
+        "file": "review-137.png",
+        "sha256": "78eede23b54fb1833d7dbe6c58b6267129b0958199bd007c7294cfc4d2c091ec"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 30,
+        "text": "The source labels the handheld digital instrument as a thermometer."
+      },
+      {
+        "second": 60,
+        "text": "The source heading identifies room or laboratory thermometers. The following examples distinguish the setting of use from a digital screen that displays the reading."
+      },
+      {
+        "second": 100,
+        "text": "The source answer names Celsius or Fahrenheit as temperature units. Either is accepted in the recording when the question asks which unit the viewer sees around them."
+      },
+      {
+        "second": 110,
+        "text": "The source shows a marked liquid-column thermometer for the instruction to locate the line on the scale. The following digital examples show the reading on a screen."
+      }
+    ],
+    "reason": "All five unchanged English decoder windows read. Independent opening confirms English. Fourteen spread source frames inspected,including labeled thermometer,settings,room and laboratory tools,units question,marked scale and digital screens. Existing source-board notes clarify visual references without raw-text editing."
+  },
+  "boardCorrections": [
+    {
+      "second": 30,
+      "text": "The source labels the handheld digital instrument as a thermometer."
+    },
+    {
+      "second": 60,
+      "text": "The source heading identifies room or laboratory thermometers. The following examples distinguish the setting of use from a digital screen that displays the reading."
+    },
+    {
+      "second": 100,
+      "text": "The source answer names Celsius or Fahrenheit as temperature units. Either is accepted in the recording when the question asks which unit the viewer sees around them."
+    },
+    {
+      "second": 110,
+      "text": "The source shows a marked liquid-column thermometer for the instruction to locate the line on the scale. The following digital examples show the reading on a screen."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "521bbc083733f6c55f357a33873a772e0937196b2de4c9cfc7dda4348a5ea3fe"
+  }
+}

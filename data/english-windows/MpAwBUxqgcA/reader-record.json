@@ -1,0 +1,179 @@
+{
+  "id": "MpAwBUxqgcA",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/in-in-class11th-physics/in-in-11th-physics-waves/in-in-11th-physics-sound-topic/v/relative-speed-of-sound-in-solids-liquids-and-gases-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/MpAwBUxqgcA.mp4/MpAwBUxqgcA.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-27T21:30:42.061868+00:00",
+  "audioDuration": 191.7013125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60774,
+      "text": "To change the speed of sound, you have to change the properties of the medium that sound wave is travelling through. There's two main factors about a medium that will determine the speed of the sound wave through that medium. One is the stiffness of the medium or how rigid it is. The stiffer the medium, the faster the sound waves will travel through it. This is because in a stiff material, each molecule is more interconnected to the other molecules around it. So any disturbance gets transmitted faster down the line. The other factor that determines the speed of a sound wave is the density of the medium. The more dense the medium, the slower the sound wave will travel through it. This makes sense because if a material is more massive, it has more inertia and therefore it's more sluggish to changes in movement or oscillations. These two factors are taken into account with this formula. V is the speed of sound. Capital B is called the bulk modulus of the material. The bulk modulus is the official way physicists measure."
+    },
+    {
+      "startTime": 60774,
+      "endTime": 118982,
+      "text": "how stiff a material is. The bulk modulus has units of pascals because it's measuring how much pressure is required to compress the material by a certain amount. Stiff, rigid materials like metal would have a large bulk modulus. More compressible materials like marshmallows would have a smaller bulk modulus. Rho is the density of the material since density is the mass per volume, the density gives you an idea of how massive a certain portion of the material would be. For example, let's consider a metal like iron. Iron is definitely more rigid and stiff than air, so it has a much larger bulk modulus than air. This would tend to make sound waves travel faster through iron than it does through air. But iron also has a much higher density than air, which would tend to make sound waves travel slower through it. So which is it? Does sound travel faster though iron or slower? Well, it turns out that the higher stiffness of iron more than compensates for the increased density and the speed of sound through iron."
+    },
+    {
+      "startTime": 118982,
+      "endTime": 178805,
+      "text": "is about 14 times faster than through air. This means that if you were to place one ear on a railroad track and someone far away struck the same railroad track with a hammer, you should hear the noise 14 times faster in the ear placed on the track compared to the ear just listening through the air. In fact, the larger bulk modulus of more rigid materials usually compensates for any larger densities. Because of this fact, the speed of sound is almost always faster through solids than it is through liquids and faster through liquids than it is through gases because solids are more rigid than liquids and liquids are more rigid than gases. Density is important in some aspects too though. For instance, if you heat up the air that a sound wave is traveling through, the density of the air decreases. This explains why sound travels faster through hotter air compared to colder air. The speed of sound at 20 degrees celsius is about 343 meters per second but the speed of sound at zero degrees celsius is only about 331 meters per second. Remember,"
+    },
+    {
+      "startTime": 178805,
+      "endTime": 191701,
+      "text": "The only way to change the speed of sound is to change the properties of the medium it's traveling in, and the speed of sound is typically faster through solids than it is through liquids and faster through liquids than it is through gases."
+    }
+  ],
+  "manifestSha256": "ab3f88ff4b2f066a7635cbd3ee0e9f5830bb7ca9bbcc8d61c80e370f608ea070",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "d2ad34f3ecb5ce9b84d79f4084d8676f48bffa1fb3e2208b0671782e030e2078",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "90df5ded22339fa938eeffe3c9715ad679c3279afa95405630812aa32fa6e56d",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "298d26423064d53156e7b1550d17cc4ce0fef267972c0a4222e344c72b84537c",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "7e62764130d0c0226a1108b9af7985a66b8a5b38f6782c3836883fa0d7ea4cfa",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "3458d4e916fb987ae793bbf350207ba3b2c666dbaf68940721f802e92e896f46",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "e3bc6e9fc2129dcc6f5dc8a6705300d662dfd54530d485a3c3dcf51332ea6525",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "701975ef8787180e9597a6af27a5af0ee4133cb6a48a67333536fda37abba7a6",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-003.json",
+        "rawSha256": "b8f75cc83d35cb495eb9a47df108acdc2600eb851d879a5aae9435f622ab662c",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "f4556e1649c01ee1013ed198c7c6bab6d5f58658d8a8aba34f21d74d401a157a",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "MpAwBUxqgcA",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/MpAwBUxqgcA.mp4/MpAwBUxqgcA.mp4",
+    "sourceVideoSha256": "884c23b58f3fbd68c829b934c204a776cd8d5e1c51f37245f91e8f3bfcbb5011",
+    "checkedAt": "2026-11-27T21:30:42.060116+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "90df5ded22339fa938eeffe3c9715ad679c3279afa95405630812aa32fa6e56d",
+      "medium-chunk-001.json": "7e62764130d0c0226a1108b9af7985a66b8a5b38f6782c3836883fa0d7ea4cfa",
+      "medium-chunk-002.json": "e3bc6e9fc2129dcc6f5dc8a6705300d662dfd54530d485a3c3dcf51332ea6525",
+      "medium-chunk-003.json": "b8f75cc83d35cb495eb9a47df108acdc2600eb851d879a5aae9435f622ab662c"
+    },
+    "retainedTextSha256": "016de4349cc8aa56cdf739383887bba9ccf062afbeeb334af90f625a8f05e974",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-001.png",
+        "sha256": "9de1836f189d0e92c1f34fc736bb5988d0bd130352e310c487d3b5615aef7d95"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "f601a21282ff3589f458d86d96b8a1ee8e06f71687ea038f1493c19f5432700b"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "f3f7251bd0aa9da652426b6678edeb7f20fe60b63ef784eb48d619d4defbe3ce"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "b8ede65ec43352aef7bcb6d7d0216f068f042574acea7ddd92f0c0cfad168727"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "ce7005b5d86cdaee3b5512cdb8cd5c1748b27e70289415dc6e3c2c0dc6f5d9a8"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "3edf4de7f83628030d68af9190b7500e5b5cc53e9423bff14bc8124dc598075b"
+      },
+      {
+        "second": 143,
+        "file": "review-143.png",
+        "sha256": "60b16a3adcd76754189a492b67785067d0c76dc63a17c141d5ae6bf853304f63"
+      },
+      {
+        "second": 167,
+        "file": "review-167.png",
+        "sha256": "c2e596ec7fa01d47307c04f2e5c02cb78d403352aff32ea649880d7b6faefa11"
+      },
+      {
+        "second": 191,
+        "file": "review-191.png",
+        "sha256": "d28b571705ef10237daf77a10cf884473f5ed426f115f1f03d23479b1b933d14"
+      }
+    ],
+    "reason": "All four full source audio windows, nine frames and fullsize167 reviewed. Four unchanged medium windows preserve the complete explanation, units, formula references and numerical examples. Source wording retained; attributed note separates source examples from practical instruction. Parent editorial decision Nov28 03:00:00 permits this treatment. All boundaries detected silence. No patches.",
+    "sourceConflictNote": {
+      "attributionOnly": true,
+      "noChoiceMade": true,
+      "summary": "These notes attribute examples and assumptions to the recording. The automatic audio text is unchanged. Do not try the railroad-track example.",
+      "statements": [
+        {
+          "second": 120,
+          "text": "The recording compares sound traveling through iron with sound traveling through air using an ear-on-a-railroad-track example. This is a description in the source, not an activity to try. Keep off railroad tracks."
+        },
+        {
+          "second": 167,
+          "text": "The recording relates warmer air, lower density and faster sound, and gives about 343 meters per second at 20 degrees Celsius and 331 at zero degrees Celsius. This note attributes that explanation and those values to the recording without independently validating or broadening them."
+        }
+      ]
+    }
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "016de4349cc8aa56cdf739383887bba9ccf062afbeeb334af90f625a8f05e974"
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "noChoiceMade": true,
+    "summary": "These notes attribute examples and assumptions to the recording. The automatic audio text is unchanged. Do not try the railroad-track example.",
+    "statements": [
+      {
+        "second": 120,
+        "text": "The recording compares sound traveling through iron with sound traveling through air using an ear-on-a-railroad-track example. This is a description in the source, not an activity to try. Keep off railroad tracks."
+      },
+      {
+        "second": 167,
+        "text": "The recording relates warmer air, lower density and faster sound, and gives about 343 meters per second at 20 degrees Celsius and 331 at zero degrees Celsius. This note attributes that explanation and those values to the recording without independently validating or broadening them."
+      }
+    ]
+  }
+}

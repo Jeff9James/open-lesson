@@ -1,0 +1,297 @@
+{
+  "id": "8m9CSg2N8jM",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-12-tg-bridge-course/x3712c6d155b79f17:limits-and-continuity/x3712c6d155b79f17:continuity/v/continuity-of-composite-functions",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/8m9CSg2N8jM.mp4/8m9CSg2N8jM.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T20:29:35.651581+00:00",
+  "audioDuration": 407.9049375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 29681,
+      "text": "In this video, we're going to talk about continuity of composite functions. Let's take an example. Let's say we have this function y equals to x squared. It's an upward parabola. This is continuous throughout. And let's say we have a different function y equals to sin x. This is also continuous throughout. Now let's say we form a third function that looks like this. This is y equals to sin of x squared. x squared is the inner function. Sin x is the outer function."
+    },
+    {
+      "startTime": 29681,
+      "endTime": 59604,
+      "text": "What's happening here is, the input talks to x^2, we get some output, that output talks to sin x and then we get the final output. What's happening here is, these two functions are continuous throughout, they are forever continuous. This is making this composite function also continuous throughout. And we can generalize this, if we have two functions gx and fx and both of them are continuous, then their composite function f is also continuous."
+    },
+    {
+      "startTime": 59604,
+      "endTime": 90406,
+      "text": "Let's break this down. Okay. We have y equals to x squared. Let's look at it at a point x equals to 2. Now we can see that this function is continuous at x equals to 2. It is. Because the left hand limit and right hand limit are approaching 4, which is the output. Awesome. Now we look at the other function, sine of x. This is the graph. Let's check the continuity of sine x at x equals to 4. Why are we doing x equals to 4? because four is what we're getting."
+    },
+    {
+      "startTime": 90406,
+      "endTime": 120473,
+      "text": "as an output from y equals to x square. This blue function is spitting out 4 which is being absorbed by this red function. So let's check the continuity at 4 and we can see that sin x is actually continuous at 4. So this is working for us and this is working for us which means we can say that sin of x square is continuous at x equals to 2. Because here two things are happening. The input talks to the blue function. This is continuous."
+    },
+    {
+      "startTime": 120473,
+      "endTime": 150457,
+      "text": "which means we're getting the result 4. And this 4 is talking to this function, red function. And this is also continuous, which is giving us the output of minus 0.7568. Now, because this blue function is continuous at 2, and because this red function is continuous at the output that we get when we put in x equals to 2 here, this green function is continuous at x equals to 2. We can generalize this. We can say that this works for a specific value, x equals to 2."
+    },
+    {
+      "startTime": 150457,
+      "endTime": 179406,
+      "text": "We can say that this works for a general value x equals to C if your function GX, which is continuous at C and we have a different function FX, which is continuous at G of C, which is the output that we get from G when we input C. So these two are connected. If this is true and this is true, then we can say that a composite function F of G of X where GX is the inner function and FX is the outer function, this will be continuous"
+    },
+    {
+      "startTime": 179406,
+      "endTime": 208815,
+      "text": "at x equals to C and as a special case, if this works for all the points in the domain, if GX is forever continuous is continuous throughout and FX is forever continuous, continuous throughout, then we don't have to look at a specific point. We can see that for all the points in the domain, their composite function F of G of X will be continuous throughout. Now we can use this result to prove the continuity of a lot of composite functions. Let's take a few examples."
+    },
+    {
+      "startTime": 208815,
+      "endTime": 240524,
+      "text": "Suppose we have this function fx equals to mod of 1 minus x plus mod of x. We have to show that this is a continuous function. The domain is x belongs to all real numbers. How can we do this? Pause the video, think about it. Okay. So let's break this down into two functions, an outer function and an inner function. The outer function is mod of x. So hx is equal to mod of x. What's happening inside this mod? Well, we have another function, which is 1 - x + mod of x."
+    },
+    {
+      "startTime": 240524,
+      "endTime": 269952,
+      "text": "So the output of that function is becoming the input of this outer function mod . So hx is this and gx is this. Are these two functions continuous? Let's check. gx is 1 minus x plus mod . So it's made up of these three functions. And we are adding and subtracting these functions. And here we have hx that's mod . In the previous videos we have proved that mod is a continuous function. And we have also seen that."
+    },
+    {
+      "startTime": 269952,
+      "endTime": 301470,
+      "text": "by algebra of continuous functions, adding and subtracting continuous functions give us continuous functions. So this means GX is also continuous. So this is continuous. This is continuous. Their composite function, this FX, this will also be continuous. And this is how we can prove the continuity of this function FX that's equal to mod of and within the mod, we have one minus X plus mod of X. Now let's use this for these four functions. So that f = cos is a continuous function."
+    },
+    {
+      "startTime": 301470,
+      "endTime": 329226,
+      "text": "mod of cos x is continuous, sin of mod of x is continuous, and mod of x minus mod of x plus 1 is a continuous function. Pause the video, figure out the inner and outer functions, figure out whether they are continuous or not. Okay, let's do this together. For this function, cos of x square, the outer function is cos x and the inner function is x square. So together they are forming cos of x of square."
+    },
+    {
+      "startTime": 329226,
+      "endTime": 359266,
+      "text": "g is cos x square. Now, individually, both of these functions are continuous. cos x is continuous and x square is continuous. So we can say that their composite function is also continuous. Let's take the next one. mod of cos of x. The outer function is mod x and the inner function is cos of x. Together, they're forming g of h of x. That's mod of cos of x. Now mod x is continuous and cos x is continuous"
+    },
+    {
+      "startTime": 359266,
+      "endTime": 389784,
+      "text": "which is making this composite function mod of cos of x continuous. Similarly, in the next one, we have the outer function as sine of x, and the inner function as mod of x. So g of h of x is sine of mod of x. Now sine x is continuous, and mod x is continuous, which makes this function continuous as well. What about the last one? Here, there is no outer or inner. Here, we are having algebra of continuous functions. We have more decks as a continuous function."
+    },
+    {
+      "startTime": 389784,
+      "endTime": 407905,
+      "text": "and mod of X plus one is a continuous function. Now, both of them are being subtracted. This minus this red minus blue. And by algebra of continuous functions, we can say that their difference is also a continuous function. And this is how we prove continuity of composite functions."
+    }
+  ],
+  "manifestSha256": "f92aab6bab0b57c331d9c663a3a62f972804dea78b9d5fc130aa1549c37f7ac2",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "f99c9a9894e3eff93201a34985d170e2ece659d8ea68a519504f020eae6cf409",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "15aedb0da35903043efd6ab263058ffcaa6c0971a7ebbda761c00458d0fc1797",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "ba12afb926e8a46e29ff3e9c6e7c8932dab5f8b207c5091fa9c25927127681ab"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "bcd5e70c9a748b5f3d62b78a6065431a888f37f153dbfa439d2f8ccfc2c523bc",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "9b612180a02bcc74718074f468ab834012993a5a3295f4a938a4e327b06061d9"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "1ac9fd2542a5b05b656048870403a73ceecf6f456cd686953aa3cc0c897a093e",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "961dd2287cdc3ade1519a3a695a976b463104f4c8c3084731513ca0960a35cff"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "c11fcdc917fc0c2ce1d4d4be9656ab0fdce54cc6f1c0ebc5e35cf57ce8d1e62d",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "832c0d5fe2d80b9aaae71331d2e6c75453a09ddc6d34f249b13a0a794e37ca02"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "0e00e8de3b4362979c68be1559740fd8a113212ccb475f2ac1da31ac65588b9a",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "a2fae1b9d6b8f8b606a96302bf927fe16b75e27087476d03760cbbe5a2c7deea"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "96423cd574620a574a0f4c079bbd739957c9054ebff92e6e44b2d031e309abfe",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "e14d813a315bc2fccedb6b705b4b912bba2299e3ae0f2e051928d6ab826d8a5a"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "73f4a07efbdf41ec200d4ec1218ed573ab98cbd3abc889f5e109bbba608afb4c",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "d1ebcc46f5f4c530747fc85fa9b9b32efe78d97a348c9c0924e4fa27cd837f49"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "429d3c481ba5a556db7e22d19e37208fc98fe9996b896b51b0cd61fabfca250a",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "7ea46f19286c4e46127a3206858c7bb3c206f5f62c8107c0165c368418f750c6"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "cb9b112993e3f2a5678c9626a4114ddc8968cea2d4f8d68d54fdfda27c90ce6f",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "321b7056af07af64250c8709c8e16c0123c8c8a2a63174ecca7bc3ee6e838dcb"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "cb32e938489f75d3b4c006d6d73381473134ea033f28b049f255f2b35815fea5",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "6d184adc6dfac741b7ee2e562e350e52e075c56b56f52d0732fba1861d9655b3"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "f9a150570d228591e43989ed9b22c531e89f65d13eca426d838f72a8c04df00e",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "2756b4f5eaf81cc502d66ec1abf0f5134464fef38c5b3fd5b2fb334bed218013"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "df4fd45624789dd39e7aa9e74a090fc713848d1dd8d334839d13c5639bd1959b",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "b80d25c261e678e915c7660b6dfd2a8f9aec3a4c142c30e7f116697b4b7e8acf"
+      },
+      {
+        "rawFile": "local-chunk-012.json",
+        "rawSha256": "1045c0544fbcef37c3f8a6149eb21af4cc7a8eb59260964c324bf6a5249a112b",
+        "audioFile": "chunk-012.wav",
+        "audioSha256": "3e343ceffaa89ec80979efe1be2b14ee7a53184e3b9af33727d6716d3c682595"
+      },
+      {
+        "rawFile": "local-chunk-013.json",
+        "rawSha256": "b899bf19dda63ff7f3dc5c8fa1953c72d8857beca28aba52c806d3c201b56411",
+        "audioFile": "chunk-013.wav",
+        "audioSha256": "ac6546b6c2165f10d202bbafd37c3d499a658ee22134586fb163b9e82d0b8283"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "8m9CSg2N8jM",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/8m9CSg2N8jM.mp4/8m9CSg2N8jM.mp4",
+    "sourceVideoSha256": "9d7244ed1f6a27bda6fc940ff90c9034b18bcd641314f79cbc905c84e55d62c7",
+    "checkedAt": "2026-11-24T20:29:35.468595+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "15aedb0da35903043efd6ab263058ffcaa6c0971a7ebbda761c00458d0fc1797",
+      "local-chunk-001.json": "bcd5e70c9a748b5f3d62b78a6065431a888f37f153dbfa439d2f8ccfc2c523bc",
+      "local-chunk-002.json": "1ac9fd2542a5b05b656048870403a73ceecf6f456cd686953aa3cc0c897a093e",
+      "local-chunk-003.json": "c11fcdc917fc0c2ce1d4d4be9656ab0fdce54cc6f1c0ebc5e35cf57ce8d1e62d",
+      "local-chunk-004.json": "0e00e8de3b4362979c68be1559740fd8a113212ccb475f2ac1da31ac65588b9a",
+      "local-chunk-005.json": "96423cd574620a574a0f4c079bbd739957c9054ebff92e6e44b2d031e309abfe",
+      "local-chunk-006.json": "73f4a07efbdf41ec200d4ec1218ed573ab98cbd3abc889f5e109bbba608afb4c",
+      "local-chunk-007.json": "429d3c481ba5a556db7e22d19e37208fc98fe9996b896b51b0cd61fabfca250a",
+      "local-chunk-008.json": "cb9b112993e3f2a5678c9626a4114ddc8968cea2d4f8d68d54fdfda27c90ce6f",
+      "local-chunk-009.json": "cb32e938489f75d3b4c006d6d73381473134ea033f28b049f255f2b35815fea5",
+      "local-chunk-010.json": "f9a150570d228591e43989ed9b22c531e89f65d13eca426d838f72a8c04df00e",
+      "local-chunk-011.json": "df4fd45624789dd39e7aa9e74a090fc713848d1dd8d334839d13c5639bd1959b",
+      "local-chunk-012.json": "1045c0544fbcef37c3f8a6149eb21af4cc7a8eb59260964c324bf6a5249a112b",
+      "local-chunk-013.json": "b899bf19dda63ff7f3dc5c8fa1953c72d8857beca28aba52c806d3c201b56411"
+    },
+    "retainedTextSha256": "0631fdb46a61a370e0194a1d280b01bd23bf44bf59a47ebb8574389b0eb8c580",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "7ca69cb4eba1c60b9070213b377d63f943638799dc6dda99da655f5081201111"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "86a1d4810102132621f11e709b80767205e8fbbe2e52e1daaf024bb23a726222"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "e395df09a722347851d7e0f02f55a56fa4880e43a568cdf5608df8a4fb5bbe13"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "f0c53f17599155a89091b88b9df863856e26f4ecb8e0c52c4f3fb4ab1f08951d"
+      },
+      {
+        "second": 205,
+        "file": "review-205.png",
+        "sha256": "f3312a22f622b06f93b512ca2b2faf1f670cacf7313655420690ac47468fb221"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "d8983a2ba4f01b2ae1a481268e39993d18d9338225bec8e9a65229d2bc31aa42"
+      },
+      {
+        "second": 285,
+        "file": "review-285.png",
+        "sha256": "0dc3cc1033ea9785fadd8d9ff708ceeb1c147c568402877d8b9609db7906db46"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "9fdd2d29831a3aa2f6e901be9e529c62c7032eabb9ea53f3cfea1108a5a5db46"
+      },
+      {
+        "second": 360,
+        "file": "review-360.png",
+        "sha256": "a76319f7852179966c9aee61ffa3edbb9bcdd417933ad1912e8590fd34a73641"
+      },
+      {
+        "second": 407,
+        "file": "review-407.png",
+        "sha256": "801ad72bf01d4eeaaaf19af91e8b08bd7b596261b5a04374d88aa80e8da15d2f"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 205,
+        "text": "The source composition is f(g(x)), not a product f\u00b7g\u00b7x. Its pointwise condition is that g is continuous at c and f is continuous at g(c); then f(g(x)) is continuous at c. In the example, g(x)=x\u00b2, f(x)=sin(x), c=2 and g(c)=4. Thus the source checks the outer function at 4, while the composite sin(x\u00b2) is checked at 2. The square belongs inside the sine, not outside it."
+      },
+      {
+        "second": 285,
+        "text": "Here the vertical bars mean absolute value, not a remainder operation. The source function is f(x)=|1\u2212x+|x|| for real x. It takes g(x)=1\u2212x+|x| as the inner function and h(x)=|x| as the outer function, giving f(x)=h(g(x)). The board labels both g and h continuous and uses algebra of continuous functions for 1\u2212x+|x|. Both outer bars surround the entire 1\u2212x+|x| expression."
+      },
+      {
+        "second": 407,
+        "text": "The four displayed practice functions are cos(x\u00b2), |cos(x)|, sin(|x|) and |x|\u2212|x+1|. For the first three, the board uses outer g and inner h: g=cos with h=x\u00b2; g=absolute value with h=cos; and g=sin with h=absolute value. Their compositions are g(h(x)). This relabels the inner and outer letters compared with the earlier f(g(x)) example; the operation order is unchanged. The final function subtracts |x+1| from |x|, with +1 inside the second absolute value. The source treats this last case as a difference of continuous functions rather than an inner/outer pair."
+      }
+    ],
+    "reason": "Read all fourteen complete unchanged English recognition windows covering the full audio. Independently checked opening source audio as English. Inspected spread frames and full205/285/407 boards. Separate notes preserve composition order, continuity point mapping, nested absolute-value grouping and all practice functions. Raw words unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 205,
+      "text": "The source composition is f(g(x)), not a product f\u00b7g\u00b7x. Its pointwise condition is that g is continuous at c and f is continuous at g(c); then f(g(x)) is continuous at c. In the example, g(x)=x\u00b2, f(x)=sin(x), c=2 and g(c)=4. Thus the source checks the outer function at 4, while the composite sin(x\u00b2) is checked at 2. The square belongs inside the sine, not outside it."
+    },
+    {
+      "second": 285,
+      "text": "Here the vertical bars mean absolute value, not a remainder operation. The source function is f(x)=|1\u2212x+|x|| for real x. It takes g(x)=1\u2212x+|x| as the inner function and h(x)=|x| as the outer function, giving f(x)=h(g(x)). The board labels both g and h continuous and uses algebra of continuous functions for 1\u2212x+|x|. Both outer bars surround the entire 1\u2212x+|x| expression."
+    },
+    {
+      "second": 407,
+      "text": "The four displayed practice functions are cos(x\u00b2), |cos(x)|, sin(|x|) and |x|\u2212|x+1|. For the first three, the board uses outer g and inner h: g=cos with h=x\u00b2; g=absolute value with h=cos; and g=sin with h=absolute value. Their compositions are g(h(x)). This relabels the inner and outer letters compared with the earlier f(g(x)) example; the operation order is unchanged. The final function subtracts |x+1| from |x|, with +1 inside the second absolute value. The source treats this last case as a difference of continuous functions rather than an inner/outer pair."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "0631fdb46a61a370e0194a1d280b01bd23bf44bf59a47ebb8574389b0eb8c580"
+  }
+}

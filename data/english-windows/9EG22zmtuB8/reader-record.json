@@ -1,0 +1,117 @@
+{
+  "id": "9EG22zmtuB8",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-7-bridge-course-mh/x0c1f424ff210aa1c:multiplication-and-division-of-fractions/x0c1f424ff210aa1c:converting-fraction-to-decimals/v/fraction-to-decimal-1125-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/9EG22zmtuB8.mp4/9EG22zmtuB8.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T17:46:13.980113+00:00",
+  "audioDuration": 90.325625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59255,
+      "text": "Let's see if we can write the fraction 11/25 or we could call 11/25 to see if we can write that as a decimal and we're going to round it to the nearest thousandths place. And so another way of viewing this is 11/25, this is the same thing as 11 divided by 25. So we can literally divide 25 into 11 and whatever we get, that is going to be the decimal representation of 11/25. And since we're going to go into the places less than the ones place, we're going to go into the tenths place, the hundredths place and the thousandths place. Let's add some zeros to this 11 right over here after the decimal, and now let's start to divide. 25 doesn't go into 1, 25 doesn't go into 11, 25 does go into 110. So 25 goes into 110 four times, four times 25 is 100. So it goes into it four times. Let's keep the decimal up here. So we'll write 0.4"
+    },
+    {
+      "startTime": 59255,
+      "endTime": 90326,
+      "text": "Four times 25 is 100. And now we can subtract 110 minus 100 is 10. And now we can bring down another zero. 25 goes into 100 exactly four times. Four times 25 is 100. And then you subtract and you get zero. So we actually didn't even have to round this one. This fraction is exactly 0.44. [BLANK_AUDIO]"
+    }
+  ],
+  "manifestSha256": "a09d573aa91abe5dadd8eed23b1533cbad5e800e076c2bfcde16f97a8cc1dccf",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "5770c7a93e6c05b1950f73a9b83afb81ee42f8de24930925904629fac6267650",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "bd4e7ecf9371e6d7244467a2c7ad653a0e7f5cccfaaad100859aa6ee475ce6a2",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "6d67064fb6b383bc584329241fa7f651edebd193098bfb59febe7e96058e8965"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "f503fd18f3fcef4bf440de4979891b18bca6048926e922807d86fa2b9ddc0eea",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "cd5f6952033277f17a1cebd2baa5100e5d455b1e8b15f887bf65a492accfd8c6"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "9EG22zmtuB8",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/9EG22zmtuB8.mp4/9EG22zmtuB8.mp4",
+    "sourceVideoSha256": "12986977232691b16e9ab917af5c44a1b6e8187585e9b7a9a14af880f1fb822d",
+    "checkedAt": "2026-11-26T17:46:13.978753+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "bd4e7ecf9371e6d7244467a2c7ad653a0e7f5cccfaaad100859aa6ee475ce6a2",
+      "medium-chunk-001.json": "f503fd18f3fcef4bf440de4979891b18bca6048926e922807d86fa2b9ddc0eea"
+    },
+    "retainedTextSha256": "1edec8f239244d1ca766aadb35423bcb25582a37c3b329d954946b6f906ee3aa",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "dec8578a6faa4e920555bd6b93945b405df30f50f1b016849562a4aa0f696864"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "6b96666a4e8f90f9b6754346c68714b9468156b60418cac4af7595032f653ae0"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "6a40f6c06d9d1b8a3fc5eb16905bd78168a70f128788cce70e8e67edc3ed3da0"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "1dcc7f128b5fd97eea3459e6cf8babd6a3e70801fc38877784a69ed9a37257b3"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "97d59de27a9d6dbc7c63487bd1c2ece87441454ab8710ae0cd7688b3729c0819"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "266fa357a60197e443ebb54d696f7346c77c7afbb468c38d3b023cafffd64186"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "d2df9ff49c01b6ce6e0a4d31083ae601e41f5c773c3614f501b574cb48a9c260"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "09fcac44d5c59ab4a4e573f1ef811bc77fa240c6217dbb126fb3839cd0f094fe"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "2f961d121dd52a52e2f60d4fb24eaffeb3663e2096b360bd6cff2653db22936a"
+      }
+    ],
+    "reason": "Both complete first-choice medium.en outputs read. Independent overlapping0\u201347 and45\u201390.326 audio covers full recording and59.255silence boundary. Nine spreadframes and full90 inspected. Division11by25,110minus100=10,bringdownzero,100minus100=0 and exact0.44 match board. Terminal BLANK_AUDIO decoder marker retained literally, not treated as speech. No replacement explanation or source-error claim."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "1edec8f239244d1ca766aadb35423bcb25582a37c3b329d954946b6f906ee3aa"
+  }
+}

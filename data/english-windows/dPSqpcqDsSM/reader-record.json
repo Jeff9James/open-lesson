@@ -1,0 +1,312 @@
+{
+  "id": "dPSqpcqDsSM",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:matrices-ncert-new/x6f66cbee9a2f805b:transpose-of-matrix/v/linear-algebra-transposes-of-sums-and-inverses-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/dPSqpcqDsSM.mp4/dPSqpcqDsSM.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T22:02:11.902479+00:00",
+  "audioDuration": 414.9333125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 30153,
+      "text": "Let's see if we can prove to ourselves some more reasonably interesting transpose properties. So let's define some matrix C that's equal to the sum of two other matrices A and B. And so any entry in C I can denote with a lowercase cij. So if I want the i row in j column, it would be cij. And so each of its entries are going to be the sum of the corresponding columns that are matrices A and B. So our ij entry in C is going to be equal to the ij entry in A."
+    },
+    {
+      "startTime": 30153,
+      "endTime": 60318,
+      "text": "A plus the IJ entry in B. That's our definition of matrix addition. You just get the corresponding entry in the same row and column, add them up and you get your entry in the same row and column and your new matrix is the sum of the other two. Now, let's think a little bit about the transposes of these guys right here. So if A looks like this, I won't draw all of the entries, it takes forever but each of its entries are IJ, just like that. Let's say that A transpose looks like this."
+    },
+    {
+      "startTime": 60318,
+      "endTime": 90103,
+      "text": "Each of its entries we would call it that's if you've got that same entry, we're going to call it a prime ij and these things aren't probably going to be the same. There's some chance they are but they're probably not going to be the same. But that it's ij entry in the i row j column in A transpose. Now the fact that this is the transpose of that means that everything that's in some row and column here is going to be in that column and row over here that the rows and columns get switched. So we know that we could write that a prime ij"
+    },
+    {
+      "startTime": 90103,
+      "endTime": 119041,
+      "text": "we're going to have the same entry that was in a ji. Maybe a ji is over here. a ji is over here. So this thing over here, which is in the same position as this one, is going to be equal to this guy over here if you switched the rows and columns. I think you can accept that. And you can make the same argument for b. Let me actually draw it out. So if I make b transpose, the entry in the i row and j column, I'll call it b'ij. Just like that. Just like I did for a. So..."
+    },
+    {
+      "startTime": 119041,
+      "endTime": 149942,
+      "text": "We could say that B'ij is equal to, you take the matrix B, what's going to be the entry that's in the j row and i column. These are, you could almost say, the definition of the transpose. If I'm in the third row and second column now, it's going to be what was in the second row and third column. Fair enough. So we already have what Cij is equal to. What's the transpose of Cij going to be equal to? Let me write that down. So C transpose, let me write it over here. write C transpose is equal to, I'll use the same notation,"
+    },
+    {
+      "startTime": 149942,
+      "endTime": 178815,
+      "text": "The prime means that we're taking entries in the transpose A. So C transpose is just going to be a bunch of entries IJ. And I'll put a little prime there showing that that's entries in the matrix of the transpose and not in C itself. And we know that C prime IJ is equal to CJI. Nothing new at all. We've just expressed kind of the definition of the transpose for these three matrices. Now what is CJI equal to? So let's focus on this a little bit. What is CJI equal to?"
+    },
+    {
+      "startTime": 178815,
+      "endTime": 210361,
+      "text": "we know that Cij is equal to a sub ij plus b sub ij. So if you swap them around, this is going to be equal to, you just swap the j's and the i's. A sub ji plus b sub ji. I just use this information here to go from this to this. If I had an x and a y here, I'd have an x and a y here and x and a y here. I have a j and an i here. So I have a j and an i there and a j and an i right there. Now what What are these equal to? This is equal to."
+    },
+    {
+      "startTime": 210361,
+      "endTime": 239980,
+      "text": "This guy right here is equal to the same entry for the transpose of A at ij. And this is equal to the same entry for the transpose of B at ij. Now, what is this telling us? It's telling us that the transpose of C, which is the same thing as A plus B. So it's saying that plus B transpose is the same thing as C transpose. Let me write that. C transpose is the same thing as A plus B transpose. So these are the entries in A plus B transpose right here. And what is this over here? What are these? These are the entries right there."
+    },
+    {
+      "startTime": 239980,
+      "endTime": 269461,
+      "text": "What are these? These are the entries in A transpose plus B transpose, right? These are the entries in A transpose. These are the entries in B transpose. If you take the sum of the two, you're just adding up the corresponding entries. So that's straightforward to show that if you take the sum of two matrices and then transpose it, it's equivalent to transposing them first and then taking their sum, which is a reasonably neat outcome. Let's do one more. And I think we'll finish up all of our major transpose properties."
+    },
+    {
+      "startTime": 269461,
+      "endTime": 299453,
+      "text": "Let's say that A inverse, this is going to be a slightly different take on things. We're still going to take the transpose. So if we know that A inverse is the inverse of A, that means that A times A inverse is equal to the identity matrix, assuming that these are n by n matrices. So it's the n dimensional identity matrix. And that A inverse times A is also going to be equal to the identity matrix. Now, let's take the transpose of both sides of this equation."
+    },
+    {
+      "startTime": 299453,
+      "endTime": 330841,
+      "text": "I'll do them both simultaneously. So if you take the transpose of both sides of the equation, you get A times A inverse transpose is equal to the identity matrix transpose. And what's the transpose of the identity matrix? Let's draw it out. The identity matrix looks like this. You have just 1s all the way down the diagonal and everything else is 0, right? And you could view this as I11, I22, all the way down to INN. Everything else is 0. So when you take the transpose, you're just swapping out the zeros, right?"
+    },
+    {
+      "startTime": 330841,
+      "endTime": 358094,
+      "text": "These guys don't change. The diagonal does not change when you take the transpose. So the transpose of the identity matrix is equal to the identity matrix. And so we can apply that same thing here. Let's take the transpose for this statement. So we know that A inverse times A transpose is equal to the identity matrix transpose, which is equal to the identity matrix. And then we know what happens when you take the transpose of a product. It's equal to the product of the transposes in reverse order."
+    },
+    {
+      "startTime": 358094,
+      "endTime": 390125,
+      "text": "So this thing right here, we can rewrite as A inverse transpose times A transpose, which is going to be equal to the identity matrix. You could do the same thing over here. This thing is going to be equal to A transpose times A inverse transpose, which is also going to be equal to the identity matrix. Now, this is an interesting statement. The fact that if I have this guy right here, times the transpose of A is equal to the identity matrix and the transpose of A times that same guy is equal to identity matrix implies that"
+    },
+    {
+      "startTime": 390125,
+      "endTime": 414933,
+      "text": "A inverse transpose is the inverse of A transpose. Or another way of writing that is if I take A transpose and if I take its inverse, that is going to be equal to this guy. It's going to be equal to A inverse transpose. So another neat outcome dealing with transpose is if you take the inverse of the transpose, it's the same thing as the transpose of the inverse."
+    }
+  ],
+  "manifestSha256": "0be83efe22dfed0251d09b147adad3504e4433a7e9267a4b643c80c2f1a9a9e8",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "c27fb95a4dd331a83f4b8ff2200b78ea85970f01ee921ae79b05bea62b5186fa",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "aecf5b9634b1225a8db99b9969d769a2a57c35234af6dbffbee02fb103c58ee4",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "e6296b844d50a19120f8af0c84519898305358312d43cd481e5cc7284b10d5d0"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "885e59495d1c7b75f7b3063f1ccdaf4b26f9976cf2c7e5efd88d4b549ef56c6e",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "fdf43ff2adde007e557d6ba6f516207444594b9910fc681a2abea74a786af67f"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "0c2066f89d36db3bcbe73b6ec4f22d04cc361f88a8193aa4ac5f7523e69abd02",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "0c54cef885b22d7f85afb4db10f22a5bba644cf58734ef8bee1c3b4dda19a266"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "194d8cc3b48d45293b227999e62914daf2cbcdf419b38c59a3577254dafc1ca2",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "116b5b2a8f7552c94a22beb5f09cef2c6af26180ad823fc54b3deff93d303858"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "232d2d405f968995670ec3a4e846a5d65c7534a2e24be2e1d26ae6f184f45f20",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "63802a1627ded46005b72e48b11c93f64b6851bbac494aa31f4dd999638ba68e"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "0f4edd3ae8c0e496676cf079e56648d4afed5e519fb0c2376d6bc398358234e3",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "403282a467c7afede76557db699e78ee4770f9d0491c36f16f819ce1a03ee48c"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "9747538166ebfd19410cdd83be4c8e335e528f534b69b665763042945f1b567b",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "cbc1f04ea17d5c41d790513232591fe6bb4e9152d65a6ccab83a20a96f019df8"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "735b18dcb786deff3cc8ff08071c31b77f6cd50a97714cb5a5876883b7e37357",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "75a70b8e0f73cff72de4a30d89f30d207ea9d6b129d6e6cb0d9574bd1807244d"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "789c9ee150c3497e064be6751d1f6395c2dae5195ce36e93c066c68efb8375d3",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "f343f8a2704f87f16a4d2d7ac9c5f966d4e5aacae6795ead407ad54d811c7aff"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "21be512f019a08004b7e7c48ae68523f431cc4b116f597fb8799431290c34364",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "0395848cf18889fece46afb306d494bc79f6c7e0b3ad719e7e6f6fe463f2e6f2"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "ef10b3e15e831fb6e1cae3b4286c559cbdd60ec7aae5e4aa88420dabce29dab5",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "f00c0973aba9018feba386574f7fca6d5384c74960e59dca965ce49b800984b4"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "bb979dcce103dbfdd4842ee8f5c77ddcf886608b86b2932d597ce570f2cc39a3",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "d2be28cd7eca1357a4251a549942fe807f7a7a2111b87e07fc62fe9e8c6d521c"
+      },
+      {
+        "rawFile": "local-chunk-012.json",
+        "rawSha256": "d59a59dc5daa15896429f5f4146e65f9705eb73f7207ae8ec3fefb59dbaf5eed",
+        "audioFile": "chunk-012.wav",
+        "audioSha256": "4edb2bb35d5edaac92cc7cfa0a7d701effff57eabb11fbec4b7c6e7724b9b060"
+      },
+      {
+        "rawFile": "local-chunk-013.json",
+        "rawSha256": "83d6fff91c786f4d77cb2afd8d076b712d57e3c38afb4653f2ccac53f07a964e",
+        "audioFile": "chunk-013.wav",
+        "audioSha256": "bf02d9887b0ba0552db0942d84e91af5a6c4814a0077ab1057f3ab100ffaf3bd"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "dPSqpcqDsSM",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/dPSqpcqDsSM.mp4/dPSqpcqDsSM.mp4",
+    "sourceVideoSha256": "267aee14117f81e5bd4ed0b294d660bdd7543edf4571a2f0fe9c8e22f154dc95",
+    "checkedAt": "2026-11-24T22:02:11.887988+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "aecf5b9634b1225a8db99b9969d769a2a57c35234af6dbffbee02fb103c58ee4",
+      "local-chunk-001.json": "885e59495d1c7b75f7b3063f1ccdaf4b26f9976cf2c7e5efd88d4b549ef56c6e",
+      "local-chunk-002.json": "0c2066f89d36db3bcbe73b6ec4f22d04cc361f88a8193aa4ac5f7523e69abd02",
+      "local-chunk-003.json": "194d8cc3b48d45293b227999e62914daf2cbcdf419b38c59a3577254dafc1ca2",
+      "local-chunk-004.json": "232d2d405f968995670ec3a4e846a5d65c7534a2e24be2e1d26ae6f184f45f20",
+      "local-chunk-005.json": "0f4edd3ae8c0e496676cf079e56648d4afed5e519fb0c2376d6bc398358234e3",
+      "local-chunk-006.json": "9747538166ebfd19410cdd83be4c8e335e528f534b69b665763042945f1b567b",
+      "local-chunk-007.json": "735b18dcb786deff3cc8ff08071c31b77f6cd50a97714cb5a5876883b7e37357",
+      "local-chunk-008.json": "789c9ee150c3497e064be6751d1f6395c2dae5195ce36e93c066c68efb8375d3",
+      "local-chunk-009.json": "21be512f019a08004b7e7c48ae68523f431cc4b116f597fb8799431290c34364",
+      "local-chunk-010.json": "ef10b3e15e831fb6e1cae3b4286c559cbdd60ec7aae5e4aa88420dabce29dab5",
+      "local-chunk-011.json": "bb979dcce103dbfdd4842ee8f5c77ddcf886608b86b2932d597ce570f2cc39a3",
+      "local-chunk-012.json": "d59a59dc5daa15896429f5f4146e65f9705eb73f7207ae8ec3fefb59dbaf5eed",
+      "local-chunk-013.json": "83d6fff91c786f4d77cb2afd8d076b712d57e3c38afb4653f2ccac53f07a964e"
+    },
+    "retainedTextSha256": "3c2878e20424f48b0ceae0b10dd864c2f9f5d920be93e608c092b05e12ac5be8",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "6864e604616d9b5ed0562a59f5b63bdc117142c929fde76f9ec957dc07a64f60"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "94a3a86e041f96ba6f02fcd6921ed7ed802e3fef6dbd0e31904b6e2116228ffd"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "e8a28b357b7acd7c27a019a005885ce13de74dac615aa87b58628bbc8db34054"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "aba877f833380025750e8b11c76296f27c6eae3fa76066e05da70ccc6f4b4635"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "19b366ede21be03658fd8d6d864818b9f0c2b93e4351a63a5de0296789dae169"
+      },
+      {
+        "second": 235,
+        "file": "review-235.png",
+        "sha256": "976b94382ecffdeba2cd9e1dcc8a34a95869864c864acfcb6c731244e5584c26"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "389e0be7d7defdf502d148f326b32ab15d22dd33997f23ba21d75a20f46fdf9b"
+      },
+      {
+        "second": 265,
+        "file": "review-265.png",
+        "sha256": "2b61f26f34771e9d89eaacb44f5d5029b87e17e948e5c4a63f3d205d26fc7dfe"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "62189b39685c283e4334190d93025cad720213151b1279c8cb4cee05a77532fb"
+      },
+      {
+        "second": 325,
+        "file": "review-325.png",
+        "sha256": "b1fa2758a8d4f9d4d38c4d4db5dd20f803c29909bd7f232a5f6777a13eb3192b"
+      },
+      {
+        "second": 360,
+        "file": "review-360.png",
+        "sha256": "594748ffeccb2ab2f430a90c0bb4ccba8e77ff2dd79095aae0b61ad5264766b2"
+      },
+      {
+        "second": 385,
+        "file": "review-385.png",
+        "sha256": "3ea8ceaa564508650b58940fd27ed57cc5a5b80b11f67a50cd133056b89324d7"
+      },
+      {
+        "second": 414,
+        "file": "review-414.png",
+        "sha256": "bf4653135919d14a127239151ae308ad3952226768bd66ed585150b783cb9f3e"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 150,
+        "text": "The source defines C=A+B entry by entry: c\u1d62\u2c7c=a\u1d62\u2c7c+b\u1d62\u2c7c. The prime on a lowercase entry denotes an entry of the transposed matrix, not a derivative. The displayed definitions are a\u2032\u1d62\u2c7c=a\u2c7c\u1d62 and b\u2032\u1d62\u2c7c=b\u2c7c\u1d62. Transposition swaps the row and column indices; it does not generally leave an entry in its original position."
+      },
+      {
+        "second": 265,
+        "text": "The board gives c\u2032\u1d62\u2c7c=c\u2c7c\u1d62=a\u2c7c\u1d62+b\u2c7c\u1d62=a\u2032\u1d62\u2c7c+b\u2032\u1d62\u2c7c. The left side is an entry of C\u1d40=(A+B)\u1d40; the right side is the corresponding entry of A\u1d40+B\u1d40. The displayed matrix statement is C\u1d40=(A+B)\u1d40=A\u1d40+B\u1d40. The transpose on (A+B) applies to the entire sum, whereas each term on the right has its own transpose."
+      },
+      {
+        "second": 414,
+        "text": "The inverse argument assumes A is an invertible n\u00d7n matrix and uses both AA\u207b\u00b9=I\u2099 and A\u207b\u00b9A=I\u2099. The board shows (AA\u207b\u00b9)\u1d40=I\u2099\u1d40=I\u2099 and (A\u207b\u00b9A)\u1d40=I\u2099\u1d40=I\u2099. Its identity-matrix sketch has ones on the diagonal and zeros elsewhere. Reversing the factor order when transposing each product gives (A\u207b\u00b9)\u1d40A\u1d40=I\u2099 and A\u1d40(A\u207b\u00b9)\u1d40=I\u2099. Thus the displayed conclusion is (A\u1d40)\u207b\u00b9=(A\u207b\u00b9)\u1d40. Parentheses matter: (A\u207b\u00b9)\u1d40 is one matrix, the transpose of the inverse."
+      }
+    ],
+    "reason": "Read all fourteen complete unchanged English windows covering414.9333125seconds. Independently checked opening source audio as English. Inspected spread frames and full150/235/325/385/414 boards. Separate board notes preserve primed entry notation, swapped indices, grouping of the sum, both inverse products, identity transpose and reversed product order. Raw unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 150,
+      "text": "The source defines C=A+B entry by entry: c\u1d62\u2c7c=a\u1d62\u2c7c+b\u1d62\u2c7c. The prime on a lowercase entry denotes an entry of the transposed matrix, not a derivative. The displayed definitions are a\u2032\u1d62\u2c7c=a\u2c7c\u1d62 and b\u2032\u1d62\u2c7c=b\u2c7c\u1d62. Transposition swaps the row and column indices; it does not generally leave an entry in its original position."
+    },
+    {
+      "second": 265,
+      "text": "The board gives c\u2032\u1d62\u2c7c=c\u2c7c\u1d62=a\u2c7c\u1d62+b\u2c7c\u1d62=a\u2032\u1d62\u2c7c+b\u2032\u1d62\u2c7c. The left side is an entry of C\u1d40=(A+B)\u1d40; the right side is the corresponding entry of A\u1d40+B\u1d40. The displayed matrix statement is C\u1d40=(A+B)\u1d40=A\u1d40+B\u1d40. The transpose on (A+B) applies to the entire sum, whereas each term on the right has its own transpose."
+    },
+    {
+      "second": 414,
+      "text": "The inverse argument assumes A is an invertible n\u00d7n matrix and uses both AA\u207b\u00b9=I\u2099 and A\u207b\u00b9A=I\u2099. The board shows (AA\u207b\u00b9)\u1d40=I\u2099\u1d40=I\u2099 and (A\u207b\u00b9A)\u1d40=I\u2099\u1d40=I\u2099. Its identity-matrix sketch has ones on the diagonal and zeros elsewhere. Reversing the factor order when transposing each product gives (A\u207b\u00b9)\u1d40A\u1d40=I\u2099 and A\u1d40(A\u207b\u00b9)\u1d40=I\u2099. Thus the displayed conclusion is (A\u1d40)\u207b\u00b9=(A\u207b\u00b9)\u1d40. Parentheses matter: (A\u207b\u00b9)\u1d40 is one matrix, the transpose of the inverse."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "3c2878e20424f48b0ceae0b10dd864c2f9f5d920be93e608c092b05e12ac5be8"
+  }
+}

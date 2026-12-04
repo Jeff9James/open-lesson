@@ -1,0 +1,117 @@
+{
+  "id": "Sb2bFbdG56c",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/up-science-grade-6-revision-course-full-term/x017c12e57b64cfa8:week-1/x017c12e57b64cfa8:changes-in-neigbourhood/v/reversible-and-irreversible-changes",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/Sb2bFbdG56c.mp4/Sb2bFbdG56c.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T22:41:24.359035+00:00",
+  "audioDuration": 124.7250625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60870,
+      "text": "If you take a balloon and inflate it carefully like this, so that it does not explode, you can see it becomes bigger. Now deflate, deflate the balloon. The balloon then comes back to its old state. So this inflation of the balloon and its return to its original state. After deflation, this is a type of a reversible change because the substance can be taken back to its original state. Let's look at some more examples. If you take dough and you roll a roti out of it, if you're not satisfied with the shape of the roti, then you can make the dough again. It's a reversible change. Again, changes in which substance return to their original state is called a reversible change. You can also think about pulling a rubber band or a spring. When you stretch it, the spring stretches, but when you let go, the spring comes back to its original position. That's still a reversible change. Now let's take this dough. You can take this dough and bake a roti out of it. But now you can't go back to the original state, right? Now you can't go back."
+    },
+    {
+      "startTime": 60870,
+      "endTime": 124725,
+      "text": "This is an irreversible change. Changes in which substance cannot be brought back to the initial state that they were in. And there are many more examples of irreversible change. For example, if you have a balloon and you burst a balloon, you pop it up, then it can't be inflated again, right? It has already bursted. This will be an irreversible change. Or burning of paper. When you burn a paper, you can't get the paper back. Again, an irreversible change. Similarly, if you're making paneer out of milk, this is again an irreversible change. Once you have the cottage cheese or the paneer, then you can't get milk out of it. Or burning of a candle. Even burning of a candle is an irreversible change. Because as the candle burns, the height shortens, the height reduces, and you can't get back the same height of the candle once it has burned completely. These are irreversible changes."
+    }
+  ],
+  "manifestSha256": "7f3c1c23bd9a03696380f4fa2d5b230ba3824720af03e34ef9ef37fac46fb6cd",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "f6fa8f8412ea06a882a69fc85d8e5303ae8b42713434a03961296726ce049e24",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "8aa3cb5395c0ad4aa39d50398ff3ac54c5fa89d8f001f5bc8f023e1b270c3f76",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "34bb858833538fed7bee54bca286a8beb46b25982b09c3aa1ac892b28ed13e1e"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "586390f6e159a5350cdc1bc1709439807955d4b7eea72eab497a091063f0595f",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "0f5e8b9a65f11da1f6d8f33c4abf79f0e8974f2a41c7d40f6a6c850334396ad7"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "Sb2bFbdG56c",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/Sb2bFbdG56c.mp4/Sb2bFbdG56c.mp4",
+    "sourceVideoSha256": "382a4588a2e3e7cabbfc7a1b4084976b4510ce0985e47c87cf70b3b866202d20",
+    "checkedAt": "2026-11-26T22:41:24.357987+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "8aa3cb5395c0ad4aa39d50398ff3ac54c5fa89d8f001f5bc8f023e1b270c3f76",
+      "medium-chunk-001.json": "586390f6e159a5350cdc1bc1709439807955d4b7eea72eab497a091063f0595f"
+    },
+    "retainedTextSha256": "5edfc3ee26435465ceef4f8f8c8e21e973abe3ba146b60d64aafec592a60bb71",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "9258ce60d4ed1b200b911bf855fdfccec50be1970d28d55de986cdc549c2aad0"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "6f93610945bbc03d67d0444fbf6a4f5e990a6448e55b82337420229056ec9128"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "110e8506442409f1989f9db3f2b46eb8fe3b92c6d742002e40d82cda51e5c86d"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "1b3b04bef86a30ff8cde2eba517b7a6e37d0bb662d9dc71a8032ba09eec90e23"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "8e03b70e9c7825e83641345f2874ee1b90705cb15a2adedb3edc6d6402255712"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "ad716c1556d5ffc5523f873f641d5c52be0255918a65e56893741354556f3420"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "055e92bf6d410e6a6b2c7bd215bfb0cf50cf56ea95ce93c42c9246d9b6c515a1"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "99601b91e1413330a47509b688cf8b52768499306170de7573473ab1725c08b9"
+      },
+      {
+        "second": 123,
+        "file": "review-123.png",
+        "sha256": "2f328b265a803ccf32e10377fa6fc578be4c11e71d37224ec25318568e488cd3"
+      }
+    ],
+    "reason": "Both whole medium windows preserve full explanation and technical terms against complete independent overlapping0to63 and58to124.726 audio and nine frames plus finalfull123. Balloon inflation-deflation,dough-rolling,spring stretch reversible;baking roti,burst balloon,burn paper,paneer from milk and burning candle irreversible all retained. Second raw window reduces non-instructional repetitions of this is,to the,initial,and you,then it,if youre making,and out of;one stammer before will be also reduced. No instructional clause or term omitted. Raw grammar including bursted retained. No text patches. Eligible under Nov26 narrow repetition-only editorial allowance."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "5edfc3ee26435465ceef4f8f8c8e21e973abe3ba146b60d64aafec592a60bb71"
+  }
+}

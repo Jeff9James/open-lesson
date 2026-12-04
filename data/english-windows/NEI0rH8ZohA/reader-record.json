@@ -1,0 +1,141 @@
+{
+  "id": "NEI0rH8ZohA",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/tg-math-class-12-board-exam-revision-with-pyqs/xc31c139d76ecd0b3:integral-calculus/xc31c139d76ecd0b3:differential-equations/v/finding-constant-of-integration-rational-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/NEI0rH8ZohA.mp4/NEI0rH8ZohA.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-23T21:06:44.283039+00:00",
+  "audioDuration": 236.1173125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59339,
+      "text": "So we're told that f of 2 is equal to 12, f prime of x is equal to 24 over x to the third, and what we want to figure out is what is for negative 1, right? So they give us the derivative in terms of x. So maybe we could take the anti-derivative of the derivative to find our original function. So let's do that. So we could say that f of x, f of x is going to be equal to the anti-derivative, or we could say the indefinite integral of f prime of x, which is equal to 24 over x to the third. I could write it over like this, 24 over x to the third. But to help me process it a little bit more, I'm going to write this as 24x to the negative 3, because then it'll become how to take that anti-derivative dx. And so what is the anti-derivative of 24x to the negative 3? Well, we're just going to do the power rule in reverse. So what we're going to do is we're going to increase the exponent."
+    },
+    {
+      "startTime": 59339,
+      "endTime": 118935,
+      "text": "So let me just rewrite it. It's going to be 24x to the... We're going to increase the exponent by 1. So it's going to be x to the negative 3 plus 1. And then we're going to divide by that increased exponent. So negative 3 plus 1. And so that is going to be negative 3 plus 1 is x to the negative 2. And then we divide by negative 2. And if you're in doubt about what we just did, where we're kind of doing the power rule in reverse, now take the derivative of this using the power rule. Negative 2 times 24 over negative 2 is just going to be 24. And then you decrement that exponent. You go to negative 3. So are we done here? Is this f of x? Well, f of x might involve a constant. So let's put a constant out here. Because notice if you were to take the derivative of this thing here, the derivative of 24x to the negative 2 over negative 2, we already established is 24x to the negative 3."
+    },
+    {
+      "startTime": 118935,
+      "endTime": 178849,
+      "text": "but then if you take the derivative of a constant, well, that just disappears. So you don't see it when you look at the derivative. So we have to make sure that there might be a constant. And I have a feeling based on the information that they've given us, we're going to make use of that constant. So let me rewrite f of x. So we know that f of x can be expressed as 24 divided by negative 2. It's negative 12x to the negative 2 plus some constant. So how do we figure out that constant? Well, they have told us what f of 2 is. f of 2 is equal to 12. So let's write this down. So f of 2 is equal to 12, which is equal to, well, we just have to put 2 in everywhere we see an x. That's going to be negative 12 times 2 to the negative 2 power plus c. And so 12 is equal to, what is this? 2 to the negative 2. 2 to the negative 2 is equal to 1 over 2 squared, which is equal to 1 over 4. So this is negative 12 times 1 over 4."
+    },
+    {
+      "startTime": 178849,
+      "endTime": 236117,
+      "text": "Negative 12 times 1 over 4 is negative 3. So it's negative 3 plus c. Now we can add 3 to both sides to solve for c. We get 15 is equal to c. So c is equal to 15. That is equal to 15. And so now we can write our f of x as we get f of x is equal to negative 12. And I could even write that as negative 12 over x squared if we like. Negative 12 over x squared plus 15. And now using that we can evaluate f of negative 1. f of negative 1. Everywhere we see an x we put a negative 1 there. So this is going to be negative 1 squared. So f of negative 1 is equal to negative 12 divided by negative 1 squared. Well negative 1 squared is just 1. So it's going to be negative 12 plus 15 which is equal to 3. And we're done. This thing is equal to 3."
+    }
+  ],
+  "manifestSha256": "6a2c04134b4291d00f43de761b4e44ee317735f30884d6c5009d075708dc06a8",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "fe6dbb0897c661bb93ffe0e9a1028876ecdd841e021f640d55814d71448ba2d9",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "f4236cdacff0b91538e653320500689a9a8aa23095e7d0bc926061d73d69bcf4",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "69f6c9be3fa3b25de088427d0a40e013b2e7ada327ec712c8a5dd13e270bcf78"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "c4f86550754ba70a8fbb2e2ed174066c66477e9f1999980c5d22ee09b254b5c9",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "1382a74d9cd15959bfdc08b6b7d29fe1fcf2f51eae9bc065fbedc5cb86437aa4"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "f4b511a665e27af2629c110558be985dc5a446323869c9923d9c11bfb9478f58",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "72d1733189f94d74e3f53fe1652751eea5a44ab9dcecd2ee0684d3f14eb4e355"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "3e156c154aa9791eb366c579d34d310f07f4a21a660765cfe983196b160daa03",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "6766474bdec82ac04a123a7d944969cca5ef8720801204f688066c2cf2131967"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "NEI0rH8ZohA",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-reasoning-warning",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/NEI0rH8ZohA.mp4/NEI0rH8ZohA.mp4",
+    "sourceVideoSha256": "380e25425dc51e62efb22143c214a54f3701a3dcdac36de911da376dd7065a70",
+    "checkedAt": "2026-11-23T21:06:44.275077+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "f4236cdacff0b91538e653320500689a9a8aa23095e7d0bc926061d73d69bcf4",
+      "local-chunk-001.json": "c4f86550754ba70a8fbb2e2ed174066c66477e9f1999980c5d22ee09b254b5c9",
+      "local-chunk-002.json": "f4b511a665e27af2629c110558be985dc5a446323869c9923d9c11bfb9478f58",
+      "local-chunk-003.json": "3e156c154aa9791eb366c579d34d310f07f4a21a660765cfe983196b160daa03"
+    },
+    "retainedTextSha256": "77cd530c8d787d54cb5882fe81d482d6fc3a94085c95916d1e5b281dbfa2f54d",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "29c30cc7289b96a566aafec6bc7ad2bb1c84d9eed5591a2885bca627bacc69b2"
+      },
+      {
+        "second": 55,
+        "file": "review-55.png",
+        "sha256": "a58251e0465e015a879f8b4a4deb558f78ce37b4fbce8cf5e6a92e04337d843a"
+      },
+      {
+        "second": 110,
+        "file": "review-110.png",
+        "sha256": "dae5a6521f07dd53698fc1285fb3752225244c0d3d514f00c2638c89259c2360"
+      },
+      {
+        "second": 170,
+        "file": "review-170.png",
+        "sha256": "8b4a4654363be94c3d6be7c7b8a8b7057e8073b8a55d307b41584011a465b5ca"
+      },
+      {
+        "second": 233,
+        "file": "review-233.png",
+        "sha256": "6fdabdd30ac66ac1956e7ede03bab12dd5900983c5b7b541e262a829fb9155e1"
+      }
+    ],
+    "corrections": [],
+    "reason": "Read all four complete English outputs covering236.1173125seconds. Inspected five spread source frames and enlarged233second board. Raw source reasoning transfers a single integration constant from the positive interval to the negative interval across an undefined point. Preserve raw words and flag this source limitation without adding a repair.",
+    "sourceReasoningWarning": {
+      "noProofRepair": true,
+      "summary": "The lecture concludes that f(\u22121) = 3 using f(2) = 12 and f\u2032(x) = 24/x\u00b3. This conclusion uses the same integration constant on both sides of x = 0, where the derivative expression is undefined. No assumption connecting the two intervals is stated. The supplied data do not determine the integration constant on the negative interval. This warning identifies a limitation in the source lecture, not a transcription correction.",
+      "issues": [
+        {
+          "second": 233,
+          "text": "The final board shows C = 15 found from f(2) = 12, then substitutes that constant into the evaluation at x = \u22121 and reports 3. The positive and negative intervals are separated by x = 0, where 24/x\u00b3 is undefined. The board gives no additional condition connecting those intervals. The raw lecture is retained; no repaired solution has been added."
+        }
+      ]
+    }
+  },
+  "boardCorrections": [],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "77cd530c8d787d54cb5882fe81d482d6fc3a94085c95916d1e5b281dbfa2f54d"
+  },
+  "sourceReasoningWarning": {
+    "noProofRepair": true,
+    "summary": "The lecture concludes that f(\u22121) = 3 using f(2) = 12 and f\u2032(x) = 24/x\u00b3. This conclusion uses the same integration constant on both sides of x = 0, where the derivative expression is undefined. No assumption connecting the two intervals is stated. The supplied data do not determine the integration constant on the negative interval. This warning identifies a limitation in the source lecture, not a transcription correction.",
+    "issues": [
+      {
+        "second": 233,
+        "text": "The final board shows C = 15 found from f(2) = 12, then substitutes that constant into the evaluation at x = \u22121 and reports 3. The positive and negative intervals are separated by x = 0, where 24/x\u00b3 is undefined. The board gives no additional condition connecting those intervals. The raw lecture is retained; no repaired solution has been added."
+      }
+    ]
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "id": "Zbeds1G7a38",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/grade-7-science-cambridge-curriculum/x754b285620daf71e:pressure-and-diffusion/x754b285620daf71e:pressure-in-gases/v/activity-air-exerts-pressure-ur",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/Zbeds1G7a38.mp4/Zbeds1G7a38.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T20:00:50.294078+00:00",
+  "audioDuration": 54.613375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 54613,
+      "text": "Now, here I have a small beaker and I have filled this beaker with water right at the very top of it, right at the brim. And I have a piece of paper. So now let's see what I'm going to do with it. I will place this piece of paper on the top of the beaker like this, press it gently very slightly press it like this. And now I will invert this beaker. So when I do that, this is how it looks like. And now when I remove my hand from below, can you predict what will happen? Will the water fall down or will the paper stay still? Again, take five seconds to do that. Okay, let's see. Whoa, that is amazing. I'm glad that worked. So what's really happening here? Why is the paper stuck to the beaker?"
+    }
+  ],
+  "manifestSha256": "e5414c17614197835c0f641bd1908bb072a78c2c12a89d153d73f78cc976d94f",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "ead2ee26dd367fdbaf5362ddfc4756ca5bbab69f9271a0da311a9f291f3220f6",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "36ed8ede0f9d8b176bac42f05300b7de0b648ea9f9eb387a960387aed3418eb9",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "8718de6c4a46e11731ce81cda5234b1c1df34570c38e7d4b7b8a36df04958caa",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": false,
+    "unusedAttempts": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "e05950546ede5d8a60f7f833e281ee25557cf9f7153413282c019b5ca3dae184",
+        "reason": "Incorrect instructional noun for the vessel during inversion."
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "Zbeds1G7a38",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/Zbeds1G7a38.mp4/Zbeds1G7a38.mp4",
+    "sourceVideoSha256": "ecc456295c56191989ae331a2edf43db45f9189151b2ef12ade515f8c3777f2f",
+    "checkedAt": "2026-11-28T20:00:50.294078+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "36ed8ede0f9d8b176bac42f05300b7de0b648ea9f9eb387a960387aed3418eb9"
+    },
+    "retainedTextSha256": "210b7af7814a99e8beac3b527850e9507c63ffb1a2892b05224cc9a063d7bf4b",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "7a4c8c0e03c7c45631734130734da7f5d3cceaf6c856752f973a3f7168f47fc8"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "98807e4cc6c96a94b3a568658e98c4beaffbe082013432259edc7853502e9302"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "fed3beddcc9db3409386dc7f5bfd54ce72845ad9a0e9a7e9bfff1329496a0aa2"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "b3fc8f1ebf50d90f15e8c75e125776844533f4596219efb0b73ce2ad7191330a"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "077ead53c542de8ca0781d731d5dda8ac4114dde5b6290cdf06a6fca4810e88b"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "40ebff455e9cef812de5daea7ba2858612138087721801d53ec4b27d4749398c"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "3cb5c89f2313bd1aa9f421bf5d6fab12bdfa9f0b86c3f7d2d49a6ae1490874e0"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "17ca7abfaf1c60e5292798ec773f46fcc47f1a50d430d91bbab9449607953104"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "a6e48df1f9e37ae3291d913702a653605ee628689be99522327292c29b3abca9"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "280134f5734a5b67026e3f150ae9e18063d3773c9491ae98a9bb34f665e69a7a"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "a22e40077b88bf4069aba32221ac0a9a780e42e2852fe2a6e998acddd165f077"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "73739bafe21bdb5f7cac47fc2b55556c0a1cc8a0863c30429493c00fd27405ff"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "144e73d7afc47a816c79544d69c17aa48a9f1c2e1c2df7e3c992b11a4bdfaea3"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "43899050310c4a6e565c6c134edce8f0aeb2f044f7bdce9c7c106c265e2d8583"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "0a89dabaa3bd8a46b285a4396d6a23d1359c1a98120a6d1849ebdc3979f88dac"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "0cbf75b2e671ace2cf80ef5b57744c97225e1acb1d0e920492317cfef47b4efc"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "2252565c27d50eb87e5be24bbc6c7a3c4d3fa1cdb69e2947cadba6c4aec6dd91"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "0b29b02fd9d9265262aa76781a2eaebf890766cea84a9cfe1bf3dcffd4041c40"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "b79cd55d2eb7841997618740e4aaaaeaaba4be3a62a2d6d8bc3d33221d06c7fb"
+      }
+    ],
+    "reason": "Full 54.613-second source audio independently rendered and compared with the complete unchanged medium window. All spoken explanation and terms match. Nineteen source frames inspected showing the filled beaker, paper placed across its mouth, inversion, and hand removal with the paper staying in place. The opening frame is black in the source and is retained faithfully. Turbo alternative retained but rejected for a wrong vessel noun. No patches, omissions or repairs."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "210b7af7814a99e8beac3b527850e9507c63ffb1a2892b05224cc9a063d7bf4b"
+  }
+}

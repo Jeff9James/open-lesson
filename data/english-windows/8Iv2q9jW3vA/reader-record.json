@@ -1,0 +1,250 @@
+{
+  "id": "8Iv2q9jW3vA",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/tg-math-class-12-board-exam-revision-with-pyqs/xc31c139d76ecd0b3:integral-calculus/xc31c139d76ecd0b3:integration/v/indefinite-integrals-of-x-raised-to-a-power-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/8Iv2q9jW3vA.mp4/8Iv2q9jW3vA.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T10:21:27.687921+00:00",
+  "audioDuration": 341.1413125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 28830,
+      "text": "Let's take the derivative with respect to x of x to the n plus 1th power over n plus 1 plus. Some constant c. And we're going to assume here, because we want this expression to be defined, we're going to assume that n does not equal negative 1. If it equaled negative 1, we'd be dividing by 0. And we haven't defined what that means. So let's take the derivative here. So this is going to be equal to..."
+    },
+    {
+      "startTime": 28830,
+      "endTime": 58329,
+      "text": "Well, the derivative of x to the n plus 1 over n plus 1, we can just use the power rule over here. So our exponent is n plus 1. We can bring it out front. So it's going to be n plus 1 times x to the, I want to use that same color. Colors are the hard part. Times x to the, instead of n plus 1, we subtract 1 from the exponent. This is just the power rule. So n plus 1 minus 1 is going to be n."
+    },
+    {
+      "startTime": 58329,
+      "endTime": 89434,
+      "text": "And then we can't forget that we were dividing by this n plus 1. So we have divided by n plus 1. And then we have plus c, the derivative of a constant with respect to x. A constant does not change as x changes. So it is just going to be 0, so plus 0. And since n is not equal to negative 1, we know that this is going to be defined. This is just going to be something divided by itself."
+    },
+    {
+      "startTime": 89434,
+      "endTime": 120800,
+      "text": "which is just going to be 1. And this whole thing simplifies to x to the n. So the derivative of this thing, and this is a very general terms, is equal to x to the n. So given that what is the antiderivative, let me switch colors here. What is the antiderivative of x to the n? And remember, this is just the kind of strange looking notation we use. It'll make more sense when we start doing definite integrals."
+    },
+    {
+      "startTime": 120800,
+      "endTime": 150120,
+      "text": "But what is the antiderivative of x to the n? And we could say the antiderivative with respect to x if we want to. And another way of calling this is the indefinite integral. Well, we know this is saying x to the n is the derivative of what? Well, we just figured it out. It's the derivative of this thing and we've written it in very general terms. We're actually encapsulating multiple constants here. We could have x to the n plus 1."
+    },
+    {
+      "startTime": 150120,
+      "endTime": 180300,
+      "text": "over n plus 1 plus 0 plus 1 plus 2 plus pi plus a billion. So this is going to be equal to x to the n plus 1 over n plus 1 plus c. So this is pretty powerful. You can kind of view this as the reverse power rule and it applies for any n as long as n does not equal negative 1. Let me make that very clear. n does not equal negative 1. Once again, this thing would be undefined if n were equal to negative 1. So let's do a couple of examples just to apply this Thanks."
+    },
+    {
+      "startTime": 180300,
+      "endTime": 210278,
+      "text": "You could call it the reverse power rule if you want, or the anti-power rule. So let's take the anti-derivative of x to the fifth power. What is the anti-derivative of x to the fifth? Well, all we have to say is, well, look, the 5 is equal to the n. We just have to increment the exponent by 1. So this is going to be equal to x to the 5 plus 1 power. And then we divide by that same value. Whatever the exponent was when you increment it by 1,"
+    },
+    {
+      "startTime": 210278,
+      "endTime": 239466,
+      "text": "We divide by that same value divided by 5 plus 1. And of course, we want to encapsulate all of the possible antiderivatives. So you put the C right over there. So this is going to be equal to x to the sixth over 6 plus C. And you can verify. Take the derivative of this. Using the power rule, you indeed get x to the fifth. Let's try another one. Let's try... Now we'll do it in blue. Let's try the antiderivative of..."
+    },
+    {
+      "startTime": 239466,
+      "endTime": 269302,
+      "text": "Let's make it interesting. Let's make it 5 times x to the negative 2 power dx. So how would we evaluate this? Well, one simplification you can do, and I haven't rigorously proven it to you just yet, but we know that scalars can go in and out of the derivative operator when you're multiplying by a scalar. So this is indeed equal to 5 times the antiderivative of x to the negative 2 power dx. And now we can just use"
+    },
+    {
+      "startTime": 269302,
+      "endTime": 299857,
+      "text": "I guess we could call it this anti-power rule. So this is going to be equal to 5 times x to the negative 2 power plus 1 over the negative 2 power plus 1 plus some constant right over here. And then we can rewrite this as 5 times negative 2 power plus 1 is x to the negative 1 over negative 2 plus 1 is negative 1 plus some constant. And this is equal to 5 times negative x to the negative 1 plus some constant. And then if we want, we can distribute the 5."
+    },
+    {
+      "startTime": 299857,
+      "endTime": 328818,
+      "text": "So this is equal to -5x to the -1. Now we could write +5 times some constant, but this is just an arbitrary constant. So this is still just an arbitrary constant. So maybe we could this, if you wanted to show that it's a different constant, you could say this is c1, c1, c1, you multiply 5 times c1, you get another constant, we could just call that c, which is equal to 5 times c1. But there you have it."
+    },
+    {
+      "startTime": 328818,
+      "endTime": 341141,
+      "text": "negative 5x to the negative 1 plus c. And once again, all of these, try to evaluate the derivative and you will see that you get this business right over there."
+    }
+  ],
+  "manifestSha256": "ae2b6724a1039cf4d0ce66aca9546e44d108f592aa442ba7490e723f85cf4805",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "6770c3aa71c51a9d274c59164a78c1bbf76382e5de73d9f18fbdcd34f1422008",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "17c96f3027cb3ec8d3419f976d9eba79fc2381ef8c916ca0ed1f06b93358024e",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "97941ceeb1bc4a67b21b03f8d0ce379bbcc92e748b9ccf31c8b642094d656926"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "689b6d719091637e54fce04b6320e1ba0eb7d3d6c7b4fbc6cf2d07abacf039cd",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "3720bf5b7d9a177588b7817378015ce761294170c42ad4f9e5ad633945393319"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "ab6c831dfd7462df7ca2450924c48dd2d171553fc553cb0ddfd54aa940cc17fa",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "c832f793c208d006157f0faae9bb592245d00b993b7fb5887ddd3e898703ef9e"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "dd404ac21587bd1e1e67f9cb9a6d613f773f1091182492465b8bdc6c0d37600b",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "c2267faccab528b4ffe91907899f1cf3a459398bf82f47054dcf6dd640434f8e"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "0d3b544e3256a204cc38d45c73b644f253e3155620f8f0128817305a78f76867",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "a9b5ce228041c9a33373ad2b447bfec86cb2f67dd463d8c67ae07b5bc1d81e56"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "b8e98326ac48205077e0ae1376e4f91a3c9af7ba912fe7176b1a968ba6e7c7d6",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "b501448b25694e2d92f62304bd9c0fbc0c0024fdc11b0bdfbf4fc25fa87886a2"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "25f784c596008ee0022592d5088111d847795bbc5e9c22245444c0b0590a0c6c",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "f2371cfc0ff7b66a91f10f7b9e890e8cdbea4f5596617dbea794c5305b40c800"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "96ea6332f84a0c7135507e0bdf68edf22ffc4ab6713a27a4cf8c599cdd030f06",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "33a2625b85bc15ce7acb44ac975eaed522b0908df17049d8d12636b7d720515b"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "68bf45bef2da3061ffbf5d16e8ea9f7ca0b7b800c41ede503c2edf001c231d8d",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "699ee33cb25b09890b6b84833f6e298f74c7db07c159f1396ccfd3f088c8b2fd"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "762f1402263af2c85944f2d22c40bf7db04d8a5d5591b3e9b5a8c48b9e6b0ccd",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "991112080470478f4255f12d86a0612c2ed272b39a304b331aa42b64e20a53ac"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "4317bfb8d941ada63cf140bd6c317b915d2c4392b2e1dd2d7dc9852940d938f0",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "0b7ae0084fbefd878741356682440819d7d821941eab8e211566498b0cdc5dc8"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "aa94cad5953f68f5c10237a6c811d1ebfdfd7fa664726541d68a5ea13b355d4e",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "1f51238d465b1c7944d0dd2d02f7d653dd338fa72b241d508927ddb6361c4a78"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "8Iv2q9jW3vA",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/8Iv2q9jW3vA.mp4/8Iv2q9jW3vA.mp4",
+    "sourceVideoSha256": "d7ae8a562a5d615d5025600fa6ba7d9ddd834287a3e87080d10ad7d1c064570a",
+    "checkedAt": "2026-11-24T10:21:27.676291+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "17c96f3027cb3ec8d3419f976d9eba79fc2381ef8c916ca0ed1f06b93358024e",
+      "local-chunk-001.json": "689b6d719091637e54fce04b6320e1ba0eb7d3d6c7b4fbc6cf2d07abacf039cd",
+      "local-chunk-002.json": "ab6c831dfd7462df7ca2450924c48dd2d171553fc553cb0ddfd54aa940cc17fa",
+      "local-chunk-003.json": "dd404ac21587bd1e1e67f9cb9a6d613f773f1091182492465b8bdc6c0d37600b",
+      "local-chunk-004.json": "0d3b544e3256a204cc38d45c73b644f253e3155620f8f0128817305a78f76867",
+      "local-chunk-005.json": "b8e98326ac48205077e0ae1376e4f91a3c9af7ba912fe7176b1a968ba6e7c7d6",
+      "local-chunk-006.json": "25f784c596008ee0022592d5088111d847795bbc5e9c22245444c0b0590a0c6c",
+      "local-chunk-007.json": "96ea6332f84a0c7135507e0bdf68edf22ffc4ab6713a27a4cf8c599cdd030f06",
+      "local-chunk-008.json": "68bf45bef2da3061ffbf5d16e8ea9f7ca0b7b800c41ede503c2edf001c231d8d",
+      "local-chunk-009.json": "762f1402263af2c85944f2d22c40bf7db04d8a5d5591b3e9b5a8c48b9e6b0ccd",
+      "local-chunk-010.json": "4317bfb8d941ada63cf140bd6c317b915d2c4392b2e1dd2d7dc9852940d938f0",
+      "local-chunk-011.json": "aa94cad5953f68f5c10237a6c811d1ebfdfd7fa664726541d68a5ea13b355d4e"
+    },
+    "retainedTextSha256": "321c261f80f2115a3d991e59dd0321f21bd508a69a234b1f5dd17b75756c20e5",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "901074964132e62941d71501607b78347291b899cca58b96b8cce5e7855c1361"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "733fa351af11c7332f35e38b3f10ea466e403ba2f7be1dc6a4c4d0d1f8a8df07"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "7a337f151bdae86e2a0c119154a3590f9522aa8a761d49922f76cdbf1993a4b4"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "5b55b67ada856c782312928222a8a7ed546af1bb058f883595056f907001d212"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "f0722e636e7695c0219aad4dca1fee5ca199e988f5350a4a08104bce602bd73e"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "51cae218753a31a4ec28e6d4b7c9c1c08ac4f286877f99c79a67acdbe69bd8f3"
+      },
+      {
+        "second": 340,
+        "file": "review-340.png",
+        "sha256": "2d806cae884b0d067096f8b0a5b00b9954ef10d2b4f5d6d4a7f3b70e51377671"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 180,
+        "text": "The board writes d/dx [x^(n+1)/(n+1) + C] = ((n+1)x^n)/(n+1) + 0 = x^n. Its boxed reverse power rule is \u222b x^n dx = x^(n+1)/(n+1) + C, with n \u2260 -1. Parentheses here preserve the full exponent n+1 and denominator n+1 separately from raw recognition."
+      },
+      {
+        "second": 340,
+        "text": "The completed examples on the board are \u222b x^5 dx = x^(5+1)/(5+1) + C = x^6/6 + C, and \u222b 5x^(-2) dx = 5\u222b x^(-2) dx = 5(x^(-2+1)/(-2+1) + C\u2081) = 5(x^(-1)/(-1) + C\u2081) = 5(-x^(-1) + C\u2081) = -5x^(-1) + C. This separate board note preserves negative exponents, division and the constant inside the parentheses. Raw recognition remains unchanged."
+      }
+    ],
+    "reason": "Read all twelve complete English outputs covering341.1413125seconds. Full opening independently checked as English. Inspected seven spread source frames and full180/340sec boards. Separate board notes preserve exponent grouping, fractions and constants. Raw recognition unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 180,
+      "text": "The board writes d/dx [x^(n+1)/(n+1) + C] = ((n+1)x^n)/(n+1) + 0 = x^n. Its boxed reverse power rule is \u222b x^n dx = x^(n+1)/(n+1) + C, with n \u2260 -1. Parentheses here preserve the full exponent n+1 and denominator n+1 separately from raw recognition."
+    },
+    {
+      "second": 340,
+      "text": "The completed examples on the board are \u222b x^5 dx = x^(5+1)/(5+1) + C = x^6/6 + C, and \u222b 5x^(-2) dx = 5\u222b x^(-2) dx = 5(x^(-2+1)/(-2+1) + C\u2081) = 5(x^(-1)/(-1) + C\u2081) = 5(-x^(-1) + C\u2081) = -5x^(-1) + C. This separate board note preserves negative exponents, division and the constant inside the parentheses. Raw recognition remains unchanged."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "321c261f80f2115a3d991e59dd0321f21bd508a69a234b1f5dd17b75756c20e5"
+  }
+}

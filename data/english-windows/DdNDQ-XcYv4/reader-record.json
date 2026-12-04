@@ -1,0 +1,117 @@
+{
+  "id": "DdNDQ-XcYv4",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-6-ncf/x04ca845a9a148c80:perimeter-and-area/x04ca845a9a148c80:perimeter/v/perimeter-of-a-shape-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/DdNDQ-XcYv4.mp4/DdNDQ-XcYv4.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T20:40:38.085156+00:00",
+  "audioDuration": 120.58125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59835,
+      "text": "What is the perimeter of the shape? Each square in the grid is a one by one centimeter square. So all we have to do is add up the lengths of these blue segments right over here and they put it on this nice grid and each box here is one by one. So let's say we start up here. We want to make sure that we only go to where we started and we don't double count. So this perimeter is one, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty, twenty-one, twenty-two, twenty-three, twenty-four centimeters long. So it is twenty-four centimeters. The other way we could have thought about this is you could have looked at the length of each of these sides. So this is one plus, two plus, three plus, one plus, three plus, one plus. What is this? Five plus, two plus, four plus, two. And you would have also gotten twenty-four centimeters."
+    },
+    {
+      "startTime": 59835,
+      "endTime": 120581,
+      "text": "Let's do a couple more of these. What is the perimeter of the square? So once again, it's the length of all of the segments that define the outside boundary of the square. And by definition, a square, all of its sides, are equal. So you have four sides that are all seven meters long. So you could say it's seven meters, plus seven meters, plus seven meters, plus seven meters, or it's four times seven meters, or 28 meters. Let's do one more. What is the perimeter of the regular pentagon? So it's a regular pentagon, which means all of its sides have the same length. And they give us a side of one. The length of one is two. So all of the sides have length two. So it's going to be two plus two plus two plus two plus two, or essentially five twos. Or another way of thinking about it is it's five times two, which is going to be 10. You have five sides of this pentagon. Each of those sides is two units long. So two units long times five sides is going to be 10 units."
+    }
+  ],
+  "manifestSha256": "20b7445cdece747d117bd0caf19006f0d78701de5565f6774c1da33785dda8fd",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "4d549f4e07fb66fef2dcc4577b01b80e48094ca1c8e84b62c4605c9bdc5c013f",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "e118d61042a6419bb6ad270a73452c75791de06a2810f6cf2df893e6d58d4d5f",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "29128f5b721d9221161790ec86cbf777390d50283438888a75d1694eb3ba0100"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "5a16aae954eee917c2170546615a0426e14c2e476c6c446d52f06cf148e861f5",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "fbcf0267b61851873b8bff005d5560fa80373bc9554bfd615b06d03e045e957f"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "DdNDQ-XcYv4",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/DdNDQ-XcYv4.mp4/DdNDQ-XcYv4.mp4",
+    "sourceVideoSha256": "ce035eabbb170fcfab14b3dc7a53d64ec3a9fdc1ee5db8896c08af9f5761ba09",
+    "checkedAt": "2026-11-26T20:40:38.083518+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "e118d61042a6419bb6ad270a73452c75791de06a2810f6cf2df893e6d58d4d5f",
+      "medium-chunk-001.json": "5a16aae954eee917c2170546615a0426e14c2e476c6c446d52f06cf148e861f5"
+    },
+    "retainedTextSha256": "ba76995b974e6358717608b7551b62f9cb0b1bead19d31627eca4cfc0a399da0",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "20c6ef278aad92b31d5771b68084abfcdacfddb414356d6022b318d07a183071"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "88b709ed1ac5e9e8d3ebf2cd54a88b0c4f9de1aec9a7ed4a393b1490e21899d3"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "6763d2f483928b35970c0a7b8573a33e45645a0a9e29a5dfeb7d7cb1ae4a3610"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "9f0ef4185a4645b730443976a834c96090e76e3b0c0dfa20c5025553a3f31c5b"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "a80345e2f748fddaa4d42d84f7cfd49b11c6a990bd6462c5f88fca7e6e2f386f"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "c848ec6df2a8758c74c96032d37279166021a06098c6cac617d986bd9dd9647b"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "2e13fab307481df14a6f0b4b6129d8455aac66e166ea164c120d2b4112fb9e4e"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "be99751146ca37826ecbb77f94132134b1c1e862a00c8c3d51523db69c1940b5"
+      },
+      {
+        "second": 119,
+        "file": "review-119.png",
+        "sha256": "6601cc112d292dae93690478522175d621740d2ba126674164aec85456075dda"
+      }
+    ],
+    "reason": "Both whole first-choice medium outputs read against full independent overlapping0to62 and60to120.582 audio and nine frames plus full119. All narration and math match:gridcount1through24,side-sum1+2+3+1+3+1+5+2+4+2=24cm,square4times7=28m,regularpentagon5times2=10units. Natural spoken side of one length of one is two restart retained, clear following explanation resolves reference to one side. No missing instructional words found,no raw patches or replacement explanation."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "ba76995b974e6358717608b7551b62f9cb0b1bead19d31627eca4cfc0a399da0"
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "id": "2s4vTkBD4tQ",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/5th-grade-math-eureka-squared-aligned/xaf06646de8e27a4f:addition-and-subtraction-with-fractions/xaf06646de8e27a4f:add-and-subtract-fractions-with-unrelated-units-by-finding-equivalent-fractions-numerically/v/adding-fractions-with-unlike-denominators_indian_accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/2s4vTkBD4tQ.mp4/2s4vTkBD4tQ.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T10:41:31.249042+00:00",
+  "audioDuration": 420.513375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59319,
+      "text": "Let's say that we have the fraction 9/10 and I want to add to that the fraction 1/6. What is this? What is this going to equal? So when you first look at this, you say, oh, I have different denominators here. It's not obvious how I add these and you'd be right and the way to actually move forward is to find a common denominator to convert both of these fractions into fractions that have a common denominator. So how do you think about a common denominator? Well, a common denominator is going to have to be a common multiple of these two denominators of 10 and 6. So what's a common multiple of 10 and 6? And it's usually simplest to find the least common multiple. And a good way of doing that is start with the larger denominator here, 10, and say, okay, is 10 divisible by 6? No. Okay. Now is 20 divisible by 6? No. Is 30 divisible by 6? Yes. 30 is divisible by 6. So I'm just going through the multiples of 10 and saying, well, what is the smallest multiple of 10 that is divisible by 6."
+    },
+    {
+      "startTime": 59319,
+      "endTime": 120034,
+      "text": "and that's going to be 30. So I could rewrite both of these fractions as something over 30. So 9 over 10, how would I write that as something over 30? Well, I multiply the denominator, I'm multiplying the denominator by 3. So I've just multiplied the denominator by 3. So if I don't want to change the value of the fraction, I have to do the same thing to the numerator. I have to multiply that by 3 as well, because now I'm just multiplying the numerator by 3 and the denominator by 3. And that doesn't change the value of the fraction. So 9 times 3 is 27. So once again, 9 tenths and 27 thirtieths represent the same number. I've just written it now with a denominator of 30. And that's useful because I can also write 1 sixth with a denominator of 30. Let's do that. So 1 sixth is what over 30? I encourage you to pause the video and try to think about it. So what did we do? Go from 6 to 30. We had to multiply by 5."
+    },
+    {
+      "startTime": 120034,
+      "endTime": 178420,
+      "text": "So if we multiply the denominator by 5, we have to multiply the numerator by 5 as well. So 1 times 5, 1 times 5 is 5. So 9/10 is the same thing as 27/30 and 1/6 is the same thing as 5/30. And now we can add, now we can add and it's fairly straightforward. We have a certain number of 30/30 added to another number of 30/30. So 27/30 + 5/30, well that's going to be 27. That's going to be 27 + 5 + 5 + 5/30 + 5/30, which of course is going to be equal to 32/30. 32/30. And if we want, we could try to reduce this fraction. We have a common factor of 32 and 30, they are both divisible by 2. So if we divide the numerator and the denominator by 2, numerator divided by 2 is 16, denominator divided by 2 is 15."
+    },
+    {
+      "startTime": 178420,
+      "endTime": 239358,
+      "text": "So, this is the same thing as 16 fifteenths, and if I wanted to write this as a mixed number, 15 goes into 16 one time with the remainder 1. So, this is the same thing as 1 and 1 fifteenth. Let's do another example. Let's say that we wanted to add 1 half to 11 twelfths, to 11 over 12. And I encourage you to pause the video and see if you could work this out. We want to find a common denominator. If these had the same denominator, we could just add them immediately. But we want to find a common denominator because right now they're not the same. Well, what we want to find is a common multiple of 2 and 12. And ideally, we'll find the lowest common multiple of 2 and 12. And just like we did before, let's start with the larger of the two numbers, 12. Now, we could just say, well, 12 times 1 is 12, so that we could view that as the lowest multiple of 12. And is that divisible by 2? Yeah, sure. 12 is divisible by 2."
+    },
+    {
+      "startTime": 239358,
+      "endTime": 301269,
+      "text": "So, 12 is actually the least common multiple of 2 and 12. So we could write both of these fractions as something over 12. So 1/2 is what? Over 12. Well, to go from 2 to 12, you multiply by 6. So we'll also multiply the numerator by 6. Now we see 1/2 and 6/12. These are the same thing. 1 is 1/2 of 2, 6 is 1/2 of 12. And how would we write 11/12 as something over 12? Well, it's already written as something over 12. 11/12 already has 12 in the denominator. So we don't have to change that. 11/12. And now we're ready to add. So this is going to be equal to 6. This is going to be equal to 6 + 11. 6 + 11 over 12. Over 12, we have 6/12 + 11/12. It's going to be 6 + 11 over 12, which is equal to 6 + 11 is 17/12. If we wanted to write it as a mixed number, that is what? 12 goes into 17 one time with a remainder of 5."
+    },
+    {
+      "startTime": 301269,
+      "endTime": 359663,
+      "text": "So 1 and 5 over 12. Let's do one more of these. This is strangely fun. Alright, let's say that we wanted to add, we're going to add 3/4 to, we're going to add 3/4 to 1/5. To 1/5, what is this going to be? And once again, pause the video and see if you could work it out. Well, we have different denominators here and we want to find, we want to rewrite these so they have the same denominators. So we have to find a common multiple, ideally the least common multiple. So what's the least common multiple of 4 and 5? Well, let's start with the larger number and let's look at its multiples and keep increasing them until we get one that's divisible by 4. 5 is not divisible by 4. 10 is not divisible by 4 or perfectly divisible by 4 is what we care about. 15 is not perfectly divisible by 4. 20 is divisible by 4. In fact, that is 5 times 4, that is 20. So what we could do is we could write both of these fractions as having 20"
+    },
+    {
+      "startTime": 359663,
+      "endTime": 420513,
+      "text": "in the denominator, or 20 as the denominator. So we could write 3/4 is something over 20. So to go from 4 to 20 in the denominator, we multiplied by 5. So we also do that to the numerator. We multiply by 3 times 5 to get 15. All I did to go from 4 to 20 multiplied by 5. So I have to do the same thing to the numerator. 3 times 5 is 15. 3/4 is the same thing as 15/20. And over here, 1/5. What is that over 20? Well to go from 5 to 20, you have to multiply by 4. So we have to do the same thing to the numerator. I have to multiply this numerator times 4 to get 4/20. So now I've rewritten this. Instead of 3/4 plus 1/5, it's now written as 15/20 plus 4/20. And what is that going to be? Well that's going to be 15 plus 4 is 19/20. 19/20 and we're done."
+    }
+  ],
+  "manifestSha256": "4047694569274697d259f97060a16524793c22161d2f0c86ad92c8b2a26cb577",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "aaaafee5d08653ba1f865f3be52ac0c4f84488fb167282e26c12cfe5c5c8e684",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "9eb0f10a726738cb6784b331860ad220ade5607aa73621c487376ea327602018",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "73a2a6063c21e17a1b68ab253e1680c8866117a0b08b7417a9c40ba18d9a081d"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "38e0dd39f1a99ca373bcfc57a07aea49e7831289fadccef8306e85dff476e759",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "ceb0f06e06cc9b2e596526b54bdf613746ba40ec772d836c5162b010b425ff76"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "e9d25fc94c2cd9514de3c0af6caf454785ff56a598b8b261b7c7aa8411a7644c",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "3cbb4e7a61388644397da46b93146ece3c9400f0ae683744ee30909bb9837f77"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "9772af0f15a5569f33db48d30440449151b81e3b77a08a45e06596a8609dc38f",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "d9819f00c2758a41ec91fcf05f6e6322b5d80d7884499948ded30316a6afd460"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "b6a4c064d9c32ea71e67c45291746dc1788284b152c8fe9627791912139237e2",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "74f25e3ccb801697de3090d3af1bed71f6c30548d39c9cf4fc501df4c5cc9828"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "65095477e4f99a5ff024ab3d7106bd3919dafbd962c15783d591731c49ec3f1f",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "01bd0d80eec700509a803b844c64dfea68c4ec4494789e5ebb5f07448ac73e55"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "90ec2276a42f316805301c40f37cc79a524fab78a306c962c6dfacf183501fa0",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "7d77b78940e744b34c77dbe64a4eb7eac178f9d32191a938088f41d966f27984"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "2s4vTkBD4tQ",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/2s4vTkBD4tQ.mp4/2s4vTkBD4tQ.mp4",
+    "sourceVideoSha256": "a1385a2c0f6c622c3484413b0a7bb9460e5d14055c5718a1b37ac273de9a021a",
+    "checkedAt": "2026-11-26T10:41:31.247972+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "9eb0f10a726738cb6784b331860ad220ade5607aa73621c487376ea327602018",
+      "local-chunk-001.json": "38e0dd39f1a99ca373bcfc57a07aea49e7831289fadccef8306e85dff476e759",
+      "local-chunk-002.json": "e9d25fc94c2cd9514de3c0af6caf454785ff56a598b8b261b7c7aa8411a7644c",
+      "local-chunk-003.json": "9772af0f15a5569f33db48d30440449151b81e3b77a08a45e06596a8609dc38f",
+      "local-chunk-004.json": "b6a4c064d9c32ea71e67c45291746dc1788284b152c8fe9627791912139237e2",
+      "local-chunk-005.json": "65095477e4f99a5ff024ab3d7106bd3919dafbd962c15783d591731c49ec3f1f",
+      "local-chunk-006.json": "90ec2276a42f316805301c40f37cc79a524fab78a306c962c6dfacf183501fa0"
+    },
+    "retainedTextSha256": "5d79a09924ee46eeecb72c9eb62b5952a3e95868663b39a29e4ef24b0fc5621e",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "b27b67b2da89fb9a07c1bca2f0c571dec7833950f7048db95fc448311a926d54"
+      },
+      {
+        "second": 25,
+        "file": "review-25.png",
+        "sha256": "a57f95853213172921563d9a6b833208e60c7f616b0492ebe5e9c7000e8a7836"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "b807385f3d076e7595640a778fefabe06f39548c96a788c7d7fb48cd5a680c1e"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "6de5d96837240d9a8e5f3701552070abb66d17644e3983024ba15eeac184bca7"
+      },
+      {
+        "second": 100,
+        "file": "review-100.png",
+        "sha256": "aa1faecae3dbd2a4d9e836859c66fa3999dff707eed1c3ef8473a2f3d24e24b7"
+      },
+      {
+        "second": 125,
+        "file": "review-125.png",
+        "sha256": "f73559129997cb1923ed04712e0219afa081222448aa4afd60fd08d13ce58d4d"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "8420a84e7077e1ebd4289dfcb8a2f7096b333a853d868efa9b6b42fcca2d3e1e"
+      },
+      {
+        "second": 175,
+        "file": "review-175.png",
+        "sha256": "58645354ee7d87e8f119e95a1080abee03fbbee38bf5587b9e790b0984e16078"
+      },
+      {
+        "second": 200,
+        "file": "review-200.png",
+        "sha256": "7b4bbb2c0dba8fb19127931f9c6266cea2959d6cd7c377943887b78f2d7d22d5"
+      },
+      {
+        "second": 225,
+        "file": "review-225.png",
+        "sha256": "c0bf791ddb7574edcf2d6e635370947304f327bcd9e64d044ffa1efe81d94438"
+      },
+      {
+        "second": 250,
+        "file": "review-250.png",
+        "sha256": "0e7794a8c08fef1b028eeff5f4c36372d83ccda7afa55f2e22d4e8ab8ae9ec32"
+      },
+      {
+        "second": 275,
+        "file": "review-275.png",
+        "sha256": "890c79c97e786364af763fea894555d93c248649b0a3e1a8eb763f7d18f2d863"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "84e47a16603ab2af3449177705ccdf489825a4a41895e5212b46c2ba42214030"
+      },
+      {
+        "second": 325,
+        "file": "review-325.png",
+        "sha256": "218d04858352fe9664e1c7deeb4fcfbbf731a307de9264bc7c46532c6b8823e1"
+      },
+      {
+        "second": 350,
+        "file": "review-350.png",
+        "sha256": "fb5a986411b5261c9d6d85b4e47aa6b3cd6dd47213cb837b26ca089fc667d591"
+      },
+      {
+        "second": 375,
+        "file": "review-375.png",
+        "sha256": "9e7b9414606daa1854efadca79633ed9153ca8f07fe91376d99a83009fe2387d"
+      },
+      {
+        "second": 400,
+        "file": "review-400.png",
+        "sha256": "b2b34f0871d3390e1f50ba35ea729bc8aa6372b41d8f329c288a4fea6da37c65"
+      },
+      {
+        "second": 305,
+        "file": "review-305.png",
+        "sha256": "88c720e45743ab3412fad232e47c8f8be85ce4e8c9a6870765a10ff2f68c0d67"
+      },
+      {
+        "second": 420,
+        "file": "review-420.png",
+        "sha256": "2ef2c3877028e501aeae39c33072638e144839b14bff7b0173958381c7c8a2a8"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 200,
+        "text": "The source board writes 9/10 = 27/30 and 1/6 = 5/30, using factors of 3 and 5 respectively. It then shows 27/30 + 5/30 = (27 + 5)/30 = 32/30 = 16/15 = 1 1/15. These are the displayed fraction bars and grouping, separate from the unchanged raw audio text and its repeated wording."
+      },
+      {
+        "second": 305,
+        "text": "The second example on the source board is 1/2 + 11/12 = 6/12 + 11/12 = (6 + 11)/12 = 17/12 = 1 5/12. The numerator 6 + 11 is grouped above a single denominator 12."
+      },
+      {
+        "second": 420,
+        "text": "The final source-board example is 3/4 + 1/5 = 15/20 + 4/20 = 19/20. The narration multiplies both numerator and denominator of 3/4 by 5, and both numerator and denominator of 1/5 by 4."
+      }
+    ],
+    "reason": "All seven complete unchanged English outputs read. Independent opening confirms English and topic. All six cuts detected silence;adjacent outputs complete. Independent137\u2013167sec confirms repeated source phrasing in first sum;raw preserved. Eighteen spread frames plus full200300305420 inspected. Separate frame-cited notes preserve fraction bars, grouped numerators and mixed numbers;raw unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 200,
+      "text": "The source board writes 9/10 = 27/30 and 1/6 = 5/30, using factors of 3 and 5 respectively. It then shows 27/30 + 5/30 = (27 + 5)/30 = 32/30 = 16/15 = 1 1/15. These are the displayed fraction bars and grouping, separate from the unchanged raw audio text and its repeated wording."
+    },
+    {
+      "second": 305,
+      "text": "The second example on the source board is 1/2 + 11/12 = 6/12 + 11/12 = (6 + 11)/12 = 17/12 = 1 5/12. The numerator 6 + 11 is grouped above a single denominator 12."
+    },
+    {
+      "second": 420,
+      "text": "The final source-board example is 3/4 + 1/5 = 15/20 + 4/20 = 19/20. The narration multiplies both numerator and denominator of 3/4 by 5, and both numerator and denominator of 1/5 by 4."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "5d79a09924ee46eeecb72c9eb62b5952a3e95868663b39a29e4ef24b0fc5621e"
+  }
+}

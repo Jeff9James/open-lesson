@@ -1,0 +1,132 @@
+{
+  "id": "Hkumf0_zlNE",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/grade-1-math-snc-aligned/x06c78c7200e7aaa7:whole-numbers/x06c78c7200e7aaa7:numbers-0-9/v/counting-backward",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/Hkumf0_zlNE.mp4/Hkumf0_zlNE.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-29T11:43:14.025746+00:00",
+  "audioDuration": 28.2819375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 28282,
+      "text": "This is a number line! Let's use it to count backwards, starting from ten! Ten, nine, eight, seven, six, five, four, three, two, one! Awesome!"
+    }
+  ],
+  "manifestSha256": "15f357cba987e6fabdd1ae8be1ea101ed3d35a5338b646e3982f0a90c91ec079",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "03f4d387e3c7fae73ab46c77bc60e3c0e97956b7a1e2e60c770a09ea76bd85fa",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "24a32dcb6c40a34dd6a847ca495c9b27a812f5d57112d7466a779efe6e9c84f8",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "03f4d387e3c7fae73ab46c77bc60e3c0e97956b7a1e2e60c770a09ea76bd85fa",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "Hkumf0_zlNE",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/Hkumf0_zlNE.mp4/Hkumf0_zlNE.mp4",
+    "sourceVideoSha256": "1aa7670b68aafc60eacfaf5cbb0defe76507719590b9c149fda18509cbb47e2b",
+    "checkedAt": "2026-11-29T11:43:14.025746+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "24a32dcb6c40a34dd6a847ca495c9b27a812f5d57112d7466a779efe6e9c84f8"
+    },
+    "retainedTextSha256": "92fb2fc6b8ac293c75815c2bea21eea02cf304134ae50dd180e1775c9706144f",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "a95dc30070c95be6439883fc733d722c494e9d55e384213ad09d274a6f9733d8"
+      },
+      {
+        "second": 2,
+        "file": "review-002.png",
+        "sha256": "bce29bc8e0a3eb611ce351224520425f38c78ab79a33136d9c28574a508a41f4"
+      },
+      {
+        "second": 4,
+        "file": "review-004.png",
+        "sha256": "aa5b693c8d06ca1f033e4cab4ad3deabc8c91ce110b2da9dabf3c9b5cf4fd017"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "6662adc347dd40089f7c13ceb1ab7355b167c29498b747e0eb84e9f4b4fa2df8"
+      },
+      {
+        "second": 8,
+        "file": "review-008.png",
+        "sha256": "5e54ed1db2020576985325d31ae675d4139b0f68a00225f5c70ed3fc2db1127b"
+      },
+      {
+        "second": 10,
+        "file": "review-010.png",
+        "sha256": "3b09e2b65fe97d7329c45ddc0dfdf4db0bfb59d2accd6ac2acb010c593b9066b"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "03cde84c951ce38e8849e59bf5788cd5e52814ff409a7047673a0051b697d1b2"
+      },
+      {
+        "second": 14,
+        "file": "review-014.png",
+        "sha256": "efd75de391a5fb98a5ea5a6f342ba6c3c4fdf373dfe624eee2f5a0dd10fb54fb"
+      },
+      {
+        "second": 16,
+        "file": "review-016.png",
+        "sha256": "b678b0a91bd7e69449211bcec142695e1eca04a1956663e9792bb7c9f64bd89b"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "d1ce4c053368f76626e9ebafa8c441d9bd04e6ea016d80c37cab455686fb8cc5"
+      },
+      {
+        "second": 20,
+        "file": "review-020.png",
+        "sha256": "16fbdbc91f157b187578c48f3570ac2944fb9221b8ab0acdb6a3eec498f6bc1e"
+      },
+      {
+        "second": 22,
+        "file": "review-022.png",
+        "sha256": "1a360fb8cabbcd62417b1c63b28ad408cf898606d37c1bc531b9a9c471ad1685"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "43bd681349b46f0f46044e5dd0b6c9040eff565998a15124cfe4bedaa62fb9cb"
+      },
+      {
+        "second": 26,
+        "file": "review-026.png",
+        "sha256": "a05324db77538827fe5a44e2c568faa7d474dc9924158a1f617c2e158794100d"
+      }
+    ],
+    "reason": "Full 28.2819375-second source and complete single audio window independently rendered and compared. Entire number-line introduction, instruction to count backwards starting at ten, full ten through one sequence and Awesome match beyond punctuation/case and numeric spelling. Fourteen source frames at two-second intervals from zero through 26 inspected, confirming descending rider movement and all displayed number labels. No patches, omissions, or added words. No separate source note needed."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "92fb2fc6b8ac293c75815c2bea21eea02cf304134ae50dd180e1775c9706144f"
+  }
+}

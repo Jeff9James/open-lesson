@@ -1,0 +1,161 @@
+{
+  "captionTracks": [
+    {
+      "kind": "asr",
+      "languageCode": "en",
+      "name": {
+        "simpleText": "English (auto-generated)"
+      }
+    }
+  ],
+  "capturedAt": "2026-11-23T09:48:00.055Z",
+  "duration": "258",
+  "kind": "YouTube auto-generated captions",
+  "language": "en",
+  "panel": "\n  \n  \n  \n  \n    \n      Transcript\n      \n    \n    \n    \n  \n  \n  \n  \n  \n  \n\n\n\n\n\n\n  \n    \n      \n    \n    \n      \n    \n  \n\n  \n    \n      \n    \n    \n      \n    \n  \n\n  \n    \n      \n    \n    \n      \n    \n  \n\n  \n    \n      \n    \n    \n      \n    \n  \n\n\n\n\n\n",
+  "segments": [
+    {
+      "text": "The alternate form of the derivative of the function f at a number a denoted by f prime of a is given by this stuff. Now",
+      "time": "0:00"
+    },
+    {
+      "text": "this might look a little strange to you, but if you really think about what it's saying, it's really just taking the slope of the tangent line between a",
+      "time": "0:08"
+    },
+    {
+      "text": "comma f of a. So let's imagine some arbitrary function like this. Let's say that that is well I'll just write that's",
+      "time": "0:16"
+    },
+    {
+      "text": "our function f. And so you could have the point when x is equal to a. This is our x-axis. When x is equal to a, this",
+      "time": "0:24"
+    },
+    {
+      "text": "is the point a f of a. You notice a f of a. And then we could take the slope between that and some arbitrary point.",
+      "time": "0:32"
+    },
+    {
+      "text": "Let's call that x. So this is the point xf of x. And notice the numerator right here.",
+      "time": "0:40"
+    },
+    {
+      "text": "This is just our change in the value of our function. Or you could view that as the change in the vertical axis. So that would give you this distance right over",
+      "time": "0:48"
+    },
+    {
+      "text": "here. That's what we're doing up here in the numerator. And then in the denominator, we're finding the change in our horizontal values, horizontal",
+      "time": "0:55"
+    },
+    {
+      "text": "coordinates. Let me do that in a different color. So the change in the horizontal, that's this right over here.",
+      "time": "1:03"
+    },
+    {
+      "text": "And then they're trying to find the limit as x approaches a. So as x gets closer and closer and closer and closer to a, what's going to happen is is that",
+      "time": "1:09"
+    },
+    {
+      "text": "when x is out here, we have the second line. We're finding the slope of the second line. But as x gets closer and",
+      "time": "1:18"
+    },
+    {
+      "text": "closer, the second lines better and better and better approximate the slope of the tangent line where the limit as x",
+      "time": "1:25"
+    },
+    {
+      "text": "approaches a but doesn't quite equal a is going to be this is actually our definition of our derivative or I guess the alternate form of the derivative",
+      "time": "1:32"
+    },
+    {
+      "text": "definition and this would be the slope of the tangent line if it exists. So with that all that out the way, let's try to answer their question. with the",
+      "time": "1:40"
+    },
+    {
+      "text": "alternative form of the derivative as an aid make sense of the following limit expression by identifying the function f",
+      "time": "1:48"
+    },
+    {
+      "text": "and the number a. So right here they want to find the slope of the tangent line at 5. Here they wanted to find the slope of the tangent line at a. So it's",
+      "time": "1:55"
+    },
+    {
+      "text": "pretty clear that a is equal to 5 and that f of a is equal to 125. Now what",
+      "time": "2:04"
+    },
+    {
+      "text": "about f of x? Well here it's a limit of f ofx minus f of a. Well, here it's the",
+      "time": "2:12"
+    },
+    {
+      "text": "limit as x the 3r - 125. And this makes sense. If f of x is equal to x 3r, then",
+      "time": "2:18"
+    },
+    {
+      "text": "it makes sense that f of 5 is going to be 5 to the 3r is going to be 125. And we're also taking up here the limit as x",
+      "time": "2:25"
+    },
+    {
+      "text": "approaches a. Here we're taking the limit as x approaches 5. So this is the derivative of the function f of x is",
+      "time": "2:34"
+    },
+    {
+      "text": "equal to x the 3r. Now let me write that down in the green color. X to the3 at the number a is equal to 5. And so we",
+      "time": "2:43"
+    },
+    {
+      "text": "can imagine this. Let's try to actually graph it just so that we can imagine it.",
+      "time": "2:52"
+    },
+    {
+      "text": "Actually, I'll do it out here where I have a little bit better contrast with the colors. So let's say that is my y-axis.",
+      "time": "2:57"
+    },
+    {
+      "text": "Let's say that this is my xaxis. I'm not going to quite draw it to scale.",
+      "time": "3:04"
+    },
+    {
+      "text": "Let's say this right over here is the 125 or why. This is when y equals 125.",
+      "time": "3:09"
+    },
+    {
+      "text": "This is when x is equal to 5. So they're clearly not at the same scale. But the function is going to look something like this. We know what x to the 3r looks",
+      "time": "3:16"
+    },
+    {
+      "text": "like. It looks something like this. So here our a is equal to 5. This point right over here is 5a 125.",
+      "time": "3:24"
+    },
+    {
+      "text": "And then we're taking the slope between that point and an arbitrary x value or I should say an arbitrary other point on",
+      "time": "3:33"
+    },
+    {
+      "text": "the curve. So this right over here would be the point we could call that x x3.",
+      "time": "3:40"
+    },
+    {
+      "text": "We know that f ofx is equal to x the 3r.",
+      "time": "3:46"
+    },
+    {
+      "text": "And let me make it clear this is a graph of y is equal to x to the 3r. And so this expression right over here all of this this is the slope between these two",
+      "time": "3:51"
+    },
+    {
+      "text": "points. And as we take the limit as x approaches 5. So right now this is our x. As x gets closer and closer and",
+      "time": "4:00"
+    },
+    {
+      "text": "closer to five, the seeant lines are going to better and better approximate the slope of the tangent line at x= 5.",
+      "time": "4:07"
+    },
+    {
+      "text": "So the slope of a tangent line would look something like",
+      "time": "4:14"
+    }
+  ],
+  "sourceUrl": "https://www.youtube.com/watch?v=mu5VMK-VL6E",
+  "title": "Worked example: Derivative as a limit | Grade 11 | Physics | NCERT | Khan Academy (IN accent)",
+  "videoId": "mu5VMK-VL6E"
+}

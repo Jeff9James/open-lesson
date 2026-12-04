@@ -1,0 +1,154 @@
+{
+  "id": "DiG1ToI_QG8",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ncert-math-class-8-winter-bridge/x07a8c25cbfcc9660:week-1/x07a8c25cbfcc9660:untitled-212/v/inverse-property-of-multiplication-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/DiG1ToI_QG8.mp4/DiG1ToI_QG8.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-27T23:53:44.784771+00:00",
+  "audioDuration": 195.4655625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59667,
+      "text": "Let's say that I have 5 lemons, so that's 1, 2, 3, 4, 5 lemons. And I were to ask you, what do I have to multiply times 5 to get 1? Or in this case, what do I have to multiply times 5 lemons to get 1 lemon? And so another question you might ask, because really multiplication and division are two sides of the same coin, is what do I have to divide 5 by to get 1 lemon or yellow circle or whatever I have drawn right over here? Well, if you have 5 things and if you divide by 5, you're gonna have 5 groups of 1. So if you divide by 5, you're gonna have 1, 2, 3, 4, 5 groups. So you could say 5 divided by 5 is equal to 1. Take 5 things and divide it into 5 groups, then each group is going to have 1 in them. Or you could say 5 times 1 fifth is equal to 1. And I use the dot for multiplication here. And I could also say 5 times 1 fifth."
+    },
+    {
+      "startTime": 59667,
+      "endTime": 119614,
+      "text": "is equal to 1. These are all really saying the same thing. Maybe what's kind of interesting here, although it's not some huge learning, it's really just another way of writing, what you already probably know is, this idea that I have a number and I multiply it times, it's multiplicative inverse. And most of the time when people talk about inverses in mathematics, they are talking about the multiplicative inverse. Then I'm going to get 1. So 5 times 1/5 is equal to 1. But that's just because 5 times 1/5 is the same thing as 5 divided by 5. If you were to actually multiply this out, you actually take 5 times 1/5. This is equal to 5 over 1 times 1 over 5. You multiply the numerators, 5 times 1 is 5. Multiply the denominators, 1 times 5 is 5. So you have 5/5. And 5/5 is the exact same as one. So if someone were to ask you a question, they say, \"Hey!\""
+    },
+    {
+      "startTime": 119614,
+      "endTime": 180631,
+      "text": "I have the number 217 and I want to multiply it by something and I want to get 1 after multiplying it by that something well then you say well look if I took 217 and divided it by 217 that would get me to 1 and dividing by 217 is the exact same thing as multiplying by 1 over 217 multiplying by its multiplicative inverse which is once again a word that is fancier than the actual concept you are just multiplying by the inverse of this number another way to think about it is if I have 5 things and I take one fifth of those 5 things how many things do I have? well if I take one fifth of 5 things I have exactly one thing right over here but the general idea is super duper duper simple if I have some crazy number say 8345 that's actually not so crazy let's turn it to something in the millions and 271 so 8345271 and I say what do I have to multiply by? and now I use this multiplication symbol right now"
+    },
+    {
+      "startTime": 180631,
+      "endTime": 195466,
+      "text": "What do I have to multiply that by in order to get 1? I just have to multiply it by the inverse of this. The multiplicative inverse of this, so 1 over 8,345,271."
+    }
+  ],
+  "manifestSha256": "ac34699b10ac5cd64d2e06ff96bca201b1769d99a18dbaa58bbaca5621b4c3e3",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "c4b42a9502aa5a9b89c48ad06ffe4445480d54f30526f4a4ee4f068b21367df6",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "2099aca708dfa2629ca32341be33257436e9de1806e33b6bfedb8965de178df5",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "66b51a99560ba4bd317f0cf326d5b031fb0c167ded0021babac2509eb3fe3abd",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "9a728ba73c59c1b66b1f2ac3d6d55d5dba802d372691ef5bf934ebb881bf4789",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "0352d5e1f41cc2903cb6e54bbe563c2197a3f5385e64c203f31e2bd4467207dc",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "33451c68f8bde4fbfb2bef57038dafc301117baacc8f81328cf606aa353f7e38",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "587c777f35753d882c0ea8dacacdfc328b9e3e0cd42c8813c74942f1741e9b7c",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-003.json",
+        "rawSha256": "2d655a12c7c43d3cba2eba2e93357faea8928f7f300ed5583972a3860ebf5e91",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "54c80d9c250fdc9c440d3b932ac492678729176bb108b0ee1a23f8974db9eef3",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "f2f649a7f36ee4c853c9a45b5306e78d3cb5a7c5658de5316aa4b04cb8709026"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "DiG1ToI_QG8",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/DiG1ToI_QG8.mp4/DiG1ToI_QG8.mp4",
+    "sourceVideoSha256": "81665d4d0bcfacbf73edab6987d0ac55e986556fc9a7b70d7fdf89d9c5e5c039",
+    "checkedAt": "2026-11-27T23:53:44.782856+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "2099aca708dfa2629ca32341be33257436e9de1806e33b6bfedb8965de178df5",
+      "medium-chunk-001.json": "9a728ba73c59c1b66b1f2ac3d6d55d5dba802d372691ef5bf934ebb881bf4789",
+      "medium-chunk-002.json": "33451c68f8bde4fbfb2bef57038dafc301117baacc8f81328cf606aa353f7e38",
+      "medium-chunk-003.json": "2d655a12c7c43d3cba2eba2e93357faea8928f7f300ed5583972a3860ebf5e91"
+    },
+    "retainedTextSha256": "68fb3abad7b070ff2bfaec0d6aa8e7f2c6a22fb723002f834789e819ce1315ed",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-001.png",
+        "sha256": "af52053cb63bad7112deac18d36538907d01137f2ab658e61c74d0d327036243"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "037d9e031521d4100854bc8697ca545c695651197b7a44b44b2d5979e43b09a6"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "dd77e2662a752f0c9d5fc1420a102866f58832105523432d456f3214266b61bb"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "25bc976f9d6919465aa02c2d7719b808ff3e6bf111061e13e35d8911b7dd9cca"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "ef60e8573f9402fc23641cb7f6ab0861ec76960243941ba9f27c7edfe55d3c8d"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "fbee33914d2c9e3a3be17ed3e70259dae9c1fbd0fbcb477c28b098bd7eaaf608"
+      },
+      {
+        "second": 144,
+        "file": "review-144.png",
+        "sha256": "d9dbd301a371fb847f0d2773502a90377fef3074f9898985a2ae30bc58d0692b"
+      },
+      {
+        "second": 168,
+        "file": "review-168.png",
+        "sha256": "57f55e68998c986c732adaf1f91e7ce985297f3a01a2e04bc064f5a7efcf7c55"
+      },
+      {
+        "second": 194,
+        "file": "review-194.png",
+        "sha256": "ccd225b1c873c191bc70f7fcfbdd482902afc55c839c8501bfc15ca7f3edd4b4"
+      }
+    ],
+    "reason": "All four full source audio windows, nine overview frames and fullsize168194 reviewed. Turbo000 and medium001002003 match the complete explanation, reciprocal identities, 217 example and final 8345271 example. Numerical speech formatting and punctuation vary but no words patched or instructional content lost. Unused medium000 changes I were to ask into I have to ask. All alternatives retained. Every cut detected silence."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "68fb3abad7b070ff2bfaec0d6aa8e7f2c6a22fb723002f834789e819ce1315ed"
+  }
+}

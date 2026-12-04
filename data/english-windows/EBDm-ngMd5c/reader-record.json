@@ -1,0 +1,211 @@
+{
+  "id": "EBDm-ngMd5c",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/electromagnetism/x4352f0cb3cc997f5:maxwell-s-first-equation/x4352f0cb3cc997f5:introduction-maxwell-s-first-equation/v/introduction-to-maxwell-s-first-equation-an-alternative-to-coulomb-s-law",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/EBDm-ngMd5c.mp4/EBDm-ngMd5c.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T11:59:31.297779+00:00",
+  "audioDuration": 79.4229375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60742,
+      "text": "- We know how to find electric field due to one point charge, but how do you do that when there are two or three point charges, or like in a more realistic case, an infinite amount of point charges smeared over a wire or spread over a thin surface of a capacitor? That's basically what we'll tackle in this unit. We'll start by learning about this fancy thing called the superposition principle, which will help us deal with two or three or as many discrete charges as we want. And then we'll attempt to use the same for the more realistic cases with the charges spread continuously and see how the math starts to get so horribly complex. And at this point, instead of crying about the integrals, we will shift our perspective. We will imagine electric fields to be a flow and introduce a brand new idea called flux. Why? Because this lets us reformulate Coulomb's law into a more powerful and elegant version called the Gauss's law. We will then see a glimpse of its power by revisiting the realistic cases, the charges that are spread out more continuously, and we'll see that Gauss' law will now finally"
+    },
+    {
+      "startTime": 60742,
+      "endTime": 79423,
+      "text": "help us tame these beasts without any mathy integrals and as we will see in the future units gauss's law can do so much more and that's why it's one of the four pillars of electricity and magnetism welcome to the first maxwell's equation i'll see you inside"
+    }
+  ],
+  "manifestSha256": "568d1c630ee70e2f36a7f9f567cd886c7e6c01bbf0cda87ec1846c78150e461d",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "9c489007018b7122182db1a8de09d523118a27d9f2f9d4d831b37b511757b9dd",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "5e9dd6e7715a19c8974377ac5c492033f91f659235676752f842edfb73b9868c",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "723be3f12904de3b01d524bd41be647cb23527b90461c4de5ffaab1006d39370",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "7f86b5c0918364cd30c41769eec40244557b15d2c9ca6f2cfb132c0d08a3d1bf",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "b91673ebd29a2546425227fc9e93d67cd469a82452e3eb670f9da29e056e4b48",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "EBDm-ngMd5c",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/EBDm-ngMd5c.mp4/EBDm-ngMd5c.mp4",
+    "sourceVideoSha256": "289619c394c54da1ce0ac3749a8eb25ae90eed3eeb163c6f216bd7a08a6c611c",
+    "checkedAt": "2026-11-28T11:59:31.297779+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "5e9dd6e7715a19c8974377ac5c492033f91f659235676752f842edfb73b9868c",
+      "turbo-chunk-001.json": "7f86b5c0918364cd30c41769eec40244557b15d2c9ca6f2cfb132c0d08a3d1bf"
+    },
+    "retainedTextSha256": "bf1ffccdb5e62f160d2bf2eadb91ed2a701fd84a2f772b98e0a9d2d40dd8a7a8",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "89394d9eb43540d76f89588799e24617e06e4671c3dfd9adadd63e23b2baf28d"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "c1205bf32aab42d7ca373df092de4f4518db5873b66569cc2faa5e6feb700f73"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "703a33def30b6b31ace9a089d5bdcf38ef6f7df0169228fb1795e251772d70b3"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "01c389cf850cc8dd1d356839e11ade6437f6730d860739e06a4ee68ac6e81e83"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "f9046db2f7d9884f496505ca7e5e36348b4402d7671904920c25f7ede923d609"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "fce21a00d4867823de5005e45e82c08164bc322d69f2448deb2dbef0df0ac70d"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "d1f2bd2ba2b554899cb0981fcfefd79769fe98f8388006814648a32118815221"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "7544370f41af98a31f239a0d799c65b572c32f4d65580d66ffd240a08f26e1d8"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "7953b0a280d8e8a934632e5af80b636b2159ce98d774329ad90cf1ccde081612"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "0d40690d593b3d9a8faacc77966e92fe69d125a7ce90fafe646f7ee11873daf0"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "300ba2d1df500a8ddbb71a4b199493511df6209367e69e1b726c7403dbac6753"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "fdd81be5c3ad82707e3677c17c14c32b7eb5c4f6c5990d644e32b1641b6c92e5"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "764ef716493865be5478a0eee9f128eec424600f45cf52540a26e78a520a594d"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "ae45a57f3787df474b97adc429571dea6bf36e10346fd0b4f6cff45ae372f2b9"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "39f82de85c7ebd2ed3fd6b75e76d3c80a7ea4a8effa3f7c8b712c75e9c62d250"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "ceeb8493272b1ab4552d54e26dc3af887d2496167cbb40f5e66d5bf73117285f"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "59b07588984c6f603d61d9c08235eead80b787fd4fe330e051454257c033e5e3"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "416c9166e9ae4accc81ae73cf0945ff7b0083ffe28eb069f17dba400c1d7ae30"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "9fe17e8902a00900a21b385f68cad6df10916f8fe3fb47bd73919356fc2f0a13"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "a3b0f92483e8dc94a78e28b7041dbef09a723df47bfb463240ce82e6b50e1584"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "9352fed488e55f2bca13758b0fe02c17c6ba6ee32d920ef68a650f4eae06b475"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "9db51fb35dc435ffde3f9e4d3ceedacbca1d105abcbdc29a9aa0f936aa761180"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "f97d5d69dc9c2f3a8ac13793c0862951b104fdc444779b9b81b7fdd8743b8ac6"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "73d9c9c0ce175e370704a165a69076be1f5623806b3ad52ab9983de66c3ed1e2"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "2eb1ae1553251ad811d8fdcacacf02ede9fa7207ff0a201f578c45a0295d17d9"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "b0c7b7c06e57d373ac2c5b15c55fe917d5e619ecfc7882715b0e102f334425bd"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "cbf021919de0ef9cea96fdd26d64e4adcd65ea22db618804180015d3e06f6b1e"
+      }
+    ],
+    "reason": "Full 79.423-second source audio independently rendered and compared against both complete unchanged turbo windows. Full explanation and every math and technical term match, including superposition, flux, Coulomb and Gauss laws. Only the non-instructional repeated article the before realistic cases is omitted, within the narrow repetition gate. No text patches. Twenty-seven source frames inspected showing unit overview, worked-example screenshots and flux/Gauss diagrams. Tesla coil image is a source illustration, not an activity instruction. First-choice decoder, no alternative needed."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "bf1ffccdb5e62f160d2bf2eadb91ed2a701fd84a2f772b98e0a9d2d40dd8a7a8"
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "id": "BsJ-y1PtRlc",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-1-ncf/x2d5c3431f095f37d:utsav/x2d5c3431f095f37d:identifying-and-creating-patterns/v/identifying-a-number-pattern-rule-2-3-2",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/BsJ-y1PtRlc.mp4/BsJ-y1PtRlc.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-27T06:57:24.085982+00:00",
+  "audioDuration": 164.6526875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60476,
+      "text": "Hello little friends. Let's go on a number adventure. We will look at some numbers and try to find out what comes next. Are you ready? Meet bunny Bobo. Bobo loves to jump but only in twos. Let's watch him jump. He starts on number 2 then he jumps to number 4. That's 2 plus 2, 4. Then he jumps to number 6. Again, 4 plus 2, 6. Then comes number 8. Yes, another plus 2. So we are adding 2 each time. What will be the next number? 8 plus 2, 10. Bunny Bobo landed on number 10. Now let's look at a new pattern. 1, 4,"
+    },
+    {
+      "startTime": 60476,
+      "endTime": 119878,
+      "text": "7 and 10. Let's check what's happening. 1 to 4, that's the jump of 3 steps. 1 plus 3 equals 4. Then from 4 to 7, again we have to add 3 steps. 4 plus 3 equals 7. 7 to 10, again add 3 more. So, here the rule is plus 3. So, what do you think will come after 10? Let's add 3. 10 plus 3 equals 13. Now, let's try a new kind of pattern. Here, the numbers are going down. 20, 18, 16, 14. From 20 to 18,"
+    },
+    {
+      "startTime": 119878,
+      "endTime": 164653,
+      "text": "we take away 2. From 18 to 16, we take away 2 again. From 16 to 14, we again do a minus 2. 16 minus 2 equals 14. So, here the rule is, we are taking away 2 each time. So, what comes after 14? 14 minus 2, that is 12. So, when you have to crack a pattern, you have to first find the rules. Once you found the rule, it will be very easy to guess the next numbers. You can try creating some of these interesting patterns on your own. Bye-bye."
+    }
+  ],
+  "manifestSha256": "04639117fad772207ea49c51cbeab97937a25f4b8364d642911462dee88d985b",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "1e09c432795f83721146475a14881ef120b8eba75bdc72495ceb419fc55e3a9c",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "d21b22ce0fa2497bbb6e9702c6fd2ec3e47a6914e3200e9ebdb3fdd0a5a07a29",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "c2dcef6b0f464db6e1c15e83447aa01f89c86fc1548b502eca55c03c023485b0",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "c28894d4bfda84adbe1257fa6c9249196fc592b8c2ee150dfe813729092da7a5",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "f90e99c5dbca4328b8f14b464f83065483824c4ac75d3c4dc21ba7098a5455e1",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-002.json",
+        "rawSha256": "2517e224b45f9850acfd1cb3401febead9e9059f387ea1aa7fd2222b154f199f",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "32122a867d0f83401e090c35f21ed66d7c5614aae18e94112f5b0d6f1d2209a8",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "4dfe6b49fd04839ddfc8f033d8271eb0a6c9c0ead6d6bb7adee2e55875cb9c65"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "BsJ-y1PtRlc",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/BsJ-y1PtRlc.mp4/BsJ-y1PtRlc.mp4",
+    "sourceVideoSha256": "937b203efd3874ec9fa65a27740ba6074299a1afa768e5ca0df615936beec66a",
+    "checkedAt": "2026-11-27T06:57:24.084400+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "d21b22ce0fa2497bbb6e9702c6fd2ec3e47a6914e3200e9ebdb3fdd0a5a07a29",
+      "turbo-chunk-001.json": "c28894d4bfda84adbe1257fa6c9249196fc592b8c2ee150dfe813729092da7a5",
+      "turbo-chunk-002.json": "2517e224b45f9850acfd1cb3401febead9e9059f387ea1aa7fd2222b154f199f"
+    },
+    "retainedTextSha256": "5886c4a1a1b91bc4944e963b834a64b819b9223403ca61e35901dbcd441c66be",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-001.png",
+        "sha256": "5acac50cb088a6e733b06d0a1244a380cda730369ff838e54055ef1c95620355"
+      },
+      {
+        "second": 20,
+        "file": "review-020.png",
+        "sha256": "88e7612722b6f16d73622f6818aefed80cdb5ea26b267ecb1a23466094efed8f"
+      },
+      {
+        "second": 40,
+        "file": "review-040.png",
+        "sha256": "c3af008dbd299517aead73e3bc633910233b1a52663c181a9258fb7f349ff6b5"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "96bb08aa9692cc5d8e3c84b00c468f480d9a2a158618c0a2f9ef577193c56a87"
+      },
+      {
+        "second": 80,
+        "file": "review-080.png",
+        "sha256": "d81c3d127149f4dd7dce582d7ab3fbe51906c0f457c604ef66f943b195778abc"
+      },
+      {
+        "second": 100,
+        "file": "review-100.png",
+        "sha256": "971c30311b5d5889364a8cf4088ea3670d40062cf827ebf42ab04a4c35a2647b"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "6c356a589a4e47409d67123598c3946417ab479cdb4fdb22039bad12209dd59a"
+      },
+      {
+        "second": 140,
+        "file": "review-140.png",
+        "sha256": "1e918a0236256e65a542fa4feb2ba65467b4885e96b2c16052f6a95b769f2388"
+      },
+      {
+        "second": 163,
+        "file": "review-163.png",
+        "sha256": "1393a6a688e067e6233cedd820a7661ef13b9924c28e0d8f268843c83c7c34f7"
+      }
+    ],
+    "reason": "Full independent audio000001002 and nine source frames including fullsize final163 reviewed. Turbo windows match complete number-pattern explanation. Bunny +2 to10, +3 sequence1,4,7,10,13, minus2 sequence20,18,16,14,12 match audio and frames. Medium000 adds invented trailing3,4 and stays unused. Whole raw turbo windows unchanged, no patches."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "5886c4a1a1b91bc4944e963b834a64b819b9223403ca61e35901dbcd441c66be"
+  }
+}

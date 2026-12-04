@@ -1,0 +1,125 @@
+{
+  "id": "n3s4UtAqhD4",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/up-class-10th-science/x5d08d26681869997:carbon-and-its-compounds/x5d08d26681869997:bonding-in-carbon-covalent-bond/v/carbon-its-compounds-introduction",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/n3s4UtAqhD4.mp4/n3s4UtAqhD4.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T15:50:43.475796+00:00",
+  "audioDuration": 62.077625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 62078,
+      "text": "This is diamond, one of the hardest substances on earth. It's hard and pricey. And this is graphite used in pencils. It's soft and cheap, but they are both completely made of carbon, just carbon. Then why do they vary so much? Because carbon is the most versatile, the most unique element in the universe. It is the only element that has the ability to form billions of different compounds, from the food we eat, to the clothes we wear, to the air we breathe. You will find carbon everywhere and it forms the backbone of life on earth. But wait a second, why carbon? And what makes it so special? That's what we will learn in this chapter. We'll understand the kind of bonds that carbon forms and we'll get a glimpse of all the amazing molecules it can create. I hope you're excited. Let's start."
+    }
+  ],
+  "manifestSha256": "b2675f4a39c2ba10e13f4316ef6cd6942043a68ad90e3b34346e23ef7409a3c1",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "00feffad628bd5b3121d734c95b4f3907c5780aa91d829cdaeb0a219995bdd2b",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "28ee279cd5effc9ee29a81164b6ba2b264fddf369ab16038c6e32843b02bdf67",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "00feffad628bd5b3121d734c95b4f3907c5780aa91d829cdaeb0a219995bdd2b"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "n3s4UtAqhD4",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/n3s4UtAqhD4.mp4/n3s4UtAqhD4.mp4",
+    "sourceVideoSha256": "f37b1fc3c888270315ef91461fe62d5b75c7eab0bc7cdb8e483e1e65d5515c6b",
+    "checkedAt": "2026-11-26T15:50:43.469882+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "28ee279cd5effc9ee29a81164b6ba2b264fddf369ab16038c6e32843b02bdf67"
+    },
+    "retainedTextSha256": "6679f20518df40928083759a3f9468053ba87c87d6931de75103e144ad3c0aee",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "ad3b70abfaa0f8804c3f8af80dd3eef2be7d471c73f3cc335e312dfd9a591456"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "37afc363cd5c5777c48d9ffa61da4a6397e830cad8bd9e2e3f5e77d7e589c531"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "2269ba62c11154fe0984bf71b4b9c6ddd62669c6346e371b2f14eb6a66f048ee"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "c2a3b0445bc163c73930e121094e844f858169aefb795007c3ac49630111c540"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "4d24947acd68c1869b96f6a0a11f7b76f886db4754fba0055beaa2f2b0f98f40"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "e439396f8438eea552107193bc15e47aca52f88dbcdcf5d4cda433eb8f6a6b3d"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "6bdd14027532eadb97e4803342af2c79181a6200924fc7ad8d0da16ac9b4b628"
+      }
+    ],
+    "sourceConflictNote": {
+      "attributionOnly": true,
+      "noChoiceMade": true,
+      "summary": "These frame-cited notes describe the source claims and preview board separately from the unchanged automatic audio text. They do not independently validate the chemistry or supply a missing explanation.",
+      "statements": [
+        {
+          "second": 20,
+          "text": "The recording describes carbon as the most versatile and unique element, and says it can form billions of compounds. These are the recording's introductory claims, not independently validated statements added by the library."
+        },
+        {
+          "second": 60,
+          "text": "The source preview board is headed Homologous Series (same functional group). It labels Alkanes with CH\u2084, C\u2082H\u2086, C\u2083H\u2088; Alkene with C\u2082H\u2084, C\u2083H\u2086, C\u2084H\u2088; Alkyne with C\u2082H\u2082, C\u2083H\u2084, C\u2084H\u2086; and Alcohols with drawn C-OH chains. These are displayed source labels and formulas. This short introduction does not explain the structures step by step, so no missing explanation has been invented."
+        }
+      ]
+    },
+    "reason": "Parent 21:20:17 editorial direction approved attribution-only notes, no error verdict, no replacement chemistry, raw unchanged. One whole first-choice medium.en output read in full. Fresh English/source license/no captions checked. Independent overlapping opening and ending audio covers the full recording. All seven spreadframes and full30/full60 inspected. No claim about transient counter. Final board is a source preview, not a separately invented explanation."
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "noChoiceMade": true,
+    "summary": "These frame-cited notes describe the source claims and preview board separately from the unchanged automatic audio text. They do not independently validate the chemistry or supply a missing explanation.",
+    "statements": [
+      {
+        "second": 20,
+        "text": "The recording describes carbon as the most versatile and unique element, and says it can form billions of compounds. These are the recording's introductory claims, not independently validated statements added by the library."
+      },
+      {
+        "second": 60,
+        "text": "The source preview board is headed Homologous Series (same functional group). It labels Alkanes with CH\u2084, C\u2082H\u2086, C\u2083H\u2088; Alkene with C\u2082H\u2084, C\u2083H\u2086, C\u2084H\u2088; Alkyne with C\u2082H\u2082, C\u2083H\u2084, C\u2084H\u2086; and Alcohols with drawn C-OH chains. These are displayed source labels and formulas. This short introduction does not explain the structures step by step, so no missing explanation has been invented."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "6679f20518df40928083759a3f9468053ba87c87d6931de75103e144ad3c0aee"
+  }
+}

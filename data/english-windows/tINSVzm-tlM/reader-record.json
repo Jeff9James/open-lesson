@@ -1,0 +1,276 @@
+{
+  "id": "tINSVzm-tlM",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/electromagnetism/x4352f0cb3cc997f5:the-sun-shouldnt-be-alive-heres-why/x4352f0cb3cc997f5:introduction-the-sun-shouldnt-be-alive/v/introduction-the-sun-shouldn-t-be-alive-here-s-why",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/tINSVzm-tlM.mp4/tINSVzm-tlM.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T13:11:44.201517+00:00",
+  "audioDuration": 101.6211875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60105,
+      "text": "As we speak, protons are smashing into each other, releasing energy inside our sun. But wait, protons repel each other, right? So they need very high speeds to overcome that repulsion, meaning they need very high temperatures. But how high? Well, by the end of the unit, we'll be able to just calculate that. Problems like these are best solved by using conservation of energy. But to do that, we need to first learn how to calculate electric potential and potential energies. So we first start by getting a solid intuition of what potential is and how is it different than potential energy, what negative potential is, all of that stuff. Then we will solve some conceptual problems on what happens to these potentials and potential energies when charges move, when they come close to each other, when they go farther apart. All of this will further solidify our understanding. And then finally we'll learn how to calculate potential due to charges and then finally use that to calculate potential energies of a system."
+    },
+    {
+      "startTime": 60105,
+      "endTime": 101621,
+      "text": "of charges. We will then be ready to use conservation of energy to find out how fast the protons need to be and hence how hot the sun needs to be. And spoilers, we'll find that the sun is not nearly hot enough for this to happen. It shouldn't be alive. You may be thinking, so wait, what's going on? That will be a story for another day, but just the fact that we can use a pen and a paper, sit on our chair, sip hot coffee, and predict how hot stars need to be for protons to be smashing into each other, just the fact that we can do that, that itself is so fascinating for me. So if you're as excited as I am, let's jump right in."
+    }
+  ],
+  "manifestSha256": "bab07ecaf0573d2cdd7034f22010a4ea65a4c46cc5f040091bd1e17192d9dba5",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "3d50b111ac22c3536ea5108dc4eb3b175329cddf83258e7af2e3cff098e22d20",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "237e8d8efa018880073c52083d213952545bbf558e9c77a2529410f781b051f9",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "df40b14bbed33e599089b0ffe20cc68b78814ee9a362617a53940842614da2d4",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "9d090718e058b68f73897fc811af9e819455ffa28cfa74e17de17f573c353613",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "6fb4e8298e24332d5e5ee0cebc0aa59a0c4076a609a115175568bce31b87898b",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "tINSVzm-tlM",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/tINSVzm-tlM.mp4/tINSVzm-tlM.mp4",
+    "sourceVideoSha256": "fef621b76a3dcfa6fd747460d3b58ee70dcdae239696d00d3fb39ed5d6d3fc84",
+    "checkedAt": "2026-11-28T13:11:44.201517+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "237e8d8efa018880073c52083d213952545bbf558e9c77a2529410f781b051f9",
+      "turbo-chunk-001.json": "9d090718e058b68f73897fc811af9e819455ffa28cfa74e17de17f573c353613"
+    },
+    "retainedTextSha256": "da4d3661a8efc043a9226b6c4366b24ca4f49d6398e4d3a383d248944c647f7a",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "27c721c40b0888714f9873a7d6632bd3da74158a56293644703c4567d98ed358"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "21bd93caae9db6d9a61f34a52c30f45c0057902e7288205e24ed3c958b50f7bb"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "479f281bc4cf945de827f8f42d3332d87899bd685ff3e0e7d530906519f46835"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "d6c8965580ac7eafd992d9e55226610c08663657c885ec8c6f60b9fa2501c65b"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "03eff2443bbf272774467a2f234e961451ed8b1b9d58948b443489c1b169a4cc"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "5d565a00f7c57d3446943b1acbcf2430dc82a4c8e18e1a22dcb4bd246f315806"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "3f9559da9e09533a9e8b3f72816680ea2532d11ff3775ec7a2fa6829a399f768"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "6e88014037f33578711ce89e5648e016fc819e795e00cc1afbc020f641e30baa"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "79ca42feb336b5772797286f89b5e97a710cdfc79a16712bec633cf7468360e9"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "676f5eec1b27db0eec3a12f8748f1b07453cd9c706eca1a2a52099f129a763b7"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "941ccc92d3ef88d9278ee8a3c2533eeb92456c3695241471c133426e97eea300"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "afc607d1718de36f44ddc08acc6b6faa62f9600fb8a5d0c981e32738001011f0"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "7b53c5fb521f8bf40ce3cf72da5836da44b54e4ee10e22f5b9fc1e57bc91330c"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "98b36e1812adcdf5f045c2f98db93b5700f7d6ae9131b38c76b9c89b8224d47b"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "370248a0788531a1c53d6038344e6a0d44861156fadaaba7aa00fc327085dad3"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "ae0099c685a1abc28c19fd6eff8dc4ecde373448edf429c115bbad02035dfbbf"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "563694b31b05aa0e2e0fe9b610c607370b0be8c8f59555903566533ed01c011f"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "0fac0354cedd4b636fb74038c4aebac8c4c9934a13e61218c28d6a7339a91935"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "952c850718ad921c08e3220c40cf31ee1281060e20daeec4804b9a666c924475"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "83f86e498e28be0e44d793ce04b1b4866449198865e0ea0eb2c5f5e85d8a0e08"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "193119855410fe0b41b2cd5b6dc900f2803e60ba12295c16a535d1b0727eecb2"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "d45d16cf6905e36aeedc70082ac1f5b97b4bbdc629c24b6419a1ec0b042b6469"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "c9fe3ba30036e2085e933c886dd903525311930b4d94244cc420eb6a6528343f"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "0592f901e659fc5ae92cd3ba8a95970e81a0080b1e97335f9a3bcfbc2a14af89"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "7e87e97f8b07266cbd517417d34688287285031936f2dbbd151c3743db4fab69"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "467df6724a4626f6af35fc81653da8eaaeaae652e25eb2da0e5f2091599dad3c"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "f22b9ed175e82e1d40a0c6c2ccaac6470c0242d07cc3b2e9e1fe41103c39ca6f"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "695968a5382295ef38af1296993432c501b28951c96ae064260eec626b8659d2"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "9f52977cdb0be22b5f671beae402b6f2c863ec8d8150923566b33319ad694130"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "6ad1ec1262d5d03a2b213600850bdb7675d2287ead8620aa39488026dea0bb40"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "6ad1ec1262d5d03a2b213600850bdb7675d2287ead8620aa39488026dea0bb40"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "f36fbd47eb81deb63b576d658b502d3d07515eb3a382d362e25c12477420fb41"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "18ad9c8e6eef16f96a3bf10fe5ed2a71049b64bbe964b084e9624a4fd541b7a9"
+      },
+      {
+        "second": 99,
+        "file": "review-099.png",
+        "sha256": "370e9698a7de4d1008b9e9b38826c3627c0281d1287f3109afa40b0e6a33c3ce"
+      }
+    ],
+    "sourceConflictNote": {
+      "noChoiceMade": true,
+      "attributionOnly": true,
+      "summary": "Source context, separate from the original recording: the claim that the Sun should not be alive is presented as a puzzle from the unit calculation, not as an observation that the Sun is dead. The narrator explicitly leaves the explanation for another day. This introduction does not supply that explanation.",
+      "statements": [
+        {
+          "second": 63,
+          "text": "The recording proposes using conservation of energy to estimate the proton speed and solar temperature needed for the collision picture shown."
+        },
+        {
+          "second": 72,
+          "text": "The narrator presents the temperature mismatch as a puzzle, then says its explanation will be a story for another day. Source: https://www.khanacademy.org/science/electromagnetism/x4352f0cb3cc997f5:the-sun-shouldnt-be-alive-heres-why/x4352f0cb3cc997f5:introduction-the-sun-shouldnt-be-alive/v/introduction-the-sun-shouldn-t-be-alive-here-s-why"
+        }
+      ]
+    },
+    "reason": "Full 101.621-second source audio independently rendered and compared against both complete unchanged turbo windows. Every explanation and technical term matches, with conventional contraction rendering. No patches. Thirty-four source frames inspected showing proton repulsion, conservation of energy, electric potential diagrams and course examples. Separate attributed context preserves the distinction between the source puzzle and the deferred explanation. No independent physics repair. First-choice decoder, no alternative needed."
+  },
+  "sourceConflictNote": {
+    "noChoiceMade": true,
+    "attributionOnly": true,
+    "summary": "Source context, separate from the original recording: the claim that the Sun should not be alive is presented as a puzzle from the unit calculation, not as an observation that the Sun is dead. The narrator explicitly leaves the explanation for another day. This introduction does not supply that explanation.",
+    "statements": [
+      {
+        "second": 63,
+        "text": "The recording proposes using conservation of energy to estimate the proton speed and solar temperature needed for the collision picture shown."
+      },
+      {
+        "second": 72,
+        "text": "The narrator presents the temperature mismatch as a puzzle, then says its explanation will be a story for another day. Source: https://www.khanacademy.org/science/electromagnetism/x4352f0cb3cc997f5:the-sun-shouldnt-be-alive-heres-why/x4352f0cb3cc997f5:introduction-the-sun-shouldnt-be-alive/v/introduction-the-sun-shouldn-t-be-alive-here-s-why"
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "da4d3661a8efc043a9226b6c4366b24ca4f49d6398e4d3a383d248944c647f7a"
+  }
+}

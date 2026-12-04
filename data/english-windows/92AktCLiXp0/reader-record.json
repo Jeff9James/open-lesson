@@ -1,0 +1,302 @@
+{
+  "id": "92AktCLiXp0",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/grade-4-science-pakistan-national-curriculum/xd6642c7f392cd435:life-processes-of-plants-and-animals/xd6642c7f392cd435:living-things-need-energy/v/living-things-need-energy",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/92AktCLiXp0.mp4/92AktCLiXp0.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T14:26:06.444886+00:00",
+  "audioDuration": 112.175625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60214,
+      "text": "Energy for Living Things How Plants and Animals Get Energy Hello everyone! Have you ever wondered why living things need energy to stay active, grow and remain healthy? Just like we need food for energy. All living things also need energy to live. Let's look at why living things need energy. All living things need energy to grow, move, breathe and stay healthy. Energy helps them do all their life processes. So a quick question. What do living things need to stay active and healthy? Correct! Energy. If you guessed food, that's also correct. Now let's see how plants get energy. Plants get their energy from sunlight. They use sunlight, water and air to make their own food. This process is called photosynthesis. Plants do not eat like animals sunlight"
+    },
+    {
+      "startTime": 60214,
+      "endTime": 112176,
+      "text": "is their main source of energy. Let's look at how animals get energy. Animals cannot make their own food. They get energy by eating plants or other animals. Some eat only plants, some eat both, and some eat only animals. So a question. Where do animals get their energy from? Good job! From eating plants or other animals. If you guessed from food, that's also correct. Now let's do a quick recap. Living things need energy to live and grow. Plants get energy from sunlight and make their own food using that energy through photosynthesis. Animals get their energy by eating plants and other animals. All energy for living things ultimately comes from the sun. Great job at learning today."
+    }
+  ],
+  "manifestSha256": "acbfba9f97d7b5bcdc80a5bc07ffe6df53eaa41dbcce7967375e9be4c552df8e",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "0ee86df28ae493030a9314979475fc266621e3950ac52c9c007980c82c4fef9d",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "4740e1d01ead858b083660fefb6eb7558a88bbedb3070ffa19fc65f32bfe35c4",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "cef2ee75dde15885bf26d4dcbde2d3ae56ab60f6aadf7a49e2a6ba64f857729b",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "8ef3e7fbd71997bb1a3cbdd20e5ed43bb2bce83216bc6c8de51f570784cdb1a5",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "e7419d95fe92b4a021696c0069292d95cfdbc9c9acc26ed0a7fe86d97846a42c",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": false,
+    "unusedAttempts": [
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "df794f4cc5f497b17cdaecdd201c1516af65b8a15a3a92628d2f1a484a3c7856",
+        "reason": "Turbo second window drops is at its beginning. Complete medium second window preserves it unchanged."
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "92AktCLiXp0",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/92AktCLiXp0.mp4/92AktCLiXp0.mp4",
+    "sourceVideoSha256": "1ee87452527285f184480eb3c65184b9913ab465420be7c87b92f9c96119b1f3",
+    "checkedAt": "2026-11-28T14:26:06.444886+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "4740e1d01ead858b083660fefb6eb7558a88bbedb3070ffa19fc65f32bfe35c4",
+      "medium-chunk-001.json": "8ef3e7fbd71997bb1a3cbdd20e5ed43bb2bce83216bc6c8de51f570784cdb1a5"
+    },
+    "retainedTextSha256": "11ae9eadfd1de5172014f17792885b4f2e174eca6755f56754f15381480aec81",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "7a4c8c0e03c7c45631734130734da7f5d3cceaf6c856752f973a3f7168f47fc8"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "db357e1644bbfe14d9aaa9d525e0019023429ccb14753394c1929f0668740859"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "66174d3c454403ce72668fd460e186a2cc8726161ecdd950d510105d6ebc30de"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "128245baec169ab1ec351213261f26afce99172971f046572bb2e521366b689f"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "340678b8a7abe9beca7f36a08abf505a1bc9363225af533b10e4d8e4be77d076"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "043de480969ac79a967bb7dc54f7ef5dc86928e5260f8d8358b5e97eca85f467"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "a69422b72dbf3675983f0c67ca421ca39e3540fc9c5ba9870972f28627963c3d"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "0cd54a7db98e2a2c14c4e620e0561ae4d6f7593642cb8389a53c2e004f33c26f"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "f741f90b5b72fc3047e15efc124615d06d689c2ca7190f00eac5d4cb2b80ffa3"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "23dd149cd5ded6a929790c9753090818cbb41b18e49c6979156b2e536611bee2"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "b0b40281d03030f946c7fb21fa81c5c24d76f0c9394497702e0d0d8e9df3b29f"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "5f2f5ed0edae50c446f3f64fbed65b8b7cbe98ba15474374cd8f6e69a1a48a29"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "8c9d64d0faa9c1ed2ab722490e15a73cb406ba1354e07b12bb2ff23178df6edd"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "489df041306c8a9a48737ddb38604bf62d2f147c9b172b42d5cfa37410c3e4a6"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "847075b4ef69598e736705c57787b8243a19ccaff76f6b59ce941b2a3abab5a7"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "3d226e95cc61f2a470accd602e85956aac4c68bbaf9bc471f611777dbfb788d5"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "57006f8a93b0056539a7e8fe25cfa9ef927915f056945364fd0f92db0d9ef513"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "a52ee896e0310ffffecd624093c5d98158ef36bb1cb411bc3bdebd870225513f"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "2609d0652a3b0773ba28f150ac55db904c272d61cbe9ffa62c04ca13b7a0ca64"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "f6bbfbd7db9319e76ef6458ff76b4e48e51a2c7900b9684e35499e8ee0eabd8a"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "70a540f35aaf9674a9bc1ac4809b8ebbeefc447e4c43993277fb7713b4a2dabd"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "2ff48fae1427948a9608a5b305a305e7d560d6b74ffaf2a9dd3416899e63158c"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "309d7fcd6666841789a5313fe2c663752909ce5d2335dac10f37ca4dd7986b36"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "8d0ed985f01add3bac6c30ce77072935c41ac44935cd3fb4b4c69e05a57eb482"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "2b88c366351c085871946e43715b310d9f21f4ca9d735f2a6f3f8f34beef5d3f"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "1e0756b01568119eb311206f8b5c19710a1321645d4fc4d43ba14d5c5ec17160"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "620dee66a56730e02c43b7e7838d8610fbefd7e08043bb61570fc1d918641ea3"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "5ddec2b249778d9dfee88fc227b964afc8c8381e9bccce0b76389757d9f4081c"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "a3b946b813aad205d95dd5c4078b95b9e7ff4f244e0008f6443d21723d5d0ad4"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "9d6fa8dfda303430cdb15c4778f8cddb863f9637ab5671c273002e4ac84a09ad"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "a253107c7d0390bf7279ffe37a514498b04c687cffaed64ae90d07b9fdd1d99f"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "813a1b7b46714ad77d496a2649c9882b21afb4f13a7c779e91d20cd46e45ead7"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "4a1aef6ee988d2b267c046943501d54b079a73865ed0e549c0c2b1f04149116b"
+      },
+      {
+        "second": 99,
+        "file": "review-099.png",
+        "sha256": "1700a599d32b84ca56bd5b147705441d3feeb132dbb79dfb97b20ba86b58a30e"
+      },
+      {
+        "second": 102,
+        "file": "review-102.png",
+        "sha256": "5563b706d19500a9ae9a9522d4db404ac936977ef7df80d866b73070f905a27c"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "2de7ec06c956d40486c223565b6e013b7542a5606d7f4b0dd8d9a6959036d31d"
+      },
+      {
+        "second": 108,
+        "file": "review-108.png",
+        "sha256": "40a5af70f2a39488057fffee04daefe7b96d056e1134d8905825646086b19e4a"
+      },
+      {
+        "second": 111,
+        "file": "review-111.png",
+        "sha256": "0fafd9170267d5604f2c52467f626d3b8044f75890811ae34cbe0394ab8f549b"
+      }
+    ],
+    "sourceConflictNote": {
+      "noChoiceMade": true,
+      "attributionOnly": true,
+      "summary": "Source context, separate from the recording: this elementary lesson describes sunlight, photosynthesis and eating plants or animals. Its final statement that all energy for living things comes from the Sun is retained as the recording states it, not independently validated as a universal claim about every ecosystem.",
+      "statements": [
+        {
+          "second": 57,
+          "text": "The source introduces photosynthesis as plants making their own food using sunlight, water and air."
+        },
+        {
+          "second": 108,
+          "text": "The source closes with a universal Sun-energy statement after its examples of photosynthesis and animal diets. This note attributes that statement to this lesson and does not add an explanation or repair. Source: https://www.khanacademy.org/science/grade-4-science-pakistan-national-curriculum/xd6642c7f392cd435:life-processes-of-plants-and-animals/xd6642c7f392cd435:living-things-need-energy/v/living-things-need-energy"
+        }
+      ]
+    },
+    "reason": "Full 112.176-second source audio independently rendered and compared against turbo000 and medium001 whole unchanged windows. Every spoken explanation and term matches. Medium001 preserves initial is omitted by turbo001 at the boundary after sunlight. Both windows and the unused complete turbo001 retained unchanged. Thirty-eight source frames inspected showing plants, animal diets, photosynthesis, recap and question cards. Separate attributed source-context note records the universal final Sun claim without endorsing it as exhaustive or adding a scientific repair. No math or unsafe procedure."
+  },
+  "sourceConflictNote": {
+    "noChoiceMade": true,
+    "attributionOnly": true,
+    "summary": "Source context, separate from the recording: this elementary lesson describes sunlight, photosynthesis and eating plants or animals. Its final statement that all energy for living things comes from the Sun is retained as the recording states it, not independently validated as a universal claim about every ecosystem.",
+    "statements": [
+      {
+        "second": 57,
+        "text": "The source introduces photosynthesis as plants making their own food using sunlight, water and air."
+      },
+      {
+        "second": 108,
+        "text": "The source closes with a universal Sun-energy statement after its examples of photosynthesis and animal diets. This note attributes that statement to this lesson and does not add an explanation or repair. Source: https://www.khanacademy.org/science/grade-4-science-pakistan-national-curriculum/xd6642c7f392cd435:life-processes-of-plants-and-animals/xd6642c7f392cd435:living-things-need-energy/v/living-things-need-energy"
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "11ae9eadfd1de5172014f17792885b4f2e174eca6755f56754f15381480aec81"
+  }
+}

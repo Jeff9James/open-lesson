@@ -1,0 +1,184 @@
+{
+  "id": "2XsnBRKeQWs",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/revision-mr-class-7-term-2/x34b615b2e8bb343d:week-3-revision-mr-class-7-term-2-math/x34b615b2e8bb343d:factorisation-using-common-factors-revision-mr-class-7-term-2-math/v/greatest-common-factor-of-monomials-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/2XsnBRKeQWs.mp4/2XsnBRKeQWs.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T06:37:33.434152+00:00",
+  "audioDuration": 193.886625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 62562,
+      "text": "Find the greatest common factor of these monomials. Now, the greatest common factor of anything is the largest factor that's divisible into both if we are talking about just pure numbers into both numbers or in this case into both monomials. Now, we have to be a little bit careful when we talk about greatest in the context of algebraic expressions like this because it's greatest from the point of view that it includes the most factors of each of these monomials. It's not necessarily the greatest possible number because maybe some of these variables could take on negative values. Maybe they are taking on values less than 1. So, if you square it, it's actually going to become a smaller number. But I think without getting too much into the weeds there, I think if we just kind of run through the process of it, you will understand it a little bit better. So, to find the greatest common factor, let us just essentially break down each of these numbers into what we could call their prime factorization. So, it's kind of a combination of the prime factorization of the numeric parts of the number plus essentially the factorization of the visible parts."
+    },
+    {
+      "startTime": 62562,
+      "endTime": 119746,
+      "text": "If we were to write 10cd squared, we can rewrite that as the product of the prime factors of 10. The prime factorization of 10 is just 2 into 5. Those are both prime numbers. So, 10 can be broken down as 2 into 5. c can only be broken down by c. We don't know anything else that c can be broken into. So, 2 into 5 into c. But then the d squared can be rewritten as d into d. d into d. This is what I mean by writing this monomial essentially as the product of its constituents. For the numeric part of it, it's the constituents of the prime factors. And for the rest of it, we are just kind of expanding out the exponents. Now, let's do that for 25c to the third d squared. So, 25 right here, it's 5 into 5. So, this is equal to 5 into 5. And then c to the third d squared."
+    },
+    {
+      "startTime": 119746,
+      "endTime": 182459,
+      "text": "that's into c into c into c and then d squared into d squared d squared is into d into d so what's the greatest common factor in this context well they both have at least one five at least one five then they both have at least one c over here so let's just take up one of the c's right over there and then they both have two d's both have two d's so the greatest common factor in this context the greatest common factor of these two monomials is going to be the factors that they have in common so it's going to be equal to this five into we only have one c in common into and we have two d's in common into d into d so this is equal to five c d squared so five c d squared we can kind of view it as the greatest but i'll put that in quotes depending on whether c is negative or positive and d is greater than or less"
+    },
+    {
+      "startTime": 182459,
+      "endTime": 193887,
+      "text": "than zero but this is the greatest common factor of these two monomials. It's divisible into both of them and it uses the most factors possible."
+    }
+  ],
+  "manifestSha256": "16243a7c497a9a3971e8d470455ca37a0a21e7a8c26940a81a8cb3d45606d680",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "ca2b5aa4809c4d092f48296d8e5262a096067db3f4ad38bc1f8c2f7d1edd4237",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "5f2ad1f6e78fd376201d24a092da89860da0e0a77fa9c762caf2765e9b40bb63",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "4f805bdfd57e0f2f6aa5a173dfdde651becc0dd998957a92e6698ec26f71bc69"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "24b99deb41f6c92023eba272d9bed2a087e8a935d38f21fdb040c9ad6e6e6362",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "d0675b8daf55cdc3125543f0c2abd3958453a3b1dc038913915e7f0be2936171"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "4458a1a18e0b37054f07f0e8af24dacbbd05a7542ce5e6ef50e783e4486b7018",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "d2dfb10795aaf0934a9bac6dee557ed88ec6a79fb59b9e45c875aec644e6d419"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "99878c8f814c2df7f593875f398ecffdf74bd76f4349f20d1adda8cf30056830",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "505a9380cd9df558834a7b4848f7d1b683b703ebb4fb1b2928ad9815ad9b9f45"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "2XsnBRKeQWs",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/2XsnBRKeQWs.mp4/2XsnBRKeQWs.mp4",
+    "sourceVideoSha256": "9077defe3b7ae27d049d65ae90ddcb7618f8e355d47fbd297a1c69ae9335aaa7",
+    "checkedAt": "2026-11-26T06:37:33.433298+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "5f2ad1f6e78fd376201d24a092da89860da0e0a77fa9c762caf2765e9b40bb63",
+      "local-chunk-001.json": "24b99deb41f6c92023eba272d9bed2a087e8a935d38f21fdb040c9ad6e6e6362",
+      "local-chunk-002.json": "4458a1a18e0b37054f07f0e8af24dacbbd05a7542ce5e6ef50e783e4486b7018",
+      "local-chunk-003.json": "99878c8f814c2df7f593875f398ecffdf74bd76f4349f20d1adda8cf30056830"
+    },
+    "retainedTextSha256": "52a28dd1579a8ccab69d0ddb393369b2ab0f44713d40cc41d2a9c62d89167d72",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "3d896bcf4f2222ee0d42f0f6e55ee407b36556ee90e4a55191fc1cf797cac71c"
+      },
+      {
+        "second": 15,
+        "file": "review-15.png",
+        "sha256": "01e65f3b295caeb1728cfbb0b9321d9d2c57477ea98ebf21777a72718b725c83"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "b0cd6944ba752cbf1121cc6390836fe6d142c7fa2cf9ff75305a92300f666a07"
+      },
+      {
+        "second": 45,
+        "file": "review-45.png",
+        "sha256": "6fa8c67c7f5c1100182ec4bd6e01e13648e258ce76953598a948b1512f3c19f3"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "ab045f0a84c70b6501302d619ea73e795d4ba698f31c31de4b814f594dde9555"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "dda8d23ac76e08268123ff28b9b4aa4c990a004baa5ef208945fe1c48fe0868d"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "9e31ac862c40064a1c575d1e51131417e734110c7d49ad943168d220bfd627e0"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "89cf2c38a94a1f545f232e468b3181e3960d16be7c8a728a9fd2d1c992d4f9d0"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "c2a5b4310c37d403e2f29ce33685b821506ae9742b90e6a9ff74c6b97c11aea7"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "2907511a3c448a0767802c66dbfec239c1a4abef11ec1cccc6e3a277c906224a"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "de28edd82d89b295fdaee3b4bc1decb754475ce1dea084d9de119f312014416d"
+      },
+      {
+        "second": 165,
+        "file": "review-165.png",
+        "sha256": "38f3d58b7753151341be33e6080d2930cc2f804609fb0ca2e73528ae919ec97a"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "d787d43cadbf2150a5d92965ab9b406f0b93e66ed8a5b78126e879f815405e84"
+      },
+      {
+        "second": 193,
+        "file": "review-193.png",
+        "sha256": "9d1d611e8dccaecd0b865eb98af8d90331d71533ce0cc09828ff72c03ce0c225"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 135,
+        "text": "The two displayed monomials are 10cd\u00b2 and 25c\u00b3d\u00b2. Their expanded factors on the board are 2 \u00d7 5 \u00d7 c \u00d7 d \u00d7 d and 5 \u00d7 5 \u00d7 c \u00d7 c \u00d7 c \u00d7 d \u00d7 d. The dots between symbols mean multiplication; superscripts mark exponents."
+      },
+      {
+        "second": 180,
+        "text": "The source circles one factor 5, one c, and two copies of d in each expanded monomial. The common-factor product on the board is 5 \u00d7 c \u00d7 d \u00d7 d = 5cd\u00b2, with 5cd\u00b2 boxed. The unchanged narration remains separate from this notation check."
+      }
+    ],
+    "reason": "All four complete unchanged English outputs read. Independent opening and closing audio transcripts confirm English and actual source wording. All three cuts detected silence. Fourteen spread source frames and full-size135180 inspected. Frame-cited source notes preserve exponents and common-factor multiplication without rewriting narration or asserting source errors."
+  },
+  "boardCorrections": [
+    {
+      "second": 135,
+      "text": "The two displayed monomials are 10cd\u00b2 and 25c\u00b3d\u00b2. Their expanded factors on the board are 2 \u00d7 5 \u00d7 c \u00d7 d \u00d7 d and 5 \u00d7 5 \u00d7 c \u00d7 c \u00d7 c \u00d7 d \u00d7 d. The dots between symbols mean multiplication; superscripts mark exponents."
+    },
+    {
+      "second": 180,
+      "text": "The source circles one factor 5, one c, and two copies of d in each expanded monomial. The common-factor product on the board is 5 \u00d7 c \u00d7 d \u00d7 d = 5cd\u00b2, with 5cd\u00b2 boxed. The unchanged narration remains separate from this notation check."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "52a28dd1579a8ccab69d0ddb393369b2ab0f44713d40cc41d2a9c62d89167d72"
+  }
+}

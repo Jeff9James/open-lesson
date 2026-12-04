@@ -1,0 +1,149 @@
+{
+  "id": "WI_D6_hKHvE",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-6-ncf/x04ca845a9a148c80:fractions/x04ca845a9a148c80:adding-and-subtracting-fractions-word-problems/v/subtracting-fractions-word-problem-tomatoes-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/WI_D6_hKHvE.mp4/WI_D6_hKHvE.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-27T19:51:17.271162+00:00",
+  "audioDuration": 189.916,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 62522,
+      "text": "Sylvia is growing tomato plants and studying their heights. Here is her data. So the beefsteak tomato type had a height of 3 1/4 feet. Roma, 2 7/8 feet. Cherry 3 1/2 feet. And they ask us what is the difference between the heights of the beefsteak, so that's that one right over there, and the Roma tomato plants. So they want us to find the distance between these two heights. So this cherry tomato height was really unnecessary for the sake of this problem. So we want to find the difference in these two heights. So we want to subtract the smaller of these from the larger of these. So we're really trying to evaluate what 3 1/4 - 2 7/8 is. Now the first thing that I like to do is convert both of these into mixed numbers. Sorry, they're already mixed numbers. To convert both of these into improper fractions."
+    },
+    {
+      "startTime": 62522,
+      "endTime": 119052,
+      "text": "So 3 and 1/4 is the same thing as 3 + 1/4, which is the same thing as 12/4 + 1/4. That's the same thing as 3 and 1/4. And from that we're going to subtract 2 and 7/8. 2 and 7/8 is the same thing as 2 + 7/8. 2 is the same thing as 16/8 + 7/8. So this is essentially what we are trying to figure out. Now, what is 12/4 + 1/4? It's 13/4, 13/4. And then what's 16/8 + 7/8? Well, that's 23/8. So this is going to be -23/8. Now we're subtracting one fraction from another. But we have different denominators, so we can't make sense of this until we have the same denominator. And so what is the least common multiple of these two denominators of both?"
+    },
+    {
+      "startTime": 119052,
+      "endTime": 178466,
+      "text": "4 and 8. What is the smallest number that is divisible by both 4 and 8? Well, 8 is divisible by 8 and 8 is also divisible by 4. So if we can rewrite 13/4 as having 8 as a denominator, then we are all set. So let's try to do that. So we're going to write both of these with 8 as the denominator. This one already has it. So 13/4, I'm going to have it with 8 as the denominator. So to get from 4 to 8, we have to multiply the denominator by 2. So in order to not change the value of the fraction, we have to multiply the numerator by that exact same value. We've got to multiply it by 2. So this becomes 26/8 and from 26/8, we're going to subtract 23/8. And so this is going to be over 8, 26 minus 23, which is equal to, and we deserve our drum roll now, is 3. So it's 3/8."
+    },
+    {
+      "startTime": 178466,
+      "endTime": 189916,
+      "text": "So the difference between the heights of the beefsteak and Roma tomato plants, three eighths, and everything we've been doing in so far has been in feet. So three eighths of a foot."
+    }
+  ],
+  "manifestSha256": "1a432b20d57226f0c770f6a68de9e6074d7b72fe44ac0fecb562824e2e66c60d",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "a9950c0fc8a70a22e345f184abe36bb2c23f709c389b0d6a538f1275e73419dd",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "aaffc3226b58c060333118069b4c4a62fadb8b3d59ab1f096c50c60abf065a11",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "915387b8c8f918e80c342591d042b9bfddf5f339e9da60d7c4eabe765414c829",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "025e4a306aacbca79834bd33780a441faad2e4264f7b1d0fb9f2e47ecc41a44b",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "4992b0d08744ec774e3712c839e3703d837917dd359dc9f7a4492af09951f3e1",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "ecb80114a43209f3f0f85992c9819a10ebd3f5c48b35d20c4ef3827da92e8f09",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "e227ad99fe2b47eeb852bf313f7095963740ee7f8262b380e3e9472acb6ae620",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-003.json",
+        "rawSha256": "0e3b2529cd143ad9f011ee89c2e89d99ff5283810bb1c25a86699391b519f92e",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "879805fd6d84974e85ec1ff89a607bbf6cf5078c48f3b9d19ffb348884e32e12",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "WI_D6_hKHvE",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/WI_D6_hKHvE.mp4/WI_D6_hKHvE.mp4",
+    "sourceVideoSha256": "309ad8fb7735ca2292ee337b9b5acdde08c1b88eb4927ec3a63e8b62f8a4c0a8",
+    "checkedAt": "2026-11-27T19:51:17.257887+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "aaffc3226b58c060333118069b4c4a62fadb8b3d59ab1f096c50c60abf065a11",
+      "medium-chunk-001.json": "025e4a306aacbca79834bd33780a441faad2e4264f7b1d0fb9f2e47ecc41a44b",
+      "medium-chunk-002.json": "ecb80114a43209f3f0f85992c9819a10ebd3f5c48b35d20c4ef3827da92e8f09",
+      "medium-chunk-003.json": "0e3b2529cd143ad9f011ee89c2e89d99ff5283810bb1c25a86699391b519f92e"
+    },
+    "retainedTextSha256": "ce0f1ab4b7a95cd745868b32f382e77e05cc9b98193390addf80882f22cb8291",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-001.png",
+        "sha256": "2a908cce8af48d11214eb3a65d4ca4e6988263509fb52ab149c3f937e3fa70dc"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "0bc011ca08ea2cd7ced3702ee7a65b40e3b241844070e68993ef8f3df4124b48"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "abd4888fe00fcb6dd5ce61a870e929fd0083cecbd99cc67ffd42efa9c8d4a386"
+      },
+      {
+        "second": 71,
+        "file": "review-071.png",
+        "sha256": "cd339e73d45273036a8cc9c5a514c003067310b0fd54b3ebe39a02d7baeeda94"
+      },
+      {
+        "second": 95,
+        "file": "review-095.png",
+        "sha256": "fa18ae8221558a2874cb9f2bc14ca58f6f81d3ce24b2185c701f15f1bf190cb7"
+      },
+      {
+        "second": 118,
+        "file": "review-118.png",
+        "sha256": "d48aa76f31799919b3d3a69627ac598edea9844884c79d58d9835c66ae17d751"
+      },
+      {
+        "second": 142,
+        "file": "review-142.png",
+        "sha256": "a5f6b0a51cce2faa24e3fb135c7dddf36ad86198b92f03c244a122fe394943de"
+      },
+      {
+        "second": 165,
+        "file": "review-165.png",
+        "sha256": "a9f6c77284de61c001dbf03f065b30a940a5ab5fb08dfd2062b6a7d2e26beb50"
+      },
+      {
+        "second": 188,
+        "file": "review-188.png",
+        "sha256": "4752bc2b7b9856967a3ceda62ffdc570669d545254817d429a003537a83cb463"
+      }
+    ],
+    "reason": "All four full source audio windows, nine source frames and fullsize188 reviewed. All four medium raw outputs match full explanation and fractions, including mixed-number false start and correction and three-eighths-foot result. Source grammar and fraction notation retained unchanged. All boundaries detected silence. Whole raw outputs unchanged with per-window model/hash provenance; no patches."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "ce0f1ab4b7a95cd745868b32f382e77e05cc9b98193390addf80882f22cb8291"
+  }
+}

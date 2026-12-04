@@ -1,0 +1,175 @@
+{
+  "id": "1h2GgBN-yFM",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-7/x26f4f4b84655c15c:comparing-quantities-ncert-new/x26f4f4b84655c15c:meaning-of-percentage/v/finding-percentage-when-total-is-not-100",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/1h2GgBN-yFM.mp4/1h2GgBN-yFM.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T05:21:49.447747+00:00",
+  "audioDuration": 181.0924375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59747,
+      "text": "let us play with percentages so let's say we have some total and there are certain number of balls so let's say there are 55 balls so these are total balls and out of these 30 are orange balls 15 are yellow balls and 10 are blue balls now what if we wanted to find out percentage of blue balls how do we find that the method to find this out is to put the required category in the numerator so we know the number of blue balls and we know the total as well I am going to put the total in this color 55 now we want to convert this into percentage percentage always has denominator as 100 and we just need to find out what is the numerator to it and this will give us the required percentage answer so what we need to solve is 10 divided by 55 is equal to question mark divided by 100. How do we solve this?"
+    },
+    {
+      "startTime": 59747,
+      "endTime": 119572,
+      "text": "we can cross multiply. So from here, we can cross multiply and we can write 10 times 100 is equal to question mark times 55. To find a question mark, we can divide both sides by 55. So we have 10 times 100 divided by 55 gives us the percentage and required answer. And so if you solve this, you get 1000 by 55 or 18.18%. Let me just write it in blue so that we know it's the percentage of blue balls. So the number of blue balls in the bag, this circular bag is 18.18%. Now let us try and find out the percentage of orange balls in here. So I have just quickly written down the percentage of blue balls. Now we need percentage of orange balls. So in the numerator, we will write the required criteria or the number of orange balls, which is 30 and the total. Total is 55. Now when we need to convert it into percentage, we need to write"
+    },
+    {
+      "startTime": 119572,
+      "endTime": 181092,
+      "text": "hundred in the denominator and let's just write x for the percentage of orange balls we cross multiply and we get 30 times 100 divided by 55 to be equal to x and so once we solve this we get x is equal to 54.54 and so the percentage of orange balls in the bag is 54.54 percent similarly we can find out percentage of yellow balls that will be given by 15 divided by 55 equating it to certain y divided by 100 y stands for yellow yellow ball percentage once we cross multiply we get 1500 divided by 55 to be equal to y and that is 27.27 so any total like this when we need to find out the percentage of different numbers for that total we can simply equate it to x by 100 or y by 100 where x or y are variables and we can find the percentage for the given total"
+    }
+  ],
+  "manifestSha256": "72d589fda4d0d4e3745c67b751d76e671b774cc0eff4aef0a651a8b78f28a1a1",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "5342708c857332e8a4178f220848987b6d80036e4857df81e4409552c8e56f49",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "547eec09f53a4df5be3c933ba46f219d7cd49c71fafc4f972d74a3607a29ce27",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "60cfbfba51cdfe35e02f449f14b3b66ca72375f01d22083ef93891544bbc1056"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "57e94d2c12da66616cf7e323c502e4f6abcf9af69669303c786298764ae2ab84",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "a2ea04d398b796c8897159902c27efdb425b94edf09eae047571b7e9ce33885b"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "823323e370c62ef1e7c3aecd31cfea228ae217bed7799c00434eee9ec772360e",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "ebed3be707d1c0820b1ef9223680635df5f4d29a20ae2fb243d4998ac030a709"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "1h2GgBN-yFM",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/1h2GgBN-yFM.mp4/1h2GgBN-yFM.mp4",
+    "sourceVideoSha256": "0cd619d7c8f6bd6747b3665ddbc5c9c0ac8b73809458969be1b75408bd719441",
+    "checkedAt": "2026-11-26T05:21:49.446769+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "547eec09f53a4df5be3c933ba46f219d7cd49c71fafc4f972d74a3607a29ce27",
+      "local-chunk-001.json": "57e94d2c12da66616cf7e323c502e4f6abcf9af69669303c786298764ae2ab84",
+      "local-chunk-002.json": "823323e370c62ef1e7c3aecd31cfea228ae217bed7799c00434eee9ec772360e"
+    },
+    "retainedTextSha256": "4e822b983e5136f735051d171f06545bbb7636e5cd48e50f40e82e991df1db1f",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "90a60052f5f2333eb18301fa8ca448cd21f8b64e4eec1afcf24073aeab30bd73"
+      },
+      {
+        "second": 15,
+        "file": "review-15.png",
+        "sha256": "ae7b3072001acd1ed01cbd715015e4bb557b67c8ee8d6623375a8adcdd60b906"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "8997629c7a08b88bf592e92cab2e8f617b54e2e5109367fa5e1f49612330f98e"
+      },
+      {
+        "second": 45,
+        "file": "review-45.png",
+        "sha256": "140ffa5bc057cbc181d8c4b8c2f6e49c2f7e7b0b9aa8e2236fc6d6f1b55d582f"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "038ae411567ec80151d4df3b8c45421da4d4d90212dc77bd68850f8a357740ea"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "49252c32218affe0a46b4c34aa09b8b5c43a27e3913b8cac958011cca2c9550d"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "9047c9b383f98d432f32b0eefc028d071112924dcb323015e3214a51a8857cdb"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "0c642e81fdbf2e22372c073dc094ba40ae038aabb38e6fa064d7a04847297978"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "1f0f01e5eeef5b9e84031525b178b629acd31f591dd227c44abc987debff6044"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "636550e7b80d53ba0f651349eebf83101599cc5df8edaebe58da0712cedcd601"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "4e02f13350018a4daf60c8c982d3672d62c64a16d08b4141da1875174520cfd6"
+      },
+      {
+        "second": 165,
+        "file": "review-165.png",
+        "sha256": "4086da09d9296806d9b99c4eb5a7825884515c6cd4b541dad7f04bf9c14540ba"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "1ba4c394b377783bc8f685903decab5155312cc4691f2a25a501f607cf93c120"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 90,
+        "text": "The source starts with total 55, split into 30 orange, 15 yellow and 10 blue balls. Its blue calculation displays 10/55 = ?/100, then 10 \u00d7 100 = ? \u00d7 55 and (10 \u00d7 100)/55. The question mark is the unknown percentage value, not another ball count."
+      },
+      {
+        "second": 150,
+        "text": "The source orange calculation displays 30/55 = x/100, followed by (30 \u00d7 100)/55 = x = 54.54. Its written orange label is 54.54%. The symbol x names the unknown percentage in this calculation; the generated narration is unchanged."
+      },
+      {
+        "second": 180,
+        "text": "The final board displays 15/55 = y/100 and 1500/55 = y = 27.27 for yellow. The left-hand labels read 18.18% Blue, 54.54% Orange and 27.27% Yellow. These decimal values are transcribed as displayed by the recording, not substituted with a different precision."
+      }
+    ],
+    "reason": "All three whole unchanged English outputs read. Independent opening source audio confirms English and source counts. Both cuts detected silence. Thirteen spread frames and full180 inspected. Frame-cited notes preserve fractions, unknown symbols, percentage-versus-count distinction, and decimals exactly as displayed without new error or rounding claims."
+  },
+  "boardCorrections": [
+    {
+      "second": 90,
+      "text": "The source starts with total 55, split into 30 orange, 15 yellow and 10 blue balls. Its blue calculation displays 10/55 = ?/100, then 10 \u00d7 100 = ? \u00d7 55 and (10 \u00d7 100)/55. The question mark is the unknown percentage value, not another ball count."
+    },
+    {
+      "second": 150,
+      "text": "The source orange calculation displays 30/55 = x/100, followed by (30 \u00d7 100)/55 = x = 54.54. Its written orange label is 54.54%. The symbol x names the unknown percentage in this calculation; the generated narration is unchanged."
+    },
+    {
+      "second": 180,
+      "text": "The final board displays 15/55 = y/100 and 1500/55 = y = 27.27 for yellow. The left-hand labels read 18.18% Blue, 54.54% Orange and 27.27% Yellow. These decimal values are transcribed as displayed by the recording, not substituted with a different precision."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "4e822b983e5136f735051d171f06545bbb7636e5cd48e50f40e82e991df1db1f"
+  }
+}

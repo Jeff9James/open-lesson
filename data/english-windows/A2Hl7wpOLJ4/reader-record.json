@@ -1,0 +1,117 @@
+{
+  "id": "A2Hl7wpOLJ4",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/4th-grade-illustrative-mathematics/xa755074f458c4b7e:multiplicative-comparison-and-measurement/xa755074f458c4b7e:more-perimeter-problems/v/finding-the-perimeter-of-a-rhombus",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/A2Hl7wpOLJ4.mp4/A2Hl7wpOLJ4.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T17:34:26.985803+00:00",
+  "audioDuration": 89.9773125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59861,
+      "text": "We are told use the figure of the rhombus here. We have this rhombus here, which is just a quadrilateral, something with four sides, where all the lengths of the four sides are the same. And we can see that they are all 1 2/10 meters. And they're asking us what is the perimeter of the rhombus? So pause this video and have a go at it. Well, the perimeter of any figure is how far is it if you were to go around the outside of the figure? Or in this case, it would be the sum of the length of all of these sides. So you could say that the perimeter is 1 2/10 plus 1 2/10 plus 1 2/10. I think you see where this is going, plus 1 2/10. You could do it like that. Or you could just say, hey, look, I have four of these 1 2/10. I'm adding them all together. This is going to be the same thing as four times 1 2/10. And then here, we could either say that this is going to be the same thing as four times one plus 2/10."
+    },
+    {
+      "startTime": 59861,
+      "endTime": 89977,
+      "text": "and then we distribute this four, which is going to be four plus four times 2/10 is going to be 8/10. Four plus 8/10, which is the same thing as four and 8/10, which is the same thing as four and 4/5 meters. Another way we could have done it is we could have rewritten one and 2/10 as the same thing as 12/10. Four times 12/10 is going to be 48/10, which is the same thing as four and 8/10, which is the same thing as four and four fifths."
+    }
+  ],
+  "manifestSha256": "624623f382356be1050d5cb9f977b1fe657e355d83a3b9be7d3f7a97a5f4f4aa",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "57745d5a51005c274b1ed88882c4ee9ea8d7db8c29eb384f7fd7a983b920668d",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "786dbf3ed123160bfcea257c408ed5c34f62e9219b56e93067491de5eb28791e",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "a17042e95168f56ce67331edae931a822b14ee0caa831a3e53c6bcfc1b124da7"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "37c713c888f04814578f033fcaef96aa7665baa11885078bfbcab91105040ac7",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "b2bb7052b0a0bcebab9948272d515cc3d83fd413ab70a9a87593f5f4da14c2c6"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "A2Hl7wpOLJ4",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/A2Hl7wpOLJ4.mp4/A2Hl7wpOLJ4.mp4",
+    "sourceVideoSha256": "260b56b65ac177c79f97b1dabf146c612ad1301f0045ad84d03ffbfa271d8d63",
+    "checkedAt": "2026-11-26T17:34:26.983678+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "786dbf3ed123160bfcea257c408ed5c34f62e9219b56e93067491de5eb28791e",
+      "medium-chunk-001.json": "37c713c888f04814578f033fcaef96aa7665baa11885078bfbcab91105040ac7"
+    },
+    "retainedTextSha256": "33a0b5423a9e8a0460348fef623baf17d190b6de2012543e2e2086fbad6713eb",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "9e54c529ae151f228547ed78569923d3fd59fa641c2530b58353514a98862153"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "7ed79564f1db753339d3b5df38bc444f99e15055d6ce2b2e0568b5290fe96490"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "c6f7a760d2f68ff2f0a2ac82bd5e64d33a39c2b524668111bf775f96c5c7069c"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "690a9921db92ccfeab02c0f77af94e924657bb030c73204c160755deaa96614a"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "9fa4dbf1e388ba4e82f6447c63859521f530f7cce7baa3b7d1adbc536cda8d20"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "c385d090e98e828efcaee55b6b8ee661c80dc4661023d5c74d2c6809d21caba3"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "9aa9c3969c68360a1bd331f8f803dc366c76065877cf08c609eaa427b61a594e"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "21de854b987f8f1cba4a5c9bfe8082d07819ce5e5f2aba41bbe0d996f2daed92"
+      },
+      {
+        "second": 89,
+        "file": "review-89.png",
+        "sha256": "9949dbfec7bdad77ce0b7e9cf25fa83eec433064e0dfdd96e222a538abdbb0e0"
+      }
+    ],
+    "reason": "Both complete first-choice medium.en outputs read. Independent overlapping0\u201347 and45\u201389.977 audio covers full recording and59.861silence boundary. Nine spreadframes and full89 inspected. Four equal sides of1and2tenths meters, repeated addition,4times1and2tenths, distributive calculation and12tenths alternative agree with board ending4and4fifths meters. No replacement explanation or source-error claim."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "33a0b5423a9e8a0460348fef623baf17d190b6de2012543e2e2086fbad6713eb"
+  }
+}

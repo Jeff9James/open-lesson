@@ -1,0 +1,219 @@
+{
+  "id": "-Iu9Eyr1tYs",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/humanities/renaissance-reformation/baroque-art1/flanders-1/v/peter-paul-rubens-mulay-ahmad",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-Iu9Eyr1tYs.mp4/-Iu9Eyr1tYs.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T19:16:44.906827+00:00",
+  "audioDuration": 361.0113125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59586,
+      "text": "Peter Paul Rubens was really a larger-than-life figure in the 17th century. He was known throughout Europe, he traveled, he went to Italy, he went to Spain, but his base was really Antwerp. And mainly he specialized in history paintings. He also was a landscape painter as well as a prolific portraitist. So the picture we have here at the MFA of Mule Amade is unusual from these other portraits. Rubens as a portraitist typically would receive people in his studio and they would sit for him and he would paint a likeness. This is unusual because he uses a print of a century earlier by Jan Vermeulen of a known individual, Mule Amade, who was the king of Tunis. But he's also saying, \"Hey, I'm Rubens.\" So he's improving upon his model and the way he does that"
+    },
+    {
+      "startTime": 59586,
+      "endTime": 118535,
+      "text": "is that he basically translated into his own idiom. Every part of the painting is swiftly and confidently painted, and Rubens was also known as a great colorist. So you notice that he delights in the contrast between the green mantle, and the pink sash, and the dark face, and the white turban. So he's really impressing his coloristic brilliance and bringing the portrait to life. So this is in a sense what we can call the transformation of a model to a type. This is what Rubens is doing with the painting. Because a model, if you want a portrait in that sense, is someone who is located in space and time. And Vermeyen is telling us this is an African king in a battlefield, and there is a battlefield behind him. And to reinforce the notion that this is a king,"
+    },
+    {
+      "startTime": 118535,
+      "endTime": 180089,
+      "text": "and a very specific king, we have the coat of arms. And we have writing in Arabic on the right-hand side, on the top of the print. So Vermein is documenting the moment. Rubens is not interested in documenting the moment. He is interested in extracting from that moment an authentic representation of an African king. - So Rubens is looking at this print, and it's a man who's ready for battle, and then he's holding his hand on his sword. But the sort of menacing look that you get in the print, he sort of takes that away and makes him more regal and almost more sympathetic and thoughtful. Rubens also uses this portrait in other compositions, including those of the Adoration of the Magi. According to the Bible, there's a group of wise men who travel from afar to worship the Christ child. And in the 15th century, mostly in Northern Europe, artists started to"
+    },
+    {
+      "startTime": 180089,
+      "endTime": 241433,
+      "text": "show one of them as a black African, and this became a convention. He's typically beautifully dressed and regal, and he's the last of the three. Now Rubens imagines the African King in the Adoration of the Magi story as Milleh-Ammad. But what he also does is that he diverges from convention by placing the African King at the heart of the composition in a gray mantle with the white turban that's clearly based on the painting that he had of Milleh-Ammad. So what Rubens is doing in here, he's not revolting against the convention that says one of the Magi is going to be an African, but he's saying, well, I need to have actually a real African in there. And he looked around, and Milleh-Ammad was the real African for him. And given the fact that the Magis are kings, Milleh-Ammad comes with the added, if you want benefit, that this is not just a regular African as we have from the heads of the African,"
+    },
+    {
+      "startTime": 241433,
+      "endTime": 300658,
+      "text": "Rubens also has copied, but that was most probably either a sailor or a servant or something like that. But here we have an authentic king, with an authentic king turban, with an authentic king sword, and so on. So when you see his adoration of the Magi's, which is what, like 10 years later, you'd realize that he lifted the whole portraits and put it there. Not just the face, because the type is also the garb, is also the paraphernalia that would distinguish this person as a king. And Rubens is a pioneer in that. He was, if you want, in touch with the common ideas, with the ideas that were at the time infiltrating the thinking in Europe in general. It's actually the age in which all European science and all European knowledge is based on the notion that in order to have the proper, authentic knowledge, you have to observe it."
+    },
+    {
+      "startTime": 300658,
+      "endTime": 361011,
+      "text": "you have to go there and depict it. We are looking at a time in which Europe is discovering its own power, but also its power over the world. And the power over the world is you know the world, you name the world, you describe the world, because then the world is yours. We invent better, we develop better armies, we develop better science, we develop better navigation, better fleets. So we go out and try to profit from that. That quotation of Joost van den Wandel is actually very relevant and very pertinent to this whole point. Wherever profit leads us, to every sea and shore, for love of gain, the wide world's harbors we explore. Thank you."
+    }
+  ],
+  "manifestSha256": "328fedebf58ee57544c9eefed0550c01d6e5278c7c3ae637dbe25d6f2a78613a",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "38f717e0fdd9dfff90525ab574b773db58c6e65207113dbfea7e4989caae59ce",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "3843f72a3a26ab478eabee0f4149c200f7518057e3b1f9932b49d30c802d6efc",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "bbfd00ef961330e8866355ee86d121587e8948995997b909dea5309e033367d6"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "c9095efe5447b0ac3446eaeb2f2eb2b08d95571837d714b4eaec227f942d22b4",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "7b4a67d6e8db710ca4e37413f4808ac6f4f6c6bca95f00baa03b448cbf7c32b4"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "f62f01c67a2fe6786b2208de5d4f3aafb42abd7bf662af1fb7dbfa985913e8d5",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "a2dd91511db6dff872b89b02311b4ac1fdee67781c59c7fbd4f2ba4468642600"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "4e2bee8a18a41ebdc5b388e9d3f4dd00686c50a30d83a125a21c774801f9133d",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "1ceb6f1cd16d7cc193e3fca45198813bc7e7a302bdf9c4327d08a21005de5859"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "ce5af3f3b9d46b68f89d19f2fa4344b481576e1563be3543e159016ca011f187",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "1673f80c29e63f54cf919e1e24fb2d1785c193cdcea66f2188ee9f038aab41cf"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "f72b01b64e0d1df5d34b59efb61413e83d0ff75f7ed3ad1f00f9c5f60b6caa70",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "9a9d292e6a7be663fa32585710c213b77cf7ed06429a0467fedd9b2fe87f0d0a"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-Iu9Eyr1tYs",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-Iu9Eyr1tYs.mp4/-Iu9Eyr1tYs.mp4",
+    "sourceVideoSha256": "368dacd532969a630a6d67270c17b61400335931238e523621cdca2b75e62363",
+    "checkedAt": "2026-11-25T19:16:44.899766+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "3843f72a3a26ab478eabee0f4149c200f7518057e3b1f9932b49d30c802d6efc",
+      "local-chunk-001.json": "c9095efe5447b0ac3446eaeb2f2eb2b08d95571837d714b4eaec227f942d22b4",
+      "local-chunk-002.json": "f62f01c67a2fe6786b2208de5d4f3aafb42abd7bf662af1fb7dbfa985913e8d5",
+      "local-chunk-003.json": "4e2bee8a18a41ebdc5b388e9d3f4dd00686c50a30d83a125a21c774801f9133d",
+      "local-chunk-004.json": "ce5af3f3b9d46b68f89d19f2fa4344b481576e1563be3543e159016ca011f187",
+      "local-chunk-005.json": "f72b01b64e0d1df5d34b59efb61413e83d0ff75f7ed3ad1f00f9c5f60b6caa70"
+    },
+    "retainedTextSha256": "19e9cbbdc696ace9c1020ca26bb5253660a55d6d636cc8af89def4e9594f951a",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "124ff02fdc5dca5cb6b5a6efa6c41a643f52c066a0ceb940d0872e1af34619b5"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "482a315d9e02d8e342a1cf86e5ca630939fb2388271b1e426b3af5586db67228"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "11747316cc531387180b88771b9d84ce76a36ef716730a08e9250e163d6d2d37"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "3a5384b47693d092c06b9c1d5231ea7f03e7b270ac0adf38988994f5c1b28a38"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "45b57a9e1ad72c76e7ba031d0ac93472b5b61ae0b286594cfe5ab5003d42b9c6"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "8fc281a0bc79123582832bb81d13b98adaca630e86bbbd4a2e33222be8f6941f"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "a99a71daaa7bb1384b2940f30b327c2ad9b6137ef049a1d635ce952f04fcf28a"
+      },
+      {
+        "second": 210,
+        "file": "review-210.png",
+        "sha256": "8b5f74774f1ad528a199708644138d43ee61b8bd2ab3c7938e64d74d1bf48087"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "b90ea66e7d2feb9abb7a1446ce6e534950bd430c9ecf6d9abb8b071e749e81aa"
+      },
+      {
+        "second": 270,
+        "file": "review-270.png",
+        "sha256": "e78827b8caa53bb6ebfc8f05232e2af887fb4bc2e730655457afc6e9047927d6"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "6835b54b77b19cbec1115d1dcd1c22781dd41e915994824945e93f0c7f640aff"
+      },
+      {
+        "second": 330,
+        "file": "review-330.png",
+        "sha256": "7ff5762a16a1e3cd805da25c568ccb221ba00e66ea6f569e0e4800b10dd79e8e"
+      },
+      {
+        "second": 360,
+        "file": "review-360.png",
+        "sha256": "979630a23d7bb93fcc1973672c9f67f28427272717b80d47ab0a1543be8da64e"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 30,
+        "text": "The baked-in source caption spells the portrait subject Mulay Ahmad. This separate source-text note supplies the displayed name; the automatic transcript's different recognitions remain unchanged."
+      },
+      {
+        "second": 90,
+        "text": "The source identifies this speaker as Nasser Rabbat, Professor and Director of the Aga Khan Program for Islamic Architecture at MIT. His discussion of a model becoming a type, European observation and power is retained as the speaker's interpretation, not independently verified here."
+      },
+      {
+        "second": 330,
+        "text": "The source caption spells the quoted writer's name Joost van den Vondel. The different automatic recognition remains unchanged in the raw transcript."
+      },
+      {
+        "second": 360,
+        "text": "The closing artwork credits list Peter Paul Rubens, Mulay Ahmad, about 1609, oil on panel, M. Theresa B. Hopkins Fund; and Jan Vermeyen, Mulay Ahmad, about 1536, etching, The Albertina Museum, Vienna. These are the source's credits, supplied separately from the raw audio text."
+      }
+    ],
+    "reason": "All6complete unchanged turbo windows read. IndependentEnglish p0.999833.13spreadframes inspected with fullsize30,90,300,330,360. All5internalcuts source-silence. Separate sourcecaption names/artcredits and speakerattribution only;rawunchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 30,
+      "text": "The baked-in source caption spells the portrait subject Mulay Ahmad. This separate source-text note supplies the displayed name; the automatic transcript's different recognitions remain unchanged."
+    },
+    {
+      "second": 90,
+      "text": "The source identifies this speaker as Nasser Rabbat, Professor and Director of the Aga Khan Program for Islamic Architecture at MIT. His discussion of a model becoming a type, European observation and power is retained as the speaker's interpretation, not independently verified here."
+    },
+    {
+      "second": 330,
+      "text": "The source caption spells the quoted writer's name Joost van den Vondel. The different automatic recognition remains unchanged in the raw transcript."
+    },
+    {
+      "second": 360,
+      "text": "The closing artwork credits list Peter Paul Rubens, Mulay Ahmad, about 1609, oil on panel, M. Theresa B. Hopkins Fund; and Jan Vermeyen, Mulay Ahmad, about 1536, etching, The Albertina Museum, Vienna. These are the source's credits, supplied separately from the raw audio text."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "19e9cbbdc696ace9c1020ca26bb5253660a55d6d636cc8af89def4e9594f951a"
+  }
+}

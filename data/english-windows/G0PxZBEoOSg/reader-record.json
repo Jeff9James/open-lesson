@@ -1,0 +1,267 @@
+{
+  "id": "G0PxZBEoOSg",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:probability-ncert-new/x6f66cbee9a2f805b:applications-of-bayes-theorem/v/bayes-theorem-for-more-than-2-branches",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/G0PxZBEoOSg.mp4/G0PxZBEoOSg.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T18:15:19.533503+00:00",
+  "audioDuration": 380.0874375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 29580,
+      "text": "So we have these four boxes. Each of these boxes have some balls. We have red balls, black balls, and white balls. This box A has one red ball, three black balls, and six white balls. Box B has six red, two black, and two white. Box C has eight red, one black, and one white. And box D has no red, four black, and six white. Now here's the problem. One of the boxes has been selected at random, and a single ball is drawn from it. If the ball is red,"
+    },
+    {
+      "startTime": 29580,
+      "endTime": 61524,
+      "text": "What is the probability that it was drawn from box A? That's the first part. Box B, that's the second part. And box C, that's the third part. The probability that it was drawn from box D, that's just zero because there are no red balls here. So pause the video, try finding these three probabilities. Okay, let's do this together. When we start, we have these four boxes to pick from. We can pick box A or B or C or D, but let's not write D because we can't get a red ball from D. We can get a red ball from A or B or C."
+    },
+    {
+      "startTime": 61524,
+      "endTime": 90057,
+      "text": "Each of these three boxes have red balls. Let's now write the probabilities. So what's the probability here? Selecting A at random. Because there are four boxes, selecting A is going to be 1 by 4. There's a 1 in 4 chance we pick box A. It's not 1 by 3 because there are three boxes written here. It's actually 1 by 4. Because let's forget about this red ball for a minute. If you have to select a box at random out of 4, the probability is going to be 1 by 4."
+    },
+    {
+      "startTime": 90057,
+      "endTime": 120227,
+      "text": "If we actually draw box D here, this one is going to be 1 by 4 and this branch is going to be 0. The probability that we select a red ball from box D, that's going to be 0. Because there's a 0 here, there's no point writing this fourth branch because the probability of that is just going to be 0. So 1 by 4 here, 1 by 4 here, and 1 by 4 here. What are the probabilities here? If we pick a ball from box A, what's the probability that it's red? That's 1 by 10 because there's one red ball here. This one's 6 by 10 and this one's 8 by 10. Thank you."
+    },
+    {
+      "startTime": 120227,
+      "endTime": 149908,
+      "text": "So, if you have to figure out the conditional probabilities, let's figure out the total probability first. The probability that we actually get a red ball, that's the sum of the probabilities of these three branches. That's 1/4 times 1/10 + 1/4 times 6/10 + 1/4 times 8/10. So, you can take 1/4 common, that's 1 + 6 + 8, that's 7 + 8, 15/10 and 4 times 10 is 40. So, we have 15/40. That's the probability that a randomly selected ball is red."
+    },
+    {
+      "startTime": 149908,
+      "endTime": 179917,
+      "text": "Let's think about where this number is coming from. Total balls are actually 40 and total red balls are 1 plus 6 plus 8. 1 plus 6 is 7 plus 8 is 15, which makes sense. The total balls are 40 and red balls are 15. So the probability that a randomly selected ball is actually red should be 15 by 40. So this checks out. This means our method is correct. Now let's figure out these three probabilities. Probability that we picked box A given that the ball is red. What's that going to be? Well."
+    },
+    {
+      "startTime": 179917,
+      "endTime": 208762,
+      "text": "The denominator is 15 by 40 and the numerator is going to be 1 by 4 times 1 by 10. That's 1 by 40. So it's 1 by 40 divided by 15 by 40. That's 1 by 15. And let's think about this as well. Of the total 15 red balls, given that we are selecting one of these red balls, what's the probability that we selected from box A? Well, there's just one ball in box A. So that's going to be 1 divided by 15. So the answer checks out. What's the probability that we selected box B?"
+    },
+    {
+      "startTime": 208762,
+      "endTime": 239288,
+      "text": "Well, that's going to be 6 divided by 15. So the answer should match. It's 6 by 15. And what's the probability that we selected box C? Given that we have a red ball, that's going to be 8 by 15. And yes, the answer matches. That's 8 by 15. So this is our first problem. Now let's move to the second one. Again, we have four boxes and we have four different colored balls. We have black, white, red, and blue in all four of these boxes. So these are our balls. Here's the question. A box is selected at random."
+    },
+    {
+      "startTime": 239288,
+      "endTime": 269715,
+      "text": "and then a ball is randomly drawn from the selected box. The color of the ball is black. What is the probability that the ball drawn is from box 3? Pause the video. Try this out. Okay. So if the color is black, let's figure out how many black balls do we have. We have 3 here, 2 here, 1 here, and 4 here. So it's 3 plus 2 plus 1 plus 4. That's 5 plus 5. That's 10. So of the total 10 balls, there's only 1 that's in box 3. Box 3 has exactly 1 ball. Thank you."
+    },
+    {
+      "startTime": 269715,
+      "endTime": 300231,
+      "text": "So the probability that we picked box three is one by 10, but is that the case? Think about it. Is this logic correct? All right. Let's draw a tree diagram. When we start, we have four options. We can pick box one, two, three, or four. Now each of them have black balls. So we can reach to the black ball from all four of them. Let's put in the probabilities. All boxes are equally likely. So this is 1 by 4, 1 by 4, 1 by 4, 1 by 4."
+    },
+    {
+      "startTime": 300231,
+      "endTime": 330546,
+      "text": "What's the probability that we pick a ball from box one and that turns out to be black? So number of balls in box one, that's one, two, three, four, five, six, seven, eight, nine, nine times two, 18 black balls are three. So that's three by 18. Similarly, what's the probability here? We have eight balls in total and two black. So that's two by eight for third. We have seven and one. So that's one by seven. And for fourth, we have two plus two plus two, six times two, 12 plus one, 13. So that's four by 13."
+    },
+    {
+      "startTime": 330546,
+      "endTime": 360691,
+      "text": "So let's find the probability that we have picked back three, given that the ball is black. That's going to be in the numerator. We have the probability of this branch moving from box three and the denominator is the probability of sum of all four branches. So let's simplify this. We have one by four times these probabilities. So we can take one by four common and cancel it. What we end up with is one by seven divided by three by 18 is one by six plus two by eight is one by four plus one by seven plus four by 13. Thank you."
+    },
+    {
+      "startTime": 360691,
+      "endTime": 380087,
+      "text": "And if we simplify this, we actually get 0.165. That's 16.5% approximately. That's not one by 10. That's not 10%. Now this is for you to figure out why does this method worked in the previous example, but it did not work in this one and why the tree diagram will always give us the right answer."
+    }
+  ],
+  "manifestSha256": "9d4bddf32385a54220b421068b5887a02a079dbde9e497e4261535c349c7e4a0",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "bb21f4506a808f1bf602e843a5f27752f03f143f6123dda4c51e104178318385",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "a1c8c1ef367d8d50fc0821048905667d65d675dba9145e51f3c6f42e6820d8ef",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "0d91b5bca86df1f4174d4c197979472608a7f15ef5767900efcba206b1fb0412"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "9b7af771459a13ebb4159368e166da0ad53142c925306a267052ce7f9ee2eccb",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "c88119868fe55b27b764823ef9502932fef660755eb2b6672517557693059b33"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "89fc8973cd958fda60743ef532fa81b6e531687aea17430236c90edbea59d2c3",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "b562ed58bd34b493df9b235e2caf42b1c7709eb02c089d25005b8572ea097816"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "b28a2b9d5fea35c0eac67215c2c0a959ab54764cdc34670dc187ec762576713b",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "c4a8f7f1ce320429098b07e64a86fd94ae2db150607616b9d2ce55666678c7fe"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "513b559e997c4cfd194c9c2ecd84e1fa8c1a82a817f75b0582cf0726cc78eedf",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "999b687240db779478069045fa8c2d1ef484f1f346090ec719ac689b7ae297e2"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "7edeac1d9c8a24ac1cb1666a68433c09a81c12b5d4439b04c24fb9b3675920c3",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "ff32af8d046a610b1ed0dd6c9bc6a870256f8682268c32552482fd3f982c1f21"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "3e4f664561e8dd8ca17502ccf190040eca0435940af5f196afa35988d991472e",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "8e8a309713977bf87b88344f15479f9bbfa8fb51cf4ec25a44bd17c1c26bdabe"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "c4a1aaf31f506c2118fbcfd95dad8264cf462011b349f4e4737e40101aa34b37",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "5fc66598a28a07301f1d84344cec31dde1aa1a6d44e461b734f7004a5c7b8563"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "5a25c6d416b3e64df65e31586ea98ccdd95d3ec9e0f9577f9a2eea9c3e575f6c",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "8ca53766d8fa4c22a22a768aa8978bebb629e3a25dce917de257b67db4dd6716"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "b752fa86914e3827344c8036d403d685ecc9e6518ab5703c4898f1499a697543",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "49355f29a7e596fa4b07d567741e1cf50213587f199542531a4e92f303d56615"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "4e2fcbb5c80ed51dd2fe24ab3fd46c6b0d8b05ae03ca458bebf1f977e764536e",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "18a9bf615bc59286950abb6946f090bcdb7546f9d0eaa8f78910f5051a756baf"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "c12a4c65247562a289262436c0cb7f35bb6458f90fe7a65baeaa080090a4c2b9",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "4e09002ce4dba2c7410b0a32407ceb54eafb403da5828f6ab22495f3af8ac7bf"
+      },
+      {
+        "rawFile": "local-chunk-012.json",
+        "rawSha256": "c670a083f50fc147b31e1509fc614c1386daef1a4f29f0c812e36470a6e42916",
+        "audioFile": "chunk-012.wav",
+        "audioSha256": "efcd953d1bbae4232c29212e56adfef2b59d01ef247e04a34f02e180cef2fd2a"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "G0PxZBEoOSg",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/G0PxZBEoOSg.mp4/G0PxZBEoOSg.mp4",
+    "sourceVideoSha256": "d2c1aa5a269349d66d41e690328dd4a777ae9ecc0c23a6191fb8438df4f76688",
+    "checkedAt": "2026-11-24T18:15:19.516785+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "a1c8c1ef367d8d50fc0821048905667d65d675dba9145e51f3c6f42e6820d8ef",
+      "local-chunk-001.json": "9b7af771459a13ebb4159368e166da0ad53142c925306a267052ce7f9ee2eccb",
+      "local-chunk-002.json": "89fc8973cd958fda60743ef532fa81b6e531687aea17430236c90edbea59d2c3",
+      "local-chunk-003.json": "b28a2b9d5fea35c0eac67215c2c0a959ab54764cdc34670dc187ec762576713b",
+      "local-chunk-004.json": "513b559e997c4cfd194c9c2ecd84e1fa8c1a82a817f75b0582cf0726cc78eedf",
+      "local-chunk-005.json": "7edeac1d9c8a24ac1cb1666a68433c09a81c12b5d4439b04c24fb9b3675920c3",
+      "local-chunk-006.json": "3e4f664561e8dd8ca17502ccf190040eca0435940af5f196afa35988d991472e",
+      "local-chunk-007.json": "c4a1aaf31f506c2118fbcfd95dad8264cf462011b349f4e4737e40101aa34b37",
+      "local-chunk-008.json": "5a25c6d416b3e64df65e31586ea98ccdd95d3ec9e0f9577f9a2eea9c3e575f6c",
+      "local-chunk-009.json": "b752fa86914e3827344c8036d403d685ecc9e6518ab5703c4898f1499a697543",
+      "local-chunk-010.json": "4e2fcbb5c80ed51dd2fe24ab3fd46c6b0d8b05ae03ca458bebf1f977e764536e",
+      "local-chunk-011.json": "c12a4c65247562a289262436c0cb7f35bb6458f90fe7a65baeaa080090a4c2b9",
+      "local-chunk-012.json": "c670a083f50fc147b31e1509fc614c1386daef1a4f29f0c812e36470a6e42916"
+    },
+    "retainedTextSha256": "0b373f94b09e84b39843fb22750f3652ad862244503dbbf7dbc7e1017ed736f2",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "857873756c400bf8803199f6e83988d5aea2acc0fdd0a4ad5aa4ea354021acae"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "ec408ec052e3f84a695f303e7d03bd86332def3a32ba619aab530fc55c094c76"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "bc0ab8b7f1195712fa35a6a8bf25ec53e8d64efac4e24b640492722e02981647"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "a70acc5555f4dbf0de88c2ace0cce0b40c6e2c23e3f0a4e42488976bd7aae31d"
+      },
+      {
+        "second": 220,
+        "file": "review-220.png",
+        "sha256": "db9fc379ecc2288479ff94929fde626945dc8f7724ec8bfadf4eded64dbd727d"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "ada3a1991d1b5d42672baa06574b1e631cca5150e6479ab75ffcad2b40b90be3"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "bd286656161ef06a15a52f0e2bb28681e048223fc69e49d1100a7fc6b61f1e24"
+      },
+      {
+        "second": 379,
+        "file": "review-379.png",
+        "sha256": "af587af575033c04f19ef5a979c8708cd526bd63556bd894202a093564d6ac1b"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 220,
+        "text": "The first example selects one of four boxes with probability 1/4 each. Each box has ten balls. Red-ball counts for A, B, C, D are 1, 6, 8, 0. The displayed tree omits the zero-contribution D branch, but retains prior 1/4 on A, B and C, not 1/3. The board gives P(red)=(1/4)\u00d7((1+6+8)/10)=15/40. It then displays P(A|red)=(1/40)\u00f7(15/40)=1/15, P(B|red)=(6/40)\u00f7(15/40)=6/15 and P(C|red)=(8/40)\u00f7(15/40)=8/15. The vertical bar means given that the ball is red."
+      },
+      {
+        "second": 379,
+        "text": "The second example has unequal box sizes: I has 18 balls with 3 black, II has 8 with 2 black, III has 7 with 1 black, and IV has 13 with 4 black. Box-selection probabilities remain 1/4. The initial P(Bag III|Black)=1/10? is a questioned proposal, not the final answer. The final board instead gives [(1/4)\u00d7(1/7)]\u00f7[(1/4)\u00d7(3/18)+(1/4)\u00d7(2/8)+(1/4)\u00d7(1/7)+(1/4)\u00d7(4/13)]. Cancelling the common 1/4 gives (1/7)\u00f7(1/6+1/4+1/7+4/13), displayed as 0.165, approximately 16.5%. The complete denominator is the sum of all four branch contributions. The source closes by asking the learner to explain why the simple red-ball count worked in the first example but the black-ball count did not work here."
+      }
+    ],
+    "reason": "Read all thirteen complete unchanged English recognition windows covering 380.0874375 seconds. Independently checked opening source audio as English. Inspected spread frames and full220/240/379 boards. Separate source-board notes preserve priors, conditional-probability notation, the rejected 1/10 proposal, the full denominator and displayed results. Raw words unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 220,
+      "text": "The first example selects one of four boxes with probability 1/4 each. Each box has ten balls. Red-ball counts for A, B, C, D are 1, 6, 8, 0. The displayed tree omits the zero-contribution D branch, but retains prior 1/4 on A, B and C, not 1/3. The board gives P(red)=(1/4)\u00d7((1+6+8)/10)=15/40. It then displays P(A|red)=(1/40)\u00f7(15/40)=1/15, P(B|red)=(6/40)\u00f7(15/40)=6/15 and P(C|red)=(8/40)\u00f7(15/40)=8/15. The vertical bar means given that the ball is red."
+    },
+    {
+      "second": 379,
+      "text": "The second example has unequal box sizes: I has 18 balls with 3 black, II has 8 with 2 black, III has 7 with 1 black, and IV has 13 with 4 black. Box-selection probabilities remain 1/4. The initial P(Bag III|Black)=1/10? is a questioned proposal, not the final answer. The final board instead gives [(1/4)\u00d7(1/7)]\u00f7[(1/4)\u00d7(3/18)+(1/4)\u00d7(2/8)+(1/4)\u00d7(1/7)+(1/4)\u00d7(4/13)]. Cancelling the common 1/4 gives (1/7)\u00f7(1/6+1/4+1/7+4/13), displayed as 0.165, approximately 16.5%. The complete denominator is the sum of all four branch contributions. The source closes by asking the learner to explain why the simple red-ball count worked in the first example but the black-ball count did not work here."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "0b373f94b09e84b39843fb22750f3652ad862244503dbbf7dbc7e1017ed736f2"
+  }
+}

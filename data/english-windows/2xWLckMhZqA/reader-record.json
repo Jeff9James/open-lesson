@@ -1,0 +1,194 @@
+{
+  "id": "2xWLckMhZqA",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/up-class-11-physics/x3a9a44f124d01cf7:motion-in-a-plane/x3a9a44f124d01cf7:optimal-angle-for-a-projectile/v/optimal-angle-for-a-projectile-part-2-hangtime-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/2xWLckMhZqA.mp4/2xWLckMhZqA.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T13:56:47.834148+00:00",
+  "audioDuration": 212.2666875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59319,
+      "text": "let's figure out how long this object is going to be in the air given that its vertical velocity or the magnitude of vertical velocity is S sine of theta. So its speed in the vertical direction is S sine of theta. So how long is it going to be in the air? Well, if I told you that something is going upwards at 10 meters per second and gravity is decelerating it at 10 meters per second squared, so every second it's going to slow it down by 10 meters per second, how long will it take for that object to get to zero to stop moving? Let me write that down. Let's say that some object is moving upwards at 10 meters per second. And let's say that the gravity is slowing it down, slowing it down at 10 meters per second. So every second that goes by it'll slow this thing down by 10 meters per second. Well, it'll take it exactly one second to make it go from 10 meters per second"
+    },
+    {
+      "startTime": 59319,
+      "endTime": 121019,
+      "text": "to zero meters per second and then it's going to be at some height in the air and then the thing's going to start accelerating. Gravity is going to start accelerating it downward and then it'll take another second for it to go from zero, from having no velocity to having 10 meters per second again. So in this case, it'll take the time in the air. We could say time sub air, I guess is going to be equal to this 10 meters per second, your velocity 10 meters per second divided by the acceleration divided by this 10 meters per second, 10 meters per second times two. This is how long it will take for the object to go from 10 meters per second to zero at some point in the air. And then it's going to take the exact same amount of time for it to fall back to the ground. So times two. If the object was moving upwards at 20 meters per second and gravity is still slowing it down at 10 meters per second, then it's going to take two seconds. If this was 20, then this would be 20 and it'll take two seconds to slow it."
+    },
+    {
+      "startTime": 121019,
+      "endTime": 179962,
+      "text": "down to zero and then two more seconds until it hits the ground again for it to speed back up as it approaches the ground. So, no matter what your upward velocity, the time in the air is going to be your speed, your vertical speed, divided by the acceleration of gravity. And this is the amount of time it's going to take you to go from this point to that point, to have some vertical velocity and then slow down to zero. And it's going to take the exact same amount of time for you to speed back up by gravity and get to your original speed. We're assuming no air resistance. So, it's kind of a pure problem. So, this is the time up, the time down is going to be the same thing. So, we can multiply that by two. Now, we already know what the vertical component for our problem is. It is s sine of theta. So, we could just substitute that back in there. And we know how long we're going to be in the air. The time in the air is going to be our speed. Or I should maybe put the two out front. Two times s sine of theta. Let me make it clear, this two right here is this two right there."
+    },
+    {
+      "startTime": 179962,
+      "endTime": 212267,
+      "text": "all of that over the acceleration of gravity. So if you told me that I'm shooting this object off at, I don't know, 100 meters per second. So if this is 100 meters per second, and if theta were, I don't know, let's say theta were 30 degrees, then sine of theta would be one by two. So it'd be 100 meters per second times one by two divided by the acceleration of gravity times two would tell you exactly how long you would be in the air, how long it takes to go up all the way, become stationary, and then fall back down to the ground."
+    }
+  ],
+  "manifestSha256": "3c7fd08108e674e86e3a9415c3f3223bccb44b6606364f91e36c1d019bc8b985",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "01dbcbd6d615671d1b58ad74dee77bde7bf6f15c9ca2e5ed30fe1e747481df6a",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "69c4b6983542d1fa217df1d38cce0b8cfcee42b46d67948a145de5904c183397",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "79e91613cccad4a02f6814befb4383ebaa55a27c86dab5b0e351d7d7b2769d1c"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "3d8143bbd09ec0bd7ab7216346c2918635685d9e333a23d82fc549cac59c052c",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "12c88787bd6caa069e9444be3dbadb6b037bda73c6b09bde092e6498b13b0b5c"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "c50fabba5fb3fed80d1b9fe9e310a0307ad486488ecc8c406fcdb8cc0305cc87",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "aea5cddbb7aefb633d89a0e58d422011b58482f981e9e263e1cd76e7391f763d"
+      },
+      {
+        "rawFile": "medium-chunk-003.json",
+        "rawSha256": "a00854934bd4445ebab5ac25347620c4d77ed429a4f99b8f71a6ddbcd40221fb",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "2f085819b161ce0259a604bbb990406e7ce1a96d20f5041add464464f9e3c7b6"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "40ac0c8d8e65feba461bc936a2c1bceb30690e6098ef4391444d96a56bf6217a"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "1d32bf01113a6b7a97fe097faccd85622b982b79f273caf1d50e026e8cf342b0"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "2xWLckMhZqA",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/2xWLckMhZqA.mp4/2xWLckMhZqA.mp4",
+    "sourceVideoSha256": "d7a350e2a0338bae49669ddf85ede9d11df39cfba3e0507f3063a0865dd32e36",
+    "checkedAt": "2026-11-26T13:56:47.825589+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "69c4b6983542d1fa217df1d38cce0b8cfcee42b46d67948a145de5904c183397",
+      "medium-chunk-001.json": "3d8143bbd09ec0bd7ab7216346c2918635685d9e333a23d82fc549cac59c052c",
+      "medium-chunk-002.json": "c50fabba5fb3fed80d1b9fe9e310a0307ad486488ecc8c406fcdb8cc0305cc87",
+      "medium-chunk-003.json": "a00854934bd4445ebab5ac25347620c4d77ed429a4f99b8f71a6ddbcd40221fb"
+    },
+    "retainedTextSha256": "d082d5320fd1ac1ca2cb8f91c3ceeb7c187410beb1247fb13096af9a276385db",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "030ff1b7eb49346e14de546536b29ef73cbee472e5f292b9dad1b5ebfe7615e6"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "bedecda1b767b0f1d18e6fc69118a9bba5da57120e141e903ffc940b5fa34e7d"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "47a355ffc1462dcdf49600152e90c57ed372bd3f235a24f485b66c126a13f640"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "dfce1c548b35041cf3e7ad6c9636f4b9de4f9325d0c5b3da7635f0366893fbf4"
+      },
+      {
+        "second": 80,
+        "file": "review-80.png",
+        "sha256": "224c0297c7b38d210702ff25c9eb7a79abee3126df04c66fbb4655901bc037ad"
+      },
+      {
+        "second": 100,
+        "file": "review-100.png",
+        "sha256": "48c2426ff9bcedc86c22ca68217155acf5ea9647d60c681f97106da9aeec5b47"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "420043268006ca894eb2d8ed5a36a50505cd7e2364f5bf62f843ca324c321043"
+      },
+      {
+        "second": 140,
+        "file": "review-140.png",
+        "sha256": "de9f5275f4d91cd165ffa714f83a599b4b6727f572435f489c2b14dd79e8908f"
+      },
+      {
+        "second": 160,
+        "file": "review-160.png",
+        "sha256": "4f819d1b0b77d6b6476ea05e90b12157af1bec70e378515b522be666b9506376"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "76ae63a5b9686373c85da2b0d4d755641f39a7b81ad2c248cce71c64cbb75ca5"
+      },
+      {
+        "second": 200,
+        "file": "review-200.png",
+        "sha256": "e2c03df598ea32e7478ab655daa3612eb15ca488f597a3272c7759bfd570cabe"
+      },
+      {
+        "second": 212,
+        "file": "review-212.png",
+        "sha256": "c40951dfe924892065bb09fa70517e94d5e7907078e7c0a99fe16a6976da2f79"
+      }
+    ],
+    "sourceConflictNote": {
+      "attributionOnly": true,
+      "noChoiceMade": true,
+      "summary": "These frame-cited notes preserve notation and units displayed by the source board. They are separate from the unchanged automatic audio text, not replacement physics or an error claim about the recording. The speech sometimes says meters per second while discussing gravitational acceleration; the board displays meters per second squared.",
+      "statements": [
+        {
+          "second": 200,
+          "text": "The source board writes the velocity components as s\u1d65 = s sin \u03b8 and s\u2095 = s cos \u03b8. Its final time-in-air expression is t\u2090 = 2s\u1d65/g = 2s sin \u03b8/g. Here the subscript v/h and the Greek \u03b8 preserve the displayed notation."
+        },
+        {
+          "second": 200,
+          "text": "The displayed numerical example is t\u2090 = (20 m/s)/(10 m/s\u00b2) \u00d7 2. The denominator on the board is acceleration in m/s\u00b2, distinct from the speed units m/s in the numerator. These are source-board reading notes, not silently substituted words in the transcript."
+        }
+      ]
+    },
+    "reason": "All four complete medium.en outputs read. Two turbo outputs retained unused:000ends to and001begins to;independent48\u201376sec source confirms only one to. Medium000omits boundary to and001retains it. Independentopening30sec,100\u2013130sec,final166\u2013212sec checked. Allthreecuts in detected silence. Twelve spreadframes and full200 inspected. Parent19:26approved attribution-only source-boardnotes,noerrorverdict,rawunchanged."
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "noChoiceMade": true,
+    "summary": "These frame-cited notes preserve notation and units displayed by the source board. They are separate from the unchanged automatic audio text, not replacement physics or an error claim about the recording. The speech sometimes says meters per second while discussing gravitational acceleration; the board displays meters per second squared.",
+    "statements": [
+      {
+        "second": 200,
+        "text": "The source board writes the velocity components as s\u1d65 = s sin \u03b8 and s\u2095 = s cos \u03b8. Its final time-in-air expression is t\u2090 = 2s\u1d65/g = 2s sin \u03b8/g. Here the subscript v/h and the Greek \u03b8 preserve the displayed notation."
+      },
+      {
+        "second": 200,
+        "text": "The displayed numerical example is t\u2090 = (20 m/s)/(10 m/s\u00b2) \u00d7 2. The denominator on the board is acceleration in m/s\u00b2, distinct from the speed units m/s in the numerator. These are source-board reading notes, not silently substituted words in the transcript."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "d082d5320fd1ac1ca2cb8f91c3ceeb7c187410beb1247fb13096af9a276385db"
+  }
+}

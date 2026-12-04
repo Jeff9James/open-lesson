@@ -1,0 +1,121 @@
+{
+  "id": "myxaMmFzFgQ",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-7/x26f4f4b84655c15c:integers-ncert-new-indian-accent/x26f4f4b84655c15c:properties-of-multiplication-of-integers-indian-accent/v/associative-law-of-multiplication-india",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/myxaMmFzFgQ.mp4/myxaMmFzFgQ.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T01:47:57.718748+00:00",
+  "audioDuration": 123.7855625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 57791,
+      "text": "Use the associative law of multiplication to write. And here they have 12 times 3 in parentheses. And then they want us to multiply that times 10 in a different way. Simplify both expressions to show they have identical results. So the way that they wrote it is, let me just rewrite it. So they have 12 times 3 in parentheses. And then they multiply that times 10. Now whenever something is in parentheses, that means do that first. So this literally says, let's do the 12 times 3 first. Now what is 12 times 3? It's 36. So this evaluates to 36. And then we still have that times 10 over there. And we know the trick. Whenever we multiply something times a power of 10, we just add the number of zeros that we have at the back of it. So this is going to be 360. This is going to be equal to 360. Now the associative law of multiplication, once again it sounds like a very fancy thing."
+    },
+    {
+      "startTime": 57791,
+      "endTime": 123786,
+      "text": "All that means is, it doesn't matter how we associate the multiplication, or it doesn't matter how we put the parentheses, we're going to get the same answer. So let me write it down again. If we were to do 12 times 3 times 10, if we just wrote it like this without parentheses, if we just went left to right, that would essentially be exactly what we just did here on the left. But, the associative law of multiplication says, you know what, we can multiply the 3 times 10 first, and then multiply the 12, and we're going to get the exact same answer as if we multiplied the 12 times the 3, and then the 10. So let's just verify it for ourselves. So 3 times 10 is 30, and we still want to multiply the 12 times that. Now, what's 12 times 30? And we've seen this several times before. You can view it as 12 times 3, which is 36, but we still have this 0 here, so that is also equal to 360. So it didn't matter how we associated the multiplication, you can do the 12 times 3 first, or you can do the 3 times 10 first. Either way, they both evaluated to 360."
+    }
+  ],
+  "manifestSha256": "dfaacaa435f1873dbe3cac1955b0fe72bbb63237fda7f64dea6d3a4bd65cc392",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "d54e31766fbd898742c3aaa68c17cfd2065b0de760dc45c770c129efc43c6114",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "c24ffef5c2f477573ec6dbc9057371b70b452803db9b682d438e90596baa014b",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "c9c4c7c4329870d04b71b876cde875566b5844ad9ee19b41a1431cf468d62aed",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "2456e46787169c492699cdd475bda26a339dd6bd521eb9ce130cb5ebb553bae7",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "1895a5908fdf15078c5325b47117ce320c11c5bde65996c19e4e3095081e0e58",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "myxaMmFzFgQ",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/myxaMmFzFgQ.mp4/myxaMmFzFgQ.mp4",
+    "sourceVideoSha256": "76435401f2851eb0d243e44edf4893e6e03419fd80990aa469bea5a5d08062b2",
+    "checkedAt": "2026-11-28T01:47:57.718748+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "c24ffef5c2f477573ec6dbc9057371b70b452803db9b682d438e90596baa014b",
+      "medium-chunk-001.json": "2456e46787169c492699cdd475bda26a339dd6bd521eb9ce130cb5ebb553bae7"
+    },
+    "retainedTextSha256": "e627ec6ae506d5a366a827aedbd9356241e91d3687d2af3d585773c8105926eb",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-001.png",
+        "sha256": "0c8ebcd8c2397ded490087b6883416fad4e095eecf6581ebd17473db2cad6b1a"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "0da2a8ca160a868e1375ebb2363cc70712d551026fa7695b154c0b3d204b022c"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "983c56b1819faeabb71b8713f6d4aacc3adcefd1328e1db3788357ffff5c2493"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "1f574666b9751006a59cf1d337fce973f1b2dc36943b17984b0483c129c6cdab"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "ce91be7b099bb00fab6fae10a3db6600ed95c7f181509cb57e8c81294bc040ca"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "9cf574aa18d988fe781503b17f103a5b4af63d3300337cbcce5dbef4fba19ee0"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "7aef94f2ed33ec5a012b626004b1873bc5c481d5cb58bb117b5952ba39c95e4c"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "1761180e6a1fd492af0309f8747a39e86e81062ec21c34e29ab821a063b46bd2"
+      },
+      {
+        "second": 123,
+        "file": "review-123.png",
+        "sha256": "668d1cac48608d3c5b035873ca729ab1dab200ff402c1cd42c1cc6b7117c7030"
+      }
+    ],
+    "reason": "Full source audio in both windows and nine overview frames reviewed. Complete unchanged medium000001 preserve the full explanation, all products, zeros, parentheses and both regroupings that produce 360. Source power-of-ten shortcut applies to these whole-number examples; no text repairs or alternatives. Both boundaries detected silence."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "e627ec6ae506d5a366a827aedbd9356241e91d3687d2af3d585773c8105926eb"
+  }
+}

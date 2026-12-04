@@ -1,0 +1,194 @@
+{
+  "id": "15wIvwW7-0E",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/bridge-course-class-10th-science/x37589313f9a4c197:metals-and-non-metals/x37589313f9a4c197:metals/v/metals-conduct-electricity",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/15wIvwW7-0E.mp4/15wIvwW7-0E.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T09:27:33.870024+00:00",
+  "audioDuration": 148.6648125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 32426,
+      "text": "I have this setup with me. Let's look closely at what all do I have over here. Now, you can see a red wire and a black wire, right? And at the end of it, you see some sort of clips or leads where these are called alligator clips and they are attached to the two terminals of a small lamp. You can also use a LED for this. You can attach the alligator clips to the two legs of an LED or if you do not have an alligator clip, you can also wrap a wire around the legs of an LED."
+    },
+    {
+      "startTime": 32426,
+      "endTime": 58064,
+      "text": "Okay, I also have this small battery with me and there is a positive terminal. You can see there is a negative terminal and now I will bring the other ends of the red and black wire in contact with these terminals. Can you take a quick guess what would happen? Will the bulb light or will it not light? Let's see. Well, yay, the bulb does light."
+    },
+    {
+      "startTime": 58064,
+      "endTime": 92448,
+      "text": "So, as I touch the other end of the red and black wire to the two terminals of the cell, we can see the bulb lighting. Now if I remove the insulation from one of these wires, we see these thin copper wires, bundle of copper wires inside the insulation. So in order for the bulb to light, these very thin bundle of copper wires, they must be conducting electricity, right? Only then the bulb can light, otherwise why will the bulb light? So this activity shows that metals like copper they can conduct electricity."
+    },
+    {
+      "startTime": 92448,
+      "endTime": 122724,
+      "text": "usually there is an insulation sheet around the bundle of copper wires now let's take a different a different material let's take a steel wire steel is not really a metal in itself it's an alloy which means it is made up of many different metals and let's see if the bulb lights when we use a steel wire well yes it does light so this shows that even even an alloy can conduct electricity."
+    },
+    {
+      "startTime": 122724,
+      "endTime": 148665,
+      "text": "Something that is made up of different metals and This property of metals to conduct electricity is very useful and the high voltage wires that you see around us These these wires because of which we can use electricity in our homes These wires are also made up of copper sometimes even aluminum But at the end of it the main idea is that metals can conduct electricity"
+    }
+  ],
+  "manifestSha256": "5580c0e811df84e27d3d309a513d5b1133a1583bc57c97cb71551af3bcd6230c",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "8e2db17d21d22fc306d5c62d664ce005c0cbc4545976121a4bd905dd3d0e8e2a",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "3bad2d387b46c38df2f68bf899c149bf03eefb82f8e9421949823f5b449cbfa3",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "c9c9ade542bef6195472b2bb1cbdd5452edd585059aa5ddab916a1a7cd849f95"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "c6e9b7aacaade04a21da31fb80c368a750033dc7cfdb873597b0aae85bafaa25",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "246ebd139ccd7db0a27b47004120aa856a33d9f7af0f4843404bf589408df6ee"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "14ded474424c0f8784872e480317d25b14ced8ee79317196db565b2839ec540c",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "a693c93c453296aeb70f3d5d79b873048d71e18fd8f9f20f9e37214eebdebb99"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "23fa5aaf1b53d5c83c056bf22e9407aaf6f20c70c73e6db08ec63698c77fd88b",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "5f7d6fb4e841ae0f27fddea4705fbef82882484f639455dacf9631a5e119a44a"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "446df51f347541eb27083d4ed963b1c3afc86aed347b5d42b37683fac73183d8",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "868f8791ab6e3ae3d760b4ccfe82d19ca530c936e498c561607b215c6bed24d2"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "15wIvwW7-0E",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/15wIvwW7-0E.mp4/15wIvwW7-0E.mp4",
+    "sourceVideoSha256": "0b12c0b55666154fadde7eb5fda98ab3bd9d1690ac36dbc2b18f8b908eada983",
+    "checkedAt": "2026-11-25T09:27:33.849318+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "3bad2d387b46c38df2f68bf899c149bf03eefb82f8e9421949823f5b449cbfa3",
+      "local-chunk-001.json": "c6e9b7aacaade04a21da31fb80c368a750033dc7cfdb873597b0aae85bafaa25",
+      "local-chunk-002.json": "14ded474424c0f8784872e480317d25b14ced8ee79317196db565b2839ec540c",
+      "local-chunk-003.json": "23fa5aaf1b53d5c83c056bf22e9407aaf6f20c70c73e6db08ec63698c77fd88b",
+      "local-chunk-004.json": "446df51f347541eb27083d4ed963b1c3afc86aed347b5d42b37683fac73183d8"
+    },
+    "retainedTextSha256": "309f222bc569d27c226177e5fb19997a71f80f8bf58e682493e45e331e0d4c96",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "21bc66a9ca7abb8ad35079ff0855ab73d2ab017893960ddf71f00a688e059ca2"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "8964c060fc6a483afd38874daa4dceff9d6429f093f35d01dbac86b730fd6b79"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "526b06a883f682eee0d99a06cbbab49c78663b78d587884beffc5747255c1bb9"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "52ef3e1e112a028886b690d13a2fb53c8dbada16793c929a143fd6c9bb0ef6d5"
+      },
+      {
+        "second": 45,
+        "file": "review-45.png",
+        "sha256": "ef1252dbe9a3954af890c3871779d856b100515f8e2152deb2a3a7c47e5f6596"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "dce57402c0be2808f911d04f6e7d8f6d9e962d93f0a5f40d1e3300e2c358af36"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "ccb065a9b4efbca9f21981f8caf2841f48ca93df932bcc54e82001a737b31da3"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "124b65f9b81a0b496f2fbeac3a49679975101bd5c6d6a2b1b3854f710e12e135"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "1270f5abcb5b3c3537742c38d1aca8e6f1dbd1b4f024c4c5781b353a5c761f73"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "0773ed4d43f424553862254eb72c83f605f2a5f54d40b62db2c50be45bb8cce6"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "f1103e7a8e81d88881a5608bc2e4c1d853a68798eb8ec61c95b25054f6893717"
+      },
+      {
+        "second": 148,
+        "file": "review-148.png",
+        "sha256": "00569cca3d6191d046ec88896629a82be04e33633955a17e7b6567a93c3ea5eb"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 60,
+        "text": "The source shows the lamp glowing while the loose wire ends touch the battery terminals, completing the circuit."
+      },
+      {
+        "second": 90,
+        "text": "The source shows the thin strands inside the stripped wire as the narration identifies copper and discusses electrical conduction."
+      },
+      {
+        "second": 120,
+        "text": "The recording describes steel as an alloy made from multiple metals. The visible experiment shows the steel wire completing the circuit and the lamp lighting. This reports the recording\u2019s wording and demonstrated conductivity, not a definition of alloys."
+      }
+    ],
+    "reason": "All5complete unchanged English windows read. Independent language detection confirms English p0.999843.12spread sourceframes inspected. All4internalboundariesdetectedsource silence. Parent14:57approved source-board attribution of alloy wording and conductivity demonstration without raw edits or replacement scientific claims."
+  },
+  "boardCorrections": [
+    {
+      "second": 60,
+      "text": "The source shows the lamp glowing while the loose wire ends touch the battery terminals, completing the circuit."
+    },
+    {
+      "second": 90,
+      "text": "The source shows the thin strands inside the stripped wire as the narration identifies copper and discusses electrical conduction."
+    },
+    {
+      "second": 120,
+      "text": "The recording describes steel as an alloy made from multiple metals. The visible experiment shows the steel wire completing the circuit and the lamp lighting. This reports the recording\u2019s wording and demonstrated conductivity, not a definition of alloys."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "309f222bc569d27c226177e5fb19997a71f80f8bf58e682493e45e331e0d4c96"
+  }
+}

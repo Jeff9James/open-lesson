@@ -1,0 +1,174 @@
+{
+  "id": "-AquCbUCjkE",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/cambridge-o-level-mathematics-4024/x3f4c73d082a798eb:mensuration/x3f4c73d082a798eb:compound-shapes-and-parts-of-3-d-shapes/v/problems-volume-of-a-combination-of-solids",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-AquCbUCjkE.mp4/-AquCbUCjkE.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T11:47:59.211278+00:00",
+  "audioDuration": 206.8898125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60646,
+      "text": "Our purpose here is to look at some types of problems that you can be asked in finding the volume of combination of figures. And notice that all you need to remember to do them is just the old three formulae. Let's go one by one. One is a direct addition. You're given some figure. This looks like the thing I used in chemistry lab, or at least I broke in chemistry lab. I think it's called a round bottom flask. So over here, as you see this, if you have to find the volume of this, you will notice that you can imagine it to be made of a sphere over here and a cylinder. You will approximate, of course, like you can imagine this to be a sphere given it's very small. And then you have to add the two volumes and you'll get the final volume. Over here, you can imagine it to be made of, that's right, one cylinder over here and two hemispheres, similar to what you may have done in surface areas. And that's the addition one. The other type that I feel, I mean, it's not exactly another type in the sense that you use a different method."
+    },
+    {
+      "startTime": 60646,
+      "endTime": 116596,
+      "text": "But it's just something that you might see that looks different from this. Where it's not added, but it's removed. So here a hemisphere has been removed from a cylinder. Here a cone has been removed from a box or a cuboid. And here maybe you're making a pen stand here. And here maybe you're making, I don't know, a pond or something. And in this case, you have to find the volume of the bigger figure. And then remove the volume of the smaller. And in this case, you will actually subtract because it's the amount of substance. So removing something here actually means subtracting the volume. You may remember that in surface area though, even if you're removing, this area will get added. But in volume, this will get removed. So in some sense, volume is a little bit more intuitive. Removing a volume leads to reduction. And then there is no concept of curved surface volume, total surface volume, none of that. Volume is just the amount of substance. So you don't even have to ask questions like, should I include this bottom one or not? None of that. Because volume is just the amount of substance like I just said."
+    },
+    {
+      "startTime": 116596,
+      "endTime": 179769,
+      "text": "So the other type that I feel is once you have mastered these two you can do a little bit more with them It's not new, but you will be combining things so here for example you would be asked what is this remaining area over here and I've drawn it in in a 2d way over here. What I mean is let's say this is a cylinder and This is a cone and this is a hemisphere You put this combination inside and ask how much area volume is left over here And the way to do it is to find the volume of the hemisphere find the volume of the cone add the two and then subtract that the entire thing from the volume of the cylinder and You can notice that this is a longer problem, but doesn't mean you need to know anything new to do it Another way to make the problem longer if not more difficult is to give you many such You take a body like this. This is like these are like small little versions of this and put many of them So now you have to find the volume of one and then multiply it By whatever number there is So these are all ways to make the problem slightly long and to do all of these the only formulae that you need to know is"
+    },
+    {
+      "startTime": 179769,
+      "endTime": 206890,
+      "text": "are pi r square h for a cylinder, one by three pi r square h for a cone, basically one third of a cylinder, and four by three pi r cubed for a sphere. So this is for a sphere, this is for a cone, and this is for your cylinder. And of course, I'm assuming that you are comfortable with length into breadth into height for finding the volume of a box or a cuboid like this."
+    }
+  ],
+  "manifestSha256": "d321573d621cf38a7347d1d5ae019bea98931d7d54273673f22badf3b7d50963",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "402d1f516069adf44e7d3d8f752688f31856a5a4c8b67fca04a01ee4397ff365",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "a6cae6d449f8ce896b2ce015fddd779cd22011f589fbe0e814a9490ba9e3cf47",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "960ce9eae906b14f1db241e8e5bfc1d7ee61827dfab48cea1be8ef773e0081d1"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "b303d053b1754225b6ad5452483cb555effe8e24b1d84d9bd25c4b03c3455000",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "3d4e0bf0e3e3af578a9105c0f74fbed1155d9e863aa83b4a830037ea7e00fad4"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "1b4a29b519b3ebd67bd4ce8d1a129f1c85cadd45d25860cdb2f3f250f7df8b4b",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "f3befaabfe0bbc6bff1120db94b43f5c8a45fe4590d91bf50744aca9c6671d74"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "abfe00d4c20b45b2a2f8aa06394145b0470a2bdfc4815af35f30f8ed7381b59e",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "6f8302ed18ac7d7e1d6ecd19b8744c6169fcb9c496a105e606bfe9bad85c6820"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-AquCbUCjkE",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-AquCbUCjkE.mp4/-AquCbUCjkE.mp4",
+    "sourceVideoSha256": "3c6f6cfead9d45f063492edb12d18ef2020407d58afc1fea8cae059963cf0479",
+    "checkedAt": "2026-11-25T11:47:59.206176+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "a6cae6d449f8ce896b2ce015fddd779cd22011f589fbe0e814a9490ba9e3cf47",
+      "local-chunk-001.json": "b303d053b1754225b6ad5452483cb555effe8e24b1d84d9bd25c4b03c3455000",
+      "local-chunk-002.json": "1b4a29b519b3ebd67bd4ce8d1a129f1c85cadd45d25860cdb2f3f250f7df8b4b",
+      "local-chunk-003.json": "abfe00d4c20b45b2a2f8aa06394145b0470a2bdfc4815af35f30f8ed7381b59e"
+    },
+    "retainedTextSha256": "8e86b0ad32e22c3b5793feeb1e4e97521e313f0ae0286ffff428516e1b173a1e",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "098f7445f2167c9d3c91e97bb864e36867d41f0f2ead81051630e37a98ad2860"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "b32e4b084c6e75381d079ad54602d8a6b7ea2d6f63059d18fa8da2845cf10b1f"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "d696cde703e8198ea5779a3339fbbe28cd8dba512f018ae8f0957abce5d7f152"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "d1ab56a55bb53fd5e2c001d457f1c5b519e903342da930eecbaf7e043cb15796"
+      },
+      {
+        "second": 80,
+        "file": "review-80.png",
+        "sha256": "175808cd48d39045b6225fef458e371cc91416031614edf4b36428d4b6b0198e"
+      },
+      {
+        "second": 100,
+        "file": "review-100.png",
+        "sha256": "4623cd588fe637180f51f23f12157bc3b847fef1646905794c7845956769d076"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "0a5ca356342a5d9aaa3c87660d4f7e681ec5a516553b28b16d224c9b2bf82be4"
+      },
+      {
+        "second": 140,
+        "file": "review-140.png",
+        "sha256": "e4c14194d714a53065a585d40872c2347eb5d9b3154fff2da8d72e67e9518a2a"
+      },
+      {
+        "second": 160,
+        "file": "review-160.png",
+        "sha256": "85f6d60856225ee694989b03350090d0bab884934746f654089d4ebac4306fe9"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "95904de3856f5e6040a2f74c7bb1ac50203fddabac9dcba8482dbf4391227436"
+      },
+      {
+        "second": 200,
+        "file": "review-200.png",
+        "sha256": "524e69dafac1e619c3cb6894e2d905924832b2c45aa3ea0572282043ef68bd54"
+      },
+      {
+        "second": 206,
+        "file": "review-206.png",
+        "sha256": "bccfd35f2ce5b60802ab75cfebfec116a4d7d15219b0cc09516d7392fc5a8229"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 140,
+        "text": "The upper-right source sketch places a hemisphere and a cone inside a cylinder. The narration adds their two volumes, then subtracts that sum from the cylinder volume to find the remaining space. Its spoken area/volume wording is retained unchanged."
+      },
+      {
+        "second": 206,
+        "text": "The source writes cylinder volume as pi times r squared times h, cone volume as one third of pi times r squared times h, and sphere volume as four thirds of pi times r cubed. The narration also gives length times breadth times height for a cuboid. These are transcriptions of the source notation, not edits to the raw words."
+      }
+    ],
+    "reason": "All4complete unchanged English windows read. Independent language enp0.999823.12spreadsourceframes inspected and fullsize140206. All3internal boundaries detected source silence. Ordinary source-diagram and notation notes only;rawunchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 140,
+      "text": "The upper-right source sketch places a hemisphere and a cone inside a cylinder. The narration adds their two volumes, then subtracts that sum from the cylinder volume to find the remaining space. Its spoken area/volume wording is retained unchanged."
+    },
+    {
+      "second": 206,
+      "text": "The source writes cylinder volume as pi times r squared times h, cone volume as one third of pi times r squared times h, and sphere volume as four thirds of pi times r cubed. The narration also gives length times breadth times height for a cuboid. These are transcriptions of the source notation, not edits to the raw words."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "8e86b0ad32e22c3b5793feeb1e4e97521e313f0ae0286ffff428516e1b173a1e"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "id": "4-RNAnQknrk",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/tg-math-class-12-board-exam-revision-with-pyqs/xc31c139d76ecd0b3:integral-calculus/xc31c139d76ecd0b3:integration/v/basic-trig-and-exponential-antiderivatives-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/4-RNAnQknrk.mp4/4-RNAnQknrk.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-23T20:49:39.853556+00:00",
+  "audioDuration": 236.28625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60859,
+      "text": "I thought I would do a few more examples of taking antiderivatives, just so we feel comfortable taking antiderivatives of all of the basic functions that we know how to take the derivatives of. And on top of that, I just want to make it clear that it doesn't always have to be functions of x. Here we have a function of t, and we're taking the antiderivative with respect to t. And so you would not write dx here. That is not the notation. You will see why when we focus on definite integrals. So what's the antiderivative of this business right over here? Well, it's going to be the same thing as the antiderivative of sin of t, or the indefinite integral of sin of t, plus the indefinite integral or the antiderivative of cosine of t. So let's think about what these antiderivatives are. And we already know a little bit about taking the derivatives of trig functions. We know that the derivative with respect to t of cosine of t is equal to negative sin of t."
+    },
+    {
+      "startTime": 60859,
+      "endTime": 120470,
+      "text": "So, if we want a sine of t here, we would just have to take the derivative of negative cosine t. If we take the derivative of negative cosine t, then we get positive sine of t. The derivative with respect to t of cosine t is negative sine of t. We have the negative out front. It becomes positive sine of t. So, the antiderivative of sine of t is negative cosine of t. So, this is going to be equal to negative cosine of t. And then, what's the antiderivative of cosine of t? Well, we already know that the derivative with respect to t of sine of t is equal to cosine of t. So, cosine of t's antiderivative is just sine of t. So, plus sine of t. And we're done. We found the antiderivative. Now, let's tackle this. Now, we don't have a t. We're taking the indefinite integral with respect to actually this is a mistake. This should be with respect to a let me clean this up. This should be a dA."
+    },
+    {
+      "startTime": 120470,
+      "endTime": 180157,
+      "text": "If we were taking this with respect to t, then we would treat all of these things as just constants. But I don't want to confuse you right now. Let me make it clear. This is going to be dA. That's what we are integrating or taking the antiderivative with respect to. So what is this going to be equal to? Well, once again, we can rewrite it as the sum of integrals. This is the indefinite integral of e to the ADA. So this one right over here. ADA, I'll do it in green, plus the indefinite integral or the antiderivative of 1 over ADA. Now, what is the antiderivative of e to the A? Well, we already know a little bit about exponentials. The derivative with respect to x of e to the x is equal to e to the x. That's one of the reasons why e in the exponential function in general is so amazing. And if we just replaced A with A,"
+    },
+    {
+      "startTime": 180157,
+      "endTime": 236286,
+      "text": "x or x with a, you get the derivative with respect to a of e to the a is equal to e to the a. So the anti-derivative here, the derivative of e to the a, the anti-derivative is going to be e to the a and maybe you can shift it by some type of a constant. Oh and let me not forget, I have to put my constant right over here. I could have a constant factor. So let me, always important, remember the constant. So you have a constant factor right over here. Never forget that. I almost did. So once again over here, what's the anti-derivative of e to the a? It is e to the a. What's the anti-derivative of 1 over a? Well, we've seen that in the last video. It is going to be the natural log of the absolute value of a. And then we want to have the most general anti-derivative. So there could be a constant factor out here as well. We found the anti-derivative of both of these expressions."
+    }
+  ],
+  "manifestSha256": "e9f79637f8dcb1ba0fcd7c52e9e3b8ec56b87994c07faf721aab2b14a91b9105",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "42848b77c2a3650973237039f89600182d284c2916487bdf398ea856613e2b74",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "f1c61db58b554367517fe629f1d0ae3b90e5236500672333d18bc28a8cd1c4a3",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "f4c1e2dd51df3811662da9e79b01e32d275d15f8c7214d8d81d3861ae0aeb5a5"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "74c540781fe12f1003594282d38caa9821ac1d8e8189edf419731c686efd1753",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "d725f5d671f15ee8e20e0072e72a79e1c82fbc2fcd51255a4b203c9c2990ac06"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "6dde61038384ea580c630c4433f4a5fd9e203e2352bddb186bbc4a0d1a4ceb50",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "4538e3e61c755f75031f2d7e357dc1fd6a9e98b23afd5c274ab115ca964a2b8a"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "4a0c7b8cae50dc2e35de80160510d03b19366d6b97bd4f031e0eb3fdf139a23f",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "ecc4c0256c04f8a436e9f5a864d6ec6e4bacf67ce2854e47d7222fd25486dd59"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "4-RNAnQknrk",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/4-RNAnQknrk.mp4/4-RNAnQknrk.mp4",
+    "sourceVideoSha256": "6d76d2142dbedd6f3712a6a7cf1063dc4440f93fbaa97f0a3fd2f52023194dc8",
+    "checkedAt": "2026-11-23T20:49:39.845350+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "f1c61db58b554367517fe629f1d0ae3b90e5236500672333d18bc28a8cd1c4a3",
+      "local-chunk-001.json": "74c540781fe12f1003594282d38caa9821ac1d8e8189edf419731c686efd1753",
+      "local-chunk-002.json": "6dde61038384ea580c630c4433f4a5fd9e203e2352bddb186bbc4a0d1a4ceb50",
+      "local-chunk-003.json": "4a0c7b8cae50dc2e35de80160510d03b19366d6b97bd4f031e0eb3fdf139a23f"
+    },
+    "retainedTextSha256": "6a062444f2c55c141859de8cedba199192eefe18c1c2f54f35fe97620233bb89",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "32b3a9c0adaeb43a06171c92205baae299ad18bbdb6e21fdfc0a4d77a1b7cebb"
+      },
+      {
+        "second": 55,
+        "file": "review-55.png",
+        "sha256": "f00c887cc57691b7ce71a114c837e55ec0242df4e34cadc9226f733ec02fbd43"
+      },
+      {
+        "second": 110,
+        "file": "review-110.png",
+        "sha256": "9f5b8a1c115a2e2b9eb9b2ea99edcd3141a1c8520054727ed880774d416d6261"
+      },
+      {
+        "second": 170,
+        "file": "review-170.png",
+        "sha256": "9f7070c15a6b45525948ee234bfd97ce2db01fe5d1b3ec61a4a845040c869ec3"
+      },
+      {
+        "second": 233,
+        "file": "review-233.png",
+        "sha256": "3d50d0062704e5c01c8d65d31f2799a3674c1bb818c587765047aff14002bee1"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 233,
+        "text": "The source board displays \u222b(sin t + cos t) dt = \u222bsin t dt + \u222bcos t dt = \u2212cos t + sin t + C. Below it displays \u222b(e\u1d43 + 1/a) da = \u222be\u1d43 da + \u222b(1/a) da = e\u1d43 + ln|a| + C. The displayed derivative checks are d/dt(\u2212cos t) = sin t, d/dt(sin t) = cos t, d/dx(e\u02e3) = e\u02e3 and d/da(e\u1d43) = e\u1d43. The board shows an added + C, not a multiplier. This note records the visible notation only and leaves the raw generated wording unchanged."
+      }
+    ],
+    "reason": "Read all four complete English outputs covering236.28625seconds. Inspected five source frames and enlarged233second final board. Raw text includes constant factor wording; final board directly shows additive plus C. Separate board note records only displayed formulas and additive notation, not an audio repair or added reasoning. Every raw word and boundary unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 233,
+      "text": "The source board displays \u222b(sin t + cos t) dt = \u222bsin t dt + \u222bcos t dt = \u2212cos t + sin t + C. Below it displays \u222b(e\u1d43 + 1/a) da = \u222be\u1d43 da + \u222b(1/a) da = e\u1d43 + ln|a| + C. The displayed derivative checks are d/dt(\u2212cos t) = sin t, d/dt(sin t) = cos t, d/dx(e\u02e3) = e\u02e3 and d/da(e\u1d43) = e\u1d43. The board shows an added + C, not a multiplier. This note records the visible notation only and leaves the raw generated wording unchanged."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "6a062444f2c55c141859de8cedba199192eefe18c1c2f54f35fe97620233bb89"
+  }
+}

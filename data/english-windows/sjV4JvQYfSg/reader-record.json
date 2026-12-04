@@ -1,0 +1,258 @@
+{
+  "id": "sjV4JvQYfSg",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:vector-algebra-ncert-new/x6f66cbee9a2f805b:cross-product-of-vectors-1/v/cross-product-of-unit-vectors",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/sjV4JvQYfSg.mp4/sjV4JvQYfSg.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T14:53:04.178845+00:00",
+  "audioDuration": 365.575,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 31038,
+      "text": "In this video, we are going to talk about cross product of vectors. And as you can see from this arrow, the cross product of two vectors will also be a vector. And how will we get the direction and magnitude? Let's figure that out. For direction, we'll use our right hand. If we have two vectors, the blue vector and the green vector, and we want to find the direction of the cross product of these two, we can use our right hand to get the direction of the cross product, the yellow vector. So how do we do that? Well, if you're taking the product from blue"
+    },
+    {
+      "startTime": 31038,
+      "endTime": 60790,
+      "text": "to green, you are moving from blue to green. So if your fingers move from blue to green, your thumb will point towards the yellow vector, the cross product. If this is A vector and this is B vector, this yellow vector will be A vector cross B vector in the direction of the thumb. And what's the formula for this? Well A vector cross B vector that's equal to mod of A vector times mod of B vector times sin of theta, theta is the angle between A and B."
+    },
+    {
+      "startTime": 60790,
+      "endTime": 90000,
+      "text": "moving from A to B times and here is the fourth quantity N cap. N cap is the unit vector which is perpendicular to both A and B. So this has four parts. Let's break all of them down. This one N cap, that's the unit vector perpendicular to both A vector and B vector. You get this direction from right hand thumb rule. This theta is the angle measured from A to B. The direction is important here."
+    },
+    {
+      "startTime": 90000,
+      "endTime": 120167,
+      "text": "you are moving from A to B. So A x B. So this is how you get theta. These two are the magnitudes, magnitudes of A vector and B vector. So if you combine all of them, you have magnitude, magnitude, some number, but some vector. So something real times a vector. So this makes this cross product a vector. Now one important thing about this angle theta, this theta ranges from 0 to pi, 0 is when a and b overlap."
+    },
+    {
+      "startTime": 120167,
+      "endTime": 150697,
+      "text": "and pi is when a and b are facing the opposite direction. We usually don't take a negative value of theta. If a and b switch places, for example if a is here and b is here, now if you move from a to b, you move in this direction, so the theta is still positive, but your thumb is now pointing downwards, and this will give us the opposite direction of what we got in the previous case. Alright, now let's ask the same questions that we asked with the dot product. Let's understand this formula better. n is this 0."
+    },
+    {
+      "startTime": 150697,
+      "endTime": 180061,
+      "text": "and what happens at other angles. Pause the video, think about it. What happens when this crossword is zero and what happens for other angles? Okay, let's think about it together. If this is zero, this means some part of this is zero. Mod of A, mod of B, sin theta or n cap. n cap can't be zero, it's a unit vector, it has a magnitude one. Mod of A and mod of B, either they can be zero, either we're dealing with zero vectors."
+    },
+    {
+      "startTime": 180061,
+      "endTime": 210511,
+      "text": "And if that's not the case, then sin theta must be 0. And when is sin theta 0? Sin theta is 0 for two angles, theta is 0 or theta is pi. Theta is 0 means they are facing the same direction, theta is pi means they are facing the opposite direction. In both the cases, A vector and B vector are collinear. So for collinear vectors, sin theta is 0 which means the cross product is 0. That's a useful result. So when we have a crossword equal to zero,"
+    },
+    {
+      "startTime": 210511,
+      "endTime": 240023,
+      "text": "we can say that we're dealing with collinear vectors. Now what happens at other angles? What happens when theta is pi by two? So sine pi by two is one. This means A cross B that's equal to mod of A vector times mod of B vector times N cap. Now N cap is the unit vector perpendicular to both A and B. Now let's talk about the unit vectors. What happens for unit vectors? And our classic unit vectors are I cap, J cap,"
+    },
+    {
+      "startTime": 240023,
+      "endTime": 269736,
+      "text": "and K cap and all three of them are in fact perpendicular to each other. They are mutually perpendicular vectors. So this angle is 90 degrees, this angle is 90 degrees and this angle is also 90. So let's take their cross product. Let's take I x J that's going to be equal to mod of I times mod of J times sine of the angle between them that's sine pi by 2 times a unit vector that's perpendicular to both I and J and we can get that using right hand thumb rule."
+    },
+    {
+      "startTime": 269736,
+      "endTime": 299629,
+      "text": "If you move from i to j, you point towards k. So that's going to be k cap. This is 1 1 1 times k cap. So what we get is i cap cross j cap that's equal to k cap. And we can do this for other combinations as well. i cap cross j cap is k cap. We can see that j cap cross k cap is going to be equal to i cap. If you move from j to k, you can see that your thumb is pointing towards i. Similarly, k cap cross j"
+    },
+    {
+      "startTime": 299629,
+      "endTime": 330519,
+      "text": "i cap is going to be equal to j cap. If your fingers move from k to i, your thumb points towards j cap. So k cross i is equal to j. And if you move in opposite directions, suppose if you want to find j cross i, that's going to be equal to minus k because you'll be facing down. Your thumb is going to be facing down. Similarly, k cross j is going to be minus i and then i cross k is going to be equal to minus j. Now these are some useful results, but we don't have to memorize them."
+    },
+    {
+      "startTime": 330519,
+      "endTime": 365575,
+      "text": "you can always get them using the right hand thumb rule. All right, let's talk about collinear vectors. What happens when we take the cross part of I and I? So I cross I, because the angle between them is zero, this is going to be zero. And same is the case for J cross J or K cross K. All of them are equal to zero. And because direction is important, it matters whether you're taking I cross J or J cross I. We can say that B cross A, the opposite of A cross B, that's going to be equal to minus A cross B. So these two are negative of each other."
+    }
+  ],
+  "manifestSha256": "3b030b55ce220efe1b4f306c7afe927925543b2983de12d50597348bf55b2331",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "a39157564041109d713999db8a146bed81541424fbb35aad65e4a2d29a201645",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "bdd83b9f47a68060223d3610b9d9bf89129c4bba2bad10f19fe50b5b43f806b6",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "0f16ecfdf8070f1d2b69501049301ac1b3b429e945059315859f0d6914116e54"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "233da67e8e603aee31991c774f19504fbb95601965dfdf097594eba5be008cc0",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "e660feee4f7c9b8352ece1954a36e790271334ad4a8b0fb43f3bf3f2d31d21ad"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "389ad5a5f4c545c3f2c74fa24369f817019b53bfd4f759249cffa07956470668",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "134abf21ff816db53a0ced2c8764fb2c78ef9bbe94c22c14e4c89b0356ec0c8a"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "55348208e17ca96fff854f06ad3c15586c34810aa62eeddc4fbd8bb086f1f86d",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "78bd85279418430673fcd9ae03cf81e5206cc97e07e3a2c9665938d6055c75ac"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "72c2d41e0ed128805263adb8045267e9cf45bd2dce6d6550f0a7fb1fa28312fd",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "e65b83a5e5113f1c980677983684c5318cd7403db215283b543a1b6e3a87c6db"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "113906e415279969148cef7f44bbe8ac335efbe0751cea61b3670ddaf54cbe8d",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "baf357994a1aa4c233644ca979e6d8ad25a55c015425fa1ab86463cc310e276a"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "6409ea41285615189909fa973ee2f4401f634d3de50a03710a7cdcd710ae2733",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "f5f401ee18563634f0113fac6f470b77755974040268a3e21634981fd349a65e"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "6fc32571276feb38dfee6627a1086a2ef39ed77553a4aae82325e49e8e416fdf",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "ede3e2bca46b06888d9fc9f2fcbaf06d401d7b211d43e7cc3f1955950471b724"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "ef0de84db70f8fd23847ca41e5fbe30db8c5cee5831c4f578e54789b617c4270",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "6fe2bf7fdd1a1fcdd06705c4cdc8c15065d4fc5f62111a2d554fb0147a18c120"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "af2d5a80b50648efe857b4d1d3f8d396814f52f4fa726120553052ef2276d9c5",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "9cb24ced761c3576cd6b6a9d496ad1afbe3185947bce1925fc4d7ef8c00a3508"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "c7c815c988ded2518e84ad0b70f55fb2aa247923d9f9e6f7b871c1f43a3b1b37",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "970e21edd42670213cf3bec7355e1990572845387cb1d7fdbe729866b40a3ca4"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "5f52d39cc6530da602a7b427e863ada42d6c652fc424f6a4c391af3cd95d4083",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "795ead96eefab21ee66dc3aeb14b0461cdc224a0387f3c20b928169542970cff"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "sjV4JvQYfSg",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/sjV4JvQYfSg.mp4/sjV4JvQYfSg.mp4",
+    "sourceVideoSha256": "c326b5feaef61ddedb8cb36e65b8d7221e6117d046c1e55e13304ce9d9ecf5ee",
+    "checkedAt": "2026-11-24T14:53:04.164498+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "bdd83b9f47a68060223d3610b9d9bf89129c4bba2bad10f19fe50b5b43f806b6",
+      "local-chunk-001.json": "233da67e8e603aee31991c774f19504fbb95601965dfdf097594eba5be008cc0",
+      "local-chunk-002.json": "389ad5a5f4c545c3f2c74fa24369f817019b53bfd4f759249cffa07956470668",
+      "local-chunk-003.json": "55348208e17ca96fff854f06ad3c15586c34810aa62eeddc4fbd8bb086f1f86d",
+      "local-chunk-004.json": "72c2d41e0ed128805263adb8045267e9cf45bd2dce6d6550f0a7fb1fa28312fd",
+      "local-chunk-005.json": "113906e415279969148cef7f44bbe8ac335efbe0751cea61b3670ddaf54cbe8d",
+      "local-chunk-006.json": "6409ea41285615189909fa973ee2f4401f634d3de50a03710a7cdcd710ae2733",
+      "local-chunk-007.json": "6fc32571276feb38dfee6627a1086a2ef39ed77553a4aae82325e49e8e416fdf",
+      "local-chunk-008.json": "ef0de84db70f8fd23847ca41e5fbe30db8c5cee5831c4f578e54789b617c4270",
+      "local-chunk-009.json": "af2d5a80b50648efe857b4d1d3f8d396814f52f4fa726120553052ef2276d9c5",
+      "local-chunk-010.json": "c7c815c988ded2518e84ad0b70f55fb2aa247923d9f9e6f7b871c1f43a3b1b37",
+      "local-chunk-011.json": "5f52d39cc6530da602a7b427e863ada42d6c652fc424f6a4c391af3cd95d4083"
+    },
+    "retainedTextSha256": "d0fb21757990ba043ef5c812f2b1284d1371ac39da13fed0e45b8617b3edf6b3",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "86913d0d000163decd4b647eaaf1dd58f3917c7b243cd10ca6ba09bca0aba33b"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "fcbf86b9c9212caff78e2d35059534b146945ca778f7a246d7df7cc5e70bbb98"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "a25df749090f2cd870ca53100dd675f67819b2fc0a504d4a9979c77f72ac4d5c"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "5ae7e303fa9bd01086b525a96845016d2930bcedb8658ceb6add8871b11665b3"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "938814cdc0fabbd5f342ad3f1fc4619cd4b71f159413aa981ac12f2a7638c6f0"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "4be87f7cf97b5ade59d7f835d0645b5f175f05905c5c542db1ca1efdd7276604"
+      },
+      {
+        "second": 365,
+        "file": "review-365.png",
+        "sha256": "e87311524c62fea64c143f072b364457d212a33bdb9af293c463940190c1709f"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 120,
+        "text": "The board formula is a\u20d7 \u00d7 b\u20d7 = |a\u20d7| |b\u20d7| sin(\u03b8) n\u0302. The two absolute-value terms are magnitudes. The unit vector n\u0302 is perpendicular to both input vectors. The diagram takes the angle from a\u20d7 to b\u20d7 and shows 0 \u2264 \u03b8 \u2264 \u03c0, with the right-hand thumb giving the cross-product direction."
+      },
+      {
+        "second": 240,
+        "text": "The board separates the zero-product cases: either input is a zero vector, or sin(\u03b8)=0 at \u03b8=0 or \u03c0, where the vectors are collinear. For \u03b8=\u03c0/2 it shows sin(\u03c0/2)=1, leaving |a\u20d7| |b\u20d7| n\u0302. This note preserves the factors and angle values without changing the raw recognition."
+      },
+      {
+        "second": 365,
+        "text": "The final board lists the cyclic products \u00ee\u00d7\u0135=k\u0302, \u0135\u00d7k\u0302=\u00ee and k\u0302\u00d7\u00ee=\u0135. Reversing each order gives \u0135\u00d7\u00ee=\u2212k\u0302, k\u0302\u00d7\u0135=\u2212\u00ee and \u00ee\u00d7k\u0302=\u2212\u0135. It also shows \u00ee\u00d7\u00ee=\u0135\u00d7\u0135=k\u0302\u00d7k\u0302=0 and b\u20d7\u00d7a\u20d7=\u2212(a\u20d7\u00d7b\u20d7). Hats identify unit vectors; arrows identify the general vectors. These separately checked equations preserve the input order and minus signs."
+      }
+    ],
+    "reason": "Read all twelve complete English window outputs covering 365.575 seconds. Independently checked opening source audio as English. Inspected seven spread frames and full 120/240/365 second boards. Separate board notes preserve magnitudes, angle cases, cyclic unit-vector products and sign reversal. Raw recognition unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 120,
+      "text": "The board formula is a\u20d7 \u00d7 b\u20d7 = |a\u20d7| |b\u20d7| sin(\u03b8) n\u0302. The two absolute-value terms are magnitudes. The unit vector n\u0302 is perpendicular to both input vectors. The diagram takes the angle from a\u20d7 to b\u20d7 and shows 0 \u2264 \u03b8 \u2264 \u03c0, with the right-hand thumb giving the cross-product direction."
+    },
+    {
+      "second": 240,
+      "text": "The board separates the zero-product cases: either input is a zero vector, or sin(\u03b8)=0 at \u03b8=0 or \u03c0, where the vectors are collinear. For \u03b8=\u03c0/2 it shows sin(\u03c0/2)=1, leaving |a\u20d7| |b\u20d7| n\u0302. This note preserves the factors and angle values without changing the raw recognition."
+    },
+    {
+      "second": 365,
+      "text": "The final board lists the cyclic products \u00ee\u00d7\u0135=k\u0302, \u0135\u00d7k\u0302=\u00ee and k\u0302\u00d7\u00ee=\u0135. Reversing each order gives \u0135\u00d7\u00ee=\u2212k\u0302, k\u0302\u00d7\u0135=\u2212\u00ee and \u00ee\u00d7k\u0302=\u2212\u0135. It also shows \u00ee\u00d7\u00ee=\u0135\u00d7\u0135=k\u0302\u00d7k\u0302=0 and b\u20d7\u00d7a\u20d7=\u2212(a\u20d7\u00d7b\u20d7). Hats identify unit vectors; arrows identify the general vectors. These separately checked equations preserve the input order and minus signs."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "d0fb21757990ba043ef5c812f2b1284d1371ac39da13fed0e45b8617b3edf6b3"
+  }
+}

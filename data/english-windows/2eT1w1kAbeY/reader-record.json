@@ -1,0 +1,177 @@
+{
+  "id": "2eT1w1kAbeY",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/grade-5-science-pakistan-national-curriculum/x5132c0690d5e9b7d:physical-and-chemical-changes-in-matter/x5132c0690d5e9b7d:physical-and-chemical-changes/v/examples-of-chemical-changes-from-daily-life",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/2eT1w1kAbeY.mp4/2eT1w1kAbeY.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T08:18:31.715557+00:00",
+  "audioDuration": 167.439125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59096,
+      "text": "Chemical changes in our daily life. Have you even noticed food going bad in the fridge, metal getting rusty or wood burning in a fireplace? Today we'll explore changes that make new materials with different properties. Let's look at decaying or food spoiling. Let's start with decaying. When food spoils it changes completely. For example a slice of bread left out for a few days develop mold. The bread is no longer the same. It has a new substance on it. Other examples include fruit turning soft and smelly or vegetables getting slimy. These changes show that a new material has been formed and these properties are different from the original food. So a quick question. What happens to the bread when it decays? Good job! Mold! If you guessed spoiled that's also correct."
+    },
+    {
+      "startTime": 59096,
+      "endTime": 118944,
+      "text": "now let's look at burning when wood or paper burns it changes into ash smoke and gases the original material does not come back burning makes a new material with completely different properties now let's think about lighting up a candle the wax melts and produces smoke and after burning only some residue remains these are new materials not the wax that you started with so another quick question what new material is formed when wood burns correct ash if you guess smoke that's also correct now let's talk about rusting iron or steel reacts with water and over time rust forms on the surface and this rust is a new material it is brittle and orange brown in color very different from the original shiny metal so let's take a quick question"
+    },
+    {
+      "startTime": 118944,
+      "endTime": 167439,
+      "text": "What forms on iron when it rusts? Rust. If you guessed corrosion, that's also correct. Physical vs. Chemical changes Decaying, burning and rusting are examples of chemical changes. They produce new materials with different properties. This is different from crushing or dissolving, where no new material is formed. So let's do a quick recap. Chemical changes make new materials with different properties. Food spoiling, food burning and metal rusting are all examples. Observing these changes helps us understand how materials interact and transform in everyday life. Great job everyone on learning today!"
+    }
+  ],
+  "manifestSha256": "b54d59ecda3f0d5c8f790771ffc48a23d8323bd0925a20bba58b184c52633fb8",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "596eb478b2da05a2a88c842c3119c06352520da58cc5b2f68e18b237d4140eda",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "d817b9e84b925456f3a9ac3efb95da617e05c06543fcd3e701a88c0ce589d94a",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "486c195f46815988b8d52d7ae727e0b3f5cbf99bb0e5f3c941931cc62b8c588f"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "a6d5c103e6830a5dbb762487fcf09313ff2d078e32c219aa28c33dbf9e031ec3",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "916151800df40d0f2cf25d2c0aa250e54d62a1a20b3e61e4da654476af247757"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "e5804c20e34e2d2b2308555058114a6713987f08f46a2543499cd649b1c0abcb",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "d313910a02064135457a410c4ccf95cad2c3a27c4b3771085565db4a6b8e50fd"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "2eT1w1kAbeY",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/2eT1w1kAbeY.mp4/2eT1w1kAbeY.mp4",
+    "sourceVideoSha256": "a201e40f2e446293af1657654c102dba04c8e831638aec046caf9f1cb13850c4",
+    "checkedAt": "2026-11-26T08:18:31.712168+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "d817b9e84b925456f3a9ac3efb95da617e05c06543fcd3e701a88c0ce589d94a",
+      "local-chunk-001.json": "a6d5c103e6830a5dbb762487fcf09313ff2d078e32c219aa28c33dbf9e031ec3",
+      "local-chunk-002.json": "e5804c20e34e2d2b2308555058114a6713987f08f46a2543499cd649b1c0abcb"
+    },
+    "retainedTextSha256": "9d82d1b4a12c7feefedd2245f4d122b7e57b5b6fa158a6d96a4de64510b27b71",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "3ca909b15b7b038e433356872cefe3e2e38e11eba7e3efa1236b87ec356bb04a"
+      },
+      {
+        "second": 15,
+        "file": "review-15.png",
+        "sha256": "1910dad7422cce12209f3515f23ecda9d099647ab4f1d4c567f79cda625c249d"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "94f7cd842c8e95519553aaa2a7bfa264154db5c56627ac22bee0ebf4815353b9"
+      },
+      {
+        "second": 45,
+        "file": "review-45.png",
+        "sha256": "9bcc8afd8c8845ed7d795a5a854d84fb81bd3790746e22d28fe71098f397dcae"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "1b8c5808f61aedbbcdaed9cb813bea9bb0290a907d0085aebc23f53d7e258695"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "20cb3175667ad1f9a1530fae4700d130b209c58f40d1ebdbe490561cb2ff03fa"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "38dd53577f628e4aaa90176a0fcb2d45627a745154116e9060d7a6e39999dc60"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "0e881f3131a016a71f85001dfe975791a5d35b93abadc9b2d443e5e871eb8dc3"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "4d2aa9040af5669f904878e8a05e2ad8cc921c9c895b02312529f1a295daee8a"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "994297576dfd3494a7df2de4d11a98c0dacf9971b8ff346625a46c7b9f8314e7"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "1751733e54cf58151eb1ffda99cf727273adc36515784dc95288abbcc860b605"
+      },
+      {
+        "second": 165,
+        "file": "review-165.png",
+        "sha256": "916205895e56fc114ae7852cb6f7b0d6f717352ab7b95e8b60d0c9a54ca3fcf3"
+      },
+      {
+        "second": 167,
+        "file": "review-167.png",
+        "sha256": "459d7f99cc363b33a7ef429d2df9b7a23a00cba87e8281a8b37b09573e7a0126"
+      }
+    ],
+    "sourceConflictNote": {
+      "attributionOnly": true,
+      "noChoiceMade": true,
+      "summary": "These notes describe the recording and its slide labels without independently validating the chemistry. Raw automatic audio text remains unchanged.",
+      "statements": [
+        {
+          "second": 75,
+          "text": "The source introduces a candle example here. Its narration describes wax melting, smoke and residue, and calls these new materials rather than the original wax. This note attributes that explanation to the recording without supplying replacement chemistry."
+        },
+        {
+          "second": 165,
+          "text": "The recap slide labels its examples Food Spoiling, Wood Burning and Metal Rusting. The closing raw narration uses food burning. These are preserved as separate source wording and displayed labels, without choosing replacement text."
+        }
+      ]
+    },
+    "reason": "Three complete unchanged English outputs read. Independent opening confirms English. Both cuts detected silence. Thirteen spread frames and full75165167 inspected. Independent candle audio confirms source wording. Parent13:48IST approved attribution-only notes, raw unchanged, no error claim or replacement chemistry."
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "noChoiceMade": true,
+    "summary": "These notes describe the recording and its slide labels without independently validating the chemistry. Raw automatic audio text remains unchanged.",
+    "statements": [
+      {
+        "second": 75,
+        "text": "The source introduces a candle example here. Its narration describes wax melting, smoke and residue, and calls these new materials rather than the original wax. This note attributes that explanation to the recording without supplying replacement chemistry."
+      },
+      {
+        "second": 165,
+        "text": "The recap slide labels its examples Food Spoiling, Wood Burning and Metal Rusting. The closing raw narration uses food burning. These are preserved as separate source wording and displayed labels, without choosing replacement text."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "9d82d1b4a12c7feefedd2245f4d122b7e57b5b6fa158a6d96a4de64510b27b71"
+  }
+}

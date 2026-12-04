@@ -1,0 +1,219 @@
+{
+  "id": "-UcvBM4d4kw",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/bmc-grade-10-science/x4e98504963be64d8:gravitation/x4e98504963be64d8:acceleration-due-to-gravity/v/variation-of-acceleration-due-to-gravity-1",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-UcvBM4d4kw.mp4/-UcvBM4d4kw.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T22:35:26.843504+00:00",
+  "audioDuration": 283.0048125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 61022,
+      "text": "When I first learned about acceleration due to gravity, I used to think it's a constant of 9.81 meters per second square, irrespective of where you measure it. But turns out that that is not true. Why? How? Let's figure out in this video. So turns out that the acceleration due to gravity measured at the poles always gives a slightly greater value than at the equator. Why is that? Let's explore. So let's say I have two footballs, one at the pole and one at the equator. Both of them are going to experience a force of gravitation due to the earth, right? And that force is going to be towards the center of the earth. Now let me just name these. Okay, so these are the names of the forces. I have P here for pole and EQ for equator. Now this force of gravitation is equal to the mass of the ball into acceleration due to gravity, right? Now we can measure this force this way as well, right, using the universal law of gravitation."
+    },
+    {
+      "startTime": 61022,
+      "endTime": 120403,
+      "text": "We can say that the force of gravitation between the ball and the earth is equal to the universal gravitational constant into the product of the masses. Let me write that down. So mass of ball, mass of earth, divided by the square of the distance between them. Now how do we calculate the distance between the ball and the earth? We can't say that the ball is on the earth so the distance between them is zero. That doesn't work, right? Because a lot of the earth is very far away from the ball. So what we want to do is we want to assume the entire mass of the earth at the center of the earth and then calculate the distance between the center of the earth and the ball, right? When we do that, we know that this distance would be the radius of the earth. Now let me write that down. So we can cancel mb and mb out and we'll see that the value of acceleration due to gravity is equal to g mass of the earth upon the square of the radius of the earth, Right? And everything seems normal."
+    },
+    {
+      "startTime": 120403,
+      "endTime": 177781,
+      "text": "But we have a problem here. The radius of the earth is not a constant, right? The radius of the earth is different at different parts of the earth. Turns out the radius at the pole is slightly lesser than the radius at the equator. Though the difference is just 21 kilometers and that's really tiny when the radius is actually 6,400 kilometers. 21 is a small number but even that small number makes a difference. So since the radius of the earth is greater at the equator, the value of g would be lesser and that's what we see. We see that g has a lesser value at the equator as compared to the poles. Okay, now let's pick up another scenario. In this scenario we're going to look at the value of g above the surface of the earth. Let's say our football is here and we want to calculate the value of g experienced by this football At this point, how do we do that?"
+    },
+    {
+      "startTime": 177781,
+      "endTime": 239320,
+      "text": "Well, let's begin our calculations. We're using the same framework that we used the previous time, just that this time the distance between the objects is going to be calculated a little differently. So we know that the radius of the Earth here is this distance, and this is definitely not the distance between the Earth and this football. Let's say the football is lifted to a height of H above the surface of the Earth. Now the entire distance from the center of the Earth to this football is the distance between the objects, right? And that distance, let me denote it as X. X is going to be H plus radius of the Earth, right? So I can plug in X here, right? And it maintains that similarity and makes it look good as well. Okay, now when I increase the value of X, what happens? G is going to decrease, right? Let me show that to you in action. When I move this ball further away, X is going to increase and G is going to decrease."
+    },
+    {
+      "startTime": 239320,
+      "endTime": 283005,
+      "text": "Moving the ball further away, x increases, g decreases, right? And as you move further and further away, g becomes tinier and tinier. Let me show that to you on an image. So as we move further away, g is smaller and smaller, right? Okay, that's pretty much it for this video. Let me quickly summarize. We saw that the value of the acceleration due to gravity reduces as we go further away from the Earth. We also saw that the value of the acceleration due to gravity at the poles is slightly greater than the value at the equator because the radius at the poles is slightly lower than the radius at the equator. That's it for this video. Thanks for watching."
+    }
+  ],
+  "manifestSha256": "82df0a8a1211df0e5ad7c6ba6865fd885bbc5244f981af1b6d282da30eeda797",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "940165ef359f780334deec02d6a1bb81fb24ba04ce2f8d30481539c4f32e6274",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "9d266deb613b870d7ea311c0f12292990d0a4fa366528da1e94c7d2a7f1d9939",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "f7c5a25d764071cb3a5a842e0e9d72bfd1809c34228b8c31711787f5ec60390a"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "62d06869f1a0c01249eec6758ce8b00b35425d8e65e94507998bd5562f8d724b",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "c4ef0a53731b96246507eb4c9915e0cf901eab69724f363b9ca26a9e6d236ae8"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "d827eae8a526bc727804ad32d7f5d2d811ea5b0e2d143a060a01a05932e4a816",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "423cc5934b83d8e3b256c485b1da3f6b895e15ee07bb1091d6af0fa232800c6e"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "6b864beb2791393f7c8c6180f564ced7951b7b70e533eaa38bf4fad7ea46adcf",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "89d4895c9ad1e646310e20a3ad85cc3700998710de22101a4ce78e807186a6db"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "5787cbcbccf18b247b3e37216f177ae796951f0f6c3cc0ef039aae562ca6df2e",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "f6d782263212e9fbba8a1360e594aa142ea109c999c4fdc235f411962433bb97"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-UcvBM4d4kw",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-UcvBM4d4kw.mp4/-UcvBM4d4kw.mp4",
+    "sourceVideoSha256": "64803a68797a3a88b8a9c5ba643321483ea0838634120f3ef218870b837233f9",
+    "checkedAt": "2026-11-25T22:35:26.840234+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "9d266deb613b870d7ea311c0f12292990d0a4fa366528da1e94c7d2a7f1d9939",
+      "local-chunk-001.json": "62d06869f1a0c01249eec6758ce8b00b35425d8e65e94507998bd5562f8d724b",
+      "local-chunk-002.json": "d827eae8a526bc727804ad32d7f5d2d811ea5b0e2d143a060a01a05932e4a816",
+      "local-chunk-003.json": "6b864beb2791393f7c8c6180f564ced7951b7b70e533eaa38bf4fad7ea46adcf",
+      "local-chunk-004.json": "5787cbcbccf18b247b3e37216f177ae796951f0f6c3cc0ef039aae562ca6df2e"
+    },
+    "retainedTextSha256": "06637223f741391a50792110261f808cea3d70f7d779ea130061308bc1d50aa1",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "35079540e9f334717dc65153b2bd0351313dc2efda2e65ce66ddd99b7be2edfb"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "41a78d9824191795ffad5ddb4e1d6a7c16775306f0d69a724b59d000f18bde21"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "d1260c907a6bd729154d4c7228e60eeb86be695a5eec696ac9eafe3e45441672"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "2c57c357dbb5b08a076f0cf6d76996d4e7bca76e501b473bd58aa21d4454216c"
+      },
+      {
+        "second": 80,
+        "file": "review-80.png",
+        "sha256": "009e93b8d63c6930ae6734249b1a2295fc7fd70bead52d1f19d2c735a2069ea8"
+      },
+      {
+        "second": 100,
+        "file": "review-100.png",
+        "sha256": "2fc9f27667ed8b942791fbde7e8383b69676ff07b454f41647c3dfaea334d3b6"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "226a1b1557d620a24a62a1715e24dbdfbe53b867115f08a3c008dcc387b5f85c"
+      },
+      {
+        "second": 140,
+        "file": "review-140.png",
+        "sha256": "626205c1f7004f5090bde51055780895db19597c9f65096620a2ebfb7f929389"
+      },
+      {
+        "second": 160,
+        "file": "review-160.png",
+        "sha256": "ce0d2814e5596070c7d7802d8cdfe20b871ac64474f8a7ddc4854c326989c18e"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "22bcf073b4483a626718e10dd6b8e6c704ffc9cf53d308ff7062958e6990d228"
+      },
+      {
+        "second": 200,
+        "file": "review-200.png",
+        "sha256": "ef2a1a8e4c3f5f2ca228b3ef1bff1b3bd44991455382694cdff92968553d5917"
+      },
+      {
+        "second": 220,
+        "file": "review-220.png",
+        "sha256": "e62b30554f0b9483118bc4259e4dde2ccf9a91f9b4da85d434f91d0b42d31dd5"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "20fb223739786da429ebb21d863ba6e33926b44db7dd46e92bfb46557e16cdc7"
+      },
+      {
+        "second": 260,
+        "file": "review-260.png",
+        "sha256": "3199dede74c0ddf0f1c4961e1cdac09aee662830306a2a760e71d3151ebed7dd"
+      },
+      {
+        "second": 282,
+        "file": "review-282.png",
+        "sha256": "c2729de81d08a9f9b309eca89415f9df7f406319dce4ff8bb50dc70c56406dc0"
+      }
+    ],
+    "sourceConflictNote": {
+      "attributionOnly": true,
+      "noChoiceMade": true,
+      "summary": "These notes record the formulas, numerical labels, and assumptions used in this recording, without independently validating its physical model or supplying an additional explanation. The source audio text stays unchanged.",
+      "statements": [
+        {
+          "second": 140,
+          "text": "The source places the Earth mass at its center for its distance calculation and displays g = G M_e / R_e squared, with capital G distinct from lowercase g. It labels the polar radius R_p, the equatorial radius R_eq, and writes R_p < R_eq. The line below uses R_e in R_p = R_e - 21 km; this note preserves the displayed subscripts rather than silently standardizing them."
+        },
+        {
+          "second": 240,
+          "text": "For the ball above the surface, the source marks its height h, the center-to-ball distance x, and writes R_e + h = x. Its denominator is x squared. The displayed arrows show x squared increasing while lowercase g decreases."
+        },
+        {
+          "second": 282,
+          "text": "The closing source diagram shows the pole/equator comparison with 9.83 m/s squared and 9.78 m/s squared, respectively, and a sequence of progressively smaller g labels as the ball moves away. These are the recording's values and explanation. This page does not add other physical effects or present an independently checked geophysical model."
+        }
+      ]
+    },
+    "reason": "All5complete unchanged turbo outputs read. Independent English p0.999909.15spreadframes inspected andfull140240282. All4internalcuts source-silence. Source values/formulas/subscripts/model assumptions attributed without independent validation or added physical explanations."
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "noChoiceMade": true,
+    "summary": "These notes record the formulas, numerical labels, and assumptions used in this recording, without independently validating its physical model or supplying an additional explanation. The source audio text stays unchanged.",
+    "statements": [
+      {
+        "second": 140,
+        "text": "The source places the Earth mass at its center for its distance calculation and displays g = G M_e / R_e squared, with capital G distinct from lowercase g. It labels the polar radius R_p, the equatorial radius R_eq, and writes R_p < R_eq. The line below uses R_e in R_p = R_e - 21 km; this note preserves the displayed subscripts rather than silently standardizing them."
+      },
+      {
+        "second": 240,
+        "text": "For the ball above the surface, the source marks its height h, the center-to-ball distance x, and writes R_e + h = x. Its denominator is x squared. The displayed arrows show x squared increasing while lowercase g decreases."
+      },
+      {
+        "second": 282,
+        "text": "The closing source diagram shows the pole/equator comparison with 9.83 m/s squared and 9.78 m/s squared, respectively, and a sequence of progressively smaller g labels as the ball moves away. These are the recording's values and explanation. This page does not add other physical effects or present an independently checked geophysical model."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "06637223f741391a50792110261f808cea3d70f7d779ea130061308bc1d50aa1"
+  }
+}

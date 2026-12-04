@@ -1,0 +1,170 @@
+{
+  "id": "2Nyat8568mk",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/tesda-foundational-skills-bridge-program/x322e07246fdeb08b:literacy-2b/x322e07246fdeb08b:identify-parts-of-workplace-documents/v/identifying-parts-of-workplace-documents",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/2Nyat8568mk.mp4/2Nyat8568mk.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T05:59:41.351647+00:00",
+  "audioDuration": 157.6403125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59381,
+      "text": "In this video, we'll practice spotting the parts of workplace documents. You have a job to do, but the paper is full of words. Somewhere on that page is the one fact you need. At first, that can feel overwhelming, but workplace documents are designed to help you find information quickly. Once you know how they're organized, you don't have to read every single line. The good news is you don't have to read everything. By the end of this video, you can find the part that holds your answer. That skill saves time and stops costly mistakes. Most workplace documents share the same few parts. The title names the full document. The heading names one section. Step numbers show the order of things. A warning note starts with warning or caution. A field table names one fact, like date or quantity. And on a memo, the sender and the date sits at the top. Each part has a different job. If you know the job of each part"
+    },
+    {
+      "startTime": 59381,
+      "endTime": 120450,
+      "text": "you can go straight to the information you need here is a procedure from a welding shop safe use of the welding machine is the title it tells you what the whole document is about the heading before you start names one section everything under that heading belongs to that part of the procedure your turn to look where is the warning note there that line that starts with warning we found it without reading the whole page that is the skill instead of reading every sentence you look for the part that holds the answer one trap is that two parts can look alike before you start this boat but it names one section so it is a heading not a title mixing them up is rusty reading not failure check the part's job not its size ask yourself does this name the whole document or only one section the answer tells you Now we have a new paper."
+    },
+    {
+      "startTime": 120450,
+      "endTime": 157640,
+      "text": "a memo at the sorry sorry store. Which part tells you who sent it? The from line. The sender sits there on every memo. You don't need to read the whole memo. You only need to know where that information is usually placed. Let's review. Workplace documents have the title, heading, step numbers, warning note, field label, sender, and date. Each one helps you find a different kind of information. Ask which part of the document holds your answer then go straight to that part. That is how you find one fact fast on any paper your job hands you."
+    }
+  ],
+  "manifestSha256": "319f2fe97bfecac0f93c1a6caf3c92cf6ab52adb1495f8797565de44f18b68bb",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "99341482808727a174b4ee8ff39bba4a89e8a70d6b5af333da58b726b4815360",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "19cd44673dbaaf808535287a450cb537ca9ecd4792e0e43e06b6f96a4b7d39ac",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "022213455f9cee06f7ce3abb68fa0a3ee58748a0083487985a7248bddf93bbf2"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "2cd69e68ddf2eadd1bf78ff1af6815d549157c05acae48e5ba98b1d4c049844a",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "2a4e9fe1c7cf18aa898d6d802467d589cc7f7761ea306f49a31ff16305a9e6db"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "f368bccc220435ff12002bd0fed28eadc7796b8545a22f4cbb333c6d8693853d",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "b48879d212d1c720c3f41fe358394563b9929601950c14dad63cd58e5c7ce914"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "2Nyat8568mk",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/2Nyat8568mk.mp4/2Nyat8568mk.mp4",
+    "sourceVideoSha256": "20c15cffda874a4f08e533eb42f72b3908631d3589bd757acc44fb8fe41f94f7",
+    "checkedAt": "2026-11-26T05:59:41.342969+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "19cd44673dbaaf808535287a450cb537ca9ecd4792e0e43e06b6f96a4b7d39ac",
+      "local-chunk-001.json": "2cd69e68ddf2eadd1bf78ff1af6815d549157c05acae48e5ba98b1d4c049844a",
+      "local-chunk-002.json": "f368bccc220435ff12002bd0fed28eadc7796b8545a22f4cbb333c6d8693853d"
+    },
+    "retainedTextSha256": "e9390a881665be00e441c75ec90ccb433dc0a6e6c56b9e5969ce9dd635fc0d5d",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "ea43f5f05db59ae395b22a67a42f6fb4f2a50f0d05c92d6d3442dcf5c6f1daa1"
+      },
+      {
+        "second": 15,
+        "file": "review-15.png",
+        "sha256": "2611500f63cec38860edd47fafb30d7e6a9a149e33546f406343d5004c26bb44"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "570e3b4f269547963d7119ab4b5dfb485c604c46c5954b1907a065e694dfad74"
+      },
+      {
+        "second": 45,
+        "file": "review-45.png",
+        "sha256": "f55e2272eeb84d990888a69753534535237f5eedf74051454f28e953482cb2a1"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "ba34961bca8646e2db553f34404edfdc07131e524e5728daccc1fe37489a9493"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "373fe4b20a419e2adcf9efeaec4d3995cb9f696e30b89a1758901a79032d795f"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "1a42aa991f1a4be9f4e4ddf6d4b418cce311821dac84b852f9cf7592be085e55"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "94844af43313ecf9e7937db43cba8a67510c69417d01745d5b5c088f648458c7"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "2ee1b7ac9e8c0d0e9f318610b83bfeb8da556dc1dcd42285e43fc292a75e735d"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "54be02a9777acda4e55eed4aae49dd62dff45c0ce8d3bc903a04799580c0e932"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "db88413d5c6585999d9a6ece9fbdbe3a06e6e4afb75bb2c83ce2da8060ac8c5e"
+      },
+      {
+        "second": 157,
+        "file": "review-157.png",
+        "sha256": "ab44a0298a74a80fc6a1f565f3406dace1766492ebacef826646d2ba0c2244ec"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 60,
+        "text": "The six displayed labels are Title, Heading, Step number, Warning note, Field label, and Sender and date. The field-label card names a document part, distinct from a table. The original generated wording is retained unchanged."
+      },
+      {
+        "second": 105,
+        "text": "The comparison card identifies Safe Use of the Welding Machine as the TITLE and Before You Start as the HEADING. The distinction is the part each text names: the full document versus one section. These are examples in the source lesson, not new instructions for using a machine."
+      },
+      {
+        "second": 120,
+        "text": "The example MEMO shows From: The shop owner; Date: April 5; Subject: New price list. The From line is the displayed location of the sender information. This is a sample workplace document inside the lecture, not a message about an actual shop or price change."
+      }
+    ],
+    "reason": "All three whole unchanged English outputs read. Independent opening audio confirms English and lesson purpose; independent4259 audio confirms field-label phrase. Both cuts detected silence. Twelve spread source frames and full60105120 inspected. Frame-cited source notes preserve field label, title/heading distinction and sample memo facts without rewriting narration or source-error claims."
+  },
+  "boardCorrections": [
+    {
+      "second": 60,
+      "text": "The six displayed labels are Title, Heading, Step number, Warning note, Field label, and Sender and date. The field-label card names a document part, distinct from a table. The original generated wording is retained unchanged."
+    },
+    {
+      "second": 105,
+      "text": "The comparison card identifies Safe Use of the Welding Machine as the TITLE and Before You Start as the HEADING. The distinction is the part each text names: the full document versus one section. These are examples in the source lesson, not new instructions for using a machine."
+    },
+    {
+      "second": 120,
+      "text": "The example MEMO shows From: The shop owner; Date: April 5; Subject: New price list. The From line is the displayed location of the sender information. This is a sample workplace document inside the lecture, not a message about an actual shop or price change."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "e9390a881665be00e441c75ec90ccb433dc0a6e6c56b9e5969ce9dd635fc0d5d"
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "id": "Oa0xDx24Lm0",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/bmc-grade-7-science/x2dc8db125f483583:properties-of-natural-resources/x2dc8db125f483583:water-and-its-properties/v/explanation-liquid-pressure-increases-with-height",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/Oa0xDx24Lm0.mp4/Oa0xDx24Lm0.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T23:28:42.346928+00:00",
+  "audioDuration": 85.8084375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 45000,
+      "text": "Alright, so why did the stream of water from the hole near the bottom covered a greater horizontal distance? We know that water exerts pressure on the sides, right? That's why there are streams of water coming out. Now, if we look at the amount of water on the top of the two holes, we see that there is this much amount of water on top of the hole near the bottom and then there is this much on top of the hole above. So all the water inside the yellow circle will exert pressure on the hole below and all the water inside the blue circle will exert pressure on the hole above. Since the horizontal distance,"
+    },
+    {
+      "startTime": 45000,
+      "endTime": 85808,
+      "text": "covered by the stream of water from the hole below is more, we can say that the water is exerting more pressure on the hole below and less pressure on the hole above. So finally we can say that the pressure due to water or any liquid for that matter increases with height. You will experience more pressure if you are deeper inside a water body. That's why submarines which move deep inside the ocean have a really strong metallic hull so that it can withstand or bear the high pressure due to water on top of it."
+    }
+  ],
+  "manifestSha256": "fe2a5cbc260b000f99bd150c1dbddd01269898498a31752bba83c908111e0254",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "2db17b8dbc41606a82a7c516472e937f1f69c44f8c523447e61770e8ffc761a4",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "041911b8be6389b0f0c50b56f4ae030a2bb49374e52214b7f4beac80b43c7185",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "93a5330f20ad635eafa5a5a1f3d25266aeb57dc33afa2b8dfecddcb5a03b92c3",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "96cbd6e2006c056eb84b0f243ba2bc36b712dedd04a7bc26ce062cbb83c136e8",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "5ccdc863c287dc25cca0d38b75c369c8f039eae50369f940b9334c311c744c65",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": false,
+    "unusedAttempts": [
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "5a169fe9858568e303aa207a0f8f0f8738ebeecf2166c634e7230d74538b66b2"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "Oa0xDx24Lm0",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/Oa0xDx24Lm0.mp4/Oa0xDx24Lm0.mp4",
+    "sourceVideoSha256": "3075c5d44590e50e5f5e77d1584597a758fbc6c087a0ae14303faa883949c61e",
+    "checkedAt": "2026-11-28T23:28:42.346928+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "041911b8be6389b0f0c50b56f4ae030a2bb49374e52214b7f4beac80b43c7185",
+      "medium-chunk-001.json": "96cbd6e2006c056eb84b0f243ba2bc36b712dedd04a7bc26ce062cbb83c136e8"
+    },
+    "retainedTextSha256": "84c5f0068b00ba517f7146090518361ff4c400f7725db4a0272e8154dc02fa6d",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "58b912861cd93b9d86c0e358fad973f57f2bbea8d893fe6a887d27e16053b1ff"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "d9d0c2ec053370a9f584722f6f5fc3b05861b168ee36901f2e242fe3328dada9"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "f1cc9d1de450fa50e676caf1d986631d9c6977784cf99d087cc8de1a80fefff6"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "b460a4dddfeb3659203f33da0b360ca0a74f796a5ac75bea680df5a08be06f0b"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "45be43d4a1f98f1bf5474dc45beccea089856217564a62f8318c737d59eb0170"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "fb2f087800ff663e5ce526312b2fc2f8964637bbd0ba18056faf1525cb4d78b2"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "44e54641daed89672eb5e3893fa0f3a1eb41a8eb864602f7dda51244e750e560"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "dd124483084e3e40b737182637d19d93eda9e8438927af38b19a65c76206ceb9"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "31309f4cc238db83f8969da4fb8cb54527aa3beb723980d5ff6ba0c13c8ecf3a"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "a7a18901c925280842d857e5df13a0ce82c37b2a113939bc200476c19ce22e62"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "99c737b2b9c327448ef9f4fd42eac82ded9fa4c58679f422d7f836a5308d83b0"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "f1c982ed93428376aebb2d6e46fe5d008009f54c5ae511937fd7fd91a73c19bd"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "15ffdd7346941e4316cb9c8ab91435ebcf89256ea507b55060a3dbc946162030"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "d565a77016977535f65d112bba027afd55f3ec0e947eef81e1a7678b043e5aa6"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "88d065d7fd6bd2f230c29c966989836bef88fe2350350c963b9b167291b015f1"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "88d065d7fd6bd2f230c29c966989836bef88fe2350350c963b9b167291b015f1"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "fdbbe78a32f4a1f27e55adb1f1368e5d34386e6a982171e367214092073187bb"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "15ffdd7346941e4316cb9c8ab91435ebcf89256ea507b55060a3dbc946162030"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "66b185c7d8e327ad75889a13c86d108184f38553d3bf3f803f505688f03758a0"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "05a77815e85d924800863bdb238f5b6587a6dda1f45b617928c0f20e1b4468db"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "0cf2880da0c6d8ad51261ba3a692030a04049b853ffca969d1de904fd7d5e4d5"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "568e8bc5c51e77d0adf7284e98446daa723ad0c09dd2fcfc43591b2404de870b"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "4e4865ebfab09ab009ccceff0ec32c6c968ff583c2ffe4e2dccb3e5a3960b702"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "dff09ac8e696b7de69b2255eef85c748ac82e222fe6d9e0bf811e3cef61a7e24"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "e6712b004fbbf924740709d91ba708660c6bf8ad5ecb6f187bfa6542974340bf"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "a4e1e6e645e58ba799955f53aee10985836547147050c32fe3e567b3076ca72a"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "fc68fd0798d72787e75b18f2a9163b4245c75721600dfb04aa0ac4eac65bdac8"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "476b963b5efd41b7df551fa85131416236ef530efc37b2d0f9f1ea0c74de978c"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "bf1c7cc560c3b735fe97472c6603d522eefaa20a1331ea8022507cd19fa7a3b9"
+      }
+    ],
+    "reason": "Full 85.8084375-second audio independently rendered and compared. Select whole unchanged turbo first window and whole unchanged medium.en second window; both retain the full explanation, pressure direction, relative depth and submarine example. First window omits only non-instructional repeated that is why, on and and, under the approved repetition gate. Unused turbo second window retained, which differed at inside of water body. Twenty-nine source frames at three-second intervals inspected. No text patches. Separate attribution-only note explains the source use of height with deeper holes/water above, without rewriting the raw wording."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "84c5f0068b00ba517f7146090518361ff4c400f7725db4a0272e8154dc02fa6d"
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "summary": "The title and recording use height while discussing the water above a hole. The same recording says pressure is greater deeper inside the water. These are descriptions of the source, not permission to read height as elevation above the bottom. Raw transcript wording is unchanged.",
+    "statements": [
+      {
+        "second": 24,
+        "text": "The recording highlights a larger column of water above the lower hole in yellow and a smaller column above the upper hole in blue. It reports the lower jet travelling farther."
+      },
+      {
+        "second": 63,
+        "text": "The lecturer says pressure increases with height, then immediately describes greater pressure deeper inside a water body. Here the source compares the water above the holes, not greater elevation of a hole above the bottom."
+      }
+    ]
+  }
+}

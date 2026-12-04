@@ -1,0 +1,149 @@
+{
+  "id": "d96k9rAaB1E",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/revision-term-1-tg-math-lass-6/x0ef789b44aba665e:week-1/x0ef789b44aba665e:whole-numbers/v/associate-property-of-multiplication-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/d96k9rAaB1E.mp4/d96k9rAaB1E.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T00:00:06.232913+00:00",
+  "audioDuration": 195.1786875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59233,
+      "text": "So what we're going to do is get a little bit of practicing multiple numbers together, and we're going to discover some things. So first I want you to figure out what four times five times two is. Pause the video and try to figure it out on your own. All right. So whatever your answer is, some of you might have done it this way. Some of you might have said, Hey, what is four times five? And then you multiplied it by two. So what you would really have done is you would have done four times five. So that's why I put parentheses around that. And then you would have multiplied by two. And what would you have gotten? Well, the four times five part that is of course 20. And then you multiply that times two and you would get 40, which of course would be correct. Four times five times two is indeed equal to 40. Now, what I want you to do now is as quickly as possible, try to figure out what five times two times four is. Really quick, pause the video, try to figure that out. Well..."
+    },
+    {
+      "startTime": 59233,
+      "endTime": 118713,
+      "text": "Some of you might have tried and you might have done it in a similar way where you try to figure out okay, five times two is equal to ten and then I'd multiply that times four and Then you would say well gee, this is the same thing as I got last time Is there something interesting going on and the interesting thing that you might realize is in both cases We are multiplying the same three numbers. We are just doing it in a different order here We multiplied four times we wrote it out in a different order four times five times two here We wrote five times two times four here. We did the four times five first here We did the five times two first, but notice we got the same result now I'd encourage you pause this video try to multiply these numbers in any order. Maybe you do two times four first In fact, let's just do that. Let's do two times four and then multiply that by five What is this going to be equal to? Well, you might notice again. This is two times four is eight you multiply that times five Well, once again we got 40. So you might see a pattern here."
+    },
+    {
+      "startTime": 118713,
+      "endTime": 177994,
+      "text": "it doesn't matter which order we multiply these things in. In fact, you could write 4 times 5 times 2. You could do the 4 times 5 first 4 times 5 times 2. Or you could do 4 times 5 times 2. So you could do 4 times 5 times 2. So it doesn't matter which order you multiply these things in. In every case, you are going to get 40. Now, there's a very fancy term for this. The associative property of multiplication. But the main realization is, and it's not just true with the 3 numbers in fact, you've seen something similar with 2 numbers where it doesn't matter what order you multiply them in. But what you see with 3 numbers and even if you tried it with 4 or 5 or really 1000 numbers being multiplied together, as long as you're just multiplying them all, it doesn't matter what order you're doing it with. It doesn't matter in what order you associate them with. Here we did 4 times 5 first 4 times 5 first. Here we did 5 times 2 first. but in either case we got the same result."
+    },
+    {
+      "startTime": 177994,
+      "endTime": 195179,
+      "text": "And I'd encourage you after this video, try to think about why that actually makes intuitive sense, why this is true in the world. And it's nice because it simplifies our life when we're doing mathematics and not only now, but in our future mathematical career."
+    }
+  ],
+  "manifestSha256": "02c5d480e116ff740c1c7d826cd63cd9031a1388669987c62163ac9b53d7ea4c",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "8b0f4e613895d6c380a854acbad3756ca4ba657b1c1ad3b94b6875722d485306",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "5288f42fe3192ae8825befcdf4d1f5943eb511b89a82c70bd7c9e9ee350d1d78",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "a2e24e6c01c0aa2e442f07c358952e0dca34ed37e8baf40a433aede7ee9e0eb3",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "bccb583d490a3838df895bde0ced01654d573931613f5e52f073080228fa2f2c",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "66222bb91ba18972954e7bfe4c528caf36ee1595b81e09a8d74f220fdf48824c",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "5af88f73d987d0a8f29a440e167ff7dd8c6c45d6ca7ad7e47946af36bdd4e4ac",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "c826e4699f63c8d6e080e078ce8cb3ade0fd90d34bb932bd884277acb81bf5a2",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-003.json",
+        "rawSha256": "050bc1c7a71dce16e9152b6a0e9edfee0b5f0e22189b786b5559f2ae7625a049",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "fa80dff2a63b5f57b12c1054c01a61bdc23b19dbecd31d25359b1168aaa357b1",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "d96k9rAaB1E",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/d96k9rAaB1E.mp4/d96k9rAaB1E.mp4",
+    "sourceVideoSha256": "2462874c8d9ab029a1c1d568ad4ba3e95cc1a5d77f8be7195f046e3321934f99",
+    "checkedAt": "2026-11-28T00:00:06.230950+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "5288f42fe3192ae8825befcdf4d1f5943eb511b89a82c70bd7c9e9ee350d1d78",
+      "medium-chunk-001.json": "bccb583d490a3838df895bde0ced01654d573931613f5e52f073080228fa2f2c",
+      "medium-chunk-002.json": "5af88f73d987d0a8f29a440e167ff7dd8c6c45d6ca7ad7e47946af36bdd4e4ac",
+      "medium-chunk-003.json": "050bc1c7a71dce16e9152b6a0e9edfee0b5f0e22189b786b5559f2ae7625a049"
+    },
+    "retainedTextSha256": "427df078cb0bad730c33cba4baad3adbc88623fb994d80011def67e6ddb0dfad",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-001.png",
+        "sha256": "7e4a08d0928d69fb32d9641d783f70af1644e675bd97fadb2e306476fed2b64d"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "3fb6966308ef01bf0e1de9c5606d658c7045a1b618d6979400e1d18aa61cd922"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "7803c212b4bfb03fb2cbbc8568c2e5afc080c7b918e710053a31b190785450dc"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "ff95aeac5b30c4144ac5c4829e54e513ab8585767e460b0c45115138a165245c"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "1add0b84e8795aae1193eee1f0c479b3e258267c863e038b65f932c95d9eb467"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "ebe66404493e2a33380e7cc683602672481c11ccb4b4c9af16e75fdc41335b36"
+      },
+      {
+        "second": 144,
+        "file": "review-144.png",
+        "sha256": "4fa169f2ef3bf8da4d0234f5d6394565cf64e7074d1ea1faa30ab9b06dffa15d"
+      },
+      {
+        "second": 168,
+        "file": "review-168.png",
+        "sha256": "37c6fa74f217382d83ca638ef6f3a11fc010fc1865cdbb3e01607cf9cffe285d"
+      },
+      {
+        "second": 194,
+        "file": "review-194.png",
+        "sha256": "df5f480c909ab133c88148b7ef255faa0cb67912aba23ef0ca97aa124e901b2d"
+      }
+    ],
+    "reason": "All four whole source audio windows, nine overview frames and fullsize168 reviewed. Every raw medium window matches the source explanation, arithmetic examples, terminology and closing encouragement. Source grammar and restarts retained. The recording fades to black at the end; retained without invention. No alternatives or word patches. Every boundary detected silence."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "427df078cb0bad730c33cba4baad3adbc88623fb994d80011def67e6ddb0dfad"
+  }
+}

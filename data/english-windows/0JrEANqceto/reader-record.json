@@ -1,0 +1,227 @@
+{
+  "id": "0JrEANqceto",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/uk-math-class-8/x40384ea0c3a0cfc9:cube-and-cube-roots-ncert-new/x40384ea0c3a0cfc9:cubes/v/smallest-multiple-that-is-a-perfect-cube",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/0JrEANqceto.mp4/0JrEANqceto.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T03:04:08.799011+00:00",
+  "audioDuration": 221.2165,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 29319,
+      "text": "Hey there, imagine you're an architect and you have made this beautiful cuboid. One customer comes in and asks you that they want to make a cube with the least number of such cuboids. How many of such cuboids would you need to make more? What do you think? What could be the answer? Let's try and tackle it mathematically. Remember that to make a cube, we have groups of"
+    },
+    {
+      "startTime": 29319,
+      "endTime": 60202,
+      "text": "three prime factors. So let's take a number like 392. Let's try and find the prime factors. For 392, we likely start with 2 as it is an even number. So that's 2 and we have 2 1s, 2 9s and 2 6. So 196 even again so 2, 98 even again so 2, 49 that is 7 square. So 7, 7 is 49, 7 1 is 7. So for 392 we have"
+    },
+    {
+      "startTime": 60202,
+      "endTime": 89794,
+      "text": "2 times 2 times 2 times 7 times 7. To convert this to a perfect cube, all you need to do is add another extra 7 and that will make it 3 2's and 3 7's. That makes it a perfect cube. So that would mean the cube would be 392 times 7. That is 2744 which is 14 cube. Which means the side of the cube would be 14. Now let's try and apply this to our question before."
+    },
+    {
+      "startTime": 89794,
+      "endTime": 119209,
+      "text": "To be able to find the least number of cuboids, we'll have to find the smallest cube. That is the multiple of the cuboid. Let me explain with an example. If the cuboid you made has dimensions of 15cm by 10cm by 5cm, how many do you need to make a cube? And we also need the least number. The volume of the cuboid will be 15cm x 10cm x 5cm, which is 750cm3."
+    },
+    {
+      "startTime": 119209,
+      "endTime": 149734,
+      "text": "that's our cube word. So, 750 centimeter cube is not a perfect cube. To make it a perfect cube, we'll first prime factorize. And here it is slightly easier because we already have some of the factors. We can just further factorize them. So, 15 is 5 times 3, 10 is 5 times 2, and 5 just remains as 5. So, here we have three fives, one three, and one two. So, three fives, So, clearly we need to add"
+    },
+    {
+      "startTime": 149734,
+      "endTime": 179890,
+      "text": "two more threes and two more twos to match with one three and one two. The fives are already in groups of three. So finally we get 750 and this is a multiple. Notice that this is the volume which has centimeter cubes units but this is just the multiple. That means how many of these cuboids do we need to make a perfect cube? So this volume multiplied by a number. So if you stack these cuboids in different ways, upwards, sidewards, you can make a cube."
+    },
+    {
+      "startTime": 179890,
+      "endTime": 208728,
+      "text": "And how many of those do you need? You need about 33 is 9, 92 is 80, and 2 is 36. You need 36 such cuboids to make a cube which is 27,000 centimeter cube of volume, which would be 90 side. The side of the cube would be 90. And that is the cube that you will be getting if you stack those cuboids. Here's an interesting bonus question for you. Starting with the number 24,"
+    },
+    {
+      "startTime": 208728,
+      "endTime": 221216,
+      "text": "What is the minimum number of operations needed to reach a perfect cube? If in each step, you can only multiply by 2, 3 or 5. Have a shot. See you next time."
+    }
+  ],
+  "manifestSha256": "0327138b6fbe55ea83ee454bd9a2fa287e677e9b036735b815bc2abde7383292",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "fce272327bede48a3c149c4f0adb2a7587a576ec7450239f95ade07cd1673b1b",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "bc1f6bf433c028f050f1471300f0260c16cf9db3fb8437a97fc69cab94a04311",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "350e5e9dd344384992c494d8ff9b2318d794a44a2b462bcaf3575a0864e9c541"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "e4ad377112f819dd22590e08808099823e68ccb1a8c10aeeff823054078e1c4d",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "6d0ed2f34d185083146e455b03364e44308242867e400d8d9380db38f28d976d"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "5fcdce61e37438687294b5694eaa738eb971fdd7be0cc4bd0fd80290b86009d4",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "25ce8ad8969f09ab56ed37bcb4ede6b0ced4ebcd8da701a6e66efc1c120b03e6"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "9edc2a297f8411de0db86a8c767d62a89a38b90c8d439c6945ee4697bef698c6",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "a27daba08ebd77cc04900d99c07518192d27a0696a9c1cabc1847bc0111c1a27"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "1f79591e317a42f0b718b5496e3d6e4f792f14a56fd455c99b83eb3b23ee344a",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "9b62a3dcd1444a4989a61ed83e62f61052beb623369bb33d122b40da17d0f21c"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "972c1fddf9d2dee2050e8220551bd4025ed5f5c1ac0f80be06a62b513319c6b0",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "7155c8bd3f5f3b24006c0cd320bde5ca8de18739603dafa12b74406afa914af7"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "a5d7e7087e131b6f39ad96bf160484dde130604c9ed2998f6965434f59c30df2",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "5e9b38c08464c36a367378daf6a2d5c201184e925fb76bcad4fa213833fc2861"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "2053aeedb75f4222c66b5e52a1502f9a0dd1a3d9bb4ab677bdf1ff82f444ca74",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "866057b86652f9e6ddb8431aacdea7ffe9be3b5a30f54a3cb08c3baf147ede1e"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "0JrEANqceto",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/0JrEANqceto.mp4/0JrEANqceto.mp4",
+    "sourceVideoSha256": "b192972c8b63195a11e7c9d9935f0487d06232d5f8a765592ced989858d14ebf",
+    "checkedAt": "2026-11-25T03:04:08.797852+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "bc1f6bf433c028f050f1471300f0260c16cf9db3fb8437a97fc69cab94a04311",
+      "local-chunk-001.json": "e4ad377112f819dd22590e08808099823e68ccb1a8c10aeeff823054078e1c4d",
+      "local-chunk-002.json": "5fcdce61e37438687294b5694eaa738eb971fdd7be0cc4bd0fd80290b86009d4",
+      "local-chunk-003.json": "9edc2a297f8411de0db86a8c767d62a89a38b90c8d439c6945ee4697bef698c6",
+      "local-chunk-004.json": "1f79591e317a42f0b718b5496e3d6e4f792f14a56fd455c99b83eb3b23ee344a",
+      "local-chunk-005.json": "972c1fddf9d2dee2050e8220551bd4025ed5f5c1ac0f80be06a62b513319c6b0",
+      "local-chunk-006.json": "a5d7e7087e131b6f39ad96bf160484dde130604c9ed2998f6965434f59c30df2",
+      "local-chunk-007.json": "2053aeedb75f4222c66b5e52a1502f9a0dd1a3d9bb4ab677bdf1ff82f444ca74"
+    },
+    "retainedTextSha256": "ca36a48d58ab6d4a8886be55b3ca64a8e24715e60261540474895693943a2ad4",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "4c1d8cc1d7f8564002be044816a71e3293fcba9103cada3b461edd1967549b6c"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "dee353a1c5ca3a459d30ad99d69a5c4e5795c1c259797540c3a98fef25abf1fa"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "2e9d174c46b0b02a98cdb250e0be5dec37ed00878d5e35f11019d49ba0454449"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "697dbf2dd791778fb96e29ccd9dce7723434981affe1709eed4beaebdc46f682"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "5acc2138ada97d75f7e6e1789b23028aea97c26d18d786ab0c5d49150267680f"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "dea41d2906cca4925f278aa011b4574369760f6323f13f761176eea988155f1e"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "070be770e4ac6a90c487f1a3e8dbb0d2db4e587326fb6c8afee5bed0b5a733e0"
+      },
+      {
+        "second": 190,
+        "file": "review-190.png",
+        "sha256": "44f9ff14e4d563ac1ba5a4ac5b1b74e2e5c0aaa9a157b29d14e798e40a9dcd4f"
+      },
+      {
+        "second": 200,
+        "file": "review-200.png",
+        "sha256": "b48193f89e9ba1d0b2f3b1410fc2c9846456067789d08a094abe0dfc754bc8df"
+      },
+      {
+        "second": 210,
+        "file": "review-210.png",
+        "sha256": "bdf4646c13c2218332c2d0d26a7f63c47c820ba7921f4e8f82dcca1286a2ba90"
+      },
+      {
+        "second": 221,
+        "file": "review-221.png",
+        "sha256": "6f5ec8fa7bacb4b0d3acf4cf5bf83a27e5dc14d1d15de563e3adc658c5054f46"
+      }
+    ],
+    "corrections": [],
+    "sourceConflictNote": {
+      "noChoiceMade": true,
+      "summary": "The source gives two conflicting forms for the final cube volume: 27,000 cm\u00b3 and 90\u00b3 cm\u00b3, and the narration calls the side ninety. This note records the source conflict without choosing or repairing a result.",
+      "statements": [
+        {
+          "second": 190,
+          "text": "The source board writes 750 cm\u00b3 \u00d7 36 = 27000 cm\u00b3 after grouping the extra factors 3\u00d73\u00d72\u00d72. The raw narration also states a volume of 27,000 cubic centimeters."
+        },
+        {
+          "second": 200,
+          "text": "The source board then adds = 90\u00b3 cm\u00b3 below 27000 cm\u00b3. In the same part of the source audio, independently transcribed from the full window, the speaker calls the side ninety. These source statements conflict; no replacement value or arithmetic repair is supplied here."
+        }
+      ]
+    },
+    "reason": "All eight raw windows read. Independent opening established English; independent chunk006 confirms ninety in the source. Spread frames and full180,190,200boards inspected. Frame190 has27000cm\u00b3;frame200adds90\u00b3cm\u00b3. Separate source-conflict warning records both without choosing or repairing the result. Parent editorial direction permits this existing notice, not a user-authored correction."
+  },
+  "boardCorrections": [],
+  "sourceConflictNote": {
+    "noChoiceMade": true,
+    "summary": "The source gives two conflicting forms for the final cube volume: 27,000 cm\u00b3 and 90\u00b3 cm\u00b3, and the narration calls the side ninety. This note records the source conflict without choosing or repairing a result.",
+    "statements": [
+      {
+        "second": 190,
+        "text": "The source board writes 750 cm\u00b3 \u00d7 36 = 27000 cm\u00b3 after grouping the extra factors 3\u00d73\u00d72\u00d72. The raw narration also states a volume of 27,000 cubic centimeters."
+      },
+      {
+        "second": 200,
+        "text": "The source board then adds = 90\u00b3 cm\u00b3 below 27000 cm\u00b3. In the same part of the source audio, independently transcribed from the full window, the speaker calls the side ninety. These source statements conflict; no replacement value or arithmetic repair is supplied here."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "ca36a48d58ab6d4a8886be55b3ca64a8e24715e60261540474895693943a2ad4"
+  }
+}

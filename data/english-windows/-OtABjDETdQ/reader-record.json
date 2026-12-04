@@ -1,0 +1,200 @@
+{
+  "id": "-OtABjDETdQ",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-1-ncf/x2d5c3431f095f37d:lina-s-family/x2d5c3431f095f37d:measuring-by-span-or-blocks/v/using-fingers-together-to-measure-length",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-OtABjDETdQ.mp4/-OtABjDETdQ.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T21:44:22.451796+00:00",
+  "audioDuration": 137.671125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59747,
+      "text": "do you know your fingers can help you measure things let's find out how we want to measure how long this pencil is hmm I don't have a ruler but I have my fingers let's use them hold your four fingers together like this these four fingers become our measuring tool we will start at one end of the pencil and place our fingers like this then we move our fingers forward again and again until we reach the end let's count in finger groups 4 8 12 this pencil is 12 fingers long because we used our fingers three times and each time we used four fingers. We use fingers to measure"
+    },
+    {
+      "startTime": 59747,
+      "endTime": 120743,
+      "text": "small things like toys, spoons, pencils or even crayons. These are easy to measure with fingers. Using fingers we can measure things that are smaller than a hand span. That means it's okay to sometimes use just two fingers or three fingers. Something like an eraser that measures two fingers long. But if something is too long maybe like a table or too tiny like a small bead then our fingers won't work well. A table is too long for our fingers and will take a lot of time. A bead is too small even smaller than one finger. So we don't use our fingers to measure these things. And remember always use the same fingers each time you measure. That way your answer will stay the same. If I use my fingers now and later use someone else's finger"
+    },
+    {
+      "startTime": 120743,
+      "endTime": 137671,
+      "text": "the answer might change because everyone's fingers are a little different in size all right now it's your turn use your fingers and measure something around you and find out how many fingers long is it bye bye"
+    }
+  ],
+  "manifestSha256": "7a1c1db92ae44cf51a10b4922f9cb78d250d7ff065c942c74d9512e0aecaef92",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "0bd782cca05fb6b1e03531574bc0c88fac17f9aa0456a3b6661816a536a31f94",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "449b57aef5eacb80c03fcf06cfef4bd4a7f20f65291bfa8673ac6b6db385ab52",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "82a328488df33fa2fa0dd23301bbd397b817b267d6c7a2eefc866f52132854a2"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "b50a90813e4f8dfabb2c25502cd7bc44e47a690b5da80883e364ae77c8d40b50",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "06112cb00bf4761cb939a6fe52db68adcbbaceaf6e62cd15591a2728c3fbc6ee"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "35c5e83f4db2dc44551f28a050ffd50f9a19e13b6dc1e753e1816829475b454a",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "6e70c49520fa511819cc6abde6c598a052bebc67017de977a11f6ee5525362b1"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-OtABjDETdQ",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-OtABjDETdQ.mp4/-OtABjDETdQ.mp4",
+    "sourceVideoSha256": "27138b7da705692e801eafb74fbe0362f0d3bc3e1bff54582622bd91a2e9cf83",
+    "checkedAt": "2026-11-25T21:44:22.449636+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "449b57aef5eacb80c03fcf06cfef4bd4a7f20f65291bfa8673ac6b6db385ab52",
+      "local-chunk-001.json": "b50a90813e4f8dfabb2c25502cd7bc44e47a690b5da80883e364ae77c8d40b50",
+      "local-chunk-002.json": "35c5e83f4db2dc44551f28a050ffd50f9a19e13b6dc1e753e1816829475b454a"
+    },
+    "retainedTextSha256": "24702aed1b66361cf5f598c6f0af120fe069d92faccf3c2f54b65ca9c34ede7f",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "bef6ea7079f455094ddfefb84b1e173806421ddbb6148927f12caa1551609dec"
+      },
+      {
+        "second": 15,
+        "file": "review-15.png",
+        "sha256": "1b370f5d53d225af32f1142e4104d1ef0d0aa4ab1df2f07bb850a27f7dcee597"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "02bd97681ea40eae4992260297ba3b9da1d0647fb248122b12a127bfb1e51d7e"
+      },
+      {
+        "second": 38,
+        "file": "review-38.png",
+        "sha256": "210caf3d2634d6cb3a23d30eaf6fdc7ebc39a4f0878940f7dd917abb39b4537d"
+      },
+      {
+        "second": 41,
+        "file": "review-41.png",
+        "sha256": "3dd50be4c53570136c44e3d97adb1bd8afa34ce0d3f30daf5a84c058a20270e1"
+      },
+      {
+        "second": 45,
+        "file": "review-45.png",
+        "sha256": "a31ed24b3b26b460d9a715cfdca57c159efea87a160b84825278431a73bc842f"
+      },
+      {
+        "second": 48,
+        "file": "review-48.png",
+        "sha256": "f98edf6ea9352397fd4f299957bf44a83928f346c49db3c284de57943fc170cd"
+      },
+      {
+        "second": 51,
+        "file": "review-51.png",
+        "sha256": "351ac3a18e6188967d596272e0f1c4d61434753f4b308010c607289f893e2399"
+      },
+      {
+        "second": 55,
+        "file": "review-55.png",
+        "sha256": "b5af523bdcc1f3762b790131df18303c3db98f944e616b9464abee2a3c860ece"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "0023610323874b992f0dd26af4d0c9c5d19f32334f19aa4ccd15ed6bd83fb9f5"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "7c90a6a0da151d9585b8f46d5ee5ba5746b6daaea8d2cc9017f52b255df3480e"
+      },
+      {
+        "second": 80,
+        "file": "review-80.png",
+        "sha256": "ba0d3bc4c222a6ae5f9cb21f6c16cbe83e36a0aed6526a668a14d58d131f9fe4"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "9d313a0e5bea41ae5e4e50a7af4da9592ff5c0bf13eaf870184055c8b4a3ceb5"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "aeaaef3a7f4f8c949a23557209fb382f490f3f58508b72462bff6245aead73ba"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "e5b94db39ae4be539d5ab73228a25e934dd057c88e31f4edfef8eeadfbb580b0"
+      },
+      {
+        "second": 136,
+        "file": "review-136.png",
+        "sha256": "5ea4b87af03c378eac0c19f06d2e82d43ad7a7b786bd07c7d59c98107990977a"
+      }
+    ],
+    "sourceConflictNote": {
+      "attributionOnly": true,
+      "noChoiceMade": true,
+      "summary": "These notes describe the source demonstration and its on-screen numbers. The finger counts belong to this recording's example, not a universal length for every pencil or person.",
+      "statements": [
+        {
+          "second": 55,
+          "text": "The source shows three groups of four fingers along the pencil and writes 4 + 4 + 4 = 12. The demonstrated pencil is described as 12 fingers long using those fingers."
+        },
+        {
+          "second": 80,
+          "text": "The source illustrates using two or three fingers for smaller things as well as the four-finger group. The narration gives an eraser measuring two fingers as an example."
+        },
+        {
+          "second": 120,
+          "text": "The recording says to keep using the same fingers each time. It warns that changing to someone else's fingers can change the result because finger sizes differ. Earlier it presents a table as too long and a bead as too small for this method."
+        }
+      ]
+    },
+    "reason": "All3complete unchanged turbo outputs read. Independent English p0.999679.16sourceframes inspected including source equation and measurement demonstration. Both internal cuts source-silence. Source example counts attributed to recording, no universal pencil-length claim."
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "noChoiceMade": true,
+    "summary": "These notes describe the source demonstration and its on-screen numbers. The finger counts belong to this recording's example, not a universal length for every pencil or person.",
+    "statements": [
+      {
+        "second": 55,
+        "text": "The source shows three groups of four fingers along the pencil and writes 4 + 4 + 4 = 12. The demonstrated pencil is described as 12 fingers long using those fingers."
+      },
+      {
+        "second": 80,
+        "text": "The source illustrates using two or three fingers for smaller things as well as the four-finger group. The narration gives an eraser measuring two fingers as an example."
+      },
+      {
+        "second": 120,
+        "text": "The recording says to keep using the same fingers each time. It warns that changing to someone else's fingers can change the result because finger sizes differ. Earlier it presents a table as too long and a bead as too small for this method."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "24702aed1b66361cf5f598c6f0af120fe069d92faccf3c2f54b65ca9c34ede7f"
+  }
+}

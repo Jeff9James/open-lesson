@@ -1,0 +1,140 @@
+{
+  "id": "N8a_d8oszz0",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/uk-math-class-6/x2779fb3c4322516d:fractions-ncert-new/x2779fb3c4322516d:fractions-on-a-number-line/v/fractions-greater-than-1-on-the-number-line-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/N8a_d8oszz0.mp4/N8a_d8oszz0.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-27T11:58:28.369045+00:00",
+  "audioDuration": 181.255,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60241,
+      "text": "we're asked to move the dot to 7/6 on the number line. So, pause this video. I can move this dot right over here, but I encourage you, pause the video and put your finger on where 7/6 would be on the number line. All right, now let's work on this together. So, what they're saying is, is from zero to this point on the number line right over there, that gets us to 1/6. So, each of these spaces are a sixth. So, we go zero, 1/6, 2/6, 3/6, 4/6, 5/6, 6/6, 7/6. Let me make sure I got that. So, each of these are a sixth. So, we have 1, 2, 3, 4, 5, 6, 7/6. So, that's 7/6 on that number line. Now, they have other ways of getting at the same idea. For example, they say which point is at 9/4 on the number line and they ask us to choose one answer and we can look at the choices here. So, which choice shows 9/4 on the number line?"
+    },
+    {
+      "startTime": 60241,
+      "endTime": 118774,
+      "text": "Pause this video and see if you can pick that. Alright, now let's look at each of these. So it looks like in choice, in this first choice, the space between 0 and 1 is split into 1, 2, 3, 4 equal spaces. So as we go from 0 to this next line, that's a fourth. And that seems like it keeps going. So this is one fourth, two fourths, three fourths, four fourths, five fourths, six fourths, seven fourths, eight fourths, nine fourths is here, that's what we're looking for. But the dot is not at nine fourths, it's at ten fourths, eleven fourths, it's at twelve fourths. So I don't like choice A. Let's see choice B. Let's see what is, let's see, we have divided the space between 0 and 1 into 1, 2, 3, 4, 5, 6 equal spaces. So each of these are a sixth. So to go from 0 to 1, you've already gone 6/6 and then 7/6."
+    },
+    {
+      "startTime": 118774,
+      "endTime": 181255,
+      "text": "8/6, 9/6. So this is 9/6, not 9/4. And so let's look at this last choice. I'm already feeling like it should be the answer, but we can see that the spaces are the same as in our first choice. So these are each fourths. Once again, I know that because the space between 0 and 1 or any two whole numbers is divided into four equal spaces. So to go from 0 to 1, you go 4/4 and then 5/4, 6/4, 7/4, 8/4, and 9/4. So choice C is definitely looking good. Let's do one more example. So here they say what fraction is located at point A on the number line. Pause this video and see if you can answer that. Alright, so between the whole numbers, how many spaces, equal spaces, do we have? It looks like we have 1, 2, 3, 4, 5, 6 equal spaces. So things are divided into sixths. So 1/6, 2/6, 3/6, 4/6, 5/6, 6/6, which is equal to 1, and then 7/6. So this is 7/6 just like that and we are done."
+    }
+  ],
+  "manifestSha256": "60dd041ead6527cc6d57596f77961bc6e5937e4f9736c2b8615e5f482972e1de",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "570efb64d17a540fd3bf1435488f5245e17f69fe69d0ce0d3ffbdbfed20180b7",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "54eece0a5eaffb84e279bf5a653cfafbcd1c21b0a219374c21e1d022b99cf12c",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "a2520183292efc25c8d2619f5196aae8eefad8c4700586748e4dd0b5055d40a0",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "f40295a6dfdcc8dd8f65e11862e640e70d831d5e13600aad030ac435902d6c76",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "e88bb0719df5a8147b151a666ef01d6fa807d09c750a2399e01dfc20749ee2db",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "d48aaef161cbfcaac157a914166e4c3dbae277ef4044380f75fa3ded34bbfafd",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "0cd35760c38c3b9ce0b634dddd4a30b6f48725a63412ed6d5c2170f046374c1d",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "turbo-chunk-002.json",
+        "rawSha256": "967765837a9f68ac097beca134043331fb6efa681d7ded64f52b1019e17ec727"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "N8a_d8oszz0",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/N8a_d8oszz0.mp4/N8a_d8oszz0.mp4",
+    "sourceVideoSha256": "d04ac8294a2cee1dfae2b2582d3a2e8a41b82e674473e5a3d03f3c23189a02f3",
+    "checkedAt": "2026-11-27T11:58:28.365227+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "54eece0a5eaffb84e279bf5a653cfafbcd1c21b0a219374c21e1d022b99cf12c",
+      "medium-chunk-001.json": "f40295a6dfdcc8dd8f65e11862e640e70d831d5e13600aad030ac435902d6c76",
+      "medium-chunk-002.json": "d48aaef161cbfcaac157a914166e4c3dbae277ef4044380f75fa3ded34bbfafd"
+    },
+    "retainedTextSha256": "94a63eb77ba8f7d9e71a684adf746cc0c4e2216f16ce526f67f9577be25976d5",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-001.png",
+        "sha256": "b6d485d81e8002e45f4af8d6911704b3425e0a1511aed25e4f0b03acbe42df07"
+      },
+      {
+        "second": 23,
+        "file": "review-023.png",
+        "sha256": "a511f35d8eff45254f02ec8e9875bcf8e61267a70318c035e8f159347ca70c05"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "f41e718219b12b0b59e6f4a9c6b89b9ae1f44a4159115cfabdad69029c66dece"
+      },
+      {
+        "second": 68,
+        "file": "review-068.png",
+        "sha256": "226bbfae16da0aca1b64f84abe7bed94f578ba1d78e9537662eeeefd11ab5a07"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "2998a8781dd9d4acb8db47f68968264e0aed4d8cf39d038bebbaa92985398c8c"
+      },
+      {
+        "second": 113,
+        "file": "review-113.png",
+        "sha256": "ee56e7e3d89e0e9dc0c4b0bc375ebfcce8c3dbce9450596620c9875b8b4478d9"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "1d3fe44ae06a83dd124425e48d5264e8a0fdbb5ffadf078bb38c30d8b1f64c51"
+      },
+      {
+        "second": 158,
+        "file": "review-158.png",
+        "sha256": "cc2edaabd5933bedf014d01fad253a0e86e98d3ab74d4edbdbb952134ccfd2dd"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "57f8beb29481bc29d6114781bdb680610d76ec3d5bf311e168f70e58031a2c42"
+      }
+    ],
+    "reason": "Full independent audio000001002 and nine source frames including fullsize180 reviewed. All three medium windows match the complete instructional explanation and math. Counting sixths and fourths matches the number line positions; final7/6 matches board. Focused002 confirms initial8/6,9/6 and9/6 not9/4. Whole raw windows unchanged, turbo002 retained, no patches."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "94a63eb77ba8f7d9e71a684adf746cc0c4e2216f16ce526f67f9577be25976d5"
+  }
+}

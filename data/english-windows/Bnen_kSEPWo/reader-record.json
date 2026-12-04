@@ -1,0 +1,320 @@
+{
+  "id": "Bnen_kSEPWo",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/grade-9-physics-snc-aligned/x9650cb4941ab1ab5:kinematics/x9650cb4941ab1ab5:rest-and-motion/v/circular-and-rotational-motion-pk",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/Bnen_kSEPWo.mp4/Bnen_kSEPWo.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-29T04:50:07.670264+00:00",
+  "audioDuration": 127.6865625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 45000,
+      "text": "i have a steel ball tied with a string i hold the string in my hand and i let let the let the steel ball hang from it this is called a pendulum now what i do is i pull i pull the steel ball to one side with the other hand and let it go observe this motion we can say that the pendulum is in motion now this is an example of periodic motion because in this case the object that is that is a steel ball it repeats its motion after some time even in the case of circular motion when the steel ball was again tied with a string and we were whirling it around you can see how this motion is repeated after some time so it takes some time to complete one circle then it takes the same amount of time to complete the second circle"
+    },
+    {
+      "startTime": 45000,
+      "endTime": 90000,
+      "text": "so this motion is repeating is repeating itself circular motion can also be called a type of periodic motion there are some other examples of periodic motion for example a branch of a tree moving to and fro or motion of a child on a swing or the strings of a guitar these are all examples of periodic motion now there is a special case of periodic motion that is when the object repeats its motion about about a mean position so in the case of a pendulum when the steel ball was moving back and forth you can see that there is a mean position that goes right through the center in this case the steel ball is moving moving on either side of its mean position now this type of motion is called oscillatory motion"
+    },
+    {
+      "startTime": 90000,
+      "endTime": 127687,
+      "text": "Or we can say that the ball is oscillating about a mean position. Similarly, the motion of a child swinging in a swing, the motion of this child is also about a mean position. Let's look at one more example. Let's take the example of a slinky and I want you to observe the bottom end of the slinky. Notice how the bottom end is moving up and down. So in this case, again, we can say that it is undergoing an oscillatory motion because it's moving on either side of a mean position. It's going on either side of the mean position. So this is also, this is also oscillatory motion."
+    }
+  ],
+  "manifestSha256": "6c9b65d7afe50e34ac9815a0c3aae507cde2c78bf71c05c133e16da70654605b",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "7a1bee6ca82e6d93b73bae7456645f401e7a642daef8be2ed973dfdb54d8c8b3",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "51c04474f12f3a15d8598b4079028f1897931511ec38cf7f903f11ede40fcc0e",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "911a9f13035132f85a6eff1e2392882dbe331a8df9bbea09786761ce617abd17",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "7c0bee14716ddb1fdaa67b1dcf4322bcc01957a6c839353a3552a418527ff25e",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "d1daa8c66dda82583e9c000ef6528ec3303c9b30e7770351c6b82b125324ad6e",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "c055a08dce26612bbce262d8edb871ae5007078d3ff290878441da24d3689c79",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "699ed606cca4ae2ed663d58046bb6f0155a2467f8649939b441800f6fabb58dd",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": false,
+    "unusedAttempts": [
+      {
+        "rawFile": "turbo-chunk-002.json",
+        "rawSha256": "fe2a09e2f4fb626d3e5d5ecfc8af01adb2dfb687823e94a89b5356c9b85df7b2"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "Bnen_kSEPWo",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/Bnen_kSEPWo.mp4/Bnen_kSEPWo.mp4",
+    "sourceVideoSha256": "ac0e1ad29d20ca4b94c1671425a6b7d70c7a757a50f7a4b4026b3e1804d66a29",
+    "checkedAt": "2026-11-29T04:50:07.670264+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "51c04474f12f3a15d8598b4079028f1897931511ec38cf7f903f11ede40fcc0e",
+      "turbo-chunk-001.json": "7c0bee14716ddb1fdaa67b1dcf4322bcc01957a6c839353a3552a418527ff25e",
+      "medium-chunk-002.json": "c055a08dce26612bbce262d8edb871ae5007078d3ff290878441da24d3689c79"
+    },
+    "retainedTextSha256": "82e26949dd3377b16ddc13e72053a16afce3c088060bccfa730f27797d138900",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "b0a5148f91e44a5be8c814fe238ccbd62f39a5fa5c07e7338ba5ad675571585c"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "2f3c38133d59df80d586fc20eaf9acb8606a182398b0f4c05edea6e2cde6f99b"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "3aae0d68fda654e540043cb11fddd756bfa6b96ffe387254495cfbd8391fca01"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "546efb0f722e4384d9817bc716db988078a63bdbad357467f1a8a20fcfc61c12"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "fa817273dcc0b8b6fe029aef241f001b6278b25c44d90e5aeb3aa1cfbf8ed54b"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "8051c3d6c1221cabfe7dd50ce65c6df8ffa92edd9bc3d472834ecd61d24a7c18"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "a3d66f67ddf0021c0be0be07237446e09912c54c3f41d4410609963af07453ac"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "5965c9e5dcfb123710a9bfc9c2986da5e8e5ef88538feb5ace42116fe3d03d3b"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "6bc855c5d9cb864f1ef24ac71b5450e72bc65f7b1d32a5632fd565055ba39d2b"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "4e7a33077a2b122ec748380abdfa1128567b91a0683c53d33efa29c4b1b78a42"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "a729855dc4e9c5707527d3aff5a2b2ac9474ffb9572127bd7b58339dba1f0889"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "0f3df64dc49cadc5adfaf93ba1f32230e6ffbd2b298db08beb50df9967cd71b0"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "49c894cef2b0fe728473ab234d50a0ca1c74415e0a0c064108b7bfbfc5d6209d"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "1f0bef4d245e6781b85bf26d02495c7221eb29ebcaaba9f7da796111167c5f73"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "ef70acb634405d8b8649b1d673f1117c87f018470f98d8c5bb123423a5f9da02"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "9e837ac014580756452a14b3ee655db32da89e1306ddf743524fab96bc341309"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "fc65a0ec818b58fe60dd16b65f539750bed38ac4a66190e53462968f39ee3607"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "fc4a9d930762dec94a8c022a2931699f305823050ff54830fa6242776323ebd1"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "9f1b515e9eb22c12077827cabe8eb94393c35ab9650b90a450168ce6cbb0d365"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "7086b26dce31da19c440e9a55926bcb13508ff91e1c15ff104adf13f52da5be7"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "67c3fcabf5264f9e9e67d47d848804b023e07a167da0cacdf8d26618e18f2304"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "35adf4e842f5fd376962634e404aa9786571bfb9787c8f3df0bbf72fb69e5b43"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "46c067d63897fab31a42826139a69166e7f096daf6de88dbdd69b42ab63fc418"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "c6ba7a845c6269d04405b252e7ae6c4a4774780910c2cd194c3ac13f40539a0e"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "b81ab8a471a05c1e016759a7e3d75d62b8819135d8aed1264894544f7fb6a3b3"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "b35c5bbb2223cdc9d424639f0ac3dc9af86217a3cfa15c354f76032450c20edb"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "577185e70a9ed0a347fb88d23e1ab62fe7521d86d88896abd70e03de9197166f"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "a0a7f6c51f6995fc1ff340411519b7ca86d69f49112fdd2ebeea43f84db27751"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "ff5fb3702a0075a6b22b9964b2be49b816d48bf4eb5d9730c37a836b99a42fd0"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "af704085ad858da527c63871ddb2f234295a15d9f5b72939b3ab152c99f99fc8"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "83baca438ff3404538e1e70524e6ef7d33916f045e8833aa402c8bb379bee7d2"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "8bb1909f511cabda5aafb93a581cf0b2a1e6c6f3b9ae4a79c9b0a7afe2c7e981"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "bb047109bd8a72f4973935d93051551595ded67e88b9222e18afaac66151fe78"
+      },
+      {
+        "second": 99,
+        "file": "review-099.png",
+        "sha256": "36ff8a5cf3386631df7e5a786e1a44eec82e52ded799d0c1bea4b79034aa52f4"
+      },
+      {
+        "second": 102,
+        "file": "review-102.png",
+        "sha256": "82c1614ccfae17cc1f60af5bf4ceb1069ae5c1b399e4f008889af92b8bf47034"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "d7cc357858fc85067c2ddddc931bd23cb5c1307d60a3a5d7c757c5375c291b2a"
+      },
+      {
+        "second": 108,
+        "file": "review-108.png",
+        "sha256": "381cbc34108bbaf3e0a026a753431bb31ddbbe394d9436489d67ca97420c8ebc"
+      },
+      {
+        "second": 111,
+        "file": "review-111.png",
+        "sha256": "5ee08659a9c2a954013bd381c1b29571dd131efb310ae927d487d87aabcb38e3"
+      },
+      {
+        "second": 114,
+        "file": "review-114.png",
+        "sha256": "aee964fdf6b0540866473550475f58a30f037b8cace953ab41656469e3e17edf"
+      },
+      {
+        "second": 117,
+        "file": "review-117.png",
+        "sha256": "5b6da165a74965e036b417c521508654c2b8a600affaa45ade18160a261e09f5"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "34ff3ba008bab8efb59daa0b829f8e2f3e7f58ba91bf1199575256a0ef30bae7"
+      },
+      {
+        "second": 123,
+        "file": "review-123.png",
+        "sha256": "4b5bc764dd3f75f515be0e454a2270983fb271f066abca3670db8dbc88287666"
+      },
+      {
+        "second": 126,
+        "file": "review-126.png",
+        "sha256": "b886f29684a685c64e1ce3952e96f68986fb12443c292298d15c66df23ec811a"
+      }
+    ],
+    "reason": "Full 127.6865625-second audio independently rendered and compared with complete unchanged turbo windows 0/1 and medium window 2. Full pendulum/circular-motion discussion, periodic repetition, examples and mean-position/oscillatory-motion definitions match. Medium final window omits one non-instructional repeated that and one repeated oscillating; full instruction and all technical terms remain. No text patches. Unused turbo final window with main instead of mean retained. Forty-three source frames at three-second intervals inspected: pendulum, circular paths, branch/child/guitar examples, mean-position lines and slinky. Source catalog title says Circular and Rotational motion, whereas this source clip explains periodic and oscillatory motion; attributed source note identifies the catalog mismatch without editing title or transcript."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "82e26949dd3377b16ddc13e72053a16afce3c088060bccfa730f27797d138900"
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "summary": "Source catalog note: Khan Academy titles this clip Circular and Rotational motion. The clip itself explains periodic and oscillatory motion, using a pendulum, circular motion, a swing and a slinky. The source title and full spoken explanation are preserved here.",
+    "statements": [
+      {
+        "second": 87,
+        "text": "The recording names this pendulum motion oscillatory motion about a mean position. The catalog title is retained as supplied by Khan Academy."
+      }
+    ]
+  }
+}

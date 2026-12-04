@@ -1,0 +1,202 @@
+{
+  "id": "1hSKxOcAWuw",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-6-ncf/x04ca845a9a148c80:number-play/x04ca845a9a148c80:simple-estimation/v/estimating-when-adding-multi-digit-numbers-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/1hSKxOcAWuw.mp4/1hSKxOcAWuw.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T05:35:48.513945+00:00",
+  "audioDuration": 214.5291875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59844,
+      "text": "Let's say that we run an egg farm, and yesterday, we went out and collected 398 eggs from the chickens. And then today, we went out and collected 251 eggs from the chickens. And what we're curious about is roughly how many eggs do we now have that we've collected over the last two days? Well, there are a few ways we could do that. We could just add 398 to 251 and figure out what that is equal to. But let's say that we don't have a lot of time and we don't have paper and we want to do it in our heads. And we don't care about the exact number. We want to know roughly how many eggs we have. Well, that's where the tool of estimating is useful. So instead of saying the exact amount of eggs, we could say how many do we roughly have. And that's what this squiggly equal sign means. It means, hey, we don't have to get the exact number, but how many do we roughly have? And so we will be estimating. And the way that we can do that is that we can round each of these numbers close to them, but that's"
+    },
+    {
+      "startTime": 59844,
+      "endTime": 119479,
+      "text": "easier to add in our heads and then we add those two numbers. So pause this video and see if you can do that on your own before we do it together. Alright, now let's do this together. Let's start with 398 and let's round it to the nearest 10. So 398, you can view this as, we have a 9 in the 10s place, but you could view this as 39 10s and 8. The 10 that it is right directly above is exactly 39 10s and 0 ones or 390 and then the next 10 would be if we go up to 40 10s which would be the same thing as 400. Now which one would we round to? Well 398 is closer to 400 than it is to 390 and we've talked about in the rounding videos that you can see that this right over here is 5 or greater. So So we would round the 10th place up. So we would round to 400."
+    },
+    {
+      "startTime": 119479,
+      "endTime": 179219,
+      "text": "And so 398, we round to 400, and then we're going to add that to 251. What's that rounded to the nearest 10? So I'll do that again right over here, 251. The 10 that is right below that is going to be 250. The 10 that is right above that is going to be 260. Once again, you could view this as 25 tens in 1, and 251 is clearly closer to 250, we can round down. Another way to think about it is you look at the tens place, and then you look at the ones place, and you say, \"Hey, this is less than 5, so I'm going to round down two on the tens place, so we get to 250.\" So when you round 251 to the nearest 10, you're going to get 250. Now I encourage you to add these two in your head. What would this be equal to? Well the way that I think about it in my head, and there's a lot of different ways that I"
+    },
+    {
+      "startTime": 179219,
+      "endTime": 214529,
+      "text": "to approach addition. But you could say, all right, I can think about the hundreds. I have four hundreds, and I'm adding that to two hundreds. And let me do this in a new color. So, if I have four hundreds, and I'm adding it to two hundreds, well, that's going to be six hundreds. And if I have zero tens, and if I'm adding it to five tens, well, I'm still going to have five tens. And then I have zero ones in either case. So, I'm still going to have zero ones. And so, there you have it. We were able to estimate 398 plus 251 as being roughly 650."
+    }
+  ],
+  "manifestSha256": "79619091feedb8674a40f6ff93f8222a051f9dd1307488cb869433c62e4982ad",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "9d7daf9acfe70156285b03956e047d13c8dbbec53e85f052415231634cfbe9e6",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "ff1d04a2723b7e81d3d7d72289f5bf3b9f1767bce32934f3fca74a785f3b0eea",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "0c12364ae5d5ef1fcd763be09f60d19238d04badfcf2eab2b919064eca62d0db"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "aa33afebf2ac178be987daf432926e3462af52ab85fa9cd15e7b65aacefc3013",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "e25b6d234b306d05c5a562d66ff3f2d29c5494c594aa3c54bb05c745719f562c"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "e7479e638ca137c9690c7df2e0e5e47de6fd5e2f76b502e182add9faf2d4affb",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "4d87f7db1313e080aa450e4019df3e87ee17281eb874b3d3ba22a0ed1214aa9a"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "2952f87e406ddfb83b5514e1b2b141d205d9b8d5c4615909bf91fd73978b0b60",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "e69f4d0f13eac661dad12ec3b8d59d4e856e8c0c4d50cb9fa242bb3183684c01"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "1hSKxOcAWuw",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/1hSKxOcAWuw.mp4/1hSKxOcAWuw.mp4",
+    "sourceVideoSha256": "389d876e7ba1b679d71a264c6fbe2793e5f0a98138c4fde7db21ef0c5f21e1b1",
+    "checkedAt": "2026-11-26T05:35:48.510321+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "ff1d04a2723b7e81d3d7d72289f5bf3b9f1767bce32934f3fca74a785f3b0eea",
+      "local-chunk-001.json": "aa33afebf2ac178be987daf432926e3462af52ab85fa9cd15e7b65aacefc3013",
+      "local-chunk-002.json": "e7479e638ca137c9690c7df2e0e5e47de6fd5e2f76b502e182add9faf2d4affb",
+      "local-chunk-003.json": "2952f87e406ddfb83b5514e1b2b141d205d9b8d5c4615909bf91fd73978b0b60"
+    },
+    "retainedTextSha256": "a3f6de19641331e7acf422308ae4fc580a8c5a2c7e9e8991cc7239b256b2902c",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "a3e7e766a7ed8cc1269202e027b9ee63fe56d41a3fbd3c5ecb7cedf0826f01a4"
+      },
+      {
+        "second": 15,
+        "file": "review-15.png",
+        "sha256": "86172f4382ef7c64f0d471dbfdcd20a1d422be931df9fdd2fa0db5cdf0229600"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "b1ee6e83b656b8abcd57a0c42431e33891c55c6955cb1322dc745c5f85566036"
+      },
+      {
+        "second": 45,
+        "file": "review-45.png",
+        "sha256": "cc3915d1766121c5f2fefe26d50f75cae3187a32b75b6fd3dd6e9f7ea7af2b92"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "e7fdfe5f4001d2db675e56a1ab0fc0be059f87c9eb539b177882d8c604086a90"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "81a3ce907d0ae2669c010f0457458d1d4c3ab36946d2bc41c39adc8871ece12d"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "1b569e753880d2f14d09ed7402716c98a76a44fd2dcb98c72ac9792cc2c174ae"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "bee4d0a7b792e6a9cc38c96b813b48e9be208ee5226dbfbdeb25b6ad94687c71"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "aadd8fb8a95b72e0c270705eeb4120c998f0272e8b834db9364fd794fa5f1621"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "5b99af7dd0ef5d97bc7fa4a972922877af62525109ec60a1bff2df6203af9b4f"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "dbee333bd58a4664f84398484d1f572cd673327dc828e17fd0fe0dc45d45717d"
+      },
+      {
+        "second": 165,
+        "file": "review-165.png",
+        "sha256": "f6d2e7e347678eedbf35eb863c8e6992e5d1a997e41bd04b94fff9965e81ec7b"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "fc9bd8c4f7af45d02811ed36d5e535c9ac07b8daa55f17240a3faf4c7a8a6054"
+      },
+      {
+        "second": 195,
+        "file": "review-195.png",
+        "sha256": "9de487a558122e14e0d67cc031050ca42b33a98bc39ef081d91910282264dc4b"
+      },
+      {
+        "second": 210,
+        "file": "review-210.png",
+        "sha256": "06bfdbafc51c160726f066c2a1da983eaea9752c035d41b7cb0d9d5f44739568"
+      },
+      {
+        "second": 214,
+        "file": "review-214.png",
+        "sha256": "50962bb2a391388491d03b71dbe2b395dfabc45f650a617fb91b8c40f84322b9"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 120,
+        "text": "The board shows 398 between 390 and 400, with 400 boxed and the ones digit 8 circled. The written task is rounding to the nearest ten. Read the generated place-value wording alongside these displayed whole numbers; the raw wording is retained unchanged."
+      },
+      {
+        "second": 165,
+        "text": "The board shows 251 between 250 and 260, with 250 boxed and the ones digit 1 circled. Above it, 398 has become 400 in the estimated addition. The boxes identify the selected nearby multiples of ten."
+      },
+      {
+        "second": 214,
+        "text": "The final written estimate is 398 + 251 \u2248 650. The separate line underneath uses 400 + 250, with the hundreds and tens digits circled for the mental addition. The approximation symbol belongs to the original numbers, while 400 and 250 are the rounded addends."
+      }
+    ],
+    "reason": "All four whole unchanged English outputs read. Independent opening source audio confirms English, egg counts and estimation purpose. All three cuts detected silence. Sixteen spread source frames and full120165214 inspected. Frame-cited notes preserve displayed whole numbers, rounded multiples of ten and approximation notation without rewriting raw narration or making source-error claims."
+  },
+  "boardCorrections": [
+    {
+      "second": 120,
+      "text": "The board shows 398 between 390 and 400, with 400 boxed and the ones digit 8 circled. The written task is rounding to the nearest ten. Read the generated place-value wording alongside these displayed whole numbers; the raw wording is retained unchanged."
+    },
+    {
+      "second": 165,
+      "text": "The board shows 251 between 250 and 260, with 250 boxed and the ones digit 1 circled. Above it, 398 has become 400 in the estimated addition. The boxes identify the selected nearby multiples of ten."
+    },
+    {
+      "second": 214,
+      "text": "The final written estimate is 398 + 251 \u2248 650. The separate line underneath uses 400 + 250, with the hundreds and tens digits circled for the mental addition. The approximation symbol belongs to the original numbers, while 400 and 250 are the rounded addends."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "a3f6de19641331e7acf422308ae4fc580a8c5a2c7e9e8991cc7239b256b2902c"
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "id": "Ehgw0R4ZKT4",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/revision-term-1-ncert-math-class-12/x6a634f0b79812b7f:week-1/x6a634f0b79812b7f:determinants/v/finding-determinants-using-cofactors",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/Ehgw0R4ZKT4.mp4/Ehgw0R4ZKT4.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T16:23:48.485035+00:00",
+  "audioDuration": 375.1880625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 30027,
+      "text": "In the previous video, we found minors and cofactors for all the elements of this determinant. We found m11, m21, m31, m12, m22, m32, m13, m23, m33. We evaluated these 2x2 matrices, we found these values. And we also saw that cofactors are just signed minors. If you multiply the values of these minors with these signs, corresponding products will will give us the cofactors."
+    },
+    {
+      "startTime": 30027,
+      "endTime": 59680,
+      "text": "We'll have these nine cofactors. We can see that these four are multiplied with a negative sign, which means the values of these four will flip minus 46 becomes 46 minus four becomes four minus 22 becomes 22 and 13 becomes minus 13. So these are the minors and cofactors for this determinant. Let's move on. Let's also find the magnitude of this determinant. We can do this using the first row. So if we do this, we have two times."
+    },
+    {
+      "startTime": 59680,
+      "endTime": 90193,
+      "text": "0 times -7 - 5 times 4. That's actually the cofactor corresponding to this element. So that's 2 times determinant of 0, 4, 5, -7. That's the cofactor for this element that's actually a11. Then we have - -3 times 6, 4, 1, -7. So this is the minor and if you take the minus sign into account then together these two form the cofactor. Then we have."
+    },
+    {
+      "startTime": 90193,
+      "endTime": 121066,
+      "text": "5 times 6015 that's the cofactor for this element. So we can rewrite this we can say this is equal to 2 times a11 plus minus 3 times a12 plus 5 times a13. And we can even generalize this 2, -3, and 5 are the elements a11, a12, and a13. So we can rewrite this as this is a11, a11, small stands for the element and capital stands for the co-factor."
+    },
+    {
+      "startTime": 121066,
+      "endTime": 149928,
+      "text": "+ a12 a12 + a13 a13 Now this is the neat formula for the determinant We take all the elements of this row and multiply them with their corresponding cofactors and whatever the sum is that's going to be a determinant We can also expand this using the second row Then we'll have a21 a21 + a22 a22 + a23 a23 All the elements of the second row multiplied by their corresponding cofactors"
+    },
+    {
+      "startTime": 149928,
+      "endTime": 180581,
+      "text": "We add them and we get the determinant. We can even do this column wise. We can take this second column. We'll get A12, A12 plus A22, A22 plus A32, A32. Again, all the elements of this column multiplied by their corresponding cofactors. We add them, we get the determinant. But there's also something that I like to call faulty wiring. If we don't multiply with their corresponding cofactors, if we take the cofactors from a different row, we get something else."
+    },
+    {
+      "startTime": 180581,
+      "endTime": 209924,
+      "text": "If we pair with cofactors of a different row, let's see what we get. If we pair A11, A12 and A13, the elements of the first row with the cofactors of the second row, let's see what we get. Pause the video. If you want to try this out, you will be surprised with the answer. Okay, let's do this together. A11 times A21 plus A12 times A22 plus A13 times A23. Elements from the first row, cofactors on the second row."
+    },
+    {
+      "startTime": 209924,
+      "endTime": 239416,
+      "text": "So, this is 2, this is 4, A21 is 4, this is -3, this is -19, A13 is 5, A23 is -13. So let's multiply. 2 times 4 is 8, 3 times 19 is 57, minus, minus, plus. So it stays 57. 5 times -13, that's -65. Now let's add them. So 8 + 57 + -65."
+    },
+    {
+      "startTime": 239416,
+      "endTime": 269870,
+      "text": "8 and 57 add up to 65, minus 65 gives 0. And I was also surprised, if we pair them in this order, if we take elements from one row and cofactors from a different row, we always get a 0. And we are now going through the proof in this video, we will get some intuition by verifying it for some generic 3x3. Let's take this determinant ABCDEFGHI and let's do some faulty wiring with these variables. We have A11 times A21."
+    },
+    {
+      "startTime": 269870,
+      "endTime": 299764,
+      "text": "First element of first row but cofactor from the second row. Similarly a12 a22 and a13 a23. So we are going to add these three. Let's find a21 that's going to be bi-ch that's the minor and what's the sign? +- +- the sign is negative. So a21 that's - bi-ch so this becomes ch-bi."
+    },
+    {
+      "startTime": 299764,
+      "endTime": 330075,
+      "text": "Let's find A22 that's going to be AI - GC or CG it stays positive the sign is plus so A22 is AI - CG then we have A23 for this element we have AH - BG that's the minor with a negative sign because + - + - so A33 that's going to be the negative of that that's BG g - ah. Now let's multiply them with the elements and see what we get."
+    },
+    {
+      "startTime": 330075,
+      "endTime": 359782,
+      "text": "A11 is A, so that's A times CH minus BI, plus B times AI minus CG, plus C times BG minus AH. Let's expand this. We have ACH minus ABI plus BAI, that's also ABI. ABI and minus ABI are canceling each other. Let's see, minus BCG plus BCG and minus ACH. So we have six terms. ABI minus ABI cancel each other."
+    },
+    {
+      "startTime": 359782,
+      "endTime": 375188,
+      "text": "ACH and -ACH also cancel each other and BCG and -BCG they also cancel each other. So all in all we get zero. All of these terms cancel each other out which means that faulty wiring is in fact giving us a determinant equal to zero."
+    }
+  ],
+  "manifestSha256": "a290c591a331717d638796e226345671f1873cae4546f0dcca302ba2f48ccc16",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "1d80b805efc6de4fdd6e7f945b7dc4f8a99fcd13724179247e3cf17b031c0b5e",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "d72fada6c32381cc63ca953cd0b39a019793b8c70d9fa72f963dcbaa9e258e13",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "392dde9fd2d18c85147d0a09958e17135105532b7726546b8c2988083c1c9a5c"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "8c30bd374d6d4665097c3eeae6da0efb76257299093f2b54606671507a8cdd6c",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "db35edab1fcfce87fac741ff595be4569289e6496815cbc01fd0220222b3a7e2"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "0d03f7c9d9f48a173e92c6f09977eb04a622988b2a92463b5ed7bc0db74e0730",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "6fe7646969f84c18353102894639de318c155c6ef171bb487289c87e76ee3b85"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "d060d410a5d9c25b0c004d3e355415d699fb36dd26788fdd614adf3015faa62c",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "79e8b17fc84aea671adced1bfde63a10d538b4e6c7edfb870148c3f6925e3241"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "337ab7be905ffd67e44147265555dfbb7bb9e59ec899f62ac76887c0637f6778",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "482787655324c9704714b6d5e8c0ef80ec82d38638355931814abb7cd7690b46"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "d2ebf8d93fd6daae4d0df8e2ae459ccb86a84eb635d960722f028aefd832908b",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "37c9e25041eab74748d4acb598d3dc9c625c8360653db61c89f318a4cd3cf33d"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "b7994058c6170173fe59216cc606e1ef180f53cad9fd10ae7162a4da3589df92",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "ef9b4074a6a957ef62faf28eed2d2f74dafff9d57a9f011f8fec2c6ffccfbb40"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "5a86c4e146b415cac6fa7b76838707ac51bd34b530f6dc0ec8058b5eca3565aa",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "51f21be08a48e6710a786429582808e8069e3c1798dfb3df6bf3faec0898773f"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "b2dbae383f499c5f97a7e1b739972e9dd812bc95afe99521c02da83b8900f8d1",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "ea9d85e2cc332d78560f27bf679867532d97f77e402cbca38229d671e3a9ecc6"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "2477536d9fe1c8e99807f24e1ef82c27c0006e15f51d5d344b166893b660688b",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "096a31f5813375f08b9403f0cfe1a368b195940b5213a9fe4c4d7f48c498101a"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "ac9e2e2ef3d917226e81f19998f17fc6dd69f9fc56a5b67140be650f14b8c6ed",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "de4b45763bd4d2021473bf9639f71507d53623c6ad1c038c66c0ec4ce2912d26"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "e7d065cf6a2003136e4988957f929b317065b75c84f06c14122690eb91fd7de9",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "3fd33f9a209b7d81809e6dddaa24214b7a479be0b921ef899d69693044ee773b"
+      },
+      {
+        "rawFile": "local-chunk-012.json",
+        "rawSha256": "ef0517b7b444b9fa33c10c9152dcd2e8e7499dd2915e27f9a45aa5787fb8abbd",
+        "audioFile": "chunk-012.wav",
+        "audioSha256": "bedab79bf1ed0e400bec079a81293657d57f6a7467f70814709093d52c283841"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent opening language check only, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "Ehgw0R4ZKT4",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/Ehgw0R4ZKT4.mp4/Ehgw0R4ZKT4.mp4",
+    "sourceVideoSha256": "3d6d182a3170e57195ce814700f174c5456189e45cfa84c67fcea822b8481e04",
+    "checkedAt": "2026-11-24T16:23:48.470652+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "d72fada6c32381cc63ca953cd0b39a019793b8c70d9fa72f963dcbaa9e258e13",
+      "local-chunk-001.json": "8c30bd374d6d4665097c3eeae6da0efb76257299093f2b54606671507a8cdd6c",
+      "local-chunk-002.json": "0d03f7c9d9f48a173e92c6f09977eb04a622988b2a92463b5ed7bc0db74e0730",
+      "local-chunk-003.json": "d060d410a5d9c25b0c004d3e355415d699fb36dd26788fdd614adf3015faa62c",
+      "local-chunk-004.json": "337ab7be905ffd67e44147265555dfbb7bb9e59ec899f62ac76887c0637f6778",
+      "local-chunk-005.json": "d2ebf8d93fd6daae4d0df8e2ae459ccb86a84eb635d960722f028aefd832908b",
+      "local-chunk-006.json": "b7994058c6170173fe59216cc606e1ef180f53cad9fd10ae7162a4da3589df92",
+      "local-chunk-007.json": "5a86c4e146b415cac6fa7b76838707ac51bd34b530f6dc0ec8058b5eca3565aa",
+      "local-chunk-008.json": "b2dbae383f499c5f97a7e1b739972e9dd812bc95afe99521c02da83b8900f8d1",
+      "local-chunk-009.json": "2477536d9fe1c8e99807f24e1ef82c27c0006e15f51d5d344b166893b660688b",
+      "local-chunk-010.json": "ac9e2e2ef3d917226e81f19998f17fc6dd69f9fc56a5b67140be650f14b8c6ed",
+      "local-chunk-011.json": "e7d065cf6a2003136e4988957f929b317065b75c84f06c14122690eb91fd7de9",
+      "local-chunk-012.json": "ef0517b7b444b9fa33c10c9152dcd2e8e7499dd2915e27f9a45aa5787fb8abbd"
+    },
+    "retainedTextSha256": "a17ef3039c8644f970d1bf4f94695612f327ccb965572dd6a9b097a3989b05bc",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "5378bdefc1fab6e19ecf7a2bf5833dd30322009a3842a0992aab0e3cb3924a30"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "c9c6f121ee8fc186f3b99e3f2fbd113ddb3d1da1b75540ecd67fca1b4356561c"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "53f64dae2caeaebd12a29822ac836e7ab660a1b1a62cf3f0b038f63292cabdac"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "0073e08353ae82ddeb737c547801b714d762facbb3b1bfe43e7906e093b33c72"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "58b401dba572280d1e842ced49c08066a8d69aac0a4c7ec176c37cd879c752a6"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "a03e049536a949d060ff5796bef18aaa6b6b74b8dae8842211b8b7150dc29454"
+      },
+      {
+        "second": 374,
+        "file": "review-374.png",
+        "sha256": "82be99700f4418686b9238c5b5c5133fc7d7a7aaa509d89e2c606f4c0fe75e8d"
+      }
+    ],
+    "corrections": [],
+    "reason": "Read all thirteen complete English raw windows spanning 375.1880625 seconds. Independent opening source audio check found English. Inspected seven spread source frames and full boards at 120, 240 and 374 seconds. Final frame gives bg minus ah two different cofactor labels in its list and expansion. Preserve both without choosing or silently repairing. Raw words unchanged.",
+    "sourceConflictNote": {
+      "noChoiceMade": true,
+      "summary": "The final generic example gives one cofactor expression two different subscript labels on the same source board. The statements below preserve the displayed list and expansion without deciding which label was intended. Raw transcript words and source images are unchanged.",
+      "statements": [
+        {
+          "second": 374,
+          "text": "The list at the upper right labels the three expressions as A\u2082\u2081=\u2212(bi\u2212ch)=ch\u2212bi, A\u2082\u2082=ai\u2212cg, and A\u2083\u2083=bg\u2212ah. This records the labels visible in that list, including A\u2083\u2083."
+        },
+        {
+          "second": 374,
+          "text": "Below the list, the expansion instead uses a\u2081\u2081A\u2082\u2081+a\u2081\u2082A\u2082\u2082+a\u2081\u2083A\u2082\u2083=a(ch\u2212bi)+b(ai\u2212cg)+c(bg\u2212ah). Thus this displayed line uses A\u2082\u2083, rather than the list label A\u2083\u2083, for the bg\u2212ah term. The source continues with ach\u2212abi+abi\u2212bcg+bcg\u2212ach=0. This note does not select a label or alter the source."
+        }
+      ]
+    }
+  },
+  "boardCorrections": [],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "a17ef3039c8644f970d1bf4f94695612f327ccb965572dd6a9b097a3989b05bc"
+  },
+  "sourceConflictNote": {
+    "noChoiceMade": true,
+    "summary": "The final generic example gives one cofactor expression two different subscript labels on the same source board. The statements below preserve the displayed list and expansion without deciding which label was intended. Raw transcript words and source images are unchanged.",
+    "statements": [
+      {
+        "second": 374,
+        "text": "The list at the upper right labels the three expressions as A\u2082\u2081=\u2212(bi\u2212ch)=ch\u2212bi, A\u2082\u2082=ai\u2212cg, and A\u2083\u2083=bg\u2212ah. This records the labels visible in that list, including A\u2083\u2083."
+      },
+      {
+        "second": 374,
+        "text": "Below the list, the expansion instead uses a\u2081\u2081A\u2082\u2081+a\u2081\u2082A\u2082\u2082+a\u2081\u2083A\u2082\u2083=a(ch\u2212bi)+b(ai\u2212cg)+c(bg\u2212ah). Thus this displayed line uses A\u2082\u2083, rather than the list label A\u2083\u2083, for the bg\u2212ah term. The source continues with ach\u2212abi+abi\u2212bcg+bcg\u2212ach=0. This note does not select a label or alter the source."
+      }
+    ]
+  }
+}

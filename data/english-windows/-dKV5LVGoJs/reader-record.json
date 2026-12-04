@@ -1,0 +1,187 @@
+{
+  "id": "-dKV5LVGoJs",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/bridge-course-class-10th-science/x37589313f9a4c197:untitled-80/x37589313f9a4c197:magnetic-effects-of-current/v/freely-suspended-magnet",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-dKV5LVGoJs.mp4/-dKV5LVGoJs.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T09:01:38.637365+00:00",
+  "audioDuration": 144.369125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59166,
+      "text": "i have a magnetic compass kept on the table first let's try and understand what a magnetic compass is so a magnetic compass has this magnetized needle which is free to rotate and you see one end is painted red one end is painted blue well because it is because this needle is also a very tiny magnet it must have a north pole and a south pole of its own so the one that is painted in red is usually the north pole and the one that is painted in blue is usually the south pole now the north pole of this needle will always point towards the north pole of the earth and the south pole of this needle will always point towards the south pole of the earth so now as i place it on my table you can see the direction in which north is and the direction in which south is now what i'll do is i will hang a bar magnet i will freely suspend a bar magnet and i want you to see the direction in which bar magnet aligns itself"
+    },
+    {
+      "startTime": 59166,
+      "endTime": 89130,
+      "text": "And as you can see the North Pole of the bar magnet, it is pointing towards the North Pole of Earth, right? And how do we know that? We can see the magnetic needle, right? We can see the magnetic compass. Look at the direction that the needle is pointing towards, always points towards the North direction. And similarly, the South Pole of the hung bar magnet, we can see it's pointing towards the South. How can we confirm? Again, we can look at the magnetic compass, the direction in which the South Pole of the needlepoint that is how that is the"
+    },
+    {
+      "startTime": 89130,
+      "endTime": 144369,
+      "text": "south pole of the earth. Now if we try and deflect the hunk magnet a little and see see if we can change the direction if we can somehow trick the bar magnet. Let's see if we can do that. Well when we deflect it it starts rotating and after a long time it took it took around three four minutes it again aligned itself in a north south direction which means the north pole of the bar magnet is pointing towards the north pole of the earth and the south pole of the bar magnet is pointing towards the south pole of the earth. So isn't that awesome just a just a bar magnet can tell you the north south direction so if ever you are lost and fortunately if you have a bar magnet with you you can figure out the north south direction by just freely suspending the magnet tie a thread and try thread in the middle of the magnet and just let it do its thing for some time when it stops moving just notice where the north pole of the magnet points that will be the north ball of the earth."
+    }
+  ],
+  "manifestSha256": "1983449649ee372cb86466bd953defd0df7b3bc6f0b33d79f973ec3d3407f8ef",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "36bea19132547306fc1900b1d6c30e7667a8518de6d6a0ce55d61b27e9be7196",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "4c2c46ec7868b98fb4eb9aaaa5bb2ba8618dd3bec3a41576135df6cf2bde0ffa",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "aea389681bad01bd41df0a9fbe63eae183d404053f44c353dd906a2d2348d3a3"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "68c7a2d11e63ffd41111e7174d72ab3926fcaf14cff1574da3aedbb5c30d794a",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "9ada25a84e3a4887ef79d3ecf537a7e684ccc4c965d0927a23d3c06797833625"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "d2bbbc645de6057459e49350887c4253f482f47aa112260d8704d110e44e17f6",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "735f588909c16e3d5adb049a3ef17d23819967e4fc7ce31e236b4d323d60ad6b"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "9f279f894c40a327314a4121968ee5964ce0e318f1efc0deb410177a71a4aee7",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "4d9fad3be0925ca2bf62ba794d31fc8fd241e9215cf1b0edd1184a13436c814f",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "a0408a8541ed68b53db159128dc42af04358161415d370ca8d9317562bf97d56",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "-dKV5LVGoJs",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-dKV5LVGoJs.mp4/-dKV5LVGoJs.mp4",
+    "sourceVideoSha256": "7f0f5aa3b7ddfbf40afc29fd5b41edf3a79ba6a48d32bc6bc5923bea53f025d5",
+    "checkedAt": "2026-11-25T09:01:38.632716+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "4c2c46ec7868b98fb4eb9aaaa5bb2ba8618dd3bec3a41576135df6cf2bde0ffa",
+      "medium-chunk-001.json": "68c7a2d11e63ffd41111e7174d72ab3926fcaf14cff1574da3aedbb5c30d794a",
+      "medium-chunk-002.json": "d2bbbc645de6057459e49350887c4253f482f47aa112260d8704d110e44e17f6"
+    },
+    "retainedTextSha256": "839939e0e6295ae783bde41738d88a62ea525f61fe2b4d763bf81d088f75b5f0",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "c52169a70964e46e72d0ad1406f3b057f333a546cf092b8a1df5a030852696de"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "c987ebbf85b3b31f29f0b884305b724d324edd0456c2cf96c1650627a5457ae1"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "dc84fbaffaf30d467a5924c6da8cc5cfa8848201b94b7a967cfb240122c5d5fe"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "d36164fc207952fc5d4f9b86ebf03b9814ab57cb9ccbf7ac465e38509cae5c94"
+      },
+      {
+        "second": 45,
+        "file": "review-45.png",
+        "sha256": "e951ddd59b34489e43c30077d6e5b3e322b70aa2543bf5ccc9fa68188449cdf1"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "8ab4b3172b979ea9942b2764cdd7bd365255486312eb6ee32b641a0c03222cd3"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "14895fb1982d8332295a5c3999ccf62d052509b52a06494e227c0832b9509681"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "f1f8b2bc326bf95fba0a6145814a62ead657e637817f897a9a659d797d43b6b9"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "4ff119d0af68abcddf2a4719db62b90deb59a9ae265ebe2eea12d4f37e725049"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "cc7c83de6d670d8a0a83b9fb18a6549c00fc649670ed992838edaa68395ebfa7"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "f4badcb785cb8b3510efd95b9fea8297f0cfed1eb66b4ff3556640b607606b97"
+      },
+      {
+        "second": 143,
+        "file": "review-143.png",
+        "sha256": "274ab093fd0e00419ce9f6d916eca0031c29abbe1b10a5d88d0c5faf6580378a"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 60,
+        "text": "The source marks N and S directions beside the compass while showing the suspended bar magnet. The recording calls these Earth pole directions. This note reports its directional demonstration and does not add a magnetic-pole explanation that the recording does not give."
+      },
+      {
+        "second": 90,
+        "text": "The source shows the suspended bar magnet being turned by hand before it rotates back. The raw decoder word hunk is retained unchanged; the pictured object is the hung bar magnet."
+      },
+      {
+        "second": 143,
+        "text": "The final source frame shows the hanging magnet above the compass and the N/S direction arrows. The raw final wording north ball is retained unchanged; the recording is indicating the marked north direction."
+      }
+    ],
+    "reason": "All3complete unchanged medium.en windows read after original-model courtesy tail. Independent detection confirms English p0.999853.12spread sourceframes inspected including fullsize60and143. Source-silence boundaries59.166and89.130 replace unsupportedcuts. Originalmodelraw and oldpreparation retainedunused. Frame-cited source-board notes attribute direction wording and clarify hunk/north ball without raw edits or added scientific claims."
+  },
+  "boardCorrections": [
+    {
+      "second": 60,
+      "text": "The source marks N and S directions beside the compass while showing the suspended bar magnet. The recording calls these Earth pole directions. This note reports its directional demonstration and does not add a magnetic-pole explanation that the recording does not give."
+    },
+    {
+      "second": 90,
+      "text": "The source shows the suspended bar magnet being turned by hand before it rotates back. The raw decoder word hunk is retained unchanged; the pictured object is the hung bar magnet."
+    },
+    {
+      "second": 143,
+      "text": "The final source frame shows the hanging magnet above the compass and the N/S direction arrows. The raw final wording north ball is retained unchanged; the recording is indicating the marked north direction."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "839939e0e6295ae783bde41738d88a62ea525f61fe2b4d763bf81d088f75b5f0"
+  }
+}

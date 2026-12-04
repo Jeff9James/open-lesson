@@ -1,0 +1,144 @@
+{
+  "id": "2NCMaDJjXFU",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/grade-4-science-pakistan-national-curriculum/xd6642c7f392cd435:plants-structure-and-function/xd6642c7f392cd435:importance-of-plants/v/plants-are-vital-to-sustaining-life-on-earth",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/2NCMaDJjXFU.mp4/2NCMaDJjXFU.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-27T01:06:52.027462+00:00",
+  "audioDuration": 145.0550625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59389,
+      "text": "Why Plants Are Vital How Plants Help Life on Earth Hello everyone! Imagine Earth with no trees, no grass and no plants at all. What would happen? Today we'll learn why plants are so important for life on our planet. How Plants Give Us Oxygen Plants make oxygen through photosynthesis. This is the air humans and animals need to breathe. Without plants, there would be no oxygen for us to live. So a quick question. Why do you think oxygen is important for us? Good job! Because we need to breathe. If you guessed, it helps us stay alive. That's also correct. Now let's look at how plants provide food. Plants are the main source of food on Earth. We eat fruits, vegetables and grains. Animals also eat plants."
+    },
+    {
+      "startTime": 59389,
+      "endTime": 120996,
+      "text": "So plants support almost every food chain. Now let's look at how plants clean the environment. Plants take in carbon dioxide and release clean air. They help us reduce pollution and keep our surroundings fresh and healthy. They also protect the soil and prevent erosion. Now let's also look at how plants give shelter and shade. Plants provide homes for birds, insects and many animals. They give shade, cool the air and keep the earth's temperature balanced. So a quick question. How do plants help animals? Correct. By giving them food and shelter. If you guessed, they make a safe home. That's also correct. At the last, let's see how plants support life on earth. Plants keep the air clean, provide food, help animals survive and protect the environment. Without them, life on earth would not be possible."
+    },
+    {
+      "startTime": 120996,
+      "endTime": 145055,
+      "text": "Let's do a quick recap. Plants give us oxygen, food, clean air, shelter, shade, and a healthy environment. They support both humans and animals. This is why plants are vital for sustaining life on Earth. Good job everyone on learning why plants are vital and how plants help life on Earth."
+    }
+  ],
+  "manifestSha256": "5ebb224d99e4885a14ffc882255b8aa9aaa9d5b2f746c111f7ff9961bfd9acfc",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "5507bd5a0c71881e2f3f5cb2335b2e3eec247493dee1008bd0bf44b3464bf594",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "0b3391027d223088501fd39dffc3661b4cef22422fcd4151560f2dc4fd42d652",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "e66445f37b39772a6125bf722f7b529068df7eecec15db8940afb8a00b0269c0",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "5b1c0e25defd8a5fb19be92bb84b1a370f873e944a718fca5ad5e69be7a1d6fb",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "8eb451ac06e65ac7fe318cbd0ae679939928a3572baade1475f4a6d3c11f9655",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "55e96ec90b953f31d2043f0edc958312417e2165498cd26c465652b65dea6474",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "62bf27a01417013837a70ec7ca10f4eda016a34c2a3f58e5acbb49889a44cecc",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "c8b7dde101e798dd24302cd65c06212c3e08cb9c874f9b7f6006e5221662610e"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "16ff7c96a5138eb6f45d0798681ba922c9014e039131104fd3a24482c37f6cc2"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "2NCMaDJjXFU",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/2NCMaDJjXFU.mp4/2NCMaDJjXFU.mp4",
+    "sourceVideoSha256": "cd7c0d48758274b285aa135f85881222e459bea30aacabe1bfbf282638262a83",
+    "checkedAt": "2026-11-27T01:06:52.024057+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "0b3391027d223088501fd39dffc3661b4cef22422fcd4151560f2dc4fd42d652",
+      "turbo-chunk-001.json": "5b1c0e25defd8a5fb19be92bb84b1a370f873e944a718fca5ad5e69be7a1d6fb",
+      "medium-chunk-002.json": "55e96ec90b953f31d2043f0edc958312417e2165498cd26c465652b65dea6474"
+    },
+    "retainedTextSha256": "6e1e909635356d93fe5855771e98307b2109b966cf6e4a2fb9d575bffcb6c760",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "5e730e4df41248e6cc2b61741214495b9df5eb929021507a068508751e49862e"
+      },
+      {
+        "second": 18,
+        "file": "review-18.png",
+        "sha256": "57a0bb02f3fcd79226780eb8573713d0265204274470c408abf27da034504873"
+      },
+      {
+        "second": 36,
+        "file": "review-36.png",
+        "sha256": "bae167f2f0739774a7497a1397a69a6f191d52b8ba4d81f9442032eb31573e7b"
+      },
+      {
+        "second": 54,
+        "file": "review-54.png",
+        "sha256": "6abf12401953bef95519f0dbe9055bd6be82ef7dc5c1a889e5d53241a242944c"
+      },
+      {
+        "second": 72,
+        "file": "review-72.png",
+        "sha256": "424447e28aa5a71f70f336785673535181fe73d13700ecb3781daa4f22768a1b"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "c9d34767ee13ccb64e484e151c27e39e3376f71edc9b1082339648a008fadf3d"
+      },
+      {
+        "second": 108,
+        "file": "review-108.png",
+        "sha256": "6e4a54d38f80977d8490a8dab1de5a94ae15e372972d9f44acc1af8cd69d6c48"
+      },
+      {
+        "second": 126,
+        "file": "review-126.png",
+        "sha256": "ede995920248cd579e5c7e56c4a5a38aee52cce387960bda561db326e1126df2"
+      },
+      {
+        "second": 144,
+        "file": "review-144.png",
+        "sha256": "2e8f22115f56a60be9c2eb04aa3ad12cf263dd4df11459df37c39a800d582646"
+      }
+    ],
+    "reason": "Full independent audio of all three windows and nine source frames including final144 reviewed. Complete turbo000/001 and medium002 match source oxygen/photosynthesis, food chains, carbon dioxide, pollution, erosion, shelter and shade, temperature, recap and farewell. Medium000 loses Without and future tense; medium001 mishears and as in; both alternatives retained unchanged. Source scientific wording attributed, not independently validated. No raw text edited."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "6e1e909635356d93fe5855771e98307b2109b966cf6e4a2fb9d575bffcb6c760"
+  }
+}

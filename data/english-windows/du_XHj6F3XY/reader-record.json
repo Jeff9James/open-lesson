@@ -1,0 +1,140 @@
+{
+  "id": "du_XHj6F3XY",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/up-class-7/xd7db71bfa990577e:rational-numbers/xd7db71bfa990577e:rational-numbers-1-b/v/comparing-fractions-by-cross-multiplication",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/du_XHj6F3XY.mp4/du_XHj6F3XY.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-27T12:42:16.567305+00:00",
+  "audioDuration": 181.0924375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60228,
+      "text": "Let us see how we can compare two fractions using cross multiplication. So what we do in this method is that we multiply numerator of the one of the fractions to the denominator of the other fraction. So for example let's say we have these two fractions 2 by 3 and 1 by 4 and we just need to tell which fraction is greater. How we start is that we take numerator of one of the fractions with denominator of the other fraction and we multiply and we do the same thing for the other pair of numerator and denominator. So let's say we multiply 2 with 4, 2 times 4 and we have written the multiplication below the first fraction because that's where we have got the numerator of it and we will write the other multiplication 1 times 3 and we are writing that below the other fraction because that's where we have got the numerator of it. Let's complete the multiplication."
+    },
+    {
+      "startTime": 60228,
+      "endTime": 119733,
+      "text": "2 times 4 is 8, 1 times 3 is 3. Because the left hand multiplication is greater here and we can clearly see that it is greater than 3, 2 by 3 will be greater than 1 by 4. This method works because when we compare two fractions, we want to make the denominators of these two equal. So on the right hand side, I'll just show you how this works. When we want to compare 2 by 3 and 1 by 4, we will multiply numerator and denominator of the first fraction by the denominator of the other fraction. And so what we write is 2 times 4 divided by 3 times 4. And we change the second fraction as follows. We write 1 by 4 and we multiply the numerator and denominator of the second fraction by the denominator of the first fraction. And basically you see that the denominators remain equal. But what we have done here, 2 times 4 is exactly what we have done."
+    },
+    {
+      "startTime": 119733,
+      "endTime": 181092,
+      "text": "here and 1 times 3 is exactly what we did here as well. So basically we are just comparing the numerators when the denominators become equal and that's why this method works. Let's quickly see another example. So let's say we have minus 3 over 8 and comparing it with minus 5 over 12. So let's multiply minus 3 and 12 and on the right hand side we will multiply minus 5 and 8. The multiplication on the left hand side is minus 36 while the multiplication on the right hand side is minus 40 and we can see that minus 36 is greater than minus 40. So we can put this sign here and therefore the original fraction minus 3 by 8 is greater than minus 5 by 12. Remember you should put this multiplication below the fraction where the numerator of it is involved in the multiplication. Otherwise there is a chance that you will switch the places and you will get the wrong answer and this is how we compare two fractions using cross multiplication."
+    }
+  ],
+  "manifestSha256": "985877cfaa3062b239f54a62f5ac32f925bd1c25636df773b2026c8dcfea6bd6",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "00e45972376c5cb343954fbdb1869276ef9d113699c8ee4c9588144283b868ef",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "86e9ac126adc8ccac2a93880b8cdeadcd8031c79a5464e260c932551a88bbed4",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "6907f45984c5e3b0563ea8ced7b9fd000c760df396059eef294f0f1c23f0d2ae",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "8a487a90e9dc38566c155a30734588463a3079e34df530db7bec61455de326a6",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "c1c5e50331af50242db71fcebf8356bd44834f8f4a501d112a2355852efe894c",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "f5c4f9407f21c115db6142fcd6703e2b273e3ff2a0cd139010b7fcdd0401904b",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "70281ceae5f0ae1f8ab87fd33f6fa035c5515d2289f02cdd9fca91519dbaa8a7",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "turbo-chunk-002.json",
+        "rawSha256": "d0b2bbaae35415f32894e151eec4e8e0bbd9df761d4c32b5d1b0a921b0319b82"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "du_XHj6F3XY",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/du_XHj6F3XY.mp4/du_XHj6F3XY.mp4",
+    "sourceVideoSha256": "eec9ddc71a41d37d885b819507e53194b149f8487c3125170d971e8379671fe7",
+    "checkedAt": "2026-11-27T12:42:16.565590+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "86e9ac126adc8ccac2a93880b8cdeadcd8031c79a5464e260c932551a88bbed4",
+      "medium-chunk-001.json": "8a487a90e9dc38566c155a30734588463a3079e34df530db7bec61455de326a6",
+      "medium-chunk-002.json": "f5c4f9407f21c115db6142fcd6703e2b273e3ff2a0cd139010b7fcdd0401904b"
+    },
+    "retainedTextSha256": "0e3237c6d82e3ca01ead384b5b49a338bae1fe5c1cce40a2b20b3dd7a062fefe",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-001.png",
+        "sha256": "20fc6bcf8146d439f8b26fec4242094e6cc2b8b182f80e9a82ae7ca4a97988a4"
+      },
+      {
+        "second": 23,
+        "file": "review-023.png",
+        "sha256": "0f9b2b312eb39acd2c299fa81cb0f1b1651ad0a25ef29133ef73ef243b963e68"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "b563e0552adb44572a23874a820657f344684729e4d8805d483179bcd0467991"
+      },
+      {
+        "second": 68,
+        "file": "review-068.png",
+        "sha256": "d9ae99299a68ec5bdd0eb2a988bf448cacd17229dee2045df6bb24ae2d47ff1c"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "8107e80acd1c9ffde713043ddc504b8e673a25a6d7c7d7f0b332e28f859b8971"
+      },
+      {
+        "second": 113,
+        "file": "review-113.png",
+        "sha256": "1e79ad17e08344832d7ec4f86cfa1c7d79996a76bed6830c5b405d110f108adb"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "e2e94ea043937218fcbd52e32202f8db4c631ca137b09c83c9d8cf63ea2ccd2b"
+      },
+      {
+        "second": 158,
+        "file": "review-158.png",
+        "sha256": "969168d637c76f7f94737b2b56e02e54adcbcf9b35d6203b6bdec7e25fdc520e"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "2982b72777d3c172ba74e7bf47f6a7041647e96fa42209d642767566655349df"
+      }
+    ],
+    "reason": "Full independent audio000001002 and nine source frames including fullsize180 reviewed. All three medium windows retain full instruction,math and technical terms. Medium002 omits only the nonlexical filled pause uh before minus5/12; parent confirmed this inside narrow gate at2026-11-27T18:10:12+05:30. Positive and negative fraction comparisons match board. Whole raw windows unchanged,turbo002 retained,no patches."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "0e3237c6d82e3ca01ead384b5b49a338bae1fe5c1cce40a2b20b3dd7a062fefe"
+  }
+}

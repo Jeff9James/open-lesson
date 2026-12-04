@@ -1,0 +1,207 @@
+{
+  "id": "-ZLoAANQ5Ic",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/thermal-physics-essentials/x34146f1b92e003ad:how-is-the-universe-going-to-end/x34146f1b92e003ad:thermodynamic-processes/v/worked-example-internal-energy",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-ZLoAANQ5Ic.mp4/-ZLoAANQ5Ic.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T22:50:20.900582+00:00",
+  "audioDuration": 208.433,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60758,
+      "text": "let's solve a couple of questions on internal energy so for the first one we have a gas which undergoes the process as shown below how does the internal energy of the gas vary in going from A to B so gas goes from A to B all right pause the video and think about this okay hopefully you gave this a shot now let's let's think about what is what is internal energy so internal energy depends on temperature right so if the temperature increases the internal energy increases if the temperature decreases so does the internal energy and from ideal gas law we know that temperature really is proportional to P V the product of pressure and volume now here here at point A let's say the pressure is PA and the volume is VA and at point B the pressure is PB and the volume is VB so the volume is increasing it is going from VA to VB but the pressure is decreasing so we can't really say anything about the product of PV the product of the temperature at point a would be proportional to"
+    },
+    {
+      "startTime": 60758,
+      "endTime": 121906,
+      "text": "product of P and V so Pa multiplied by Va and temperature at B would be proportional to the product of P and V at this point so Pb multiplied by Vb but we don't know the values from the graph so we can't say if this product is increasing or decreasing because one quantity is decreasing that is pressure but the other quantity is increasing and we don't know by how much so we can't really say it may increase decrease or even remain constant really just by the given information we can't comment on how the internal energy is changing okay let's look at one more question here we have the PV diagram for a monoatomic gas undergoing a thermodynamic process now this gas is going from point A to point B and we know the values of Pa, Pb, Va and Vb the question is to figure out the change in internal energy delta U as the gas goes from A to B all right pause the video and why don't you why don't you attempt this one on your own first"
+    },
+    {
+      "startTime": 121906,
+      "endTime": 180638,
+      "text": "okay hopefully you gave this a shot now from the kinetic molecular theory of gas we know that the kinetic energy of a monoatomic gas that is equal to 3 by 2 3 by 2 PV which is the same as the internal energy of a gas so the internal energy of the gas at point A we can write this as 3 by 2 PA into VA and the internal energy at point B we can write that as 3 by 2 PB into VB we already know the values of PA VA PB and VB so let's put in these values and try to figure out the change and change in internal energy we can take 3 by 2 as common and when we do put in the values of so we start off by final minus initial so PB into VB minus PA into VA so PB is 8 into 10 to the power 3 VB is 1.2 and we are subtracting 1 into 10 to the power 3 so I'm just writing 10 to the power 3 into."
+    },
+    {
+      "startTime": 180638,
+      "endTime": 208433,
+      "text": "va which is 4.2 okay now when you work this out this will come out to be equal to and i encourage you to pause the video and work out this calculation when you do work this out you should get 8.1 into 10 to the power 3 joules we need to just report 8.1 over here so that's what it is all right you can try more questions from this exercise in the lesson and if you're watching on youtube do check out the exercise link which is added in the description"
+    }
+  ],
+  "manifestSha256": "b1e95caa101940ad4ef804cb771f380e5641762eb6b49bfda61f4fbb96d96d5e",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "9dfd2e9dda92cd12128134e1806fe0732edb4518a16891312044d41e00f117e0",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "31ab9442adbcbb8072ef7d9c1544064cecffefe3d38fae5a10a240003dbb601b",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "79cfb0c3f09156e0131310a4135c46faa5db1cf38716c4702d654da22d7d356d"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "79a6b7be34c543e908b7a23ea8129222a07473cf1e2d99d9305f5288581b57e4",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "3036a157a9b7a11a42a1e46238e4b5a976b1340aeeef1cb8020517e1bbb7ef4d"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "183a66b540a3ce623def9ac1d66bff1aed42f707b01bd5c08a49157cda294f93",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "5b95c14274bc2a291c0518eb0687277f2dd596b06f2245fad0ee8ea56111dac6"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "b509a6afd0a4e7edb793a2af1c3fe5f2ece0115e59688d4d653125465fd7770b",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "46c109003495fb1994bd1ae14cb2011cee26ab44ac1c882e128f02b23a6d3408"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "-ZLoAANQ5Ic",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-ZLoAANQ5Ic.mp4/-ZLoAANQ5Ic.mp4",
+    "sourceVideoSha256": "1b15c680b9e8ce4273595951ba94985840c8a3d8ae058b0c558a34f48f18657d",
+    "checkedAt": "2026-11-25T22:50:20.897041+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "31ab9442adbcbb8072ef7d9c1544064cecffefe3d38fae5a10a240003dbb601b",
+      "local-chunk-001.json": "79a6b7be34c543e908b7a23ea8129222a07473cf1e2d99d9305f5288581b57e4",
+      "local-chunk-002.json": "183a66b540a3ce623def9ac1d66bff1aed42f707b01bd5c08a49157cda294f93",
+      "local-chunk-003.json": "b509a6afd0a4e7edb793a2af1c3fe5f2ece0115e59688d4d653125465fd7770b"
+    },
+    "retainedTextSha256": "492684f2352ea6b9bb361f525d04feeb3e05264e3b19cf9fb1e1abdf63550ff8",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "d2e5a2104ee95731e28d99fabf6111fad5190eba7c80f2411d43659fcfcd10a8"
+      },
+      {
+        "second": 15,
+        "file": "review-15.png",
+        "sha256": "d789447cef33f9e33bb5fa1c83fae89786dc91e4860a0940bca43c1cfcbd69a6"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "f24def7fb9986e9c6b9ef26d8c1d4d3d1c4711c71e9465c74813bdb66cf57431"
+      },
+      {
+        "second": 45,
+        "file": "review-45.png",
+        "sha256": "73fb8883da8532d9de72ec661ad538dedf7e4b18a4bf19a9b824f95907351c13"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "950800f71413ce37ba7b7f94dd1fa9d901ece5b687d5edf5bdb2194952c4c762"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "dc683246769fce14da8995c27e5fc99cd5b4267af88dbc1111be5b32cb898e82"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "ed7cbc650ff1177f8abce1c3368f0e429cdaa5400dbbe35556827371ddd6ba27"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "d08f122843eca4ec357b9b243ee72916a55a948d9e9313af61591a673fe31a70"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "af42ec55f8fe8c8e7a6df229e46f1c13373aa92e5473b55da5566643388933ca"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "4d3dd4ebb169c459639cbbbb11ea3a09bc03a5e5a0a236c965075fe456513ebb"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "8c674b286eb05e640627e477ee3cabcc233e4f836a1dff6b20a454ca46f6234e"
+      },
+      {
+        "second": 165,
+        "file": "review-165.png",
+        "sha256": "378acdda2c59161c2808dc699f1ba243205259c99999b1b8383968a0899dca71"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "d18c0491e5fdc4303625d199858630e003b83882aadd58648af1d967e76ea479"
+      },
+      {
+        "second": 195,
+        "file": "review-195.png",
+        "sha256": "78f819de5c1be2de1c7cb24a2b0ecffae329c2580eee21b2e22c96d62acaddef"
+      },
+      {
+        "second": 207,
+        "file": "review-207.png",
+        "sha256": "9ce9ebfeb34012c399ff13ee105c7011d7ec900eb770325b7ff2b60148e9dc93"
+      }
+    ],
+    "sourceConflictNote": {
+      "attributionOnly": true,
+      "noChoiceMade": true,
+      "summary": "These notes preserve the examples, symbols and numerical substitution shown by the recording. They do not independently validate its physics assumptions or replace the unchanged source audio text.",
+      "statements": [
+        {
+          "second": 90,
+          "text": "For the first example, the recording labels the endpoint pressures P_A and P_B and volumes V_A and V_B, and writes T proportional to PV. It selects the option that internal energy may increase, decrease or remain constant because endpoint products are not given numerically."
+        },
+        {
+          "second": 105,
+          "text": "The second example is explicitly a monoatomic gas. The displayed table gives P_A = 1.0 times 10 cubed Pa, P_B = 8.0 times 10 cubed Pa, V_A = 4.2 cubic metres and V_B = 1.2 cubic metres. This process runs from A to B."
+        },
+        {
+          "second": 195,
+          "text": "The source writes the endpoint expressions as (3/2) P_A V_A and (3/2) P_B V_B. It takes final minus initial: delta U = (3/2)(8 times 10 cubed times 1.2 - 10 cubed times 4.2) = 8.1 times 10 cubed J. Since the answer field already includes times 10 cubed J, the recording enters 8.1."
+        }
+      ]
+    },
+    "reason": "All4complete unchanged turbo outputs read. Independent English p0.999863.15spreadframes inspected plusfull90105195. All3internalcuts source-silence. Frame-cited notes preserve displayed examples and substitution with no independent validation or replacement physics."
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "noChoiceMade": true,
+    "summary": "These notes preserve the examples, symbols and numerical substitution shown by the recording. They do not independently validate its physics assumptions or replace the unchanged source audio text.",
+    "statements": [
+      {
+        "second": 90,
+        "text": "For the first example, the recording labels the endpoint pressures P_A and P_B and volumes V_A and V_B, and writes T proportional to PV. It selects the option that internal energy may increase, decrease or remain constant because endpoint products are not given numerically."
+      },
+      {
+        "second": 105,
+        "text": "The second example is explicitly a monoatomic gas. The displayed table gives P_A = 1.0 times 10 cubed Pa, P_B = 8.0 times 10 cubed Pa, V_A = 4.2 cubic metres and V_B = 1.2 cubic metres. This process runs from A to B."
+      },
+      {
+        "second": 195,
+        "text": "The source writes the endpoint expressions as (3/2) P_A V_A and (3/2) P_B V_B. It takes final minus initial: delta U = (3/2)(8 times 10 cubed times 1.2 - 10 cubed times 4.2) = 8.1 times 10 cubed J. Since the answer field already includes times 10 cubed J, the recording enters 8.1."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "492684f2352ea6b9bb361f525d04feeb3e05264e3b19cf9fb1e1abdf63550ff8"
+  }
+}

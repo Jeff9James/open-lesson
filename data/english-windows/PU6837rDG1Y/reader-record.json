@@ -1,0 +1,107 @@
+{
+  "id": "PU6837rDG1Y",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:vector-algebra-ncert-new/x6f66cbee9a2f805b:basic-concepts-of-vectors/v/vector-representations-example-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/PU6837rDG1Y.mp4/PU6837rDG1Y.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-23T15:31:18.038559+00:00",
+  "audioDuration": 124.8,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59710,
+      "text": "Which of the following can represent a vector? A vector is something that has both a magnitude and a direction. Let's see which one of these could represent something that has a magnitude and a direction. The first choice right over here is the number 5. 5 could represent a magnitude. You could say essentially how large something is. That's all the information has. It doesn't say 5 in a certain direction. This one by itself would not be or it couldn't represent a vector. You need to specify a direction as well. The angle measure 5 degrees. Well the angle measure 5 degrees could represent a direction. If you say it's 5 degrees. Let's say that's the positive x-axis. That's the positive y-axis. If you said it's 5 degrees relative to the positive x-axis. If you said something like this. So if you had 5 degrees over there. That would be specifying a direction. But it's not giving us a magnitude. It's not saying how far in that direction or how large in that direction. An angle measure of 5 degrees. You're giving us a direction but no magnitude. Let's just cross these out. The point is"
+    },
+    {
+      "startTime": 59710,
+      "endTime": 124800,
+      "text": "5, 5. Now this is interesting if we say that the point is the end point of a vector that starts at the origin. So let's draw that out. That's the positive x-axis, positive y-axis. This is 1, 2, 3, 4, 5 in the horizontal direction. 1, 2, 3, 4, 5 in the positive vertical direction. The 0.5, 5 is going to be right over there. If you said that this represents the head of a vector whose tail is at the origin, the vector would look something like this. Now you're giving both a magnitude and a direction. What's the magnitude? What's the distance between the origin and this point right over here? You could solve using the Pythagorean theorem and the direction, it's this general direction. This could specify a magnitude and a direction. This could represent a vector. The outcome of 5 plus 5, obviously that's just 10. That's just a number. For the same reason, this first choice, if I just have a number, that could be a magnitude, but we don't have a direction as well. This could not represent and that one could not represent a vector."
+    }
+  ],
+  "manifestSha256": "0cd4c63fb1f89d586dd4bbc3de94c52e8c41b95f0c61d35b1ff88f158620e6fc",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "ccef0f0f6d85e33474fad2d32b7241e1f35521bcce7e9b76f52d69c9db14cb01",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "211466942af5caa2521e6d3c70deff60037839dc275b5d1601e424b5b48db984",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "7b8adc1b5d751cf74c4eaf5791930f22afa851d631f8c8724a10877b75d67073"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "0a931b72f27a8895fb3c5d36de37c987bccddd1d300ff31426237546639cb119",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "ffe2f502290fc7997228e546e84216e43ada5d0875d36936154343d58c3a4103"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "PU6837rDG1Y",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/PU6837rDG1Y.mp4/PU6837rDG1Y.mp4",
+    "sourceVideoSha256": "fb949ceb10124b105f0ea27b4163b9167e96f711b38d8d0964a248d2829cfc3b",
+    "checkedAt": "2026-11-23T15:31:18.034122+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "211466942af5caa2521e6d3c70deff60037839dc275b5d1601e424b5b48db984",
+      "local-chunk-001.json": "0a931b72f27a8895fb3c5d36de37c987bccddd1d300ff31426237546639cb119"
+    },
+    "retainedTextSha256": "bc99df72645dd79a73d932491c2449955d409584d9fd2a9fa771d445d6d6234e",
+    "frames": [
+      {
+        "second": 5,
+        "file": "review-5.png",
+        "sha256": "1b3c7c80276f0dcd9985f521b419e71f7e4298ea5f0c0f6bfd79cf37bc562cda"
+      },
+      {
+        "second": 35,
+        "file": "review-35.png",
+        "sha256": "9ecce2e349cab74f4cb3cc5c9b4a1d289542af145b88e07210a2fe47546afb76"
+      },
+      {
+        "second": 65,
+        "file": "review-65.png",
+        "sha256": "8ea7909bbbc56f10a10f131909b7096ffbd8a77cfa2492ffe2738c6db0c12757"
+      },
+      {
+        "second": 100,
+        "file": "review-100.png",
+        "sha256": "6f9d9fdbdf0404391b4a307e2ded7c7cb7e6fe83272271ef39d2e82a2eed446c"
+      },
+      {
+        "second": 122,
+        "file": "review-122.png",
+        "sha256": "2eb8617e64a6c3c57b8f2841bd36593ca1039a0121e416f7ccbf0f1c0dc93c51"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 100,
+        "text": "The source board gives the point as (5, 5), not the decimal 0.5. The green arrow starts at the origin and ends at that point, with 5 marked on each positive axis. The listed angle is 5\u00b0; the number-only choices are 5 and the outcome of 5 + 5. This is a separate check of the displayed coordinates and notation, not a change to the generated words."
+      }
+    ],
+    "reason": "Read both complete selected English decoder outputs and inspected source frames at five spread timestamps plus enlarged100second frame. Preserve window boundary after the point is and the coordinate misrecognition unchanged. Only separate source-board notation check clarifies the displayed ordered pair."
+  },
+  "boardCorrections": [
+    {
+      "second": 100,
+      "text": "The source board gives the point as (5, 5), not the decimal 0.5. The green arrow starts at the origin and ends at that point, with 5 marked on each positive axis. The listed angle is 5\u00b0; the number-only choices are 5 and the outcome of 5 + 5. This is a separate check of the displayed coordinates and notation, not a change to the generated words."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "bc99df72645dd79a73d932491c2449955d409584d9fd2a9fa771d445d6d6234e"
+  }
+}

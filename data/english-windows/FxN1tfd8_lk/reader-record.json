@@ -1,0 +1,147 @@
+{
+  "id": "FxN1tfd8_lk",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/archived-high-school-biology-do-not-use/ask-a-biologist-high-school/ask-a-biologist-tutorial-high-school/v/have-a-question-about-biology",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/FxN1tfd8_lk.mp4/FxN1tfd8_lk.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T11:00:10.105136+00:00",
+  "audioDuration": 32.8098125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 32810,
+      "text": "Do you have a burning question about biology? Well, if you do, I don't blame you. It's a pretty cool topic. And right now, just between today, Thursday, July 30th, and Sunday, August the 2nd, you can get your questions answered directly by a biology expert, meaning myself, here on Khan Academy. All you have to do is leave your question in a comment below this video, and I'll get back to you as soon as I can within a week at the longest. Thanks for being interested and looking forward to hearing your questions."
+    }
+  ],
+  "manifestSha256": "817a3223c58ea5240d1a207189041f3358045b26cdee8a44e86c037ec086196c",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "a15b1f8ce160ccfcbd1b77511ad2ab2eaaae0ff1d472a48f8a1b73d4c6a76515",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "b3945970995806fefff27004e58ba69d98d20b24399d75524e27113a217cea8a",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "a15b1f8ce160ccfcbd1b77511ad2ab2eaaae0ff1d472a48f8a1b73d4c6a76515",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "FxN1tfd8_lk",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/FxN1tfd8_lk.mp4/FxN1tfd8_lk.mp4",
+    "sourceVideoSha256": "5126df4d25cc785a8c3cfb33e021a808d2cf60617589fb9d4dc8bf41ffb99974",
+    "checkedAt": "2026-11-28T11:00:10.105136+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "b3945970995806fefff27004e58ba69d98d20b24399d75524e27113a217cea8a"
+    },
+    "retainedTextSha256": "d0e1c2d8cdc4803fddbac647d23fb289bd4a63a325fd1165567e5b4c38e09131",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "d8ee87f153c1cbaf58df3543aed6fc0693dc0d61203db6363428ae93d05750ce"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "73c325be5b7ecb2f944809c5ebc0aa6bc4f0e81fb32d7c1e8955b2eddcf6affb"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "e11329c40de2c4fc7bc8fe7488cf79f9205b1062cf13cfb03dfc938bd0a704ec"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "e1813c6b884654f680e13706a99e223685313fb4147683aaee93e44fb8ddda5c"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "7ca12346fd3009211fdb1fd8870ceca4fa5a1f3a58c76733e4e52400f674726f"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "c9dabee18756f8c2477aef22a85871d1934ab86fb1a87acdbdd505bebd3393cd"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "a7b818f510757782de49570574943aed228afa2953229d63efee4657de78aa1c"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "e3e5d9a0b902f592cca3d7171fbbb086a15e252dae818896513b4e97a3ef5962"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "f6e1c9bbfa26d6d51aff9f83095c4f891d81a759139cf93481effb2173849d23"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "27477464a2f3e36f8a7c4a5312a6cb14f9d4313b414bc1bd90c4290ea7b95414"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "dd9e53e8ead076e0e2381bb34388eacb5b2059d04c5e0bf5a96c9d7564575b11"
+      }
+    ],
+    "sourceConflictNote": {
+      "noChoiceMade": true,
+      "attributionOnly": true,
+      "summary": "Archive context, separate from the original recording: this is an archived question invitation, not a current offer to answer new questions. The July 30 through August 2 submission window and one-week reply promise belong to the original recording.",
+      "statements": [
+        {
+          "second": 9,
+          "text": "The recording names a Thursday July 30 through Sunday August 2 question window and promises replies within one week. This is historical wording, not a current schedule."
+        },
+        {
+          "second": 30,
+          "text": "Khan Academy labels this lesson Ask a biologist (archived questions). Source: https://www.khanacademy.org/science/archived-high-school-biology-do-not-use/ask-a-biologist-high-school/ask-a-biologist-tutorial-high-school/v/have-a-question-about-biology"
+        }
+      ]
+    },
+    "reason": "Full 32.810-second source audio independently rendered and compared against complete unchanged turbo window. Every spoken word matches. Eleven source frames inspected showing biology-themed drawings developing on a black background. No math, technical-term or text repairs. This is an archived invitation, not an active question submission service; separate attributed archive-context note preserves that distinction. First-choice decoder, no alternative needed."
+  },
+  "sourceConflictNote": {
+    "noChoiceMade": true,
+    "attributionOnly": true,
+    "summary": "Archive context, separate from the original recording: this is an archived question invitation, not a current offer to answer new questions. The July 30 through August 2 submission window and one-week reply promise belong to the original recording.",
+    "statements": [
+      {
+        "second": 9,
+        "text": "The recording names a Thursday July 30 through Sunday August 2 question window and promises replies within one week. This is historical wording, not a current schedule."
+      },
+      {
+        "second": 30,
+        "text": "Khan Academy labels this lesson Ask a biologist (archived questions). Source: https://www.khanacademy.org/science/archived-high-school-biology-do-not-use/ask-a-biologist-high-school/ask-a-biologist-tutorial-high-school/v/have-a-question-about-biology"
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "d0e1c2d8cdc4803fddbac647d23fb289bd4a63a325fd1165567e5b4c38e09131"
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "id": "s6mT-023vOQ",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:probability-ncert-new/x6f66cbee9a2f805b:bayes-theorem-proofs/v/bayes-theorem-proving-independence",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/s6mT-023vOQ.mp4/s6mT-023vOQ.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T06:58:00.793467+00:00",
+  "audioDuration": 317.1149375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 29335,
+      "text": "A few videos ago, we solved this problem. Let's try this again. An urn contains 5 red and 5 black balls. A ball is drawn at random, the color is noted, and is returned to the urn. Moreover, 2 additional balls of the color drawn are put in the urn, and then a ball is drawn at random. What is the probability that the second ball is red? Pause the video, try this again. Okay, let's do this using the tree diagram approach. We start, and we pick one of these balls. We can either pick the red ball, or we can pick the black ball."
+    },
+    {
+      "startTime": 29335,
+      "endTime": 59796,
+      "text": "If we pick the red ball, we place it back with two additional red balls. And if we pick the black ball, we place it back and put two additional black balls in this. Then we pick another ball. This could be either red or black. Here as well, it could be either red or black. Now, the question is, what is the probability that this second ball is red? Let's put in the probabilities. We have five red and five black balls. This means picking either a red ball or a black ball are equally likely events. This is half and this is half."
+    },
+    {
+      "startTime": 59796,
+      "endTime": 88524,
+      "text": "Suppose you pick the red ball, we place it back with two additional red balls. So now picking another red ball, that's going to be 7/12, 12 total and 7 red. So that's going to be 7/12. And picking a black ball, that's going to be 5/12. But if you pick the black ball in the first draw, now we have 7 black and 5 red balls. So the probability of picking a red ball here becomes 5/12. The probability of picking a black ball becomes 7/12."
+    },
+    {
+      "startTime": 88524,
+      "endTime": 120264,
+      "text": "We have to figure out the probability that this second ball is red. This means we'll use the total probability theorem. So the probability of red is going to be the sum of probabilities of both of these branches. So probability of red is going to be half times 7 by 12 plus half times 5 by 12. Let's simplify this. This is half times 7 plus 5, that's 12 by 12. So that's going to be half times 1. That's going to be half. And this is what we noted earlier as well. The probability of picking a red ball in the first draw was half 50%."
+    },
+    {
+      "startTime": 120264,
+      "endTime": 151095,
+      "text": "In the second draw as well, the probability of drawing a red ball remains half. Now pause the video, think about why this must be the case. Okay, now let's dive deeper. Here's another problem. An urn contains m white and n black balls. A ball is drawn at random and is put back into the urn along with k additional balls of the same color as that of the ball drawn. A ball is again drawn at random. Show that the probability of drawing a white ball now does not depend on K."
+    },
+    {
+      "startTime": 151095,
+      "endTime": 180082,
+      "text": "which means it does not depend on how many additional balls we've put back to this urn. This means we're now deriving the result that we got in the previous example. So pause the video, try this on your own. Okay, let's do this together. We start and we pick a ball. It could either be white or black. So if it's white, we put k additional white balls. If it's black, we put in k additional black balls. And then we draw again. The second draw could also be."
+    },
+    {
+      "startTime": 180082,
+      "endTime": 210361,
+      "text": "either white or black. We're concerned about the probability of white. So let's just write white here. Now let's put in the probabilities. If we have M white and N black balls, this means probability of white is going to be M by total. This means it's M by M plus N. The probability of drawing a black ball is going to be N by M plus N. So these are the two probabilities. Now let's talk about these probabilities. If we picked white in the first draw, we put back K additional white balls."
+    },
+    {
+      "startTime": 210361,
+      "endTime": 240031,
+      "text": "Now, the total number of balls increase by k, so that's m + n + k. And the total number of white balls increase by k as well, so that's m + k. So the probability of drawing a white ball here is going to be m + k, that's our new number of white balls, divided by m + n + k, our new number of total balls. What's the probability here? If you draw a black ball, the total number of balls will be m + n + k, but the total number of white balls remain the same, that's just m."
+    },
+    {
+      "startTime": 240031,
+      "endTime": 269002,
+      "text": "So the probability here is going to be m by m plus n plus k. Now let's use the total probability theorem. Finding the probability of white means finding the probability of both of these branches and then adding them. That's going to be m by m plus n times m plus k by m plus n plus k plus n by m plus n times m by m plus n plus k. Let's simplify this. What can we take common? We have m and then we have m plus n plus k."
+    },
+    {
+      "startTime": 269002,
+      "endTime": 300547,
+      "text": "So let's take m by m plus n plus k common. What are we left with? This has m plus k divided by m plus n, and this has just n divided by m plus n. We have the same denominator, so the numerator adds up. That's m plus n plus k divided by m plus n, and here we have m by m plus n plus k outside the bracket. Interestingly, these two terms cancel out, which happen to have k in them. So this cancels out with this. What we are left with is just m by m + n."
+    },
+    {
+      "startTime": 300547,
+      "endTime": 317115,
+      "text": "And this is the probability of drawing the white ball in the second attempt. But this is also the probability of drawing the white ball in the first attempt. That was m by m plus n all along. And hence we have proved that in this setup, the probability of drawing a white ball does not depend on k."
+    }
+  ],
+  "manifestSha256": "abae44195db0895ae7a14b61f509d523bb4a29e6f50354b76618f878ab4b4ecd",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "bf3d34a2b20b39b9e79606644d4a5f008513fc4e0139db8ed0d7edf2c9bc96f1",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "55ada8c30d174dd90e10582aa1012b49877da50d33d310367510c0f9ce22d2bb",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "63a2e4322846a50952d0a2c69d31a9186e674664d6afe27cdcc38eb01788a43f"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "b434eed26c41929acdb818918dd115464c1266b559991323241bb5c8d4787498",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "86cf741d35865aa4ebb488d1aef9be1b4d8cc9bfce8e2b9153e1e89c00d0a7f1"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "ad4b07de19393ce38fde84166e3e1396387ffa49dbeb5033e8a5620c35f27b2d",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "64e2ada1f6738a7775dd4dfc0bc2c1958c4d80874012d9f086d3293e5c68edd9"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "59744450b10634a127752cc4c8c595d4b9c4b85814a8aa76c809397ca4e7d0d2",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "3cca0fd529e148f43261a6e57aed9a2ceacf3628e51b07f12b123cce5d6905f0"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "cefdcbc4073a95d47bce618ac822f14e9c627fdd5b4f28ea6ec9205f090d51b6",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "68918043f49d2f88ff6b98924a1add642a705fac8a11b5b2c30b94307084ab9e"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "0f82b36dea491f427679b52a35cc1d0cfa439fb95671cc0f34dfe5928b89aab4",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "64e1dfef479e28908f9d497f1857295e87a20931c2c8b6161321af72dfdf9711"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "96522b1a158493d3d256df9a82d1e75132f1f2653e107777cb37904c0a212def",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "b2d3d23339e63f30ea5a7aed0b3bfdba05d0e1d74f46446e7eb97fbdd1ea99be"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "6b5416a75ba121799dac00caad1499463a62dab85225a3a7ab757d4ad126837f",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "e2a8075e1b10b709c042595e20260e8dce3b961b779e743e57b0e21f5b2b919c"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "14e3b86af094855ca922405b9cbf01dd8fb16127b6123a872c4592b29c8f1fbf",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "cf17b34c47134ad2de6aad977491d5bc79e83d72d442e3aab00032f2e0c6a4ca"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "0b0c868dfabe910a74d37b5067d3c1a433dda82ea04dda0414db1ca188bc6f1d",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "ea0788c5cdc01741b56b69fbf458ebc12b59a8d5505bf11661fc03b1a9ce12ec"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "18105e262cd94d2f4a0003930d203f986be9b8af45b418d73d63cfb19acc32be",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "2d6e49c3c98e63bbde2d46fd2088ddbe65e0ea3f8c7a48ef891e945e740c8145"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "s6mT-023vOQ",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/s6mT-023vOQ.mp4/s6mT-023vOQ.mp4",
+    "sourceVideoSha256": "a504e3d0d1df9f7d7ec97be1257eb41554b2a5a1a8d8241d895398e7772f5a39",
+    "checkedAt": "2026-11-24T06:58:00.782827+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "55ada8c30d174dd90e10582aa1012b49877da50d33d310367510c0f9ce22d2bb",
+      "local-chunk-001.json": "b434eed26c41929acdb818918dd115464c1266b559991323241bb5c8d4787498",
+      "local-chunk-002.json": "ad4b07de19393ce38fde84166e3e1396387ffa49dbeb5033e8a5620c35f27b2d",
+      "local-chunk-003.json": "59744450b10634a127752cc4c8c595d4b9c4b85814a8aa76c809397ca4e7d0d2",
+      "local-chunk-004.json": "cefdcbc4073a95d47bce618ac822f14e9c627fdd5b4f28ea6ec9205f090d51b6",
+      "local-chunk-005.json": "0f82b36dea491f427679b52a35cc1d0cfa439fb95671cc0f34dfe5928b89aab4",
+      "local-chunk-006.json": "96522b1a158493d3d256df9a82d1e75132f1f2653e107777cb37904c0a212def",
+      "local-chunk-007.json": "6b5416a75ba121799dac00caad1499463a62dab85225a3a7ab757d4ad126837f",
+      "local-chunk-008.json": "14e3b86af094855ca922405b9cbf01dd8fb16127b6123a872c4592b29c8f1fbf",
+      "local-chunk-009.json": "0b0c868dfabe910a74d37b5067d3c1a433dda82ea04dda0414db1ca188bc6f1d",
+      "local-chunk-010.json": "18105e262cd94d2f4a0003930d203f986be9b8af45b418d73d63cfb19acc32be"
+    },
+    "retainedTextSha256": "8d9e3c4011f9388a8f8a3487e80974754a4b43b422dc097c3316f57fbdcd88b5",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "b557e7d1f41ebd91d99d27c8a24bb91bc4773d588c860efecc813a34f2af627c"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "7e551e3b2b7c6ad83051a5702fb917369f6c6429be47821473183454ce7dc5e4"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "6a56d9bb5670b6880ae889044082104fd493fe2e63e6a179b51907ff2a2ad027"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "de331103b6b3594cabca36f14b53616062a5e7847f97227d572531bbedaca647"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "9a32c2b0132aa23bcbc6096bf95c0f101e0386dfa81f9b626a7f7afdf5ecc4b8"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "f0554b1c0cdd49010454d0f3f82c0a06b90832b3fc4df14da34a4e54982ae690"
+      },
+      {
+        "second": 316,
+        "file": "review-316.png",
+        "sha256": "032c28a13eff7f527ee425f86381fedd64f506d579f496fc5a0af15681f8d85e"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 120,
+        "text": "The board labels both first-draw branches 1/2. After red, the second-draw branches are 5/12 to black and 7/12 to red. After black, they are 5/12 to red and 7/12 to black. The displayed calculation is P(Red) = (1/2 \u00d7 7/12) + (1/2 \u00d7 5/12) = 1/2 \u00d7 1 = 1/2. This note preserves the visible branch labels and fraction grouping separately from the raw generated words."
+      },
+      {
+        "second": 316,
+        "text": "The general board has first-draw probabilities m/(m + n) and n/(m + n). The branches to second-draw white are (m + k)/(m + n + k) after white and m/(m + n + k) after black. Its sum is [m/(m + n)] \u00d7 [(m + k)/(m + n + k)] + [n/(m + n)] \u00d7 [m/(m + n + k)]. The displayed factoring is [m/(m + n + k)] \u00d7 [(m + k)/(m + n) + n/(m + n)], then [m/(m + n + k)] \u00d7 [(m + k + n)/(m + n)], ending at m/(m + n). Parentheses in this note make the visible fraction bars explicit; raw recognition remains unchanged."
+      }
+    ],
+    "reason": "Read all eleven complete English outputs covering317.1149375seconds. Full opening independently checked as English. Inspected seven spread frames and full120/316sec boards. Separate notes record branch labels and fraction grouping; raw recognition unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 120,
+      "text": "The board labels both first-draw branches 1/2. After red, the second-draw branches are 5/12 to black and 7/12 to red. After black, they are 5/12 to red and 7/12 to black. The displayed calculation is P(Red) = (1/2 \u00d7 7/12) + (1/2 \u00d7 5/12) = 1/2 \u00d7 1 = 1/2. This note preserves the visible branch labels and fraction grouping separately from the raw generated words."
+    },
+    {
+      "second": 316,
+      "text": "The general board has first-draw probabilities m/(m + n) and n/(m + n). The branches to second-draw white are (m + k)/(m + n + k) after white and m/(m + n + k) after black. Its sum is [m/(m + n)] \u00d7 [(m + k)/(m + n + k)] + [n/(m + n)] \u00d7 [m/(m + n + k)]. The displayed factoring is [m/(m + n + k)] \u00d7 [(m + k)/(m + n) + n/(m + n)], then [m/(m + n + k)] \u00d7 [(m + k + n)/(m + n)], ending at m/(m + n). Parentheses in this note make the visible fraction bars explicit; raw recognition remains unchanged."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "8d9e3c4011f9388a8f8a3487e80974754a4b43b422dc097c3316f57fbdcd88b5"
+  }
+}

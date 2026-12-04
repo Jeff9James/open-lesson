@@ -1,0 +1,335 @@
+{
+  "id": "Pgbqz8Xd1sg",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/mh-class-7-science-revision-course/x16e69e7a3344a1ee:week-4/x16e69e7a3344a1ee:untitled-326/v/magnetic-needle",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/Pgbqz8Xd1sg.mp4/Pgbqz8Xd1sg.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T18:28:06.905562+00:00",
+  "audioDuration": 145.0550625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60016,
+      "text": "In this video, we'll take a thin metallic needle, mark one end with a piece of paper. Next what we do is we take a permanent magnet, make the north pole face downwards and stroke this metallic needle with this magnet. Notice we're making those strokes in the direction away from the piece of paper. Let's see what happens. When we do this, this metallic needle turns into a magnet in itself. Now what we do is we place it into a styrofoam piece and allow it to float in water. Now when it's allowed to float in water, it becomes like a magnetic compass because a magnetic compass is actually a freely suspended magnet. You can see I've placed a magnetic compass in the corner just as a reference. You'll notice that this needle also aligns itself in the north-south direction, just like the magnetic compass. Which end is the north pole? Of course, the end that points towards the north is the North Pole of"
+    },
+    {
+      "startTime": 60016,
+      "endTime": 120291,
+      "text": "this pin as well. Okay, if you remember we were making strokes with the north pole of the permanent magnet away from the paper piece. You'll notice that the point where we start the stroke becomes the north pole and the other end obviously the south pole. Even if we disturb the position of this needle it will come back and align itself in the north-south direction. Okay, what if we do something different and we do the opposite of what we had done? Like what if we took the north pole of this permanent magnet and began stroking towards the paper piece? Last time it was away from the paper piece, this time we're doing it towards the paper piece. Can you guess which end would be the north pole now? Yes, you guessed it right. The end where we're starting the stroke from should be the north pole now. Right? Let me mark that. Yeah. Now if we continue the experiment and place it back in the water,"
+    },
+    {
+      "startTime": 120291,
+      "endTime": 145055,
+      "text": "what do you expect? Right? You, of course, you expect that the north pole gets aligned in the north direction. Let's see if that happens. There you go, there you go, there you go. Yes, it happens again. So this confirms that the magnetic needle will align itself in the north-south direction, and the point where we start stroking the magnet becomes the north pole."
+    }
+  ],
+  "manifestSha256": "aa63fe15b506850d46cf574fb182e4d158b85d503bb6dade494709d8273ec4ca",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "8d5ecc0240322c5375d9df08d6493fa56f7db841ce99337f7fbcf8de227df97c",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "e4f54caab0bd2b1b61d7acb91db4bd236ea8e0be545abc21142307c3f777a022",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "b12f4787f624bf226543816fe31312033260583bba538159adf08ed96469a74f",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "1ca1cdb0a826704ceec76870dcb55994105a420860375fc9dd1afd4c24139530",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "29d87e87fe09802f20f42aaa3e0d25ad133fa122c61748fb34cab916e522c9ba",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-002.json",
+        "rawSha256": "385fe37830b64b48ca5572bd226ad90cf1666c63492843b20bc696095d9604cf",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "73314bb491e7461bc6deaca854ccea69036955ca141746f15e6d7941429fdda6",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "Pgbqz8Xd1sg",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/Pgbqz8Xd1sg.mp4/Pgbqz8Xd1sg.mp4",
+    "sourceVideoSha256": "5713c2eccfcb2d12588936f517296e608cbd7a804809ef1d732c274a6477a2fd",
+    "checkedAt": "2026-11-28T18:28:06.905562+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "e4f54caab0bd2b1b61d7acb91db4bd236ea8e0be545abc21142307c3f777a022",
+      "turbo-chunk-001.json": "1ca1cdb0a826704ceec76870dcb55994105a420860375fc9dd1afd4c24139530",
+      "turbo-chunk-002.json": "385fe37830b64b48ca5572bd226ad90cf1666c63492843b20bc696095d9604cf"
+    },
+    "retainedTextSha256": "46a52c6942ce3ab68ba1240d77896221cfd4f009309cbd02914522a9320bac27",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "2de449314a8a8ec48be85482f3527bba53ded062679f393d3050f6ef8933cb8a"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "d80e47ce979b33a66b1994edca66358b1107fc5e6b6f0722658270bc1252a98f"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "9fb10145f7d012f0bb8c1283975ab1c4b204945d9170a71a6fd35d5126de61a7"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "43ef0efc92364fe67c37528a764406b5ebbba771ff2d0bfaf0bf4abf2c8345f9"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "38406eeb1cfc9951ef970101de4419efa7fe58e4d27517c3f4f65fb7538bdaa2"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "9e4ed7f983d8c3dcb841d9b31ff86817e88c22a31df9033ad2ab261f53557f7f"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "96fc76d945700e5da737a7ad0171a752ad69a09aa5dc09867964e1d1f10fd8ed"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "732dc553864e0a8a54b18d53a16618573edbf9e9e6d8e66ed2ec92e223c60818"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "e090a0a8e32a21eb52adc6b5d1aca9d1af6eaa1f80ff0f04f45d1f46cff133c5"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "03c84a161571704fd0d92098820ccdcd8c9a7f6d3cee753606f77839d8ce434c"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "ffe2c4339d8cc0f25ed4545d1771b0a203a4c236887979c13d72192fa9e3016e"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "f3d24b4d61d5b20a0a29d7b47d1df5ca3e0a0ac399d587a82172f4f102f60008"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "30fbd568992c887cf3afa6c54cd93170abd0fc61b8220e402bfa2be63da5ff98"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "17b7e4672ef2a6b7e168511e6fc8484f7254de415627cc4f4b31b1cdffc122b5"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "03022dc5e3f23ef61e501dd06da99519516f71506026db2414859e702c6edc9c"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "56176be0b3e9d0523ab118d219e854f39872b78222bcdb72d20b5be2a87c5bb7"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "ef441e711908bd5234807ed9e392a007e5359fde06cf0eac4f55f1e2753e1f8b"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "3780c4d05486f5ec8c3de1dd0d444a3e582a3f15f62b16eb3ea15845b38a9e80"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "fee6b3683c81bd316581e1d81ce4224b146f247004f6aec5f0fe8757a437ec81"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "86a49949f390eff71913a68fbbd7ccc19890a89a14d175c212db944ce025031d"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "2db23ece7acba55dbf9ba6c68a0464d14bfc3024c427e88d9ea85277b737bf0f"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "7a29167c9dbfcf082e6cb2618bdd9559d58da7c24062be3ef98b18e3c0979e1f"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "6cc83761f648babed476fdeddb147cd9df26a23571d580f8a4fe4e41b0eadf9f"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "7b4bf0dcf94f54b478da81fd4380343086741ff1d3ad5de5d371468559b22a56"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "4077351aeeab39adc1530f71db4c611224f54e578196de84ed9e6ad5af092f66"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "3c622ebc637a013eb4ce4c7f4fc719e76085631a9eed020daac8873ed9de0b53"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "456f221de53b5980e30f703f49c35e002120e4f0beefd3e4db62c677cc32294d"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "464100dbeccf19738657894f3d57f1d708a6cf40e8332d4bbfa6879ee647486f"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "db53ea7d16d0db5d3faa79c96633474e5ea72f3aa22268472b5f69dcec86b773"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "413cf3ee4794614beba475a1814ddce4d08eaeae9cedff7fcbcbcc7e8db7af19"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "bf0d291a151da59ac9bffe5646da21b0df99540cae0797ef34f857a3cf80a05c"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "907f16f4e5ce137e9cdb38c3c6d8d473950708354aaf5196f73332ec38288434"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "b0fad6e289a5a3b5137f0ba689d30334d29b49e300962fd8aef237d5ad09d43b"
+      },
+      {
+        "second": 99,
+        "file": "review-099.png",
+        "sha256": "f8a7c52e4e5f1774ed9f81f1b0fa24e2936b58b5a87ff5770ee1eb2d6f580229"
+      },
+      {
+        "second": 102,
+        "file": "review-102.png",
+        "sha256": "31f79989ddee35e75b0ee62d46495db0e77c85250976fea6607ea00e98b67d63"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "6f61d077b50b724ac05d495f8ea6f273ec9c0dbdbdf2167ac3c73aa1053468cd"
+      },
+      {
+        "second": 108,
+        "file": "review-108.png",
+        "sha256": "fc271476436b22af91e6a3c9b618ad539441f9f734c39ecce33f76a6488e577d"
+      },
+      {
+        "second": 111,
+        "file": "review-111.png",
+        "sha256": "017505ead59145d5da958501166e06065f4fcf683794577d21f3d2b6c7122a99"
+      },
+      {
+        "second": 114,
+        "file": "review-114.png",
+        "sha256": "a4cc39f2f5b0d48dc4d4742ea63a282e320afc5f2f9f3e19c2f6146e8156f945"
+      },
+      {
+        "second": 117,
+        "file": "review-117.png",
+        "sha256": "5bab1aa8e70ecd4ffb15f9402bf165f616a70558d95c10901202973be22c45d9"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "627022176e9d9f21a5ce6dfc49c698c5ff6b28c45a6c7e1d713197b09324cc5e"
+      },
+      {
+        "second": 123,
+        "file": "review-123.png",
+        "sha256": "d2f87cc24a491d4518dd94adf514bd4dcad777a40e76067de9e1052916d8c065"
+      },
+      {
+        "second": 126,
+        "file": "review-126.png",
+        "sha256": "ec35dddcd143e9bc6eb8fa69ae01c1c0d88ce1ccc234d0c80da0ee776208e28f"
+      },
+      {
+        "second": 129,
+        "file": "review-129.png",
+        "sha256": "b0a4af8a7381527f2aff82d7ab43a44eb63f0b357fefaabda4330430d05de21d"
+      },
+      {
+        "second": 132,
+        "file": "review-132.png",
+        "sha256": "d7ef4916fb34450d6512846ab9cca7198c967f8a936e3a387269e20209a468b4"
+      },
+      {
+        "second": 135,
+        "file": "review-135.png",
+        "sha256": "0775e2db561bb7829391a666f9c1258d73d389d6e25d4d9fa143225b6afeb19e"
+      },
+      {
+        "second": 138,
+        "file": "review-138.png",
+        "sha256": "088240592b005077f6c19d58622d02ac7b15de912da2f0afd82ba937a9f5a3ae"
+      },
+      {
+        "second": 141,
+        "file": "review-141.png",
+        "sha256": "eaf3c706e08943750ffe64e7a16c873594604b306a6fe5fe4659e6ef3a4bb67a"
+      },
+      {
+        "second": 144,
+        "file": "review-144.png",
+        "sha256": "c3a380623c315b2ff163354b1bdd55a31751d8d8386a05f38f36aa9d0e978566"
+      }
+    ],
+    "reason": "Full 145.055-second source audio independently rendered and compared with three complete unchanged turbo windows. All spoken instructions, north/south labels and terms match. Forty-nine source frames inspected showing stroke direction, north side facing down, floating needle and compass reference, first north/south alignment, reversed strokes and final alignment. Conclusion is kept within the demonstrated north-pole stroke setup; no scientific repairs or text patches. First-choice decoder, no alternative needed."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "46a52c6942ce3ab68ba1240d77896221cfd4f009309cbd02914522a9320bac27"
+  }
+}

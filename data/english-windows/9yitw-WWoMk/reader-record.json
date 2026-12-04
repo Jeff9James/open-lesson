@@ -1,0 +1,226 @@
+{
+  "id": "9yitw-WWoMk",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/biology-essentials/x35f699f4a3703d4e:welcome/x35f699f4a3703d4e:course-intro/v/how-we-organise-life",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/9yitw-WWoMk.mp4/9yitw-WWoMk.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T12:37:11.905297+00:00",
+  "audioDuration": 88.084,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59937,
+      "text": "We have discovered more than a million living species on Earth. From the tiniest bacteria and insects to the largest whales. To study them, we need a system of organization. And that's what we will learn in this mini-course. But why study all that, you ask? Because it helps us create antibiotics, improve crop production in agriculture, conserve life, and of course, exploring the diversity of life is simply beautiful. So, if you're interested in learning how we can categorize more than a million species using an incredibly robust but ever-evolving system, let's dive right in. These two units of the mini-course cover a lot of essential topics of class 11th biology, CBSE. In the first unit, we'll explore the major system of classification, how it was evolved, a lot of examples and everything. And in the second unit, we'll dig deeper into the animal kingdom specifically."
+    },
+    {
+      "startTime": 59937,
+      "endTime": 88084,
+      "text": "And inside each unit, you will have videos, you will have questions, exercises to practice those specific topics. Then you have quizzes and unit tests that jumble all the questions to help you master the entire unit. And then eventually you can take a course challenge that'll jumble questions from both the units together to see how much you've mastered the entire course. You can identify your gaps and fill them. And that's how you can solidify your understanding of the system of classification. So if you're ready, I'll see you inside."
+    }
+  ],
+  "manifestSha256": "87f75ab8487a5523404d30283bdb56bff95d2bb3d199ed806c0b9b90861c67af",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "53e072073e14b7dd08f570a3f109477880ed545d8e4ed3d22ae88faaef60b325",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "5ffb1de697eceb25802b2b7678e7d53a6663cd7dba30afe25360fdfaadd2fea0",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "96c8d68ee8cf14a0232876328f2cb4fd0e966b83d9f4ad9d685e5cb3a3a0cb7d",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "1da7d1e1c5dda6f84bc30a468ba489ca6dafae37f30c606eb4685bc437aeb1db",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "b3620c3cec71c4b37410a4a3fad8a55a033767d3778e3c2988c32f0d5cfecf23",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "9yitw-WWoMk",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/9yitw-WWoMk.mp4/9yitw-WWoMk.mp4",
+    "sourceVideoSha256": "4738b0b57d8a14abed2943583e59b0655e3046450b42ab761f56a54f2aa2315a",
+    "checkedAt": "2026-11-28T12:37:11.905297+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "5ffb1de697eceb25802b2b7678e7d53a6663cd7dba30afe25360fdfaadd2fea0",
+      "turbo-chunk-001.json": "1da7d1e1c5dda6f84bc30a468ba489ca6dafae37f30c606eb4685bc437aeb1db"
+    },
+    "retainedTextSha256": "f98fa37ed6c390a8bddfaeb135f81bf68c79eb775553d062ed1fdbdb0a13a991",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "acde89349d8e47fce3f50bdcf95bf8cc3c6a88180b01fd8a6fe6a493d4fac9f3"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "4b0d865ac27632406ae5f5f6fdb4d8be6250cfb9c1fe4a94d25a0b51243e12e2"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "9ade1a015bda70345865ef2d83d775d372ba8808dd282a035f7e8af9e4131968"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "dba4cafb433463e235ff04234165f463d6f99c2374b5318299751f061d568807"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "39d2441f73bd39ebe70959f731d214bf791b99db4150e153cfc65e9cd87c56f6"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "69e3715c8f826fba412a23ba43af2d5cd1e879a7e26dc3c69bccf7d7d72a4f3f"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "c51dc76c3119983903ca59b4b6930a122500d124cbce5690caaf682ae716a0fd"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "a1cc7d178221338561b3003ac9f5fb55f0d3480120b6d0d7e7f7c33b0b669e93"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "1e1d42cbb5d839acd12de3b149e16eef4142d9d6f867896f30a4f75a61ed6e3d"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "f939b5abffdfa9639c95277a917a48641369e33fb1bfbd63a5ca9e1fdcc9a29f"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "b16328c13485bbe80d86277b141d599916ad053337f888a2dd5476e951da6513"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "eda0f70d4e282b9fb2ca8fafbb41d784132deab3ca2981795ef4294f461dfb9a"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "7ea6a9d4689b5fead1b521defe0f7b446879fb287bc6998e7ee4228964e1b021"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "5ab84ba4dffcbcf14fc3191d9b73e12be9a8dbc130c1a6e2310bffffda8c9638"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "14d8ae7e92cfe46241a4b72147fc1a64e698d1d137a443991d45a0f131c29675"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "c18b1a6192d3a1c3388a8118b9f3adf2f042d0d946778c43e30b6beae980c57f"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "b797bbb8a131d10869dc5d46aaaa620a97763efe33fa8f0b4cf39b5e36439220"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "c02eb0ce0a39bee62345bcced0812e5f7ad0857eae50305a332c98b7a2a7be48"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "52889e705fd654184cedaa9351451d53042e826821901143aa7b83ea734979bf"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "09ed2b5fbe12714c04892cb9ae7187adb1e7481f8bd5c5ce2f96d506abde9458"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "ffe2814530b8e76b95b3246ea0206ebb5304003a7770eff3cb528be3c34b7105"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "c80fda385a6eaa1941439d79bdf1958749f7b44b8e1126d1f626880acbede2fd"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "a2196e5db6dc529e9cdf8e932bcca96f6052831fcf1e30a2341eac42c0a72f5d"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "07c4f004fad8518bda06d6df027d579032b01d40340ff79336007e6f6d7372af"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "0bff12a706809ddf042ca497c0b128b6349765ff27733cadb288f5845e1196f5"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "0c12105729ab6f8058fcf1054f7e6f05d03c039ac211500155f9feef74fdbbda"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "700c30a6082dc34ce7986ae72876356f382a542a3c906e4861c433c302be1bd3"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "dee9ea6e236ac9ec85cd9136a75fa4d7d504ca12f66d4847e4091ce7e2e53e4a"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "6f6381464a1b64a1490893fab82292a959bd3fa87b15fb19d34012d9a9ec9dfd"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "be3f21f191fcb276b0913cf5e0a474ae69d179b0868ff709cc427fd3b3eef80f"
+      }
+    ],
+    "reason": "Full 88.084-second source audio independently rendered and compared against both complete unchanged turbo windows. Every spoken explanation and technical term matches, with conventional contraction rendering. No patches. Thirty source frames inspected showing species diversity, antibiotics, agriculture, conservation and classification/animal-kingdom course overview, exercises and course challenge. No math or safety issue. First-choice decoder, no alternative needed."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "f98fa37ed6c390a8bddfaeb135f81bf68c79eb775553d062ed1fdbdb0a13a991"
+  }
+}

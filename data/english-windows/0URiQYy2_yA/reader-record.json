@@ -1,0 +1,190 @@
+{
+  "id": "0URiQYy2_yA",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/grade-8-math-cambridge/xe0bfd77fbeddfff9:numbers/xe0bfd77fbeddfff9:properties-of-rational-numbers/v/additive-identity-of-rational-numbers-properties-of-rational-numbers",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/0URiQYy2_yA.mp4/0URiQYy2_yA.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T04:27:53.049754+00:00",
+  "audioDuration": 152.83375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 31771,
+      "text": "Hey there, you already know that when you add a positive number to a number on the number line, we move towards the right. For example, if we add 4 to 3, we get 7, which is towards the right. But when we add 0 to 3, the number doesn't move anywhere and it still stays the same. The number doesn't change. And the same applies if you add it 1 or 29 or -14 or to 0 itself."
+    },
+    {
+      "startTime": 31771,
+      "endTime": 60945,
+      "text": "All these numbers remain exactly the same as they were before. So, when 0 is added to any whole number or integer, number does not change. This is why 0 is called the additive identity. The word identity might be confusing. It basically means that it leaves the number identical. It does not change its identity. It is actually related to the number that it is affecting."
+    },
+    {
+      "startTime": 60945,
+      "endTime": 89329,
+      "text": "rather than 0 itself. Additive identity 0 doesn't change the identity of the number it is added to. But does this work for all rational numbers? Remember whole numbers and integers are also rational numbers but there are numbers which are not integers but are still rational. For example like 1 by 3. If you take 1 by 3 and try to add 0, let's try and see what happens. 1 by 3 plus 0."
+    },
+    {
+      "startTime": 89329,
+      "endTime": 122607,
+      "text": "If you take LCM, which is 3, we get 1 plus 0 by 3, that will give you 1 plus 0 is 1, so 1 by 3. So, you get back the original number 1 by 3. You can try that with any rational number, which is a fraction. For example, like 2 by 3 plus 0 gives you 2 by 3, minus 6 by 7 plus 0 gives you minus 6 by 7 for negative fractions, and 0 plus 15 by 8 will give you 15 by 8. The order of addition does not matter because addition is commutative. So, this clearly shows that when 0 is added to any rational number, the number does not change."
+    },
+    {
+      "startTime": 122607,
+      "endTime": 152834,
+      "text": "rational number maintains its identity. This means zero is an additive identity for all rational numbers. Here's a bonus question. Where in real life do you see the additive identity at work? Think about bank accounts, temperature or sports course. That makes things interesting, doesn't it? Can you think of a situation where adding zero actually matters? Take a shot. I'll see you next time."
+    }
+  ],
+  "manifestSha256": "22c1182799d0ab2ee4dd8c3c089e5fe08fa1418e244934f62139e41540b0494c",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "4aac0c9a975186d6fd1c0aa157ed907d96289393f1ffb7d1953fea1897294114",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "deec0bfab2e1fdb5da9f4e9fdb1ff04cf87cac99c8885ad906d12c9842d91ca6",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "1df9f66745bbb92f8b0d39c1de8e70a49bf1748e12f21509ad305e87cec0107d"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "c3206333ae9f2c767bd934bb261c0c7f455c0656ce34e52504fa3afc27effda8",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "d0a090f1fd2a47daa45a290d4e6b63992bb874168e29188476ec5fba62387d28"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "3256c0200f6e1f196f0ce9dc84b002c26ad81b2b072cf657d0f3d08d9b8678ce",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "4d7511e1a603e5d00239a460efd67d27fa98fd2da209036edffe5f39ababe2f5"
+      },
+      {
+        "rawFile": "medium-chunk-003.json",
+        "rawSha256": "12a01922707d949ea974a254c0602233893ec10fdceb3d5a602fd96602745dbe",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "d72a208a5d15012ebc77d6d74742b2360ceb148ac017450152b7ea348a2c3f34"
+      },
+      {
+        "rawFile": "medium-chunk-004.json",
+        "rawSha256": "f5d0fa770bedbb48be5bc28e416d8dba32607cfa35b3a6d8d9d3f02be297ab26",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "d63916923f168b61a0eff62438d2fe08ccc7639813e843214d3f33668460580e"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "experiment-medium-en-001.json",
+        "rawSha256": "c3206333ae9f2c767bd934bb261c0c7f455c0656ce34e52504fa3afc27effda8",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      },
+      {
+        "rawFile": "experiment-nocontext-notimestamps-001.json",
+        "rawSha256": "ac7cf08a5319be343d3ef50a150a520ebcd88fa3cb43f4f06d7bf22e90fe02e6",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      },
+      {
+        "rawFile": "experiment-nofallback-001.json",
+        "rawSha256": "63b33a440ef4ff305da75fdd49859e5a6f383ed6ab2cce661dabd4d1ae47d119",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      },
+      {
+        "rawFile": "experiment-small-en-001.json",
+        "rawSha256": "a714958a86197e3599258c88a761e57431d7b50536200161754eb8a7f294df1e",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      },
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "7c59d29aa541c00561ffd1ea8ee01a8267561bbfeb0dacbdec7535b9d88a01fd",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "63b33a440ef4ff305da75fdd49859e5a6f383ed6ab2cce661dabd4d1ae47d119",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "aa683c4b8ead81c508d5b8ec7858944e474bdbe3c4625cef27cbd5ba44de8daa",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      },
+      {
+        "rawFile": "retry-chunk-001.json",
+        "rawSha256": "63b33a440ef4ff305da75fdd49859e5a6f383ed6ab2cce661dabd4d1ae47d119",
+        "reason": "Earlier decoder attempt retained unused after full medium.en re-decode."
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "0URiQYy2_yA",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/0URiQYy2_yA.mp4/0URiQYy2_yA.mp4",
+    "sourceVideoSha256": "2a5c39f0f7488f38ad687b0e0b37989dd2e3a86a74f47a63a0ff756fdb7eb3a1",
+    "checkedAt": "2026-11-25T04:27:53.043407+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "deec0bfab2e1fdb5da9f4e9fdb1ff04cf87cac99c8885ad906d12c9842d91ca6",
+      "medium-chunk-001.json": "c3206333ae9f2c767bd934bb261c0c7f455c0656ce34e52504fa3afc27effda8",
+      "medium-chunk-002.json": "3256c0200f6e1f196f0ce9dc84b002c26ad81b2b072cf657d0f3d08d9b8678ce",
+      "medium-chunk-003.json": "12a01922707d949ea974a254c0602233893ec10fdceb3d5a602fd96602745dbe",
+      "medium-chunk-004.json": "f5d0fa770bedbb48be5bc28e416d8dba32607cfa35b3a6d8d9d3f02be297ab26"
+    },
+    "retainedTextSha256": "078a8741fb30c15467e4ab04e3f25f5b042da94adae034e1c9e003d2f73fe6cb",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "ec7ef0b0dfb8528fe7ead3cda7211717b422b3292a5f507f9d7c1537c142a8d9"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "96ef672e18992e13d7401212987015619a8873a6c8be7264b556e50ec8dbe6bd"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "8e04be763d9a37cd546f2d64f265fc8df76bacac344b3f47595d634fb0c17f2d"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "da0a93f1c414f56a05722210b6983994d65afcdac549f1988f563b27c2107082"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "98f21b34c2545e5631eae98d40f68da99eeb896e260c47227449605fb4c6b1ed"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "537c53a83ddb5c0c0499e3d18ba6259311677e8c3e8d66217f91bf791bc34349"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 150,
+        "text": "The source bonus question suggests bank accounts, temperature changes, or sports scores. The unchanged raw recognition says sports course; the visible source board says sports scores."
+      }
+    ],
+    "reason": "All five unchanged medium.en decoder windows read. Independent opening audio confirms English; six spread source frames inspected, including zero addition examples, identity definition, fraction arithmetic and bonus question. Earlier decoder outputs retained unused, not edited or spliced. Separate board note clarifies visible sports-scores wording without changing raw text."
+  },
+  "boardCorrections": [
+    {
+      "second": 150,
+      "text": "The source bonus question suggests bank accounts, temperature changes, or sports scores. The unchanged raw recognition says sports course; the visible source board says sports scores."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "078a8741fb30c15467e4ab04e3f25f5b042da94adae034e1c9e003d2f73fe6cb"
+  }
+}

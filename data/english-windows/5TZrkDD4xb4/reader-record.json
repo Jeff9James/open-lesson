@@ -1,0 +1,261 @@
+{
+  "id": "5TZrkDD4xb4",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:application-of-derivatives-ncert-new/x6f66cbee9a2f805b:maxima-and-minima/v/minimizing-combined-area-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/5TZrkDD4xb4.mp4/5TZrkDD4xb4.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T08:36:26.250901+00:00",
+  "audioDuration": 332.2666875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 29478,
+      "text": "Where we left off in the last video, we had come up with an expression as a function of x of our combined area based on where we make the cut. And now we just need to figure out where this hits a minimum value. And to do that, we just have to take the derivative of this business, figure out where our derivative is either undefined or zero, and then just make sure that that is a minimum value. And then we'll be all set. So let me rewrite this. So our"
+    },
+    {
+      "startTime": 29478,
+      "endTime": 57961,
+      "text": "combined area as a function of x, let me just rewrite this. So it's a little bit easier to take the derivative. So this is going to be the square root of 3 times x squared over, let's see, this is 4 times 9. This is x squared over 9. So this is going to be 4 times 9, which is 36. And then over here in blue, this is going to be plus 100 minus x squared over 16."
+    },
+    {
+      "startTime": 57961,
+      "endTime": 89782,
+      "text": "Now let's take the derivative of this. So a prime, the derivative of our combined area as a function of x is going to be equal to, well the derivative of this with respect to x is just going to be the square root of 3x over 18. The derivative of this with respect to x, well it's the derivative of something squared over 16 with respect to that something. So that's going to be that something to the first power times 2 over 16 which is just over 8."
+    },
+    {
+      "startTime": 89782,
+      "endTime": 119407,
+      "text": "And then times, we're just doing the chain rule, times the derivative of something with respect to x. The derivative of 100 minus x with respect to x is just negative 1, so times negative 1. So we'll multiply negative 1 right over here. And so we can rewrite all of that as this is going to be equal to the square root of 3 over 18x plus, let's see, I could write this as positive x over 8."
+    },
+    {
+      "startTime": 119407,
+      "endTime": 150527,
+      "text": "So I could write this as 1 over 8x, right? Because a negative 1 times a negative x is positive x over 8. And then minus 100 over 8, which is negative 12.5, minus 12.5. And we want to figure out an x that minimizes this area. So this derivative right over here is defined for any x. So we're not going to get our critical point by figuring out where the derivative is undefined. But we might get a critical point."
+    },
+    {
+      "startTime": 150527,
+      "endTime": 181084,
+      "text": "by setting this derivative equal to 0 to figure out what x values make our derivative 0. When do we have a 0 slope for our original function? And then we just have to verify that this is going to be a minimum point if we can find an x that makes this thing equal to 0. So let's try to solve for echo. So if we add 12.5 to both sides we get 12.5 is equal to"
+    },
+    {
+      "startTime": 181084,
+      "endTime": 210907,
+      "text": "If you add the x terms, you get square root of 3 over 18 plus 1 over 8x. To solve for x, divide both sides by this business. You get x is equal to 12.5 over square root of 3 over 18 plus 1 over 8. And we are done. At x equals this, our derivative is equal to 0. I shouldn't say we're done yet. We don't know whether this is a minimum point. In order to figure out whether this is a minimum point, we have to figure out And I think that's a good thing."
+    },
+    {
+      "startTime": 210907,
+      "endTime": 239978,
+      "text": "whether our function is concave upward or concave downward when x is equal to this business. And to figure that out, let's take the second derivative here. So let me rewrite the second derivative of all of this business. The second derivative, well, this was the same function as this right over here. So let me rewrite it. So a prime, the derivative of our combined area was equal to the square root of 3 over 18x plus 1."
+    },
+    {
+      "startTime": 239978,
+      "endTime": 270261,
+      "text": "over 8x minus 12.5. The second derivative is going to be the square root of 3 over 18 plus 1 over 8. So this thing right over here is greater than 0, which means we're concave upward for all x's. Concave upwards, which means for all x's. We're kind of doing a situation like this. So if we find an x where the slope is 0, it's going to be over an interval where it's concave upwards."
+    },
+    {
+      "startTime": 270261,
+      "endTime": 298405,
+      "text": "This is concave upwards for all x. So we're going to be at a minimum point. The slope is 0 right over here. This right over here will be a minimum point. So once again, this is going to be a minimum point. Now, if we actually had a 100 meter wire, this expression isn't too valuable. We'd want to get a pretty close approximation in terms of where to actually make the cut, an actual decimal number. So let's use a calculator to get that. So we..."
+    },
+    {
+      "startTime": 298405,
+      "endTime": 332267,
+      "text": "have 12.5 divided by the square root of 3 divided by 18 plus 1 divided by 8 gives us, and now we deserve our drum rule. This is 56.5. So this is approximately equal to 56.5 meters. So you make this cut roughly 56.5. I'll write roughly 56.5 meters from the left hand side. And you will minimize the combined area of both of these figures."
+    }
+  ],
+  "manifestSha256": "a9858e72d3573f29fb2aaa22bbf0aa61135f429b6ada9006286e6b0d9c586455",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "4cc7e45305a5c261ff0606535edeb1c0d87e639bdfb622981e8ea294c6a8197a",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "70c80e10aa4b3800bea67384137a572b4ca724cf5a64eef0512469b62266876a",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "663cc64bcfe71f2f44fc8fe85d89b720515fa8c2ab740c5037965d437367e592"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "86cc430dc45c9f1214941c84e1c047f635df03e3edba06458b908451895324b2",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "faae12a992e28d184543f71e9d7fd6a7bc11b35353e1c465dca7c0af26e294da"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "2804b711ca0aeb87c3ecf5a242d68dc34b8ba3d23e53b98a0beea22e6976e75a",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "0e3fefb7b9baca5b32c50ced6918c2888037f77994bda9fc0b98e2f8279c97e6"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "6b0abb3d77aa22fa1435526a473154e650e031df2943101c24789ea4aee5f9ac",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "9c3ae4aeee0064026198f12c415bb4bdfb153bea3102ad7cdd0532cc1a8b2612"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "a2340d17c1c97c1e6b39c064e8abaf1d5cff1e369651c2c4311657847cf3c515",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "8b49864b6f45ad4666bd25f95647fe00f28cd4f4cda8cf3ec6408847dea4948d"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "a716e13fd7139e6bed00cc10d987a0b330fd8451b4e472b22b9e4e239183a45b",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "b84c55c4db0eaba4cd14c9c6d78a1a50f93430e6040d3cf37f84f4e0baeed208"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "47d69f5580eefcf79343292c6e3cc89383fbba59b26505a125e2b54a593de73c",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "94d385f70766febe45a473a56b69386b35f6296d7b42881a5a9a7b528eebba1c"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "fb68d9df8a0f00179905ec4831608b3324c753d79101a926372bc7276d846b2e",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "18f553626f3fecb43890bfe22510187745da9f7ed16938d9765402d3110a054b"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "2f7aa8d3bfde4a9ef18aadf88d5e3d1777278ad21c7ad4fee56c8a9641608abe",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "5e7ca689748d711541bf2fbfcc565d068661cc1bc6b3ce1ff358d90a7bce12dc"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "96e03a72cd995dae6fad7a27678df5de7d1ab28a5ad85b99f66aaa2aef0bc89a",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "4c9b0649056cdf5b9e18ac7c367fd08110c6fbfbb62102b8ea5942a094a93b39"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "947c7a6115fb462ff48b343882606760e33fa4a1336ded6831a40da6bd89f821",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "af6747af2c36ecaafd3b0a89c3d392c6bbf04be0e36b3782a892c5901ecd76f2"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "5TZrkDD4xb4",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/5TZrkDD4xb4.mp4/5TZrkDD4xb4.mp4",
+    "sourceVideoSha256": "8b9055b9883e71fb5248de17c766edf8c5983f1ea66ee5daa516515a180312c3",
+    "checkedAt": "2026-11-24T08:36:26.238998+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "70c80e10aa4b3800bea67384137a572b4ca724cf5a64eef0512469b62266876a",
+      "local-chunk-001.json": "86cc430dc45c9f1214941c84e1c047f635df03e3edba06458b908451895324b2",
+      "local-chunk-002.json": "2804b711ca0aeb87c3ecf5a242d68dc34b8ba3d23e53b98a0beea22e6976e75a",
+      "local-chunk-003.json": "6b0abb3d77aa22fa1435526a473154e650e031df2943101c24789ea4aee5f9ac",
+      "local-chunk-004.json": "a2340d17c1c97c1e6b39c064e8abaf1d5cff1e369651c2c4311657847cf3c515",
+      "local-chunk-005.json": "a716e13fd7139e6bed00cc10d987a0b330fd8451b4e472b22b9e4e239183a45b",
+      "local-chunk-006.json": "47d69f5580eefcf79343292c6e3cc89383fbba59b26505a125e2b54a593de73c",
+      "local-chunk-007.json": "fb68d9df8a0f00179905ec4831608b3324c753d79101a926372bc7276d846b2e",
+      "local-chunk-008.json": "2f7aa8d3bfde4a9ef18aadf88d5e3d1777278ad21c7ad4fee56c8a9641608abe",
+      "local-chunk-009.json": "96e03a72cd995dae6fad7a27678df5de7d1ab28a5ad85b99f66aaa2aef0bc89a",
+      "local-chunk-010.json": "947c7a6115fb462ff48b343882606760e33fa4a1336ded6831a40da6bd89f821"
+    },
+    "retainedTextSha256": "8bc7a6603da0c509e0ab008a6cd46d200f11ee94f676316a3f02dd7f9b596b9e",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "9b7b613fc4c628661a56a47ef50c36289448c335905b215ba7daed3a19009f0c"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "c843177da86d8c1b5de371d348f24f9fb5fa6308ca4f9a8c8614c4506a87cc15"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "a6e8978ae781e81a91d4af8d0d1e14e2e7b6cad6bb3e61b5937b4f5dac8d86d5"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "0d629305430169d195df45a2250bb3fcad8f76ab8b1cb695bf12f8eb341bc383"
+      },
+      {
+        "second": 205,
+        "file": "review-205.png",
+        "sha256": "e14392d4dbfd0eafcb55de2e5d5d8f6039c22309b400dbb72e156efa4c68afaf"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "c1f8188e386f11a1a6badb26ca396aab990fe8ab0d337ecec782cad56f57c721"
+      },
+      {
+        "second": 265,
+        "file": "review-265.png",
+        "sha256": "3fefd7caf5ad61b7e5922c8608966a429c5d84356a0fd8699babc41492f72ef2"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "24c51275afc758a6e6ed2272c79808c964d1bffc6dcd0b1f99623e29fd64fe18"
+      },
+      {
+        "second": 320,
+        "file": "review-320.png",
+        "sha256": "04047963a8058d651603b2bb96dc2819f4c55c234b4662b5592090f2e2d1a0ca"
+      },
+      {
+        "second": 331,
+        "file": "review-331.png",
+        "sha256": "009e3a5e8c432b1439c96d76775671fd2fb3f63474a3f6598d2c9ca6ae22d298"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 205,
+        "text": "The board writes A_c(x) = (\u221a3)x\u00b2/36 + (100 - x)\u00b2/16. Its derivative is A_c\u2032(x) = (\u221a3)x/18 + ((100 - x)(-1))/8. The stationary-point equation is 0 = (\u221a3/18)x + (1/8)x - 12.5, giving x = 12.5/((\u221a3/18) + (1/8)). Parentheses here preserve the displayed powers and nested fractions; raw words remain unchanged."
+      },
+      {
+        "second": 265,
+        "text": "The board writes A_c\u2032(x) = (\u221a3/18)x + (1/8)x - 12.5 and A_c\u2033(x) = \u221a3/18 + 1/8 > 0, with a sketch labelled concave upwards. The prime and double-prime labels are separate from the unchanged generated text."
+      },
+      {
+        "second": 320,
+        "text": "Beside x = 12.5/((\u221a3/18) + (1/8)), the board displays the approximation \u2248 56.5 m. Its upward-opening sketch has a horizontal tangent labelled min. This note records only the visible expression, approximation and labels, not a replacement transcript."
+      }
+    ],
+    "reason": "Read all eleven complete English outputs covering332.2666875seconds. Full opening independently checked as English. Inspected seven spread frames and full205/265/320sec boards. Separate notes record powers, grouped fractions, derivative labels and displayed approximation. Raw recognition unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 205,
+      "text": "The board writes A_c(x) = (\u221a3)x\u00b2/36 + (100 - x)\u00b2/16. Its derivative is A_c\u2032(x) = (\u221a3)x/18 + ((100 - x)(-1))/8. The stationary-point equation is 0 = (\u221a3/18)x + (1/8)x - 12.5, giving x = 12.5/((\u221a3/18) + (1/8)). Parentheses here preserve the displayed powers and nested fractions; raw words remain unchanged."
+    },
+    {
+      "second": 265,
+      "text": "The board writes A_c\u2032(x) = (\u221a3/18)x + (1/8)x - 12.5 and A_c\u2033(x) = \u221a3/18 + 1/8 > 0, with a sketch labelled concave upwards. The prime and double-prime labels are separate from the unchanged generated text."
+    },
+    {
+      "second": 320,
+      "text": "Beside x = 12.5/((\u221a3/18) + (1/8)), the board displays the approximation \u2248 56.5 m. Its upward-opening sketch has a horizontal tangent labelled min. This note records only the visible expression, approximation and labels, not a replacement transcript."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "8bc7a6603da0c509e0ab008a6cd46d200f11ee94f676316a3f02dd7f9b596b9e"
+  }
+}

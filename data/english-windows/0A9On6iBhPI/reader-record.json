@@ -1,0 +1,239 @@
+{
+  "id": "0A9On6iBhPI",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/revision-term-1-ncert-math-class-12/x6a634f0b79812b7f:week-2/x6a634f0b79812b7f:inverse-trigonometric-functions/v/solving-equations-involving-itfs",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/0A9On6iBhPI.mp4/0A9On6iBhPI.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T09:16:37.669305+00:00",
+  "audioDuration": 327.86575,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 28818,
+      "text": "In this video, we will learn how to solve equations involving inverse trigonometric functions. Here is an example. 2 tan inverse cos x is equal to tan inverse 2 cos x. So we need to figure out the values of x for which this statement is true. Pause the video. Try this out. Okay. Let's do this together. In problems like these, we can start from one side. This left hand side is twice of this angle. Tan inverse cos of x."
+    },
+    {
+      "startTime": 28818,
+      "endTime": 61326,
+      "text": "Let's assume that this angle is theta. Let's assume tan inverse cos of x is equal to theta. If we take tan on both the sides, we get tan of theta is equal to cos of x. So that's just the relation between theta and x. Tan theta is equal to cos of x. But what do we need? We need twice of this angle. And twice of this angle is equal to tan inverse of something. So if we take tan of the left hand side, tan of 2 theta, we get twice of cos of x. So what we need is tan of two theta."
+    },
+    {
+      "startTime": 61326,
+      "endTime": 91101,
+      "text": "So, let's figure that out. tan = 2tan\u03b8 / 1-tan^2\u03b8. We can apply this identity. Here we can substitute tan\u03b8 with cosx. This becomes 2cosx / 1-cos^2x. This denominator 1-cos^2x, this becomes sin^2x. So tan = 2cosx / sin^2x. Now left hand side is 2\u03b8. tan = 2cosx."
+    },
+    {
+      "startTime": 91101,
+      "endTime": 119703,
+      "text": "So we can eliminate theta here. We can write this as 2 cosx = 2 cosx / sin^2x. Now this is an equation in x and we don't have any inverse function here. So now we can solve. 2 cosx = 2 / sinx = 2 cosx / sin^2x. 2 cancels out. sinx and sinx cancel out. We have sinx / cosx = 1 or tanx = 1. So we are looking for the values of x where"
+    },
+    {
+      "startTime": 119703,
+      "endTime": 149810,
+      "text": "tan x = 1. That's \u03c0/4, that's the principal value, but the general solution is n\u03c0 + \u03c0/4 where n is an integer. So the solution for this equation is x = n\u03c0 + \u03c0/4. For all of these values, this statement will always be true. Let's try one more. tan inverse 1 - x / 1 + x = 1/2 tan inverse x. Pause the video, try try this out, okay, let's do this together."
+    },
+    {
+      "startTime": 149810,
+      "endTime": 179806,
+      "text": "Here right hand side looks simpler. Let's assume tan inverse of x as an angle. Let's assume that is equal to theta which means tan of theta is equal to x. Now let's use this on the left hand side. tan inverse 1-x/1+x that's equal to tan inverse 1-x here is tan theta so 1-tan theta by 1+tan theta. Now we need to write this in terms of tan so that tan inverse and tan can talk. This is 1-tan\u03b8/1+tan\u03b8."
+    },
+    {
+      "startTime": 179806,
+      "endTime": 211086,
+      "text": "This is tan pi/4 - tan theta by 1 + tan pi/4 tan theta. We can replace 1 with tan pi/4. This becomes tan of pi/4 - theta. So this becomes tan inverse tan of pi/4 - theta. Tan inverse and tan cancel. This becomes pi/4 - theta. So this left hand side is pi/4 - theta. And what's right hand side? That's half of tan inverse x. This means that half of theta."
+    },
+    {
+      "startTime": 211086,
+      "endTime": 238370,
+      "text": "So now we have an equation in theta. We can solve this. Theta plus theta by 2, that's 3 theta by 2. That's equal to pi by 4. To cancel out, 3 theta is pi by 2 or theta is pi by 6. And when theta is pi by 6, what's the value of x? X is tan theta. So x is tan pi by 6. Tan pi by 6 or tan 30, that's 1 by root 3. So x is equal to 1 by root 3. One last problem."
+    },
+    {
+      "startTime": 238370,
+      "endTime": 271606,
+      "text": "Sin inverse 1 minus x minus 2 sin inverse x is equal to pi by 2. Pause the video. Try this out. Okay. Of these two, sin inverse x looks simpler. Let's start with this. Sin inverse x is equal to theta. This is an angle. We have assumed that this angle is theta. This means sin of theta is equal to x. So, let's evaluate sin inverse 1 minus x. This minus 2 theta is equal to pi by 2. Taking 2 theta to this side, we have sin inverse 1 minus x is equal to pi by 2 plus 2 theta."
+    },
+    {
+      "startTime": 271606,
+      "endTime": 300250,
+      "text": "Now to get rid of this sine inverse, we can take sine on both sides. Sine on both sides will give us 1-x on the left hand side and sine of pi/2 + 2 theta on the right hand side. Sine of pi/2 + anything is cos of that thing. So this becomes cos of 2 theta. Now we want cos of 2 theta in terms of x. We have sine theta in terms of x. So which identity can we use? We can use cos 2 theta is equal to 1-2sin^2 theta."
+    },
+    {
+      "startTime": 300250,
+      "endTime": 327866,
+      "text": "So, right hand side becomes 1-2x^2. Now, we have an equation in x, we can solve this. One cancels out. 2x^2-x=0. Taking x common, we have x times 2x-1=0. Either x=0 or 2x-1=0. This gives x=1/2. So the solution for this equation is either x is 0 or x is 1/2."
+    }
+  ],
+  "manifestSha256": "7b6a1fc670ca0090798e3e279f4602c3c87d96db82d3ba92efe935b54219e324",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "4fa255dfac7283670594d4febe5a813d282ca28d206af62440f6327c6f5778d5",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "ab5cf6426150870f5bb88ca993486fee94403b968e4a712064b133b4ec0f4b52",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "a5865a9448bbebdfc549b2b9f9b95bb4bd137b5d21260339c94d7d8b2ec1a315"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "28779b5cc24f7142c2706d445ced89f328c14c908f8bcd6d12735b67e8dfa0cb",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "8c2e0773715e0553620c1b1f1d905acd25a9ce776b1b9e3c6cb2e3aa016aa1c4"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "ab2094830a342fa9e19b65ae3537d14d9d15c9791a6a2438db72facd850983c5",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "3ebba40ca88ae7bd04b2392fd940acf66752ab3510f6a2f4cfe5867f403408db"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "e92f8da90e828a83ab8ebd667b94d7d00f76590725372b0df40dec09785360c2",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "012d545cc931f82cfcc8941c75a1f47eee62ec476f40de785fb02a382adedb54"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "ca883f074ab26543f9cfd4b091b10612bb4439b0d59e89a20605841bf989b589",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "a82c1dd054887f266fd20679149c07951a990cf737fd3a59311be043355c8251"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "dcba85f0e34588713d397d854cfc03e328519cabfc335a850b5004ffbbf68898",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "14a989b4b3ec4f92f1901446fc0f3052760d7114100d450c629838d364a75eaa"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "a9fcbf5972edbd1f53742913b64ff6c0eefc29402e1be8eb92a1206dd37f0059",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "ef2dd871f6b2eadf2bcda8303536f903ef9f9643aa28c7512a6d4e785476d60d"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "5f0cf536c325908c15a7284557a3b26404c009968952247fc1c0fdc75366b3a8",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "eb1796e3924617a39a610547a44e3c5e4fcc3432199fef0d1509854583e996ca"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "fa1c4c0629a909accf586868bba7e8876e388b91fb3d8d6d2093a58c62a447de",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "a1379f3452636e1b0e759c08bf38783083907d4fa98d662388662988301196b1"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "636599cf97f3dc6f3142539fdfa183c124961d5f23d23e8b724dd0640ad45f64",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "3014a65e0d340272f4d5161d2f00a3bf1d172d12fffb3c9366838eacedd9f8e0"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "cca0648f580cff8afbe031b30bbecebcdb090e84df33e14015635ed1d3858eeb",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "f0066c4276b2423ae6b6be5243fbde65a40057728504ff98bca778f2e173053f"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "0A9On6iBhPI",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-reasoning-warning",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/0A9On6iBhPI.mp4/0A9On6iBhPI.mp4",
+    "sourceVideoSha256": "2aff177f2ad83acf9a55329317040d1d040cdf5e5b0f6e4e5db4c8426573c8ae",
+    "checkedAt": "2026-11-24T09:16:37.657141+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "ab5cf6426150870f5bb88ca993486fee94403b968e4a712064b133b4ec0f4b52",
+      "local-chunk-001.json": "28779b5cc24f7142c2706d445ced89f328c14c908f8bcd6d12735b67e8dfa0cb",
+      "local-chunk-002.json": "ab2094830a342fa9e19b65ae3537d14d9d15c9791a6a2438db72facd850983c5",
+      "local-chunk-003.json": "e92f8da90e828a83ab8ebd667b94d7d00f76590725372b0df40dec09785360c2",
+      "local-chunk-004.json": "ca883f074ab26543f9cfd4b091b10612bb4439b0d59e89a20605841bf989b589",
+      "local-chunk-005.json": "dcba85f0e34588713d397d854cfc03e328519cabfc335a850b5004ffbbf68898",
+      "local-chunk-006.json": "a9fcbf5972edbd1f53742913b64ff6c0eefc29402e1be8eb92a1206dd37f0059",
+      "local-chunk-007.json": "5f0cf536c325908c15a7284557a3b26404c009968952247fc1c0fdc75366b3a8",
+      "local-chunk-008.json": "fa1c4c0629a909accf586868bba7e8876e388b91fb3d8d6d2093a58c62a447de",
+      "local-chunk-009.json": "636599cf97f3dc6f3142539fdfa183c124961d5f23d23e8b724dd0640ad45f64",
+      "local-chunk-010.json": "cca0648f580cff8afbe031b30bbecebcdb090e84df33e14015635ed1d3858eeb"
+    },
+    "retainedTextSha256": "72d83e144b918aa4b30933e11db6680985259e33858ec046a83c7c590742c2e2",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "87432e17e85a44438629f89ed1e784ae5adc9e07aa24cb50e142bed1db9e21a5"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "4abf1c85d244f7f4c204dd6ad26d4c03a2c2d7ce5fa1d453dfb9f936e5355f1b"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "e21cf24f442f55dbdc1fbfd83510587971d5e14cf045b09e4b5879e61dc467c0"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "f54b4a1b3aeef157caed7515ee4fc4bd1702036aec8e495c3e3018626ef9e936"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "5a7ae94a20fc1988de12504342c4a30e41e6a9adb7860daea9e52dcdeff9a59e"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "82027682cf67304708f9f5a73f794129c1854b2a22f2c2873903a0fa5894c871"
+      },
+      {
+        "second": 327,
+        "file": "review-327.png",
+        "sha256": "38545dca034288a2e0a20b25973484412cba8701e3b401ad8b31a60206bd0496"
+      }
+    ],
+    "corrections": [],
+    "sourceReasoningWarning": {
+      "noProofRepair": true,
+      "summary": "The final example reports x = 0 or x = 1/2 for arcsin(1 - x) - 2arcsin(x) = \u03c0/2 after applying sine to both sides. That transformation can introduce extra candidates. In particular, the reported x = 1/2 does not satisfy the original equation. The lecture does not check its candidates in the original equation. This is a source-reasoning warning, not a transcription correction; the raw lecture remains unchanged and no repaired solution is supplied.",
+      "issues": [
+        {
+          "second": 327,
+          "text": "The final board shows arcsin(1 - x) - 2arcsin(x) = \u03c0/2, then 1 - x = cos(2\u03b8), 1 - x = 1 - 2x\u00b2 and the reported candidates x = 0 or x = 1/2. Taking sine is not reversible without checking the original inverse-sine ranges. The x = 1/2 candidate fails the original equation. No proof repair has been made."
+        }
+      ]
+    },
+    "reason": "Read all eleven complete English outputs covering327.86575seconds. Full opening independently checked as English. Inspected seven spread frames and full120/327sec boards. Final source reasoning reports an extraneous candidate after applying sine. Preserve raw text and publish a separate disclosure-only warning, not a repaired proof or corrected transcript."
+  },
+  "sourceReasoningWarning": {
+    "noProofRepair": true,
+    "summary": "The final example reports x = 0 or x = 1/2 for arcsin(1 - x) - 2arcsin(x) = \u03c0/2 after applying sine to both sides. That transformation can introduce extra candidates. In particular, the reported x = 1/2 does not satisfy the original equation. The lecture does not check its candidates in the original equation. This is a source-reasoning warning, not a transcription correction; the raw lecture remains unchanged and no repaired solution is supplied.",
+    "issues": [
+      {
+        "second": 327,
+        "text": "The final board shows arcsin(1 - x) - 2arcsin(x) = \u03c0/2, then 1 - x = cos(2\u03b8), 1 - x = 1 - 2x\u00b2 and the reported candidates x = 0 or x = 1/2. Taking sine is not reversible without checking the original inverse-sine ranges. The x = 1/2 candidate fails the original equation. No proof repair has been made."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "72d83e144b918aa4b30933e11db6680985259e33858ec046a83c7c590742c2e2"
+  }
+}

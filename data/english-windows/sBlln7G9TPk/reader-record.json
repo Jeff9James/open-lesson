@@ -1,0 +1,211 @@
+{
+  "id": "sBlln7G9TPk",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/bmc-grade-7-science/x2dc8db125f483583:properties-of-natural-resources/x2dc8db125f483583:water-and-its-properties/v/activity-liquid-pressure-increases-with-height",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/sBlln7G9TPk.mp4/sBlln7G9TPk.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T19:36:33.942826+00:00",
+  "audioDuration": 79.2139375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59778,
+      "text": "i have an empty plastic bottle and i've made two holes on its sides one is over here and the other is the other is a little above over here now i will pour water into this bottle we know that streams of water will come out from both its holes right but i want you to predict which stream of water will cover a greater horizontal distance will the stream of water from the hole at the top cover a greater horizontal distance or will the stream of water from the hole below cover a greater horizontal distance all right let's see so we see that the stream of water from the hole below covers a greater horizontal distance right"
+    },
+    {
+      "startTime": 59778,
+      "endTime": 79214,
+      "text": "Let's look at it again. I have used food colour in the water now so that the streams are clearly visible. Again the stream of water from the hole below covers a greater horizontal distance. Why do you think that happens? Think about it."
+    }
+  ],
+  "manifestSha256": "9f5680658560fe772a11fb6c11c85e170da2b6e8792479a1abba4323347a24c7",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "d97547bc4484f023fde3c61c87ea8d033e35587a257490126852968fc144f69b",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "d9e282972a7b9c0b803fc6207fc13104f021ef431d186c20bbf7d7b69e0e1338",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "044a77d36279a2cbeea83d87cde17e79224581f7cba7494ab7a9d00abde769b2",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "e89baa7a85c7836431a7438872cd64f2c98e88af118ed968589d53bd6445588b",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "c8973417590fe3e6a965677b9533613c3053dcef6fe34e1b3f1cd56037fc1a25",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "sBlln7G9TPk",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/sBlln7G9TPk.mp4/sBlln7G9TPk.mp4",
+    "sourceVideoSha256": "f624943ad617d17e1b8804e7065495f0c5e260d0998a96403c1c109139fb708d",
+    "checkedAt": "2026-11-28T19:36:33.942826+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "d9e282972a7b9c0b803fc6207fc13104f021ef431d186c20bbf7d7b69e0e1338",
+      "turbo-chunk-001.json": "e89baa7a85c7836431a7438872cd64f2c98e88af118ed968589d53bd6445588b"
+    },
+    "retainedTextSha256": "d2302bd27e8ced802c3d9ce3995cc65d5d909f5489216db806cacb6b7a297c46",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "dd3878298978ca95c4bc7900fe5c64b7f33ae3fe0657673293c179ea14a72336"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "5a9b7179b45bc9d2ec90ebd0d2cc667f7548aeff223e07c9d74d61bed44f5b30"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "fdb6f7e9a54fbd860dedc714a45445be7bc4e9b0b4aca2e2b20c3b55981b2c52"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "1c3edb5c3b56656093791bbf876372d05694aa4473cfcfebc2fa708ab8d52b5d"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "22aaf9bfbdae81bffea72c07ff9c11a44d219d6a5fc0c601d82c07c084037b26"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "eb8e14325f9b0b1619626cb82c27b0e6a6564cf6bb4f793239413f2c52ef091f"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "28956e769185e61ef6b7819bbd9ddef316bf0eb6adb83719f909f34345c6e7e3"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "d51a0cfde10eac23ef2a2905135c34055251e64386221adb9f383fe33c90272a"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "a6647c3d71ff837aaee0c46a107d82bdab009991596a1742ee596b6474bedd0b"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "d07b2eee9e497363ba6372fa73c03d973d4ee3f9a8c4ee636bc835c2ed2c1f53"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "d07b2eee9e497363ba6372fa73c03d973d4ee3f9a8c4ee636bc835c2ed2c1f53"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "7fbce83f60082bef882418f12d225133cc187e392b8c31513b89c15dbac43140"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "3042d2a2a5be125bf521f834e04be6654278ca438ff21c95c8a32c3b5bb3c4f1"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "d2e7225488a499fae7dcf795447c7012acab76b29d6da7d1c7a862ebcf072d06"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "115f659f4faa418e2e1cfe0e17180d0e5e72c74fe4561eb01286413994cc2d04"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "f65e9a6828ad935d9bbff60297ebec3e588fa9e07c972b52dadda0f7124ff07a"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "61c4ec0f7fddb5b26a6964078d89bb1aaba867d924d1028b2317f74bd955b956"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "06a08d449eae1b78c44a052e9a5cf882edd938df13ad50b59bc80b1a7f572d10"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "bf9cb475116b7b2715065fd3cc6aaf11416388ad2443e30076496b47fa6d74c1"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "21be6e9ebd5cf62ef0e234d793d6b7ae2c9316450c2086fac3607ba6535f8599"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "95c3d45e8577ca0ddbeff26914af81e8a75388abe18f11840bbbe555171926c3"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "7866c6820f3aa5dd5b97d8fe07251d906d0c91a395443ff2a676b4d80ceb616c"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "fca342bb9946c22144a5dd772986b611b6e5105d92ae5d4f0ffa901021586e5c"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "a0a29c858952a8d6e96255042ffc7054544b6c527d8b42623ca188eddb76afaf"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "8359f1fe5954a91429255f41846eea83e7141bb6d5623c4ef4994f18b056d595"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "3e0da48a8d41e8a2576f83138ff92e56777bf76b71c270bf341a1c50334856ea"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "c2a745985c2c827ae49266114e2a3b0b4244a8656efe5e0a4fb5c75b961d6418"
+      }
+    ],
+    "reason": "Full 79.214-second source audio independently rendered and compared with both complete unchanged turbo windows. Full instruction, quantities and terms match. Twenty-seven source frames inspected showing two bottle holes, clear water streams, horizontal distance arrows and colored water replay. Only difference is omitted non-instructional repeated lets before the replay, retained raw without patches under the narrow repetition gate. The lower stream comparison remains specific to the shown setup; no general claim beyond the source is added. First-choice decoder, no alternative needed."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "d2302bd27e8ced802c3d9ce3995cc65d5d909f5489216db806cacb6b7a297c46"
+  }
+}

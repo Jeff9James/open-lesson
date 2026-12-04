@@ -1,0 +1,206 @@
+{
+  "id": "VRvZG750ljM",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/physical-chemistry-essentials-class-12/x1dda8a4b826d5e6c:electrochemistry/x1dda8a4b826d5e6c:standard-cell-potentials/v/worked-example-identifying-the-best-oxidising-agent-using-eo-red-values",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/VRvZG750ljM.mp4/VRvZG750ljM.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-29T17:28:02.720799+00:00",
+  "audioDuration": 73.1535625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 73154,
+      "text": "In this question, we are asked to identify which is the best reducing agent from these given options. And the data given here are the standard reduction potentials of aluminium, magnesium, copper and iodine. So you can pause the video here and give this a try. And we will continue after that. To solve this, let's look at the standard reduction potential values. So we know that higher the value of the standard reduction potential, more is the likelihood of reduction. And because we know that reduction and oxidation are complementary processes, we know that higher the likelihood of reduction, lower the likelihood of oxidation. So we can say that higher the reduction potential, easier the reduction and harder the oxidation. And we know something about the reducing agent. So a good reducing agent is one that oxidizes easily. So if we want the reducing agent to undergo oxidation easily, the value of its reduction potential must be low because these are inversely related. So the best reducing agent out of these options would be the one with the lowest values of standard reduction potential. So if you look at these values, the lowest value is for magnesium. And so the best reducing agent is magnesium."
+    }
+  ],
+  "manifestSha256": "99145cab7dac46a09dc8c8e1534fdaa164d38c6965bd1bdf246d4c6877d28b81",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "f8c619a92be4ea2ae55186d58c2f20582fcb1b70d8596cde7492adc4dc3ef6d5",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "0e9b22fb48814a5553d0722f57792130bf77ae429ceb523fa29d31fa1c889f97",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "f8c619a92be4ea2ae55186d58c2f20582fcb1b70d8596cde7492adc4dc3ef6d5",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "b76c68e4ff7cac40cbf921da53751baf335d85950d8043716f168c4837f4b955"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "VRvZG750ljM",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/VRvZG750ljM.mp4/VRvZG750ljM.mp4",
+    "sourceVideoSha256": "e4485d3d27b8b544338a36953838b17f9135b6a339699ac3c9c476c8088bcd02",
+    "checkedAt": "2026-11-29T17:28:02.720799+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "0e9b22fb48814a5553d0722f57792130bf77ae429ceb523fa29d31fa1c889f97"
+    },
+    "retainedTextSha256": "ca41207265deea973aa72439d64e93848c1687dd86c32843230f22ec3c1c94b2",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "daf53b2c92b4fb545bfc8c39e80e991d1d03caa390ea5d8fcf8965c2117b6151"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "f0ee66fc78078fc0f781e31ca5e17cfaa1b8a200fe08c0cfbfb5a424ab6229df"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "5abfaf8696c38f0bfb2acc68c572c12ea922a8d33be3faf5b9f0ab7c490e24f7"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "a8f5a9b1210ea7eb382ef63e5912b2f366d6707636b51532367ad85b07acf8d3"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "777762cb07051ca505039b53fcf97f2149f89474c210a7a7b3873cbb2c5e4d97"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "05ac2dab74c105a0b475a4d1a4ea9f0001d4ae3d53e2237f1ff21bebe8d38f70"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "989724b1878958edb79c826eb7796e218e5d464a01f4b37568fc04b6938f3a09"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "39155c63cfa22881384315ee6c10c63cabf26ef94e238216c08de664057d7511"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "bdea7daf3a907a01709867390a0e546a3b6be395293c4b1ed8ac2f77cf747760"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "7486a07251209b0804c98fb50851f1b786c9b9040d37e303c39476324091a00f"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "d9eddc5d778198cb0163e575d72763429d396c810dcefb7255a9cfad3e2dddc3"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "d512cafdaa01104c9cf6fb5b9cbaf4e842076eb17a4bda91d0537c0d7381dd2b"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "d81b8bdb591d23133a53267a64f86cf68640a5121f8767d5541c1c12e03e599f"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "39d6dd8968bbbc25b2ce5c21bf7e9879654de00ffb41db25a13d410d6e02707f"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "ee958f6b56e7730b276cfaddc7278c0bbb423787cdb6505c575bd788335cdbe3"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "447018fae70871057293f5e927587e3b52387670b893e3c6d980774399bc26f4"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "1dd09ed6c9ed00813b821443fadecc1bd8b0fbe441d98780a1abef437f1dc9f1"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "3e86393a38e16bc471fc3a23740121d9f8262c29fa30584c5eda938bb9e16cd8"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "a7a84ba4cc3467c53bf480759283012115652d9e1aac1b3f8ae101f0e8d3c55f"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "753a64493444aeb0b455443b441e986f8675238a129440090e7a6f1b62fbfe11"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "1dbdd8ccd6ccd634c4b5d803aa1452fcd7d13a7a932b62a0fc4cf4723a453513"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "c4681b63deaa19aeebadee642b5bd76fd4da4f6197c3ee954be51771e9b82d39"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "f60dfc18e0b12d767d42d8240e50ea16068ab6b96f00029730d9db0937e1b128"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "31b2d01fa3b56f6f9ddc7c1a4d537e9f97029cfa06e4b6f72caa09833bbea1ed"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "a953e6bc3b04c6d4e2ffb3a83a1e8baad74948fb3cdaedfe49077d96f00b9251"
+      }
+    ],
+    "reason": "Complete73.1535625second turbo output independently compared against full source audio render. All instruction, terms, ordering, reducing/oxidising relations and conclusion match beyond punctuation/case/contractions. Medium alternative retained but not used because give us versus give this.25frames every3seconds0-72 inspected and full0secondboard checked. Catalog title refers to oxidising agent while audio/board ask for reducing agent; attributed source note records this, raw unchanged."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "ca41207265deea973aa72439d64e93848c1687dd86c32843230f22ec3c1c94b2"
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "summary": "The catalog title says oxidising agent, but this recording asks for the best reducing agent. The transcript follows the recording, not the title. Board values below are attributed to the source, not independently validated.",
+    "statements": [
+      {
+        "second": 0,
+        "text": "The source board asks which option is the best reducing agent, with Al, Cu, Mg and iodide as options. It displays standard reduction potentials of -1.67 V for aluminium, -2.34 V for magnesium, 0.34 V for copper and 0.53 V for iodine/iodide."
+      },
+      {
+        "second": 72,
+        "text": "The recording selects magnesium as the best reducing agent among its options. The catalog title describes an oxidising-agent example instead."
+      }
+    ]
+  }
+}

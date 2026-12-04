@@ -1,0 +1,213 @@
+{
+  "id": "qHzyRxb4IsU",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/up-class-11-physics/x3a9a44f124d01cf7:motion-in-a-plane/x3a9a44f124d01cf7:scalars-and-vectors/v/visually-adding-and-subtracting-vectors-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/qHzyRxb4IsU.mp4/qHzyRxb4IsU.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T05:00:51.398455+00:00",
+  "audioDuration": 304.4693125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 29678,
+      "text": "Let's build our intuition for visually adding and subtracting vectors. So let's say that I have vector A and I add that to vector to vector B. And the resulting vector is a vector C, is vector C. So what could this look like visually if we assume that A, B and C are two-dimensional vectors? Well, I'm just going to draw what vector A might look like. So let's say that this right over here is vector A and vector B, vector B, since I'm adding it to vector A, I'm going to put its initial point"
+    },
+    {
+      "startTime": 29678,
+      "endTime": 59250,
+      "text": "at the terminal point of vector A, and then I'm going to draw vector B. So, let's say vector B looks like that. So that is vector B, let me label these. That is vector A, this is vector B. And I did that so that I can figure out what the sum is, what vector C is going to be. So that is vector B and what would that be? Well, we would start at the initial point of vector A and then go to the terminal point of vector B. So this right over there would be the sum. So that would be vector C right over there."
+    },
+    {
+      "startTime": 59250,
+      "endTime": 89661,
+      "text": "So the important realization is if I add two vectors, I would put the tail of one at the head of the other. And now what's neat about this, if I'm adding the order doesn't matter, I could have done this the other way around, I could have started with vector b, I could have said vector b plus vector a is equal to vector c is equal to vector c. And you could see that visually, it would be a slightly different visual diagram, but you get to the same place. So if I start with vector b, Let's say I start over here. In fact, you don't have to start at the origin, but let's say"
+    },
+    {
+      "startTime": 89661,
+      "endTime": 119023,
+      "text": "that was the origin. So I could start with vector b, draw vector b just like that and then add vector a to it. So start vector a at the terminal point of vector b and then go to just draw vector a. So vector a. So once again a vector, I can shift them around as long as I'm not changing the direction or their magnitude. So vector a looks like that and notice if you now go and start at the initial point of b and go to the terminal point of a,"
+    },
+    {
+      "startTime": 119023,
+      "endTime": 150865,
+      "text": "you still get vector C. So that's why A plus B and B plus A are going to give you the same thing. Now what if instead of saying A plus B, I wanted to think about what A minus B is going to be. So let me write that down. Vector A minus vector B minus vector B. And let's call that vector D. That is equal to vector D. So once again, I could start with vector A. And here, order matters. So vector A looks something like this. This is hand drawn, so it's not going to be completely perfect."
+    },
+    {
+      "startTime": 150865,
+      "endTime": 180338,
+      "text": "So vector A, just like that. And one way of thinking about subtracting vector B is instead of adding vector B the way we did here, we could add negative B. So negative B would have the same magnitude, but just the opposite direction. So that's vector A. Vector negative B will still start right over here, but we'll go in the opposite direction. So let's do that. So negative B is going to look like this, is going to look something like this. So that is negative B. Notice, same magnitude, exactly opposite direction. We flipped it around."
+    },
+    {
+      "startTime": 180338,
+      "endTime": 209383,
+      "text": "180 degrees and now the resulting vector is going to be D. So vector D is going to look like that, vector D. So C is A plus B, D is A minus B. Or you can even call this A plus. A plus negative B. Now with that out of the way, let's draw some diagrams and go the other way. Let's see if we could go from the diagrams to the actual equations. So let's start with, let me draw an interesting one. Let's say that's vector A. I'll use green. Let's say that"
+    },
+    {
+      "startTime": 209383,
+      "endTime": 240793,
+      "text": "That is vector b. And I will now use magenta. And let's say that this is vector c. Vector c. So I encourage you to pause the video and see if you can write an equation that defines this relationship. Well, this is interesting because they're all going in a circle right over here. Let's say that you started at, this is your initial point. You said, okay, a plus b. Well, if you're trying to figure out what a plus b is going to be, the resulting vector"
+    },
+    {
+      "startTime": 240793,
+      "endTime": 269937,
+      "text": "would start here and end here. But Vector C is going in the opposite direction. But we could instead of thinking about Vector C like this, we could think about the opposite of Vector C which would do. So instead of calling this C, I could flip this around by calling it this negative C. So I could flip this around and now let me do the same color. This would be equal to negative C. Notice, before I just had Vector C here, and it started at this point and ended at this point."
+    },
+    {
+      "startTime": 269937,
+      "endTime": 304469,
+      "text": "Now I just flipped it around. It has the exact opposite direction, same magnitude. Now it is negative C. And this makes it easier for us to construct an equation because negative C starts at the tip, at the initial point or the tail of vector A. And it goes to the head of vector B or the terminal point of vector B. So we can now write an equation. We could say vector A plus vector B plus vector B is equal to not C. It's equal to the negative of vector C. So hopefully you found that interesting."
+    }
+  ],
+  "manifestSha256": "b859978ff90a50018de8c2cafe0f09e0b9497dde4d514ca98bde2ad57cd5a94b",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "c22273dabcd212a5c690e5ef4fcc62334c63fbe0a0c923a461f0f0f6de496614",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "0f0d8d026da0d1648c7b2b76771795563c3ca67b3f12a78534e5176e94327391",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "c28b9aece80769d6e6b671a689d2f61dd79aa449921d229f31ad51da94db6395"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "45f912304be49b8a324c44493cb1783a444bc4951f2b92f0440ce50bc76206d8",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "b1c8e0c4d664a9b07e0c01c1e871dd1430260e7986f427c01c74dbf3219d954c"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "feb72ad1bd57e52b8a65959936d586e81b60ff1ba010428b9c35c81b0ba4224e",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "990aa37bb4cc503aeba7b6e2ad1435d4dcb2489eeff8a89f27b95797ca6ad464"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "2602395f5433818454ec93798e3ad821977188283a6477cfcda22822ccb41d5c",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "40d74e44020f8e8b98e03028cb9f438ec12dcd9aeb6c88f517a83a3d29aca355"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "cfa6ff0ab7bdd8da0bc6adb2584b5bb28c6d0fed87a17b5b422f10940873a8ce",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "1a398afa11cf11a38f9cb3d43b2fa96693a7595b9ae12194e075de9ca995dd5a"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "75ff1f7764f5234068a97adfc98a5390e75beeb4a668111e3e5aece3b19cde31",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "3643dc6d4f28d5c5462b4ca5ebdcd317fc9f362488a5d5e60a591c6888d87166"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "2cada48c2a284078334080026f86a2266b931bd9e85a0ca2f931330c081b35a1",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "ab047265a22bad3fc19c5c9eb432e30de71fb84470696ab98a26a4547d88341b"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "766535116503a303e22a925447696cf6ea427fb7d8a0ecafc623f31519f46ae3",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "31ee9e62910d5133588d310ef19c65b7820c79114c98e07fda469850465cc6de"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "8240bce15bd323e0342baf0c05d51459a08b33307e714a6ceb9fe6d1c7b99a0e",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "1f5ab63fd7dab80d7b3533171f1de1c8ff65464b3fa7160c3b8bd04a82b285e4"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "05183a9de81ea86b8ec60ce9b48dfd138517cb51910dfdb3d491dc194a01b53d",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "3dbe8cbe41ca86fd6b0fa9b492c0f54cbfd89aa3abbbbea016f794c48efa4697"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "opening-language.json",
+        "reason": "Independent auto-language opening check, not used in reader"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "qHzyRxb4IsU",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/qHzyRxb4IsU.mp4/qHzyRxb4IsU.mp4",
+    "sourceVideoSha256": "262cb235043cf57a2caf395f315db18bdba94ba217a2638505e756f38e7a737e",
+    "checkedAt": "2026-11-24T05:00:51.388530+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "0f0d8d026da0d1648c7b2b76771795563c3ca67b3f12a78534e5176e94327391",
+      "local-chunk-001.json": "45f912304be49b8a324c44493cb1783a444bc4951f2b92f0440ce50bc76206d8",
+      "local-chunk-002.json": "feb72ad1bd57e52b8a65959936d586e81b60ff1ba010428b9c35c81b0ba4224e",
+      "local-chunk-003.json": "2602395f5433818454ec93798e3ad821977188283a6477cfcda22822ccb41d5c",
+      "local-chunk-004.json": "cfa6ff0ab7bdd8da0bc6adb2584b5bb28c6d0fed87a17b5b422f10940873a8ce",
+      "local-chunk-005.json": "75ff1f7764f5234068a97adfc98a5390e75beeb4a668111e3e5aece3b19cde31",
+      "local-chunk-006.json": "2cada48c2a284078334080026f86a2266b931bd9e85a0ca2f931330c081b35a1",
+      "local-chunk-007.json": "766535116503a303e22a925447696cf6ea427fb7d8a0ecafc623f31519f46ae3",
+      "local-chunk-008.json": "8240bce15bd323e0342baf0c05d51459a08b33307e714a6ceb9fe6d1c7b99a0e",
+      "local-chunk-009.json": "05183a9de81ea86b8ec60ce9b48dfd138517cb51910dfdb3d491dc194a01b53d"
+    },
+    "retainedTextSha256": "8640f385c145d478f79616eed158abb9141aee280b3dc9371799b8257186ebc3",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "7e1efa60ad13dba0f0639601939e8621e25a18cb36aa10b431e48077103e1dfb"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "a37efdc9d0b23b635bfe1436e181920c4a8ab475d2bd8aeb462931c18b39f83f"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "ad8962486a26fc506fc1b6a437b9479c1aba2e09292cc8a8602036e08248c6fe"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "e8cf8b42f0b13a88eb849e46782a8be5b1cd384f9ee10feb3d8a6fdc5535c0ce"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "4d3562fb248a1173fdaf77009f041000c2af700d7c02aaae502c89e40032f404"
+      },
+      {
+        "second": 302,
+        "file": "review-302.png",
+        "sha256": "7e79db976639cdfeba71cf009160434115b165c2c15bcb40f0c1553f18638467"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 302,
+        "text": "The source board writes vector a + vector b = \u2212vector c. The yellow a arrow runs from the left point to the lower point; the green b arrow continues from the lower point to the upper-right point; the magenta \u2212c arrow runs directly from the left point to the upper-right point. The formula contains one a and one b. This note records the visible equation and arrow directions separately from the unchanged generated words."
+      }
+    ],
+    "reason": "Read all ten complete independent English outputs covering304.4693125seconds. Independently checked full opening audio as English. Inspected six spread frames plus enlarged302second frame. Final raw output repeats plus vector B; separate302sec note records exactly one a plus one b on source board; raw unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 302,
+      "text": "The source board writes vector a + vector b = \u2212vector c. The yellow a arrow runs from the left point to the lower point; the green b arrow continues from the lower point to the upper-right point; the magenta \u2212c arrow runs directly from the left point to the upper-right point. The formula contains one a and one b. This note records the visible equation and arrow directions separately from the unchanged generated words."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "8640f385c145d478f79616eed158abb9141aee280b3dc9371799b8257186ebc3"
+  }
+}

@@ -1,0 +1,291 @@
+{
+  "id": "_v_Cgv9FkEQ",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/telangana-class-8-biology/x9e658c120b0ca797:why-do-we-fall-ill/x9e658c120b0ca797:infectious-and-non-infectious-diseases/v/means-of-spread",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/_v_Cgv9FkEQ.mp4/_v_Cgv9FkEQ.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T17:15:11.808578+00:00",
+  "audioDuration": 110.1653125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59455,
+      "text": "All of you remember the COVID pandemic, right? We were all asked to isolate ourselves. Except for if we were essential personals like doctors or nurses. But why is this not advised when a person has cancer? Have you ever thought about that? Although both COVID and cancer are diseases, COVID is an infectious disease. An infectious disease is any disease caused by an infectious agent. It could be bacteria, it could be virus. Whereas cancer is a non-infectious disease. It is not caused by an infectious agent. Infectious diseases can be of two types. It could either be contagious or it could be communicable. Contagious diseases spread from one person to another very quickly via touch or through airborne droplets. That is, if you breathe the same air as the diseased person,"
+    },
+    {
+      "startTime": 59455,
+      "endTime": 110165,
+      "text": "you will get the disease as well. Communicable diseases also spread from one person to other, but this is mostly through either contaminated water, by the bite of an animal or insect. So, COVID here is a contagious disease and that is why we were all asked to isolate ourselves. Not all contagious diseases are the same. Even common cold is a contagious disease, but because the rate of spread of COVID was so high, we had to go on a lockdown. So, all contagious diseases are communicable, but not all communicable diseases are contagious. That's what you have to keep in mind. In the next few videos, we are going to discuss the various means by which diseases spread from one person to other."
+    }
+  ],
+  "manifestSha256": "bd5bbacbb9ae07a538e94997ca31f99a9575caaf8796202b8e52e5df0f8d3b8e",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "c7e30753d899e494f75bca885ef1f2146075ed54aa09907b57257636e86f659d",
+    "windows": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "15b2b5101db23171c53750c2a47c2910a4d64ae46b738a0ad6976e5c14d47e0b",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "62f7bacf7727fea2c93b26cb635074364aca2813b10e8d407981e33f583ed4d3",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "03694ada962d7a5c5786afe9d884c556ce63dfb7926c8a60a8a97e85725b64f8",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "3c8eb0a8c0eaf33ae90f2871f669bcddd332ec2794092b3c2f6c7755eeb3988a",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "_v_Cgv9FkEQ",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/_v_Cgv9FkEQ.mp4/_v_Cgv9FkEQ.mp4",
+    "sourceVideoSha256": "b627eac44f1a55ef6f4cd76d81ff1a35e642fe18deb37545f6dcd56a2349d146",
+    "checkedAt": "2026-11-28T17:15:11.808578+00:00",
+    "rawSha256": {
+      "turbo-chunk-000.json": "15b2b5101db23171c53750c2a47c2910a4d64ae46b738a0ad6976e5c14d47e0b",
+      "turbo-chunk-001.json": "03694ada962d7a5c5786afe9d884c556ce63dfb7926c8a60a8a97e85725b64f8"
+    },
+    "retainedTextSha256": "b84fe2b94df671201d431f166c7d6209edf4c2132050941d3d75d5bbfe8e161b",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "73c14d167480487996f458a02c24700adb0fa6d083230e3c869fae140d4d0be8"
+      },
+      {
+        "second": 3,
+        "file": "review-003.png",
+        "sha256": "3fe8f4e08f41230c36d99df6b62019db0cb26cd51d0613abaa609175fead96cc"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "9ae994b6c2dab47f38b3a9e56c2ad4af4b664bc092f0ad063cf49f76f9d5a0ce"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "2cda7aada797acbf6675d8dc31bd96924d6609289fee51621892018e8fb4053e"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "afe9ec29371ee02ab1cff98f851a47e4c62cf8be2b19fad9687b7d3caeef3df2"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "8f5f207c66e09bf1b8877e62991d33720052496e3e7cfa7e69f181e8a3519eeb"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "36b0146c1b1647fde54c8bfaeb0697f2c80c70890fe91d7d7771e2131ae545ca"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "9a8f61d62c7b3bcabaef2b5d16880505eb53736df78103660f10a906f02b8b94"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "9f67f2bfa1b2519e66cd58971c0a77e477688090fe3efc39ea7f6bdfa4395711"
+      },
+      {
+        "second": 27,
+        "file": "review-027.png",
+        "sha256": "37db2df5866a1483f2b2a595abc41acfb457f36644e3043fb25276da159340c2"
+      },
+      {
+        "second": 30,
+        "file": "review-030.png",
+        "sha256": "3fb50ac4ab57606ca9bc49352ae689b963609ca31d412f4be9065f94380f7ec3"
+      },
+      {
+        "second": 33,
+        "file": "review-033.png",
+        "sha256": "a7e222193ae3878d6d4417e16794135b213880dfb71dc4701dfbafcabd9f3da8"
+      },
+      {
+        "second": 36,
+        "file": "review-036.png",
+        "sha256": "b3bd4dcf47bc02208a0b47724a69e659d8613d6493087a5113535c99108ec3c1"
+      },
+      {
+        "second": 39,
+        "file": "review-039.png",
+        "sha256": "c8141b2f7000c548e1e1a2d166c3c1b443ce0b99f45b90383f678ab6893e1b27"
+      },
+      {
+        "second": 42,
+        "file": "review-042.png",
+        "sha256": "33229cd6877b7bd20314ed58cd6aeb97da2316184ce9b786daf5d01651745e38"
+      },
+      {
+        "second": 45,
+        "file": "review-045.png",
+        "sha256": "1d1eca4c44a2f3e04cf4b9fc23a316636fd14398fcb56a4ed842c8efa6d5a49e"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "14ded8ac1de79e25d2b71ad7520558fdd73aa639350f1326e82a6ded1010bf13"
+      },
+      {
+        "second": 51,
+        "file": "review-051.png",
+        "sha256": "6f988e435d8167b2e62610c5a23b34fb644ef2f8ff14bff3ae6021b788ab36bf"
+      },
+      {
+        "second": 54,
+        "file": "review-054.png",
+        "sha256": "ab561b4103dc27cbb5afbda8dec37be86d0a864527bac3b280a986755ac5a7d0"
+      },
+      {
+        "second": 57,
+        "file": "review-057.png",
+        "sha256": "b65b0934a6a85aeb388203475d793198f0e600fa242c3c5be8100f1c92e6f46e"
+      },
+      {
+        "second": 60,
+        "file": "review-060.png",
+        "sha256": "816861d95330eee9d105381668d7d9dbb079a3c931cc58adf0de926238619c9c"
+      },
+      {
+        "second": 63,
+        "file": "review-063.png",
+        "sha256": "e2c9d3189ed923f50d2b632776a2533583ea14a813db39b52b6b88acb617ff4a"
+      },
+      {
+        "second": 66,
+        "file": "review-066.png",
+        "sha256": "0c72d4ccba4b399f82fdd44e1e9b6d8f08da14314eeecd22a109edc3440f7a43"
+      },
+      {
+        "second": 69,
+        "file": "review-069.png",
+        "sha256": "465cfc6954de5f7941a13dcfe8810863f9610b8cdff446b668c1f52db0fafc60"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "334404154a046d85b43648d683231e5d6197255f4b0554a6cac7cb04020a1bf5"
+      },
+      {
+        "second": 75,
+        "file": "review-075.png",
+        "sha256": "19183852fff7be8abfe028dc41e72909233022d5d793a7cec4415e0b6cf5315c"
+      },
+      {
+        "second": 78,
+        "file": "review-078.png",
+        "sha256": "3725775cd4f6fe61bc0cd7298a4e6223e511615d0b1ddbe74b008243adc869a1"
+      },
+      {
+        "second": 81,
+        "file": "review-081.png",
+        "sha256": "c62d203037c788aafab0bc7f44a755c6f5c18ec66a72a361d4424edd991adee9"
+      },
+      {
+        "second": 84,
+        "file": "review-084.png",
+        "sha256": "0c9bb0ff6f3418b6b5138fb146c3b47862f523d2f9be9c112da5ecb16b184a45"
+      },
+      {
+        "second": 87,
+        "file": "review-087.png",
+        "sha256": "0d269ad5508725745abffcd2ded111a0e8c80b9c88ba39f66a70eb6b06309ef0"
+      },
+      {
+        "second": 90,
+        "file": "review-090.png",
+        "sha256": "0d269ad5508725745abffcd2ded111a0e8c80b9c88ba39f66a70eb6b06309ef0"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "9022a1cd19cca57267bc57197d3f76a6027684747ad36f44429d4296365ab31a"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "5ae4452d4b1626acbb3a83e07901c1729f9764d2fdce3bd9d09dc066d252ad52"
+      },
+      {
+        "second": 99,
+        "file": "review-099.png",
+        "sha256": "c6cb16d4a38564c7614ccba5b725107842cbea5d75591977c87c5704037efd3c"
+      },
+      {
+        "second": 102,
+        "file": "review-102.png",
+        "sha256": "a87c44bbc6850798c637246c14de0fd90a50b7b278ffea136f2fd45bf6233b71"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "ac19f90f9413b23428ccff888c941f8a7d51f036a99787170622b16f0155db02"
+      },
+      {
+        "second": 108,
+        "file": "review-108.png",
+        "sha256": "c013fb1cc67793c846770cc6661af9354161cc88018b82e40fbc9711bd168705"
+      }
+    ],
+    "reason": "Full 110.165-second source audio independently rendered and compared with both complete unchanged turbo windows. All spoken explanations and terms match, including the source wording essential personals. Thirty-seven source frames inspected showing COVID and cancer examples, initial two-branch classification, spread examples and closing contagious/communicable statement. Separate attributed note keeps historical COVID restrictions, certainty of transmission and initial versus final classification as source claims, not independently verified medical guidance. No patches or scientific repairs. First-choice decoder, no alternative needed.",
+    "sourceConflictNote": {
+      "noChoiceMade": true,
+      "attributionOnly": true,
+      "summary": "Source context, separate from the recording: this lesson discusses historical COVID restrictions and uses simplified statements about disease spread. Those statements are retained as source claims, not current medical advice, a guarantee of infection after an exposure, or independently checked guidance. Its initial two-branch diagram and closing statement about overlapping categories are both preserved without repair.",
+      "statements": [
+        {
+          "second": 45,
+          "text": "The source initially presents contagious and communicable as two types. Its later statement says all contagious diseases are communicable, but not all communicable diseases are contagious. Both parts are retained as presented."
+        },
+        {
+          "second": 96,
+          "text": "Historical isolation and lockdown discussion, the certainty wording about infection after breathing shared air, and the classification examples are attributed to this recording. This transcript does not independently validate them or turn them into current medical advice."
+        }
+      ]
+    }
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "b84fe2b94df671201d431f166c7d6209edf4c2132050941d3d75d5bbfe8e161b"
+  },
+  "sourceConflictNote": {
+    "noChoiceMade": true,
+    "attributionOnly": true,
+    "summary": "Source context, separate from the recording: this lesson discusses historical COVID restrictions and uses simplified statements about disease spread. Those statements are retained as source claims, not current medical advice, a guarantee of infection after an exposure, or independently checked guidance. Its initial two-branch diagram and closing statement about overlapping categories are both preserved without repair.",
+    "statements": [
+      {
+        "second": 45,
+        "text": "The source initially presents contagious and communicable as two types. Its later statement says all contagious diseases are communicable, but not all communicable diseases are contagious. Both parts are retained as presented."
+      },
+      {
+        "second": 96,
+        "text": "Historical isolation and lockdown discussion, the certainty wording about infection after breathing shared air, and the classification examples are attributed to this recording. This transcript does not independently validate them or turn them into current medical advice."
+      }
+    ]
+  }
+}

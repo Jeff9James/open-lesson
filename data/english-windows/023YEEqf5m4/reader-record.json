@@ -1,0 +1,181 @@
+{
+  "id": "023YEEqf5m4",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-8-bridge-course-mh/x32413ee700b4a348:perimeter-and-area/x32413ee700b4a348:perimeter-and-area-word-problems/v/area-perimeter-word-problem-dog-pen-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/023YEEqf5m4.mp4/023YEEqf5m4.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T02:08:43.623291+00:00",
+  "audioDuration": 176.4484375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 29167,
+      "text": "Mike built a rectangular dog pen that is 21 feet long and has a perimeter of 78 feet. What is the width of Mike's dog pen? So let's draw what it might look like. It might look something like this, I'll do my best to draw it, a rectangle or a potential dog pen. So let's say that this is the dog pen right over here and they give us its length. Its length is 21 feet. So this distance right over here is 21 feet."
+    },
+    {
+      "startTime": 29167,
+      "endTime": 60217,
+      "text": "And of course, if that distance is 21 feet, this distance is also going to be 21 feet. Now, they also tell us that the perimeter is 78 feet, so the perimeter is 78 feet. We need to figure out the width and the width would be this length or this width, I should say, this width which is going to be the same thing as that width right over here. Let's think about it."
+    },
+    {
+      "startTime": 60217,
+      "endTime": 90202,
+      "text": "and we know how we figure out the perimeter. If we added this distance, 21 feet to this distance, the width plus 21 feet to the width again, we're going to get to 78 feet. So, one way to back into what the width is, is to say, well, look, if we sum up all of these lengths, we're going to get 42 feet. So, let's at least subtract these two orange lengths, the 221 feet from the 78 feet, and then we figure out how much length essentially these two widths have to make up. So, let's Subtract. Let's do 78."
+    },
+    {
+      "startTime": 90202,
+      "endTime": 119221,
+      "text": "minus 21. Minus 21. And what's that going to be equal to? So that's 78 minus 42. And 78 minus 42, I don't want to make a careless mistake. 78 minus 42 is going to get me to 36. So this is equal to 36. And let's remind ourselves what 36 feet is. That's the total length or I should say the total width if we were to take the width down here and add it to the width up here. Now we know something else."
+    },
+    {
+      "startTime": 119221,
+      "endTime": 150477,
+      "text": "These are the exact same width that this distance is the same as this distance and if we add them together we get to 36. So, what are two distances or what are two numbers that I can add together to get to 36? Well, we know that 18+18=36. So, this one down here must be 18 and this one up here must also be 18 and we can verify that. Try adding all of these up together. You add the two widths, you get 18+18."
+    },
+    {
+      "startTime": 150477,
+      "endTime": 176448,
+      "text": "And you add the two lengths, +21 +21. And you are left with 36, which is exactly what we got here. This is what we needed the two widths to add up to, +42. Which is of course equal to, 36 + 42 is equal to 78, which is the perimeter."
+    }
+  ],
+  "manifestSha256": "e1117dced128b9998e477d00160aaa0f3a78d72029ba497d00505fe63cf809ac",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "8254e240633fdb1114cba65aea57767022e75633db4c74e4c0f3050f9f458fd6",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "f81dafb20c2f8095f7831f82902e4d1b26d8520db1ee074eaa1edcbb4a62e83f",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "18d594e6d6618c7510f46818a911afcc366508cc017312518b2ce7e5e299212c"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "985cdb183a93021a55b09e0c39f2f2b451395ac975a34006c97a06db08491d0b",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "67b8f01a208471d1c2f326dc38dc21b9972adb334606bb496942058f15b12608"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "5fcbfb91ed241dc4d863c2fef3bb79a84c14e6ad64ae350eb056620c3569020d",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "9453a3cb9e8744aa6bcf6ecb4cbeab61d1493585024927623d64d816dddad974"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "27ce53197b59090261eca88dc1ef87cdf01eef43d081a6a2d07be476e087da38",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "bd809c76bab6ea72a4157bd2e142fe62e808f8888c17988c5327f5702e710303"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "26e66896ff1c34614cab9e138bc23b6a66765a9c2e863950d09b0cdbc0917648",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "c9342bdd4cc04a9bda9d386b94bad73cea335fc6a5981869c334a144dfa47853"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "e1fb398db07dc767d87aa8200bca9c8f4191727becb096a2112070817009606a",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "13f505843701c18727e11d0a031da1b6cc45672399df07ddc1149cff92c4707d"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "023YEEqf5m4",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/023YEEqf5m4.mp4/023YEEqf5m4.mp4",
+    "sourceVideoSha256": "42df97bac47862bf4c2c8e36c704690c4277488d0d943af265615737faa5bae3",
+    "checkedAt": "2026-11-25T02:08:43.622322+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "f81dafb20c2f8095f7831f82902e4d1b26d8520db1ee074eaa1edcbb4a62e83f",
+      "local-chunk-001.json": "985cdb183a93021a55b09e0c39f2f2b451395ac975a34006c97a06db08491d0b",
+      "local-chunk-002.json": "5fcbfb91ed241dc4d863c2fef3bb79a84c14e6ad64ae350eb056620c3569020d",
+      "local-chunk-003.json": "27ce53197b59090261eca88dc1ef87cdf01eef43d081a6a2d07be476e087da38",
+      "local-chunk-004.json": "26e66896ff1c34614cab9e138bc23b6a66765a9c2e863950d09b0cdbc0917648",
+      "local-chunk-005.json": "e1fb398db07dc767d87aa8200bca9c8f4191727becb096a2112070817009606a"
+    },
+    "retainedTextSha256": "8286a17319c81a7a4a5642bf692dd20a57e52c162ed9bf6eeb354a612d9252fa",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "76c2a40ef13441bf9a90e691c036a025fb5214ed91e13859fd70714509035735"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "dbab025bf06fc5e0d06d9ea79b7a7d927661ffdb70186b6441ef91a4fdbd8670"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "867f5f62c8acc64c22e333fa6a3035e1d01c41f255248fbf1403e00964d51b30"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "7d688a1fb0ba5593fc232fb007efd4f28d6268b04d26e8ab1779e3ae7e7c53e5"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "067212dbc4c2bdd457690080a992a3cf265fda17e0e0bdf49ee6615510f50ad6"
+      },
+      {
+        "second": 150,
+        "file": "review-150.png",
+        "sha256": "bebf0558cbc0efb15b0a4de4eb12d97d4c89739aa389660cb8ae2eb21a4b1c77"
+      },
+      {
+        "second": 176,
+        "file": "review-176.png",
+        "sha256": "be957f3dd1a29e6f5e9338ecf0d31bd146e89505b76a4f859c934e01730f1c47"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 120,
+        "text": "The rectangular pen has two lengths of 21 feet each and perimeter 78 feet. The two lengths total 42 feet, so the two remaining equal widths together total 78\u221221\u221221=78\u221242=36 feet. The raw recognition of two 21-foot lengths as 221 feet is not the board value. The 36 feet belongs to both widths together, not to each width."
+      },
+      {
+        "second": 150,
+        "text": "Opposite widths of a rectangle are equal. The source uses 18+18=36 and labels both widths 18. Thus the requested width is 18 feet. The 21-foot sides are the given lengths; the 18-foot sides are the calculated widths."
+      },
+      {
+        "second": 176,
+        "text": "The source checks the perimeter by adding all four sides: 18+18+21+21=36+42=78 feet. This is a perimeter calculation, not an area calculation. The problem asks for width, and the answer is 18 feet, not 36 feet or a value in square feet."
+      }
+    ],
+    "reason": "All six unchanged decoder windows read. Independent opening transcription verified English. Inspected spread and full boards at120,150,176seconds. Separate board notes preserve two21-footlengths, combinedwidth36, individualwidth18, units and finalperimetercheck. No sourceconflict or proofrepair."
+  },
+  "boardCorrections": [
+    {
+      "second": 120,
+      "text": "The rectangular pen has two lengths of 21 feet each and perimeter 78 feet. The two lengths total 42 feet, so the two remaining equal widths together total 78\u221221\u221221=78\u221242=36 feet. The raw recognition of two 21-foot lengths as 221 feet is not the board value. The 36 feet belongs to both widths together, not to each width."
+    },
+    {
+      "second": 150,
+      "text": "Opposite widths of a rectangle are equal. The source uses 18+18=36 and labels both widths 18. Thus the requested width is 18 feet. The 21-foot sides are the given lengths; the 18-foot sides are the calculated widths."
+    },
+    {
+      "second": 176,
+      "text": "The source checks the perimeter by adding all four sides: 18+18+21+21=36+42=78 feet. This is a perimeter calculation, not an area calculation. The problem asks for width, and the answer is 18 feet, not 36 feet or a value in square feet."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "8286a17319c81a7a4a5642bf692dd20a57e52c162ed9bf6eeb354a612d9252fa"
+  }
+}

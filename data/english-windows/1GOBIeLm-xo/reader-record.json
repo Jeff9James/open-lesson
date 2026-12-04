@@ -1,0 +1,191 @@
+{
+  "id": "1GOBIeLm-xo",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-12-tg/x6469e28db15923ec:probability/x6469e28db15923ec:independent-and-dependent-events-conditional-probability-multiplication-theorem-and-baye-s-theorem-part-2/v/probability-of-telling-the-truth",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/1GOBIeLm-xo.mp4/1GOBIeLm-xo.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T00:05:47.708556+00:00",
+  "audioDuration": 267.888625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 30069,
+      "text": "The probability that A speaks truth is 4 by 5. A coin is tossed. A reports that a head appears. What is the probability that it was actually heads? Pause the video. Try this out. Okay. Let's draw the tree diagram. When we start, we toss that coin. It could be heads or tails. Now A looks at it and reports that it is heads. We need to figure out that given that A reports heads, what is the probability that it was actually heads? So you have to figure out the conditional probability."
+    },
+    {
+      "startTime": 30069,
+      "endTime": 58198,
+      "text": "that it was actually heads given that A has reported heads. So, how do we do this? Let's put in the probabilities. The probability that the coin gives heads, that's 50%, half. Same is the case for tails. It's given that the probability that A speaks truth is 4/5. This means if it's actually heads and A reports heads, the probability of this is 4/5. Let's look at this one. If it's tails and A reports heads, this means A is lying."
+    },
+    {
+      "startTime": 58198,
+      "endTime": 89841,
+      "text": "the probability of A lying that's going to be 1-4 by 5. So that's going to be 1 by 5. So these are the probabilities. We have to figure out the conditional probability that it's actually heads given that A has reported heads. So to figure out the probability that we went through this path that we took this branch given that we moved from start to reporting heads. So how do we do this? We find the probability that A reports heads. That's going to be the sum of the probabilities of both of these branches. That's going to be half times 4 by 5"
+    },
+    {
+      "startTime": 89841,
+      "endTime": 120630,
+      "text": "plus half times one by five. So we can take half common. That's four by five plus one by five. That's going to be five by 10. That's half. So there's a 50% chance that A reports heads. Now what's the numerator? That's going to be this left branch. The probability of that is half times four by five. That's going to be four by 10. So probability that it's actually heads given that A reports heads, that's going to be four by 10 divided by five by 10. So this is going to be equal to 4 divided by 5."
+    },
+    {
+      "startTime": 120630,
+      "endTime": 150406,
+      "text": "or 80%. So given that A reports heads, the probability that it's actually heads is 80% or 4/5. Let's try one more. A man is known to speak the truth three out of four times. He throws a die and reports that it is a six. Find the probability that it is actually a six. Pause the video. Try this out. Okay. Let's do this together. We start, we roll the die and it's either a six or it's not a six."
+    },
+    {
+      "startTime": 150406,
+      "endTime": 178594,
+      "text": "If it's actually a six and the man speaks the truth, then this man will report that it's six. But if it's not a six, the man could lie and report that it's a six. So this is our tree diagram. Now let's put in the probabilities. What's the probability that we get a six. That's going to be one by six. It's equally likely we have six events. So one by six, what's the probability that we don't get a six. That's going to be five by six. If it's a six,"
+    },
+    {
+      "startTime": 178594,
+      "endTime": 209745,
+      "text": "the probability that this man reports it as 6 itself, that's going to be the probability that this man speaks truth. That's 3 out of 4 times. So this is equal to 3 by 4. But if it's not a 6 and the man still reports it as 6, this means the man is lying. The probability of lying is going to be 1 minus 3 by 4. That's 1 by 4. So these are the probabilities. What do we have to figure out? Given that the man reports 6, what's the probability that it's actually a 6? So given that the man reported six, the probability that it's actually a six."
+    },
+    {
+      "startTime": 209745,
+      "endTime": 239414,
+      "text": "This means we have moved from start to reporting six, the probability that we moved from this left branch. That's what we're going to figure out. So let's find the probability that the man actually reported six. This is going to be the sum of the probabilities of both of these branches. This is one by six times three by four plus five by six times one by four. So this is going to be 24 in the denominator, then three plus five in the numerator. That's eight. So eight by 24, that's going to be one by three."
+    },
+    {
+      "startTime": 239414,
+      "endTime": 267889,
+      "text": "That's the denominator. What's the numerator? There's a probability of this branch that it's actually a six. So one by six times three by four. That's the numerator that's going to be six and three cancel out. So that's one by two times one by four. So that's one by eight. So this is equal to one by eight divided by one by three. So three comes up. This is going to be three by eight. So there is a three by eight chance that given that this person reported it as a six, it actually was a six."
+    }
+  ],
+  "manifestSha256": "73f8fb16849b92582a6718cd0d09d9dd9b8c1e34e3bb1a7f376d9d07dff857cd",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "2ce5526739e59a78ed7114da566cc481c846a6681bc7eace40eb9c164a936edc",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "973041f6de9950c344d1be1e2dd6989d8324142458b5578d9a6d8519be124ede",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "5b39c6f0abb28c44848c4c14ead489c99a5510da021e44c6f40119c4db2b0ae3"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "f5d1ac3e633c28c407dd4925cd87f717904417c9194518d42b8c084a3df7187c",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "6db1a14ea23446723b96b76c025d1f1dbf97bc271460457c2c7a524f8663861c"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "e4c5dca4c39d02eb4de40cfb8a39a330513bc20815643591688807e601704fb1",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "72f7f91361db387c27ed42689ee81cbdd744d222a538c306ac1ce9412ddbc2ac"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "d3185ec92128a047164f501ae68d5b4fe5f50b131bb67d91975cc18801a5e072",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "a77b06cc50f6374523fe272b9daf24f929cf14859ac6712929ea49bfc8d77f5a"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "93b499838cd48ca4ce0ccf0a4d0191e5ce9d07156e16bb263089b9e4525cab59",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "caf758313b681fa934111bbf8016aed1a9eebce07dcd420df6e540f558ebf19e"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "9228722cd7e6c135088f52c4699d494f0b3a49ebb00ef46899dfedbc38d92dc9",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "95a8375eaba9fe1d3c872c7a473f541f4f836beeeab710d50753772f3e0f514c"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "ad3f59e69cbdd0a172cfeda3df5926ac5564a27a1ce09f1609518038465d8abb",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "94bfdf51bcc374ecf7420a10773ba3713d3454d3d4f5ca1ae9a537b3b1ef27ef"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "2009e14bc1d0555bddfd601a61d8f5f62f48b838839ce3af4c87450439e38901",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "6cc06c1b082d9514926b9fc8a72fcc5b68c25fcd0a5309e08affeb262a976065"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "1ac897d0d475f41cafbe42f53791cd893dbb45e49e23f203c66d633e2e13f7e6",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "80b7fb585d7233358b066826f08a4feaf3cf76f13d81a90068d34a119c4bbc6c"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "file": "unused-interrupted-chunk-003.log",
+        "reason": "Interrupted decoder attempt without complete JSON. Not used; completed fresh output local-chunk-003.json supplies this interval."
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "1GOBIeLm-xo",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/1GOBIeLm-xo.mp4/1GOBIeLm-xo.mp4",
+    "sourceVideoSha256": "e0dbf1e88b91fbc5ad8dcef83d15a160c01443665a673af8817ae4a014599489",
+    "checkedAt": "2026-11-24T00:05:47.699325+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "973041f6de9950c344d1be1e2dd6989d8324142458b5578d9a6d8519be124ede",
+      "local-chunk-001.json": "f5d1ac3e633c28c407dd4925cd87f717904417c9194518d42b8c084a3df7187c",
+      "local-chunk-002.json": "e4c5dca4c39d02eb4de40cfb8a39a330513bc20815643591688807e601704fb1",
+      "local-chunk-003.json": "d3185ec92128a047164f501ae68d5b4fe5f50b131bb67d91975cc18801a5e072",
+      "local-chunk-004.json": "93b499838cd48ca4ce0ccf0a4d0191e5ce9d07156e16bb263089b9e4525cab59",
+      "local-chunk-005.json": "9228722cd7e6c135088f52c4699d494f0b3a49ebb00ef46899dfedbc38d92dc9",
+      "local-chunk-006.json": "ad3f59e69cbdd0a172cfeda3df5926ac5564a27a1ce09f1609518038465d8abb",
+      "local-chunk-007.json": "2009e14bc1d0555bddfd601a61d8f5f62f48b838839ce3af4c87450439e38901",
+      "local-chunk-008.json": "1ac897d0d475f41cafbe42f53791cd893dbb45e49e23f203c66d633e2e13f7e6"
+    },
+    "retainedTextSha256": "470a911928d6e4b813fbdad046187bc563375ff4e372c7e6a9a414c7f12f5fb2",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "eb2ce240acdb40e9b3a973a948ae902536beb09f1c72c818ae0a2c307b9e0623"
+      },
+      {
+        "second": 55,
+        "file": "review-55.png",
+        "sha256": "9a73bc496994812273425e7d3c7cd4ab2de763db2247a8f4d5143b36f08545a2"
+      },
+      {
+        "second": 115,
+        "file": "review-115.png",
+        "sha256": "1ded4f681cf98ded89e38bcd498427d2b1e91a78043e68ee9e380b84290fde71"
+      },
+      {
+        "second": 155,
+        "file": "review-155.png",
+        "sha256": "0d0afd8e525bc1da3db2034de843b3363659816f8e329df2d0e65bfe792d3ec9"
+      },
+      {
+        "second": 205,
+        "file": "review-205.png",
+        "sha256": "dc2304f0ae3bfc26d37c691baa9a78cd4d3b1fd175c7518240de80c3e5287638"
+      },
+      {
+        "second": 265,
+        "file": "review-265.png",
+        "sha256": "6ebf161386fe18cda82bdc06eeca3c3a32113abff1e1a39a2a72f0b48d23a42d"
+      }
+    ],
+    "corrections": [],
+    "reason": "Read all nine complete English outputs covering267.888625seconds. Inspected six spread source frames and enlarged265second final board. Raw formula phrases and independent window boundaries remain unchanged. The source presents coin and die conditional probability tree examples. No separate notation correction added."
+  },
+  "boardCorrections": [],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "470a911928d6e4b813fbdad046187bc563375ff4e372c7e6a9a414c7f12f5fb2"
+  }
+}

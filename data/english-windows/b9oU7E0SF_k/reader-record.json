@@ -1,0 +1,140 @@
+{
+  "id": "b9oU7E0SF_k",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/khan-for-educators/indiacourse/xb6e0f5a42f01e035:get-started-with-khan-academy-eng/xb6e0f5a42f01e035:assign-content-to-your-students-for-in-class-or-at-home-weekly-practice/v/assigning-content-to-your-students",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/b9oU7E0SF_k.mp4/b9oU7E0SF_k.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-27T16:25:06.115547+00:00",
+  "audioDuration": 184.807625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59615,
+      "text": "Welcome to the Khan for Educators course. Now that you've created your student accounts, it's time to learn how to assign content to them as well. The class that you've created should now show up on your teacher dashboard. Do look at the teacher dashboard for a summary view of all your classes. Let's look at how to assign content to your student. Let's learn how to do that. In order to assign content to a particular class, select the class from the teacher dashboard. Click on the assignments tab on the left and within that click on assign. You would see that the subjects we had originally selected while creating the class show up in the drop down menu. Correspondingly, all of the relevant content for each of those subjects is also showing up. For example, here all the chapters of class 7 are showing up."
+    },
+    {
+      "startTime": 59615,
+      "endTime": 120710,
+      "text": "Clicking on a chapter reveals the subtopics within it. And on clicking again, it reveals the various content pieces, the videos, the exercises and the articles. There are also unit tests at the end of the chapter. It is possible to preview each of these content pieces before assigning it to the student, just by clicking on them. This step is important as it helps you as a teacher to decide what content you want the student to work on. To select individual pieces of content, click on the checkbox and then click on the blue assign button on top. Teachers usually assign a mixture of videos, exercises, articles, whatever they feel will be most useful for the student. The number in the brackets indicate how many assignments you've selected. On clicking assign, you can select whether you want all the students working on the same question or different."
+    },
+    {
+      "startTime": 120710,
+      "endTime": 184808,
+      "text": "Whether you want all the students in this class to work on this content or only a few. And what do you want the due date to be? The due date signifies the time by which all the students must complete the assignments. Once you have made the changes and click assign, the students will instantly get a notification that they have got an assignment from you. To see the list of the assignments you've given, click on manage assignments. If you want to edit the assignment or delete it, for example you want to change the due date, click on actions and edit or delete it as you wish. In our later videos, we have spoken about the student experience of the assignments as well as what are the tips and tricks to remember while assigning content. So make sure you continue watching."
+    }
+  ],
+  "manifestSha256": "0cd0e6b46a59876bfb00fdc956f9b5a43df96f14994c4ce4eb515f84f6b64bf0",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "4d15be863f9f5f407a329c4d90679cf4262fd1c3ea039e80dc1307a4d5e3e647",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "8221bf4161c5ad3d0c5b4e082e9f06807557064f86bd28616dfa1e74bec531c7",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "6a20ce2fa4e77ccdbaf583fa0e0773705a432c09e78740a89a4cfc28e170e576",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "turbo-chunk-001.json",
+        "rawSha256": "f4a19a62c0dfba07d88768aca567a26aaef69cc52f5d533bce0d51438f6eb9de",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "e9c1c39568010555c805da8341a4e2778ec6eac8e8e3380811ce739703119a2d",
+        "model": "large-v3-turbo-q5_0",
+        "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "c01d410ac31f376170fac40d69dc9704a24bdc99835c5761233fa5f6beb26d98",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "bf537da0263061c0b1f872ad722dccbef37f0bb7657ce3d7f326b54f30b9849e",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "b786de92c1fe3d7862f0c7b353625b675621201b2fe486064338c25814147dfd"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "b9oU7E0SF_k",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/b9oU7E0SF_k.mp4/b9oU7E0SF_k.mp4",
+    "sourceVideoSha256": "2dd41608a624da3d4e95d81a6e7c215ca22b2976a504805bbb38010727a3cded",
+    "checkedAt": "2026-11-27T16:25:06.111341+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "8221bf4161c5ad3d0c5b4e082e9f06807557064f86bd28616dfa1e74bec531c7",
+      "turbo-chunk-001.json": "f4a19a62c0dfba07d88768aca567a26aaef69cc52f5d533bce0d51438f6eb9de",
+      "medium-chunk-002.json": "c01d410ac31f376170fac40d69dc9704a24bdc99835c5761233fa5f6beb26d98"
+    },
+    "retainedTextSha256": "7a91f3e6782e3e52d2bbda303d0eb6d48b575ffb75f21fcc91e7fa4f75f32d32",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-001.png",
+        "sha256": "448e31989c846e340ffd548c612f63c20bbf0bf26b407e6946209f805b1871e0"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "84d7339fcf6d22d87fe3479cf11b899927cef8ccf1d147466621aa191cb9f9fc"
+      },
+      {
+        "second": 47,
+        "file": "review-047.png",
+        "sha256": "25c57fdaf8d531c257a99b6226488a6744dc2ed7996c5b2f7db9543f2fe75573"
+      },
+      {
+        "second": 70,
+        "file": "review-070.png",
+        "sha256": "eba536bbc94ce1a64646331e6131bcda89cc63ff0c1d0fa173372e46a52ad3ab"
+      },
+      {
+        "second": 93,
+        "file": "review-093.png",
+        "sha256": "ef33b9a7ea400d58c02ace2154a3beb6a697eb75834e1826e52f0f66ddb9aa08"
+      },
+      {
+        "second": 116,
+        "file": "review-116.png",
+        "sha256": "0681e0c2db597656f2690bbd5fd5d8255466d852e5874eedc5ddcd6ad36a926c"
+      },
+      {
+        "second": 139,
+        "file": "review-139.png",
+        "sha256": "a290d2108ced62a47ffe375fae9c637a1d510611e6abfbb053cce556e2aedebb"
+      },
+      {
+        "second": 162,
+        "file": "review-162.png",
+        "sha256": "670b2ca430666ba633e5436d6fd3456d52e61bf4c5e7b7854600797719f4509f"
+      },
+      {
+        "second": 183,
+        "file": "review-183.png",
+        "sha256": "1303fa7445641a822a7638c49701524c6693ad6c702e420622a00490215c111c"
+      }
+    ],
+    "reason": "All three full source audio windows,nine source frames and fullsize183 reviewed. Medium000002 match complete source instruction and terms. Turbo001 preserves source On clicking assign while medium001 changes On to When; medium retained unused. All chosen whole raw outputs unchanged with model/hash provenance and no text patches. All boundaries have detected silence. Source is a recorded older teacher interface demonstration,not a claim that the live teacher dashboard is unchanged."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "7a91f3e6782e3e52d2bbda303d0eb6d48b575ffb75f21fcc91e7fa4f75f32d32"
+  }
+}

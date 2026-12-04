@@ -1,0 +1,123 @@
+{
+  "id": "nwPJSVyCmw4",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/partner-content/exploratorium-ddp/expl-electromagnet/flyingtinsel/v/intro-flying-tinsel-science-snacks-exploratorium",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/nwPJSVyCmw4.mp4/nwPJSVyCmw4.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-28T10:21:18.037843+00:00",
+  "audioDuration": 26.47075,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 26471,
+      "text": "I bet you've never heard a scientist say abracadabra. I'm Paul Doherty, a scientist at the Exploratorium, and today I'm going to show you how to use static electricity to fly a piece of tinsel."
+    }
+  ],
+  "manifestSha256": "8fee65d050f2e8cf1e96860fa7411e9d819edbb1f9119ced8dac6b4ae2d5437c",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "155cf619c7193d1bc55f131f03bdf1593458eb95a3aa561491ed190066003c9a",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "72cd24d8ff9a928374347f14700c082316caffd111a9557766d75f43c89c82ca",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "155cf619c7193d1bc55f131f03bdf1593458eb95a3aa561491ed190066003c9a",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "turbo-chunk-000.json",
+        "rawSha256": "b98f5b0e286713d6140e159380359ecafd765aa92f2e87f3b735c6dd5460571b",
+        "reason": "Complete unchanged alternative retained; presenter surname spelled Dougherty instead of Doherty."
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "nwPJSVyCmw4",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/nwPJSVyCmw4.mp4/nwPJSVyCmw4.mp4",
+    "sourceVideoSha256": "a54ae21295d659838f882300f86ccddd301da48131b2ae16a429af9b05f237ed",
+    "checkedAt": "2026-11-28T10:21:18.037843+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "72cd24d8ff9a928374347f14700c082316caffd111a9557766d75f43c89c82ca"
+    },
+    "retainedTextSha256": "705d348d0f3d4c099587c6d7370965e12f513a1c7c8b8501bc3f4336197d4bd1",
+    "frames": [
+      {
+        "second": 0,
+        "file": "review-000.png",
+        "sha256": "75551524f86342fbf7ec224ceb3a6d7293f11000e125e3bf57cf444050039fd0"
+      },
+      {
+        "second": 2,
+        "file": "review-002.png",
+        "sha256": "a9c897df90f1ca8fa586287a92ce7b869ab7321036b4e24ea9e32b33aa11dcf8"
+      },
+      {
+        "second": 4,
+        "file": "review-004.png",
+        "sha256": "1de1ebb2bb22ab91227717eaeaa991b53e9a510b69227131894e7bcab16f6f86"
+      },
+      {
+        "second": 6,
+        "file": "review-006.png",
+        "sha256": "f441fa563e4978334dfc8486ea86cfc1eab691fbb90d6ff3b3abcc16ec2b9adb"
+      },
+      {
+        "second": 9,
+        "file": "review-009.png",
+        "sha256": "47c719f7ee065135a1af7b3bf09e33c3af8d2f78b0e2a219b8c5759ec6ab059e"
+      },
+      {
+        "second": 12,
+        "file": "review-012.png",
+        "sha256": "585f1512c6a0d5ce03a1754866822e6950ee4ecbf1d6ec0c1391575b9095d9ca"
+      },
+      {
+        "second": 15,
+        "file": "review-015.png",
+        "sha256": "43bcfc521ffc56806e3d04f9a2de33b83b59cecfabe8b380534f9440d8d2b4f9"
+      },
+      {
+        "second": 18,
+        "file": "review-018.png",
+        "sha256": "9d425c905f03f03c31676a8423c408b0193d814ee75f76ca88f9dd4d22cb1f5c"
+      },
+      {
+        "second": 21,
+        "file": "review-021.png",
+        "sha256": "409bc2c6b0f7fdd60fb3fd122d4dff922d20b4cb86775e37c631fd22d9e76cf8"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "d3ac55177bd0c3a4cc49be195b67831d83271efe4893c5285e56f86585dd13e9"
+      },
+      {
+        "second": 26,
+        "file": "review-026.png",
+        "sha256": "26fa4e72f9e8e82b13958ac064f36cd0a08afe42e63061668341fa65c63e2d9e"
+      }
+    ],
+    "reason": "Full 26.471-second source audio independently rendered and compared against the whole unchanged medium window. Every word matches, including all technical terms. Eleven source frames visually inspected showing a levitating tinsel loop and concluding Exploratorium montage. No math or repairs. Presenter name spelling supported by the Exploratorium source https://isaac.exploratorium.edu/%7Epauld/workshops/electrcicty%20static%20and%20dynamic/Electricitystaticdynamic.html . Turbo alternative retained unchanged."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "705d348d0f3d4c099587c6d7370965e12f513a1c7c8b8501bc3f4336197d4bd1"
+  }
+}

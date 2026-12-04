@@ -1,0 +1,126 @@
+{
+  "id": "ooNEIqK9AdQ",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-1-ncf/x2d5c3431f095f37d:fun-with-numbers/x2d5c3431f095f37d:introduction/v/building-with-tens",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/ooNEIqK9AdQ.mp4/ooNEIqK9AdQ.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T21:22:11.166809+00:00",
+  "audioDuration": 110.5734375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59851,
+      "text": "Zara has 30 blocks. She wants to build a tall tower but her rule is each part of a tower must have 10 blocks. Let's see how many parts she can build. She counts out 10 blocks and makes one group of 10 out of it. We call it one 10. Now she makes another group of 10 and now she has two groups that means she has two tens. 10 and 10 make 20 blocks in total. Now she adds one more group of 10. She has three tens now. Let's count 10, 20, 30. So, three tens equals 30 blocks."
+    },
+    {
+      "startTime": 59851,
+      "endTime": 110573,
+      "text": "Our tower is complete now. Remember we can say it both ways. 2 tens equals to 20 and also 20 equals 2 tens. Big numbers are made of tens. When we group things in tens, counting gets quicker and easier to understand. That's why we say 3 tens make 30 and 30 means 3 tens. So when you see a 20 or a 30 or even bigger numbers, try to find out how many tens are hiding inside. This will help you build, count and solve problems with a smile. Bye-bye."
+    }
+  ],
+  "manifestSha256": "7ba564807e1abcf1b545ad9fb2615ebe963d75225198af347a3326895472d66b",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "modelSha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "d9df4d71a185eab923507b6ecbb15fcf22ed7acff5de07a8386dc174008ca745",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "2bb5fae6fb4d55f015e316197732d5da4dc4479515b262cd26862e1d784004ff",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "24d63080b1320739e825893ceb8b5ec32d7a1df252e9c5862b321d4e08fb5b1b"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "1f6584f25cb68df9d3e99363d6f56e1e9350880ff89add10f541279af8055735",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "820ece780ffbb85dcc5ede8b3e216c71e04f080bee660589a6d819fab992ac1e"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "25114677ea357f26e61ab75cfc8e6765ee729141f76d007dd5e742360eeb7dd2"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "cb4b1cd144c340490a83cc8fb0be4b95fcde6009fe622713b68c09ece8c0a960"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "ooNEIqK9AdQ",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/ooNEIqK9AdQ.mp4/ooNEIqK9AdQ.mp4",
+    "sourceVideoSha256": "f78ad2b7a4c1d0075caa6daf5cf6dc7fbec402953f0b0744c279d08c89c3f2d9",
+    "checkedAt": "2026-11-26T21:22:11.164809+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "2bb5fae6fb4d55f015e316197732d5da4dc4479515b262cd26862e1d784004ff",
+      "local-chunk-001.json": "1f6584f25cb68df9d3e99363d6f56e1e9350880ff89add10f541279af8055735"
+    },
+    "retainedTextSha256": "25a653889e59cf29758511013522169f30badebca4378f10751afa7820681816",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "a6f623010e09098ddda9ec2b4d00a998d233cdf2546635f2b0c2da6a46f804b9"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "3401a97276286e60870c457fda6921b7588a888f4aef83812fa971c97eaa536f"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "35ea13bc867b658d721f29fa497b1775e6a980aea7958778920b9a0bef2f7e24"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "45b9ebdb69121280d4ec34ee32c166b19855476a1589419681744ed579fc1974"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "5586b4c2b61a30b40505651efede5ef138721c3f3ee290d9f188bb3a53c11529"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "932375e7c3ed04d2261951e8ca2bc7f47738917b4eeebc12398a7f724ae359dc"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "20a17439bd9878530bab78a5eb5fffcedfcd62c6e3be25bb016395daeb1bc08e"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "71e9ce647fde29b238c2ae25d1f4b46f93931bbeb6f89a0dc6206d78baeb44a5"
+      },
+      {
+        "second": 109,
+        "file": "review-109.png",
+        "sha256": "0da572226712be1a5925b5e5027c931e33c870524b2e36ab7402f44ec9a518f0"
+      }
+    ],
+    "reason": "Both complete turbo alternatives match full overlapping independent0to62 and60to110.574 audio and nine sourceframes:1ten10blocks,2tens20,3tens30,count10,20,30 and all ending instructions retained. Medium first omitted equals30blocks,so medium attempts retained unused. No raw text edits. Secondwindow opening Our tower matches independent second audio review;first overlapping review renders Her tower,pronoun not instructional. Parent clarified on Nov27 that placevalue hold only applies to wrong/unresolved instructional wording,not the category;matching windows eligible."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "25a653889e59cf29758511013522169f30badebca4378f10751afa7820681816"
+  }
+}

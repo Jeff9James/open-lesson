@@ -1,0 +1,92 @@
+{
+  "id": "eWago54rGRQ",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/10th-grade-melcs/x1cfbe2e54160ac98:2nd-quarter/x1cfbe2e54160ac98:image-formation-by-mirrors-and-lenses/v/reflection-of-light-intro",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/eWago54rGRQ.mp4/eWago54rGRQ.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-23T16:57:19.447907+00:00",
+  "audioDuration": 76.961625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60000,
+      "text": "We see plane mirrors every day. Nothing unusual about them. But if we curve these mirrors, things get interesting. Certainly, I appear smaller now and I can see so much more in this mirror than before. That's why these mirrors are placed for drivers to see other vehicles coming from the crossroads. But why does this happen? But wait, if we curve the mirror the other way, what? I look upside down now. And if I come closer, look, I flip back again. What is going on? So the big question is how does curving the mirror create these strange effects?"
+    },
+    {
+      "startTime": 60000,
+      "endTime": 76962,
+      "text": "That's our focus for this chapter. We will learn the rules of reflection and learn how to draw lines that will unravel the mysteries of these mirrors. So, are you ready? Let's get started."
+    }
+  ],
+  "manifestSha256": "975584926f8546eb38fed2c5802b9e86b1b74fec491dc3b480db76d8b935f99f",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "2b4f540213b524c91df99c8a33ca7608be37136d2fdf1218974f3b5b02aa28d5",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "2f788348eabe5c101a016e1364a9514d45280a1721eadf72e7358a3d298de693",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "a9be2025ae8a08ca7d6856b9fb67628847cd71708b57d143bbd0981f86e3fb8e"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "a521bfbf3ed5726f4e811c5d6cc4edf27d4ef72d622d19b7d60eba279ed2903e",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "f77371482337e759f22fd7714c54cefcaeed510c8a09a12d45bf32fe43ffbe2a"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "eWago54rGRQ",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/eWago54rGRQ.mp4/eWago54rGRQ.mp4",
+    "sourceVideoSha256": "410e2bf0eb234133f7c00803fdc9cd0fa243a47753a3300e21e6c503b5e27b75",
+    "checkedAt": "2026-11-23T16:57:19.444128+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "2f788348eabe5c101a016e1364a9514d45280a1721eadf72e7358a3d298de693",
+      "local-chunk-001.json": "a521bfbf3ed5726f4e811c5d6cc4edf27d4ef72d622d19b7d60eba279ed2903e"
+    },
+    "retainedTextSha256": "32e6db8e39d94c0a3d921a6fc2b8a2e27f21820b1795ba082457133dce3bf816",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "edf227df580cd25d5f1e481c3c1630dd014c83b82e380cb50436760d79b9882e"
+      },
+      {
+        "second": 25,
+        "file": "review-25.png",
+        "sha256": "cca646f7f14a11554f35c3ac420276c165a7c2713de0d73df647c82ed313afd3"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "8641815bde2858da6d675740ef5c1e2f0d921d940ed6cd0a7c0784873f59dca3"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "86ab3514145f3206b9a1906faf52cbe028ef099fdeec5f7a52f622fa8bad8348"
+      }
+    ],
+    "corrections": [],
+    "reason": "Read both complete English decoder outputs, covering76.961625seconds, and inspected four spread source frames. The source displays plane and curved mirror demonstrations and a final ray diagram, matching the introduction. No formula reconstruction or added explanation is needed. Every raw word remains unchanged; the60second boundary is not a detected silence and remains explicitly approximate."
+  },
+  "boardCorrections": [],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "32e6db8e39d94c0a3d921a6fc2b8a2e27f21820b1795ba082457133dce3bf816"
+  }
+}

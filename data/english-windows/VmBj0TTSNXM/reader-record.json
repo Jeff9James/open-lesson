@@ -1,0 +1,282 @@
+{
+  "id": "VmBj0TTSNXM",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:matrices-ncert-new/x6f66cbee9a2f805b:types-of-matrices/v/identity-matrix-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/VmBj0TTSNXM.mp4/VmBj0TTSNXM.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T23:09:25.107210+00:00",
+  "audioDuration": 418.609375,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 27717,
+      "text": "When you first learned multiplication many, many, many years ago, you got exposed to the idea that one times, I shouldn't use that symbol. One times some number is equal to that number again. And that makes intuitive sense. You're just literally saying one of this thing is just going to be that thing right over there. And you could view it as one when you're thinking about regular multiplication or scalar multiplication. It has this identity property."
+    },
+    {
+      "startTime": 27717,
+      "endTime": 59943,
+      "text": "it has the identity property of multiplication. One time some number is equal to that some number again. Since we are now exploring matrices and matrix multiplication, the question arises, is there some matrix that has the same property for matrix multiplication? To make that a little bit more concrete, is there some matrix I, and let me bold it as best as I can in my handwriting, is there some matrix I that if I were to multiply it times any other, I think I overbolded that one, but I'll just go with it. If I were to multiply it times"
+    },
+    {
+      "startTime": 59943,
+      "endTime": 90291,
+      "text": "any other matrix A, that the resulting product is going to be matrix A again by the standard conventions of matrix multiplication. To make that a little bit concrete, let's just imagine. Let's just take an example for A. Let's say that our matrix A, let's go 3 by 3. Let's say it is 1, 2, 3, 4, 5, 6, 7, 8, 9. What I encourage you to is pause this video and try to think about whether you can construct some matrix I."
+    },
+    {
+      "startTime": 90291,
+      "endTime": 119697,
+      "text": "And first think about even what the dimensions of matrix I have to be in order to, when you multiply the two this way, when you multiply I times A, you get A again. I'm assuming you've given a go at it. So let's think this through. Let's throw matrix A down there. Let's say copy and paste. Let's first think about what the dimensions are going to have to be. When I multiply my matrix I, when I multiply my matrix I times A right over here, I get"
+    },
+    {
+      "startTime": 119697,
+      "endTime": 150697,
+      "text": "A again. I'm multiplying something times a 3 by 3, 3 by 3 matrix, and I'm getting another 3 by 3 matrix. There's a few things that we know. First of all, in order for this matrix multiplication to even be defined, this matrix, the identity matrix, has to have the same number of columns as A has rows. We already see that A has 3 rows. So this character, the identity matrix, is going to to have to have three columns."
+    },
+    {
+      "startTime": 150697,
+      "endTime": 179851,
+      "text": "We also know that the dimensions of the product, the rows of the product, are defined by the rows of the first matrix. So this has to be also a 3 by 3. And of course, the columns of the product are defined by the columns of the second matrix. This is what defines this. These middle two have to match. And then the rows of the first matrix define the rows of the product. And then the columns of the second matrix define the columns of the product."
+    },
+    {
+      "startTime": 179851,
+      "endTime": 209570,
+      "text": "We know this has to be a 3 by 3 matrix. Now, what else do we know? We know what the product needs to be. It also needs to be 1, 2, 3, 4, 5, 6, 7, 8, 9. Let's think about it. To get this first entry right over here, we're going to have to multiply this row. This row times this column. Since you take the dot product of it, I'm going to have to multiply something times 1 plus something else, times 4 plus something else, times 7 to get 1."
+    },
+    {
+      "startTime": 209570,
+      "endTime": 240873,
+      "text": "Let's just think about it in the most, I guess we could say 9 possible way. What happens if we just multiply 1 times this 1 to get 1 and then 0 times 4 and add to it and then 0 times 7? I think that works out. When you take this product, this entry right over here is going to be 1 times 1. 1 times 1 plus 0 times 4, 0 times 4 plus 0 times 7 plus 0 times 7. That worked out quite well, but let's just make sure that that still holds."
+    },
+    {
+      "startTime": 240873,
+      "endTime": 270591,
+      "text": "What happens when we multiply this row times this column or times this column to get this entry right over here? It works out. It's 1 times 2 plus 0 times 5 plus 0 times 8. So it makes sense. You get 2 again. Same thing when you do it for this third column. 1 times 3 plus 0 times 6 plus 0 times 9 is going to be 3. Now, what do we do in the second row? Let's think about it a little bit. The second row right over here"
+    },
+    {
+      "startTime": 270591,
+      "endTime": 300124,
+      "text": "is going to determine what values we get over here. For example, to get this entry right over there, we're going to multiply this row, we're going to multiply this row, times this column, times this column. We wanted to have the four. So one way to think about it, we just want this middle entry here. So let's multiply 0 times 1 plus 1 times 4 plus 0 times 7, and then we're going to get 4. That works out for this next entry right over here. 0 times 2 plus 1 times 5,"
+    },
+    {
+      "startTime": 300124,
+      "endTime": 330747,
+      "text": "plus 0 times 8, we get 5. It will work out the same for this entry over there. Now for this last entry, for this bottom row right over here of our product, to do that, we're going to have to multiply this row times these columns or take, I guess you could say the dot product. To get the 7, we want to multiply this row times this column or take the dot product of this row and that column. If we want the 7,"
+    },
+    {
+      "startTime": 330747,
+      "endTime": 357464,
+      "text": "Let's multiply 0 times 1 plus 0 times 4 plus 1 times 7. Just like that, you'll see that that works. That gives us a 7 for this entry. It gives us, when you take the dot of this and that, it gives you an 8 for this entry. You take the dot product of that and that, it gives you the 9, the 9 for that entry. Just like that, we have constructed a 3 by 3 identity matrix."
+    },
+    {
+      "startTime": 357464,
+      "endTime": 389879,
+      "text": "The 3x3 identity matrix is equal to 1, 0, 0, 0, 1, 0, and 0, 0, 1. As you will see, whenever you construct an identity matrix, if you're constructing a 2x2 identity matrix, so I can say identity matrix 2x2, it's going to have a very similar pattern. It's going to be 1, 0, 0, 1. If you have a 4x4 identity matrix, it is going to be, you could guess it 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1. You essentially just have 1s down the diagonal going from the top left to the"
+    },
+    {
+      "startTime": 389879,
+      "endTime": 418609,
+      "text": "to the bottom right. What's neat about identity matrices, you multiply it times any matrix and you're going to get that matrix again. Now, another thing I encourage you to do is we've just shown that I times A is equal to A. But I'll let you do this after this video. What about A times I? We've seen that matrix multiplication, the order matters. So what happens here? If you take A times I, do you still get A?"
+    }
+  ],
+  "manifestSha256": "501d381242d6c25b4eaea46d3f1cc0c94930e87d7e1c1811e76fd63eda5b84c6",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "229b3b56fab4569d4f94b8b84f051eb0851ef00381654e4ef7a7d4093d87fa6b",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "0ce43a595703336cb9338e61ea1e0000f98e504fcfbf79768e537c9fd8bdb805",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "69f9560d86f7900e038f8e1948b18280981da5dfc08480413a6cf7afb6dd235d"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "1df3194614f24121a7c76625960789373bba1b0124f2acf4c82b87714ff96364",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "4709d9295f292298db06943cd1dd72250e775f06655d1be23973d1fe31eea283"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "b0394b52e7602415765b7768373c78de4fe9812a40da83a67d5d5c4532e174ff",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "a92be35f89fc6f832dc64bbcdbda3e24048839648332e25cb26b4461fea1541d"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "03cf373f6368b254a705daa35e2e44ea52658dde2e9a0c61a75668ebe5a97505",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "36bb1c55ddb57c13100d16a4685399e3fca70cd4b9bdf356f5f7c7a13ba45f7c"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "005290c2e7e32b8a85b50bb89c8052658a3620917b2148a2cab370643b647813",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "ccd888012a25b6de6786669bfcb01627ff45420f4cc2411ee3cd739bf60b2770"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "7666944c11a53387ef59b5d84b9c4cef1d42cec12be276edc4e74820d275b7be",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "36e938a29fa635c1ce9f754f7bacb3062afcbbe76cd91f1b3be7ada65fba1970"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "44fe1733ec4c1a32c8885b16982c3947baa5026ccba34af7683ecbcd4db58b56",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "e95b974055b1582668b66c3ade4ac22ed91bc0fa8fa71a5d10ab31ee63e4aeff"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "2804c26fa4af8fd46092703a1a6fef6d500926afa5294d21a4cad659f585272b",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "4179f3ec322d4123e069b2e3931b6a42527420a947556bcb079a82fef62d6db7"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "9f0046cdcadbb2302eb0479d8019184005228c0d6836dbcd30857585f1c68063",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "b3648fbbf38fac313efdeb8837adaf7deb6ce7db7fd89296985f40d4c29e58a0"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "b7d732cac6af9548555363ec682db7367ad87618190999f8707c5a9c8c65ef5a",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "bbaa268cc33ed20c237a66a13d531db8ad8532915ede62ba2a4c520454001591"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "58b38622526e1ee10adf411464f3a6e6eb09b187c503d66add351cf7a77fabc0",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "ba89b88e71065a6d3c9b0c69d4d95b1167aaef1b14fd986b8017eebfad226ccc"
+      },
+      {
+        "rawFile": "local-chunk-011.json",
+        "rawSha256": "3527a9fe345e592e25e2126df0d31348e6f571db6c8ecf592399545c95b63cfd",
+        "audioFile": "chunk-011.wav",
+        "audioSha256": "00d3e0b192be6a82fdb83b07c316b5fd25ccf0b3f7274ae067ce658ba639cd71"
+      },
+      {
+        "rawFile": "local-chunk-012.json",
+        "rawSha256": "607da417f7d414cdb67da5edacee760b1a86495743b2cb604db99af2e651f360",
+        "audioFile": "chunk-012.wav",
+        "audioSha256": "20ea5816eaabd6c6045bdb9e15937f64eb98b8cc7fa7e718394ba45274889844"
+      },
+      {
+        "rawFile": "local-chunk-013.json",
+        "rawSha256": "5bcf222d5209b46861dd622d4a056fefbb0bd6d7279f52ecaf25af85b05381ec",
+        "audioFile": "chunk-013.wav",
+        "audioSha256": "7419363afeb0a820fdb5235afc2f39ffd815f153c606af0e61a9244e27d81e97"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "VmBj0TTSNXM",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/VmBj0TTSNXM.mp4/VmBj0TTSNXM.mp4",
+    "sourceVideoSha256": "f8ba365fe4913d2aeb89e4808b202c56fc5e00fad90e77ff83957488178f0f98",
+    "checkedAt": "2026-11-24T23:09:25.093156+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "0ce43a595703336cb9338e61ea1e0000f98e504fcfbf79768e537c9fd8bdb805",
+      "local-chunk-001.json": "1df3194614f24121a7c76625960789373bba1b0124f2acf4c82b87714ff96364",
+      "local-chunk-002.json": "b0394b52e7602415765b7768373c78de4fe9812a40da83a67d5d5c4532e174ff",
+      "local-chunk-003.json": "03cf373f6368b254a705daa35e2e44ea52658dde2e9a0c61a75668ebe5a97505",
+      "local-chunk-004.json": "005290c2e7e32b8a85b50bb89c8052658a3620917b2148a2cab370643b647813",
+      "local-chunk-005.json": "7666944c11a53387ef59b5d84b9c4cef1d42cec12be276edc4e74820d275b7be",
+      "local-chunk-006.json": "44fe1733ec4c1a32c8885b16982c3947baa5026ccba34af7683ecbcd4db58b56",
+      "local-chunk-007.json": "2804c26fa4af8fd46092703a1a6fef6d500926afa5294d21a4cad659f585272b",
+      "local-chunk-008.json": "9f0046cdcadbb2302eb0479d8019184005228c0d6836dbcd30857585f1c68063",
+      "local-chunk-009.json": "b7d732cac6af9548555363ec682db7367ad87618190999f8707c5a9c8c65ef5a",
+      "local-chunk-010.json": "58b38622526e1ee10adf411464f3a6e6eb09b187c503d66add351cf7a77fabc0",
+      "local-chunk-011.json": "3527a9fe345e592e25e2126df0d31348e6f571db6c8ecf592399545c95b63cfd",
+      "local-chunk-012.json": "607da417f7d414cdb67da5edacee760b1a86495743b2cb604db99af2e651f360",
+      "local-chunk-013.json": "5bcf222d5209b46861dd622d4a056fefbb0bd6d7279f52ecaf25af85b05381ec"
+    },
+    "retainedTextSha256": "a31f83c68a5dd2486c18ba603a214335175f9bfea6924bc985eb7fa0d4e6a68c",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "b49185d4b43e76ca3c99503536bd7894122b23d568d4b6d020ec2b9c3f19f60d"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "05f88a5914d158ca755ab36c9f89d89383e57e256860cb0c80e4838916e3d47c"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "397fd159d0f4c1e64b102fd56747d1eef7372044743871efd51531256852002a"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "4621d2ecc6fcce65b15f7d87742bc2b10397a7ae75b032c847c72348c3cda0f1"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "52d0005ffe4b9a6973925c61ef308c1138d2d181f69a3ea85473896ad5b08ba9"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "bc169b44fc601ce003f1cfe68a4f8ef609440c7ee12adf7bdf60bd57f735e4ac"
+      },
+      {
+        "second": 360,
+        "file": "review-360.png",
+        "sha256": "3cec9f4504a387b91faa0a3a1ac4d2124594b70dc66a88aabf13b90968755e19"
+      },
+      {
+        "second": 418,
+        "file": "review-418.png",
+        "sha256": "eae2182a5b2c36c59beb25781ea7397489295437da1ec5d92f2beec07b9e5ee2"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 180,
+        "text": "The board uses A with rows (1, 2, 3), (4, 5, 6), and (7, 8, 9), and seeks IA = A. Its dimension annotations are (3\u00d73)(3\u00d73) = (3\u00d73). The inner dimensions must agree for multiplication; the outer dimensions give the shape of the product. Thus the identity matrix sought in this example has three rows and three columns."
+      },
+      {
+        "second": 360,
+        "text": "The constructed left identity has rows (1, 0, 0), (0, 1, 0), and (0, 0, 1). The board explicitly writes the first product entry as 1\u00b71 + 0\u00b74 + 0\u00b77. The colored row-column markings track the first row selecting entries 1, 2, 3; the second row selecting 4, 5, 6; and the third row selecting 7, 8, 9. This preserves A in the displayed product."
+      },
+      {
+        "second": 418,
+        "text": "The completed board shows I\u2083 with rows (1, 0, 0), (0, 1, 0), (0, 0, 1); I\u2082 with rows (1, 0), (0, 1); and I\u2084 with rows (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1). Each has ones on the top-left to bottom-right diagonal and zeros elsewhere. The final AI = ? is a question left for the viewer, not a second product worked out in this lecture."
+      }
+    ],
+    "reason": "Read all fourteen unchanged English windows covering 418.609375 seconds. Independently checked the complete opening source audio as English. Inspected spread source frames and full 180/240/360/418 boards. Separate notes preserve dimensions, original matrix, row-column construction, the three identity examples and the final unanswered right-multiplication question. Raw unchanged."
+  },
+  "boardCorrections": [
+    {
+      "second": 180,
+      "text": "The board uses A with rows (1, 2, 3), (4, 5, 6), and (7, 8, 9), and seeks IA = A. Its dimension annotations are (3\u00d73)(3\u00d73) = (3\u00d73). The inner dimensions must agree for multiplication; the outer dimensions give the shape of the product. Thus the identity matrix sought in this example has three rows and three columns."
+    },
+    {
+      "second": 360,
+      "text": "The constructed left identity has rows (1, 0, 0), (0, 1, 0), and (0, 0, 1). The board explicitly writes the first product entry as 1\u00b71 + 0\u00b74 + 0\u00b77. The colored row-column markings track the first row selecting entries 1, 2, 3; the second row selecting 4, 5, 6; and the third row selecting 7, 8, 9. This preserves A in the displayed product."
+    },
+    {
+      "second": 418,
+      "text": "The completed board shows I\u2083 with rows (1, 0, 0), (0, 1, 0), (0, 0, 1); I\u2082 with rows (1, 0), (0, 1); and I\u2084 with rows (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1). Each has ones on the top-left to bottom-right diagonal and zeros elsewhere. The final AI = ? is a question left for the viewer, not a second product worked out in this lecture."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "a31f83c68a5dd2486c18ba603a214335175f9bfea6924bc985eb7fa0d4e6a68c"
+  }
+}

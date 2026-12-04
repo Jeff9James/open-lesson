@@ -1,0 +1,461 @@
+{
+  "id": "afG4F0qKZZQ",
+  "sourceMode": "khan-augmented-transcript",
+  "status": "ready",
+  "sourceUrl": "https://www.khanacademy.org/humanities/constitution-101/x7a03a96a83aa80ff:principles-of-the-american-revolution-the-ideas-and-events-that-led-to-change/x7a03a96a83aa80ff:principles-of-the-american-revolution-natural-rights-popular-sovereignty-and-the-rule-of-law/v/where-did-the-founders-get-the-idea-of-popular-sovereignty-01",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/afG4F0qKZZQ.mp4/afG4F0qKZZQ.mp4",
+  "text": "The one that I find really helpful to think about is going back to 1215, to the Magna Carta. For a long time, when kings asserted their power and were crowned, one of the things that they were often asked to do by the nobles was to guarantee that they wouldn't do certain things. Imagine \"Game of Thrones\": there's a new king, and all the wealthy people in the city where the king rules are going to say, \"Promise us you'll still let us... we still want to trade unimpeded with the people of this place,\" or, \"You know, we still want to be able to exploit these workers over here in this way,\" or, \"We believe in this witchcraft thing, and don't tell us we can't do that anymore.\" Kings or queens would sometimes make lists of promises, not so much to the people, but to the wealthy people, to the nobles, saying, \"I won't do this, and I won't do that, and I won't do this.\"\n\nKing John of England in 1215 was in an extremely weak position, and the nobles and barons said, \"You need to make us a list of a lot of things you're not going to do.\" And he made this big list, the Magna Carta, basically a big charter of all the things he wouldn't do. You know, \"I won't just take your castle, I won't have my soldiers just invade your home, I won't just put you in jail without a trial.\" They don't seem like extremely charitable things, but it was a document in which the king essentially conceded, \"I don't have the right to do just anything to you. There are some things I cannot do because there are some ways in which, although I am your sovereign, I am the king, and therefore I rule over you, there are some ways in which the document begins to concede you are sovereign, you rule over yourself, and I can't take some things from you.\"\n\nSo that's 1215, that document, you know, it basically gets torn up and forgotten almost as soon as it is signed by the king, who never honors any of those things. But in the 17th century, there's a big dispute between Parliament and the King because the King starts to say, \"Oh, I don't grant you anything. All rights are mine. I am the King. My right comes from God. I am the Divine King. God appointed me. I'm in charge of all of you. My right is divine,\" and asserted this thing called the divine right of kings. And so Parliament was like, \"Yeah, but we don't want to pay these new taxes,\" or, \"Yeah, but we don't like it when you seize people and throw them in the Tower of London,\" or, \"Yeah, but we think that Parliament should meet every year,\" or, \"Yeah, but we think we passed the laws and then, you know, you agreed to them.\" And the King was like, \"No, no, I'm the King, and God tells me that I'm right about everything.\"\n\nSome clever people who were opposed to the King said, \"Oh, you know what we have, though? We have that Magna Carta from 1215 that everyone kind of forgot about.\" And they're all, \"Yeah, you know what? We have this thing, Magna Carta, and it means that you can't do all this stuff to us. It means, actually, you might have this divine right of kings—we're not going to stipulate that. We have an ancient Constitution,\" and they started calling the Magna Carta their ancient Constitution.\n\nThe political game is, who has greater authority? Parliament said, \"We have an ancient Constitution, and you are bound by it, and in this, it determines that we, Parliament, are sovereign.\" And then they began to assert these claims, asserting that in time immemorial, kind of also relying on Locke's social contract theory, in some timeless, unidentified place, at some point in the mystical past, the people of England, who are sovereign because all people are born with natural rights and they must grant their consent to be governed, they had given their consent not to the King but to Parliament. And therefore, Parliament was really the sovereign. And that was the big fight of the English Civil War. And, you know, it is a civil war; a king is beheaded over it. And it's essential to understand that political battle to understand the founding of the United States.",
+  "sourceResponseSha256": "e600b9806dbda6be2f216a7fd8b55e9565976ae0c3838cc035803788726f664d",
+  "videoSha256": "449b0849879437b7f46d54ac530d4a11e32781c9b76cababf40019e0d1ef47f8",
+  "audioSha256": "0dd68785a673770883e6f6e5ebcb4a76bd266bc422d01fcbbaa9fb48d596361e",
+  "audioDuration": 264.0573125,
+  "createdAt": "2026-11-29T19:09:55.546327+00:00",
+  "review": {
+    "fullAudioCompared": true,
+    "framesInspected": true,
+    "sourceTextIsEditedNotVerbatim": true,
+    "reason": "Full 264.0573125 second audio independently compared with unchanged source and all 88 available three-second frames from 0-261 inspected. Final264 frame was not decodable and excluded rather than claimed inspected. Source edits connectives, tense and false starts. Full Magna Carta1215 explanation, King John, nobles, rights examples, seventeenth-century dispute, divine right, parliamentary claims, ancient constitution, Locke and consent argument and English Civil War conclusion retained. No instructional name or term conflict. Source historical interpretation retained without rewriting. No paragraph timing invented."
+  },
+  "frames": [
+    {
+      "second": 0,
+      "file": "review-000.png",
+      "sha256": "e00b04be7cfb8b4c6b53c332f3ee406b252284adf938340a4f78c042df3d8eb9"
+    },
+    {
+      "second": 3,
+      "file": "review-003.png",
+      "sha256": "1fe8585a4395fad4cbd1f9dd5fb1f7574858db760bc0971a80d66c79993745b2"
+    },
+    {
+      "second": 6,
+      "file": "review-006.png",
+      "sha256": "b091c68a1d4e170901e39a7a799e9187f94c838fa514ff8b3e2bbf95b34febda"
+    },
+    {
+      "second": 9,
+      "file": "review-009.png",
+      "sha256": "42387752c01ca8f147093acad5972b8a7c397e411737473b3eb8215596d258e1"
+    },
+    {
+      "second": 12,
+      "file": "review-012.png",
+      "sha256": "c97e642622271e1b4fdf9caf168d63d21000a581f63db8cfe05368c56a3a8579"
+    },
+    {
+      "second": 15,
+      "file": "review-015.png",
+      "sha256": "b73b9b58151539b8e11e72f9d61db32e452980e2cb63b3209abf8afb8aadcabf"
+    },
+    {
+      "second": 18,
+      "file": "review-018.png",
+      "sha256": "11d5b3707b64958fef6f162da365e7bf4af5570eafad7dac4ff684b3ddb7bb30"
+    },
+    {
+      "second": 21,
+      "file": "review-021.png",
+      "sha256": "def16dae25f5e36040bf3f4cc693e63b10b206fb712ad0881f8c0d5c88731896"
+    },
+    {
+      "second": 24,
+      "file": "review-024.png",
+      "sha256": "6c1d128cb89523b42d3041a73ad6a5a4ca284888e4ed6a04069aab37c9e6bb23"
+    },
+    {
+      "second": 27,
+      "file": "review-027.png",
+      "sha256": "bd27bd2d0e3468a25ac2f679cb110d1c5b73ac2881837dc26413f14253d176c6"
+    },
+    {
+      "second": 30,
+      "file": "review-030.png",
+      "sha256": "5be7b17beceda59ec0f4563dd4ad19b30cf8c785838bdb58c0fb3070cdbf771c"
+    },
+    {
+      "second": 33,
+      "file": "review-033.png",
+      "sha256": "00c87dc15aa54cad32b740ad1a1f4778e12e681a379349685aa5a80aab934791"
+    },
+    {
+      "second": 36,
+      "file": "review-036.png",
+      "sha256": "27711d6ee6cf7dc85ca0f8aa4ceeded758e47eb2b3224f71293a259eb2c057e3"
+    },
+    {
+      "second": 39,
+      "file": "review-039.png",
+      "sha256": "b53c64018dc8398c4244f4247af762957473b061f98a930d33e995d362595935"
+    },
+    {
+      "second": 42,
+      "file": "review-042.png",
+      "sha256": "7a48386d23f9c34b70d52ac0bff46a6636a084264f99e9c58e2a49f750985f9c"
+    },
+    {
+      "second": 45,
+      "file": "review-045.png",
+      "sha256": "c11d8253ed964ed291aca31504e25770d4936021eb38ae22790bfde0cb77427f"
+    },
+    {
+      "second": 48,
+      "file": "review-048.png",
+      "sha256": "5385d61f01ac3de3342b067f8ff2fc2a72e1c5ef06e839a870a1e6dab9c947ea"
+    },
+    {
+      "second": 51,
+      "file": "review-051.png",
+      "sha256": "cd2153856427390af5e3fcedb66ec658c4b5cbf5c004eb6243f7fb6893fb8d57"
+    },
+    {
+      "second": 54,
+      "file": "review-054.png",
+      "sha256": "caad215f0beae2d59267148dedde9ea2bc2b6c6cb4bc8a3f583196e6ab2d5eb1"
+    },
+    {
+      "second": 57,
+      "file": "review-057.png",
+      "sha256": "562f340f6456f31b6183adf9ca845a8c86639fc3be36c729ad730cda8d34bb58"
+    },
+    {
+      "second": 60,
+      "file": "review-060.png",
+      "sha256": "8a5206de7aaab7ff285a04f24066ac41e17d64b0bf06a7530eec21eb9e46f55b"
+    },
+    {
+      "second": 63,
+      "file": "review-063.png",
+      "sha256": "454063e2dca070191cba03cadceb4f010e8b6f38d26e64c7c45edcfa8e395e9a"
+    },
+    {
+      "second": 66,
+      "file": "review-066.png",
+      "sha256": "fd3f88800ec5a72857da94d1887cd4220fcc139c3335ff129236f588c3f021b2"
+    },
+    {
+      "second": 69,
+      "file": "review-069.png",
+      "sha256": "26758e1b0f762c0b92d7a64492e508c53abc6093423da2c3e3c6e3905f657991"
+    },
+    {
+      "second": 72,
+      "file": "review-072.png",
+      "sha256": "0111cdc2bbd1872dae918cb6343a6ecc9a8429c91f40726122f8e33cbcae3634"
+    },
+    {
+      "second": 75,
+      "file": "review-075.png",
+      "sha256": "a449b5e77010f32f6feef096f19bf514e196ccabfa9e57ae68d16fb234d2001d"
+    },
+    {
+      "second": 78,
+      "file": "review-078.png",
+      "sha256": "bbaf1685cb79c03387d2a58dce5dd3adbdc26b22d008173f47f7e08f0133b2d7"
+    },
+    {
+      "second": 81,
+      "file": "review-081.png",
+      "sha256": "5d571861595069585e38932b2b549920f13c4e3238cf00952ad1ad87df36feec"
+    },
+    {
+      "second": 84,
+      "file": "review-084.png",
+      "sha256": "94e7af101db0bf9a3562af4921966cd067a3cabdadece485d3ed53f670829de9"
+    },
+    {
+      "second": 87,
+      "file": "review-087.png",
+      "sha256": "a3a1d1a1d53cca9f1174a95e8c9a48981c636684de0d92141b93cbb98d167977"
+    },
+    {
+      "second": 90,
+      "file": "review-090.png",
+      "sha256": "702581775296ab80da61fada8d89e940f49f200ac660a99aabf5b6a72610bd18"
+    },
+    {
+      "second": 93,
+      "file": "review-093.png",
+      "sha256": "3672a77eb44adb5db38570ac94e031750fb8abb7f453288938171ffa3723ccdf"
+    },
+    {
+      "second": 96,
+      "file": "review-096.png",
+      "sha256": "8b2262b9b04619c156c2412650d7ee65ebbf35c3068ce37efdf2e32211cf43d7"
+    },
+    {
+      "second": 99,
+      "file": "review-099.png",
+      "sha256": "bdc1065183613651173b21a60487e0ba3ae9602c15e25b5590f08c3217ad8d7d"
+    },
+    {
+      "second": 102,
+      "file": "review-102.png",
+      "sha256": "ec7546b388bcd74ed9c8f2d09587466c1655cc0875a4ade52bf485cc5fff1ca0"
+    },
+    {
+      "second": 105,
+      "file": "review-105.png",
+      "sha256": "48c7acb39d8fdf6cb9536e01b3764eb57f1a7714780c9261a2619010668bc974"
+    },
+    {
+      "second": 108,
+      "file": "review-108.png",
+      "sha256": "d6132269777dd91b06ebe344f3e3886b90d808062091478cb3526cbb044b6c92"
+    },
+    {
+      "second": 111,
+      "file": "review-111.png",
+      "sha256": "2c9da3460e7537440a3a6cf923efd24af7538da62267ef710538bc323ec96205"
+    },
+    {
+      "second": 114,
+      "file": "review-114.png",
+      "sha256": "5dafded2a6451b20abd0d150d97113e7ef6f19465cbab6ac14d6c2bac748ae70"
+    },
+    {
+      "second": 117,
+      "file": "review-117.png",
+      "sha256": "fa1d5b2277bc5e8305f77d2edbb9b4f90f8190854646d919cc9bc700072d153d"
+    },
+    {
+      "second": 120,
+      "file": "review-120.png",
+      "sha256": "4cec1b73899d3a5a95778b0c49aef1b399f48ca456467bb9142205bdf870efea"
+    },
+    {
+      "second": 123,
+      "file": "review-123.png",
+      "sha256": "176d95be0a19d229c33758fa96ba355d9c08fda88026970cc34b7c9460d1eb0a"
+    },
+    {
+      "second": 126,
+      "file": "review-126.png",
+      "sha256": "21547d794a18288f5325963c896619dc76107e8e7060543ae31481f64b7ceaef"
+    },
+    {
+      "second": 129,
+      "file": "review-129.png",
+      "sha256": "6c7c214b7e700b9da64ab98f45a97cb44a05410680627bf8d2ce2b30a439ad1c"
+    },
+    {
+      "second": 132,
+      "file": "review-132.png",
+      "sha256": "93082493d4e4671ced4caa0213ee9d8aa3474bb7b5a0266b5fa3e1682a983dfe"
+    },
+    {
+      "second": 135,
+      "file": "review-135.png",
+      "sha256": "6d638af47469eb00b23bcfa1aa38e9ba1c160ac3f7da422831f04a67a602383f"
+    },
+    {
+      "second": 138,
+      "file": "review-138.png",
+      "sha256": "59f2b6402e8648b4e8b981e6f3029390bedca25a19d7f5ca3feefeb0583122c1"
+    },
+    {
+      "second": 141,
+      "file": "review-141.png",
+      "sha256": "e73633d91eb1ffcd0a1eb6fefc06e39518cdfe305cf1d3df28faa8bdab7271ac"
+    },
+    {
+      "second": 144,
+      "file": "review-144.png",
+      "sha256": "1d4f7c184a38f9a4df0b5331811bf20ffc02c4f1b95cf7b1dbae08f60a3703b2"
+    },
+    {
+      "second": 147,
+      "file": "review-147.png",
+      "sha256": "74908d706464c5e4deac52b427f5b34ffcf3692e26c3e5de3a6f34d79876b280"
+    },
+    {
+      "second": 150,
+      "file": "review-150.png",
+      "sha256": "d8afc2dc6508113aad89e27eae777871c27b2582d31fda735b5d514adf80000d"
+    },
+    {
+      "second": 153,
+      "file": "review-153.png",
+      "sha256": "31c70bd55d75acc08f5d037b7e22eef2de47892143f972200bbfd723b3ad320d"
+    },
+    {
+      "second": 156,
+      "file": "review-156.png",
+      "sha256": "835a896681a5cf21cc4adeaaa3639b4320b78c3c1ef094024640764e58e278d2"
+    },
+    {
+      "second": 159,
+      "file": "review-159.png",
+      "sha256": "ab72c714520c59c7ae9ed06ded96bfee8b041f9812bb8a1ace95bc1e1dae91c8"
+    },
+    {
+      "second": 162,
+      "file": "review-162.png",
+      "sha256": "fadf20ebff43ef12ce9fb86ab91af26764d639d790d0f542df53c5f82a70b283"
+    },
+    {
+      "second": 165,
+      "file": "review-165.png",
+      "sha256": "905e75783c0ab8cdff144b69bf05171a0a24e4ca26b0af22b709579527ebaa40"
+    },
+    {
+      "second": 168,
+      "file": "review-168.png",
+      "sha256": "93f9e30c2fcddfd2964bb897a5973c588cfa70d9b4796e0c9a0c09118b058b30"
+    },
+    {
+      "second": 171,
+      "file": "review-171.png",
+      "sha256": "09866120613206b7c65c0807e4b65ace648b0c63c938a8d7cb4db82dabc626a8"
+    },
+    {
+      "second": 174,
+      "file": "review-174.png",
+      "sha256": "f1177f35d4335953914c10070bb5f6c722a567a67f831b814d8dc28125cf96af"
+    },
+    {
+      "second": 177,
+      "file": "review-177.png",
+      "sha256": "6320b9900f6af302c958eac90717345926e382b2c298136de3d69fa2cbc18bca"
+    },
+    {
+      "second": 180,
+      "file": "review-180.png",
+      "sha256": "2a0052baecb1647ab5e51e1e50ca84649305d5b5b78576cea70869ef6b3c553f"
+    },
+    {
+      "second": 183,
+      "file": "review-183.png",
+      "sha256": "e6a15f7a8487e798c822eff02a32a062208f4cd47224065ce0fa829b99458c09"
+    },
+    {
+      "second": 186,
+      "file": "review-186.png",
+      "sha256": "1a55467fc23ebe4d9e1a01b120875df88b68f0b7e7d9065539fbf8f5b7e2e42b"
+    },
+    {
+      "second": 189,
+      "file": "review-189.png",
+      "sha256": "b711482cad0b080f8e8f7cc4525e97a43a028ac2c91de9fbad7e834f7ad243bc"
+    },
+    {
+      "second": 192,
+      "file": "review-192.png",
+      "sha256": "42dbf4798ebbf35db904e17c4f57bcade8f463b6f5ae6c9543244b827dd4bd18"
+    },
+    {
+      "second": 195,
+      "file": "review-195.png",
+      "sha256": "37baa408c50eb5430214795420be7d9d39126910418317f1e8e6a3184fd4cdbc"
+    },
+    {
+      "second": 198,
+      "file": "review-198.png",
+      "sha256": "0612a6754f54f1267514c708225bf1c28e2bcf20774a18850edd0dbb83c50f3f"
+    },
+    {
+      "second": 201,
+      "file": "review-201.png",
+      "sha256": "b29718fee448aed2ce08f1566eee674ab15a59037944bc813140b9c84e4e5819"
+    },
+    {
+      "second": 204,
+      "file": "review-204.png",
+      "sha256": "918c3e17a4707fc4a3d9e6880cac2c41d9e3e8b3dd9b7f29d3d2ec4b84f61797"
+    },
+    {
+      "second": 207,
+      "file": "review-207.png",
+      "sha256": "6352d4c6bc1e60c80d05dd8d9f21ada2b666db1d08452fe2f15830689f8c623b"
+    },
+    {
+      "second": 210,
+      "file": "review-210.png",
+      "sha256": "f38721a86527e921c4cf4e40f9959cff77b3bbba96fe8676f8b6d2ecc61f8d9d"
+    },
+    {
+      "second": 213,
+      "file": "review-213.png",
+      "sha256": "d690ae97518ce72a70c49074758bffc3cd905e79c2d337c506c4c121c968c8ed"
+    },
+    {
+      "second": 216,
+      "file": "review-216.png",
+      "sha256": "141c004a854ecdb060cec228907398b42ae0e9a786e7e75c1cec6ac4d6c844b9"
+    },
+    {
+      "second": 219,
+      "file": "review-219.png",
+      "sha256": "d9e632bf2f16021dddd68c40f58c678edae5b58ea6a733ce44ae969ec1577ab9"
+    },
+    {
+      "second": 222,
+      "file": "review-222.png",
+      "sha256": "0fefe1a42586a9d2c295fb7e3f012ce50b1f9ae84c7c06885b6a63884cb28397"
+    },
+    {
+      "second": 225,
+      "file": "review-225.png",
+      "sha256": "ad28827ac31acffd3f5070874074eb7a4f1eacd6a1ba9706793ea05dcb866c6f"
+    },
+    {
+      "second": 228,
+      "file": "review-228.png",
+      "sha256": "a0bd09fa286814a7625c661524c3d734e82437be0c53376e1e80b1b9981bd04b"
+    },
+    {
+      "second": 231,
+      "file": "review-231.png",
+      "sha256": "61bebf7f412bd9d50d925e880ef3ea68b1102e2f08868b59b00ee21373f0a09d"
+    },
+    {
+      "second": 234,
+      "file": "review-234.png",
+      "sha256": "64ba6f73610c20fdc4ed357157fe928c3248da02a57eaa29d7064d561afbe4d6"
+    },
+    {
+      "second": 237,
+      "file": "review-237.png",
+      "sha256": "3de5b4422008c3579c518484e8550786b27dd53a66f7c45a1f54f78cba09b40a"
+    },
+    {
+      "second": 240,
+      "file": "review-240.png",
+      "sha256": "16ddd0fbac9e43000ee199b22bc594457f4f65a6dfa14d7b3300801ef618743e"
+    },
+    {
+      "second": 243,
+      "file": "review-243.png",
+      "sha256": "4a68c042db59f69ac090fcfb13333119b8574b60c4b7ded7fb357cfc34fb4a24"
+    },
+    {
+      "second": 246,
+      "file": "review-246.png",
+      "sha256": "2402ad77cb21158184760d9fab8557ecf7189e935c1a1fd6ae4fc5814865c564"
+    },
+    {
+      "second": 249,
+      "file": "review-249.png",
+      "sha256": "382c186ef969ad50758e88cade7c963b8f924e6d97975023c52d680b3e768f88"
+    },
+    {
+      "second": 252,
+      "file": "review-252.png",
+      "sha256": "23d4e04e0841935968d3fbf3b6af2f9875ce5ff30a602fbed77bd0e00cb6f480"
+    },
+    {
+      "second": 255,
+      "file": "review-255.png",
+      "sha256": "007b1d29c05841722ee24b43e3328cfbcb8de9fa71a5d347d844a0844151491a"
+    },
+    {
+      "second": 258,
+      "file": "review-258.png",
+      "sha256": "b7b9cf502cf7e8e7a3b610a6f7bd099b60052442a215d7745ba94826e7b1fd41"
+    },
+    {
+      "second": 261,
+      "file": "review-261.png",
+      "sha256": "a05f88fb8b8d8a939900f22720ae6a57469d427a3576d3839e0eb014411f2b9f"
+    }
+  ]
+}

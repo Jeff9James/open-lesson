@@ -1,0 +1,149 @@
+{
+  "id": "QXvc5KmqH7c",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-6-ncf/x04ca845a9a148c80:perimeter-and-area/x04ca845a9a148c80:decompose-figures-to-find-area/v/decomposing-shapes-to-find-area-add-indian-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/QXvc5KmqH7c.mp4/QXvc5KmqH7c.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-27T20:33:39.022629+00:00",
+  "audioDuration": 190.9145,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 57884,
+      "text": "What is the area of the figure? So down here we have this 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 sided figure. And we want to know its area, how many square meters does this figure cover? And we have some measurements that seems helpful, but what's not too helpful to me is I don't know the special trick to find the area of a 10 sided figure. So I've got to think about what I do know. And what I do know is the way to find area of a rectangle. So what I can do, because I can see if I can find any rectangles in here, here's one rectangle right there. So I can find the area of that part. Then let's see if I can find any more. Here's another rectangle. So I can find the area of that part. We could call that one a rectangle or a square. And then that leaves us with this last part, which is again a rectangle."
+    },
+    {
+      "startTime": 57884,
+      "endTime": 119594,
+      "text": "So what we did is we broke this up or decomposed it into three rectangles. And now if I find out how much space this purple one covers and the blue one and the green one, if I combine those, that would tell me the area of the entire figure, how much space the entire figure covers. So let's start with this one right here. This one is three meters long. So we can kind of divide that by three meters into three equal meters. And then we've got a width of two meters down here. So we can split that in half. So if we draw those lines out, we can see this top row is going to cover one square meter, two square meters, three square meters. And then there's two rows of that. So there's two rows of three square meters for a total of six square meters. This rectangle covers six square meters. So this part of the entire figure covers 6 square meters. The next one."
+    },
+    {
+      "startTime": 119594,
+      "endTime": 181009,
+      "text": "Our measurements are 3 and a 3. So it will have 3 rows of 3 square meters or 9 square meters. And then finally this purple one has 3 meters and 9. So we can say it will have 3 rows of 9 or 9 rows of 3 square meters, which is 27 square meters. So the area of this purple section, it covers completely 27 square meters. The green covers 9 square meters and the blue covered 6 square meters. So if we combine all those areas, all those square meters it covers, that will tell us the area of the entire figure. So we have 6 square meters plus 9 square meters plus 27 and we can solve that. 6 plus 9 is 15, 15 plus 27, let's see, 5 ones and 7 ones is 12 ones. We'll just find some space up there and one 10 and two 10s or a 10 and a 20."
+    },
+    {
+      "startTime": 181009,
+      "endTime": 190915,
+      "text": "is 30 and 30 + 12 is 42. So the area of the entire figure is 42 square meters."
+    }
+  ],
+  "manifestSha256": "1e58f5c23d75094ce8877e5ae099583aa99021965e9e5df5ec3897be9f987dea",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "66e4c643acb83f0746a2c0c6f0b71dc8122c63d4a819612893368c329ea20038",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "7e533a2c8daf55fbded43bda2818677a91ba81b56ad3b74eedf38bd5eca16e8e",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "136d4653eaf5675cd9f877d3e4e19c23283d5b6b7bb0c89320a54e81fea5090e",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "ebc9e648865263d15bbe9024b42235082e1d5fd58f06e6bc3dd9c8f720de339a",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "7ccda9abd45afb1216422fbc43f5701d5fdcb235f4424f372e048b01bf4a2669",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "c9e6fd0197effb14ef7bb2f3368bedd6614e0562424cf75dc14e8f64827131e8",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "61b91b995bba9f8276c8eacc45282f29dd06e81079201fe57668548967afd70e",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-003.json",
+        "rawSha256": "02e6685c71ff1ea5fdb373be8a81ebce182af57006058c6f92dfab25bc192b54",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "563253eb3dc6410a57a2f35b0e00b01d47591274bfe9929d9349c52dad129492",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "QXvc5KmqH7c",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/QXvc5KmqH7c.mp4/QXvc5KmqH7c.mp4",
+    "sourceVideoSha256": "971002f617d3699b71572437c6e79617b1f8d6507e97c21cab1ea376993bfebd",
+    "checkedAt": "2026-11-27T20:33:39.020015+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "7e533a2c8daf55fbded43bda2818677a91ba81b56ad3b74eedf38bd5eca16e8e",
+      "medium-chunk-001.json": "ebc9e648865263d15bbe9024b42235082e1d5fd58f06e6bc3dd9c8f720de339a",
+      "medium-chunk-002.json": "c9e6fd0197effb14ef7bb2f3368bedd6614e0562424cf75dc14e8f64827131e8",
+      "medium-chunk-003.json": "02e6685c71ff1ea5fdb373be8a81ebce182af57006058c6f92dfab25bc192b54"
+    },
+    "retainedTextSha256": "bf4a6527ca0fcc807d84d636d4ba66e0ac2db149cb9144fc788c6498701913d7",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-001.png",
+        "sha256": "bc649106b56d41dc22383ee565fdd6a3220e9cf9120780ce054aae2dd8f1884f"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "537ea03753a7f87f5eb13a71e77a457756b2e631277ac7bbfcecf1c8cf5cdf89"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "f1201d1da8948089cabe8482a303b2fb04d6ddd788a2d3860b353ff4990e253e"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "32f4fe5b528b24d11a706f8224cf82ed4b9d6cf56a4af28ee6820b5d25b6a08d"
+      },
+      {
+        "second": 95,
+        "file": "review-095.png",
+        "sha256": "9b80b6d856ecada6a204f641efc566c17ff6299b91a71467913a50897ba429cc"
+      },
+      {
+        "second": 119,
+        "file": "review-119.png",
+        "sha256": "b6417f4fc89485c991f63dd99b65ceba2fd988ee9b260b253acd1478bc40743b"
+      },
+      {
+        "second": 143,
+        "file": "review-143.png",
+        "sha256": "26bfec98aad4b484eeb6adc9d23a0719b96dd2d484ca8297b440466ed2d7d168"
+      },
+      {
+        "second": 167,
+        "file": "review-167.png",
+        "sha256": "fec70a6843c25272790806ce56f7b0f35d43651b19dd196e4b9e2664ea454d00"
+      },
+      {
+        "second": 190,
+        "file": "review-190.png",
+        "sha256": "4d599641b8eab494862083d166f10163042ab195716be6fb9c5d515b60c714ea"
+      }
+    ],
+    "reason": "All four full source audio windows, nine frames and fullsize190 reviewed. Four unchanged medium windows preserve the full explanation, measurements, decomposition into 6/9/27 square meters and total42. Window000 omits a non-instructional filled pause um; recorded caveat within approved gate. Awkward source grammar retained. All boundaries detected silence. No text patches."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "bf4a6527ca0fcc807d84d636d4ba66e0ac2db149cb9144fc788c6498701913d7"
+  }
+}

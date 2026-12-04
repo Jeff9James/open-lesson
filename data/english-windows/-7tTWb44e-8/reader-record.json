@@ -1,0 +1,328 @@
+{
+  "id": "-7tTWb44e-8",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/cambridge-o-level-physics-cie/x0e04e0cb682fb793:magnetism/x0e04e0cb682fb793:magnetic-field/v/magnetic-field-lines-pk",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/-7tTWb44e-8.mp4/-7tTWb44e-8.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T16:33:44.891710+00:00",
+  "audioDuration": 655.9173125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 60889,
+      "text": "In a previous video, we discussed how a magnet produces an influence around itself, making its presence felt far away from it. We call this the magnetic field. And when other magnets come in contact with this magnetic field, they automatically experience a force. So it's the magnetic fields that push and pull other magnets. But guess what? Imagining magnetic field like this green cloud isn't going to be very useful for us. Because it doesn't tell us anything about where the force is strong and where it is weak. For example, we know that the force is very strong close to the magnet, but it gets weaker as it goes farther away. It also doesn't tell us in what direction other magnets would experience a force. It's for these reasons, today we have a better way of imagining this magnetic field. We do that by drawing lines everywhere. We call them the magnetic field lines."
+    },
+    {
+      "startTime": 60889,
+      "endTime": 119846,
+      "text": "And so in this video, we'll see exactly how to draw these magnetic field lines, and how do we read them. So to start drawing magnetic field lines, the first thing we need to do is define a direction for this magnetic field. And we decided that the direction of the magnetic field at any point is going to be the direction in which the north pole of a magnet would experience a force. For example, if I want to know what's the direction of the magnetic field here, then I have to keep a tiny magnet at this point, and check what direction the north pole of that magnet would experience a force. And we can do that by introducing a compass. Because a compass has a tiny magnet which is free to rotate, so it'll show me what direction the force is. and the red of the compass is the north."
+    },
+    {
+      "startTime": 119846,
+      "endTime": 180073,
+      "text": "the black of the compass is the south. So, I'm gonna keep my compass over here, and notice, the north is being attracted by the south, and as a result, the north is being pulled this way. And therefore, by definition, the magnetic field at this point is in this direction. Similarly, if I want it over here, I'm gonna keep my compass again at that point. And now, we see that the north pole is being pushed away, repelled by this north pole, in this direction. And therefore, the magnetic field over here is this way. These two points were easy to predict, because over here, the north pole gets attracted, and here, the north pole gets repelled. But what if I take some arbitrary point, somewhere over here, or somewhere over here, let's say? It's not so easy to predict, but experimentally, I just have to keep my compass over there, and see what direction the needle points. Now, notice, the north pole points in this direction. And so the magnetic field is."
+    },
+    {
+      "startTime": 180073,
+      "endTime": 240190,
+      "text": "this way. And you may be wondering, why do we choose North Pole? Why not the South Pole? Well, people decided, well, we have to choose one of them as a standard. And so we just decided we'll take North Pole as a standard. That's all. There's no other reason for this. And now, if I want to draw the magnetic field direction everywhere, I have to keep repeating this experiment. Just keep moving my compass at different, different locations and keep drawing the arrow marks. That's fun, but that's a little tedious to do over here. So guess what? There's a simulation on Khan Academy where you can perform the same experiment but over the software. So it's gonna become much faster. So let's go to that simulation and let's perform this experiment and figure out what the magnetic field direction is everywhere. So here we are. This is the code of this program, which we don't have to worry about. and this is the simulation where we start playing. Now before we start,"
+    },
+    {
+      "startTime": 240190,
+      "endTime": 300598,
+      "text": "I have put the link of this simulation in the description. So if, maybe after the video, if you want to come over here and start playing with it, just click on that. Alright, so here's the setup, the setup is pretty much similar. We have a bar magnet and we have a compass which will help us find the direction of the magnetic field. And it says over here, press space bar to draw an arrow. That's what I like about this. So for example over here, if I, we know now the direction of the magnetic field is the north pole, so it's towards the left, if I press space bar automatically, an arrow comes over there. Again, I press space bar, an arrow comes over here. Press space bar, arrow comes over there. So what we'll do is we'll press space bar everywhere. We'll find out what the magnetic field looks like everywhere. So let's do this. It's going to look initially all random. But as we draw more and more arrow marks, hopefully a pattern will emerge. And we'll speed it up so that we don't waste too much time."
+    },
+    {
+      "startTime": 300598,
+      "endTime": 359336,
+      "text": "So let's paste this picture back to our drawing board. Now if you look at this picture carefully, can you see an interesting pattern developed over here? Look at all the arrow marks. They're all pointing away from the north and they're slowly turning and pointing towards the south. And so the way we represent magnetic field today is we draw continuous lines, not arrow marks, but continuous lines that start from the north and move towards the south. We draw lines because it's easier to draw them compared to arrow marks. It's very tedious to draw arrow marks everywhere. So we would draw lines like this. And we put an arrow mark representing north to south. This is how we represent magnetic fields today. From north to south, everywhere from north to south."
+    },
+    {
+      "startTime": 359336,
+      "endTime": 420873,
+      "text": "Now I know this is a little bit shabby. So I've already drawn a better version of this. So here it is. Now let's list down some of important properties of this magnetic field lines. The first property is that the lines start from the north and end into the south. But this is outside the bar magnet. If we were to peek inside the magnet, then you see that the lines run from south to north, closing the entire loop. And so, in short, we see that outside, the magnetic field lines run from north to south. Inside, they run from south to north. And as a result, we'll always see that the magnetic field lines are always closed loops. Even this loop is a completely closed loop, all of them. Now you may be wondering, why is it inside south to north? How does that work? And the way I like to think about this is let's say I break open this magnet."
+    },
+    {
+      "startTime": 420873,
+      "endTime": 479727,
+      "text": "to figure out what direction the field is inside. Well, then all I have to do is bring my compass in between and see what direction the North Pole points. Now you might expect that if I bring my compass over here and keep it over here, the North Pole will point this way towards the south of that. And as a result, the magnetic field line must be from north to south like this. But if you keep the compass in between, notice that the red needle, the North Pole, is pointing in this direction, meaning the magnetic field is from south to north inside the magnet. But why is that? Well, that's because when I broke open this magnet, I did not get a South Pole and a North Pole, but I got two magnets, two tiny magnets, each having its own north and south, and similarly north and south. And just like always, this needle."
+    },
+    {
+      "startTime": 479727,
+      "endTime": 538282,
+      "text": "is being repelled by this new North Pole and being attracted by this new South Pole. And as a result, the magnetic field inside is from the original South to the original North. Another important property of the field lines is that wherever the lines are closer, it means we have more field strength. So if you look at the field, notice that close to the poles, the lines are very close, which means the field is very strong over here. And as you go farther away from the poles, notice the lines go farther away, which means the field is pretty weak over here. And this can be seen experimentally as well. If you sprinkle some iron filings on a bar magnet, you see a huge crowd of them close to the poles of the magnet, revealing us that the field is very strong close to the poles. And of course, as we go farther away, The crowd decreases because the field becomes weaker."
+    },
+    {
+      "startTime": 538282,
+      "endTime": 599014,
+      "text": "And the reason we get this pattern is because when you put a piece of iron close to a magnet, it automatically gets magnetized and starts behaving like a tiny compass. And as a result, it gives out this pattern. And another important property is that these field lines will never ever intersect. Now what I mean is imagine we brought in another magnet into the picture. Then we might think at first that the field lines of this magnet will intersect with the field lines of this magnet. But that won't happen. This will not be the picture of the magnetic field lines due to two magnets. And the reason for that is because at the point of intersection, if we were to keep a magnetic compass or a magnetic needle, then this field line will make it point in this direction. But this field line will make it point in this direction. And a magnetic needle cannot point in two directions at the same time."
+    },
+    {
+      "startTime": 599014,
+      "endTime": 655917,
+      "text": "That doesn't make any physical sense. And it's for that reason, field lines will never ever intersect. In fact, what will happen over here is that these field lines will now change. It'll become complicated, but they will change in such a way that they will never ever intersect. So in short, today we represent the magnetic field by drawing imaginary lines called the magnetic field lines. These field lines tell us in what direction the north pole of a tiny magnet points. So this line tells us the north pole of a tiny magnet kept here points this way. This field line tells us the north pole of a tiny magnet point will point this way, and so on. And these field lines always form closed loops. Wherever the field lines are closer, the field is stronger, and they will never ever intersect."
+    }
+  ],
+  "manifestSha256": "6b90a8fcccf44bb86f84b96286bde9e9c8704f23c0c39feb9672cb060df16cc8",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "4ee49905c8e1b13d8d8233002510f40fe80653838255aa1911cf91d92c102f82",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "d3b5b81ef871d611089e03d4f313ebac1da6d2bb01a6408ea860dcef943e4a55",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "06aca3fb8f8aad9d3bc7dd35075b3c75df1345144cf3437a5cd398cada493003"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "564504f982c8a20bd8791989afee72383abf5d81f2f25378ea2132883f93e959",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "42055f7735b6954d7d6cc8d5ff7870ee5ed8da2066a14492ca67989d3a258836"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "f96adcc0d9c390ea83ef12e45925c2af7f80061be7bcccf5712bc0d6bf660097",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "c860e9aceab671ff1939b38564c13bfb6261be4640cbcd4fbbaa4d198155d176"
+      },
+      {
+        "rawFile": "medium-chunk-003.json",
+        "rawSha256": "1803201afa49f0e67ed6754087b2caf55d88dbb8e1871e326044f31b956fc99b",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "b8f1a63b7fcedc2edda689184237bca4da6658980c16977fadf3dfd39ed8106d"
+      },
+      {
+        "rawFile": "medium-chunk-004.json",
+        "rawSha256": "72d1e1a27606262fb039f89e5f9b3d16a58b6eb788a495237abe51f85b0b61e1",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "81fcdc422631be86f9a0da504622062410b3d9c9cf5a1499973bf69bd5abeb6d"
+      },
+      {
+        "rawFile": "medium-chunk-005.json",
+        "rawSha256": "072ebba1bd3c976a2f60c54b0b8a93bd2e8ae219035266619a3c5d439d580737",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "873fd2ee6de5dc6f928734406625f3c516e8bf7c0853473d30aaeaf500877b61"
+      },
+      {
+        "rawFile": "medium-chunk-006.json",
+        "rawSha256": "7033f4ba62f943e0b777ffdd39baafcaa66feafd9082e225cef403fc31b133f3",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "55c3c7d1887e16a638eab93fa1964694202503d5007c718fb07866c0ab6a6105"
+      },
+      {
+        "rawFile": "medium-chunk-007.json",
+        "rawSha256": "d8937d68a0a569b416df6417a35ba24bb00eb44611501b5df7b79e047dfad9b4",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "65944fa1e92768453887247c323544e2ec76dbbfd16946c42ecf93639e1420fc"
+      },
+      {
+        "rawFile": "medium-chunk-008.json",
+        "rawSha256": "ca26ecb38a51fc975f5fd6714206cfc9b364bd07d7356221eba6d478134b7ad6",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "7de352848bd6da74d79ca45decff20ed6a3adee0da88db39f962cdf2033b30ea"
+      },
+      {
+        "rawFile": "medium-chunk-009.json",
+        "rawSha256": "c721310ddc0d60f03e32541de10fa55028cac7f50c761129d22f1c69fee3176d",
+        "audioFile": "chunk-009.wav",
+        "audioSha256": "65cc367b0cbf3ef26888971aa5d329c6a8838e8522260cefe26acfd3969f8f33"
+      },
+      {
+        "rawFile": "medium-chunk-010.json",
+        "rawSha256": "8f52c400d7988ee8b29c48a0cc13d4c615a038a311964f84701f22df67e81bba",
+        "audioFile": "chunk-010.wav",
+        "audioSha256": "175a336556892cb7bf0bd435143d965841cf9f7b316db2a287231578e72f0433"
+      }
+    ],
+    "unusedAttempts": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "10660e4e1cf51630d4e0be457b89ff3ec4f9d6acfc883a7413f5fd0563ddf4ce"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "0e1cd34d71fe3041c8a01dccdfba1f55e2f45b22a1298b03fe366064fcb07be2"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "c6822376f79cdb811812623cd4ffad22da3abc2600be414bd51e1b500df82254"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "f792276f10ae440ca7669341c77f858d4ba7d6acd4b703323d3854f7f4040503"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "bcf71004cfe04c0635db3eddddb28f1a2aa45407cc9516dbc5eeb68c7d7dd631"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "34f387a3a4b52644e450656a1b0739023625de1fe9cb06e3a637635cd2cf5710"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "c27a6cc070267684e27b549da17b49f13cdc29ae8ea4521e44adb6be2e838f44"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "7777c763eb754407d034fd9f667aecd2b2d6f1813430559319e0f8e1a3fc2721"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "1f5c80bd682c496a37b7a45fa9c385549d5116addbb391cd2c99753565a60b28"
+      },
+      {
+        "rawFile": "local-chunk-009.json",
+        "rawSha256": "271beabe6479a2d93f5031ac54d06dec9f2ab00b37d15d88620ac05871148d39"
+      },
+      {
+        "rawFile": "local-chunk-010.json",
+        "rawSha256": "4713a79be15d53dcd705fc3b05d4e483bc30c3d8c94cfaea41a2fff8a47d5ecf"
+      }
+    ]
+  },
+  "comparisonReview": {
+    "id": "-7tTWb44e-8",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/-7tTWb44e-8.mp4/-7tTWb44e-8.mp4",
+    "sourceVideoSha256": "756cc3b403d2f26709456e3b4f3e74e4097809414c9aa7a344e8990da2fef455",
+    "checkedAt": "2026-11-25T16:33:44.867328+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "d3b5b81ef871d611089e03d4f313ebac1da6d2bb01a6408ea860dcef943e4a55",
+      "medium-chunk-001.json": "564504f982c8a20bd8791989afee72383abf5d81f2f25378ea2132883f93e959",
+      "medium-chunk-002.json": "f96adcc0d9c390ea83ef12e45925c2af7f80061be7bcccf5712bc0d6bf660097",
+      "medium-chunk-003.json": "1803201afa49f0e67ed6754087b2caf55d88dbb8e1871e326044f31b956fc99b",
+      "medium-chunk-004.json": "72d1e1a27606262fb039f89e5f9b3d16a58b6eb788a495237abe51f85b0b61e1",
+      "medium-chunk-005.json": "072ebba1bd3c976a2f60c54b0b8a93bd2e8ae219035266619a3c5d439d580737",
+      "medium-chunk-006.json": "7033f4ba62f943e0b777ffdd39baafcaa66feafd9082e225cef403fc31b133f3",
+      "medium-chunk-007.json": "d8937d68a0a569b416df6417a35ba24bb00eb44611501b5df7b79e047dfad9b4",
+      "medium-chunk-008.json": "ca26ecb38a51fc975f5fd6714206cfc9b364bd07d7356221eba6d478134b7ad6",
+      "medium-chunk-009.json": "c721310ddc0d60f03e32541de10fa55028cac7f50c761129d22f1c69fee3176d",
+      "medium-chunk-010.json": "8f52c400d7988ee8b29c48a0cc13d4c615a038a311964f84701f22df67e81bba"
+    },
+    "retainedTextSha256": "1d7d90e2de33098c03d276523cda3a081e7b1cb2d6d92679515496ac996c220d",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "cba197dcf83b6c3a2f6c5b5b98e2b4727722793b99f8ea086f6c20a071fe5877"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "d2841d55a438fd36343885257538729bdb046438dd1dac0343ab2933271cfb2c"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "953c14a7c5e795883abb051b2cda65a3455125c69cf3523652db58471fad0cba"
+      },
+      {
+        "second": 180,
+        "file": "review-180.png",
+        "sha256": "42283363eac8c63833e30bbb15616b1d305cd0a35fbbca715be9387a86e8df7e"
+      },
+      {
+        "second": 240,
+        "file": "review-240.png",
+        "sha256": "91baf5cd5d3d3ed52b5c1f0eaa581d16fcac106b8aeaaea61cd980c00609238e"
+      },
+      {
+        "second": 300,
+        "file": "review-300.png",
+        "sha256": "ecf979cdfeefe8bf91ce57a8e9444d079a8c508bf35350c735b045ac69ad4710"
+      },
+      {
+        "second": 360,
+        "file": "review-360.png",
+        "sha256": "cf1cc2e152c54078c4d70ad015876e9a9c6b022e7fd790c6a2ad96968b77b87d"
+      },
+      {
+        "second": 420,
+        "file": "review-420.png",
+        "sha256": "a3faffc2468e15200230b73844b4c9706997171a6b6b5c3549fedb83ff8e5748"
+      },
+      {
+        "second": 480,
+        "file": "review-480.png",
+        "sha256": "fa2c5afcedd30981165235b0023cc55fecafd61187219cb8140e2ed1879e6eb2"
+      },
+      {
+        "second": 540,
+        "file": "review-540.png",
+        "sha256": "c8533108482e88817e14855f917a4f06f9060c96c4c669c8faae5c812386f855"
+      },
+      {
+        "second": 600,
+        "file": "review-600.png",
+        "sha256": "b6ff62a11154b8be2c52429e55ab939877ec051a53dcc24c7f9b023771c5de62"
+      },
+      {
+        "second": 654,
+        "file": "review-654.png",
+        "sha256": "4fc155e1d19605d37cef58e3be85507310fc8ebd6bd7bae7111d3b9563b6dab6"
+      }
+    ],
+    "sourceConflictNote": {
+      "noChoiceMade": true,
+      "summary": "The source board and narration use different wording for field-line spacing. Both are attributed separately without a repair. Raw recognition is unchanged.",
+      "statements": [
+        {
+          "second": 420,
+          "text": "The source distinguishes north-to-south arrows outside the bar magnet from south-to-north arrows inside it, labeling the result as closed loops."
+        },
+        {
+          "second": 480,
+          "text": "The demonstration places a compass in the gap between two pieces of the magnet. The exposed end on the left is labeled S and the exposed end on the right N, with the north-pointing needle directed left. These are new poles of two magnets, not isolated poles."
+        },
+        {
+          "second": 540,
+          "text": "The source photograph of iron filings carries a credit to Windell H. Oskay and evilmadscientist.com. The nearby board wording reads Closed lines = More strength, while the unchanged narration specifically describes lines that are closer together near the poles. Both source wordings are preserved here without blending them."
+        },
+        {
+          "second": 654,
+          "text": "The final board lists closed loops, the density/strength statement and Never Intersect. The two-magnet crossing sketch is marked with a red X as the rejected picture, not a valid combined field diagram."
+        }
+      ]
+    },
+    "reason": "All11complete medium.en windows read unchanged. All11turbo rawoutputs retained unused after unsupported window5closingphrase absent from local small.en boundarycomparison. Wholelecture mediumredo removes phrase. IndependentEnglish enp0.999910.12spreadframes inspected and fullsize420480540654. All10internalcuts source-silence. Frame540boardwordClosed and spokencloser recorded separately;Parent22:03approved separate sourcewordingconflictnote and attribution/otherframenotes,no replacementphysics."
+  },
+  "sourceConflictNote": {
+    "noChoiceMade": true,
+    "summary": "The source board and narration use different wording for field-line spacing. Both are attributed separately without a repair. Raw recognition is unchanged.",
+    "statements": [
+      {
+        "second": 420,
+        "text": "The source distinguishes north-to-south arrows outside the bar magnet from south-to-north arrows inside it, labeling the result as closed loops."
+      },
+      {
+        "second": 480,
+        "text": "The demonstration places a compass in the gap between two pieces of the magnet. The exposed end on the left is labeled S and the exposed end on the right N, with the north-pointing needle directed left. These are new poles of two magnets, not isolated poles."
+      },
+      {
+        "second": 540,
+        "text": "The source photograph of iron filings carries a credit to Windell H. Oskay and evilmadscientist.com. The nearby board wording reads Closed lines = More strength, while the unchanged narration specifically describes lines that are closer together near the poles. Both source wordings are preserved here without blending them."
+      },
+      {
+        "second": 654,
+        "text": "The final board lists closed loops, the density/strength statement and Never Intersect. The two-magnet crossing sketch is marked with a red X as the rejected picture, not a valid combined field diagram."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "1d7d90e2de33098c03d276523cda3a081e7b1cb2d6d92679515496ac996c220d"
+  }
+}

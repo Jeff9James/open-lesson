@@ -1,0 +1,138 @@
+{
+  "id": "PH64RgnQCQg",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-12-tg/x6469e28db15923ec:differential-equations/x6469e28db15923ec:solving-differential-equations/v/addressing-treating-differentials-algebraically-in-accent",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/PH64RgnQCQg.mp4/PH64RgnQCQg.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-23T22:48:58.322639+00:00",
+  "audioDuration": 253.8026875,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59838,
+      "text": "So when you first learn calculus, you learn that the derivative of some function f could be written as f prime of x is equal to the limit s. Then there's multiple ways of doing this. The change in x approaches 0 of f of x plus our change in x minus f of x over our change in x. And you learn multiple notations for this. For example, if you that y is equal f of x, you might write this as y prime. You might write this as dy dx, which you'll often hear me say is the derivative of y with respect to x and that you can do the derivative of f with respect to x because y is equal to our function. But then later on when you especially when you start getting into differential equations, you see people start to treat this notation as an actual algebraic expression. For example, you will learn or you might have already seen you're trying to solve the differential equation, the derivative of y with respect to x is equal to y. So the rate of change of y with respect to x is equal to the value of y itself."
+    },
+    {
+      "startTime": 59838,
+      "endTime": 119998,
+      "text": "This is one of the most basic differential equations you might see. You'll see this technique where people just say, well, let's just multiply both sides by dx, just treating dx like as if it's some algebraic expression. So you multiply both sides by dx, and then you have, so that would cancel out algebraically. And so you see people treat it like that. So you have dy is equal to y times dx. And then they'll say, okay, let's divide both sides by y, which is a reasonable thing to do. Y is an algebraic expression. So if you divide both sides by y, you get 1 over y, dy is equal to dx. And then folks will integrate both sides to find a general solution to this differential equation. But my point on this video isn't to think about how do you solve a differential equation here, but to think about this notion of using what we call differentials. So a dx or a dy and treating them algebraically like this, treating them as algebraic expressions, where I can just multiply both sides by just"
+    },
+    {
+      "startTime": 119998,
+      "endTime": 181078,
+      "text": "dx or dy or divide both sides by dx or dy. You need to show that this is okay in this situation is not an easy thing to say. And so to just feel reasonably okay about doing this, this is a little bit hand wavy. It's not super mathematically rigorous, but it has proven to be a useful tool for us to find these solutions. And conceptually, the way that I think about a dy or a dx is this is the super small change in y in response to a super small change in x. And that's essentially what this definition of the limit is telling us. Especially as delta x approaches zero, we're going to have a super small change in x as delta x approaches zero. And then we're going to have a resulting super small change in y. So that's one way that you can feel a little bit better of. And this is actually one of the justifications for this type of notation. As you can view this, what's the resulting super small or what's the super small change in y for a given super small change in x?"
+    },
+    {
+      "startTime": 181078,
+      "endTime": 239325,
+      "text": "which is giving us the sense of what's the limiting value of the slope as we go from the slope of the secant line to a tangent line. And if you view it that way, you might feel a little bit better about using the differentials or creating them algebraically. Let me just multiply both sides by that super small change in x. So the big picture is this is a technique that you'll often see in introductory differential equations classes, introductory multivariable classes and introductory calculus classes. But it's not very mathematically rigorous to just treat differentials like algebraic expressions. But even though it's not very mathematically rigorous to do it willy nilly like that, it has proven to be very useful. Now, as you get more sophisticated in your mathematics, there are rigorous definitions of a differential where you can get a better sense of where it is mathematically rigorous to use it and where it isn't. But the whole point here is if you felt a little weird feeling about multiplying both sides by dx or dividing both sides by dx or dy,"
+    },
+    {
+      "startTime": 239325,
+      "endTime": 253803,
+      "text": "Your feeling was mathematically justified because it's not a very rigorous thing to do, at least until you have more rigor behind it. But I will tell you that if you're an introductory student, it is a reasonable thing to do as you explore and manipulate some of these basic differential equations."
+    }
+  ],
+  "manifestSha256": "7ab2acefb667a03c1027f839332d0b11d3f1ed3092a0b7f28f5c8015c3f903e9",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "cef7c55c58409253641e8c7bdae7b348651da069cbd5ac9fbf9d717d54e6d9c7",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "f2a66e4ac8af8b61959769ce421ae52b8c0041fb35ed0742d7ee7f6b13c1ddd3",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "789a3963046dbc7ee1c8b4bc059333fd570642b35c3d05460a8e1449b1b7c121"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "5067e195900a29468fd539cc6602edf78ee8433ae070c0e98c7bbbb279888b2e",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "ba189a6b3340f1313e698282c46475e3aea3fde0041cc87d27efab3261b220a4"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "18828c110d69001322c3b038a61840c7f025bcc9b6878c0c2fd2e78d1bcb3738",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "1be3c96a4267a5554fc766f660d5e077ed9dcf263f84b33242e6bde2e67976c3"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "9d4984f9a25a50a639a63ffe53677c972196ea7457a995173dc1c08a0fc1066a",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "65d95ddc3adde2e5c04dbb50e54e2cc011f439635e139015bee606aff6691042"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "3b5edf9d383877048e36a3a2eae9d7643cb9bc0cf006a1ff244c0b2a3bd29dc5",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "ccdb1f52dcd4d05eda640407b3d79cf249cd7456e582413604b93a2096661c97"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "PH64RgnQCQg",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/PH64RgnQCQg.mp4/PH64RgnQCQg.mp4",
+    "sourceVideoSha256": "07bea2212000d25be26efd7b5f2d9f1b8a5e3e6a9a46a35fc2a260751ea6c46c",
+    "checkedAt": "2026-11-23T22:48:58.313783+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "f2a66e4ac8af8b61959769ce421ae52b8c0041fb35ed0742d7ee7f6b13c1ddd3",
+      "local-chunk-001.json": "5067e195900a29468fd539cc6602edf78ee8433ae070c0e98c7bbbb279888b2e",
+      "local-chunk-002.json": "18828c110d69001322c3b038a61840c7f025bcc9b6878c0c2fd2e78d1bcb3738",
+      "local-chunk-003.json": "9d4984f9a25a50a639a63ffe53677c972196ea7457a995173dc1c08a0fc1066a",
+      "local-chunk-004.json": "3b5edf9d383877048e36a3a2eae9d7643cb9bc0cf006a1ff244c0b2a3bd29dc5"
+    },
+    "retainedTextSha256": "dade6d21472b374f14673f0374dd1af1c4791a11e0dd28ba4daba6658b1defc0",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "79d74829c78a5eca181c192ff811d31f838444fdf5bb0a4dc0a9b2651235a600"
+      },
+      {
+        "second": 55,
+        "file": "review-55.png",
+        "sha256": "c2982b46e59bcf6e081c38b2ae845c4b6eadf63d4748c077a80d954362c2abf5"
+      },
+      {
+        "second": 115,
+        "file": "review-115.png",
+        "sha256": "8aadbc4543def2f89898ce3a9eece8ba66c47469d2fe5e51c4c5e9e751b4cbb7"
+      },
+      {
+        "second": 175,
+        "file": "review-175.png",
+        "sha256": "cfc60729cf242a666b9c382fe5023ceb0f252ab22f1eec10e07d2e571fdca9c2"
+      },
+      {
+        "second": 235,
+        "file": "review-235.png",
+        "sha256": "99909ba2610392b6215fe841f7d7f34a45a6176337c4f8183d41b97626a2fea2"
+      },
+      {
+        "second": 251,
+        "file": "review-251.png",
+        "sha256": "32c74c395c316110cec19acf3a6fb30e1601cd2663d032f0f52eaf5e390161d3"
+      }
+    ],
+    "corrections": [],
+    "reason": "Read all five complete English window outputs covering253.8026875seconds. Inspected six spread source frames and enlarged251second final board. The source presents informal manipulation of differentials and explicitly cautions about mathematical rigor. This is a transcript, not a repaired or newly rigorous argument. Retained all raw wording and window boundaries, including recognition errors. No separate notation correction added."
+  },
+  "boardCorrections": [],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "dade6d21472b374f14673f0374dd1af1c4791a11e0dd28ba4daba6658b1defc0"
+  }
+}

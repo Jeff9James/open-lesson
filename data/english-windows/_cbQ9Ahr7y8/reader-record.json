@@ -1,0 +1,149 @@
+{
+  "id": "_cbQ9Ahr7y8",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/class-6-ncf/x04ca845a9a148c80:patterns-in-mathematics-india/x04ca845a9a148c80:patterns-in-numbers-india/v/recognising-number-sequence-intermediate",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/_cbQ9Ahr7y8.mp4/_cbQ9Ahr7y8.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-27T23:18:45.998196+00:00",
+  "audioDuration": 193.9795,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 59929,
+      "text": "In this video we will try problems like this and this in which we need to find the next three terms in the sequence. Let us look at the first problem. We are given four numbers in this list and we need to find the next three numbers. Notice any pattern here? Firstly we can clearly see the numbers are increasing. So how about we check if there is any fixed number that is being added at each step to get the next number in the list. Calculating the difference between the second and the first number in this list that will be 5 minus 2 which will give us 3. Similarly the difference between the third and the second number in the list that will be 10 minus 5 which will give us 5. Clearly the difference is not equal so the pattern we thought about"
+    },
+    {
+      "startTime": 59929,
+      "endTime": 122237,
+      "text": "won't really hold. So we need to think of something else. Closely observing these numbers will tell us that this number sequence is very similar to the sequence of squares. Notice that each element in this given sequence is actually one more than the corresponding square numbers. And with that we have cracked the code. Now all we need to do is find enough square numbers in this sequence which we already have here add one to them to get the required three numbers like this. So our final sequence is 2 5 10 17 26 37 and 50. Let's do another problem. Okay we can immediately notice that these numbers are increasing very quickly now."
+    },
+    {
+      "startTime": 122237,
+      "endTime": 181698,
+      "text": "Pause the video and see if you can crack the code this time. If we try to find differences just like we did last time then we will again find out that the difference is not the same. Can we relate this to some other well-known number sequence again? Since the differences are much larger than the last problem, I guess it is safe to say that we need to think beyond square numbers this time. This number sequence might be very similar to the sequence of cubes. How about we try that? Notice that each element in this given sequence is actually one less than the corresponding cube numbers. Now all we need to do is subtract 1 from the next 3 numbers to get the required 3 numbers like this."
+    },
+    {
+      "startTime": 181698,
+      "endTime": 193980,
+      "text": "So our final sequence is 0 7 26 63 124 215 and 342"
+    }
+  ],
+  "manifestSha256": "d8472dcd8d30100ce138b4343184ab376ee228202e38120576f76ec8d1a124be",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "per-window",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "389c6e31c6204e454b0cc88e2a1faff4f7f1a201c849648b1c32e395f44ce882",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "790905a2ec4e14ad05651f59d8e58afee7e70140733913b7d2082e45a66fbd21",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "ed49058c054659c6bf0e597d9ddd36f94cde21baf2287531f8383a78a5211937",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "650ee5fba930d62155c24691350bd39b7e390c5481a00673c212a7266493af39",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "b141ca73288ab18eb7e8413f1b24f653fb0eac33a0a25a81cb2d996d4305616d",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-002.json",
+        "rawSha256": "546bfb6b96fde0b8ec08fc12b7a1279ee9eac3f31022cc7d36cdeebf8861cf40",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "e64c037a990032030b905beedfa947dd682a2d527393e7106767800dc9e14a0c",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      },
+      {
+        "rawFile": "medium-chunk-003.json",
+        "rawSha256": "45f6b8b9db186048913fd848c16321651f8a57333dbc8427161c0fbb3784bf31",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "692dccbd674fa6f0dd042ab25873f6378df13fbdc0352d4ead3f9e04a07771c7",
+        "model": "medium.en-q5_0",
+        "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "_cbQ9Ahr7y8",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/_cbQ9Ahr7y8.mp4/_cbQ9Ahr7y8.mp4",
+    "sourceVideoSha256": "cee9813d443bffbf91a184883e479eca77eb2a79832c26f7a38483f5128572f4",
+    "checkedAt": "2026-11-27T23:18:45.997112+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "790905a2ec4e14ad05651f59d8e58afee7e70140733913b7d2082e45a66fbd21",
+      "medium-chunk-001.json": "650ee5fba930d62155c24691350bd39b7e390c5481a00673c212a7266493af39",
+      "medium-chunk-002.json": "546bfb6b96fde0b8ec08fc12b7a1279ee9eac3f31022cc7d36cdeebf8861cf40",
+      "medium-chunk-003.json": "45f6b8b9db186048913fd848c16321651f8a57333dbc8427161c0fbb3784bf31"
+    },
+    "retainedTextSha256": "8339cbf37013c9c0d1e446439009461549a30c4a84c27c820f7b11ccd327e123",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-001.png",
+        "sha256": "8e019e606049bb07ff2f587e9f15be7c61e1105c28f105058ed68d9a7940c080"
+      },
+      {
+        "second": 24,
+        "file": "review-024.png",
+        "sha256": "09db7fd37be0943e95a1ba633f545b514be9a992763a104bb9db176df440e53f"
+      },
+      {
+        "second": 48,
+        "file": "review-048.png",
+        "sha256": "10db97166f818924a1da7db9bce84520f7d5b75f55c928ffdb0026e31469961c"
+      },
+      {
+        "second": 72,
+        "file": "review-072.png",
+        "sha256": "52736d8da10535cc8066e364f3f950e87c1a478dc7d7f01b7e4d95cdb51890b5"
+      },
+      {
+        "second": 96,
+        "file": "review-096.png",
+        "sha256": "a53c9333bb708f1001944cccdc3862a96b5416c310ef9f6b69aca14a2e66a9dc"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "c7cde7636391793590fa876515a9ff8922c965e3dd3d5a7663878400f9d11fb8"
+      },
+      {
+        "second": 144,
+        "file": "review-144.png",
+        "sha256": "95de63dc954a40896820cc45abea331c9240276166ce0045e0bb5c1fe2d5fa74"
+      },
+      {
+        "second": 168,
+        "file": "review-168.png",
+        "sha256": "aca617567d4e9dd45a516428913be264bbc9ec260d892eeaf659957273c0b743"
+      },
+      {
+        "second": 192,
+        "file": "review-192.png",
+        "sha256": "7379a5e95ce29b0c991923787f3c8e35e7c1f6e5d2348fc07fa21c75f8d5e40b"
+      }
+    ],
+    "reason": "All four full source audio windows, nine overview frames and fullsize168 reviewed. Every window matches the spoken explanation, square and cube sequences, arithmetic and final answers. No word patches, omitted instructional terms or alternative attempts. All cuts detected silence. Original grammar retained."
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "8339cbf37013c9c0d1e446439009461549a30c4a84c27c820f7b11ccd327e123"
+  }
+}

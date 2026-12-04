@@ -1,0 +1,186 @@
+{
+  "id": "SE0BfRU58Og",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/math/ka-math-class-12/x6f66cbee9a2f805b:probability-ncert-new/x6f66cbee9a2f805b:bayes-theorem-proofs/v/bayes-theorem-solving-an-equation",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/SE0BfRU58Og.mp4/SE0BfRU58Og.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-24T00:22:31.045919+00:00",
+  "audioDuration": 267.7260625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 30250,
+      "text": "So here's the last problem for this chapter in this playlist. Here it goes. A bag contains two n plus one coins. It is known that n of these coins have a head on both sides, whereas the rest of the coins are fair. This means n coins have head head, whereas the rest of the coins, which is two n plus one minus n, that's n plus one. n plus one coins are fair. This means they have a head and a tail. Now, a coin is picked up at random from the bag and is tossed."
+    },
+    {
+      "startTime": 30250,
+      "endTime": 58727,
+      "text": "If the probability that the toss results in a head is 31 by 42. Now in this problem, we are given the probability. That's 31 by 42. That's the probability of getting a head. Now using this probability, we have to figure out the value of N. So pause the video, try this out. All right, let's do this together. When we start, we have two types of coins. Either we pick up head head or the biased coin, or we pick up head tail or the fair coin."
+    },
+    {
+      "startTime": 58727,
+      "endTime": 88539,
+      "text": "Now we can get a head using both of these. Head-head could also result in head. In fact, it surely will result in head. And head-tail could also result in head. Now, what are the probabilities? So of the 2n+1 coins, n of them have head on both sides. So the probability that we pick a head-head or a biased coin, that's n divided by 2n+1. Total coins are 2n+1 and these types of coins are n. The remaining n+1 coins are fair,"
+    },
+    {
+      "startTime": 88539,
+      "endTime": 120942,
+      "text": "This means the probability here is going to be n plus 1 divided by 2n plus 1. What are these probabilities? If we have a biased coin, which is head-head, there's a guarantee that we get a head. The probability here is going to be 1. If it's a fair coin, then there's a 50% chance that we get a head. So the probability here is half. Now using total probability theorem, we can figure out the probability of head. That's going to be the sum of the probability of both of these branches. That's going to be n by 2n plus 1 times 1"
+    },
+    {
+      "startTime": 120942,
+      "endTime": 149625,
+      "text": "plus n plus 1 by 2n plus 1 times half. Let's simplify this. n by 2n plus 1 times 1 plus n plus 1 by 2n plus 1 times half. What can we take common? We can take 1 by 2n plus 1 common. Here we have n and here we have n plus 1 by 2. We can take the LCM as 2. This is 2n plus n plus 1. Here we have 1 by 2n plus 1. So, what does this become? 2n plus n is 3n."
+    },
+    {
+      "startTime": 149625,
+      "endTime": 180183,
+      "text": "This is 3n plus 1 divided by 2 times 2n plus 1. So this is the probability in terms of n of getting head when we pick a random coin and toss it. But this is given as 31 by 42. So let's equate this. Using this equation, we can figure out the value of n. So let's do that. Cancelling 2 will give us 3n plus 1 by 2n plus 1 equals to 31 by 21. Cross multiply 3 times 21. That's 63n plus 21. So."
+    },
+    {
+      "startTime": 180183,
+      "endTime": 210585,
+      "text": "equals to 31 times 2 is 62. So 62N plus 31. 63 minus 62 is N. 31 minus 21 is 10. So N is equal to 10. This means we have solved for N. There are 10 biased coins, which means there are 11 fair coins. The total we have 10 plus 11, that's 21 coins. Let's verify the probability. So a bag contains 21 coins. It is known that 10 of these coins have a head on both sides."
+    },
+    {
+      "startTime": 210585,
+      "endTime": 239832,
+      "text": "Whereas the rest of them, the rest 11 are fair. When we pick a coin at random and toss it, the probability that the result is a head should be 31 by 42. Let's solve it. When we start, we can get a head head or a head tail. Both of them can give us head. What are the probabilities? If there are 10 unfair coins, 10 biased coins out of total 21, this is 10 by 21. This becomes 11 by 21. Here the probabilities remain the same."
+    },
+    {
+      "startTime": 239832,
+      "endTime": 267726,
+      "text": "This is 1 and this is half. So let's multiply and add the total probability of getting ahead is going to be 10 by 21 times 1 plus 11 by 21 times half. This one will have 42 as the denominator. So let's multiply this one by 2. So this is 20 by 42 plus 11 by 42. 20 plus 11 is 31 by 42, which matches the probability given in the problem. This means our answer n equals to 10 is indeed correct."
+    }
+  ],
+  "manifestSha256": "c31587305b668fc98fd1b7780a8b262d337cb2a7a38a4a7345beaf4366219399",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "a4df77326184df53e65a54b27d0bc8392c1d1d6ccb933cb2acbac5a3656f98ef",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "76a2e300c03b159536eb83776fc6492c48484e2c7591093b36a27b63b2fc5eb1",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "81253af9b0e64b9ccfe3f487fdab5a21532da9d50ba502080d2ab7896d7ef6b0"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "421f7c012cc7ac86032ce2ba6a46862ef067c6be0c59161c3368e93b236c0937",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "f3d68716bb32809589c91a263003ef78ee2320a232ae4c3efd4906eee79a9163"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "448b6dfd293d626fbde990367b892e2b1aa1aad4610a206972bdfc84d67fac3b",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "c06bb5c4f02efff5ced1ff2504800c7175b8b3ccd10fe6419e81afa12b8fb798"
+      },
+      {
+        "rawFile": "local-chunk-003.json",
+        "rawSha256": "d0c43f3e29e5fe475e8a818a0aed0901769838e7d0af6c78d71af67ac389956c",
+        "audioFile": "chunk-003.wav",
+        "audioSha256": "2e5cb812aa312b39b244adbdf20234d0b78b7838c462c265ad533f603fd5c3ec"
+      },
+      {
+        "rawFile": "local-chunk-004.json",
+        "rawSha256": "fa9bf0d449a161f5a4993b25ba30a870cd52294a70c1c59bc325aec67ca79cc6",
+        "audioFile": "chunk-004.wav",
+        "audioSha256": "5e701de63a5902853712671c9fc2527f7f64901ba10bd1b28605e60a17a743a9"
+      },
+      {
+        "rawFile": "local-chunk-005.json",
+        "rawSha256": "c14a24d7b6b70187b184ade90d19f839a5ef4e412da4247a352f4281add57ba2",
+        "audioFile": "chunk-005.wav",
+        "audioSha256": "d3487d65dc41e98b8338f5540cb97fe966d348fcacf3abc6b8376716dfb5d9f0"
+      },
+      {
+        "rawFile": "local-chunk-006.json",
+        "rawSha256": "1a1e4d9741b1882b7cfa7e65431fbd98b9a864a2323aec41751a916188d84f95",
+        "audioFile": "chunk-006.wav",
+        "audioSha256": "7bb54afa4a1e5b0efad79f52dd877ad8d6a42ee41cca74c8eb7e1b71f3ccb830"
+      },
+      {
+        "rawFile": "local-chunk-007.json",
+        "rawSha256": "9eba8e4b9b1cb4ec902753a3e2e169af5edb2532d13c56f611a98cbf07d50bbb",
+        "audioFile": "chunk-007.wav",
+        "audioSha256": "38a36c6aeb209b3c6ed7dd93a8435a9abea2d136b7b7522da1251f3ec2bea19b"
+      },
+      {
+        "rawFile": "local-chunk-008.json",
+        "rawSha256": "ef6c1adf763d951e16148eb83b55ddb8f1642d0a4391a7cca5a20739974d017b",
+        "audioFile": "chunk-008.wav",
+        "audioSha256": "4064adb4c8756c964181dba00c25bb1cdba4ea270e9b8caf44a669ca8c1d3154"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "SE0BfRU58Og",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-full-audio-text",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/SE0BfRU58Og.mp4/SE0BfRU58Og.mp4",
+    "sourceVideoSha256": "a3c240ff71a2b91917279c586eca8e271588ec3f3170c8aacefcbbffa3111edd",
+    "checkedAt": "2026-11-24T00:22:31.036363+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "76a2e300c03b159536eb83776fc6492c48484e2c7591093b36a27b63b2fc5eb1",
+      "local-chunk-001.json": "421f7c012cc7ac86032ce2ba6a46862ef067c6be0c59161c3368e93b236c0937",
+      "local-chunk-002.json": "448b6dfd293d626fbde990367b892e2b1aa1aad4610a206972bdfc84d67fac3b",
+      "local-chunk-003.json": "d0c43f3e29e5fe475e8a818a0aed0901769838e7d0af6c78d71af67ac389956c",
+      "local-chunk-004.json": "fa9bf0d449a161f5a4993b25ba30a870cd52294a70c1c59bc325aec67ca79cc6",
+      "local-chunk-005.json": "c14a24d7b6b70187b184ade90d19f839a5ef4e412da4247a352f4281add57ba2",
+      "local-chunk-006.json": "1a1e4d9741b1882b7cfa7e65431fbd98b9a864a2323aec41751a916188d84f95",
+      "local-chunk-007.json": "9eba8e4b9b1cb4ec902753a3e2e169af5edb2532d13c56f611a98cbf07d50bbb",
+      "local-chunk-008.json": "ef6c1adf763d951e16148eb83b55ddb8f1642d0a4391a7cca5a20739974d017b"
+    },
+    "retainedTextSha256": "1f048531f6fad9c09210265134a32844d47dfaef9dcbb22809c0acd95a39d15a",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "eb66f8421f12f03b053a9fbd7b48f3405b20715cc3c93404fcc1fb77ef8309a7"
+      },
+      {
+        "second": 55,
+        "file": "review-55.png",
+        "sha256": "7a481db63b1b98adbae46c02796ac3e7c1e94cd7f8183d378dedf4ce440c374d"
+      },
+      {
+        "second": 115,
+        "file": "review-115.png",
+        "sha256": "218e1547b71ba4b91e204d8a8a3833a1f756b3f10dad5ccdce653c31ae0b4702"
+      },
+      {
+        "second": 175,
+        "file": "review-175.png",
+        "sha256": "07a43aa3a95b46ffc35c623e215ecad6addc3ebfdced382d30c0564141fd88c3"
+      },
+      {
+        "second": 235,
+        "file": "review-235.png",
+        "sha256": "2810e64a794df46d27c8df27bdd315a10b0757f320f85f98520bc9787ad38c6c"
+      },
+      {
+        "second": 265,
+        "file": "review-265.png",
+        "sha256": "98bd707f5ecaa1ac48e6b2185f61c6c54b2c951e7b2d41b8ed3d8e5c649e0379"
+      }
+    ],
+    "corrections": [],
+    "reason": "Read all nine complete English outputs covering267.7260625seconds. Inspected six spread source frames and enlarged265second final board. Raw formula phrases and independent window boundaries remain unchanged. The source solves for the biased coin count and verifies the resulting probability. No separate notation correction added."
+  },
+  "boardCorrections": [],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "1f048531f6fad9c09210265134a32844d47dfaef9dcbb22809c0acd95a39d15a"
+  }
+}

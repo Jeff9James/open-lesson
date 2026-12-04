@@ -1,0 +1,160 @@
+{
+  "id": "1s6G4iCiIHA",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/partner-content/exploratorium-ddp/light-and-color/cd-spectroscope/v/cd-spectroscope-explained",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/1s6G4iCiIHA.mp4/1s6G4iCiIHA.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T07:40:05.678935+00:00",
+  "audioDuration": 103.1198125,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 58439,
+      "text": "So now you have your very own spectrometer, what do you do with it? Start out in a room with an incandescent light. Point this at an incandescent light, look through the hole, and you'll see that all colors of light are present, the entire spectrum of light. Then look at a fluorescent light. You'll see the fluorescent, even though it might look white, just like the incandescent, has only certain colors of light present, and they show up as lines at different colors. Then you can go outside, don't look at the sun. But you can look at a white cloud and get the same spectrum as the sunlight. You can also just look at a white piece of paper. One interesting thing to notice when you look at the solar spectrum is that black lines appear across the spectrum of the sun. Those are called Fraunhofer lines. Go look them up and find out what makes them. While you're outside, after nightfall,"
+    },
+    {
+      "startTime": 58439,
+      "endTime": 103120,
+      "text": "You can look at mercury vapor lights. They put out many different bright lines of light. You can look at the yellowish sodium vapor lights. They have a narrow set of yellow lights. It might look as one line or maybe two very close lines. You can also look at neon lights. So look at all the different colored neon lights through your spectroscope. The spectroscope shows you the colors of light put out by every different light source in the world around you. It's your truth teller for light."
+    }
+  ],
+  "manifestSha256": "5351fecf525d50e63fb61208d2b58a3a3ed305d1e931bfb0bb4e064b3ecfdf63",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "d03839c4e1bb539cc2e22cbab46389cea1aa09aa609960518db862294886994a",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "7bf9ec9e6a593e19cfba0af9b8374d0c7889c88a634554420f030e9ebb0d0c14",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "f6ac496aadf8adb97264073494a9fdbc96d18edcf3ada71d3207bad54b24a437"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "b28f64e03ddfc604edeb8fb2cfadd22d3bc406278c83b3ee2cd3371d5c6c3a0b",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "85f4cba869bf1bf3813a2a17f616a4ad775e453d4d6f2ca95e8cbd5daae604a8"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "1s6G4iCiIHA",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/1s6G4iCiIHA.mp4/1s6G4iCiIHA.mp4",
+    "sourceVideoSha256": "1bb0abdde4af24ed7091cc78259340ec0fffb6646c3ffcb912dc3b170f25d0f0",
+    "checkedAt": "2026-11-26T07:40:05.672619+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "7bf9ec9e6a593e19cfba0af9b8374d0c7889c88a634554420f030e9ebb0d0c14",
+      "local-chunk-001.json": "b28f64e03ddfc604edeb8fb2cfadd22d3bc406278c83b3ee2cd3371d5c6c3a0b"
+    },
+    "retainedTextSha256": "5b485173c46c5cd441a73c1f0ff8887107c4f872b8a293841e439d4ab2f0504c",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "c4841954ced2875e2121a60cc79ba69b0288130eee037d4506889a422e06fee6"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "ecd5b9af715eea44cef627214af5c2a88f42734855ccb182548374b8d8614994"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "9e373edde9409ba9b64ffe63a749aebba080ed5a3fbdd9ec508d9940a115e7be"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "01e4e3050c6a50df37a130862c54c0e3336ec9a9a5647607bd5ed9c791604177"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "97df5a6069a4d2189e33adfd10d3b2cb3af3db8c7b93cc4cb102663e00ed7d8f"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "68c8854d7f21bce1ef3de205924e9891b6ea95e047ade725eb0a83021c72069b"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "df8fadf8dcee371c2430fc2bd97a68b3b45e656deda8a22bd6cb238927e7d425"
+      },
+      {
+        "second": 70,
+        "file": "review-70.png",
+        "sha256": "b7c279f01cdf4fd848732dad2cd50e97f5984cbfb2669b8c74028c66cee7d2e2"
+      },
+      {
+        "second": 80,
+        "file": "review-80.png",
+        "sha256": "c661e8e86995937b43fafb2ada44f42be5db85122e84ca16637afdd97571c943"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "6f9170682f07170e45d5f23bbe661b235ed057f3b3d05619a2b8ae4681288386"
+      },
+      {
+        "second": 100,
+        "file": "review-100.png",
+        "sha256": "fa23d831eec1a6fd2402d97a954862f089758c52fde0d6348d40bfde785c0a36"
+      },
+      {
+        "second": 103,
+        "file": "review-103.png",
+        "sha256": "48bd545970bf2007771e3404504ed5a12fe8dc566246dbce312dc6cf513f047a"
+      }
+    ],
+    "sourceConflictNote": {
+      "attributionOnly": true,
+      "noChoiceMade": true,
+      "summary": "These notes preserve the viewing warning from the recording and describe its spectrum illustration. The automatic audio text stays unchanged.",
+      "statements": [
+        {
+          "second": 30,
+          "text": "The presenter warns not to look at the Sun. For the outdoor comparison, the recording instead describes viewing a white cloud or a white piece of paper with the spectroscope. Keep that spoken warning with this activity."
+        },
+        {
+          "second": 50,
+          "text": "A small solar-spectrum illustration appears at the lower left of the source frame. It shows a coloured band interrupted by dark lines. The narration calls these Fraunhofer lines and invites the viewer to investigate them."
+        }
+      ]
+    },
+    "reason": "Both complete unchanged English outputs read. Independent opening source audio transcript confirms English and spectroscope activity. Sole cut detected silence. Twelve spread source frames and full-size48103 inspected. Separate frame-cited notes preserve the source solar-viewing warning and identify the source spectrum inset. No replacement science claims."
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "noChoiceMade": true,
+    "summary": "These notes preserve the viewing warning from the recording and describe its spectrum illustration. The automatic audio text stays unchanged.",
+    "statements": [
+      {
+        "second": 30,
+        "text": "The presenter warns not to look at the Sun. For the outdoor comparison, the recording instead describes viewing a white cloud or a white piece of paper with the spectroscope. Keep that spoken warning with this activity."
+      },
+      {
+        "second": 50,
+        "text": "A small solar-spectrum illustration appears at the lower left of the source frame. It shows a coloured band interrupted by dark lines. The narration calls these Fraunhofer lines and invites the viewer to investigate them."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "5b485173c46c5cd441a73c1f0ff8887107c4f872b8a293841e439d4ab2f0504c"
+  }
+}

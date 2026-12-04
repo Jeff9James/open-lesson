@@ -1,0 +1,155 @@
+{
+  "id": "01E_5dSFZJA",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/grade-7-science-cambridge-curriculum/x754b285620daf71e:light/x754b285620daf71e:properties-of-light/v/light-travels-in-a-straight-line-ur",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/01E_5dSFZJA.mp4/01E_5dSFZJA.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-25T06:40:21.926738+00:00",
+  "audioDuration": 74.211,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 30389,
+      "text": "i have a small laser light with me and i'm shining it on the wall now in this activity we will see that light actually travels in a straight line and for this activity you need a laser light you can have some incense cones even if you do not have incense cones which is which is actually called dhupati even if you do not have that a pair of dusters will work as well now to begin with i will light them up and i will arrange them in a straight line just just like this"
+    },
+    {
+      "startTime": 30389,
+      "endTime": 53975,
+      "text": "And now when I shine the laser light on top of it, just see what happens. You can identify, you can locate the light at all of these locations, right, as it is traveling through the smoke. And this tells us that light actually travels in a straight line. As the light interacts with the smoke, we can clearly see the path taken by the light, which is actually a straight line."
+    },
+    {
+      "startTime": 53975,
+      "endTime": 74211,
+      "text": "You must have also seen light coming in through a window and you could have seen the path of the sunlight that enters your room. From that observation, you can also say that light travels in a straight line. And we can see that sunlight because there's a lot of dust and some smoke in our surroundings. That is how we can actually see the path of the light."
+    }
+  ],
+  "manifestSha256": "dffff73e5c7ada12626cd53b4ffa0602ec360e09f6cf177694bd5afa514cc28b",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "large-v3-turbo-q5_0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "4bc6ecb0896db11d33a75769fb130324308c7ede35d0282990af2afbda79b805",
+    "windows": [
+      {
+        "rawFile": "local-chunk-000.json",
+        "rawSha256": "521f05d518ceda77fda2ee6c3ce7f472230cc8e6f3dbbeef36f60f6f85ed614a",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "6553274453e50911203971f5ca76097e50519b87cb7a3c9944d31c41dde460e2"
+      },
+      {
+        "rawFile": "local-chunk-001.json",
+        "rawSha256": "a1138aaab410b074dbaaac0afda1640e518c7113a0f6956c8566505c2fe60f90",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "4cce709c6f2605f5c663c3620482b614fff1925432b2c54131d7678c157bedd5"
+      },
+      {
+        "rawFile": "local-chunk-002.json",
+        "rawSha256": "a815ed7398589864b5f535df1a76c6aa92f965337b950f9f05c6f3098531aaa2",
+        "audioFile": "chunk-002.wav",
+        "audioSha256": "4a59682c7a674752e27b31d0109d47fb99d67576afe3486ebb0ccf7ca1e4a56a"
+      }
+    ],
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "01E_5dSFZJA",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-board-corrections",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/01E_5dSFZJA.mp4/01E_5dSFZJA.mp4",
+    "sourceVideoSha256": "80104a6438493843d736bcf349bd8cdc1fdbe3743eedb8c62a4309f6ce6a322b",
+    "checkedAt": "2026-11-25T06:40:21.912758+00:00",
+    "rawSha256": {
+      "local-chunk-000.json": "521f05d518ceda77fda2ee6c3ce7f472230cc8e6f3dbbeef36f60f6f85ed614a",
+      "local-chunk-001.json": "a1138aaab410b074dbaaac0afda1640e518c7113a0f6956c8566505c2fe60f90",
+      "local-chunk-002.json": "a815ed7398589864b5f535df1a76c6aa92f965337b950f9f05c6f3098531aaa2"
+    },
+    "retainedTextSha256": "68079f71ac72f948f1ee280cf488027a0fa56b59b899d30fa3e7ebd0c2669445",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "8a8efa6ae4ed5596b916101b563b4fd5601222752e0c22e8aca53facab23a75f"
+      },
+      {
+        "second": 10,
+        "file": "review-10.png",
+        "sha256": "e5e3e41c51cda2189f609a605d410589a80399fecf5a212cb84600f4d883a1dc"
+      },
+      {
+        "second": 20,
+        "file": "review-20.png",
+        "sha256": "0eec7e3419197bfe253d6e589d4d3727904d5a6143c8ea18d4340ddeb27c77fa"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "da9da185e17fd9d7c5f1f2412acf2632f04964a56fe7de08cd588038f2c5b9f0"
+      },
+      {
+        "second": 40,
+        "file": "review-40.png",
+        "sha256": "259b179919b9fbde6a0937b76e91de93057f1c8dbc82e5c7ac2b492416e26b2f"
+      },
+      {
+        "second": 50,
+        "file": "review-50.png",
+        "sha256": "de63d6f6efece6fc50e2eb4dcb0bbb85705f0897b0ddfdc1c0c752fa0042714d"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "1989a605183e3219c9735235a787b1c2622c4518f910dbd951f8cf81df331064"
+      },
+      {
+        "second": 70,
+        "file": "review-70.png",
+        "sha256": "f1500bc50a90a69179cdbfd90766d67a3831666d9658de250073e983eb256d10"
+      },
+      {
+        "second": 74,
+        "file": "review-74.png",
+        "sha256": "cdf8636604db4a94b715f25e081202d81c0c1b22640e7fe90a6cba2b6213ed04"
+      }
+    ],
+    "corrections": [
+      {
+        "second": 30,
+        "text": "The source places smoking incense cones in a straight row before shining the laser across them."
+      },
+      {
+        "second": 40,
+        "text": "Yellow circles in the source identify places where the laser path is visible in the smoke above the row of cones."
+      },
+      {
+        "second": 60,
+        "text": "The source adds an inset photograph of sunlight entering a room through a window while the narration compares the visible paths."
+      }
+    ],
+    "reason": "All three unchanged English decoder windows read. Independent opening confirms English. Nine spread source frames inspected,including laser spot,incense row,highlighted smoke intersections and sunlight inset. Source-silence midpoint boundaries30.389and53.975 avoid old unsupported60secondcut;oldpreparationretainedunused. Existing frame-cited notes clarify visual references without raw edits."
+  },
+  "boardCorrections": [
+    {
+      "second": 30,
+      "text": "The source places smoking incense cones in a straight row before shining the laser across them."
+    },
+    {
+      "second": 40,
+      "text": "Yellow circles in the source identify places where the laser path is visible in the smoke above the row of cones."
+    },
+    {
+      "second": 60,
+      "text": "The source adds an inset photograph of sunlight entering a room through a window while the narration compares the visible paths."
+    }
+  ],
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "68079f71ac72f948f1ee280cf488027a0fa56b59b899d30fa3e7ebd0c2669445"
+  }
+}

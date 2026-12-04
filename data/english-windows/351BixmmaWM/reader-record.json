@@ -1,0 +1,152 @@
+{
+  "id": "351BixmmaWM",
+  "status": "ready",
+  "sourceMode": "local-independent-english-windows",
+  "sourceUrl": "https://www.khanacademy.org/science/revision-up-science-class-6-full-term/x00110b31861f2508:week-2/x00110b31861f2508:exploring-magnets/v/effect-of-a-magnet-across-a-metal-plate",
+  "mediaUrl": "https://cdn.kastatic.org/ka-youtube-converted/351BixmmaWM.mp4/351BixmmaWM.mp4",
+  "license": "cc-by-nc-sa",
+  "createdAt": "2026-11-26T15:00:48.909296+00:00",
+  "audioDuration": 123.726625,
+  "method": "automatic-speech-recognition",
+  "timingApproximate": true,
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 62462,
+      "text": "i have some iron filings spread across and i have this u-shaped magnet so when i bring the magnet close to the filings all the filings get attracted to the two poles of the magnet look at how many iron filings are stuck to the two poles now i have attached a metal plate to the two poles of the magnet and i will again see how many filings get attracted to the magnet well most of them do not many are getting attracted to the ends of the north and south pole many are getting attracted to the sides let's compare that so there are still many iron filings getting attracted even when there is a metal plate attached to the two poles but we see no iron filings are getting stuck or are attracted to the two ends so this shows that the effect of a magnet is slightly reduced when there is a metal plate in between the magnet and the iron filings now let's take a magnetic compass and again bring the u-shaped magnet close to the compass there is no metal plate to begin with let's see how the needle deflects"
+    },
+    {
+      "startTime": 62462,
+      "endTime": 123727,
+      "text": "So when you bring it close the needle deflects right and it deflected by by a lot. Now let's attach the metal plate to it and now let's see how much the needle deflects. So even when we bring the magnet so close to the compass there is no deflection. Now when the magnet is very close to the compass there is some deflection not as much as there was when there was no metal plate in between the magnet and the compass. Let's compare so the left image has a metal plate attached to the magnet and look at the amount of deflection you can compare that with the image on the right where there is no metal plate even when there is some gap between the u-shaped magnet and the magnetic compass the amount of deflection in the right image is more than the amount of deflection in the left image when there is a metal plate between the magnet and the magnetic substance that is a needle. So this again shows when there is a metal plate in between a magnet and a magnetic substance then the effect of the magnet is reduced because of the metal plate in between."
+    }
+  ],
+  "manifestSha256": "b7fe9b00670b0ac62dfeff756dc9465e13b8871f7a32c028372b3946b536863c",
+  "windowProvenance": {
+    "decoder": "whisper.cpp",
+    "model": "medium.en-q5_0",
+    "modelSha256": "76733e26ad8fe1c7a5bf7531a9d41917b2adc0f20f2e4f5531688a8c6cd88eb0",
+    "language": "en",
+    "boundaryWarning": true,
+    "sourceAudioSha256": "764dcb13fe53e778d6cbeae4ae968d0be68071ffd55dc57ddf8ebb25539d4972",
+    "windows": [
+      {
+        "rawFile": "medium-chunk-000.json",
+        "rawSha256": "62f09e379ec7fa902f7dc9efe8ba0ebf88ff51b92106803d7b7b7037c38886fb",
+        "audioFile": "chunk-000.wav",
+        "audioSha256": "270a8ca025ae8fa9fc8d62471cd48c4cb9cc5ae02e34829af7d172ebe14a4965"
+      },
+      {
+        "rawFile": "medium-chunk-001.json",
+        "rawSha256": "9820cd41f6fcdbe793325a45a186b602a29b113736e5a05dd90fef33bae861b0",
+        "audioFile": "chunk-001.wav",
+        "audioSha256": "2114f8c2bff255ce489dabb50ebcc8e3e529c95e2031f0880263d236293cbf7a"
+      }
+    ],
+    "firstChoiceDecoder": true,
+    "unusedAttempts": []
+  },
+  "comparisonReview": {
+    "id": "351BixmmaWM",
+    "kind": "visual-source-check-math-notation",
+    "decision": "retain-raw-with-source-conflict-note",
+    "sourceVideoUrl": "https://cdn.kastatic.org/ka-youtube-converted/351BixmmaWM.mp4/351BixmmaWM.mp4",
+    "sourceVideoSha256": "3a9f81ace414e5c17bce865379b6596c5f2636caa85bdc21dc2b12ce5f43df2e",
+    "checkedAt": "2026-11-26T15:00:48.895173+00:00",
+    "rawSha256": {
+      "medium-chunk-000.json": "62f09e379ec7fa902f7dc9efe8ba0ebf88ff51b92106803d7b7b7037c38886fb",
+      "medium-chunk-001.json": "9820cd41f6fcdbe793325a45a186b602a29b113736e5a05dd90fef33bae861b0"
+    },
+    "retainedTextSha256": "dd69e32dc1c475598e141f73289e619115b9ef1475b7454faedfe353215c8ccc",
+    "frames": [
+      {
+        "second": 1,
+        "file": "review-1.png",
+        "sha256": "a8d5a374b5981343cfeb9ff4f34eef7e2189eda53d4b5b0846651689fb91ab9f"
+      },
+      {
+        "second": 15,
+        "file": "review-15.png",
+        "sha256": "cef835793bf113ec3ac6de804f99fdb4bf32cdeae0b4a96aa072b58fed82cc5e"
+      },
+      {
+        "second": 30,
+        "file": "review-30.png",
+        "sha256": "e3aaa821b06c8b1e7ca95c4c3060586a74f668a53e22669248f4814a3195f4d2"
+      },
+      {
+        "second": 45,
+        "file": "review-45.png",
+        "sha256": "17927760e3175f959881986b12f6ca3b86d0a655cc9a970bd25dd07a4cf5d5f0"
+      },
+      {
+        "second": 60,
+        "file": "review-60.png",
+        "sha256": "3f856b9eb03f279dfabc983ddb5c4f04e9561fe639a4b675b71ef045b577f5a9"
+      },
+      {
+        "second": 75,
+        "file": "review-75.png",
+        "sha256": "40c5ee2c78e7d27a11246923a07edd7ddae39bef1b6ba86aa520d80499622b9e"
+      },
+      {
+        "second": 90,
+        "file": "review-90.png",
+        "sha256": "ebe3ba8c14dab17b02e42d97ee46be0bf898eb139d2e04e771e92048f7cfe654"
+      },
+      {
+        "second": 105,
+        "file": "review-105.png",
+        "sha256": "9fd14e11ee6ef3f830bd2a29b56d43dd00c10b9ad83647c480e3200a0717d094"
+      },
+      {
+        "second": 120,
+        "file": "review-120.png",
+        "sha256": "088acc84598f337c2cecbfc3d8cc09cca8f81f2bb61ffaa3340f9ee7aa560d19"
+      },
+      {
+        "second": 123,
+        "file": "review-123.png",
+        "sha256": "667389f984c02f9e0934d76737cac218a63eb7a65cd2b7f6ac2eed8faa021370"
+      }
+    ],
+    "sourceConflictNote": {
+      "attributionOnly": true,
+      "noChoiceMade": true,
+      "summary": "These are source-demonstration reading notes, separate from the unchanged automatic audio windows. They attribute the comparison and conclusion to this recording, not an independently validated explanation or a general rule for every metal plate.",
+      "statements": [
+        {
+          "second": 45,
+          "text": "The recording compares iron filings attracted to the shown U-shaped magnet with and without a plate across its two poles. Its side-by-side image shows filings remaining at the sides but not at the covered ends. This describes the particular demonstration shown."
+        },
+        {
+          "second": 105,
+          "text": "The source labels the left compass comparison as the magnet with its plate attached and the right as the magnet without the plate. The speaker reports less compass-needle deflection on the left and concludes that the plate reduces the effect in this setup. This note does not infer a material-independent shielding rule."
+        }
+      ]
+    },
+    "reason": "Both whole medium.en outputs read. First-choice medium, no other decoder attempts. Independentopening30sec,48\u201380boundary,85\u2013124ending checked. Repeated by in001is genuinelyspoken. Onecutdetected silence. Ten spreadframes inspected. Parent20:30editorialdirection approvesattributiononly,noerrorverdict/noreplacementphysics/rawunchanged."
+  },
+  "sourceConflictNote": {
+    "attributionOnly": true,
+    "noChoiceMade": true,
+    "summary": "These are source-demonstration reading notes, separate from the unchanged automatic audio windows. They attribute the comparison and conclusion to this recording, not an independently validated explanation or a general rule for every metal plate.",
+    "statements": [
+      {
+        "second": 45,
+        "text": "The recording compares iron filings attracted to the shown U-shaped magnet with and without a plate across its two poles. Its side-by-side image shows filings remaining at the sides but not at the covered ends. This describes the particular demonstration shown."
+      },
+      {
+        "second": 105,
+        "text": "The source labels the left compass comparison as the magnet with its plate attached and the right as the magnet without the plate. The speaker reports less compass-needle deflection on the left and concludes that the plate reduces the effect in this setup. This note does not infer a material-independent shielding rule."
+      }
+    ]
+  },
+  "checks": {
+    "wholeTextPreserved": false,
+    "windowOutputsPreserved": true,
+    "sourceAudioIntervalsCoverWholeFile": true,
+    "manualMathReviewRequired": true,
+    "fullTextSha256": "dd69e32dc1c475598e141f73289e619115b9ef1475b7454faedfe353215c8ccc"
+  }
+}
